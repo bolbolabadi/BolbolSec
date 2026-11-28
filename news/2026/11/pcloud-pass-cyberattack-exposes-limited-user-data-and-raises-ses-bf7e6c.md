@@ -1,0 +1,5 @@
+# pCloud Pass Cyberattack Exposes Limited User Data and Raises Session-Hijacking Concerns
+
+pCloud has confirmed a cyberattack affecting its pCloud Pass password manager that exposed a small number of user email addresses and triggered automated “You connected a new device” alerts. Available evidence does not establish that encrypted vault contents, passwords, recovery secrets, or Cloud Storage files were accessed. The incident nevertheless warrants careful session review because users dispute whether the authentication events were attempts or successful registrations, and some suspicious activity appeared to originate from infrastructure attributed to pCloud.
+
+[Full story](https://bolbolabadi.ir/en/news-article.php?slug=pcloud-pass-cyberattack-exposes-limited-user-data-and-raises-ses-bf7e6c)
