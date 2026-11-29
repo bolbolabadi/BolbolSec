@@ -24,6 +24,11 @@
   Articles are sorted by **date** and **language**, so you can easily browse
   the latest additions or follow one language stream.
 
+  Start from the index pages:
+
+  - [English index](en/index.md)
+  - [Persian index](fa/index.md)
+
   ## 🔄 Always current
 
   New articles are published continuously as stories develop — watch ⭐ this
