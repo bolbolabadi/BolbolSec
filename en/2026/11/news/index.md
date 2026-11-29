@@ -9,6 +9,7 @@ News
 
 ## Medium
 
+- [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
 - [Octopus Payment Data Breach in Hong Kong: 30,000 Customer and Merchant Records Exfiltrated](medium/octopus-payment-data-breach-in-hong-kong-30-000-customer-and-mer-8a7645.md)
 - [pCloud Pass Breach Exposes Emails and Sparks 2FA Login Alerts—What Remains Unconfirmed](medium/pcloud-pass-breach-exposes-emails-and-sparks-2fa-login-alerts-wh-d271d7.md)
 - [Refrigeration Cyberattack at Slovenian Meat Plant Highlights Operational Technology Configuration Risk](medium/refrigeration-cyberattack-at-slovenian-meat-plant-highlights-ope-4363fb.md)
