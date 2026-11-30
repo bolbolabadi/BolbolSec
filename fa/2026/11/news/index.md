@@ -62,6 +62,7 @@
 - [۱۳ بسته مخرب NuGet: آزمون شغلی جعلی، تله‌ای برای توسعه‌دهندگان .NET](medium/nuget-net-2c56dd.md)
 - [نشت داده در شبکه پرداخت Octopus هنگ‌کنگ: زیرساخت پرداخت سالم، اما ۳۰ هزار هویت روی میز](medium/octopus-a431df.md)
 - [نشت ایمیل کاربران pCloud Pass؛ هشدار ورود به‌معنای ورود موفق نیست](medium/pcloud-pass-af6efa.md)
+- [نشت داده در سامانه پشتیبانی Samsung Securities؛ خطر اصلی، جعل هویت و فیشینگ است](medium/samsung-securities-1232dd.md)
 - [شبکه جذب و جاسوسی در Telegram: از آگهی شغلی تا پیشنهادهای خشونت‌آمیز](medium/telegram-1193ff.md)
 - [بدافزار VMCloudoor در ماشین‌های مجازی چینی؛ اجرای فرمان از راه دور با سرویس‌های ابری عمومی](medium/vmcloudoor-cf99b6.md)
 
