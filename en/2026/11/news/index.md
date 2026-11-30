@@ -119,6 +119,7 @@ News
 - [CVE-2026-100021: Linux Kernel Input Core Rejects Early EV_SYN Events](informational/cve-2026-100021-linux-kernel-input-core-rejects-early-ev-syn-eve-da0a1b.md)
 - [CVE-2026-100028: Linux Kernel corsair-cpro Driver Locking Flaw Can Cause System Hangs](informational/cve-2026-100028-linux-kernel-corsair-cpro-driver-locking-flaw-ca-d30a35.md)
 - [CVE-2026-100029: Linux sht4x Driver Jiffies Wraparound Can Stall Sensor Reads](informational/cve-2026-100029-linux-sht4x-driver-jiffies-wraparound-can-stall--73f8f5.md)
+- [CVE-2026-100030: Linux Kernel spi-ch341 Driver Crashes on Half-Duplex Transfers](informational/cve-2026-100030-linux-kernel-spi-ch341-driver-crashes-on-half-du-ae5fda.md)
 - [CVE-2026-100033: Linux Kernel Alpha SMP flush_tlb_mm() Skips Local TLB Invalidation on Cross-mm Calls](informational/cve-2026-100033-linux-kernel-alpha-smp-flush-tlb-mm-skips-local--deb498.md)
 - [CVE-2026-100035: Linux Alpha TLB Invalidation Flaw Leaves Stale Translations](informational/cve-2026-100035-linux-alpha-tlb-invalidation-flaw-leaves-stale-t-a9cb7d.md)
 - [CVE-2026-100036: Linux Kernel Alpha TLB Invalidation Flaw Leaves Stale Translations on Initiating CPU](informational/cve-2026-100036-linux-kernel-alpha-tlb-invalidation-flaw-leaves--bc27bf.md)
