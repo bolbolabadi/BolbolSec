@@ -64,6 +64,7 @@
 - [CVE-2026-138400؛ تزریق SQL در itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-itsourcecode-stock-management-system-1-0-277faf.md)
 - [CVE-2026-139007؛ اعتبارسنجی ناقص endpoint در درایور USB fotg210 لینوکس](medium/cve-2026-139007-endpoint-usb-fotg210-ff2487.md)
 - [CVE-2026-139022: سرریز بافر در decompress الگوریتم 842 کرنل لینوکس](medium/cve-2026-139022-decompress-842-cfb888.md)
+- [CVE-2026-139356؛ خواندن خارج از محدوده در مسیر inline درایور RDMA/rxe](medium/cve-2026-139356-inline-rdma-rxe-387f70.md)
 - [CVE-2026-139642؛ سرریز بافر در درایور `swim` هسته لینوکس](medium/cve-2026-139642-swim-b727f0.md)
 - [CVE-2026-139678؛ قفل‌شدگی نوتیفیکیشن kernfs در هسته لینوکس](medium/cve-2026-139678-kernfs-3eeecc.md)
 - [CVE-2026-139690؛ کرش هسته Linux هنگام ایجاد Work Queue بدون CQ در RDMA/uverbs](medium/cve-2026-139690-linux-work-queue-cq-rdma-uverbs-120f13.md)
