@@ -24,6 +24,7 @@ News
 
 ## Informational
 
+- [Clay Brings AI-Powered Sales Workflows to Codex and ChatGPT](informational/clay-brings-ai-powered-sales-workflows-to-codex-and-chatgpt-30687f.md)
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
 - [EU Academy Taken Offline After Commission Confirms User Data Exposure](informational/eu-academy-taken-offline-after-commission-confirms-user-data-exp-e15619.md)
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
