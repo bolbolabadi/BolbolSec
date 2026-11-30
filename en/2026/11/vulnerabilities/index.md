@@ -12,6 +12,7 @@ Vulnerabilities
 
 - [CVE-2026-131819: ChargePoint Home Flex Authentication Bypass in the Serial Debug Interface](medium/cve-2026-131819-chargepoint-home-flex-authentication-bypass-in-t-4aa1c5.md)
 - [CVE-2026-136537: LiteLLM key_management_endpoints Authorization Bypass](medium/cve-2026-136537-litellm-key-management-endpoints-authorization-b-ab2298.md)
+- [Ghostscript Sandbox Escape Exposes File-Upload Pipelines to Remote Code Execution](medium/ghostscript-sandbox-escape-exposes-file-upload-pipelines-to-remo-b1284a.md)
 - [I4C Warns That Shared WhatsApp Web Sessions Can Expose Chats and Enable Impersonation](medium/i4c-warns-that-shared-whatsapp-web-sessions-can-expose-chats-and-f3ec15.md)
 - [Node.js 27 Alpha Carries an HTTP Keep-Alive Fix and Signals the End of TLS 1.2 Renegotiation](medium/node-js-27-alpha-carries-an-http-keep-alive-fix-and-signals-the--afcf4c.md)
 - [One-Bit .NET Loader Flaw Bypasses Windows Code Integrity and VirtualBox Hardening](medium/one-bit-net-loader-flaw-bypasses-windows-code-integrity-and-virt-ab21e3.md)
