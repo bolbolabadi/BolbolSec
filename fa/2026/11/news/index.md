@@ -52,6 +52,7 @@
 - [حمله به کنترل سرمایش در اسلوونی؛ تنظیم فریزر روی ۱۰۰ درجه و مسدودشدن تکنسین](medium/item-f53ed1.md)
 - [بازگشت Jensen Huang به NVIDIA؛ تحقیق امنیتی هنوز تمام نشده است](medium/jensen-huang-nvidia-64adc7.md)
 - [نشت داده در netbeat: وقتی اطلاعات ورود مشتریان به دست مهاجم می‌افتد](medium/netbeat-097a53.md)
+- [۱۳ بسته مخرب NuGet: آزمون شغلی جعلی، تله‌ای برای توسعه‌دهندگان .NET](medium/nuget-net-2c56dd.md)
 - [نشت داده در شبکه پرداخت Octopus هنگ‌کنگ: زیرساخت پرداخت سالم، اما ۳۰ هزار هویت روی میز](medium/octopus-a431df.md)
 - [نشت ایمیل کاربران pCloud Pass؛ هشدار ورود به‌معنای ورود موفق نیست](medium/pcloud-pass-af6efa.md)
 - [شبکه جذب و جاسوسی در Telegram: از آگهی شغلی تا پیشنهادهای خشونت‌آمیز](medium/telegram-1193ff.md)
