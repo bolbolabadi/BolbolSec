@@ -43,3 +43,7 @@
 - [کمپین WeaveLotus؛ جاسوسی سایبری هدفمند در قلب جغرافیایی جنوب شرق آسیا](informational/weavelotus-653784.md)
 - [Windows Server 2028 و اختیاری‌شدن WoW64؛ کاهش سطح حمله با ریسک شکست سازگاری](informational/windows-server-2028-wow64-a032e9.md)
 - [هشدارهای امنیتی هفته: از zero-day در VMware تا حمله‌های زنجیره تأمین](informational/zero-day-vmware-86f08c.md)
+
+## Critical
+
+- [نفوذ ابری با CyberStrikeAI؛ ۳٬۳۹۲ حساب و ۵۰ کلید خصوصی SSH در معرض خطر](critical/cyberstrikeai-ssh-9c3c08.md)
