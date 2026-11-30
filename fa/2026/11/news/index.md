@@ -26,3 +26,4 @@
 - [خودکارسازی پشتیبانی مشتری با Richpanel و مدل‌های OpenAI](informational/richpanel-openai-7b6b5e.md)
 - [UMIX/86؛ وقتی یک 8088 با ۶۴۰ کیلوبایت RAM می‌خواهد وب‌سرور اینترنت باشد](informational/umix-86-8088-ram-cadd59.md)
 - [کمپین WeaveLotus؛ جاسوسی سایبری هدفمند در قلب جغرافیایی جنوب شرق آسیا](informational/weavelotus-653784.md)
+- [هشدارهای امنیتی هفته: از zero-day در VMware تا حمله‌های زنجیره تأمین](informational/zero-day-vmware-86f08c.md)
