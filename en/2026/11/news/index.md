@@ -6,6 +6,7 @@ News
 
 - [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
+- [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
 - [VMCloudoor Backdoor Targets Chinese Cloud VMs Through Legitimate-Looking Infrastructure](high/vmcloudoor-backdoor-targets-chinese-cloud-vms-through-legitimate-2effbe.md)
 
