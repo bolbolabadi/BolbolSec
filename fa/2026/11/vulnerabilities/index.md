@@ -19,6 +19,7 @@
 - [نقص سطح‌بندی دسترسی در LiteLLM: کاربر کم‌اختیار می‌تواند قابلیت‌های مدیریت کلید را دور بزند](medium/litellm-ecd64d.md)
 - [آسیب‌پذیری تزریق کد در LiteLLM؛ مسیر pass_through_endpoints دروازه‌ای به سوی اجرای کد از راه دور](medium/litellm-pass-through-endpoints-fd8a43.md)
 - [LiteLLM: نشت اطلاعات از مسیر Secret Manager که می‌تواند به اجرای کد ختم شود](medium/litellm-secret-manager-9be0ae.md)
+- [آسیب‌پذیری ارتقای امتیازات محلی در RustDesk Client؛ وصله منتشر شد](medium/rustdesk-client-ddaed5.md)
 - [نقص TOCTOU در Parallels Desktop؛ یک راه گریز کوچک از مهمان به میزبان](medium/toctou-parallels-desktop-98ef8e.md)
 - [نشست باز WhatsApp Web چگونه به افشای داده و جعل درخواست پرداخت منجر می‌شود؟](medium/whatsapp-web-3652f7.md)
 
