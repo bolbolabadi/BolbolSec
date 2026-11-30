@@ -26,6 +26,7 @@
 - [Node.js 27 آلفا؛ اصلاح اشتراک اتصال HTTP و کاهش تدریجی renegotiation در TLS 1.2](medium/node-js-27-http-renegotiation-tls-1-2-6a935f.md)
 - [به‌روزرسانی امنیتی ویندوز و شکست احراز هویت NTLM در محصولات ثالث](medium/ntlm-6c36fa.md)
 - [pip در خطر؛ آسیب‌پذیری روز صفر ZDI-26-1066 و ارتقای امتیازات محلی](medium/pip-zdi-26-1066-423aa3.md)
+- [آسیب‌پذیری روز صفر در Rocket.Chat؛ نشت اطلاعات از مسیر SSRF احراز هویت‌شده](medium/rocket-chat-ssrf-3ea0b6.md)
 - [آسیب‌پذیری ارتقای امتیازات محلی در RustDesk Client؛ وصله منتشر شد](medium/rustdesk-client-ddaed5.md)
 - [نقص TOCTOU در Parallels Desktop؛ یک راه گریز کوچک از مهمان به میزبان](medium/toctou-parallels-desktop-98ef8e.md)
 - [نشست باز WhatsApp Web چگونه به افشای داده و جعل درخواست پرداخت منجر می‌شود؟](medium/whatsapp-web-3652f7.md)
