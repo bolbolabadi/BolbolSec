@@ -23,5 +23,6 @@
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [Operation OPSON XV؛ گشودن ۱۸ شبکه تقلب غذایی با توقیف ۷۹ میلیون یورو کالای جعلی](informational/operation-opson-xv-f1fe4c.md)
+- [خودکارسازی پشتیبانی مشتری با Richpanel و مدل‌های OpenAI](informational/richpanel-openai-7b6b5e.md)
 - [UMIX/86؛ وقتی یک 8088 با ۶۴۰ کیلوبایت RAM می‌خواهد وب‌سرور اینترنت باشد](informational/umix-86-8088-ram-cadd59.md)
 - [کمپین WeaveLotus؛ جاسوسی سایبری هدفمند در قلب جغرافیایی جنوب شرق آسیا](informational/weavelotus-653784.md)
