@@ -23,6 +23,7 @@ News
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
+- [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
 - [Trojanized Q-Dir and DesktopOK Downloads Turn Official Software Distribution into an Attack Channel](informational/trojanized-q-dir-and-desktopok-downloads-turn-official-software--48dcfc.md)
 - [US Air Force Cloud One Breach Highlights Rising Risk to Defense Cloud Workloads](informational/us-air-force-cloud-one-breach-highlights-rising-risk-to-defense--a3a9be.md)
 - [WeaveLotus: Suspected Vietnam-Linked Espionage Targets Southeast Asian Defense Institutions](informational/weavelotus-suspected-vietnam-linked-espionage-targets-southeast--bc93cc.md)
