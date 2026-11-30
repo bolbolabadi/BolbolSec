@@ -30,6 +30,7 @@ News
 - [SYS010 Malware Uses Fake Facebook Ads to Hijack Meta Business and Email Access](high/sys010-malware-uses-fake-facebook-ads-to-hijack-meta-business-an-78f14c.md)
 - [Telegram Recruitment Network Blends Job Ads With Espionage Appeals and Paid-Violence Offers](high/telegram-recruitment-network-blends-job-ads-with-espionage-appea-d6cd28.md)
 - [Telegram Warns of Large-Scale iPhone Exploits Targeting Outdated iOS](high/telegram-warns-of-large-scale-iphone-exploits-targeting-outdated-34b86c.md)
+- [Trojanized Q-Dir and DesktopOK Installers Turn Official SoftwareOK Downloads into a RAT Delivery Channel](high/trojanized-q-dir-and-desktopok-installers-turn-official-software-7242ea.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
 - [Trusted Signing Identities Hide a Browser-Stealing Malware Chain](high/trusted-signing-identities-hide-a-browser-stealing-malware-chain-855cd3.md)
 - [Vinci RAT Uses Microsoft Store Distribution to Establish Persistent Windows Access](high/vinci-rat-uses-microsoft-store-distribution-to-establish-persist-ccf44f.md)
