@@ -7,6 +7,7 @@ News
 - [AI-Assisted Attacks Drive Unauthorized Payments Across Indian Financial Services](high/ai-assisted-attacks-drive-unauthorized-payments-across-indian-fi-d0ab4a.md)
 - [BankWeaver Exploits Misconfigured Temenos Quantum Fabric to Deploy Banking Webshells](high/bankweaver-exploits-misconfigured-temenos-quantum-fabric-to-depl-0bb146.md)
 - [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
+- [CyberStrikeAI Intrusion Exposes 3,392 User Sessions, SSH Keys, and CI/CD Secrets](high/cyberstrikeai-intrusion-exposes-3-392-user-sessions-ssh-keys-and-3e26ec.md)
 - [Fake Google Sheets Extension Turns Remus Stealer into a Gmail Interceptor](high/fake-google-sheets-extension-turns-remus-stealer-into-a-gmail-in-d9cfc1.md)
 - [GL.iNet GoodCloud Exploitation Installs Malware on Routers and KVM Devices](high/gl-inet-goodcloud-exploitation-installs-malware-on-routers-and-k-37bc58.md)
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
