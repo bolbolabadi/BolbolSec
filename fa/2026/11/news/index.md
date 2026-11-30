@@ -63,6 +63,7 @@
 - [Cloudflare ارسال ایمیل رایگان Workers Free را با SMTP و REST API گسترش داد](informational/cloudflare-workers-free-smtp-rest-api-024257.md)
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
+- [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [نشانی منزل توسعه‌دهندگان مستقل در Google Play؛ ریسک حریم خصوصی از 1 مارس 2027](informational/google-play-1-2027-881cc6.md)
 - [دسترسی عامل‌های هوش مصنوعی به Google Workspace؛ فرصت تازه با سطح حمله بزرگ‌تر](informational/google-workspace-f98026.md)
