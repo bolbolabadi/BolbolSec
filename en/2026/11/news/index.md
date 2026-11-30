@@ -6,6 +6,7 @@ News
 
 - [BankWeaver Exploits Misconfigured Temenos Quantum Fabric to Deploy Banking Webshells](high/bankweaver-exploits-misconfigured-temenos-quantum-fabric-to-depl-0bb146.md)
 - [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
+- [GL.iNet GoodCloud Exploitation Installs Malware on Routers and KVM Devices](high/gl-inet-goodcloud-exploitation-installs-malware-on-routers-and-k-37bc58.md)
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
