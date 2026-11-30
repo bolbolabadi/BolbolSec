@@ -90,6 +90,7 @@ News
 - [Dark Web Monitoring in 2026: Choosing Coverage Over Alert Volume](informational/dark-web-monitoring-in-2026-choosing-coverage-over-alert-volume-110e8f.md)
 - [DOJ Indictment Exposes Ransomware Recovery Fraud as a Second-Stage Extortion Risk](informational/doj-indictment-exposes-ransomware-recovery-fraud-as-a-second-sta-ae4359.md)
 - [EU Academy Taken Offline After Commission Confirms User Data Exposure](informational/eu-academy-taken-offline-after-commission-confirms-user-data-exp-e15619.md)
+- [FinCEN Takes Systems Offline Following Unauthorized Intrusion](informational/fincen-takes-systems-offline-following-unauthorized-intrusion-59a4e0.md)
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
 - [Google Play Trader Status Rules Could Put Solo Developers’ Home Addresses on Public App Pages](informational/google-play-trader-status-rules-could-put-solo-developers-home-a-e90a47.md)
 - [Google Workspace MCP Servers Go Public: 5,000 Free Daily Calls Per App and What It Means for Agentic Access](informational/google-workspace-mcp-servers-go-public-5-000-free-daily-calls-pe-cd0714.md)
