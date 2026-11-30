@@ -109,6 +109,7 @@
 - [کمپین Volant Manticore و بدافزار KuboShell؛ تهدیدی هدفمند علیه هوافضا و سلامت](informational/volant-manticore-kuboshell-300a20.md)
 - [Volant Manticore و در پشتی KuboShell: جاسوسی سایبری با اتکا به IPFS](informational/volant-manticore-kuboshell-ipfs-78ff85.md)
 - [کمپین WeaveLotus؛ جاسوسی سایبری هدفمند در قلب جغرافیایی جنوب شرق آسیا](informational/weavelotus-653784.md)
+- [انتقال درایورهای وای‌فای Windows 11 به حالت کاربر؛ کاهش خطر کرش هسته](informational/windows-11-b1da4c.md)
 - [Windows Server 2028 و اختیاری‌شدن WoW64؛ کاهش سطح حمله با ریسک شکست سازگاری](informational/windows-server-2028-wow64-a032e9.md)
 - [در پشتی در افزونههای WP Connect؛ خطر اجرای فرمان بدون ورود به وردپرس](informational/wp-connect-129a39.md)
 - [شش افزونه WP Connect پیش از انتشار مخرب توسط وردپرس مسدود شدند](informational/wp-connect-915ab7.md)
