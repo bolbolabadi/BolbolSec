@@ -62,3 +62,4 @@
 ## Critical
 
 - [نفوذ ابری با CyberStrikeAI؛ ۳٬۳۹۲ حساب و ۵۰ کلید خصوصی SSH در معرض خطر](critical/cyberstrikeai-ssh-9c3c08.md)
+- [MoldyRoost؛ تله‌ای تبلیغاتی برای سرقت داده از آیفون](critical/moldyroost-7ba89b.md)
