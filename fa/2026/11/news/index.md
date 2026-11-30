@@ -79,6 +79,7 @@
 
 ## کم
 
+- [آسیب‌پذیری CVE-2026-100019 در هسته لینوکس؛ کانتینر می‌تواند از cgroup.kill جان سالم به در ببرد](low/cve-2026-100019-cgroup-kill-22c308.md)
 - [CVE-2026-81059؛ افشای اطلاعات حساس در فایل log محصول Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81059-log-dell-secure-connect-gateway-virtual-edition-ead7e8.md)
 
 ## اطلاع‌رسانی
