@@ -88,6 +88,7 @@ News
 
 - [CVE-2026-100019: Linux cgroup.kill Can Leave Container Threads Running](low/cve-2026-100019-linux-cgroup-kill-can-leave-container-threads-ru-8f2aef.md)
 - [CVE-2026-138440: SkeekS CMS Email-Code Authentication Rate-Limiting Flaw](low/cve-2026-138440-skeeks-cms-email-code-authentication-rate-limiti-949922.md)
+- [CVE-2026-139320: Linux eBPF verifier misreads 64-bit BPF_JSET masks on 32-bit kernels](low/cve-2026-139320-linux-ebpf-verifier-misreads-64-bit-bpf-jset-mas-229867.md)
 - [CVE-2026-139507: Linux Kernel OCFS2 Xattr Bucket Validation Fixes Address False Corruption on 512-Byte Blocks](low/cve-2026-139507-linux-kernel-ocfs2-xattr-bucket-validation-fixes-8adcc2.md)
 - [CVE-2026-139640: Linux 8250_mxpcie NULL-Pointer Dereference During RS-485 Port Initialization](low/cve-2026-139640-linux-8250-mxpcie-null-pointer-dereference-durin-6daffe.md)
 - [CVE-2026-139658: Linux pstore undersized ramoops zone can corrupt kernel memory](low/cve-2026-139658-linux-pstore-undersized-ramoops-zone-can-corrupt-9ddacc.md)
