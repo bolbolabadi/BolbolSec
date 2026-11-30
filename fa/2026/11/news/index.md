@@ -88,6 +88,7 @@
 - [نقطه کور صفحه مدیریت؛ خطر واقعی رخدادهای Cloud WAF و Azure API Management](informational/cloud-waf-azure-api-management-a4513f.md)
 - [Cloudflare ارسال ایمیل رایگان Workers Free را با SMTP و REST API گسترش داد](informational/cloudflare-workers-free-smtp-rest-api-024257.md)
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
+- [CVE-2026-100029؛ اشکال سرریز زمان‌سنج در درایور sht4x لینوکس](informational/cve-2026-100029-sht4x-3bcef0.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
