@@ -116,6 +116,7 @@
 - [CVE-2026-139619: نقص ftrace در هسته لینوکس روی PowerPC نسخه ۶۴ بیتی](informational/cve-2026-139619-ftrace-powerpc-940cde.md)
 - [CVE-2026-139627؛ اشاره‌گر NULL در درایور صوتی fsl_asrc هسته لینوکس](informational/cve-2026-139627-null-fsl-asrc-c85b77.md)
 - [CVE-2026-139677؛ گیرکردن قفل kernfs و اختلال در دسترس‌پذیری Linux kernel](informational/cve-2026-139677-kernfs-linux-kernel-216393.md)
+- [CVE-2026-139689؛ بررسی اشاره‌گر NULL در هسته لینوکس](informational/cve-2026-139689-null-62f269.md)
 - [CVE-2026-139697؛ نشت حافظه در درایور ACPI: fan هسته Linux](informational/cve-2026-139697-acpi-fan-linux-4a0027.md)
 - [CVE-2026-99941؛ تغییر غیرمجاز ساعت کمکی در هسته Linux](informational/cve-2026-99941-linux-c29ecb.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
