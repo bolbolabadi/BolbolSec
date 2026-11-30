@@ -73,6 +73,10 @@
 - [شبکه جذب و جاسوسی در Telegram: از آگهی شغلی تا پیشنهادهای خشونت‌آمیز](medium/telegram-1193ff.md)
 - [بدافزار VMCloudoor در ماشین‌های مجازی چینی؛ اجرای فرمان از راه دور با سرویس‌های ابری عمومی](medium/vmcloudoor-cf99b6.md)
 
+## کم
+
+- [CVE-2026-81059؛ افشای اطلاعات حساس در فایل log محصول Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81059-log-dell-secure-connect-gateway-virtual-edition-ead7e8.md)
+
 ## اطلاع‌رسانی
 
 - [حمله سایبری به شبکه مشترک CIA و ODNI؛ یک رخداد پرابهام](informational/cia-odni-b9f011.md)
