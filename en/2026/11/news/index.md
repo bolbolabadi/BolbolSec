@@ -105,6 +105,7 @@ News
 - [Connected Intelligence for In-House Legal: AI as an Operational Enabler](informational/connected-intelligence-for-in-house-legal-ai-as-an-operational-e-d6fa2f.md)
 - [CVE-2026-100004: Linux NTFS Driver Flaw Enables Local Denial of Service](informational/cve-2026-100004-linux-ntfs-driver-flaw-enables-local-denial-of-s-2c5921.md)
 - [CVE-2026-100021: Linux Kernel Input Core Rejects Early EV_SYN Events](informational/cve-2026-100021-linux-kernel-input-core-rejects-early-ev-syn-eve-da0a1b.md)
+- [CVE-2026-100028: Linux Kernel corsair-cpro Driver Locking Flaw Can Cause System Hangs](informational/cve-2026-100028-linux-kernel-corsair-cpro-driver-locking-flaw-ca-d30a35.md)
 - [CVE-2026-100029: Linux sht4x Driver Jiffies Wraparound Can Stall Sensor Reads](informational/cve-2026-100029-linux-sht4x-driver-jiffies-wraparound-can-stall--73f8f5.md)
 - [CVE-2026-100033: Linux Kernel Alpha SMP flush_tlb_mm() Skips Local TLB Invalidation on Cross-mm Calls](informational/cve-2026-100033-linux-kernel-alpha-smp-flush-tlb-mm-skips-local--deb498.md)
 - [CVE-2026-100035: Linux Alpha TLB Invalidation Flaw Leaves Stale Translations](informational/cve-2026-100035-linux-alpha-tlb-invalidation-flaw-leaves-stale-t-a9cb7d.md)
