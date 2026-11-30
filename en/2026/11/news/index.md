@@ -9,6 +9,7 @@ News
 - [AI Offensive Agents Are Turning Kubernetes Credential Chains Into Cloud Breaches](high/ai-offensive-agents-are-turning-kubernetes-credential-chains-int-df33ae.md)
 - [Autonomous AI Turns Known Vulnerabilities Into Scalable Intrusions](high/autonomous-ai-turns-known-vulnerabilities-into-scalable-intrusio-7fa454.md)
 - [BankWeaver Exploits Misconfigured Temenos Quantum Fabric to Deploy Banking Webshells](high/bankweaver-exploits-misconfigured-temenos-quantum-fabric-to-depl-0bb146.md)
+- [Bithumb Breach Widens: 15-Day Intrusion Exposed Passport Numbers, Bank Details and Wallet Addresses](high/bithumb-breach-widens-15-day-intrusion-exposed-passport-numbers--45ae21.md)
 - [Com-Affiliated Hackers Use Vishing to Hijack Cloud Accounts Across Targeted Industries](high/com-affiliated-hackers-use-vishing-to-hijack-cloud-accounts-acro-569f20.md)
 - [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
 - [CVE-2026-138335: Path Traversal in cshum imagor File Storage](high/cve-2026-138335-path-traversal-in-cshum-imagor-file-storage-162718.md)
