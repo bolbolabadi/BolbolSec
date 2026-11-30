@@ -9,6 +9,7 @@ News
 - [Fake Google Sheets Extension Turns Remus Stealer into a Gmail Interceptor](high/fake-google-sheets-extension-turns-remus-stealer-into-a-gmail-in-d9cfc1.md)
 - [GL.iNet GoodCloud Exploitation Installs Malware on Routers and KVM Devices](high/gl-inet-goodcloud-exploitation-installs-malware-on-routers-and-k-37bc58.md)
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
+- [MoldyRoost Malvertising Operation Targets Vulnerable iPhones for Wallet and Data Theft](high/moldyroost-malvertising-operation-targets-vulnerable-iphones-for-cea646.md)
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
 - [VMCloudoor Backdoor Targets Chinese Cloud VMs Through Legitimate-Looking Infrastructure](high/vmcloudoor-backdoor-targets-chinese-cloud-vms-through-legitimate-2effbe.md)
