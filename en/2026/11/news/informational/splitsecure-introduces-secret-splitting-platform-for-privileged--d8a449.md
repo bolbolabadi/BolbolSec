@@ -1,0 +1,9 @@
+# SplitSecure Introduces Secret-Splitting Platform for Privileged Access and AI Agents
+
+![SplitSecure Introduces Secret-Splitting Platform for Privileged Access and AI Agents](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzPezIJf580IOQz2ff2HHzoTq8G_oAxRP5l5019HEj9NoLhkEWigbrwEx4nIYQ-Fq1lf0SSnPNuw5lRKl6Kqi_iuEyqQi_rUHuGvOc7fKI-r14flYTMSalBUEyWUvANyYdTWf-hmtbjZ-s9ISi2x8Dcxmz8_n9YSwntXwMIAwsz50O1BlDTPX54D8O_SM/s1600/Insignary%20Launches%20Clarity%20On-Demand_%20SBOMs,%20No%20Annual%20Commitment%20Required%20Toronto,%20Canada,%20July%2015th,%202026,%20CyberNewswire%20Enterprise-grade%20binary%20software%20verification%20for%20one%20pro%20-%202026-11-24T091017.13.webp)
+
+SplitSecure has announced a new access-control platform built around secret splitting, a method that distributes secret material across multiple devices or trust participants rather than keeping it in one provider-controlled vault. The platform is designed to consolidate functions associated with password management, privileged access management, vaulting, MFA, certificate management, code signing, and federated authentication. Its launch represents an informational product announcement rather than a disclosed vulnerability or security incident. The architecture could reduce the blast radius of a provider compromise, but the claimed guarantee that SplitSecure cannot access customer secrets remains unverified in the supplied sources and requires independent technical review.
+
+[Full story](https://bolbolabadi.ir/en/news-article.php?slug=splitsecure-introduces-secret-splitting-platform-for-privileged--d8a449)
+
+#SplitSecure #SecretSplitting #PrivilegedAccessManagement #IdentitySecurity #AIAgents #ZeroTrust
