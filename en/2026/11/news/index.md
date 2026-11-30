@@ -110,6 +110,7 @@ News
 - [CVE-2026-100033: Linux Kernel Alpha SMP flush_tlb_mm() Skips Local TLB Invalidation on Cross-mm Calls](informational/cve-2026-100033-linux-kernel-alpha-smp-flush-tlb-mm-skips-local--deb498.md)
 - [CVE-2026-100035: Linux Alpha TLB Invalidation Flaw Leaves Stale Translations](informational/cve-2026-100035-linux-alpha-tlb-invalidation-flaw-leaves-stale-t-a9cb7d.md)
 - [CVE-2026-100036: Linux Kernel Alpha TLB Invalidation Flaw Leaves Stale Translations on Initiating CPU](informational/cve-2026-100036-linux-kernel-alpha-tlb-invalidation-flaw-leaves--bc27bf.md)
+- [CVE-2026-100046: Linux Kernel virtiofs Fixed-Output Validation Flaw Exposes Stale Memory](informational/cve-2026-100046-linux-kernel-virtiofs-fixed-output-validation-fl-3cedbf.md)
 - [CVE-2026-138933: Linux Kernel DRM MSM DSI Reference Leak](informational/cve-2026-138933-linux-kernel-drm-msm-dsi-reference-leak-a19338.md)
 - [CVE-2026-139096: Linux Kernel Dual-Stack TCP Cleanup Flaw Can Produce Stale Flow-Label References](informational/cve-2026-139096-linux-kernel-dual-stack-tcp-cleanup-flaw-can-pro-607add.md)
 - [CVE-2026-139126: Linux Kernel Block Polling Flaw Causes Out-of-Bounds Read](informational/cve-2026-139126-linux-kernel-block-polling-flaw-causes-out-of-bo-5d169b.md)
