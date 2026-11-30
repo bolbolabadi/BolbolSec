@@ -26,6 +26,7 @@ News
 - [Check Point Management Servers Hit in Global, Suspected AI-Assisted Campaign](medium/check-point-management-servers-hit-in-global-suspected-ai-assist-538626.md)
 - [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
 - [Com Vishing Campaign Turns Help-Desk Calls Into Cloud Data Theft](medium/com-vishing-campaign-turns-help-desk-calls-into-cloud-data-theft-6acbd1.md)
+- [EvilTokens Phishing Survives Microsoft Takedown Through OAuth Device Code Abuse](medium/eviltokens-phishing-survives-microsoft-takedown-through-oauth-de-5e339f.md)
 - [EvilTokens Returns: Device-Code Phishing Targets Microsoft 365 Mailboxes After Takedown](medium/eviltokens-returns-device-code-phishing-targets-microsoft-365-ma-573a41.md)
 - [Exposed Hacker Servers Reveal Cloud Enumeration, Hospital Credential Lists, and Law Firm Targeting](medium/exposed-hacker-servers-reveal-cloud-enumeration-hospital-credent-c8b763.md)
 - [Fake Minecraft Mod Steals Session Tokens and Deploys Windows Infostealer](medium/fake-minecraft-mod-steals-session-tokens-and-deploys-windows-inf-09ec11.md)
