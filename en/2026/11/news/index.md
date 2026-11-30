@@ -18,6 +18,7 @@ News
 - [MoldyRoost Malvertising Operation Targets Vulnerable iPhones for Wallet and Data Theft](high/moldyroost-malvertising-operation-targets-vulnerable-iphones-for-cea646.md)
 - [Netbeat Breach Raises Website, Database, and Third-Party Credential Risks](high/netbeat-breach-raises-website-database-and-third-party-credentia-5ee1e3.md)
 - [Payload Ransomware: Credential-Led Access, Domain Disruption and ESXi Encryption](high/payload-ransomware-credential-led-access-domain-disruption-and-e-ad0e33.md)
+- [PolinRider GitHub Pull-Request Campaign Turned CircuitVerse Builds Into Malware Delivery](high/polinrider-github-pull-request-campaign-turned-circuitverse-buil-832cb9.md)
 - [PolinRider Malware Targeted GitHub Pull Requests and Turned CircuitVerse Builds Into Credential Theft Risk](high/polinrider-malware-targeted-github-pull-requests-and-turned-circ-1a1570.md)
 - [PolinRider: North Korea-Linked Actors Poison 7,600+ GitHub Repositories with a Python Loader](high/polinrider-north-korea-linked-actors-poison-7-600-github-reposit-dfce13.md)
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
