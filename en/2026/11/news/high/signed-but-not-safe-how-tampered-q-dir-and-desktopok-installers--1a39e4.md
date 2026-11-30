@@ -1,0 +1,9 @@
+# Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users
+
+![Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](https://cybersecuritynews.com/wp-content/uploads/2026/11/Hackers-Turn-Trusted-Windows-Software-Downloads-Into-Tools-for-Secretly-Controlling-PCs.webp)
+
+AhnLab Security Intelligence Center (ASEC) identified tampered installers for the Windows utilities Q-Dir and DesktopOK that were distributed through SoftwareOK's official download service and delivered a Python-based remote access trojan while still launching the genuine, correctly signed applications. The confirmed affected builds are Q-Dir 12.85.0.0, 12.84.0.0 and 12.83.0.0, and DesktopOK 12.85.0.0 and 12.82.0.0. The embedded executables still matched their published SHA-256 hashes and developer Nenad Hrg's valid digital signature, meaning the signature authenticated the inner application rather than the installer that delivered the malware. Because the payload registered a Windows scheduled task, a working utility on screen did not indicate a clean machine. Exposure was not limited to fresh manual downloads, as malicious files were also observed during updates of previously legitimate installations. ASEC has not established how the installer files were replaced, and no named threat group was attributed.
+
+[Full story](https://bolbolabadi.ir/en/news-article.php?slug=signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4)
+
+#SoftwareSupplyChain #QDir #DesktopOK #RemoteAccessTrojan #WindowsSecurity #SHA256Verification
