@@ -4,6 +4,7 @@
 
 ## اطلاع‌رسانی
 
+- [اعتبارسنجی کنترل‌های امنیتی؛ حلقه‌ای که کارایی واقعی CTEM را نشان می‌دهد](informational/ctem-04207c.md)
 - [راهنمای خرید Digital Risk Protection در ۲۰۲۶؛ پایش کافی نیست، اقدام اصلاحی مهم است](informational/digital-risk-protection-fa3f50.md)
 - [پویش ایمن در شبکه‌های صنعتی با icsScanner؛ شناخت تجهیز پیش از ارسال هر درخواست](informational/icsscanner-937dd5.md)
 - [چرا در ۲۰۲۷ اثبات امنیت کد از پیدا کردن آسیب‌پذیری مهم‌تر می‌شود؟](informational/item-5f69f7.md)
