@@ -16,3 +16,4 @@ Write-ups
 - [Post-Quantum Cryptography in 2026: A Buyer’s Guide to Migration, Not a Quick Algorithm Swap](informational/post-quantum-cryptography-in-2026-a-buyer-s-guide-to-migration-n-173c88.md)
 - [Security Control Validation: The CTEM Stage That Turns Exposure into Evidence](informational/security-control-validation-the-ctem-stage-that-turns-exposure-i-209d40.md)
 - [Tag Leakage: When Consent Banners Fail to Stop Third-Party Tracking](informational/tag-leakage-when-consent-banners-fail-to-stop-third-party-tracki-bd36ec.md)
+- [Why Perplexity Could Become a Shared Signal for AI Progress and Safety](informational/why-perplexity-could-become-a-shared-signal-for-ai-progress-and--8e885e.md)
