@@ -28,6 +28,7 @@
 
 - [کلیدهای AWS لو رفته در درخواست‌های هوش مصنوعی: مهاجم‌ها دنبال کجای شما می‌گردند](medium/aws-7f7cf7.md)
 - [حمله سایبری به College Board؛ افشای اطلاعات کاربران و اختلال در CSS Profile](medium/college-board-css-profile-5facdc.md)
+- [بازگشت Jensen Huang به NVIDIA؛ تحقیق امنیتی هنوز تمام نشده است](medium/jensen-huang-nvidia-64adc7.md)
 - [نشت داده در netbeat: وقتی اطلاعات ورود مشتریان به دست مهاجم می‌افتد](medium/netbeat-097a53.md)
 - [نشت داده در شبکه پرداخت Octopus هنگ‌کنگ: زیرساخت پرداخت سالم، اما ۳۰ هزار هویت روی میز](medium/octopus-a431df.md)
 - [نشت ایمیل کاربران pCloud Pass؛ هشدار ورود به‌معنای ورود موفق نیست](medium/pcloud-pass-af6efa.md)
