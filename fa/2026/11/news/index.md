@@ -13,6 +13,7 @@
 
 ## متوسط
 
+- [کلیدهای AWS لو رفته در درخواست‌های هوش مصنوعی: مهاجم‌ها دنبال کجای شما می‌گردند](medium/aws-7f7cf7.md)
 - [حمله سایبری به College Board؛ افشای اطلاعات کاربران و اختلال در CSS Profile](medium/college-board-css-profile-5facdc.md)
 - [نشت ایمیل کاربران pCloud Pass؛ هشدار ورود به‌معنای ورود موفق نیست](medium/pcloud-pass-af6efa.md)
 
