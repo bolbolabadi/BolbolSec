@@ -7,6 +7,10 @@ Vulnerabilities
 - [GNU Inetutils FTP Client Zero-Day Enables Command Injection Through Crafted Filenames](high/gnu-inetutils-ftp-client-zero-day-enables-command-injection-thro-f697a3.md)
 - [Texas Instruments Speaker Driver Flaw Enables Local Privilege Escalation](high/texas-instruments-speaker-driver-flaw-enables-local-privilege-es-8c8b0f.md)
 
+## Medium
+
+- [Node.js 27 Alpha Carries an HTTP Keep-Alive Fix and Signals the End of TLS 1.2 Renegotiation](medium/node-js-27-alpha-carries-an-http-keep-alive-fix-and-signals-the--afcf4c.md)
+
 ## Informational
 
 - [Windows Server 2028 Preview Signals a Major Break From Legacy Infrastructure](informational/windows-server-2028-preview-signals-a-major-break-from-legacy-in-7a0169.md)
