@@ -17,6 +17,7 @@
 - [هشدار تلگرام به کاربران آیفون: باز کردن یک وب‌سایت می‌تواند آیفون قدیمی را از کار بیندازد](high/item-67920d.md)
 - [بدافزار سرقت اطلاعات مرورگر با تکیه بر امضای معتبر و ابزارهای جعلی](high/item-9de098.md)
 - [مهاجمان با تماس تلفنی، MFA را دور می‌زنند و به داده‌های Microsoft 365 دست پیدا می‌کنند](high/mfa-microsoft-365-a18776.md)
+- [بدافزار جعلی Minecraft Mod؛ سرقت توکن نشست و استقرار InfoStealer روی ویندوز](high/minecraft-mod-infostealer-32ae76.md)
 - [Payload Ransomware: مسیر ورود با اعتبارنامه‌های سرقت‌شده و اختلال دامنه‌ای](high/payload-ransomware-70d285.md)
 - [بدافزار PolinRider در Pull Requestهای GitHub؛ خطر برای زنجیره انتشار نرم‌افزار](high/polinrider-pull-request-github-550970.md)
 - [حمله زنجیره تأمین با pull requestهای آلوده: بارگذار PolinRider چگونه اطلاعات توسعهدهندگان را میدزدد](high/pull-request-polinrider-7a2a54.md)
