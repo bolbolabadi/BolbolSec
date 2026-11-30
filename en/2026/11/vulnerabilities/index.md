@@ -16,6 +16,7 @@ Vulnerabilities
 ## Medium
 
 - [Bitcoin Core Wallet Rebroadcasting May Link Watched Addresses to Node IPs](medium/bitcoin-core-wallet-rebroadcasting-may-link-watched-addresses-to-5c40f8.md)
+- [CVE-2026-121755: Parallels Desktop Handle-Based Rename TOCTOU Information Disclosure](medium/cve-2026-121755-parallels-desktop-handle-based-rename-toctou-inf-6e8a96.md)
 - [CVE-2026-131816: ChargePoint Home Flex SSH Authentication Bypass via Hard-Coded Credentials](medium/cve-2026-131816-chargepoint-home-flex-ssh-authentication-bypass--6aaa36.md)
 - [CVE-2026-131819: ChargePoint Home Flex Authentication Bypass in the Serial Debug Interface](medium/cve-2026-131819-chargepoint-home-flex-authentication-bypass-in-t-4aa1c5.md)
 - [CVE-2026-136421: rocket.chat Authenticated SSRF Enables Sensitive Information Disclosure](medium/cve-2026-136421-rocket-chat-authenticated-ssrf-enables-sensitive-3b7655.md)
