@@ -76,6 +76,7 @@ News
 
 ## Informational
 
+- [AI Is Reshaping Professional Work, Not Eliminating Human Expertise](informational/ai-is-reshaping-professional-work-not-eliminating-human-expertis-e385be.md)
 - [AI’s Future Is Not a Single Player’s Game](informational/ai-s-future-is-not-a-single-player-s-game-bf3c11.md)
 - [AI Steps Into the Podium: Human Scarcity and the New Economics of Skill](informational/ai-steps-into-the-podium-human-scarcity-and-the-new-economics-of-254d2e.md)
 - [Alert Queue Silence Is Not Safety: A Ransomware Crew's Streamer Test Exposes a Defender Visibility Gap](informational/alert-queue-silence-is-not-safety-a-ransomware-crew-s-streamer-t-1ffc3f.md)
