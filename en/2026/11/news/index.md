@@ -138,6 +138,7 @@ News
 - [CVE-2026-139609: Linux kernel eBPF verifier flaw enables algorithmic denial of service](informational/cve-2026-139609-linux-kernel-ebpf-verifier-flaw-enables-algorith-791249.md)
 - [CVE-2026-139619: Linux PPC64 ftrace register restoration flaw can trigger kernel panics](informational/cve-2026-139619-linux-ppc64-ftrace-register-restoration-flaw-can-8c8ccf.md)
 - [CVE-2026-139627: Linux Kernel fsl_asrc NULL Pointer Dereference and DMA Channel Leak](informational/cve-2026-139627-linux-kernel-fsl-asrc-null-pointer-dereference-a-1766cb.md)
+- [CVE-2026-139648: Linux Kernel PKCS#7 Authenticated-Attribute Waiver Flaw](informational/cve-2026-139648-linux-kernel-pkcs-7-authenticated-attribute-waiv-728a58.md)
 - [CVE-2026-139659: Linux Kernel mipi-i3c-hci Suspend Path Resequencing Fix](informational/cve-2026-139659-linux-kernel-mipi-i3c-hci-suspend-path-resequenc-d05b08.md)
 - [CVE-2026-139660: Linux Kernel ASoC SDCA Parser Hardened Against Out-of-Bounds Read](informational/cve-2026-139660-linux-kernel-asoc-sdca-parser-hardened-against-o-cc50fa.md)
 - [CVE-2026-139677: Linux kernfs readdir lock contention can stall sysfs and cgroupfs](informational/cve-2026-139677-linux-kernfs-readdir-lock-contention-can-stall-s-40d101.md)
