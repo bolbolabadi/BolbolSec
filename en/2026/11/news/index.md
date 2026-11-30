@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
 
