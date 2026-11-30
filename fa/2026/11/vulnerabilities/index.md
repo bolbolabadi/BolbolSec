@@ -26,6 +26,7 @@
 - [آسیب‌پذیری تزریق کد در LiteLLM؛ مسیر pass_through_endpoints دروازه‌ای به سوی اجرای کد از راه دور](medium/litellm-pass-through-endpoints-fd8a43.md)
 - [LiteLLM: نشت اطلاعات از مسیر Secret Manager که می‌تواند به اجرای کد ختم شود](medium/litellm-secret-manager-9be0ae.md)
 - [Node.js 27 آلفا؛ اصلاح اشتراک اتصال HTTP و کاهش تدریجی renegotiation در TLS 1.2](medium/node-js-27-http-renegotiation-tls-1-2-6a935f.md)
+- [به‌روزرسانی نوامبر ۲۰۲۶ ویندوز و خرابی ورود با NTLM: چه چیزی شکسته و چه باید کرد؟](medium/ntlm-2ae9d2.md)
 - [به‌روزرسانی امنیتی ویندوز و شکست احراز هویت NTLM در محصولات ثالث](medium/ntlm-6c36fa.md)
 - [وقتی Parallels Desktop فرار از ماشین مجازی را ممکن می‌کند](medium/parallels-desktop-6017db.md)
 - [هفت ایراد بحرانی PHP: پیامدهای اجرای کد از راه دور و مسیرهای کاهش ریسک](medium/php-d3c78b.md)
