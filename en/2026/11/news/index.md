@@ -56,6 +56,7 @@ News
 - [Cling Botnet Uses STUN Traffic to Conceal Remote Control on Linux Servers and IoT Devices](medium/cling-botnet-uses-stun-traffic-to-conceal-remote-control-on-linu-e90800.md)
 - [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
 - [Com Vishing Campaign Turns Help-Desk Calls Into Cloud Data Theft](medium/com-vishing-campaign-turns-help-desk-calls-into-cloud-data-theft-6acbd1.md)
+- [CVE-2026-137988: Missing Authorization Flaw Identified in SpeedyCache 1.4.3 and Earlier](medium/cve-2026-137988-missing-authorization-flaw-identified-in-speedyc-82e6c5.md)
 - [CVE-2026-138400: SQL Injection Exposed in itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-injection-exposed-in-itsourcecode-stock-mana-0f3cf5.md)
 - [EvilTokens Phishing Survives Microsoft Takedown Through OAuth Device Code Abuse](medium/eviltokens-phishing-survives-microsoft-takedown-through-oauth-de-5e339f.md)
 - [EvilTokens Returns: Device-Code Phishing Targets Microsoft 365 Mailboxes After Takedown](medium/eviltokens-returns-device-code-phishing-targets-microsoft-365-ma-573a41.md)
