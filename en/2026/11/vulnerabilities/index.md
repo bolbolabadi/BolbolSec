@@ -55,6 +55,7 @@ Vulnerabilities
 - [CVE-2026-134814: Malicious binary-parser Definitions Can Trigger JavaScript Code Injection](critical/cve-2026-134814-malicious-binary-parser-definitions-can-trigger--9cde82.md)
 - [CVE-2026-134815 Exposes Node.js simple-git to Remote Code Execution](critical/cve-2026-134815-exposes-node-js-simple-git-to-remote-code-execut-d2c4d7.md)
 - [CVE-2026-136441: Critical Authentication Bypass in Bytebase DBHub MCP](critical/cve-2026-136441-critical-authentication-bypass-in-bytebase-dbhub-824309.md)
+- [CVE-2026-138082: OS Command Injection in Tenda AC10U Router Web Interface](critical/cve-2026-138082-os-command-injection-in-tenda-ac10u-router-web-i-460bdd.md)
 - [CVE-2026-61580: Critical Firebird SQL SRP Authentication Bypass Poses Pre-Authentication Risk](critical/cve-2026-61580-critical-firebird-sql-srp-authentication-bypass-p-7056b3.md)
 - [GnuPG Warns of Critical GPGME Memory-Safety Flaw in OpenPGP Key Parsing](critical/gnupg-warns-of-critical-gpgme-memory-safety-flaw-in-openpgp-key--bce5ac.md)
 - [LM Studio MCP Tool Schema Injection Flaw Earns a Critical 9.8 as Pwn2Own Researchers Turn Model Tooling Into an Execution Path](critical/lm-studio-mcp-tool-schema-injection-flaw-earns-a-critical-9-8-as-4ec1f0.md)
