@@ -113,4 +113,5 @@ News
 
 ## Critical
 
+- [Backdoored WordPress Plugin Releases: CVE-2026-135202 Stopped Before Auto-Updates](critical/backdoored-wordpress-plugin-releases-cve-2026-135202-stopped-bef-a03593.md)
 - [WP Connect Plugin Supply-Chain Attack: Six WordPress Plugins Shipped a Remote-Control Backdoor](critical/wp-connect-plugin-supply-chain-attack-six-wordpress-plugins-ship-6a4bc8.md)
