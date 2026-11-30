@@ -21,6 +21,7 @@ News
 - [PolinRider: North Korea-Linked Actors Poison 7,600+ GitHub Repositories with a Python Loader](high/polinrider-north-korea-linked-actors-poison-7-600-github-reposit-dfce13.md)
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
 - [SYS01 and SYS010 Turn Meta Ads Into a Self-Funding Malware Distribution Network](high/sys01-and-sys010-turn-meta-ads-into-a-self-funding-malware-distr-8a33d4.md)
+- [Telegram Warns of Large-Scale iPhone Exploits Targeting Outdated iOS](high/telegram-warns-of-large-scale-iphone-exploits-targeting-outdated-34b86c.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
 - [Trusted Signing Identities Hide a Browser-Stealing Malware Chain](high/trusted-signing-identities-hide-a-browser-stealing-malware-chain-855cd3.md)
 - [Vinci RAT Uses Microsoft Store Distribution to Establish Persistent Windows Access](high/vinci-rat-uses-microsoft-store-distribution-to-establish-persist-ccf44f.md)
