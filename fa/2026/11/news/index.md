@@ -94,6 +94,7 @@
 - [CVE-2026-100035؛ باگ TLB در مسیر Alpha هسته لینوکس با شدت informational](informational/cve-2026-100035-tlb-alpha-informational-544f7e.md)
 - [CVE-2026-100036: باگ منطقی در مدیریت حافظه Alpha در هسته لینوکس](informational/cve-2026-100036-alpha-e04500.md)
 - [CVE-2026-100091: اعتماد بدون بررسی به طول پاسخ در درایور spi:ljca هسته لینوکس](informational/cve-2026-100091-spi-ljca-7c8892.md)
+- [CVE-2026-100094؛ اصلاح محاسبه بازه writeback در f2fs هسته لینوکس](informational/cve-2026-100094-writeback-f2fs-0dbe7c.md)
 - [CVE-2026-138863؛ کاهش ناخواسته حافظه در MGLRU و نقض memory.min](informational/cve-2026-138863-mglru-memory-min-de3c24.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
