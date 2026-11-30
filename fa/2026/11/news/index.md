@@ -127,6 +127,7 @@
 - [CVE-2026-139609؛ بررسی کندی تأیید برنامه‌های BPF در هسته لینوکس](informational/cve-2026-139609-bpf-8434e7.md)
 - [CVE-2026-139619: نقص ftrace در هسته لینوکس روی PowerPC نسخه ۶۴ بیتی](informational/cve-2026-139619-ftrace-powerpc-940cde.md)
 - [CVE-2026-139627؛ اشاره‌گر NULL در درایور صوتی fsl_asrc هسته لینوکس](informational/cve-2026-139627-null-fsl-asrc-c85b77.md)
+- [CVE-2026-139648: نقص منطقی در اعتبارسنجی امضای PKCS#7 در هسته Linux](informational/cve-2026-139648-pkcs-7-linux-a3e2c6.md)
 - [CVE-2026-139659: نقص هماهنگی در توقف حلقه‌های I3C هسته لینوکس](informational/cve-2026-139659-i3c-df0dd6.md)
 - [CVE-2026-139660؛ بررسی خواندن فراتر از جدول در درایور ASoC: SDCA هسته Linux](informational/cve-2026-139660-asoc-sdca-linux-878bd4.md)
 - [CVE-2026-139677؛ گیرکردن قفل kernfs و اختلال در دسترس‌پذیری Linux kernel](informational/cve-2026-139677-kernfs-linux-kernel-216393.md)
