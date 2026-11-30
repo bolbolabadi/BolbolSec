@@ -30,6 +30,7 @@ Write-ups
 - [Mitigate First Against AI Attackers: Closing the Patch-Latency Gap](informational/mitigate-first-against-ai-attackers-closing-the-patch-latency-ga-434977.md)
 - [Phishing Kits That Outmaneuver Layered Security Controls](informational/phishing-kits-that-outmaneuver-layered-security-controls-39618f.md)
 - [Post-Quantum Cryptography in 2026: A Buyer’s Guide to Migration, Not a Quick Algorithm Swap](informational/post-quantum-cryptography-in-2026-a-buyer-s-guide-to-migration-n-173c88.md)
+- [PTaaS Platforms in 2026: A Practical Guide to Faster Retesting and Better Security Workflows](informational/ptaas-platforms-in-2026-a-practical-guide-to-faster-retesting-an-e8929b.md)
 - [Security Control Validation: The CTEM Stage That Turns Exposure into Evidence](informational/security-control-validation-the-ctem-stage-that-turns-exposure-i-209d40.md)
 - [Tag Leakage: When Consent Banners Fail to Stop Third-Party Tracking](informational/tag-leakage-when-consent-banners-fail-to-stop-third-party-tracki-bd36ec.md)
 - [Why Perplexity Could Become a Shared Signal for AI Progress and Safety](informational/why-perplexity-could-become-a-shared-signal-for-ai-progress-and--8e885e.md)
