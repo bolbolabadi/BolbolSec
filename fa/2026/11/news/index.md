@@ -28,6 +28,7 @@
 - [وقتی هوش مصنوعی به کمک تیم‌های فروش می‌آید؛ داستان Clay و محصولات OpenAI](informational/clay-openai-a55cf8.md)
 - [نفوذ گزارش‌شده در Cloud One نیروی هوایی آمریکا؛ اثر عملیاتی و نکات پاسخ به رخداد](informational/cloud-one-369e54.md)
 - [نقطه کور صفحه مدیریت؛ خطر واقعی رخدادهای Cloud WAF و Azure API Management](informational/cloud-waf-azure-api-management-a4513f.md)
+- [Cloudflare ارسال ایمیل رایگان Workers Free را با SMTP و REST API گسترش داد](informational/cloudflare-workers-free-smtp-rest-api-024257.md)
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [داوری فناوری در سایه هوش مصنوعی: نقش جدید Inky Ganbold](informational/inky-ganbold-1d1f02.md)
