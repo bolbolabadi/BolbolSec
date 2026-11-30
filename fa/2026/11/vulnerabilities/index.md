@@ -44,6 +44,7 @@
 
 - [آسیب‌پذیری بحرانی BLE در ترمز تریلر Elecbrakes؛ خطر کنترل بی‌اجازه هنگام حرکت](critical/ble-elecbrakes-06054a.md)
 - [دور زدن احراز هویت در Bytebase DBHub با امتیاز CVSS 9.8](critical/bytebase-dbhub-cvss-9-8-72d024.md)
+- [CVE-2026-129448 در Apache Roller: اجرای کد از راه دور بدون احراز هویت با بهره‌برداری فعال](critical/cve-2026-129448-apache-roller-1dc403.md)
 - [CVE-2026-129713 در کنترلرهای سرمایشی Danfoss: خطر اجرای کد از راه دور](critical/cve-2026-129713-danfoss-83c70f.md)
 - [CVE-2026-129975: کلید OpenPGP مخرب می‌تواند داده‌های برنامه‌های مبتنی بر GPGME را در معرض خطر قرار دهد](critical/cve-2026-129975-openpgp-gpgme-126954.md)
 - [CVE-2026-131914: کتابخانه Idunno.AntiCsrf در مسیر بهره‌برداری و اجرای کد از راه دور](critical/cve-2026-131914-idunno-anticsrf-702020.md)
