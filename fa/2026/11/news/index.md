@@ -11,6 +11,7 @@
 - [افزونه جعلی Google Sheets در Chrome؛ مسیر تازه سرقت ایمیل و کد تأیید با Remus Stealer](high/google-sheets-chrome-remus-stealer-985ebd.md)
 - [از ضعف نرم‌افزاری تا زنجیره حمله: تحلیل ریسک امنیت ابری در Issue 365](high/issue-365-6ae0d8.md)
 - [هشدار تلگرام به کاربران آیفون: باز کردن یک وب‌سایت می‌تواند آیفون قدیمی را از کار بیندازد](high/item-67920d.md)
+- [بدافزار سرقت اطلاعات مرورگر با تکیه بر امضای معتبر و ابزارهای جعلی](high/item-9de098.md)
 - [Payload Ransomware: مسیر ورود با اعتبارنامه‌های سرقت‌شده و اختلال دامنه‌ای](high/payload-ransomware-70d285.md)
 - [حمله زنجیره تأمین با pull requestهای آلوده: بارگذار PolinRider چگونه اطلاعات توسعهدهندگان را میدزدد](high/pull-request-polinrider-7a2a54.md)
 - [آلودگی دانلودهای رسمی Q-Dir و DesktopOK؛ ورود بدافزار از مسیر مورد اعتماد](high/q-dir-desktopok-74f18f.md)
