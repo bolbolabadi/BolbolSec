@@ -28,6 +28,7 @@
 - [شبکه ۴۸۰ دامنه تبلیغاتی MoldyRoost؛ آیفونها را هدف سرقت عبارت بازیابی کیف پول قرار داد](high/moldyroost-dbecc4.md)
 - [نقض «عدم نگهداری داده» در زنجیره هوش مصنوعی؛ OpenRouter سه ارائه‌دهنده را کنار گذاشت](high/openrouter-ca9698.md)
 - [Payload Ransomware: مسیر ورود با اعتبارنامه‌های سرقت‌شده و اختلال دامنه‌ای](high/payload-ransomware-70d285.md)
+- [بدافزار PolinRider در ۳۷۵ مخزن GitHub: وقتی اجرای تست، کد شما را اجرا می‌کند](high/polinrider-github-5787eb.md)
 - [کمپین PolinRider؛ آلودگی گسترده مخازن GitHub با loader پایتون](high/polinrider-github-loader-62c511.md)
 - [بدافزار PolinRider در Pull Requestهای GitHub؛ خطر برای زنجیره انتشار نرم‌افزار](high/polinrider-pull-request-github-550970.md)
 - [حمله زنجیره تأمین با pull requestهای آلوده: بارگذار PolinRider چگونه اطلاعات توسعهدهندگان را میدزدد](high/pull-request-polinrider-7a2a54.md)
