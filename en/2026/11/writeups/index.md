@@ -8,6 +8,7 @@ Write-ups
 
 ## Medium
 
+- [Cookie Banners Are Not Consent Controls: Closing the Real-Time Tracking Gap](medium/cookie-banners-are-not-consent-controls-closing-the-real-time-tr-815e6e.md)
 - [PerfektBlue Bluetooth Flaws Expose Volkswagen Infotainment Systems to Connected-Cabin Compromise](medium/perfektblue-bluetooth-flaws-expose-volkswagen-infotainment-syste-e38d2a.md)
 
 ## Informational
