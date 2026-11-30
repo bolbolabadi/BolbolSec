@@ -69,6 +69,7 @@ News
 - [Vinci RAT Distribution via Microsoft Store Exposes Limits of Store-Based Trust](medium/vinci-rat-distribution-via-microsoft-store-exposes-limits-of-sto-b660a9.md)
 - [Vishing Relay Pages and Stolen Sessions: How Attackers Reach Microsoft 365 Data Without Breaking MFA](medium/vishing-relay-pages-and-stolen-sessions-how-attackers-reach-micr-d974c6.md)
 - [Vmcloudoor: A Linux Backdoor That Hides Inside Alibaba, Tencent and Huawei Cloud](medium/vmcloudoor-a-linux-backdoor-that-hides-inside-alibaba-tencent-an-0b21e4.md)
+- [Volant Manticore Expands Espionage Operations Against Cyprus and Saudi Arabia](medium/volant-manticore-expands-espionage-operations-against-cyprus-and-56f1b4.md)
 
 ## Low
 
