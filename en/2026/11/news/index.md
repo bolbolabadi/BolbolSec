@@ -86,6 +86,7 @@ News
 ## Low
 
 - [CVE-2026-100019: Linux cgroup.kill Can Leave Container Threads Running](low/cve-2026-100019-linux-cgroup-kill-can-leave-container-threads-ru-8f2aef.md)
+- [CVE-2026-139640: Linux 8250_mxpcie NULL-Pointer Dereference During RS-485 Port Initialization](low/cve-2026-139640-linux-8250-mxpcie-null-pointer-dereference-durin-6daffe.md)
 - [CVE-2026-139658: Linux pstore undersized ramoops zone can corrupt kernel memory](low/cve-2026-139658-linux-pstore-undersized-ramoops-zone-can-corrupt-9ddacc.md)
 - [CVE-2026-139701: Potential Deadlock in Linux Kernel accel/amdxdna Buffer Object Open and Close Paths](low/cve-2026-139701-potential-deadlock-in-linux-kernel-accel-amdxdna-0e62ad.md)
 - [CVE-2026-81059: Sensitive Information Logged in Dell Secure Connect Gateway – Virtual Edition](low/cve-2026-81059-sensitive-information-logged-in-dell-secure-conne-855753.md)
