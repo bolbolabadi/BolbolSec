@@ -16,6 +16,7 @@
 ## اطلاع‌رسانی
 
 - [نفوذ گزارش‌شده در Cloud One نیروی هوایی آمریکا؛ اثر عملیاتی و نکات پاسخ به رخداد](informational/cloud-one-369e54.md)
+- [نقطه کور صفحه مدیریت؛ خطر واقعی رخدادهای Cloud WAF و Azure API Management](informational/cloud-waf-azure-api-management-a4513f.md)
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [کمپین WeaveLotus؛ جاسوسی سایبری هدفمند در قلب جغرافیایی جنوب شرق آسیا](informational/weavelotus-653784.md)
