@@ -58,6 +58,7 @@ News
 - [Refrigeration Cyberattack at Slovenian Meat Plant Highlights Operational Technology Configuration Risk](medium/refrigeration-cyberattack-at-slovenian-meat-plant-highlights-ope-4363fb.md)
 - [Samsung Securities Breach Highlights the Hidden Risk Behind Customer Support Portals](medium/samsung-securities-breach-highlights-the-hidden-risk-behind-cust-52f6b6.md)
 - [Todoist Breach: Stolen Developer Credentials Expose Legacy Password Hashes, API Tokens and Outlook Data](medium/todoist-breach-stolen-developer-credentials-expose-legacy-passwo-fda09f.md)
+- [Vinci RAT Distribution via Microsoft Store Exposes Limits of Store-Based Trust](medium/vinci-rat-distribution-via-microsoft-store-exposes-limits-of-sto-b660a9.md)
 - [Vishing Relay Pages and Stolen Sessions: How Attackers Reach Microsoft 365 Data Without Breaking MFA](medium/vishing-relay-pages-and-stolen-sessions-how-attackers-reach-micr-d974c6.md)
 - [Vmcloudoor: A Linux Backdoor That Hides Inside Alibaba, Tencent and Huawei Cloud](medium/vmcloudoor-a-linux-backdoor-that-hides-inside-alibaba-tencent-an-0b21e4.md)
 
