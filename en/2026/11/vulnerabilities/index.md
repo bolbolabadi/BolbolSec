@@ -17,6 +17,7 @@ Vulnerabilities
 - [CVE-2026-131816: ChargePoint Home Flex SSH Authentication Bypass via Hard-Coded Credentials](medium/cve-2026-131816-chargepoint-home-flex-ssh-authentication-bypass--6aaa36.md)
 - [CVE-2026-131819: ChargePoint Home Flex Authentication Bypass in the Serial Debug Interface](medium/cve-2026-131819-chargepoint-home-flex-authentication-bypass-in-t-4aa1c5.md)
 - [CVE-2026-136537: LiteLLM key_management_endpoints Authorization Bypass](medium/cve-2026-136537-litellm-key-management-endpoints-authorization-b-ab2298.md)
+- [CVE-2026-136540: LiteLLM `oidc` Secret Resolver Leaks Environment Variables to Authenticated Users](medium/cve-2026-136540-litellm-oidc-secret-resolver-leaks-environment-v-06753b.md)
 - [Ghostscript Sandbox Escape Exposes File-Upload Pipelines to Remote Code Execution](medium/ghostscript-sandbox-escape-exposes-file-upload-pipelines-to-remo-b1284a.md)
 - [GNU Inetutils `talkd` Stack Overflow Enables Remote Denial of Service](medium/gnu-inetutils-talkd-stack-overflow-enables-remote-denial-of-serv-58365d.md)
 - [I4C Warns That Shared WhatsApp Web Sessions Can Expose Chats and Enable Impersonation](medium/i4c-warns-that-shared-whatsapp-web-sessions-can-expose-chats-and-f3ec15.md)
