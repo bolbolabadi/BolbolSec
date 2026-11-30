@@ -18,6 +18,7 @@ Vulnerabilities
 - [Node.js 27 Alpha Carries an HTTP Keep-Alive Fix and Signals the End of TLS 1.2 Renegotiation](medium/node-js-27-alpha-carries-an-http-keep-alive-fix-and-signals-the--afcf4c.md)
 - [One-Bit .NET Loader Flaw Bypasses Windows Code Integrity and VirtualBox Hardening](medium/one-bit-net-loader-flaw-bypasses-windows-code-integrity-and-virt-ab21e3.md)
 - [Synology DiskStation DS925+ Authentication Bypass via Crafted SAML Response Header (CVE-2025-15716)](medium/synology-diskstation-ds925-authentication-bypass-via-crafted-sam-9b514d.md)
+- [Windows November 2026 Update Exposes Incomplete NTLM Challenges in SSO and Third-Party Apps](medium/windows-november-2026-update-exposes-incomplete-ntlm-challenges--f65680.md)
 
 ## Informational
 
