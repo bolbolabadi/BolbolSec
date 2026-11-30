@@ -15,4 +15,5 @@ Vulnerabilities
 
 - [CVE-2026-129448: Critical Apache Roller Deserialization Flaw Under Active Exploitation](critical/cve-2026-129448-critical-apache-roller-deserialization-flaw-unde-d51129.md)
 - [CVE-2026-134814: Malicious binary-parser Definitions Can Trigger JavaScript Code Injection](critical/cve-2026-134814-malicious-binary-parser-definitions-can-trigger--9cde82.md)
+- [CVE-2026-136441: Critical Authentication Bypass in Bytebase DBHub MCP](critical/cve-2026-136441-critical-authentication-bypass-in-bytebase-dbhub-824309.md)
 - [LM Studio MCP Tool Schema Injection Flaw Earns a Critical 9.8 as Pwn2Own Researchers Turn Model Tooling Into an Execution Path](critical/lm-studio-mcp-tool-schema-injection-flaw-earns-a-critical-9-8-as-4ec1f0.md)
