@@ -34,6 +34,7 @@
 
 - [کلیدهای AWS لو رفته در درخواست‌های هوش مصنوعی: مهاجم‌ها دنبال کجای شما می‌گردند](medium/aws-7f7cf7.md)
 - [حمله سایبری به College Board؛ افشای اطلاعات کاربران و اختلال در CSS Profile](medium/college-board-css-profile-5facdc.md)
+- [نشت داده در اپلیکیشن مک‌دونالد ژاپن؛ سوابق خرید و داده‌های مکانی در دسترس قرار گرفت](medium/item-c72170.md)
 - [بازگشت Jensen Huang به NVIDIA؛ تحقیق امنیتی هنوز تمام نشده است](medium/jensen-huang-nvidia-64adc7.md)
 - [نشت داده در netbeat: وقتی اطلاعات ورود مشتریان به دست مهاجم می‌افتد](medium/netbeat-097a53.md)
 - [نشت داده در شبکه پرداخت Octopus هنگ‌کنگ: زیرساخت پرداخت سالم، اما ۳۰ هزار هویت روی میز](medium/octopus-a431df.md)
