@@ -126,6 +126,7 @@
 - [CVE-2026-139659: نقص هماهنگی در توقف حلقه‌های I3C هسته لینوکس](informational/cve-2026-139659-i3c-df0dd6.md)
 - [CVE-2026-139660؛ بررسی خواندن فراتر از جدول در درایور ASoC: SDCA هسته Linux](informational/cve-2026-139660-asoc-sdca-linux-878bd4.md)
 - [CVE-2026-139677؛ گیرکردن قفل kernfs و اختلال در دسترس‌پذیری Linux kernel](informational/cve-2026-139677-kernfs-linux-kernel-216393.md)
+- [CVE-2026-139687؛ بررسی overflow آرایه در زیرساخت CXL/HDM لینوکس](informational/cve-2026-139687-overflow-cxl-hdm-837aff.md)
 - [CVE-2026-139689؛ بررسی اشاره‌گر NULL در هسته لینوکس](informational/cve-2026-139689-null-62f269.md)
 - [CVE-2026-139695؛ استفاده پس از آزادسازی در درایور وایفای wfx هسته لینوکس](informational/cve-2026-139695-wfx-992a94.md)
 - [CVE-2026-139697؛ نشت حافظه در درایور ACPI: fan هسته Linux](informational/cve-2026-139697-acpi-fan-linux-4a0027.md)
