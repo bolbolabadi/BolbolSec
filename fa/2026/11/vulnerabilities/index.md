@@ -4,6 +4,7 @@
 
 ## متوسط
 
+- [آسیب‌پذیری بحرانی CVE-2026-134401 در Google Chrome؛ خطر اجرای کد در خارج از sandbox](medium/cve-2026-134401-google-chrome-sandbox-0473c9.md)
 - [آسیب‌پذیری‌های زنجیره‌ای JSON Schema در LM Studio؛ از Pwn2Own تا نسخه‌ی 0.4.16](medium/json-schema-lm-studio-pwn2own-0-4-16-86f2b8.md)
 
 ## اطلاع‌رسانی
