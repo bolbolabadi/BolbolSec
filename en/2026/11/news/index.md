@@ -63,6 +63,7 @@ News
 - [pCloud Pass Breach Exposes Emails and Sparks 2FA Login Alerts—What Remains Unconfirmed](medium/pcloud-pass-breach-exposes-emails-and-sparks-2fa-login-alerts-wh-d271d7.md)
 - [Refrigeration Cyberattack at Slovenian Meat Plant Highlights Operational Technology Configuration Risk](medium/refrigeration-cyberattack-at-slovenian-meat-plant-highlights-ope-4363fb.md)
 - [Samsung Securities Breach Highlights the Hidden Risk Behind Customer Support Portals](medium/samsung-securities-breach-highlights-the-hidden-risk-behind-cust-52f6b6.md)
+- [Silver Fox Uses Legitimate oCam Installer to Hide Gh0stRAT Spyware](medium/silver-fox-uses-legitimate-ocam-installer-to-hide-gh0strat-spywa-52e57c.md)
 - [Todoist Breach: Stolen Developer Credentials Expose Legacy Password Hashes, API Tokens and Outlook Data](medium/todoist-breach-stolen-developer-credentials-expose-legacy-passwo-fda09f.md)
 - [Vinci RAT Distribution via Microsoft Store Exposes Limits of Store-Based Trust](medium/vinci-rat-distribution-via-microsoft-store-exposes-limits-of-sto-b660a9.md)
 - [Vishing Relay Pages and Stolen Sessions: How Attackers Reach Microsoft 365 Data Without Breaking MFA](medium/vishing-relay-pages-and-stolen-sessions-how-attackers-reach-micr-d974c6.md)
