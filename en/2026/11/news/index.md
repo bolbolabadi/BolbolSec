@@ -95,6 +95,7 @@ News
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
 - [Google Play Trader Status Rules Could Put Solo Developers’ Home Addresses on Public App Pages](informational/google-play-trader-status-rules-could-put-solo-developers-home-a-e90a47.md)
 - [Google Workspace MCP Servers Go Public: 5,000 Free Daily Calls Per App and What It Means for Agentic Access](informational/google-workspace-mcp-servers-go-public-5-000-free-daily-calls-pe-cd0714.md)
+- [Hugging Face Spaces Became a Launchpad for AI-Built Brand Phishing](informational/hugging-face-spaces-became-a-launchpad-for-ai-built-brand-phishi-a3698d.md)
 - [iFood’s API-Driven Coding Agents Scale Repository Security Work](informational/ifood-s-api-driven-coding-agents-scale-repository-security-work-c99419.md)
 - [Inky Ganbold’s Hackathon Judging Turn Raises Questions About AI-Assisted Project Evaluation](informational/inky-ganbold-s-hackathon-judging-turn-raises-questions-about-ai--feeae8.md)
 - [Intentful’s Aria Turns AI Into a Proposal and Operations Assistant](informational/intentful-s-aria-turns-ai-into-a-proposal-and-operations-assista-630c91.md)
