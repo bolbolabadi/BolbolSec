@@ -8,6 +8,7 @@ Vulnerabilities
 - [CVE-2026-136539: LiteLLM Pass-Through Endpoint Code Injection Enables Authenticated RCE](high/cve-2026-136539-litellm-pass-through-endpoint-code-injection-ena-06722a.md)
 - [GNU Inetutils FTP Client Zero-Day Enables Command Injection Through Crafted Filenames](high/gnu-inetutils-ftp-client-zero-day-enables-command-injection-thro-f697a3.md)
 - [Texas Instruments Speaker Driver Flaw Enables Local Privilege Escalation](high/texas-instruments-speaker-driver-flaw-enables-local-privilege-es-8c8b0f.md)
+- [WHMCS Shopping-Cart SQL Injection Raises Risk of Unauthenticated Customer and Admin Data Exposure](high/whmcs-shopping-cart-sql-injection-raises-risk-of-unauthenticated-436c0c.md)
 
 ## Medium
 
