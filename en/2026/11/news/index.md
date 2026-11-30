@@ -19,4 +19,5 @@ News
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
 - [US Air Force Cloud One Breach Highlights Rising Risk to Defense Cloud Workloads](informational/us-air-force-cloud-one-breach-highlights-rising-risk-to-defense--a3a9be.md)
 - [WeaveLotus: Suspected Vietnam-Linked Espionage Targets Southeast Asian Defense Institutions](informational/weavelotus-suspected-vietnam-linked-espionage-targets-southeast--bc93cc.md)
+- [Webz.io Launches Self-Service Dark Web APIs for Credential and Session Exposure Monitoring](informational/webz-io-launches-self-service-dark-web-apis-for-credential-and-s-57d303.md)
 - [WhatsApp Adds In-App Travel eSIMs and Tests View-Once Text Messages](informational/whatsapp-adds-in-app-travel-esims-and-tests-view-once-text-messa-4e66c6.md)
