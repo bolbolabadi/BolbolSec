@@ -118,6 +118,7 @@ News
 - [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
 - [SplitSecure Introduces Secret-Splitting Platform for Privileged Access and AI Agents](informational/splitsecure-introduces-secret-splitting-platform-for-privileged--d8a449.md)
 - [Suzlon Energy Cyberattack: Corporate Disclosure Leaves the OT Question Unanswered](informational/suzlon-energy-cyberattack-corporate-disclosure-leaves-the-ot-que-840326.md)
+- [Switzerland Confirms First AI-Agent-Assisted Intrusions Against Critical Infrastructure](informational/switzerland-confirms-first-ai-agent-assisted-intrusions-against--54c1f3.md)
 - [Techonquer Announces Live VAPT and SOC Training Cohorts](informational/techonquer-announces-live-vapt-and-soc-training-cohorts-c00f28.md)
 - [The Management-Plane Blind Spot: Why API Security Must Extend Beyond the Data Plane](informational/the-management-plane-blind-spot-why-api-security-must-extend-bey-2fa7ba.md)
 - [ThreatsDay Highlights Exposed NGINX Services, Malicious Extensions, and AI Supply-Chain Risks](informational/threatsday-highlights-exposed-nginx-services-malicious-extension-c0c045.md)
