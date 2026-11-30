@@ -72,6 +72,7 @@
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [نفوذ سایبری به بخشی از سامانه‌های FinCEN؛ خطر برای گزارش‌دهی مالی](informational/fincen-6ce16f.md)
+- [دسترسی پنهان به Gmail از طریق Remus Stealer؛ ادعای ماندگاری هنوز اثبات نشده است](informational/gmail-remus-stealer-20b333.md)
 - [نشانی منزل توسعه‌دهندگان مستقل در Google Play؛ ریسک حریم خصوصی از 1 مارس 2027](informational/google-play-1-2027-881cc6.md)
 - [دسترسی عامل‌های هوش مصنوعی به Google Workspace؛ فرصت تازه با سطح حمله بزرگ‌تر](informational/google-workspace-f98026.md)
 - [مقیاس‌بندی عامل‌های کدنویسی در iFood: نگاهی به معماری، بهره‌وری و ریسک‌های امنیتی](informational/ifood-c54eac.md)
