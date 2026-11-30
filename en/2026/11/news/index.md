@@ -14,6 +14,7 @@ News
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
 - [MoldyRoost Malvertising Operation Targets Vulnerable iPhones for Wallet and Data Theft](high/moldyroost-malvertising-operation-targets-vulnerable-iphones-for-cea646.md)
 - [Netbeat Breach Raises Website, Database, and Third-Party Credential Risks](high/netbeat-breach-raises-website-database-and-third-party-credentia-5ee1e3.md)
+- [PolinRider: North Korea-Linked Actors Poison 7,600+ GitHub Repositories with a Python Loader](high/polinrider-north-korea-linked-actors-poison-7-600-github-reposit-dfce13.md)
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
 - [Vinci RAT Uses Microsoft Store Distribution to Establish Persistent Windows Access](high/vinci-rat-uses-microsoft-store-distribution-to-establish-persist-ccf44f.md)
