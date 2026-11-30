@@ -84,6 +84,7 @@ News
 - [Claude Ship Gives an AI Agent Commit and Approval Authority — Governance Is Now the Real Attack Surface](informational/claude-ship-gives-an-ai-agent-commit-and-approval-authority-gove-0a982c.md)
 - [Clay Brings AI-Powered Sales Workflows to Codex and ChatGPT](informational/clay-brings-ai-powered-sales-workflows-to-codex-and-chatgpt-30687f.md)
 - [Cloudflare Expands Free Email Sending for Workers Users](informational/cloudflare-expands-free-email-sending-for-workers-users-e5f31b.md)
+- [Coalition Presses EU to Enforce Apple’s iOS Browser Rules](informational/coalition-presses-eu-to-enforce-apple-s-ios-browser-rules-608553.md)
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
 - [Connected Intelligence for In-House Legal: AI as an Operational Enabler](informational/connected-intelligence-for-in-house-legal-ai-as-an-operational-e-d6fa2f.md)
 - [Daniel Miessler's "Current Stack": A Weekly Inventory of the Tools Behind an AI-Assisted Workflow](informational/daniel-miessler-s-current-stack-a-weekly-inventory-of-the-tools--5afa48.md)
