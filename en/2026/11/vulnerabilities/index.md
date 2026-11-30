@@ -20,6 +20,7 @@ Vulnerabilities
 
 ## Informational
 
+- [Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets](informational/microsoft-fixes-azure-api-management-classic-flaw-as-actor-targe-e1c27a.md)
 - [PHP Fixes Seven Critical Flaws, Including Potential Remote Code Execution Risks](informational/php-fixes-seven-critical-flaws-including-potential-remote-code-e-05d3cf.md)
 - [Windows Server 2028 Preview Signals a Major Break From Legacy Infrastructure](informational/windows-server-2028-preview-signals-a-major-break-from-legacy-in-7a0169.md)
 
