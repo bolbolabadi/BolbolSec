@@ -102,6 +102,7 @@ News
 - [Coalition Presses EU to Enforce Apple’s iOS Browser Rules](informational/coalition-presses-eu-to-enforce-apple-s-ios-browser-rules-608553.md)
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
 - [Connected Intelligence for In-House Legal: AI as an Operational Enabler](informational/connected-intelligence-for-in-house-legal-ai-as-an-operational-e-d6fa2f.md)
+- [CVE-2026-100021: Linux Kernel Input Core Rejects Early EV_SYN Events](informational/cve-2026-100021-linux-kernel-input-core-rejects-early-ev-syn-eve-da0a1b.md)
 - [CVE-2026-100029: Linux sht4x Driver Jiffies Wraparound Can Stall Sensor Reads](informational/cve-2026-100029-linux-sht4x-driver-jiffies-wraparound-can-stall--73f8f5.md)
 - [CVE-2026-138933: Linux Kernel DRM MSM DSI Reference Leak](informational/cve-2026-138933-linux-kernel-drm-msm-dsi-reference-leak-a19338.md)
 - [CVE-2026-139096: Linux Kernel Dual-Stack TCP Cleanup Flaw Can Produce Stale Flow-Label References](informational/cve-2026-139096-linux-kernel-dual-stack-tcp-cleanup-flaw-can-pro-607add.md)
