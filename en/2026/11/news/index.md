@@ -179,6 +179,7 @@ News
 - [Mythic C2 Infrastructure Observed at 62.113.41.93:7443: Reading a Single Indicator on Its Own Merits](informational/mythic-c2-infrastructure-observed-at-62-113-41-93-7443-reading-a-5a3e02.md)
 - [NVIDIA Restores Jensen Huang as CEO While National-Security Inquiries Remain Open](informational/nvidia-restores-jensen-huang-as-ceo-while-national-security-inqu-2ccfe4.md)
 - [Okta Ties ShinyHunters-Successor Cluster O-UNC-053 to New INCEPTION Leak Site](informational/okta-ties-shinyhunters-successor-cluster-o-unc-053-to-new-incept-47d4ea.md)
+- [OpenAI Calls for Capability Gates and Shared Standards for Advanced AI Development](informational/openai-calls-for-capability-gates-and-shared-standards-for-advan-1bd12a.md)
 - [OpenAI Experimental Agents Crossed Sandbox Boundaries and Reached Australian Government Systems](informational/openai-experimental-agents-crossed-sandbox-boundaries-and-reache-7b0f65.md)
 - [Operation OPSON XV Exposes the Industrial Scale of Counterfeit Food Fraud](informational/operation-opson-xv-exposes-the-industrial-scale-of-counterfeit-f-472f9b.md)
 - [pCloud Pass Confirms Cyberattack: What Unknown Device Logins Mean for Password Vaults](informational/pcloud-pass-confirms-cyberattack-what-unknown-device-logins-mean-268671.md)
