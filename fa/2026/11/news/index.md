@@ -9,6 +9,7 @@
 - [افزونه مخرب Chrome و سرقت پیام‌های خوانده‌نشده Gmail با Remus Stealer](high/chrome-gmail-remus-stealer-218588.md)
 - [نفوذ به Cloud One نیروی هوایی آمریکا: رسیدن به لایه مدیریت ابر، خطر را از یک سامانه به یک زنجیره تبدیل می‌کند](high/cloud-one-be7933.md)
 - [CVE-2026-138335: آسیب‌پذیری path traversal در cshum imagor](high/cve-2026-138335-path-traversal-cshum-imagor-31650f.md)
+- [نفوذ ۱۵ روزه به DaouOffice؛ داده‌های هویتی و مالی Bithumb سرقت شد](high/daouoffice-bithumb-64dc9a.md)
 - [نشت داده eCitizen کنیا؛ خطر گسترده برای هویت و تقلب مالی](high/ecitizen-d23aab.md)
 - [اختلال در EU Academy پس از افشای نام و ایمیل کاربران؛ خطر اصلی، فیشینگ هدفمند است](high/eu-academy-4daa6e.md)
 - [زیرساخت EvilTokens دوباره فعال شد؛ تهدید جدید برای حساب‌های Microsoft 365](high/eviltokens-microsoft-365-2f9bf0.md)
