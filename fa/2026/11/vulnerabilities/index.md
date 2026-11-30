@@ -2,6 +2,10 @@
 
 آسیب‌پذیری‌ها
 
+## بحرانی
+
+- [آسیب‌پذیری روز صفر در درایور بلندگوی Texas Instruments؛ ارتقای سطح دسترسی به کرنل](high/texas-instruments-c4a587.md)
+
 ## متوسط
 
 - [آسیب‌پذیری بحرانی CVE-2026-134401 در Google Chrome؛ خطر اجرای کد در خارج از sandbox](medium/cve-2026-134401-google-chrome-sandbox-0473c9.md)
