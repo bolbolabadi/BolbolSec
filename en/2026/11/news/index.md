@@ -65,6 +65,7 @@ News
 - [Real Life Is Already a Game: Meaning, Automation and the Rise of Immersive Experience](informational/real-life-is-already-a-game-meaning-automation-and-the-rise-of-i-d210d4.md)
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
 - [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
+- [SplitSecure Introduces Secret-Splitting Platform for Privileged Access and AI Agents](informational/splitsecure-introduces-secret-splitting-platform-for-privileged--d8a449.md)
 - [Suzlon Energy Cyberattack: Corporate Disclosure Leaves the OT Question Unanswered](informational/suzlon-energy-cyberattack-corporate-disclosure-leaves-the-ot-que-840326.md)
 - [Techonquer Announces Live VAPT and SOC Training Cohorts](informational/techonquer-announces-live-vapt-and-soc-training-cohorts-c00f28.md)
 - [The Management-Plane Blind Spot: Why API Security Must Extend Beyond the Data Plane](informational/the-management-plane-blind-spot-why-api-security-must-extend-bey-2fa7ba.md)
