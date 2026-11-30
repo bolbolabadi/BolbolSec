@@ -20,4 +20,5 @@
 
 ## Critical
 
+- [LM Studio زیر تیغ؛ یک شِمای MCP مخرب، کد دلخواه را اجرا می‌کند](critical/lm-studio-mcp-620a8f.md)
 - [آسیب‌پذیری روز صفر در PHPSandbox محصول Super Magic؛ خطر اجرای کد از راه دور](critical/phpsandbox-super-magic-6f974d.md)
