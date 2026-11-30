@@ -145,6 +145,7 @@
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [نفوذ سایبری به بخشی از سامانه‌های FinCEN؛ خطر برای گزارش‌دهی مالی](informational/fincen-6ce16f.md)
 - [دسترسی پنهان به Gmail از طریق Remus Stealer؛ ادعای ماندگاری هنوز اثبات نشده است](informational/gmail-remus-stealer-20b333.md)
+- [تعلیق اشتباهی حساب Google؛ چرا احراز هویت پیامکی مهم شد؟](informational/google-42dbd3.md)
 - [نشانی منزل توسعه‌دهندگان مستقل در Google Play؛ ریسک حریم خصوصی از 1 مارس 2027](informational/google-play-1-2027-881cc6.md)
 - [دسترسی عامل‌های هوش مصنوعی به Google Workspace؛ فرصت تازه با سطح حمله بزرگ‌تر](informational/google-workspace-f98026.md)
 - [نشت مرجع GPU VM در درایور MSM/DSI لینوکس — CVE-2026-138933](informational/gpu-vm-msm-dsi-cve-2026-138933-df54d4.md)
