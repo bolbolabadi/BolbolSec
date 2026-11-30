@@ -10,6 +10,7 @@
 ## متوسط
 
 - [ردیابی محتوا در تلویزیون هوشمند Hisense؛ خاموش‌کردن تبلیغات شخصی کافی نیست](medium/hisense-a9ad51.md)
+- [آسیب‌پذیری PerfektBlue در خودروهای Volkswagen؛ شنود مکالمات و ردیابی GPS از مسیر بلوتوث](medium/perfektblue-volkswagen-gps-16f350.md)
 
 ## اطلاع‌رسانی
 
