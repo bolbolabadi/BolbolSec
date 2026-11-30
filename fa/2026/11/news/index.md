@@ -10,6 +10,7 @@
 - [اختلال در EU Academy پس از افشای نام و ایمیل کاربران؛ خطر اصلی، فیشینگ هدفمند است](high/eu-academy-4daa6e.md)
 - [کمپین Gh0stRAT با جعل نرم‌افزار OhSoft oCam؛ توزیع احتمالی از راه SEO poisoning](high/gh0strat-ohsoft-ocam-seo-poisoning-b6f3a8.md)
 - [بارگذارهای مخفی پایتون در GitHub؛ زنجیره تازه کمپین PolinRider](high/github-polinrider-0b8a48.md)
+- [نفوذ به GoodCloud و آلودگی روترهای GL.iNet؛ مسیر ابری بسته شد، اما پاک‌سازی دستگاه‌ها ادامه دارد](high/goodcloud-gl-inet-cf6d25.md)
 - [افزونه جعلی Google Sheets در Chrome؛ مسیر تازه سرقت ایمیل و کد تأیید با Remus Stealer](high/google-sheets-chrome-remus-stealer-985ebd.md)
 - [از ضعف نرم‌افزاری تا زنجیره حمله: تحلیل ریسک امنیت ابری در Issue 365](high/issue-365-6ae0d8.md)
 - [هشدار تلگرام به کاربران آیفون: باز کردن یک وب‌سایت می‌تواند آیفون قدیمی را از کار بیندازد](high/item-67920d.md)
