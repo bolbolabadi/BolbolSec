@@ -56,6 +56,7 @@ News
 - [Cling Botnet Uses STUN Traffic to Conceal Remote Control on Linux Servers and IoT Devices](medium/cling-botnet-uses-stun-traffic-to-conceal-remote-control-on-linu-e90800.md)
 - [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
 - [Com Vishing Campaign Turns Help-Desk Calls Into Cloud Data Theft](medium/com-vishing-campaign-turns-help-desk-calls-into-cloud-data-theft-6acbd1.md)
+- [CVE-2026-100024: Linux Kernel bnxt_en Use-After-Free When XDP Install Fails During NIC Reopen](medium/cve-2026-100024-linux-kernel-bnxt-en-use-after-free-when-xdp-ins-4edec0.md)
 - [CVE-2026-100088: Linux kernel tmpfs casefold option leaks unicode_map objects, enabling local memory DoS](medium/cve-2026-100088-linux-kernel-tmpfs-casefold-option-leaks-unicode-160038.md)
 - [CVE-2026-137988: Missing Authorization Flaw Identified in SpeedyCache 1.4.3 and Earlier](medium/cve-2026-137988-missing-authorization-flaw-identified-in-speedyc-82e6c5.md)
 - [CVE-2026-138400: SQL Injection Exposed in itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-injection-exposed-in-itsourcecode-stock-mana-0f3cf5.md)
