@@ -70,6 +70,7 @@ News
 - [Picus Security Earns Top Combined Score in Frost Radar™: Exposure Validation, 2026](informational/picus-security-earns-top-combined-score-in-frost-radar-exposure--3695cb.md)
 - [Real Life Is Already a Game: Meaning, Automation and the Rise of Immersive Experience](informational/real-life-is-already-a-game-meaning-automation-and-the-rise-of-i-d210d4.md)
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
+- [Richpanel Uses OpenAI Models to Automate AI Customer Support Workflows](informational/richpanel-uses-openai-models-to-automate-ai-customer-support-wor-7f28a9.md)
 - [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
 - [SplitSecure Introduces Secret-Splitting Platform for Privileged Access and AI Agents](informational/splitsecure-introduces-secret-splitting-platform-for-privileged--d8a449.md)
 - [Suzlon Energy Cyberattack: Corporate Disclosure Leaves the OT Question Unanswered](informational/suzlon-energy-cyberattack-corporate-disclosure-leaves-the-ot-que-840326.md)
