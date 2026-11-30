@@ -64,6 +64,7 @@
 - [هوش مصنوعی مهم است، اما مسیر واقعی ورود مهاجم مهم‌تر است](informational/item-7c4743.md)
 - [نفوذ با کمک عاملهای هوش مصنوعی به زیرساخت حیاتی سوئیس؛ هشداری جدی برای کنترل دسترسی](informational/item-8312a9.md)
 - [سایه تردید بر آسمان بادی سوزلون؛ رخداد سایبری در بزرگ‌ترین سازنده توربین بادی هند](informational/item-ddb12b.md)
+- [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
 - [جعل دانلود oCam و استقرار Gh0stRAT؛ تهدیدی واقعی با بهره‌برداری تأییدنشده](informational/ocam-gh0strat-269dd1.md)
 - [Operation OPSON XV؛ گشودن ۱۸ شبکه تقلب غذایی با توقیف ۷۹ میلیون یورو کالای جعلی](informational/operation-opson-xv-f1fe4c.md)
 - [حمله سایبری به pCloud Pass؛ نشانه‌های افشای ایمیل و تلاش‌های ورود](informational/pcloud-pass-31eac5.md)
