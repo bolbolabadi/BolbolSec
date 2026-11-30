@@ -69,6 +69,7 @@ News
 
 ## Low
 
+- [McDonald’s Japan App Database Breach: Purchase Histories, IPs and Location Data Exposed — What the Disclosure Leaves Unanswered](low/mcdonald-s-japan-app-database-breach-purchase-histories-ips-and--8320d0.md)
 - [Zodia Custody Breach Exposes Institutional Client and Employee Contact Data](low/zodia-custody-breach-exposes-institutional-client-and-employee-c-bd1753.md)
 
 ## Informational
