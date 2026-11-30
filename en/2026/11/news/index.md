@@ -130,6 +130,7 @@ News
 - [CVE-2026-100094: Linux Kernel f2fs Defragment Writeback Truncation on 32-bit Builds](informational/cve-2026-100094-linux-kernel-f2fs-defragment-writeback-truncatio-379b58.md)
 - [CVE-2026-136129: mdex Markdown-to-Quill-Delta URL Sanitization Bypass via Entity-Encoded Control Characters](informational/cve-2026-136129-mdex-markdown-to-quill-delta-url-sanitization-by-d76fd6.md)
 - [CVE-2026-138863: Linux MGLRU Reclaim Can Bypass cgroup Memory Protections](informational/cve-2026-138863-linux-mglru-reclaim-can-bypass-cgroup-memory-pro-6fbcb9.md)
+- [CVE-2026-138882: Linux mt7996 PCI Wi-Fi Driver Reference Leak](informational/cve-2026-138882-linux-mt7996-pci-wi-fi-driver-reference-leak-431990.md)
 - [CVE-2026-138933: Linux Kernel DRM MSM DSI Reference Leak](informational/cve-2026-138933-linux-kernel-drm-msm-dsi-reference-leak-a19338.md)
 - [CVE-2026-139096: Linux Kernel Dual-Stack TCP Cleanup Flaw Can Produce Stale Flow-Label References](informational/cve-2026-139096-linux-kernel-dual-stack-tcp-cleanup-flaw-can-pro-607add.md)
 - [CVE-2026-139126: Linux Kernel Block Polling Flaw Causes Out-of-Bounds Read](informational/cve-2026-139126-linux-kernel-block-polling-flaw-causes-out-of-bo-5d169b.md)
