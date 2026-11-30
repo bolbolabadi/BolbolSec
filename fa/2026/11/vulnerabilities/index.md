@@ -17,6 +17,10 @@
 - [نقص TOCTOU در Parallels Desktop؛ یک راه گریز کوچک از مهمان به میزبان](medium/toctou-parallels-desktop-98ef8e.md)
 - [نشست باز WhatsApp Web چگونه به افشای داده و جعل درخواست پرداخت منجر می‌شود؟](medium/whatsapp-web-3652f7.md)
 
+## کم
+
+- [خواندن خارج از محدوده در تجزیه‌گر GGUF پروژکتور MTMD؛ اختلال در دسترس‌پذیری llama.cpp](low/gguf-mtmd-llama-cpp-004c51.md)
+
 ## اطلاع‌رسانی
 
 - [راهنمای عملی NIST AI RMF برای تیم‌های امنیتی](informational/nist-ai-rmf-8018ff.md)
