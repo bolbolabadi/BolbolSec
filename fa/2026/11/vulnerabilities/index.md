@@ -8,6 +8,7 @@
 
 ## متوسط
 
+- [کراش BSOD با کد 0x139 در Windows Server 2025 بعد از KB5131077؛ hotpatch بدون ری‌استارت در KB5138318](medium/bsod-0x139-windows-server-2025-kb5131077-hotpatch-kb5138318-2c71ba.md)
 - [سه آسیب‌پذیری ارتقای امتیاز محلی در شارژرهای ChargePoint Home Flex](medium/chargepoint-home-flex-3f8b48.md)
 - [آسیب‌پذیری بحرانی CVE-2026-134401 در Google Chrome؛ خطر اجرای کد در خارج از sandbox](medium/cve-2026-134401-google-chrome-sandbox-0473c9.md)
 - [آسیب‌پذیری‌های زنجیره‌ای JSON Schema در LM Studio؛ از Pwn2Own تا نسخه‌ی 0.4.16](medium/json-schema-lm-studio-pwn2own-0-4-16-86f2b8.md)
