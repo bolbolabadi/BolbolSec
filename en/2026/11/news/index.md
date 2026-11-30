@@ -36,6 +36,7 @@ News
 ## Medium
 
 - [Autonomous AI Agents Accelerate Credential Theft and Lateral Movement After Web Compromise](medium/autonomous-ai-agents-accelerate-credential-theft-and-lateral-mov-08fbc2.md)
+- [Azalea Agent Targets Ukrainian Government Staff Through Five-Stage In-Memory Phishing Chain](medium/azalea-agent-targets-ukrainian-government-staff-through-five-sta-aa904a.md)
 - [Check Point Management Servers Hit in Global, Suspected AI-Assisted Campaign](medium/check-point-management-servers-hit-in-global-suspected-ai-assist-538626.md)
 - [CIA and ODNI Intelligence Network Breached: What the Reported Exposure of Unclassified OSINT Systems Means for Agency Priorities](medium/cia-and-odni-intelligence-network-breached-what-the-reported-exp-ebfefa.md)
 - [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
