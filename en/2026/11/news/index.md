@@ -29,6 +29,7 @@ News
 ## Medium
 
 - [Check Point Management Servers Hit in Global, Suspected AI-Assisted Campaign](medium/check-point-management-servers-hit-in-global-suspected-ai-assist-538626.md)
+- [CIA and ODNI Intelligence Network Breached: What the Reported Exposure of Unclassified OSINT Systems Means for Agency Priorities](medium/cia-and-odni-intelligence-network-breached-what-the-reported-exp-ebfefa.md)
 - [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
 - [Com Vishing Campaign Turns Help-Desk Calls Into Cloud Data Theft](medium/com-vishing-campaign-turns-help-desk-calls-into-cloud-data-theft-6acbd1.md)
 - [EvilTokens Phishing Survives Microsoft Takedown Through OAuth Device Code Abuse](medium/eviltokens-phishing-survives-microsoft-takedown-through-oauth-de-5e339f.md)
