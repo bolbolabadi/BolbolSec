@@ -39,6 +39,7 @@
 - [راهنمای عملی NIST AI RMF برای تیم‌های امنیتی](informational/nist-ai-rmf-8018ff.md)
 - [نشت حریم خصوصی در rebroadcast کیف پول Bitcoin Core](informational/rebroadcast-bitcoin-core-4229e6.md)
 - [Shirudo؛ کنترل موقت آسیب‌پذیری روی Linux بدون خاموش کردن سرویس](informational/shirudo-linux-69c266.md)
+- [Windows Server 2028 چه چیزهایی را کنار می‌گذارد؟](informational/windows-server-2028-dd1d76.md)
 
 ## Critical
 
