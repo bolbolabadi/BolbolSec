@@ -77,6 +77,7 @@
 - [مدل زبانی به‌تنهایی ابزار امنیت برنامه نمی‌شود؛ نگاهی به استدلال Semgrep درباره‌ی آینده‌ی AppSec در عصر عامل‌ها](informational/semgrep-appsec-8da10e.md)
 - [ShinyHunters شاید تغییر چهره داده باشد؛ گزارش تازه اوکتا از خوشه‌ای به نام INCEPTION](informational/shinyhunters-inception-0b3bf0.md)
 - [بازنگری بودجه SOC در سال ۲۰۲۷: پنج اولویت برای کاهش هزینه و ریسک سایبری](informational/soc-72bacd.md)
+- [SoftEther VPN Bridge تغییریافته؛ ابزار پنهان Webworm برای دسترسی از راه دور](informational/softether-vpn-bridge-webworm-1a5126.md)
 - [دو دوره جدید امنیت سایبری Techonquer: VAPT و SOC](informational/techonquer-vapt-soc-8e4450.md)
 - [UMIX/86؛ وقتی یک 8088 با ۶۴۰ کیلوبایت RAM می‌خواهد وب‌سرور اینترنت باشد](informational/umix-86-8088-ram-cadd59.md)
 - [Volant Manticore و در پشتی KuboShell: جاسوسی سایبری با اتکا به IPFS](informational/volant-manticore-kuboshell-ipfs-78ff85.md)
