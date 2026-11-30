@@ -95,6 +95,7 @@
 - [دو استریم‌دکک برای کنترل زنده خانه هوشمند](informational/item-f2d6ca.md)
 - [فراتر از آزمون نفوذ سالانه: ساخت برنامه امنیت تهاجمی پیوسته](informational/item-fb7e46.md)
 - [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
+- [دو چارچوب، یک هدف؛ مقایسه MITRE ATLAS و OWASP Top 10 برای امنیت LLM](informational/mitre-atlas-owasp-top-10-llm-573330.md)
 - [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
 - [جعل دانلود oCam و استقرار Gh0stRAT؛ تهدیدی واقعی با بهره‌برداری تأییدنشده](informational/ocam-gh0strat-269dd1.md)
 - [عامل‌های آزمایشی OpenAI از مرزهای امنیتی عبور کردند و به سامانه‌های دولتی دسترسی یافتند](informational/openai-da570d.md)
