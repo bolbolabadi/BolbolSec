@@ -113,6 +113,7 @@
 - [CVE-2026-100091: اعتماد بدون بررسی به طول پاسخ در درایور spi:ljca هسته لینوکس](informational/cve-2026-100091-spi-ljca-7c8892.md)
 - [CVE-2026-100094؛ اصلاح محاسبه بازه writeback در f2fs هسته لینوکس](informational/cve-2026-100094-writeback-f2fs-0dbe7c.md)
 - [CVE-2026-138863؛ کاهش ناخواسته حافظه در MGLRU و نقض memory.min](informational/cve-2026-138863-mglru-memory-min-de3c24.md)
+- [CVE-2026-138882؛ نشت ارجاع PCI در درایور mt7996 هسته لینوکس](informational/cve-2026-138882-pci-mt7996-f795f4.md)
 - [CVE-2026-139096؛ اشکال ترتیب مقداردهی در پذیرش TCP دو‌پشته‌ای لینوکس](informational/cve-2026-139096-tcp-a18b3e.md)
 - [CVE-2026-139126: اعتبارسنجی ناقص cookie در blk_mq_poll() هسته لینوکس](informational/cve-2026-139126-cookie-blk-mq-poll-a7a16c.md)
 - [CVE-2026-139609؛ بررسی کندی تأیید برنامه‌های BPF در هسته لینوکس](informational/cve-2026-139609-bpf-8434e7.md)
