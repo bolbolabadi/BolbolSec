@@ -44,6 +44,7 @@
 - [عامل‌های هوش مصنوعی چگونه نفوذ سازمانی را خودکار و سریع می‌کنند؟](informational/item-519309.md)
 - [جاسوسی سایبری پنج‌ساله در شبکه‌های دولتی بلغارستان؛ ۱۳۰ گیگابایت اسناد رسمی سرقت شد](informational/item-5b379d.md)
 - [هوش مصنوعی مهم است، اما مسیر واقعی ورود مهاجم مهم‌تر است](informational/item-7c4743.md)
+- [سایه تردید بر آسمان بادی سوزلون؛ رخداد سایبری در بزرگ‌ترین سازنده توربین بادی هند](informational/item-ddb12b.md)
 - [Operation OPSON XV؛ گشودن ۱۸ شبکه تقلب غذایی با توقیف ۷۹ میلیون یورو کالای جعلی](informational/operation-opson-xv-f1fe4c.md)
 - [خودکارسازی پشتیبانی مشتری با Richpanel و مدل‌های OpenAI](informational/richpanel-openai-7b6b5e.md)
 - [مدل زبانی به‌تنهایی ابزار امنیت برنامه نمی‌شود؛ نگاهی به استدلال Semgrep درباره‌ی آینده‌ی AppSec در عصر عامل‌ها](informational/semgrep-appsec-8da10e.md)
