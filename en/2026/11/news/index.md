@@ -91,6 +91,7 @@ News
 - [Beyond Annual Pentests: Building a Continuous Offensive Security Program](informational/beyond-annual-pentests-building-a-continuous-offensive-security--9c2da1.md)
 - [Beyond the AI Hype: Why CISOs Should Refocus on Identity, Endpoints, and Recovery](informational/beyond-the-ai-hype-why-cisos-should-refocus-on-identity-endpoint-45c4cb.md)
 - [Brand Protection in 2026: Security-Led and Legal-Led Buying Tracks Remain Distinct](informational/brand-protection-in-2026-security-led-and-legal-led-buying-track-e9d939.md)
+- [Choosing an SSL Certificate Brand: A Security-Oriented Look at Comodo, Sectigo, DigiCert, GeoTrust, and RapidSSL](informational/choosing-an-ssl-certificate-brand-a-security-oriented-look-at-co-46152d.md)
 - [Cisco OpenAI Shirudo Brings AI-Generated eBPF Shields to Linux Servers](informational/cisco-openai-shirudo-brings-ai-generated-ebpf-shields-to-linux-s-4b09d0.md)
 - [Claude Ship Gives an AI Agent Commit and Approval Authority — Governance Is Now the Real Attack Surface](informational/claude-ship-gives-an-ai-agent-commit-and-approval-authority-gove-0a982c.md)
 - [Clay Brings AI-Powered Sales Workflows to Codex and ChatGPT](informational/clay-brings-ai-powered-sales-workflows-to-codex-and-chatgpt-30687f.md)
