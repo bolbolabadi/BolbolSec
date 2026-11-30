@@ -27,6 +27,7 @@ News
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
 - [SYS01 and SYS010 Turn Meta Ads Into a Self-Funding Malware Distribution Network](high/sys01-and-sys010-turn-meta-ads-into-a-self-funding-malware-distr-8a33d4.md)
 - [SYS010 Malware Uses Fake Facebook Ads to Hijack Meta Business and Email Access](high/sys010-malware-uses-fake-facebook-ads-to-hijack-meta-business-an-78f14c.md)
+- [Telegram Recruitment Network Blends Job Ads With Espionage Appeals and Paid-Violence Offers](high/telegram-recruitment-network-blends-job-ads-with-espionage-appea-d6cd28.md)
 - [Telegram Warns of Large-Scale iPhone Exploits Targeting Outdated iOS](high/telegram-warns-of-large-scale-iphone-exploits-targeting-outdated-34b86c.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
 - [Trusted Signing Identities Hide a Browser-Stealing Malware Chain](high/trusted-signing-identities-hide-a-browser-stealing-malware-chain-855cd3.md)
