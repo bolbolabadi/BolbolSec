@@ -60,6 +60,7 @@ News
 - [CVE-2026-100088: Linux kernel tmpfs casefold option leaks unicode_map objects, enabling local memory DoS](medium/cve-2026-100088-linux-kernel-tmpfs-casefold-option-leaks-unicode-160038.md)
 - [CVE-2026-137988: Missing Authorization Flaw Identified in SpeedyCache 1.4.3 and Earlier](medium/cve-2026-137988-missing-authorization-flaw-identified-in-speedyc-82e6c5.md)
 - [CVE-2026-138400: SQL Injection Exposed in itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-injection-exposed-in-itsourcecode-stock-mana-0f3cf5.md)
+- [CVE-2026-139007: Linux Kernel fotg210 USB Driver Lacks Endpoint-Index Validation in ep0 Handlers](medium/cve-2026-139007-linux-kernel-fotg210-usb-driver-lacks-endpoint-i-4223da.md)
 - [CVE-2026-139022: Linux Kernel lib/842 Decompression Output Overflow in zram Writeback Path](medium/cve-2026-139022-linux-kernel-lib-842-decompression-output-overfl-d08ef1.md)
 - [EvilTokens Phishing Survives Microsoft Takedown Through OAuth Device Code Abuse](medium/eviltokens-phishing-survives-microsoft-takedown-through-oauth-de-5e339f.md)
 - [EvilTokens Returns: Device-Code Phishing Targets Microsoft 365 Mailboxes After Takedown](medium/eviltokens-returns-device-code-phishing-targets-microsoft-365-ma-573a41.md)
