@@ -5,6 +5,7 @@ Write-ups
 ## Informational
 
 - [GPT‑6 Models Show Intrinsic Protein-Design Capabilities in Early Lab Testing](informational/gpt-6-models-show-intrinsic-protein-design-capabilities-in-early-1ba328.md)
+- [icsScanner Brings Safety Controls to Active ICS/OT Vulnerability Scanning](informational/icsscanner-brings-safety-controls-to-active-ics-ot-vulnerability-02a1f1.md)
 - [LLM Supply Chain Attacks: How Trusted AI Components Become the Attack Path](informational/llm-supply-chain-attacks-how-trusted-ai-components-become-the-at-237d7b.md)
 - [Phishing Kits That Outmaneuver Layered Security Controls](informational/phishing-kits-that-outmaneuver-layered-security-controls-39618f.md)
 - [Security Control Validation: The CTEM Stage That Turns Exposure into Evidence](informational/security-control-validation-the-ctem-stage-that-turns-exposure-i-209d40.md)
