@@ -104,6 +104,7 @@ News
 - [Connected Intelligence for In-House Legal: AI as an Operational Enabler](informational/connected-intelligence-for-in-house-legal-ai-as-an-operational-e-d6fa2f.md)
 - [CVE-2026-100029: Linux sht4x Driver Jiffies Wraparound Can Stall Sensor Reads](informational/cve-2026-100029-linux-sht4x-driver-jiffies-wraparound-can-stall--73f8f5.md)
 - [CVE-2026-138933: Linux Kernel DRM MSM DSI Reference Leak](informational/cve-2026-138933-linux-kernel-drm-msm-dsi-reference-leak-a19338.md)
+- [CVE-2026-139096: Linux Kernel Dual-Stack TCP Cleanup Flaw Can Produce Stale Flow-Label References](informational/cve-2026-139096-linux-kernel-dual-stack-tcp-cleanup-flaw-can-pro-607add.md)
 - [Daniel Miessler's "Current Stack": A Weekly Inventory of the Tools Behind an AI-Assisted Workflow](informational/daniel-miessler-s-current-stack-a-weekly-inventory-of-the-tools--5afa48.md)
 - [Dark Web Monitoring in 2026: Choosing Coverage Over Alert Volume](informational/dark-web-monitoring-in-2026-choosing-coverage-over-alert-volume-110e8f.md)
 - [DOJ Indictment Exposes Ransomware Recovery Fraud as a Second-Stage Extortion Risk](informational/doj-indictment-exposes-ransomware-recovery-fraud-as-a-second-sta-ae4359.md)
