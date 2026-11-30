@@ -77,6 +77,7 @@
 - [زندگی واقعی هم یک بازی است؛ وقتی هوش مصنوعی معنا را طراحی می‌کند](informational/item-b051a2.md)
 - [سایه تردید بر آسمان بادی سوزلون؛ رخداد سایبری در بزرگ‌ترین سازنده توربین بادی هند](informational/item-ddb12b.md)
 - [دو استریم‌دکک برای کنترل زنده خانه هوشمند](informational/item-f2d6ca.md)
+- [فراتر از آزمون نفوذ سالانه: ساخت برنامه امنیت تهاجمی پیوسته](informational/item-fb7e46.md)
 - [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
 - [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
 - [جعل دانلود oCam و استقرار Gh0stRAT؛ تهدیدی واقعی با بهره‌برداری تأییدنشده](informational/ocam-gh0strat-269dd1.md)
