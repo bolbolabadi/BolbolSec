@@ -23,6 +23,7 @@
 - [نقص سطح‌بندی دسترسی در LiteLLM: کاربر کم‌اختیار می‌تواند قابلیت‌های مدیریت کلید را دور بزند](medium/litellm-ecd64d.md)
 - [آسیب‌پذیری تزریق کد در LiteLLM؛ مسیر pass_through_endpoints دروازه‌ای به سوی اجرای کد از راه دور](medium/litellm-pass-through-endpoints-fd8a43.md)
 - [LiteLLM: نشت اطلاعات از مسیر Secret Manager که می‌تواند به اجرای کد ختم شود](medium/litellm-secret-manager-9be0ae.md)
+- [Node.js 27 آلفا؛ اصلاح اشتراک اتصال HTTP و کاهش تدریجی renegotiation در TLS 1.2](medium/node-js-27-http-renegotiation-tls-1-2-6a935f.md)
 - [به‌روزرسانی امنیتی ویندوز و شکست احراز هویت NTLM در محصولات ثالث](medium/ntlm-6c36fa.md)
 - [pip در خطر؛ آسیب‌پذیری روز صفر ZDI-26-1066 و ارتقای امتیازات محلی](medium/pip-zdi-26-1066-423aa3.md)
 - [آسیب‌پذیری ارتقای امتیازات محلی در RustDesk Client؛ وصله منتشر شد](medium/rustdesk-client-ddaed5.md)
