@@ -70,6 +70,7 @@ News
 - [Exposed Hacker Servers Reveal Cloud Enumeration, Hospital Credential Lists, and Law Firm Targeting](medium/exposed-hacker-servers-reveal-cloud-enumeration-hospital-credent-c8b763.md)
 - [Fake Minecraft Mod Steals Session Tokens and Deploys Windows Infostealer](medium/fake-minecraft-mod-steals-session-tokens-and-deploys-windows-inf-09ec11.md)
 - [Jagex Breach Exposes RuneScape Email Addresses and Password Hashes: What It Means for Player Accounts](medium/jagex-breach-exposes-runescape-email-addresses-and-password-hash-8c540f.md)
+- [Linux Kernel RDMA/rxe Out-of-Bounds Read in Inline Send Path: CVE-2026-139356](medium/linux-kernel-rdma-rxe-out-of-bounds-read-in-inline-send-path-cve-8ce706.md)
 - [MoldyRoost: 480+ Ad Domains Turn iPhone Exploit Kits into a Drive-By Business](medium/moldyroost-480-ad-domains-turn-iphone-exploit-kits-into-a-drive--5dcb16.md)
 - [Octopus Payment Data Breach in Hong Kong: 30,000 Customer and Merchant Records Exfiltrated](medium/octopus-payment-data-breach-in-hong-kong-30-000-customer-and-mer-8a7645.md)
 - [pCloud Pass Breach Exposes Emails and Sparks 2FA Login Alerts—What Remains Unconfirmed](medium/pcloud-pass-breach-exposes-emails-and-sparks-2fa-login-alerts-wh-d271d7.md)
