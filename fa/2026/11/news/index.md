@@ -111,6 +111,7 @@
 - [راهنمای خرید ۱۲ سرویس پایش وب تاریک برای سال ۲۰۲۶؛ کدام سرویس واقعاً به‌دردتان می‌خورد؟](informational/item-e34b89.md)
 - [دو استریم‌دکک برای کنترل زنده خانه هوشمند](informational/item-f2d6ca.md)
 - [فراتر از آزمون نفوذ سالانه: ساخت برنامه امنیت تهاجمی پیوسته](informational/item-fb7e46.md)
+- [آزمون بدافزار علیه Microsoft Defender؛ چرا صفحه هشدار خالی کافی نیست؟](informational/microsoft-defender-a40000.md)
 - [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
 - [دو چارچوب، یک هدف؛ مقایسه MITRE ATLAS و OWASP Top 10 برای امنیت LLM](informational/mitre-atlas-owasp-top-10-llm-573330.md)
 - [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
