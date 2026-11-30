@@ -2,6 +2,10 @@
 
 Vulnerabilities
 
+## High
+
+- [Texas Instruments Speaker Driver Flaw Enables Local Privilege Escalation](high/texas-instruments-speaker-driver-flaw-enables-local-privilege-es-8c8b0f.md)
+
 ## Informational
 
 - [Windows Server 2028 Preview Signals a Major Break From Legacy Infrastructure](informational/windows-server-2028-preview-signals-a-major-break-from-legacy-in-7a0169.md)
