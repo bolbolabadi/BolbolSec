@@ -102,6 +102,7 @@
 - [دسترسی پنهان به Gmail از طریق Remus Stealer؛ ادعای ماندگاری هنوز اثبات نشده است](informational/gmail-remus-stealer-20b333.md)
 - [نشانی منزل توسعه‌دهندگان مستقل در Google Play؛ ریسک حریم خصوصی از 1 مارس 2027](informational/google-play-1-2027-881cc6.md)
 - [دسترسی عامل‌های هوش مصنوعی به Google Workspace؛ فرصت تازه با سطح حمله بزرگ‌تر](informational/google-workspace-f98026.md)
+- [نشت مرجع GPU VM در درایور MSM/DSI لینوکس — CVE-2026-138933](informational/gpu-vm-msm-dsi-cve-2026-138933-df54d4.md)
 - [فیشینگ با کمک هوش مصنوعی در Hugging Face Spaces؛ ۴۲ صفحه جعلی برای ۲۸ برند](informational/hugging-face-spaces-4a3abb.md)
 - [مقیاس‌بندی عامل‌های کدنویسی در iFood: نگاهی به معماری، بهره‌وری و ریسک‌های امنیتی](informational/ifood-c54eac.md)
 - [داوری فناوری در سایه هوش مصنوعی: نقش جدید Inky Ganbold](informational/inky-ganbold-1d1f02.md)
