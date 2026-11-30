@@ -73,6 +73,7 @@
 - [نفوذ با کمک عاملهای هوش مصنوعی به زیرساخت حیاتی سوئیس؛ هشداری جدی برای کنترل دسترسی](informational/item-8312a9.md)
 - [زندگی واقعی هم یک بازی است؛ وقتی هوش مصنوعی معنا را طراحی می‌کند](informational/item-b051a2.md)
 - [سایه تردید بر آسمان بادی سوزلون؛ رخداد سایبری در بزرگ‌ترین سازنده توربین بادی هند](informational/item-ddb12b.md)
+- [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
 - [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
 - [جعل دانلود oCam و استقرار Gh0stRAT؛ تهدیدی واقعی با بهره‌برداری تأییدنشده](informational/ocam-gh0strat-269dd1.md)
 - [عامل‌های آزمایشی OpenAI از مرزهای امنیتی عبور کردند و به سامانه‌های دولتی دسترسی یافتند](informational/openai-da570d.md)
