@@ -16,3 +16,7 @@
 ## اطلاع‌رسانی
 
 - [راهنمای عملی NIST AI RMF برای تیم‌های امنیتی](informational/nist-ai-rmf-8018ff.md)
+
+## Critical
+
+- [آسیب‌پذیری روز صفر در PHPSandbox محصول Super Magic؛ خطر اجرای کد از راه دور](critical/phpsandbox-super-magic-6f974d.md)
