@@ -1,0 +1,9 @@
+# Vishing Relay Pages and Stolen Sessions: How Attackers Reach Microsoft 365 Data Without Breaking MFA
+
+![Vishing Relay Pages and Stolen Sessions: How Attackers Reach Microsoft 365 Data Without Breaking MFA](https://cybersecuritynews.com/wp-content/uploads/2026/11/Hackers-Bypass-MFA-Through-Phone-Scams-to-Access-Microsoft-365-OneDrive-and-SharePoint-Data.webp)
+
+Unit 42 researchers at Palo Alto Networks documented two activity clusters, Vortex and Cinder, that bypass the practical protection of multifactor authentication without attacking it. Callers impersonating internal IT support directed employees to attacker-controlled sign-in pages that relayed the legitimate login flow, capturing authentication data and the resulting session. In the Vortex cluster, attackers enrolled an unauthorized MFA device within minutes of sign-in, reusing an identifier named Pixel 10a across multiple compromised accounts; Cinder reused a persistent "keep me signed in" token without triggering a fresh Duo prompt. Both groups then used Microsoft Graph to collect mailbox, OneDrive and SharePoint content and leveraged compromised accounts for extortion via email and Microsoft Teams. A related investigation, the Helix cluster, uncovered a fake Google Chrome browser extension (versions 1.6.111 and 1.6.112) capable of keylogging, cookie theft, clipboard access and screenshots. The lesson is that MFA approval is not identity proof, and detection must focus on the sequence of sign-in, MFA-device enrollment, Graph activity and bulk downloads rather than on any single alert.
+
+[Full story](https://bolbolabadi.ir/en/news-article.php?slug=vishing-relay-pages-and-stolen-sessions-how-attackers-reach-micr-d974c6)
+
+#Microsoft365 #MultiFactorAuthentication #VoicePhishing #SessionHijacking #MicrosoftGraph #CyberSecurity
