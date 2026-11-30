@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [تزریق SQL در WHMCS؛ خطر افشای داده مشتریان و هش رمز مدیران بدون نیاز به ورود](high/sql-whmcs-3c3780.md)
 - [آسیب‌پذیری روز صفر در درایور بلندگوی Texas Instruments؛ ارتقای سطح دسترسی به کرنل](high/texas-instruments-c4a587.md)
 - [ZDI-26-1044: خطر اجرای کد از راه دور در کلاینت FTP گروه GNU Inetutils](high/zdi-26-1044-ftp-gnu-inetutils-823f7f.md)
 - [کشف zero-day در MONAI Label با کمک عامل‌های هوش مصنوعی و دسترسی root به سرور دانشگاهی](high/zero-day-monai-label-root-483557.md)
