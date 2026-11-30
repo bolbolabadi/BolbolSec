@@ -30,6 +30,7 @@ News
 - [Suzlon Energy Cyberattack: Corporate Disclosure Leaves the OT Question Unanswered](informational/suzlon-energy-cyberattack-corporate-disclosure-leaves-the-ot-que-840326.md)
 - [Trojanized Q-Dir and DesktopOK Downloads Turn Official Software Distribution into an Attack Channel](informational/trojanized-q-dir-and-desktopok-downloads-turn-official-software--48dcfc.md)
 - [US Air Force Cloud One Breach Highlights Rising Risk to Defense Cloud Workloads](informational/us-air-force-cloud-one-breach-highlights-rising-risk-to-defense--a3a9be.md)
+- [Volant Manticore’s KuboShell Backdoor Brings IPFS Into Targeted Espionage Operations](informational/volant-manticore-s-kuboshell-backdoor-brings-ipfs-into-targeted--fe7449.md)
 - [Volant Manticore Targets Airlines and Hospitals with KuboShell Backdoor](informational/volant-manticore-targets-airlines-and-hospitals-with-kuboshell-b-95abdf.md)
 - [WeaveLotus: Suspected Vietnam-Linked Espionage Targets Southeast Asian Defense Institutions](informational/weavelotus-suspected-vietnam-linked-espionage-targets-southeast--bc93cc.md)
 - [Webworm Reportedly Deploys a Stealth-Modified SoftEther VPN Bridge for Covert Remote Access](informational/webworm-reportedly-deploys-a-stealth-modified-softether-vpn-brid-795386.md)
