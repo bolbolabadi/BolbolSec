@@ -64,6 +64,7 @@
 - [CVE-2026-138400؛ تزریق SQL در itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-itsourcecode-stock-management-system-1-0-277faf.md)
 - [CVE-2026-139022: سرریز بافر در decompress الگوریتم 842 کرنل لینوکس](medium/cve-2026-139022-decompress-842-cfb888.md)
 - [CVE-2026-139642؛ سرریز بافر در درایور `swim` هسته لینوکس](medium/cve-2026-139642-swim-b727f0.md)
+- [CVE-2026-139690؛ کرش هسته Linux هنگام ایجاد Work Queue بدون CQ در RDMA/uverbs](medium/cve-2026-139690-linux-work-queue-cq-rdma-uverbs-120f13.md)
 - [جعل تماس تلفنی و تصاحب حساب ابری؛ کمپین جدید مهندسی اجتماعی علیه سازمان‌های مالی، سلامت و حقوقی](medium/item-0cc3f7.md)
 - [نشت داده در اپلیکیشن مک‌دونالدز ژاپن؛ تهدید خرید، موقعیت و حریم خصوصی مشتریان](medium/item-440fc2.md)
 - [نشت داده در اپلیکیشن مک‌دونالد ژاپن؛ سوابق خرید و داده‌های مکانی در دسترس قرار گرفت](medium/item-c72170.md)
