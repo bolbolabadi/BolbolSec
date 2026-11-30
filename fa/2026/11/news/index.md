@@ -23,6 +23,7 @@
 - [آلودگی دانلودهای رسمی Q-Dir و DesktopOK؛ ورود بدافزار از مسیر مورد اعتماد](high/q-dir-desktopok-74f18f.md)
 - [آلودگی کانال رسمی Q-Dir و DesktopOK؛ نصبکنندههای دستکاریشده بدافزار Python را منتشر کردند](high/q-dir-desktopok-python-b6bc24.md)
 - [بدافزار RevStealer در اپ جعلی Claude؛ خطر سرقت رمزها و کیف پول](high/revstealer-claude-b7f811.md)
+- [زنجیره نفوذ ROMULUS: از طعمه ClickFix تا سرقت داده با Warden Stealer](high/romulus-clickfix-warden-stealer-d75f77.md)
 - [آسیبپذیری تزریق SQL در DIGIT Core v2.9؛ تهدیدی جدی برای دادههای سامانههای دولتی](high/sql-digit-core-v2-9-2bc75f.md)
 - [SYS01 و SYS010؛ چگونه حساب‌های تجاری Meta به سلاح تبلیغات بدافزار تبدیل می‌شوند](high/sys01-sys010-meta-88fb68.md)
 - [جاسوسی ایمیل با Turla Cereal در سرورهای Microsoft Exchange](high/turla-cereal-microsoft-exchange-11637d.md)
