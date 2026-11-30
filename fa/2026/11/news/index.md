@@ -18,6 +18,7 @@
 - [بدافزار سرقت اطلاعات مرورگر با تکیه بر امضای معتبر و ابزارهای جعلی](high/item-9de098.md)
 - [مهاجمان با تماس تلفنی، MFA را دور می‌زنند و به داده‌های Microsoft 365 دست پیدا می‌کنند](high/mfa-microsoft-365-a18776.md)
 - [Payload Ransomware: مسیر ورود با اعتبارنامه‌های سرقت‌شده و اختلال دامنه‌ای](high/payload-ransomware-70d285.md)
+- [بدافزار PolinRider در Pull Requestهای GitHub؛ خطر برای زنجیره انتشار نرم‌افزار](high/polinrider-pull-request-github-550970.md)
 - [حمله زنجیره تأمین با pull requestهای آلوده: بارگذار PolinRider چگونه اطلاعات توسعهدهندگان را میدزدد](high/pull-request-polinrider-7a2a54.md)
 - [آلودگی دانلودهای رسمی Q-Dir و DesktopOK؛ ورود بدافزار از مسیر مورد اعتماد](high/q-dir-desktopok-74f18f.md)
 - [آلودگی کانال رسمی Q-Dir و DesktopOK؛ نصبکنندههای دستکاریشده بدافزار Python را منتشر کردند](high/q-dir-desktopok-python-b6bc24.md)
