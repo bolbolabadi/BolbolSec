@@ -63,6 +63,7 @@ News
 - [CVE-2026-139007: Linux Kernel fotg210 USB Driver Lacks Endpoint-Index Validation in ep0 Handlers](medium/cve-2026-139007-linux-kernel-fotg210-usb-driver-lacks-endpoint-i-4223da.md)
 - [CVE-2026-139022: Linux Kernel lib/842 Decompression Output Overflow in zram Writeback Path](medium/cve-2026-139022-linux-kernel-lib-842-decompression-output-overfl-d08ef1.md)
 - [CVE-2026-139642: Linux Kernel `swim` Driver Contains a Bounded Out-of-Bounds Write](medium/cve-2026-139642-linux-kernel-swim-driver-contains-a-bounded-out--9672db.md)
+- [CVE-2026-139678: Linux Kernfs Notification Lock Contention Can Disrupt Multi-Tenant Systems](medium/cve-2026-139678-linux-kernfs-notification-lock-contention-can-di-031c6f.md)
 - [EvilTokens Phishing Survives Microsoft Takedown Through OAuth Device Code Abuse](medium/eviltokens-phishing-survives-microsoft-takedown-through-oauth-de-5e339f.md)
 - [EvilTokens Returns: Device-Code Phishing Targets Microsoft 365 Mailboxes After Takedown](medium/eviltokens-returns-device-code-phishing-targets-microsoft-365-ma-573a41.md)
 - [Exposed Hacker Servers Reveal Cloud Enumeration, Hospital Credential Lists, and Law Firm Targeting](medium/exposed-hacker-servers-reveal-cloud-enumeration-hospital-credent-c8b763.md)
