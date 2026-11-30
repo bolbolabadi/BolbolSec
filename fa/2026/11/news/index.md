@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [کمپین BankWeaver: بدافزار جاوا در دل سامانه‌های بانکی Temenos](high/bankweaver-temenos-928eb8.md)
 - [CVE-2026-138335: آسیب‌پذیری path traversal در cshum imagor](high/cve-2026-138335-path-traversal-cshum-imagor-31650f.md)
 - [نشت داده eCitizen کنیا؛ خطر گسترده برای هویت و تقلب مالی](high/ecitizen-d23aab.md)
 - [اختلال در EU Academy پس از افشای نام و ایمیل کاربران؛ خطر اصلی، فیشینگ هدفمند است](high/eu-academy-4daa6e.md)
