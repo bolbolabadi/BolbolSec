@@ -44,6 +44,7 @@ News
 - [Webworm Reportedly Deploys a Stealth-Modified SoftEther VPN Bridge for Covert Remote Access](informational/webworm-reportedly-deploys-a-stealth-modified-softether-vpn-brid-795386.md)
 - [Webz.io Launches Self-Service Dark Web APIs for Credential and Session Exposure Monitoring](informational/webz-io-launches-self-service-dark-web-apis-for-credential-and-s-57d303.md)
 - [WhatsApp Adds In-App Travel eSIMs and Tests View-Once Text Messages](informational/whatsapp-adds-in-app-travel-esims-and-tests-view-once-text-messa-4e66c6.md)
+- [Windows 12 Has No Date: Microsoft Bet on Windows 11 Reliability First](informational/windows-12-has-no-date-microsoft-bet-on-windows-11-reliability-f-07318f.md)
 
 ## Critical
 
