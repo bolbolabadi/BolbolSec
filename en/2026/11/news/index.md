@@ -121,6 +121,7 @@ News
 - [CVE-2026-139126: Linux Kernel Block Polling Flaw Causes Out-of-Bounds Read](informational/cve-2026-139126-linux-kernel-block-polling-flaw-causes-out-of-bo-5d169b.md)
 - [CVE-2026-139627: Linux Kernel fsl_asrc NULL Pointer Dereference and DMA Channel Leak](informational/cve-2026-139627-linux-kernel-fsl-asrc-null-pointer-dereference-a-1766cb.md)
 - [CVE-2026-139677: Linux kernfs readdir lock contention can stall sysfs and cgroupfs](informational/cve-2026-139677-linux-kernfs-readdir-lock-contention-can-stall-s-40d101.md)
+- [CVE-2026-139689: Linux Kernel Topstar Driver NULL Pointer Dereference Resolved Upstream](informational/cve-2026-139689-linux-kernel-topstar-driver-null-pointer-derefer-7e0a83.md)
 - [CVE-2026-99941: Linux Kernel Auxiliary Clock Permission Check Bypass](informational/cve-2026-99941-linux-kernel-auxiliary-clock-permission-check-byp-3ff692.md)
 - [Daniel Miessler's "Current Stack": A Weekly Inventory of the Tools Behind an AI-Assisted Workflow](informational/daniel-miessler-s-current-stack-a-weekly-inventory-of-the-tools--5afa48.md)
 - [Dark Web Monitoring in 2026: Choosing Coverage Over Alert Volume](informational/dark-web-monitoring-in-2026-choosing-coverage-over-alert-volume-110e8f.md)
