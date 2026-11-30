@@ -47,6 +47,10 @@ News
 - [Vishing Relay Pages and Stolen Sessions: How Attackers Reach Microsoft 365 Data Without Breaking MFA](medium/vishing-relay-pages-and-stolen-sessions-how-attackers-reach-micr-d974c6.md)
 - [Vmcloudoor: A Linux Backdoor That Hides Inside Alibaba, Tencent and Huawei Cloud](medium/vmcloudoor-a-linux-backdoor-that-hides-inside-alibaba-tencent-an-0b21e4.md)
 
+## Low
+
+- [Zodia Custody Breach Exposes Institutional Client and Employee Contact Data](low/zodia-custody-breach-exposes-institutional-client-and-employee-c-bd1753.md)
+
 ## Informational
 
 - [AI’s Future Is Not a Single Player’s Game](informational/ai-s-future-is-not-a-single-player-s-game-bf3c11.md)
