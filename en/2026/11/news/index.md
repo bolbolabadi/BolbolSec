@@ -139,6 +139,7 @@ News
 - [CVE-2026-139330: Divide-by-Zero in Linux Kernel ZL3073x DPLL Driver Resolved](informational/cve-2026-139330-divide-by-zero-in-linux-kernel-zl3073x-dpll-driv-239059.md)
 - [CVE-2026-139336: Linux Kernel usbnet Driver Fixes Preemptible this_cpu_ptr() Use in tx_complete()](informational/cve-2026-139336-linux-kernel-usbnet-driver-fixes-preemptible-thi-7e7036.md)
 - [CVE-2026-139341: Linux Kernel Magic Mouse Driver Contains a Local NULL Pointer Dereference](informational/cve-2026-139341-linux-kernel-magic-mouse-driver-contains-a-local-7b80e5.md)
+- [CVE-2026-139355: Linux RDMA/rxe use-after-free risk during network-device teardown](informational/cve-2026-139355-linux-rdma-rxe-use-after-free-risk-during-networ-e5279e.md)
 - [CVE-2026-139609: Linux kernel eBPF verifier flaw enables algorithmic denial of service](informational/cve-2026-139609-linux-kernel-ebpf-verifier-flaw-enables-algorith-791249.md)
 - [CVE-2026-139619: Linux PPC64 ftrace register restoration flaw can trigger kernel panics](informational/cve-2026-139619-linux-ppc64-ftrace-register-restoration-flaw-can-8c8ccf.md)
 - [CVE-2026-139627: Linux Kernel fsl_asrc NULL Pointer Dereference and DMA Channel Leak](informational/cve-2026-139627-linux-kernel-fsl-asrc-null-pointer-dereference-a-1766cb.md)
