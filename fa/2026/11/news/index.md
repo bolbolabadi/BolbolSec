@@ -64,6 +64,7 @@
 - [Windows Server 2028 و اختیاری‌شدن WoW64؛ کاهش سطح حمله با ریسک شکست سازگاری](informational/windows-server-2028-wow64-a032e9.md)
 - [شش افزونه WP Connect پیش از انتشار مخرب توسط وردپرس مسدود شدند](informational/wp-connect-915ab7.md)
 - [هشدارهای امنیتی هفته: از zero-day در VMware تا حمله‌های زنجیره تأمین](informational/zero-day-vmware-86f08c.md)
+- [نشت داده در Zodia Custody: خطر جعل درخواست‌های API و انتقال دارایی](informational/zodia-custody-api-e4ddd5.md)
 
 ## Critical
 
