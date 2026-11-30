@@ -13,5 +13,6 @@ Write-ups
 - [icsScanner Brings Safety Controls to Active ICS/OT Vulnerability Scanning](informational/icsscanner-brings-safety-controls-to-active-ics-ot-vulnerability-02a1f1.md)
 - [LLM Supply Chain Attacks: How Trusted AI Components Become the Attack Path](informational/llm-supply-chain-attacks-how-trusted-ai-components-become-the-at-237d7b.md)
 - [Phishing Kits That Outmaneuver Layered Security Controls](informational/phishing-kits-that-outmaneuver-layered-security-controls-39618f.md)
+- [Post-Quantum Cryptography in 2026: A Buyer’s Guide to Migration, Not a Quick Algorithm Swap](informational/post-quantum-cryptography-in-2026-a-buyer-s-guide-to-migration-n-173c88.md)
 - [Security Control Validation: The CTEM Stage That Turns Exposure into Evidence](informational/security-control-validation-the-ctem-stage-that-turns-exposure-i-209d40.md)
 - [Tag Leakage: When Consent Banners Fail to Stop Third-Party Tracking](informational/tag-leakage-when-consent-banners-fail-to-stop-third-party-tracki-bd36ec.md)
