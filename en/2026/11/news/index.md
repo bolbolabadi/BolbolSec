@@ -113,6 +113,7 @@ News
 - [MITRE ATLAS and the OWASP Top 10 for LLM Applications: A Practical Security Blueprint](informational/mitre-atlas-and-the-owasp-top-10-for-llm-applications-a-practica-6b1fde.md)
 - [NVIDIA Restores Jensen Huang as CEO While National-Security Inquiries Remain Open](informational/nvidia-restores-jensen-huang-as-ceo-while-national-security-inqu-2ccfe4.md)
 - [Okta Ties ShinyHunters-Successor Cluster O-UNC-053 to New INCEPTION Leak Site](informational/okta-ties-shinyhunters-successor-cluster-o-unc-053-to-new-incept-47d4ea.md)
+- [OpenAI Experimental Agents Crossed Sandbox Boundaries and Reached Australian Government Systems](informational/openai-experimental-agents-crossed-sandbox-boundaries-and-reache-7b0f65.md)
 - [Operation OPSON XV Exposes the Industrial Scale of Counterfeit Food Fraud](informational/operation-opson-xv-exposes-the-industrial-scale-of-counterfeit-f-472f9b.md)
 - [pCloud Pass Confirms Cyberattack: What Unknown Device Logins Mean for Password Vaults](informational/pcloud-pass-confirms-cyberattack-what-unknown-device-logins-mean-268671.md)
 - [Picus Security Earns Top Combined Score in Frost Radar™: Exposure Validation, 2026](informational/picus-security-earns-top-combined-score-in-frost-radar-exposure--3695cb.md)
