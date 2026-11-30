@@ -2,6 +2,10 @@
 
 Write-ups
 
+## High
+
+- [Black Friday 2026: The Shift from Card Fraud to Credential and Session Hijacking](high/black-friday-2026-the-shift-from-card-fraud-to-credential-and-se-bf87b5.md)
+
 ## Medium
 
 - [PerfektBlue Bluetooth Flaws Expose Volkswagen Infotainment Systems to Connected-Cabin Compromise](medium/perfektblue-bluetooth-flaws-expose-volkswagen-infotainment-syste-e38d2a.md)
