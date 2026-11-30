@@ -63,6 +63,7 @@ News
 - [Octopus Payment Data Breach in Hong Kong: 30,000 Customer and Merchant Records Exfiltrated](medium/octopus-payment-data-breach-in-hong-kong-30-000-customer-and-mer-8a7645.md)
 - [pCloud Pass Breach Exposes Emails and Sparks 2FA Login Alerts—What Remains Unconfirmed](medium/pcloud-pass-breach-exposes-emails-and-sparks-2fa-login-alerts-wh-d271d7.md)
 - [Refrigeration Cyberattack at Slovenian Meat Plant Highlights Operational Technology Configuration Risk](medium/refrigeration-cyberattack-at-slovenian-meat-plant-highlights-ope-4363fb.md)
+- [ROMULUS ClickFix Chain Links MSI, Shellcode, LegionLoader, and Warden Stealer](medium/romulus-clickfix-chain-links-msi-shellcode-legionloader-and-ward-86e06d.md)
 - [Samsung Securities Breach Highlights the Hidden Risk Behind Customer Support Portals](medium/samsung-securities-breach-highlights-the-hidden-risk-behind-cust-52f6b6.md)
 - [Silver Fox Uses Legitimate oCam Installer to Hide Gh0stRAT Spyware](medium/silver-fox-uses-legitimate-ocam-installer-to-hide-gh0strat-spywa-52e57c.md)
 - [Todoist Breach: Stolen Developer Credentials Expose Legacy Password Hashes, API Tokens and Outlook Data](medium/todoist-breach-stolen-developer-credentials-expose-legacy-passwo-fda09f.md)
