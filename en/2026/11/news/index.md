@@ -125,6 +125,7 @@ News
 - [CVE-2026-138933: Linux Kernel DRM MSM DSI Reference Leak](informational/cve-2026-138933-linux-kernel-drm-msm-dsi-reference-leak-a19338.md)
 - [CVE-2026-139096: Linux Kernel Dual-Stack TCP Cleanup Flaw Can Produce Stale Flow-Label References](informational/cve-2026-139096-linux-kernel-dual-stack-tcp-cleanup-flaw-can-pro-607add.md)
 - [CVE-2026-139126: Linux Kernel Block Polling Flaw Causes Out-of-Bounds Read](informational/cve-2026-139126-linux-kernel-block-polling-flaw-causes-out-of-bo-5d169b.md)
+- [CVE-2026-139609: Linux kernel eBPF verifier flaw enables algorithmic denial of service](informational/cve-2026-139609-linux-kernel-ebpf-verifier-flaw-enables-algorith-791249.md)
 - [CVE-2026-139619: Linux PPC64 ftrace register restoration flaw can trigger kernel panics](informational/cve-2026-139619-linux-ppc64-ftrace-register-restoration-flaw-can-8c8ccf.md)
 - [CVE-2026-139627: Linux Kernel fsl_asrc NULL Pointer Dereference and DMA Channel Leak](informational/cve-2026-139627-linux-kernel-fsl-asrc-null-pointer-dereference-a-1766cb.md)
 - [CVE-2026-139660: Linux Kernel ASoC SDCA Parser Hardened Against Out-of-Bounds Read](informational/cve-2026-139660-linux-kernel-asoc-sdca-parser-hardened-against-o-cc50fa.md)
