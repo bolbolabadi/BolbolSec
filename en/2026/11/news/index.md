@@ -69,6 +69,7 @@ News
 - [Techonquer Announces Live VAPT and SOC Training Cohorts](informational/techonquer-announces-live-vapt-and-soc-training-cohorts-c00f28.md)
 - [The Management-Plane Blind Spot: Why API Security Must Extend Beyond the Data Plane](informational/the-management-plane-blind-spot-why-api-security-must-extend-bey-2fa7ba.md)
 - [Trojanized Q-Dir and DesktopOK Downloads Turn Official Software Distribution into an Attack Channel](informational/trojanized-q-dir-and-desktopok-downloads-turn-official-software--48dcfc.md)
+- [Turla’s Cereal Malware Uncovers a Long-Hidden Espionage Cluster on Exchange Servers](informational/turla-s-cereal-malware-uncovers-a-long-hidden-espionage-cluster--ae3a31.md)
 - [US Air Force Cloud One Breach Highlights Rising Risk to Defense Cloud Workloads](informational/us-air-force-cloud-one-breach-highlights-rising-risk-to-defense--a3a9be.md)
 - [Volant Manticore’s KuboShell Backdoor Brings IPFS Into Targeted Espionage Operations](informational/volant-manticore-s-kuboshell-backdoor-brings-ipfs-into-targeted--fe7449.md)
 - [Volant Manticore Targets Airlines and Hospitals with KuboShell Backdoor](informational/volant-manticore-targets-airlines-and-hospitals-with-kuboshell-b-95abdf.md)
