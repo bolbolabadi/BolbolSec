@@ -25,6 +25,7 @@ News
 ## Informational
 
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
+- [EU Academy Taken Offline After Commission Confirms User Data Exposure](informational/eu-academy-taken-offline-after-commission-confirms-user-data-exp-e15619.md)
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
 - [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
