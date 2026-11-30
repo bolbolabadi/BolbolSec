@@ -14,6 +14,7 @@ Vulnerabilities
 
 ## Medium
 
+- [CVE-2026-131816: ChargePoint Home Flex SSH Authentication Bypass via Hard-Coded Credentials](medium/cve-2026-131816-chargepoint-home-flex-ssh-authentication-bypass--6aaa36.md)
 - [CVE-2026-131819: ChargePoint Home Flex Authentication Bypass in the Serial Debug Interface](medium/cve-2026-131819-chargepoint-home-flex-authentication-bypass-in-t-4aa1c5.md)
 - [CVE-2026-136537: LiteLLM key_management_endpoints Authorization Bypass](medium/cve-2026-136537-litellm-key-management-endpoints-authorization-b-ab2298.md)
 - [Ghostscript Sandbox Escape Exposes File-Upload Pipelines to Remote Code Execution](medium/ghostscript-sandbox-escape-exposes-file-upload-pipelines-to-remo-b1284a.md)
