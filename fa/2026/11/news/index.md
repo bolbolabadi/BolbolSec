@@ -119,6 +119,7 @@
 - [CVE-2026-139126: اعتبارسنجی ناقص cookie در blk_mq_poll() هسته لینوکس](informational/cve-2026-139126-cookie-blk-mq-poll-a7a16c.md)
 - [CVE-2026-139324: نشت inode در ساخت توکن BPF در کرنل لینوکس](informational/cve-2026-139324-inode-bpf-19e296.md)
 - [بررسی CVE-2026-139330؛ تقسیم بر صفر در درایور DPLL هسته لینوکس](informational/cve-2026-139330-dpll-0bb658.md)
+- [CVE-2026-139336؛ بررسی اشکال همگام‌سازی CPU در ماژول usbnet هسته Linux kernel](informational/cve-2026-139336-cpu-usbnet-linux-kernel-2a6ef0.md)
 - [CVE-2026-139341؛ اصلاح اشکال دسترسی به اشاره‌گر تهی در درایور Magic Mouse لینوکس](informational/cve-2026-139341-magic-mouse-cb04ea.md)
 - [CVE-2026-139347؛ اشتباه در اندیسگذاری نواحی در زیرسیستم ublk لینوکس](informational/cve-2026-139347-ublk-34cf6c.md)
 - [CVE-2026-139355: وقتی هسته لینوکس فراموش می‌کند رابط شبکه را نگه دارد](informational/cve-2026-139355-a668e1.md)
