@@ -9,6 +9,7 @@ News
 - [Autonomous AI Turns Known Vulnerabilities Into Scalable Intrusions](high/autonomous-ai-turns-known-vulnerabilities-into-scalable-intrusio-7fa454.md)
 - [BankWeaver Exploits Misconfigured Temenos Quantum Fabric to Deploy Banking Webshells](high/bankweaver-exploits-misconfigured-temenos-quantum-fabric-to-depl-0bb146.md)
 - [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
+- [CVE-2026-138335: Path Traversal in cshum imagor File Storage](high/cve-2026-138335-path-traversal-in-cshum-imagor-file-storage-162718.md)
 - [CyberStrikeAI Intrusion Exposes 3,392 User Sessions, SSH Keys, and CI/CD Secrets](high/cyberstrikeai-intrusion-exposes-3-392-user-sessions-ssh-keys-and-3e26ec.md)
 - [Fake Google Sheets Extension Turns Remus Stealer into a Gmail Interceptor](high/fake-google-sheets-extension-turns-remus-stealer-into-a-gmail-in-d9cfc1.md)
 - [Five Years Inside Bulgaria's Document-Exchange Network: 130 GB of State Records Exfiltrated](high/five-years-inside-bulgaria-s-document-exchange-network-130-gb-of-0b654e.md)
