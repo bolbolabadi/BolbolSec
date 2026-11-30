@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## High
 
+- [CVE-2026-114938: OpenAI and Cisco introduce Shirudo for temporary Linux exploit mitigation](high/cve-2026-114938-openai-and-cisco-introduce-shirudo-for-temporary-93cdd3.md)
 - [CVE-2026-136440: Improper Permissions in pip Configuration Files Enable Local Privilege Escalation](high/cve-2026-136440-improper-permissions-in-pip-configuration-files--38b250.md)
 - [CVE-2026-136539: LiteLLM Pass-Through Endpoint Code Injection Enables Authenticated RCE](high/cve-2026-136539-litellm-pass-through-endpoint-code-injection-ena-06722a.md)
 - [GNU Inetutils FTP Client Zero-Day Enables Command Injection Through Crafted Filenames](high/gnu-inetutils-ftp-client-zero-day-enables-command-injection-thro-f697a3.md)
