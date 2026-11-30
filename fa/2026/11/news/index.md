@@ -139,6 +139,7 @@
 - [بازنگری بودجه SOC در سال ۲۰۲۷: پنج اولویت برای کاهش هزینه و ریسک سایبری](informational/soc-72bacd.md)
 - [SoftEther VPN Bridge تغییریافته؛ ابزار پنهان Webworm برای دسترسی از راه دور](informational/softether-vpn-bridge-webworm-1a5126.md)
 - [SplitSecure و معماری تازه کنترل دسترسی: تقسیم اسرار، چالشهای اعتماد و مسیر پذیرش سازمانی](informational/splitsecure-fa3b30.md)
+- [راهنمای انتخاب برند گواهی SSL: Comodo، Sectigo، DigiCert، GeoTrust و RapidSSL](informational/ssl-comodo-sectigo-digicert-geotrust-rapidssl-173038.md)
 - [دو دوره جدید امنیت سایبری Techonquer: VAPT و SOC](informational/techonquer-vapt-soc-8e4450.md)
 - [UMIX/86؛ وقتی یک 8088 با ۶۴۰ کیلوبایت RAM می‌خواهد وب‌سرور اینترنت باشد](informational/umix-86-8088-ram-cadd59.md)
 - [کمپین Volant Manticore و بدافزار KuboShell؛ تهدیدی هدفمند علیه هوافضا و سلامت](informational/volant-manticore-kuboshell-300a20.md)
