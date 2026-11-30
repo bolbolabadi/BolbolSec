@@ -85,6 +85,7 @@ News
 - [NVIDIA Restores Jensen Huang as CEO While National-Security Inquiries Remain Open](informational/nvidia-restores-jensen-huang-as-ceo-while-national-security-inqu-2ccfe4.md)
 - [Okta Ties ShinyHunters-Successor Cluster O-UNC-053 to New INCEPTION Leak Site](informational/okta-ties-shinyhunters-successor-cluster-o-unc-053-to-new-incept-47d4ea.md)
 - [Operation OPSON XV Exposes the Industrial Scale of Counterfeit Food Fraud](informational/operation-opson-xv-exposes-the-industrial-scale-of-counterfeit-f-472f9b.md)
+- [pCloud Pass Confirms Cyberattack: What Unknown Device Logins Mean for Password Vaults](informational/pcloud-pass-confirms-cyberattack-what-unknown-device-logins-mean-268671.md)
 - [Picus Security Earns Top Combined Score in Frost Radar™: Exposure Validation, 2026](informational/picus-security-earns-top-combined-score-in-frost-radar-exposure--3695cb.md)
 - [Real Life Is Already a Game: Meaning, Automation and the Rise of Immersive Experience](informational/real-life-is-already-a-game-meaning-automation-and-the-rise-of-i-d210d4.md)
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
