@@ -10,6 +10,7 @@
 
 ## متوسط
 
+- [حمله سایبری به College Board؛ افشای اطلاعات کاربران و اختلال در CSS Profile](medium/college-board-css-profile-5facdc.md)
 - [نشت ایمیل کاربران pCloud Pass؛ هشدار ورود به‌معنای ورود موفق نیست](medium/pcloud-pass-af6efa.md)
 
 ## اطلاع‌رسانی
