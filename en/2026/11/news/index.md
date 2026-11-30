@@ -33,3 +33,7 @@ News
 - [WeaveLotus: Suspected Vietnam-Linked Espionage Targets Southeast Asian Defense Institutions](informational/weavelotus-suspected-vietnam-linked-espionage-targets-southeast--bc93cc.md)
 - [Webz.io Launches Self-Service Dark Web APIs for Credential and Session Exposure Monitoring](informational/webz-io-launches-self-service-dark-web-apis-for-credential-and-s-57d303.md)
 - [WhatsApp Adds In-App Travel eSIMs and Tests View-Once Text Messages](informational/whatsapp-adds-in-app-travel-esims-and-tests-view-once-text-messa-4e66c6.md)
+
+## Critical
+
+- [WP Connect Plugin Supply-Chain Attack: Six WordPress Plugins Shipped a Remote-Control Backdoor](critical/wp-connect-plugin-supply-chain-attack-six-wordpress-plugins-ship-6a4bc8.md)
