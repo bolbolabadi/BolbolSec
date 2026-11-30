@@ -80,6 +80,7 @@
 - [زندگی واقعی هم یک بازی است؛ وقتی هوش مصنوعی معنا را طراحی می‌کند](informational/item-b051a2.md)
 - [امنیت در سرعت هوش مصنوعی: چرا گزارش‌های فصلی دیگر کافی نیستند؟](informational/item-c72df8.md)
 - [سایه تردید بر آسمان بادی سوزلون؛ رخداد سایبری در بزرگ‌ترین سازنده توربین بادی هند](informational/item-ddb12b.md)
+- [راهنمای خرید ۱۲ سرویس پایش وب تاریک برای سال ۲۰۲۶؛ کدام سرویس واقعاً به‌دردتان می‌خورد؟](informational/item-e34b89.md)
 - [دو استریم‌دکک برای کنترل زنده خانه هوشمند](informational/item-f2d6ca.md)
 - [فراتر از آزمون نفوذ سالانه: ساخت برنامه امنیت تهاجمی پیوسته](informational/item-fb7e46.md)
 - [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
