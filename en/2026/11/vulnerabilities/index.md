@@ -28,6 +28,7 @@ Vulnerabilities
 - [Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets](informational/microsoft-fixes-azure-api-management-classic-flaw-as-actor-targe-e1c27a.md)
 - [Microsoft Releases KB5138318 Hotpatch for IPv6-Induced Windows Server 2025 Crashes](informational/microsoft-releases-kb5138318-hotpatch-for-ipv6-induced-windows-s-2a9798.md)
 - [PHP Fixes Seven Critical Flaws, Including Potential Remote Code Execution Risks](informational/php-fixes-seven-critical-flaws-including-potential-remote-code-e-05d3cf.md)
+- [Windows NTLM Signing Hardening Breaks Third-Party Authentication Proxies, SSO and Packaging Tools](informational/windows-ntlm-signing-hardening-breaks-third-party-authentication-813170.md)
 - [Windows Server 2028 Preview Signals a Major Break From Legacy Infrastructure](informational/windows-server-2028-preview-signals-a-major-break-from-legacy-in-7a0169.md)
 
 ## Critical
