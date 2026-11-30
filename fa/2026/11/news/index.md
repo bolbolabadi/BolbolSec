@@ -36,6 +36,7 @@
 - [آسیبپذیری تزریق SQL در DIGIT Core v2.9؛ تهدیدی جدی برای دادههای سامانههای دولتی](high/sql-digit-core-v2-9-2bc75f.md)
 - [SYS01 و SYS010؛ چگونه حساب‌های تجاری Meta به سلاح تبلیغات بدافزار تبدیل می‌شوند](high/sys01-sys010-meta-88fb68.md)
 - [SYS010 با تبلیغات جعلی فیسبوک، حسابهای Meta Business و ایمیل را هدف میگیرد](high/sys010-meta-business-b7eba0.md)
+- [نشت داده Todoist: هش‌های قدیمی، توکن‌های API و داده‌های Outlook در معرض خطر](high/todoist-api-outlook-5326d9.md)
 - [جاسوسی ایمیل با Turla Cereal در سرورهای Microsoft Exchange](high/turla-cereal-microsoft-exchange-11637d.md)
 - [Vinci RAT در Microsoft Store: زنجیره‌ای پنهان برای کنترل کامل ویندوز](high/vinci-rat-microsoft-store-002f85.md)
 - [Vinci RAT در Microsoft Store؛ زنجیره‌ای واقعی برای کنترل از راه دور ویندوز](high/vinci-rat-microsoft-store-43420a.md)
