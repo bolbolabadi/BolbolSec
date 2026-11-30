@@ -16,6 +16,7 @@ News
 - [LostTrust Returns with AI-Enabled Implants and a Detection Blind Spot](high/losttrust-returns-with-ai-enabled-implants-and-a-detection-blind-a51878.md)
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
 - [MoldyRoost Malvertising Operation Targets Vulnerable iPhones for Wallet and Data Theft](high/moldyroost-malvertising-operation-targets-vulnerable-iphones-for-cea646.md)
+- [Months of Prompt Theft at AI Inference Providers Challenge Zero Data Retention Assumptions](high/months-of-prompt-theft-at-ai-inference-providers-challenge-zero--f376dc.md)
 - [Netbeat Breach Raises Website, Database, and Third-Party Credential Risks](high/netbeat-breach-raises-website-database-and-third-party-credentia-5ee1e3.md)
 - [Payload Ransomware: Credential-Led Access, Domain Disruption and ESXi Encryption](high/payload-ransomware-credential-led-access-domain-disruption-and-e-ad0e33.md)
 - [PolinRider GitHub Pull-Request Campaign Turned CircuitVerse Builds Into Malware Delivery](high/polinrider-github-pull-request-campaign-turned-circuitverse-buil-832cb9.md)
