@@ -20,6 +20,7 @@ Vulnerabilities
 - [GNU Inetutils `talkd` Stack Overflow Enables Remote Denial of Service](medium/gnu-inetutils-talkd-stack-overflow-enables-remote-denial-of-serv-58365d.md)
 - [I4C Warns That Shared WhatsApp Web Sessions Can Expose Chats and Enable Impersonation](medium/i4c-warns-that-shared-whatsapp-web-sessions-can-expose-chats-and-f3ec15.md)
 - [llama.cpp Multimodal Projector Parsing Flaw Allows Crash via Crafted GGUF File](medium/llama-cpp-multimodal-projector-parsing-flaw-allows-crash-via-cra-9783a6.md)
+- [LM Studio JSON Schema Flaws Enable Server-Side Data Disclosure](medium/lm-studio-json-schema-flaws-enable-server-side-data-disclosure-6a5df4.md)
 - [Node.js 27 Alpha Carries an HTTP Keep-Alive Fix and Signals the End of TLS 1.2 Renegotiation](medium/node-js-27-alpha-carries-an-http-keep-alive-fix-and-signals-the--afcf4c.md)
 - [One-Bit .NET Loader Flaw Bypasses Windows Code Integrity and VirtualBox Hardening](medium/one-bit-net-loader-flaw-bypasses-windows-code-integrity-and-virt-ab21e3.md)
 - [Synology DiskStation DS925+ Authentication Bypass via Crafted SAML Response Header (CVE-2025-15716)](medium/synology-diskstation-ds925-authentication-bypass-via-crafted-sam-9b514d.md)
