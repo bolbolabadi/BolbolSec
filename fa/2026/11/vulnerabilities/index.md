@@ -20,6 +20,7 @@
 - [آسیب‌پذیری CVE-2026-131816 در شارژرهای ChargePoint Home Flex؛ ورود بدون رمز به SSH](medium/cve-2026-131816-chargepoint-home-flex-ssh-a49631.md)
 - [آسیب‌پذیری بحرانی CVE-2026-134401 در Google Chrome؛ خطر اجرای کد در خارج از sandbox](medium/cve-2026-134401-google-chrome-sandbox-0473c9.md)
 - [آسیب‌پذیری‌های زنجیره‌ای JSON Schema در LM Studio؛ از Pwn2Own تا نسخه‌ی 0.4.16](medium/json-schema-lm-studio-pwn2own-0-4-16-86f2b8.md)
+- [ارتقای امتیازات در LiteLLM از مسیر نام مستعار مدل](medium/litellm-9b24f1.md)
 - [نقص سطح‌بندی دسترسی در LiteLLM: کاربر کم‌اختیار می‌تواند قابلیت‌های مدیریت کلید را دور بزند](medium/litellm-ecd64d.md)
 - [آسیب‌پذیری تزریق کد در LiteLLM؛ مسیر pass_through_endpoints دروازه‌ای به سوی اجرای کد از راه دور](medium/litellm-pass-through-endpoints-fd8a43.md)
 - [LiteLLM: نشت اطلاعات از مسیر Secret Manager که می‌تواند به اجرای کد ختم شود](medium/litellm-secret-manager-9be0ae.md)
