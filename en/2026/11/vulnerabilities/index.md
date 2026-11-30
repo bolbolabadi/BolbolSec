@@ -13,4 +13,5 @@ Vulnerabilities
 
 ## Critical
 
+- [CVE-2026-129448: Critical Apache Roller Deserialization Flaw Under Active Exploitation](critical/cve-2026-129448-critical-apache-roller-deserialization-flaw-unde-d51129.md)
 - [CVE-2026-134814: Malicious binary-parser Definitions Can Trigger JavaScript Code Injection](critical/cve-2026-134814-malicious-binary-parser-definitions-can-trigger--9cde82.md)
