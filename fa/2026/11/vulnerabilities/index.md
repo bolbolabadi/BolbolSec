@@ -9,6 +9,7 @@
 
 ## متوسط
 
+- [مایکروسافت نقص Azure API Management Classic را وصله کرد؛ مهاجم ناشناس در جست‌وجوی اسرار مشتریان نروژی](medium/azure-api-management-classic-394967.md)
 - [کراش BSOD با کد 0x139 در Windows Server 2025 بعد از KB5131077؛ hotpatch بدون ری‌استارت در KB5138318](medium/bsod-0x139-windows-server-2025-kb5131077-hotpatch-kb5138318-2c71ba.md)
 - [سه آسیب‌پذیری ارتقای امتیاز محلی در شارژرهای ChargePoint Home Flex](medium/chargepoint-home-flex-3f8b48.md)
 - [دور زدن احراز هویت در رابط دیباگ ChargePoint Home Flex](medium/chargepoint-home-flex-7693fa.md)
