@@ -55,6 +55,7 @@ News
 - [DOJ Indictment Exposes Ransomware Recovery Fraud as a Second-Stage Extortion Risk](informational/doj-indictment-exposes-ransomware-recovery-fraud-as-a-second-sta-ae4359.md)
 - [EU Academy Taken Offline After Commission Confirms User Data Exposure](informational/eu-academy-taken-offline-after-commission-confirms-user-data-exp-e15619.md)
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
+- [Google Workspace MCP Servers Go Public: 5,000 Free Daily Calls Per App and What It Means for Agentic Access](informational/google-workspace-mcp-servers-go-public-5-000-free-daily-calls-pe-cd0714.md)
 - [Inky Ganbold’s Hackathon Judging Turn Raises Questions About AI-Assisted Project Evaluation](informational/inky-ganbold-s-hackathon-judging-turn-raises-questions-about-ai--feeae8.md)
 - [Intentful’s Aria Turns AI Into a Proposal and Operations Assistant](informational/intentful-s-aria-turns-ai-into-a-proposal-and-operations-assista-630c91.md)
 - [Internet of Things Reading List Offers a Conceptual Look at the Road Ahead](informational/internet-of-things-reading-list-offers-a-conceptual-look-at-the--c02e48.md)
