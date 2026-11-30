@@ -26,6 +26,7 @@
 
 - [تغییر یک بیت در فایل .NET؛ دور زدن دو لایه حفاظتی ویندوز با یک ترفند ساده](informational/net-a89cad.md)
 - [راهنمای عملی NIST AI RMF برای تیم‌های امنیتی](informational/nist-ai-rmf-8018ff.md)
+- [نشت حریم خصوصی در rebroadcast کیف پول Bitcoin Core](informational/rebroadcast-bitcoin-core-4229e6.md)
 
 ## Critical
 
