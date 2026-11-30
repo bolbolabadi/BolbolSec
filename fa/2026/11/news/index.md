@@ -117,6 +117,7 @@
 - [CVE-2026-139627؛ اشاره‌گر NULL در درایور صوتی fsl_asrc هسته لینوکس](informational/cve-2026-139627-null-fsl-asrc-c85b77.md)
 - [CVE-2026-139677؛ گیرکردن قفل kernfs و اختلال در دسترس‌پذیری Linux kernel](informational/cve-2026-139677-kernfs-linux-kernel-216393.md)
 - [CVE-2026-139697؛ نشت حافظه در درایور ACPI: fan هسته Linux](informational/cve-2026-139697-acpi-fan-linux-4a0027.md)
+- [CVE-2026-99941؛ تغییر غیرمجاز ساعت کمکی در هسته Linux](informational/cve-2026-99941-linux-c29ecb.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
