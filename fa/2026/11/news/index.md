@@ -118,6 +118,7 @@
 - [آزمون بدافزار علیه Microsoft Defender؛ چرا صفحه هشدار خالی کافی نیست؟](informational/microsoft-defender-a40000.md)
 - [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
 - [دو چارچوب، یک هدف؛ مقایسه MITRE ATLAS و OWASP Top 10 برای امنیت LLM](informational/mitre-atlas-owasp-top-10-llm-573330.md)
+- [هشدار شناسایی Mythic C2 در نشانی ۶۲.۱۱۳.۴۱.۹۳:۷۴۴۳ — چه معنایی دارد؟](informational/mythic-c2-d2abd8.md)
 - [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
 - [جعل دانلود oCam و استقرار Gh0stRAT؛ تهدیدی واقعی با بهره‌برداری تأییدنشده](informational/ocam-gh0strat-269dd1.md)
 - [اتهام جاسوسی در دفترهای OpenAI؛ خطر اصلی در محیط فیزیکی است](informational/openai-36d379.md)
