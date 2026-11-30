@@ -13,6 +13,7 @@
 - [Payload Ransomware: مسیر ورود با اعتبارنامه‌های سرقت‌شده و اختلال دامنه‌ای](high/payload-ransomware-70d285.md)
 - [آلودگی دانلودهای رسمی Q-Dir و DesktopOK؛ ورود بدافزار از مسیر مورد اعتماد](high/q-dir-desktopok-74f18f.md)
 - [آلودگی کانال رسمی Q-Dir و DesktopOK؛ نصبکنندههای دستکاریشده بدافزار Python را منتشر کردند](high/q-dir-desktopok-python-b6bc24.md)
+- [آسیبپذیری تزریق SQL در DIGIT Core v2.9؛ تهدیدی جدی برای دادههای سامانههای دولتی](high/sql-digit-core-v2-9-2bc75f.md)
 - [جاسوسی ایمیل با Turla Cereal در سرورهای Microsoft Exchange](high/turla-cereal-microsoft-exchange-11637d.md)
 
 ## متوسط
