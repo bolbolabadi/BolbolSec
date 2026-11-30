@@ -50,6 +50,7 @@
 - [Vmcloudoor؛ در پشتی ابری لینوکس با چهره‌ای شبیه ابزارهای معتبر](high/vmcloudoor-f26cd7.md)
 - [عملیات جاسوسی Volant Manticore در قبرس و عربستان سعودی با KuboShell و Homa Framework](high/volant-manticore-kuboshell-homa-framework-832bac.md)
 - [ZQAgent؛ در پشتی پایدار لینوکس که مسیر حمله ARTEX را به دسترسی طولانی‌مدت تبدیل می‌کند](high/zqagent-artex-a45752.md)
+- [ZQAgent؛ در پشتی پایدار لینوکسی در لبهٔ حملات هدایت‌شده با LLM](high/zqagent-llm-70dfb5.md)
 
 ## متوسط
 
