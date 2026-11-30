@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [AI Agents Turned a Path Traversal Bug Into Root on a Medical Imaging Server in Minutes](high/ai-agents-turned-a-path-traversal-bug-into-root-on-a-medical-ima-ca7b74.md)
 - [AI-Assisted Attacks Drive Unauthorized Payments Across Indian Financial Services](high/ai-assisted-attacks-drive-unauthorized-payments-across-indian-fi-d0ab4a.md)
 - [BankWeaver Exploits Misconfigured Temenos Quantum Fabric to Deploy Banking Webshells](high/bankweaver-exploits-misconfigured-temenos-quantum-fabric-to-depl-0bb146.md)
 - [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
