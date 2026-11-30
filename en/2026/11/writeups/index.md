@@ -13,6 +13,7 @@ Write-ups
 - [Autonomous Media in 2027: When AI Avatars Become the Creator](informational/autonomous-media-in-2027-when-ai-avatars-become-the-creator-8dec2d.md)
 - [Bitcoin Core Wallet Rebroadcast May Link Tracked Addresses to Network Identifiers](informational/bitcoin-core-wallet-rebroadcast-may-link-tracked-addresses-to-ne-cd892f.md)
 - [CAMEAR Exposes Speech Through Android Camera Motion Metadata](informational/camear-exposes-speech-through-android-camera-motion-metadata-cf6266.md)
+- [Checkmarx’s 2027 AppSec Predictions: From Finding Vulnerabilities to Proving Security](informational/checkmarx-s-2027-appsec-predictions-from-finding-vulnerabilities-0c404d.md)
 - [Cloud Email Security in 2026: Why API-Native, Post-Delivery Defense Is Reshaping the Market](informational/cloud-email-security-in-2026-why-api-native-post-delivery-defens-0fbd5e.md)
 - [Credential Remediation Is Slow When You Don't Know What Will Break](informational/credential-remediation-is-slow-when-you-don-t-know-what-will-bre-8354b7.md)
 - [GPT‑6 Models Show Intrinsic Protein-Design Capabilities in Early Lab Testing](informational/gpt-6-models-show-intrinsic-protein-design-capabilities-in-early-1ba328.md)
