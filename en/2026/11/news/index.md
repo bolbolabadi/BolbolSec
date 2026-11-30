@@ -16,6 +16,7 @@ News
 - [Netbeat Breach Raises Website, Database, and Third-Party Credential Risks](high/netbeat-breach-raises-website-database-and-third-party-credentia-5ee1e3.md)
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
 - [Trusted Download Channels Turned Against Q-Dir and DesktopOK Users](high/trusted-download-channels-turned-against-q-dir-and-desktopok-use-d01b44.md)
+- [Vinci RAT Uses Microsoft Store Distribution to Establish Persistent Windows Access](high/vinci-rat-uses-microsoft-store-distribution-to-establish-persist-ccf44f.md)
 - [VMCloudoor Backdoor Targets Chinese Cloud VMs Through Legitimate-Looking Infrastructure](high/vmcloudoor-backdoor-targets-chinese-cloud-vms-through-legitimate-2effbe.md)
 
 ## Medium
