@@ -74,6 +74,7 @@
 - [نفوذ سایبری به بخشی از سامانه‌های FinCEN؛ خطر برای گزارش‌دهی مالی](informational/fincen-6ce16f.md)
 - [نشانی منزل توسعه‌دهندگان مستقل در Google Play؛ ریسک حریم خصوصی از 1 مارس 2027](informational/google-play-1-2027-881cc6.md)
 - [دسترسی عامل‌های هوش مصنوعی به Google Workspace؛ فرصت تازه با سطح حمله بزرگ‌تر](informational/google-workspace-f98026.md)
+- [مقیاس‌بندی عامل‌های کدنویسی در iFood: نگاهی به معماری، بهره‌وری و ریسک‌های امنیتی](informational/ifood-c54eac.md)
 - [داوری فناوری در سایه هوش مصنوعی: نقش جدید Inky Ganbold](informational/inky-ganbold-1d1f02.md)
 - [دات در Intentful: کاهش زمان کار تیمی با عامل هوش مصنوعی](informational/intentful-6e04fd.md)
 - [اتحادیه‌ای از فناوری‌ها خواستار بررسی قواعد مرورگر iOS توسط اتحادیه اروپا شد](informational/ios-633ba0.md)
