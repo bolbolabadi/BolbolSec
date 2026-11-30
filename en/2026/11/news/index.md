@@ -49,6 +49,7 @@ News
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
 - [Intentful’s Aria Turns AI Into a Proposal and Operations Assistant](informational/intentful-s-aria-turns-ai-into-a-proposal-and-operations-assista-630c91.md)
 - [Microsoft Cuts Windows 11 Memory Use by Nearly 900MB in Core Apps](informational/microsoft-cuts-windows-11-memory-use-by-nearly-900mb-in-core-app-800833.md)
+- [NVIDIA Restores Jensen Huang as CEO While National-Security Inquiries Remain Open](informational/nvidia-restores-jensen-huang-as-ceo-while-national-security-inqu-2ccfe4.md)
 - [Okta Ties ShinyHunters-Successor Cluster O-UNC-053 to New INCEPTION Leak Site](informational/okta-ties-shinyhunters-successor-cluster-o-unc-053-to-new-incept-47d4ea.md)
 - [Operation OPSON XV Exposes the Industrial Scale of Counterfeit Food Fraud](informational/operation-opson-xv-exposes-the-industrial-scale-of-counterfeit-f-472f9b.md)
 - [Real Life Is Already a Game: Meaning, Automation and the Rise of Immersive Experience](informational/real-life-is-already-a-game-meaning-automation-and-the-rise-of-i-d210d4.md)
