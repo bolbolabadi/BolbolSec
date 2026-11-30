@@ -30,6 +30,7 @@
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [داوری فناوری در سایه هوش مصنوعی: نقش جدید Inky Ganbold](informational/inky-ganbold-1d1f02.md)
+- [پشته فناوری هوش مصنوعی ۲۱ نوامبر ۲۰۲۶: سطح حمله گسترده، اما بدون آسیب‌پذیری تأییدشده](informational/item-38a6a3.md)
 - [هوش مصنوعی و تیم‌های حقوقی: اتصال اطلاعات، گردش‌کار تکرارپذیر و مدیریت بهتر داده](informational/item-3ae719.md)
 - [هوش مصنوعی مهم است، اما مسیر واقعی ورود مهاجم مهم‌تر است](informational/item-7c4743.md)
 - [Operation OPSON XV؛ گشودن ۱۸ شبکه تقلب غذایی با توقیف ۷۹ میلیون یورو کالای جعلی](informational/operation-opson-xv-f1fe4c.md)
