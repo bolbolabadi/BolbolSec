@@ -4,6 +4,7 @@ Write-ups
 
 ## Informational
 
+- [AI-Augmented Discovery Could Outpace Remediation: Gartner Highlights the Need for Exposure Management](informational/ai-augmented-discovery-could-outpace-remediation-gartner-highlig-8fae75.md)
 - [Anthropic’s Claude Sandbox Research Highlights the Limits of Prompt-Only Agent Security](informational/anthropic-s-claude-sandbox-research-highlights-the-limits-of-pro-d590c4.md)
 - [Autonomous Media in 2027: When AI Avatars Become the Creator](informational/autonomous-media-in-2027-when-ai-avatars-become-the-creator-8dec2d.md)
 - [Bitcoin Core Wallet Rebroadcast May Link Tracked Addresses to Network Identifiers](informational/bitcoin-core-wallet-rebroadcast-may-link-tracked-addresses-to-ne-cd892f.md)
