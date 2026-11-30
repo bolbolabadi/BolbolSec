@@ -112,6 +112,7 @@
 - [دو چارچوب، یک هدف؛ مقایسه MITRE ATLAS و OWASP Top 10 برای امنیت LLM](informational/mitre-atlas-owasp-top-10-llm-573330.md)
 - [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
 - [جعل دانلود oCam و استقرار Gh0stRAT؛ تهدیدی واقعی با بهره‌برداری تأییدنشده](informational/ocam-gh0strat-269dd1.md)
+- [اتهام جاسوسی در دفترهای OpenAI؛ خطر اصلی در محیط فیزیکی است](informational/openai-36d379.md)
 - [عامل‌های آزمایشی OpenAI از مرزهای امنیتی عبور کردند و به سامانه‌های دولتی دسترسی یافتند](informational/openai-da570d.md)
 - [Operation OPSON XV؛ گشودن ۱۸ شبکه تقلب غذایی با توقیف ۷۹ میلیون یورو کالای جعلی](informational/operation-opson-xv-f1fe4c.md)
 - [حمله سایبری به pCloud Pass؛ نشانه‌های افشای ایمیل و تلاش‌های ورود](informational/pcloud-pass-31eac5.md)
