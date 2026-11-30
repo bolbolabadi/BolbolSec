@@ -16,6 +16,7 @@ News
 
 ## Medium
 
+- [Check Point Management Servers Hit in Global, Suspected AI-Assisted Campaign](medium/check-point-management-servers-hit-in-global-suspected-ai-assist-538626.md)
 - [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
 - [EvilTokens Returns: Device-Code Phishing Targets Microsoft 365 Mailboxes After Takedown](medium/eviltokens-returns-device-code-phishing-targets-microsoft-365-ma-573a41.md)
 - [Octopus Payment Data Breach in Hong Kong: 30,000 Customer and Merchant Records Exfiltrated](medium/octopus-payment-data-breach-in-hong-kong-30-000-customer-and-mer-8a7645.md)
