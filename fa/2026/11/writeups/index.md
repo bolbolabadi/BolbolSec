@@ -13,6 +13,7 @@
 
 ## اطلاع‌رسانی
 
+- [افزونه Adobe Acrobat در Chrome؛ عامل پنهان نوشتن ۳۰۰ گیگابایتی روی SSD](informational/adobe-acrobat-chrome-ssd-3916a5.md)
 - [امنیت ایمیل ابری در ۲۰۲۶: انتخاب لایهای برای مقابله با فیشینگ، BEC و takeover حساب](informational/bec-takeover-0cb9e2.md)
 - [آسیب‌پذیری حریم خصوصی Bitcoin Core: اتصال نشانی کیف پول به IP با پرداختی کمتر از ۳۵ سنت](informational/bitcoin-core-ip-c37a67.md)
 - [حمله CAMEAR؛ وقتی مجوز دوربین، جایگزین میکروفون می‌شود](informational/camear-3e74e8.md)
