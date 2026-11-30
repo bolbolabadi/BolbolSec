@@ -9,6 +9,7 @@ Vulnerabilities
 
 ## Medium
 
+- [CVE-2026-136537: LiteLLM key_management_endpoints Authorization Bypass](medium/cve-2026-136537-litellm-key-management-endpoints-authorization-b-ab2298.md)
 - [Node.js 27 Alpha Carries an HTTP Keep-Alive Fix and Signals the End of TLS 1.2 Renegotiation](medium/node-js-27-alpha-carries-an-http-keep-alive-fix-and-signals-the--afcf4c.md)
 
 ## Informational
