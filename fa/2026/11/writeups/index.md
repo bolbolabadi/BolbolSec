@@ -34,3 +34,4 @@
 - [راهنمای مهاجرت به رمزنگاری پساکوانتومی: خرید هوشمند برای سال ۲۰۲۶](informational/item-cf32da.md)
 - [رسانه خودگردان در ۲۰۲۷: آواتار هوش مصنوعی و دگرگونی نقش سازندگان](informational/item-ef392a.md)
 - [بنر رضایت کافی نیست: آناتومی نشت تگها در وب](informational/item-fbcced.md)
+- [راهنمای انتخاب سکوی Penetration Testing as a Service در ۲۰۲۶](informational/penetration-testing-as-a-service-9b6a06.md)
