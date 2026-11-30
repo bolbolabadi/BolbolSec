@@ -52,6 +52,7 @@ News
 - [Cloudflare Expands Free Email Sending for Workers Users](informational/cloudflare-expands-free-email-sending-for-workers-users-e5f31b.md)
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
 - [Connected Intelligence for In-House Legal: AI as an Operational Enabler](informational/connected-intelligence-for-in-house-legal-ai-as-an-operational-e-d6fa2f.md)
+- [Daniel Miessler's "Current Stack": A Weekly Inventory of the Tools Behind an AI-Assisted Workflow](informational/daniel-miessler-s-current-stack-a-weekly-inventory-of-the-tools--5afa48.md)
 - [DOJ Indictment Exposes Ransomware Recovery Fraud as a Second-Stage Extortion Risk](informational/doj-indictment-exposes-ransomware-recovery-fraud-as-a-second-sta-ae4359.md)
 - [EU Academy Taken Offline After Commission Confirms User Data Exposure](informational/eu-academy-taken-offline-after-commission-confirms-user-data-exp-e15619.md)
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
