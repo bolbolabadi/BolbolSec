@@ -18,6 +18,7 @@ Vulnerabilities
 - [CVE-2026-131816: ChargePoint Home Flex SSH Authentication Bypass via Hard-Coded Credentials](medium/cve-2026-131816-chargepoint-home-flex-ssh-authentication-bypass--6aaa36.md)
 - [CVE-2026-131819: ChargePoint Home Flex Authentication Bypass in the Serial Debug Interface](medium/cve-2026-131819-chargepoint-home-flex-authentication-bypass-in-t-4aa1c5.md)
 - [CVE-2026-136421: rocket.chat Authenticated SSRF Enables Sensitive Information Disclosure](medium/cve-2026-136421-rocket-chat-authenticated-ssrf-enables-sensitive-3b7655.md)
+- [CVE-2026-136442: BusyBox ftpd Directory Traversal Enables Unauthorized File Access and Modification](medium/cve-2026-136442-busybox-ftpd-directory-traversal-enables-unautho-213fd6.md)
 - [CVE-2026-136537: LiteLLM key_management_endpoints Authorization Bypass](medium/cve-2026-136537-litellm-key-management-endpoints-authorization-b-ab2298.md)
 - [CVE-2026-136538: LiteLLM Virtual Key Alias Authorization Flaw Enables Privilege Escalation](medium/cve-2026-136538-litellm-virtual-key-alias-authorization-flaw-ena-eba976.md)
 - [CVE-2026-136540: LiteLLM `oidc` Secret Resolver Leaks Environment Variables to Authenticated Users](medium/cve-2026-136540-litellm-oidc-secret-resolver-leaks-environment-v-06753b.md)
