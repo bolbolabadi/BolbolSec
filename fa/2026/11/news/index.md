@@ -116,6 +116,7 @@
 - [CVE-2026-138882؛ نشت ارجاع PCI در درایور mt7996 هسته لینوکس](informational/cve-2026-138882-pci-mt7996-f795f4.md)
 - [CVE-2026-139096؛ اشکال ترتیب مقداردهی در پذیرش TCP دو‌پشته‌ای لینوکس](informational/cve-2026-139096-tcp-a18b3e.md)
 - [CVE-2026-139126: اعتبارسنجی ناقص cookie در blk_mq_poll() هسته لینوکس](informational/cve-2026-139126-cookie-blk-mq-poll-a7a16c.md)
+- [CVE-2026-139324: نشت inode در ساخت توکن BPF در کرنل لینوکس](informational/cve-2026-139324-inode-bpf-19e296.md)
 - [CVE-2026-139347؛ اشتباه در اندیسگذاری نواحی در زیرسیستم ublk لینوکس](informational/cve-2026-139347-ublk-34cf6c.md)
 - [CVE-2026-139609؛ بررسی کندی تأیید برنامه‌های BPF در هسته لینوکس](informational/cve-2026-139609-bpf-8434e7.md)
 - [CVE-2026-139619: نقص ftrace در هسته لینوکس روی PowerPC نسخه ۶۴ بیتی](informational/cve-2026-139619-ftrace-powerpc-940cde.md)
