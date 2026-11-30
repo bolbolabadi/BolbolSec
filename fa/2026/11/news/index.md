@@ -88,6 +88,7 @@
 - [نقطه کور صفحه مدیریت؛ خطر واقعی رخدادهای Cloud WAF و Azure API Management](informational/cloud-waf-azure-api-management-a4513f.md)
 - [Cloudflare ارسال ایمیل رایگان Workers Free را با SMTP و REST API گسترش داد](informational/cloudflare-workers-free-smtp-rest-api-024257.md)
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
+- [CVE-2026-100004 — رفع ایراد NULL Pointer در زیرسیستم NTFS هستهٔ لینوکس](informational/cve-2026-100004-null-pointer-ntfs-2a5bc5.md)
 - [CVE-2026-100028؛ بررسی ایراد قفل در درایور corsair-cpro هسته لینوکس](informational/cve-2026-100028-corsair-cpro-1e8176.md)
 - [CVE-2026-100029؛ اشکال سرریز زمان‌سنج در درایور sht4x لینوکس](informational/cve-2026-100029-sht4x-3bcef0.md)
 - [CVE-2026-100030: باگ درایور SPI هسته لینوکس برای تراشه CH341A](informational/cve-2026-100030-spi-ch341a-0e2da9.md)
