@@ -162,6 +162,7 @@ News
 - [Intentful’s Aria Turns AI Into a Proposal and Operations Assistant](informational/intentful-s-aria-turns-ai-into-a-proposal-and-operations-assista-630c91.md)
 - [Interface Friction Is the Hidden Constraint on AI’s Real-World Value](informational/interface-friction-is-the-hidden-constraint-on-ai-s-real-world-v-dd7c1f.md)
 - [Internet of Things Reading List Offers a Conceptual Look at the Road Ahead](informational/internet-of-things-reading-list-offers-a-conceptual-look-at-the--c02e48.md)
+- [Linux Kernel Ring-Buffer Race Addressed in CVE-2026-100059](informational/linux-kernel-ring-buffer-race-addressed-in-cve-2026-100059-4e8e5f.md)
 - [McDonald’s Japan Confirms Unauthorized Database Access Behind Official Mobile App](informational/mcdonald-s-japan-confirms-unauthorized-database-access-behind-of-fd00cb.md)
 - [Microsoft Cuts Windows 11 Memory Use by Nearly 900MB in Core Apps](informational/microsoft-cuts-windows-11-memory-use-by-nearly-900mb-in-core-app-800833.md)
 - [Microsoft’s 2027 Windows 11 WiFi Driver Shift Promises Stronger Stability and Security Isolation](informational/microsoft-s-2027-windows-11-wifi-driver-shift-promises-stronger--ac65d7.md)
