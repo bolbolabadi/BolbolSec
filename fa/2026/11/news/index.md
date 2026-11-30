@@ -25,6 +25,7 @@
 - [هوش مصنوعی خودمختار چگونه یک کمپین نفوذ گسترده را خودکار کرد؟](high/item-966ef8.md)
 - [بدافزار سرقت اطلاعات مرورگر با تکیه بر امضای معتبر و ابزارهای جعلی](high/item-9de098.md)
 - [هک عامل‌های هوش مصنوعی در Kubernetes: وقتی اعتماد بین ابزارهای توسعه به راه فرار تبدیل می‌شود](high/kubernetes-0f52c9.md)
+- [بازگشت LostTrust در کنار Eclipse؛ آزمون عامل هوش مصنوعی علیه سازمان‌های دولتی و انرژی](high/losttrust-eclipse-e1d218.md)
 - [تماس تلفنی جعلی، MFA را بی‌اثر کرد: کمپین Com-vishing علیه سلامت و مالی](high/mfa-com-vishing-e4df33.md)
 - [مهاجمان با تماس تلفنی، MFA را دور می‌زنند و به داده‌های Microsoft 365 دست پیدا می‌کنند](high/mfa-microsoft-365-a18776.md)
 - [بدافزار جعلی Minecraft Mod؛ سرقت توکن نشست و استقرار InfoStealer روی ویندوز](high/minecraft-mod-infostealer-32ae76.md)
