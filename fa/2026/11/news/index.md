@@ -60,6 +60,7 @@
 - [حمله سایبری به College Board؛ افشای اطلاعات کاربران و اختلال در CSS Profile](medium/college-board-css-profile-5facdc.md)
 - [CVE-2026-100024: آسیب‌پذیری use-after-free در مسیر XDP درایور bnxt_en هسته لینوکس](medium/cve-2026-100024-use-after-free-xdp-bnxt-en-600252.md)
 - [CVE-2026-100088؛ نشت حافظه هسته Linux در گزینه casefold فایل‌سیستم tmpfs](medium/cve-2026-100088-linux-casefold-tmpfs-6f9d88.md)
+- [CVE-2026-137188؛ افشای سرویس‌های داخلی از راه PinePaper MCP server](medium/cve-2026-137188-pinepaper-mcp-server-adf847.md)
 - [CVE-2026-137988؛ کنترل دسترسی ناکافی در SpeedyCache](medium/cve-2026-137988-speedycache-e6416d.md)
 - [CVE-2026-138400؛ تزریق SQL در itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-itsourcecode-stock-management-system-1-0-277faf.md)
 - [CVE-2026-139007؛ اعتبارسنجی ناقص endpoint در درایور USB fotg210 لینوکس](medium/cve-2026-139007-endpoint-usb-fotg210-ff2487.md)
