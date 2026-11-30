@@ -48,6 +48,7 @@
 - [Vinci RAT در Microsoft Store: زنجیره‌ای پنهان برای کنترل کامل ویندوز](high/vinci-rat-microsoft-store-002f85.md)
 - [Vinci RAT در Microsoft Store؛ زنجیره‌ای واقعی برای کنترل از راه دور ویندوز](high/vinci-rat-microsoft-store-43420a.md)
 - [Vmcloudoor؛ در پشتی ابری لینوکس با چهره‌ای شبیه ابزارهای معتبر](high/vmcloudoor-f26cd7.md)
+- [عملیات جاسوسی Volant Manticore در قبرس و عربستان سعودی با KuboShell و Homa Framework](high/volant-manticore-kuboshell-homa-framework-832bac.md)
 - [ZQAgent؛ در پشتی پایدار لینوکس که مسیر حمله ARTEX را به دسترسی طولانی‌مدت تبدیل می‌کند](high/zqagent-artex-a45752.md)
 
 ## متوسط
