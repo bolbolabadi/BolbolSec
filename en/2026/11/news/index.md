@@ -27,6 +27,7 @@ News
 - [PolinRider GitHub Pull-Request Campaign Turned CircuitVerse Builds Into Malware Delivery](high/polinrider-github-pull-request-campaign-turned-circuitverse-buil-832cb9.md)
 - [PolinRider Malware Targeted GitHub Pull Requests and Turned CircuitVerse Builds Into Credential Theft Risk](high/polinrider-malware-targeted-github-pull-requests-and-turned-circ-1a1570.md)
 - [PolinRider: North Korea-Linked Actors Poison 7,600+ GitHub Repositories with a Python Loader](high/polinrider-north-korea-linked-actors-poison-7-600-github-reposit-dfce13.md)
+- [PolinRider Targets 375 GitHub Repositories Through Blockchain-Backed Loaders](high/polinrider-targets-375-github-repositories-through-blockchain-ba-c46ca2.md)
 - [PolinRider Targets GitHub Projects with Blockchain-Backed Python Loaders](high/polinrider-targets-github-projects-with-blockchain-backed-python-c7d9d4.md)
 - [Remus Stealer Extension Can Read Gmail Without Exporting Google Passwords](high/remus-stealer-extension-can-read-gmail-without-exporting-google--3b8067.md)
 - [RevStealer Masquerades as a Free Claude AI App to Harvest Credentials and Wallets](high/revstealer-masquerades-as-a-free-claude-ai-app-to-harvest-creden-7bcd01.md)
