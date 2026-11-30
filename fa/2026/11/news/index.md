@@ -99,6 +99,7 @@
 - [CVE-2026-100091: اعتماد بدون بررسی به طول پاسخ در درایور spi:ljca هسته لینوکس](informational/cve-2026-100091-spi-ljca-7c8892.md)
 - [CVE-2026-100094؛ اصلاح محاسبه بازه writeback در f2fs هسته لینوکس](informational/cve-2026-100094-writeback-f2fs-0dbe7c.md)
 - [CVE-2026-138863؛ کاهش ناخواسته حافظه در MGLRU و نقض memory.min](informational/cve-2026-138863-mglru-memory-min-de3c24.md)
+- [CVE-2026-139096؛ اشکال ترتیب مقداردهی در پذیرش TCP دو‌پشته‌ای لینوکس](informational/cve-2026-139096-tcp-a18b3e.md)
 - [CVE-2026-139126: اعتبارسنجی ناقص cookie در blk_mq_poll() هسته لینوکس](informational/cve-2026-139126-cookie-blk-mq-poll-a7a16c.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
