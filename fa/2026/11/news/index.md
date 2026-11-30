@@ -95,6 +95,7 @@
 - [CVE-2026-100028؛ بررسی ایراد قفل در درایور corsair-cpro هسته لینوکس](informational/cve-2026-100028-corsair-cpro-1e8176.md)
 - [CVE-2026-100029؛ اشکال سرریز زمان‌سنج در درایور sht4x لینوکس](informational/cve-2026-100029-sht4x-3bcef0.md)
 - [CVE-2026-100030: باگ درایور SPI هسته لینوکس برای تراشه CH341A](informational/cve-2026-100030-spi-ch341a-0e2da9.md)
+- [CVE-2026-100033: نقص بی‌اعتبارسازی TLB در کرنل لینوکس روی معماری Alpha](informational/cve-2026-100033-tlb-alpha-39d996.md)
 - [CVE-2026-100035؛ باگ TLB در مسیر Alpha هسته لینوکس با شدت informational](informational/cve-2026-100035-tlb-alpha-informational-544f7e.md)
 - [CVE-2026-100036: باگ منطقی در مدیریت حافظه Alpha در هسته لینوکس](informational/cve-2026-100036-alpha-e04500.md)
 - [CVE-2026-100046؛ نشت داده کهنه از حافظه در virtiofs هسته Linux](informational/cve-2026-100046-virtiofs-linux-cc9dc9.md)
