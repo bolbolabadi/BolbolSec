@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [CVE-2026-138335: آسیب‌پذیری path traversal در cshum imagor](high/cve-2026-138335-path-traversal-cshum-imagor-31650f.md)
 - [نشت داده eCitizen کنیا؛ خطر گسترده برای هویت و تقلب مالی](high/ecitizen-d23aab.md)
 - [اختلال در EU Academy پس از افشای نام و ایمیل کاربران؛ خطر اصلی، فیشینگ هدفمند است](high/eu-academy-4daa6e.md)
 - [کمپین Gh0stRAT با جعل نرم‌افزار OhSoft oCam؛ توزیع احتمالی از راه SEO poisoning](high/gh0strat-ohsoft-ocam-seo-poisoning-b6f3a8.md)
