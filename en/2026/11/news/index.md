@@ -104,6 +104,7 @@ News
 - [Connected Intelligence for In-House Legal: AI as an Operational Enabler](informational/connected-intelligence-for-in-house-legal-ai-as-an-operational-e-d6fa2f.md)
 - [CVE-2026-100021: Linux Kernel Input Core Rejects Early EV_SYN Events](informational/cve-2026-100021-linux-kernel-input-core-rejects-early-ev-syn-eve-da0a1b.md)
 - [CVE-2026-100029: Linux sht4x Driver Jiffies Wraparound Can Stall Sensor Reads](informational/cve-2026-100029-linux-sht4x-driver-jiffies-wraparound-can-stall--73f8f5.md)
+- [CVE-2026-100033: Linux Kernel Alpha SMP flush_tlb_mm() Skips Local TLB Invalidation on Cross-mm Calls](informational/cve-2026-100033-linux-kernel-alpha-smp-flush-tlb-mm-skips-local--deb498.md)
 - [CVE-2026-138933: Linux Kernel DRM MSM DSI Reference Leak](informational/cve-2026-138933-linux-kernel-drm-msm-dsi-reference-leak-a19338.md)
 - [CVE-2026-139096: Linux Kernel Dual-Stack TCP Cleanup Flaw Can Produce Stale Flow-Label References](informational/cve-2026-139096-linux-kernel-dual-stack-tcp-cleanup-flaw-can-pro-607add.md)
 - [CVE-2026-139126: Linux Kernel Block Polling Flaw Causes Out-of-Bounds Read](informational/cve-2026-139126-linux-kernel-block-polling-flaw-causes-out-of-bo-5d169b.md)
