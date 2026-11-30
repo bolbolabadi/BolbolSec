@@ -59,6 +59,7 @@
 - [۱۳ طعمه ClickFix روی یک سایت WordPress نفوذشده؛ کاربران چگونه فرمان مخرب را اجرا میکنند؟](medium/clickfix-wordpress-4d23c4.md)
 - [حمله سایبری به College Board؛ افشای اطلاعات کاربران و اختلال در CSS Profile](medium/college-board-css-profile-5facdc.md)
 - [CVE-2026-137988؛ کنترل دسترسی ناکافی در SpeedyCache](medium/cve-2026-137988-speedycache-e6416d.md)
+- [CVE-2026-138400؛ تزریق SQL در itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-itsourcecode-stock-management-system-1-0-277faf.md)
 - [جعل تماس تلفنی و تصاحب حساب ابری؛ کمپین جدید مهندسی اجتماعی علیه سازمان‌های مالی، سلامت و حقوقی](medium/item-0cc3f7.md)
 - [نشت داده در اپلیکیشن مک‌دونالدز ژاپن؛ تهدید خرید، موقعیت و حریم خصوصی مشتریان](medium/item-440fc2.md)
 - [نشت داده در اپلیکیشن مک‌دونالد ژاپن؛ سوابق خرید و داده‌های مکانی در دسترس قرار گرفت](medium/item-c72170.md)
