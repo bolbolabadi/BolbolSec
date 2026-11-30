@@ -20,6 +20,7 @@ News
 
 - [Check Point Management Servers Hit in Global, Suspected AI-Assisted Campaign](medium/check-point-management-servers-hit-in-global-suspected-ai-assist-538626.md)
 - [College Board Cyberattack Exposes User Data and Disrupts CSS Profile Submissions](medium/college-board-cyberattack-exposes-user-data-and-disrupts-css-pro-c8d014.md)
+- [Com Vishing Campaign Turns Help-Desk Calls Into Cloud Data Theft](medium/com-vishing-campaign-turns-help-desk-calls-into-cloud-data-theft-6acbd1.md)
 - [EvilTokens Returns: Device-Code Phishing Targets Microsoft 365 Mailboxes After Takedown](medium/eviltokens-returns-device-code-phishing-targets-microsoft-365-ma-573a41.md)
 - [Octopus Payment Data Breach in Hong Kong: 30,000 Customer and Merchant Records Exfiltrated](medium/octopus-payment-data-breach-in-hong-kong-30-000-customer-and-mer-8a7645.md)
 - [pCloud Pass Breach Exposes Emails and Sparks 2FA Login Alerts—What Remains Unconfirmed](medium/pcloud-pass-breach-exposes-emails-and-sparks-2fa-login-alerts-wh-d271d7.md)
