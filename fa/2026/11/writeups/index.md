@@ -13,6 +13,7 @@
 
 ## اطلاع‌رسانی
 
+- [امنیت ایمیل ابری در ۲۰۲۶: انتخاب لایهای برای مقابله با فیشینگ، BEC و takeover حساب](informational/bec-takeover-0cb9e2.md)
 - [آسیب‌پذیری حریم خصوصی Bitcoin Core: اتصال نشانی کیف پول به IP با پرداختی کمتر از ۳۵ سنت](informational/bitcoin-core-ip-c37a67.md)
 - [حمله CAMEAR؛ وقتی مجوز دوربین، جایگزین میکروفون می‌شود](informational/camear-3e74e8.md)
 - [عامل‌های Claude می‌توانند از sandbox خارج شوند؛ اما خطر اصلی در طراحی محیط است](informational/claude-sandbox-2b0564.md)
