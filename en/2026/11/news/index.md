@@ -31,6 +31,7 @@ News
 
 - [Alert Queue Silence Is Not Safety: A Ransomware Crew's Streamer Test Exposes a Defender Visibility Gap](informational/alert-queue-silence-is-not-safety-a-ransomware-crew-s-streamer-t-1ffc3f.md)
 - [Clay Brings AI-Powered Sales Workflows to Codex and ChatGPT](informational/clay-brings-ai-powered-sales-workflows-to-codex-and-chatgpt-30687f.md)
+- [Cloudflare Expands Free Email Sending for Workers Users](informational/cloudflare-expands-free-email-sending-for-workers-users-e5f31b.md)
 - [College Board Confirms Data Breach After Unauthorized Password Changes](informational/college-board-confirms-data-breach-after-unauthorized-password-c-6e0d9e.md)
 - [Connected Intelligence for In-House Legal: AI as an Operational Enabler](informational/connected-intelligence-for-in-house-legal-ai-as-an-operational-e-d6fa2f.md)
 - [EU Academy Taken Offline After Commission Confirms User Data Exposure](informational/eu-academy-taken-offline-after-commission-confirms-user-data-exp-e15619.md)
