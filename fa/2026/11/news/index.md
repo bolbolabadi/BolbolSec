@@ -101,6 +101,7 @@
 - [حمله سایبری به pCloud Pass؛ نشانه‌های افشای ایمیل و تلاش‌های ورود](informational/pcloud-pass-31eac5.md)
 - [حفاظت از phishing صوتی در Microsoft Teams؛ سپری در برابر جعل عمیق هویت با هوش مصنوعی](informational/phishing-microsoft-teams-bcf25e.md)
 - [Picus در Frost Radar ۲۰۲۶: از شمارش CVE تا اولویت‌بندی واقعی ریسک](informational/picus-frost-radar-cve-64be23.md)
+- [ویندوز ۱۱ کم‌مصرف‌تر شد؛ کاهش نزدیک به ۹۰۰ مگابایتی مصرف RAM](informational/ram-883ab7.md)
 - [خودکارسازی پشتیبانی مشتری با Richpanel و مدل‌های OpenAI](informational/richpanel-openai-7b6b5e.md)
 - [مدل زبانی به‌تنهایی ابزار امنیت برنامه نمی‌شود؛ نگاهی به استدلال Semgrep درباره‌ی آینده‌ی AppSec در عصر عامل‌ها](informational/semgrep-appsec-8da10e.md)
 - [ShinyHunters شاید تغییر چهره داده باشد؛ گزارش تازه اوکتا از خوشه‌ای به نام INCEPTION](informational/shinyhunters-inception-0b3bf0.md)
