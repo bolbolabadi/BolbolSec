@@ -20,6 +20,7 @@
 - [آلودگی کانال رسمی Q-Dir و DesktopOK؛ نصبکنندههای دستکاریشده بدافزار Python را منتشر کردند](high/q-dir-desktopok-python-b6bc24.md)
 - [آسیبپذیری تزریق SQL در DIGIT Core v2.9؛ تهدیدی جدی برای دادههای سامانههای دولتی](high/sql-digit-core-v2-9-2bc75f.md)
 - [جاسوسی ایمیل با Turla Cereal در سرورهای Microsoft Exchange](high/turla-cereal-microsoft-exchange-11637d.md)
+- [Vmcloudoor؛ در پشتی ابری لینوکس با چهره‌ای شبیه ابزارهای معتبر](high/vmcloudoor-f26cd7.md)
 - [ZQAgent؛ در پشتی پایدار لینوکس که مسیر حمله ARTEX را به دسترسی طولانی‌مدت تبدیل می‌کند](high/zqagent-artex-a45752.md)
 
 ## متوسط
