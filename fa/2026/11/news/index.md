@@ -97,6 +97,7 @@
 - [SplitSecure و معماری تازه کنترل دسترسی: تقسیم اسرار، چالشهای اعتماد و مسیر پذیرش سازمانی](informational/splitsecure-fa3b30.md)
 - [دو دوره جدید امنیت سایبری Techonquer: VAPT و SOC](informational/techonquer-vapt-soc-8e4450.md)
 - [UMIX/86؛ وقتی یک 8088 با ۶۴۰ کیلوبایت RAM می‌خواهد وب‌سرور اینترنت باشد](informational/umix-86-8088-ram-cadd59.md)
+- [کمپین Volant Manticore و بدافزار KuboShell؛ تهدیدی هدفمند علیه هوافضا و سلامت](informational/volant-manticore-kuboshell-300a20.md)
 - [Volant Manticore و در پشتی KuboShell: جاسوسی سایبری با اتکا به IPFS](informational/volant-manticore-kuboshell-ipfs-78ff85.md)
 - [کمپین WeaveLotus؛ جاسوسی سایبری هدفمند در قلب جغرافیایی جنوب شرق آسیا](informational/weavelotus-653784.md)
 - [Windows Server 2028 و اختیاری‌شدن WoW64؛ کاهش سطح حمله با ریسک شکست سازگاری](informational/windows-server-2028-wow64-a032e9.md)
