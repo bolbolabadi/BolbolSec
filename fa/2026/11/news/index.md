@@ -5,6 +5,7 @@
 ## بحرانی
 
 - [افزونه جعلی وردپرس؛ دور زدن 2FA و آلودگی بازدیدکنندگان](high/2fa-240ef1.md)
+- [حمله فیشینگ هدفمند به کارکنان دولت اوکراین با Azalea Agent 1.21.3](high/azalea-agent-1-21-3-997708.md)
 - [کمپین BankWeaver: بدافزار جاوا در دل سامانه‌های بانکی Temenos](high/bankweaver-temenos-928eb8.md)
 - [افزونه مخرب Chrome و سرقت پیام‌های خوانده‌نشده Gmail با Remus Stealer](high/chrome-gmail-remus-stealer-218588.md)
 - [نفوذ به Cloud One نیروی هوایی آمریکا: رسیدن به لایه مدیریت ابر، خطر را از یک سامانه به یک زنجیره تبدیل می‌کند](high/cloud-one-be7933.md)
