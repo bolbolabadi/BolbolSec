@@ -43,6 +43,7 @@ News
 
 - [AI’s Future Is Not a Single Player’s Game](informational/ai-s-future-is-not-a-single-player-s-game-bf3c11.md)
 - [Alert Queue Silence Is Not Safety: A Ransomware Crew's Streamer Test Exposes a Defender Visibility Gap](informational/alert-queue-silence-is-not-safety-a-ransomware-crew-s-streamer-t-1ffc3f.md)
+- [Amateur Astronomers Use AI to Narrow the Search for Exoplanets](informational/amateur-astronomers-use-ai-to-narrow-the-search-for-exoplanets-d44ca0.md)
 - [Brand Protection in 2026: Security-Led and Legal-Led Buying Tracks Remain Distinct](informational/brand-protection-in-2026-security-led-and-legal-led-buying-track-e9d939.md)
 - [Cisco OpenAI Shirudo Brings AI-Generated eBPF Shields to Linux Servers](informational/cisco-openai-shirudo-brings-ai-generated-ebpf-shields-to-linux-s-4b09d0.md)
 - [Clay Brings AI-Powered Sales Workflows to Codex and ChatGPT](informational/clay-brings-ai-powered-sales-workflows-to-codex-and-chatgpt-30687f.md)
