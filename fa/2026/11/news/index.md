@@ -32,6 +32,7 @@
 
 ## اطلاع‌رسانی
 
+- [حمله سایبری به شبکه مشترک CIA و ODNI؛ یک رخداد پرابهام](informational/cia-odni-b9f011.md)
 - [وقتی هوش مصنوعی به کمک تیم‌های فروش می‌آید؛ داستان Clay و محصولات OpenAI](informational/clay-openai-a55cf8.md)
 - [نفوذ گزارش‌شده در Cloud One نیروی هوایی آمریکا؛ اثر عملیاتی و نکات پاسخ به رخداد](informational/cloud-one-369e54.md)
 - [نقطه کور صفحه مدیریت؛ خطر واقعی رخدادهای Cloud WAF و Azure API Management](informational/cloud-waf-azure-api-management-a4513f.md)
