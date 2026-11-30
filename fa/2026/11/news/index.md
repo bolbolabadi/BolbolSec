@@ -25,6 +25,7 @@
 - [تماس تلفنی جعلی، MFA را بی‌اثر کرد: کمپین Com-vishing علیه سلامت و مالی](high/mfa-com-vishing-e4df33.md)
 - [مهاجمان با تماس تلفنی، MFA را دور می‌زنند و به داده‌های Microsoft 365 دست پیدا می‌کنند](high/mfa-microsoft-365-a18776.md)
 - [بدافزار جعلی Minecraft Mod؛ سرقت توکن نشست و استقرار InfoStealer روی ویندوز](high/minecraft-mod-infostealer-32ae76.md)
+- [شبکه ۴۸۰ دامنه تبلیغاتی MoldyRoost؛ آیفونها را هدف سرقت عبارت بازیابی کیف پول قرار داد](high/moldyroost-dbecc4.md)
 - [Payload Ransomware: مسیر ورود با اعتبارنامه‌های سرقت‌شده و اختلال دامنه‌ای](high/payload-ransomware-70d285.md)
 - [کمپین PolinRider؛ آلودگی گسترده مخازن GitHub با loader پایتون](high/polinrider-github-loader-62c511.md)
 - [بدافزار PolinRider در Pull Requestهای GitHub؛ خطر برای زنجیره انتشار نرم‌افزار](high/polinrider-pull-request-github-550970.md)
