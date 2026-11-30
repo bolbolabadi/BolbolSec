@@ -9,6 +9,7 @@
 - [CVE-2026-138335: آسیب‌پذیری path traversal در cshum imagor](high/cve-2026-138335-path-traversal-cshum-imagor-31650f.md)
 - [نشت داده eCitizen کنیا؛ خطر گسترده برای هویت و تقلب مالی](high/ecitizen-d23aab.md)
 - [اختلال در EU Academy پس از افشای نام و ایمیل کاربران؛ خطر اصلی، فیشینگ هدفمند است](high/eu-academy-4daa6e.md)
+- [زیرساخت EvilTokens دوباره فعال شد؛ تهدید جدید برای حساب‌های Microsoft 365](high/eviltokens-microsoft-365-2f9bf0.md)
 - [کمپین Gh0stRAT با جعل نرم‌افزار OhSoft oCam؛ توزیع احتمالی از راه SEO poisoning](high/gh0strat-ohsoft-ocam-seo-poisoning-b6f3a8.md)
 - [بارگذارهای مخفی پایتون در GitHub؛ زنجیره تازه کمپین PolinRider](high/github-polinrider-0b8a48.md)
 - [نفوذ به GoodCloud و آلودگی روترهای GL.iNet؛ مسیر ابری بسته شد، اما پاک‌سازی دستگاه‌ها ادامه دارد](high/goodcloud-gl-inet-cf6d25.md)
