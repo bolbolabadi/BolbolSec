@@ -2,6 +2,10 @@
 
 Write-ups
 
+## Medium
+
+- [PerfektBlue Bluetooth Flaws Expose Volkswagen Infotainment Systems to Connected-Cabin Compromise](medium/perfektblue-bluetooth-flaws-expose-volkswagen-infotainment-syste-e38d2a.md)
+
 ## Informational
 
 - [AI-Augmented Discovery Could Outpace Remediation: Gartner Highlights the Need for Exposure Management](informational/ai-augmented-discovery-could-outpace-remediation-gartner-highlig-8fae75.md)
