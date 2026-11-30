@@ -1,0 +1,9 @@
+# Google Workspace MCP Servers Go Public: 5,000 Free Daily Calls Per App and What It Means for Agentic Access
+
+![Google Workspace MCP Servers Go Public: 5,000 Free Daily Calls Per App and What It Means for Agentic Access](google-workspace-mcp-servers-go-public-5-000-free-daily-calls-pe-cd0714.png)
+
+Google is rolling out its Google Workspace MCP servers to all user tiers, from personal accounts to business teams, granting 5,000 free daily calls per supported application on a per-Google-Cloud-project basis. The initial launch spans eight Workspace apps — Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks — with Google Keep planned for later. The release also introduces an official command-line tool, gwscli, built for terminals, virtual machines, and containers with agent-oriented command discovery and structured output. Personal accounts can use a streamlined setup path that creates a private OAuth client, while the Standard tier needs no billing account or credit card. Google plans to launch a paid Scaled tier with no free quota on April 1, 2027. This is a product-access announcement rather than a vulnerability disclosure: no CVE, flaw, exploit, or malicious campaign is identified. The security-relevant surface is the OAuth grant and the agent's tool permissions, where overbroad scopes, prompt injection through ingested content, credential mishandling, and quota exhaustion become the practical risks to manage.
+
+[Full story](https://bolbolabadi.ir/en/news-article.php?slug=google-workspace-mcp-servers-go-public-5-000-free-daily-calls-pe-cd0714)
+
+#GoogleWorkspace #MCP #AI_Agents #OAuth_Security #PromptInjection #CloudSecurity
