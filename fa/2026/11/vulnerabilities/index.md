@@ -22,5 +22,6 @@
 
 ## Critical
 
+- [دور زدن احراز هویت در Bytebase DBHub با امتیاز CVSS 9.8](critical/bytebase-dbhub-cvss-9-8-72d024.md)
 - [LM Studio زیر تیغ؛ یک شِمای MCP مخرب، کد دلخواه را اجرا می‌کند](critical/lm-studio-mcp-620a8f.md)
 - [آسیب‌پذیری روز صفر در PHPSandbox محصول Super Magic؛ خطر اجرای کد از راه دور](critical/phpsandbox-super-magic-6f974d.md)
