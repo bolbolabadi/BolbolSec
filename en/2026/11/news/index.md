@@ -44,6 +44,7 @@ News
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
 - [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
 - [Suzlon Energy Cyberattack: Corporate Disclosure Leaves the OT Question Unanswered](informational/suzlon-energy-cyberattack-corporate-disclosure-leaves-the-ot-que-840326.md)
+- [Techonquer Announces Live VAPT and SOC Training Cohorts](informational/techonquer-announces-live-vapt-and-soc-training-cohorts-c00f28.md)
 - [Trojanized Q-Dir and DesktopOK Downloads Turn Official Software Distribution into an Attack Channel](informational/trojanized-q-dir-and-desktopok-downloads-turn-official-software--48dcfc.md)
 - [US Air Force Cloud One Breach Highlights Rising Risk to Defense Cloud Workloads](informational/us-air-force-cloud-one-breach-highlights-rising-risk-to-defense--a3a9be.md)
 - [Volant Manticore’s KuboShell Backdoor Brings IPFS Into Targeted Espionage Operations](informational/volant-manticore-s-kuboshell-backdoor-brings-ipfs-into-targeted--fe7449.md)
