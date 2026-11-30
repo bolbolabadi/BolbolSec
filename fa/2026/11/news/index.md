@@ -106,6 +106,7 @@
 - [CVE-2026-138863؛ کاهش ناخواسته حافظه در MGLRU و نقض memory.min](informational/cve-2026-138863-mglru-memory-min-de3c24.md)
 - [CVE-2026-139096؛ اشکال ترتیب مقداردهی در پذیرش TCP دو‌پشته‌ای لینوکس](informational/cve-2026-139096-tcp-a18b3e.md)
 - [CVE-2026-139126: اعتبارسنجی ناقص cookie در blk_mq_poll() هسته لینوکس](informational/cve-2026-139126-cookie-blk-mq-poll-a7a16c.md)
+- [CVE-2026-139609؛ بررسی کندی تأیید برنامه‌های BPF در هسته لینوکس](informational/cve-2026-139609-bpf-8434e7.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
