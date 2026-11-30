@@ -37,6 +37,7 @@ News
 
 ## Medium
 
+- [13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Build-Time Malware Traps](medium/13-malicious-nuget-packages-turn-fake-net-job-assessments-into-b-41f836.md)
 - [Autonomous AI Agents Accelerate Credential Theft and Lateral Movement After Web Compromise](medium/autonomous-ai-agents-accelerate-credential-theft-and-lateral-mov-08fbc2.md)
 - [Azalea Agent Targets Ukrainian Government Staff Through Five-Stage In-Memory Phishing Chain](medium/azalea-agent-targets-ukrainian-government-staff-through-five-sta-aa904a.md)
 - [Check Point Management Servers Hit in Global, Suspected AI-Assisted Campaign](medium/check-point-management-servers-hit-in-global-suspected-ai-assist-538626.md)
