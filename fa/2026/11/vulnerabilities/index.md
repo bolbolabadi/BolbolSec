@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [آسیب‌پذیری اجرای کد از راه دور در iTerm2 با نمایش فایل‌های ساختگی](high/iterm2-4c902c.md)
 - [تزریق SQL در WHMCS؛ خطر افشای داده مشتریان و هش رمز مدیران بدون نیاز به ورود](high/sql-whmcs-3c3780.md)
 - [سرریز بافر در talkd؛ تهدید روز صفر برای انکار سرویس در GNU Inetutils](high/talkd-gnu-inetutils-441542.md)
 - [آسیب‌پذیری روز صفر در درایور بلندگوی Texas Instruments؛ ارتقای سطح دسترسی به کرنل](high/texas-instruments-c4a587.md)
