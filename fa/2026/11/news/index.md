@@ -6,6 +6,7 @@
 
 - [نشت داده eCitizen کنیا؛ خطر گسترده برای هویت و تقلب مالی](high/ecitizen-d23aab.md)
 - [اختلال در EU Academy پس از افشای نام و ایمیل کاربران؛ خطر اصلی، فیشینگ هدفمند است](high/eu-academy-4daa6e.md)
+- [افزونه جعلی Google Sheets در Chrome؛ مسیر تازه سرقت ایمیل و کد تأیید با Remus Stealer](high/google-sheets-chrome-remus-stealer-985ebd.md)
 - [هشدار تلگرام به کاربران آیفون: باز کردن یک وب‌سایت می‌تواند آیفون قدیمی را از کار بیندازد](high/item-67920d.md)
 - [آلودگی کانال رسمی Q-Dir و DesktopOK؛ نصبکنندههای دستکاریشده بدافزار Python را منتشر کردند](high/q-dir-desktopok-python-b6bc24.md)
 
