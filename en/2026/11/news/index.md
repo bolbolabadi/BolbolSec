@@ -14,6 +14,7 @@ News
 - [Com-Affiliated Hackers Use Vishing to Hijack Cloud Accounts Across Targeted Industries](high/com-affiliated-hackers-use-vishing-to-hijack-cloud-accounts-acro-569f20.md)
 - [Compromised WordPress Site Carries 13 ClickFix Traps Across Three Malware Kits](high/compromised-wordpress-site-carries-13-clickfix-traps-across-thre-a1391a.md)
 - [CVE-2026-138335: Path Traversal in cshum imagor File Storage](high/cve-2026-138335-path-traversal-in-cshum-imagor-file-storage-162718.md)
+- [CVE-2026-139990: Unauthenticated SQL Injection in GLPI Planning](high/cve-2026-139990-unauthenticated-sql-injection-in-glpi-planning-01ecf8.md)
 - [CyberStrikeAI Intrusion Exposes 3,392 User Sessions, SSH Keys, and CI/CD Secrets](high/cyberstrikeai-intrusion-exposes-3-392-user-sessions-ssh-keys-and-3e26ec.md)
 - [Fake Google Sheets Extension Turns Remus Stealer into a Gmail Interceptor](high/fake-google-sheets-extension-turns-remus-stealer-into-a-gmail-in-d9cfc1.md)
 - [Five Years Inside Bulgaria's Document-Exchange Network: 130 GB of State Records Exfiltrated](high/five-years-inside-bulgaria-s-document-exchange-network-130-gb-of-0b654e.md)
