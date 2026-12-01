@@ -25,6 +25,7 @@ News
 - [CVE-2026-138846: Off-by-One Boundary Check in Linux Kernel vfio/mlx5 Drops Reports in the Final recv_buf Slot](informational/cve-2026-138846-off-by-one-boundary-check-in-linux-kernel-vfio-m-c8c74b.md)
 - [CVE-2026-138869: Linux Kernel md Driver Race Exposes Half-Initialized Array Object](informational/cve-2026-138869-linux-kernel-md-driver-race-exposes-half-initial-aa24cc.md)
 - [CVE-2026-138905: Linux Kernel VICODEC NULL Pointer Dereference in Compressed-Frame Handling](informational/cve-2026-138905-linux-kernel-vicodec-null-pointer-dereference-in-fa778e.md)
+- [CVE-2026-138988: Stale OF Clock Provider in Linux Kernel Marvell MMP Camera Driver](informational/cve-2026-138988-stale-of-clock-provider-in-linux-kernel-marvell--ac3a19.md)
 - [CVE-2026-139337: Linux IMA kexec parser reads beyond persisted buffer](informational/cve-2026-139337-linux-ima-kexec-parser-reads-beyond-persisted-bu-fa90b3.md)
 - [CVE-2026-139347: Linux Kernel ublk Zone Reporting Hands Duplicate Indexes to Userspace](informational/cve-2026-139347-linux-kernel-ublk-zone-reporting-hands-duplicate-959d0c.md)
 - [CVE-2026-139381: Linux Bluetooth L2CAP Locking Race](informational/cve-2026-139381-linux-bluetooth-l2cap-locking-race-29e20c.md)
