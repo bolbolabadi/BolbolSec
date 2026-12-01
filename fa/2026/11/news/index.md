@@ -101,6 +101,7 @@
 ## اطلاع‌رسانی
 
 - [Algo VPN؛ مروری امنیتی بر پیکربندی و ریسک‌های عملیاتی](informational/algo-vpn-028ff1.md)
+- [Chaos Toolkit در گذر از ابزار مهندسی آشوب تا ریسک عملیاتی: چه چیزی واقعاً می‌دانیم](informational/chaos-toolkit-020837.md)
 - [حمله سایبری به شبکه مشترک CIA و ODNI؛ یک رخداد پرابهام](informational/cia-odni-b9f011.md)
 - [Claude Ship از راه رسید؛ بازبینی، اصلاح و تأیید pull requestها با کمک Claude Code](informational/claude-ship-pull-request-claude-code-3f4250.md)
 - [وقتی هوش مصنوعی به کمک تیم‌های فروش می‌آید؛ داستان Clay و محصولات OpenAI](informational/clay-openai-a55cf8.md)
