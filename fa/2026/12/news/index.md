@@ -83,6 +83,7 @@
 - [CVE-2026-139542؛ رقابت زمانی در PPL کرنل لینوکس و خطر ارجاع اشاره‌گر NULL](informational/cve-2026-139542-ppl-null-c86ce0.md)
 - [CVE-2026-139546؛ رقابت زمانی در جداول SMMUv3 هسته Linux](informational/cve-2026-139546-smmuv3-linux-cc4897.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
+- [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [گوگل خروج مستقل از آموزش هوش مصنوعی را فعال کرد؛ تاریخچه جستوجو میماند](informational/item-cd4912.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
