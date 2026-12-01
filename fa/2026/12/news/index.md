@@ -34,6 +34,7 @@
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
 - [CVE-2026-140038: پوشه موقت قابل پیش‌بینی در gprofng از binutils و خطر بازنویسی فایل از راه پیوند نمادین](medium/cve-2026-140038-gprofng-binutils-8ead0f.md)
 - [CVE-2026-140052؛ افشای اطلاعات از راه دور در g-mr SmartCall](medium/cve-2026-140052-g-mr-smartcall-6eb92e.md)
+- [CVE-2026-140132: مسیر‌پیمایی در بازیابی پشتیبان engigu baihu-panel — از کجا ضعف است و چه باید کرد](medium/cve-2026-140132-engigu-baihu-panel-ad1bfa.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-86848: نوشتن خارج از محدوده در vhost-crypto مربوط به DPDK با سوءاستفاده از رقابت زمان بررسی/زمان استفاده](medium/cve-2026-86848-vhost-crypto-dpdk-267597.md)
