@@ -21,6 +21,7 @@ News
 
 ## Informational
 
+- [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [CVE-2026-138823: Linux udlfb Driver Error-Handling Flaw Can Trigger a Kernel Crash](informational/cve-2026-138823-linux-udlfb-driver-error-handling-flaw-can-trigg-72c7b5.md)
 - [CVE-2026-138846: Off-by-One Boundary Check in Linux Kernel vfio/mlx5 Drops Reports in the Final recv_buf Slot](informational/cve-2026-138846-off-by-one-boundary-check-in-linux-kernel-vfio-m-c8c74b.md)
 - [CVE-2026-138869: Linux Kernel md Driver Race Exposes Half-Initialized Array Object](informational/cve-2026-138869-linux-kernel-md-driver-race-exposes-half-initial-aa24cc.md)
