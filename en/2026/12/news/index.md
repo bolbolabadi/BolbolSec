@@ -41,6 +41,7 @@ News
 - [CVE-2026-139481: Linux STMMAC Driver Contains Theoretical TX Coalescing Race and Division-by-Zero](informational/cve-2026-139481-linux-stmmac-driver-contains-theoretical-tx-coal-14a9c3.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
+- [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 
 ## Critical
 
