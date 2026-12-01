@@ -44,6 +44,7 @@
 
 ## اطلاع‌رسانی
 
+- [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
 - [CVE-2026-138823: رفع اشکال ارجاع اشاره‌گر تهی در درایور udlfb هسته لینوکس](informational/cve-2026-138823-udlfb-d8b0e3.md)
 - [CVE-2026-138846: خطای مرز در `vfio/mlx5` و پیام‌هایی که در آخرین شیار بافر گم می‌شوند](informational/cve-2026-138846-vfio-mlx5-6184ab.md)
 - [CVE-2026-138869: یک race condition در زیرسیستم md هسته لینوکس که فعلاً فقط هشدار تولید می‌کند](informational/cve-2026-138869-race-condition-md-b052a5.md)
