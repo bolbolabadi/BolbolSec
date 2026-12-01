@@ -16,6 +16,7 @@ News
 
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
 - [CVE-2026-139403: Linux Kernel hisi_acc_vfio_pci Reset Path NULL Dereference](low/cve-2026-139403-linux-kernel-hisi-acc-vfio-pci-reset-path-null-d-c27ae7.md)
+- [CVE-2026-139997: React Router Open Redirect Enables Phishing Through Loader and Action Responses](low/cve-2026-139997-react-router-open-redirect-enables-phishing-thro-bf1c29.md)
 
 ## Informational
 
