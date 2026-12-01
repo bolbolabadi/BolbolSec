@@ -88,6 +88,7 @@ News
 ## Low
 
 - [CVE-2026-100019: Linux cgroup.kill Can Leave Container Threads Running](low/cve-2026-100019-linux-cgroup-kill-can-leave-container-threads-ru-8f2aef.md)
+- [CVE-2026-137029: Enclave OS Mini Zero-Counter Blind Spot Bypasses FIDO2 Clone Detection](low/cve-2026-137029-enclave-os-mini-zero-counter-blind-spot-bypasses-43cbd3.md)
 - [CVE-2026-138440: SkeekS CMS Email-Code Authentication Rate-Limiting Flaw](low/cve-2026-138440-skeeks-cms-email-code-authentication-rate-limiti-949922.md)
 - [CVE-2026-139320: Linux eBPF verifier misreads 64-bit BPF_JSET masks on 32-bit kernels](low/cve-2026-139320-linux-ebpf-verifier-misreads-64-bit-bpf-jset-mas-229867.md)
 - [CVE-2026-139507: Linux Kernel OCFS2 Xattr Bucket Validation Fixes Address False Corruption on 512-Byte Blocks](low/cve-2026-139507-linux-kernel-ocfs2-xattr-bucket-validation-fixes-8adcc2.md)
