@@ -6,6 +6,10 @@
 
 - [CVE-2026-125019؛ ارتقای امتیازات مدیر واگذارشده در Kong Gateway Enterprise](high/cve-2026-125019-kong-gateway-enterprise-16480e.md)
 
+## متوسط
+
+- [نشت اطلاعات دانشجویان در پی حمله سایبری Turnitin؛ آنچه مشخص و نامشخص است](medium/turnitin-e9c0ed.md)
+
 ## اطلاع‌رسانی
 
 - [CVE-2026-138846: خطای مرز در `vfio/mlx5` و پیام‌هایی که در آخرین شیار بافر گم می‌شوند](informational/cve-2026-138846-vfio-mlx5-6184ab.md)
