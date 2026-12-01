@@ -5,6 +5,7 @@
 ## بحرانی
 
 - [CVE-2026-125019؛ ارتقای امتیازات مدیر واگذارشده در Kong Gateway Enterprise](high/cve-2026-125019-kong-gateway-enterprise-16480e.md)
+- [CVE-2026-125089؛ پاسخ اشتباه از حافظه نهان در mutationهای GraphQL کونگ](high/cve-2026-125089-mutation-graphql-cc6969.md)
 
 ## متوسط
 
