@@ -76,6 +76,7 @@ News
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
+- [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
 - [OpenJPEG 2.3.0 Memory-Exhaustion Denial of Service Highlights the Importance of Decoder Resource Controls](informational/openjpeg-2-3-0-memory-exhaustion-denial-of-service-highlights-th-ab7c61.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
 
