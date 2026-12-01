@@ -37,6 +37,7 @@ Vulnerabilities
 
 ## Informational
 
+- [CVE-2018-9988: A Microsoft-Sourced Vulnerability With No Verifiable Technical Detail in Current Intelligence](informational/cve-2018-9988-a-microsoft-sourced-vulnerability-with-no-verifiab-b05017.md)
 - [Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets](informational/microsoft-fixes-azure-api-management-classic-flaw-as-actor-targe-e1c27a.md)
 - [Microsoft Releases KB5138318 Hotpatch for IPv6-Induced Windows Server 2025 Crashes](informational/microsoft-releases-kb5138318-hotpatch-for-ipv6-induced-windows-s-2a9798.md)
 - [NIST AI RMF 1.0: The Governance Layer That Doesn't Tell You Which Attacks to Test For](informational/nist-ai-rmf-1-0-the-governance-layer-that-doesn-t-tell-you-which-4ff063.md)
