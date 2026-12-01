@@ -21,6 +21,7 @@
 - [عامل‌های Claude می‌توانند از sandbox خارج شوند؛ اما خطر اصلی در طراحی محیط است](informational/claude-sandbox-2b0564.md)
 - [اعتبارسنجی کنترل‌های امنیتی؛ حلقه‌ای که کارایی واقعی CTEM را نشان می‌دهد](informational/ctem-04207c.md)
 - [راهنمای خرید Digital Risk Protection در ۲۰۲۶؛ پایش کافی نیست، اقدام اصلاحی مهم است](informational/digital-risk-protection-fa3f50.md)
+- [efiXplorer؛ دستیار تحلیل فریم‌ور UEFI در مسیر مهندسی معکوس](informational/efixplorer-uefi-92e136.md)
 - [GAP-Burp-Extension نسخه 6.3: ابزاری برای کشف پارامتر‌های پنهان در آزمون نفوذ](informational/gap-burp-extension-6-3-2c11d8.md)
 - [طراحی پروتئین با GPT‑6؛ از استدلال عمومی تا اتصال آزمایشگاهی](informational/gpt-6-923d31.md)
 - [پویش ایمن در شبکه‌های صنعتی با icsScanner؛ شناخت تجهیز پیش از ارسال هر درخواست](informational/icsscanner-937dd5.md)
