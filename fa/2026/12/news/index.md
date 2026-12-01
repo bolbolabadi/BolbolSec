@@ -11,6 +11,7 @@
 - [CVE-2026-139989: آسیب‌پذیری تزریق قالب Jinja2 در کتابخانه‌ی languagemodels 1.0.0](high/cve-2026-139989-jinja2-languagemodels-1-0-0-b6696b.md)
 - [CVE-2026-140002 و CVE-2026-140015؛ خطر فرسایش حافظه در websocket-driver](high/cve-2026-140002-cve-2026-140015-websocket-driver-1c25d9.md)
 - [CVE-2026-140003: یک هدر مخرب WebSocket می‌تواند سرویس شما را در چند ثانیه متوقف کند](high/cve-2026-140003-websocket-cf4b45.md)
+- [CVE-2026-140009 در ws؛ انکار سرویس با انبوه‌شدن پاسخ‌های Pong](high/cve-2026-140009-ws-pong-a401b3.md)
 - [CVE-2026-140010؛ قفل شدن CPU در html-minifier با ورودی HTML طولانی](high/cve-2026-140010-cpu-html-minifier-html-774eb0.md)
 - [CVE-2026-140011؛ خطر خاموش فشرده‌سازی WebSocket و خستگی حافظه در Ruby](high/cve-2026-140011-websocket-ruby-a320ef.md)
 - [CVE-2026-140095؛ خطر انکار سرویس در python-semver پیش از 3.1.3](high/cve-2026-140095-python-semver-3-1-3-dfe83a.md)
