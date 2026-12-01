@@ -5,6 +5,7 @@ News
 ## High
 
 - [CVE-2026-125019: Kong Gateway RBAC Flaw Enables Administrative Privilege Escalation](high/cve-2026-125019-kong-gateway-rbac-flaw-enables-administrative-pr-d35387.md)
+- [CVE-2026-125089: Kong GraphQL Caching Flaw Can Silently Drop Mutations](high/cve-2026-125089-kong-graphql-caching-flaw-can-silently-drop-muta-1afad9.md)
 - [CVE-2026-140011: Ruby WebSocket Compression Flaw Enables Memory Exhaustion](high/cve-2026-140011-ruby-websocket-compression-flaw-enables-memory-e-9dc205.md)
 
 ## Medium
