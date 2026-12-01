@@ -70,6 +70,7 @@
 - [CVE-2026-139456؛ اصلاح ردیابی اشاره‌گرهای پشته در BPF هسته Linux](informational/cve-2026-139456-bpf-linux-e0589d.md)
 - [CVE-2026-139459؛ بررسی اشاره‌گر آزادشده در زیرسیستم PCI/P2PDMA هسته لینوکس](informational/cve-2026-139459-pci-p2pdma-3f05ba.md)
 - [CVE-2026-139469؛ نوشتن خارج از محدوده بافر در ALSA هسته Linux](informational/cve-2026-139469-alsa-linux-a739e9.md)
+- [CVE-2026-139479؛ اصلاح use-after-free در درایور صوتی ALSA هسته Linux](informational/cve-2026-139479-use-after-free-alsa-linux-efc290.md)
 - [CVE-2026-139481؛ بررسی رقابت داده و تقسیم بر صفر در درایور stmmac هسته لینوکس](informational/cve-2026-139481-stmmac-688611.md)
 - [CVE-2026-139496؛ اختلال در جدا‌شدن درایور Wi-Fi لینوکس با MT7921AU](informational/cve-2026-139496-wi-fi-mt7921au-627367.md)
 - [CVE-2026-139497؛ خطای هم‌زمانی در مسیر بازنشانی درایور Wi-Fi mt76](informational/cve-2026-139497-wi-fi-mt76-72870c.md)
