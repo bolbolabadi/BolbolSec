@@ -16,6 +16,7 @@ News
 
 ## Medium
 
+- [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
 - [CVE-2026-139857: Cross-Site Scripting in Dromara Jpom Web Console With Public Exploit](medium/cve-2026-139857-cross-site-scripting-in-dromara-jpom-web-console-c9f653.md)
 - [CVE-2026-139886: Improper Authorization in ApodexAI FrontierAgent's PermissionStore.load](medium/cve-2026-139886-improper-authorization-in-apodexai-frontieragent-c71461.md)
 - [CVE-2026-139893: Remote Information Disclosure in 0xERR0R blocky Debug Handler](medium/cve-2026-139893-remote-information-disclosure-in-0xerr0r-blocky--7adbe1.md)
