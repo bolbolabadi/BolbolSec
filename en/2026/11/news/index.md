@@ -164,6 +164,7 @@ News
 - [Daniel Miessler's "Current Stack": A Weekly Inventory of the Tools Behind an AI-Assisted Workflow](informational/daniel-miessler-s-current-stack-a-weekly-inventory-of-the-tools--5afa48.md)
 - [Dark Web Monitoring in 2026: Choosing Coverage Over Alert Volume](informational/dark-web-monitoring-in-2026-choosing-coverage-over-alert-volume-110e8f.md)
 - [DOJ Indictment Exposes Ransomware Recovery Fraud as a Second-Stage Extortion Risk](informational/doj-indictment-exposes-ransomware-recovery-fraud-as-a-second-sta-ae4359.md)
+- [DriveLife-PsTrojan: Examining a Self-Propagating PowerShell Loader](informational/drivelife-pstrojan-examining-a-self-propagating-powershell-loade-c7243e.md)
 - [EU Academy Taken Offline After Commission Confirms User Data Exposure](informational/eu-academy-taken-offline-after-commission-confirms-user-data-exp-e15619.md)
 - [Exposed AWS Credentials in AI Prompts Enable Rapid Cloud Reconnaissance](informational/exposed-aws-credentials-in-ai-prompts-enable-rapid-cloud-reconna-a682fc.md)
 - [FinCEN Takes Systems Offline Following Unauthorized Intrusion](informational/fincen-takes-systems-offline-following-unauthorized-intrusion-59a4e0.md)
