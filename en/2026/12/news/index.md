@@ -59,6 +59,7 @@ News
 - [CVE-2026-139456: Linux Kernel eBPF Verifier Mishandles Atomic Stack Spill Tracking](informational/cve-2026-139456-linux-kernel-ebpf-verifier-mishandles-atomic-sta-557173.md)
 - [CVE-2026-139459: Linux PCI P2PDMA Use-After-Free Exposes a Concurrency Race](informational/cve-2026-139459-linux-pci-p2pdma-use-after-free-exposes-a-concur-431412.md)
 - [CVE-2026-139481: Linux STMMAC Driver Contains Theoretical TX Coalescing Race and Division-by-Zero](informational/cve-2026-139481-linux-stmmac-driver-contains-theoretical-tx-coal-14a9c3.md)
+- [CVE-2026-139542: Linux Kernel md/RAID5 PPL Race Condition Triggers NULL Pointer Dereference](informational/cve-2026-139542-linux-kernel-md-raid5-ppl-race-condition-trigger-9cb248.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
