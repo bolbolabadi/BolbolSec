@@ -14,3 +14,7 @@ News
 ## Low
 
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
+
+## Informational
+
+- [CVE-2026-138846: Off-by-One Boundary Check in Linux Kernel vfio/mlx5 Drops Reports in the Final recv_buf Slot](informational/cve-2026-138846-off-by-one-boundary-check-in-linux-kernel-vfio-m-c8c74b.md)
