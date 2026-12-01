@@ -14,6 +14,7 @@ News
 - [CVE-2026-140010: Quadratic ReDoS in HTML Minifier and HTML Minifier Next via Ambiguous Ignore-Block Patterns](high/cve-2026-140010-quadratic-redos-in-html-minifier-and-html-minifi-591f13.md)
 - [CVE-2026-140011: Ruby WebSocket Compression Flaw Enables Memory Exhaustion](high/cve-2026-140011-ruby-websocket-compression-flaw-enables-memory-e-9dc205.md)
 - [CVE-2026-140095: ReDoS in python-semver Lets Crafted Version Strings Monopolize the Python Process](high/cve-2026-140095-redos-in-python-semver-lets-crafted-version-stri-b42c15.md)
+- [CVE-2026-140129: Public Exploit Targets Tenda CP3 RTSP Service](high/cve-2026-140129-public-exploit-targets-tenda-cp3-rtsp-service-5f107b.md)
 
 ## Medium
 
