@@ -23,6 +23,7 @@ Write-ups
 - [Cloud Email Security in 2026: Why API-Native, Post-Delivery Defense Is Reshaping the Market](informational/cloud-email-security-in-2026-why-api-native-post-delivery-defens-0fbd5e.md)
 - [Credential Remediation Is Slow When You Don't Know What Will Break](informational/credential-remediation-is-slow-when-you-don-t-know-what-will-bre-8354b7.md)
 - [Digital Risk Protection in 2026: Why Takedown Capability Matters More Than Alert Volume](informational/digital-risk-protection-in-2026-why-takedown-capability-matters--942318.md)
+- [efiXplorer Expands Automated UEFI Firmware Analysis in IDA](informational/efixplorer-expands-automated-uefi-firmware-analysis-in-ida-56f5a3.md)
 - [Frogy 2.0 and Orbis: Automated Attack-Surface Discovery Enters the Reconnaissance Toolkit](informational/frogy-2-0-and-orbis-automated-attack-surface-discovery-enters-th-beeb48.md)
 - [GAP-Burp-Extension v6.3 Expands Parameter and Endpoint Discovery](informational/gap-burp-extension-v6-3-expands-parameter-and-endpoint-discovery-2becc5.md)
 - [GPT‑6 Models Show Intrinsic Protein-Design Capabilities in Early Lab Testing](informational/gpt-6-models-show-intrinsic-protein-design-capabilities-in-early-1ba328.md)
