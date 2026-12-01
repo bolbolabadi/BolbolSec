@@ -110,6 +110,7 @@ News
 - [AI Security Starts Before the Model: Safeguarding the Data That Powers It](informational/ai-security-starts-before-the-model-safeguarding-the-data-that-p-5fd680.md)
 - [AI Steps Into the Podium: Human Scarcity and the New Economics of Skill](informational/ai-steps-into-the-podium-human-scarcity-and-the-new-economics-of-254d2e.md)
 - [Alert Queue Silence Is Not Safety: A Ransomware Crew's Streamer Test Exposes a Defender Visibility Gap](informational/alert-queue-silence-is-not-safety-a-ransomware-crew-s-streamer-t-1ffc3f.md)
+- [Algo VPN Enters KitPloit Catalog as a Modern, Automation-Focused VPN Deployment Option](informational/algo-vpn-enters-kitploit-catalog-as-a-modern-automation-focused--949c67.md)
 - [Alleged Office Bugging Case Highlights Insider-Enabled Physical Surveillance Risk](informational/alleged-office-bugging-case-highlights-insider-enabled-physical--ea5ebd.md)
 - [Amateur Astronomers Use AI to Narrow the Search for Exoplanets](informational/amateur-astronomers-use-ai-to-narrow-the-search-for-exoplanets-d44ca0.md)
 - [Beyond Annual Pentests: Building a Continuous Offensive Security Program](informational/beyond-annual-pentests-building-a-continuous-offensive-security--9c2da1.md)
