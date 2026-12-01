@@ -38,6 +38,7 @@ News
 - [CVE-2026-99916: Linux Kernel Page-Cache Flaw Can Expose Stale File Data](medium/cve-2026-99916-linux-kernel-page-cache-flaw-can-expose-stale-fil-5054be.md)
 - [DPDK vhost-crypto TOCTOU Flaw Enables Guest-Triggered Out-of-Bounds Write](medium/dpdk-vhost-crypto-toctou-flaw-enables-guest-triggered-out-of-bou-e82e7c.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
+- [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
 
 ## Low
