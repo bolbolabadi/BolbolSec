@@ -70,6 +70,7 @@ News
 - [CVE-2026-139456: Linux Kernel eBPF Verifier Mishandles Atomic Stack Spill Tracking](informational/cve-2026-139456-linux-kernel-ebpf-verifier-mishandles-atomic-sta-557173.md)
 - [CVE-2026-139459: Linux PCI P2PDMA Use-After-Free Exposes a Concurrency Race](informational/cve-2026-139459-linux-pci-p2pdma-use-after-free-exposes-a-concur-431412.md)
 - [CVE-2026-139469: Linux Kernel ALSA line6 Out-of-Bounds Write in line6_capture_copy()](informational/cve-2026-139469-linux-kernel-alsa-line6-out-of-bounds-write-in-l-24da6b.md)
+- [CVE-2026-139479: Linux ALSA HDA Jack-Gating Use-After-Free Resolved Upstream](informational/cve-2026-139479-linux-alsa-hda-jack-gating-use-after-free-resolv-6a04ab.md)
 - [CVE-2026-139481: Linux STMMAC Driver Contains Theoretical TX Coalescing Race and Division-by-Zero](informational/cve-2026-139481-linux-stmmac-driver-contains-theoretical-tx-coal-14a9c3.md)
 - [CVE-2026-139496: Linux Kernel mt76 USB Teardown Bug Fixed by Reordering MCU Shutdown](informational/cve-2026-139496-linux-kernel-mt76-usb-teardown-bug-fixed-by-reor-b2bf81.md)
 - [CVE-2026-139497: Linux mt76 Wi-Fi Driver Teardown Race in mt76_reset_device()](informational/cve-2026-139497-linux-mt76-wi-fi-driver-teardown-race-in-mt76-re-5961eb.md)
