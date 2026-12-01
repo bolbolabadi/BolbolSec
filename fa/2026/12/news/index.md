@@ -11,6 +11,7 @@
 ## متوسط
 
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
+- [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
