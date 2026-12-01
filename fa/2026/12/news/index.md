@@ -33,6 +33,7 @@
 - [CVE-2026-139425؛ خطر هم‌زمانی در پاک‌سازی درخواست‌های مدیریتی Wi‑Fi در درایور ath11k](informational/cve-2026-139425-wi-fi-ath11k-902985.md)
 - [CVE-2026-139431؛ بررسی خطای double list add در btrfs zoned](informational/cve-2026-139431-double-list-add-btrfs-zoned-7b7a97.md)
 - [CVE-2026-139446: نقص چرخه عمر در RDMA/mlx5 هسته لینوکس](informational/cve-2026-139446-rdma-mlx5-778c82.md)
+- [CVE-2026-139451؛ خطای هم‌زمانی در به‌روزرسانی PLT هسته Linux روی arm64](informational/cve-2026-139451-plt-linux-arm64-45b8df.md)
 - [CVE-2026-139456؛ اصلاح ردیابی اشاره‌گرهای پشته در BPF هسته Linux](informational/cve-2026-139456-bpf-linux-e0589d.md)
 - [CVE-2026-139481؛ بررسی رقابت داده و تقسیم بر صفر در درایور stmmac هسته لینوکس](informational/cve-2026-139481-stmmac-688611.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
