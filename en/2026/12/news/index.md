@@ -22,6 +22,7 @@ News
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
 - [CVE-2026-118699: Configuration-Gated Stored XSS in WP Express Checkout](medium/cve-2026-118699-configuration-gated-stored-xss-in-wp-express-che-07113a.md)
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
+- [CVE-2026-126783: Predictable Tokens Enable Session Hijacking in Fortra Globalscape EFT](medium/cve-2026-126783-predictable-tokens-enable-session-hijacking-in-f-d5de6a.md)
 - [CVE-2026-129977: Net::PublicSuffixList Wildcard Parsing Returns Suffixes One Label Too Short](medium/cve-2026-129977-net-publicsuffixlist-wildcard-parsing-returns-su-ee0d91.md)
 - [CVE-2026-129979: Net::PublicSuffixList IDNA Bypass Lets Internationalized Public Suffixes Slip Past Validation](medium/cve-2026-129979-net-publicsuffixlist-idna-bypass-lets-internatio-927f06.md)
 - [CVE-2026-139857: Cross-Site Scripting in Dromara Jpom Web Console With Public Exploit](medium/cve-2026-139857-cross-site-scripting-in-dromara-jpom-web-console-c9f653.md)
