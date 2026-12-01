@@ -26,6 +26,7 @@
 - [CVE-2026-126783؛ پیش‌بینی توکن نشست در Fortra's Globalscape EFT](medium/cve-2026-126783-fortra-s-globalscape-eft-3e5a54.md)
 - [CVE-2026-129977: اشتباه در تطبیق قواعد wildcard در Net::PublicSuffixList و خطر جداسازی ضعیف دامنه‌ها](medium/cve-2026-129977-wildcard-net-publicsuffixlist-9ed959.md)
 - [CVE-2026-129979؛ دور زدن بررسی پسوند عمومی در Net::PublicSuffixList](medium/cve-2026-129979-net-publicsuffixlist-697ef0.md)
+- [CVE-2026-139127؛ خطای وضعیت flush در هسته لینوکس می‌تواند موفقیت کاذب fsync() بسازد](medium/cve-2026-139127-flush-fsync-67c0a5.md)
 - [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
 - [بررسی CVE-2026-139886 در ApodexAI FrontierAgent 0.1.0](medium/cve-2026-139886-apodexai-frontieragent-0-1-0-1f4edf.md)
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
