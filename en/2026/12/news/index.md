@@ -22,6 +22,7 @@ News
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-99828: Linux FUSE Passthrough Bypasses Append-Only and Immutable Inode Protections](medium/cve-2026-99828-linux-fuse-passthrough-bypasses-append-only-and-i-bdc573.md)
 - [CVE-2026-99903: Linux Ceph Inline-Read Flaw Can Expose Kernel Heap Memory](medium/cve-2026-99903-linux-ceph-inline-read-flaw-can-expose-kernel-hea-905fdc.md)
+- [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
 
 ## Low
