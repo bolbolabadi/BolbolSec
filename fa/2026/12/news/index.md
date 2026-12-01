@@ -17,3 +17,4 @@
 ## اطلاع‌رسانی
 
 - [CVE-2026-138846: خطای مرز در `vfio/mlx5` و پیام‌هایی که در آخرین شیار بافر گم می‌شوند](informational/cve-2026-138846-vfio-mlx5-6184ab.md)
+- [CVE-2026-139381؛ بررسی نقص قفل‌گذاری در Bluetooth L2CAP هسته Linux](informational/cve-2026-139381-bluetooth-l2cap-linux-cbf0c7.md)
