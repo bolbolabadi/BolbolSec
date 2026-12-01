@@ -88,6 +88,7 @@
 - [CVE-2026-139546؛ رقابت زمانی در جداول SMMUv3 هسته Linux](informational/cve-2026-139546-smmuv3-linux-cc4897.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
+- [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [IEC 62443-3-3؛ چارچوب امنیتی عملی برای سامانه‌های صنعتی و OT](informational/iec-62443-3-3-ot-4649a6.md)
 - [گوگل خروج مستقل از آموزش هوش مصنوعی را فعال کرد؛ تاریخچه جستوجو میماند](informational/item-cd4912.md)
