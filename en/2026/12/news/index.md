@@ -18,3 +18,4 @@ News
 ## Informational
 
 - [CVE-2026-138846: Off-by-One Boundary Check in Linux Kernel vfio/mlx5 Drops Reports in the Final recv_buf Slot](informational/cve-2026-138846-off-by-one-boundary-check-in-linux-kernel-vfio-m-c8c74b.md)
+- [CVE-2026-139347: Linux Kernel ublk Zone Reporting Hands Duplicate Indexes to Userspace](informational/cve-2026-139347-linux-kernel-ublk-zone-reporting-hands-duplicate-959d0c.md)
