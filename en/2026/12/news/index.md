@@ -26,6 +26,7 @@ News
 - [CVE-2026-126783: Predictable Tokens Enable Session Hijacking in Fortra Globalscape EFT](medium/cve-2026-126783-predictable-tokens-enable-session-hijacking-in-f-d5de6a.md)
 - [CVE-2026-129977: Net::PublicSuffixList Wildcard Parsing Returns Suffixes One Label Too Short](medium/cve-2026-129977-net-publicsuffixlist-wildcard-parsing-returns-su-ee0d91.md)
 - [CVE-2026-129979: Net::PublicSuffixList IDNA Bypass Lets Internationalized Public Suffixes Slip Past Validation](medium/cve-2026-129979-net-publicsuffixlist-idna-bypass-lets-internatio-927f06.md)
+- [CVE-2026-138947: Linux NTFS3 Integer Overflow Causes Out-of-Bounds Read](medium/cve-2026-138947-linux-ntfs3-integer-overflow-causes-out-of-bound-0adf20.md)
 - [CVE-2026-139857: Cross-Site Scripting in Dromara Jpom Web Console With Public Exploit](medium/cve-2026-139857-cross-site-scripting-in-dromara-jpom-web-console-c9f653.md)
 - [CVE-2026-139886: Improper Authorization in ApodexAI FrontierAgent's PermissionStore.load](medium/cve-2026-139886-improper-authorization-in-apodexai-frontieragent-c71461.md)
 - [CVE-2026-139893: Remote Information Disclosure in 0xERR0R blocky Debug Handler](medium/cve-2026-139893-remote-information-disclosure-in-0xerr0r-blocky--7adbe1.md)
