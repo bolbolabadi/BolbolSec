@@ -5,6 +5,7 @@ News
 ## High
 
 - [CVE-2026-125019: Kong Gateway RBAC Flaw Enables Administrative Privilege Escalation](high/cve-2026-125019-kong-gateway-rbac-flaw-enables-administrative-pr-d35387.md)
+- [CVE-2026-140011: Ruby WebSocket Compression Flaw Enables Memory Exhaustion](high/cve-2026-140011-ruby-websocket-compression-flaw-enables-memory-e-9dc205.md)
 
 ## Medium
 
@@ -37,6 +38,7 @@ News
 - [CVE-2026-139408: Linux Comedi dmm32at IRQ Validation Flaw](informational/cve-2026-139408-linux-comedi-dmm32at-irq-validation-flaw-c646c1.md)
 - [CVE-2026-139425: Unsafe IDR Iteration in Linux Kernel ath11k Driver](informational/cve-2026-139425-unsafe-idr-iteration-in-linux-kernel-ath11k-driv-8934eb.md)
 - [CVE-2026-139431: Linux Kernel btrfs Zoned Storage Double-List-Add Vulnerability](informational/cve-2026-139431-linux-kernel-btrfs-zoned-storage-double-list-add-4fe1ee.md)
+- [CVE-2026-139481: Linux STMMAC Driver Contains Theoretical TX Coalescing Race and Division-by-Zero](informational/cve-2026-139481-linux-stmmac-driver-contains-theoretical-tx-coal-14a9c3.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
 
