@@ -67,6 +67,7 @@ News
 - [CVE-2026-139456: Linux Kernel eBPF Verifier Mishandles Atomic Stack Spill Tracking](informational/cve-2026-139456-linux-kernel-ebpf-verifier-mishandles-atomic-sta-557173.md)
 - [CVE-2026-139459: Linux PCI P2PDMA Use-After-Free Exposes a Concurrency Race](informational/cve-2026-139459-linux-pci-p2pdma-use-after-free-exposes-a-concur-431412.md)
 - [CVE-2026-139481: Linux STMMAC Driver Contains Theoretical TX Coalescing Race and Division-by-Zero](informational/cve-2026-139481-linux-stmmac-driver-contains-theoretical-tx-coal-14a9c3.md)
+- [CVE-2026-139496: Linux Kernel mt76 USB Teardown Bug Fixed by Reordering MCU Shutdown](informational/cve-2026-139496-linux-kernel-mt76-usb-teardown-bug-fixed-by-reor-b2bf81.md)
 - [CVE-2026-139497: Linux mt76 Wi-Fi Driver Teardown Race in mt76_reset_device()](informational/cve-2026-139497-linux-mt76-wi-fi-driver-teardown-race-in-mt76-re-5961eb.md)
 - [CVE-2026-139518: Linux Kernel Floppy Driver NULL Pointer Dereference Causes Kernel Oops](informational/cve-2026-139518-linux-kernel-floppy-driver-null-pointer-derefere-c05085.md)
 - [CVE-2026-139542: Linux Kernel md/RAID5 PPL Race Condition Triggers NULL Pointer Dereference](informational/cve-2026-139542-linux-kernel-md-raid5-ppl-race-condition-trigger-9cb248.md)
