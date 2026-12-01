@@ -22,3 +22,4 @@
 - [CVE-2026-139381؛ بررسی نقص قفل‌گذاری در Bluetooth L2CAP هسته Linux](informational/cve-2026-139381-bluetooth-l2cap-linux-cbf0c7.md)
 - [CVE-2026-139397؛ اعلام زودهنگام پایان انتقال SPI در درایور axi-spi-engine](informational/cve-2026-139397-spi-axi-spi-engine-0edfa9.md)
 - [CVE-2026-139407؛ بررسی ضعف اعتبارسنجی IRQ در درایور comedi: pcmmio](informational/cve-2026-139407-irq-comedi-pcmmio-9c2ee1.md)
+- [CVE-2026-139408؛ اعتبارسنجی‌نشدن IRQ در درایور comedi: dmm32at](informational/cve-2026-139408-irq-comedi-dmm32at-d30fb7.md)
