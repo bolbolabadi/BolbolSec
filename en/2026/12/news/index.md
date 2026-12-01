@@ -10,3 +10,7 @@ News
 
 - [CVE-2026-140035: Crafted VVC Stream Crashes Fraunhofer HHI VVdeC 3.3.0 Decoder](medium/cve-2026-140035-crafted-vvc-stream-crashes-fraunhofer-hhi-vvdec--ad621b.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
+
+## Low
+
+- [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
