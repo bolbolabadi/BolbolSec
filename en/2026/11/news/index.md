@@ -118,6 +118,7 @@ News
 - [Beyond the AI Hype: Why CISOs Should Refocus on Identity, Endpoints, and Recovery](informational/beyond-the-ai-hype-why-cisos-should-refocus-on-identity-endpoint-45c4cb.md)
 - [Brand Protection in 2026: Security-Led and Legal-Led Buying Tracks Remain Distinct](informational/brand-protection-in-2026-security-led-and-legal-led-buying-track-e9d939.md)
 - [Breach of Confidence: Editorial Ambiguity, Not a Confirmed Vulnerability](informational/breach-of-confidence-editorial-ambiguity-not-a-confirmed-vulnera-73e432.md)
+- [Chaos Toolkit Documentation Highlights Isolated Experiment Dependencies](informational/chaos-toolkit-documentation-highlights-isolated-experiment-depen-ede981.md)
 - [Choosing an SSL Certificate Brand: A Security-Oriented Look at Comodo, Sectigo, DigiCert, GeoTrust, and RapidSSL](informational/choosing-an-ssl-certificate-brand-a-security-oriented-look-at-co-46152d.md)
 - [Cisco OpenAI Shirudo Brings AI-Generated eBPF Shields to Linux Servers](informational/cisco-openai-shirudo-brings-ai-generated-ebpf-shields-to-linux-s-4b09d0.md)
 - [Claude Ship Gives an AI Agent Commit and Approval Authority — Governance Is Now the Real Attack Surface](informational/claude-ship-gives-an-ai-agent-commit-and-approval-authority-gove-0a982c.md)
