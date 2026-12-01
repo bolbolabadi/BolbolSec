@@ -12,6 +12,7 @@
 ## متوسط
 
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
+- [CVE-2026-126783؛ پیش‌بینی توکن نشست در Fortra's Globalscape EFT](medium/cve-2026-126783-fortra-s-globalscape-eft-3e5a54.md)
 - [CVE-2026-129977: اشتباه در تطبیق قواعد wildcard در Net::PublicSuffixList و خطر جداسازی ضعیف دامنه‌ها](medium/cve-2026-129977-wildcard-net-publicsuffixlist-9ed959.md)
 - [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
