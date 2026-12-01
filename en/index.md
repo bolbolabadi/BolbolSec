@@ -3,4 +3,4 @@
 - [2026.12.news](2026/12/news/index.md) — 31
 - [2026.11.writeups](2026/11/writeups/index.md) — 24
 - [2026.11.vulnerabilities](2026/11/vulnerabilities/index.md) — 46
-- [2026.11.news](2026/11/news/index.md) — 204
+- [2026.11.news](2026/11/news/index.md) — 205
