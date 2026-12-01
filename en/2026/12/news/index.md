@@ -23,6 +23,7 @@ News
 - [CVE-2026-139347: Linux Kernel ublk Zone Reporting Hands Duplicate Indexes to Userspace](informational/cve-2026-139347-linux-kernel-ublk-zone-reporting-hands-duplicate-959d0c.md)
 - [CVE-2026-139381: Linux Bluetooth L2CAP Locking Race](informational/cve-2026-139381-linux-bluetooth-l2cap-locking-race-29e20c.md)
 - [CVE-2026-139399: Linux Kernel AMD ASoC Rollback Cleanup Flaw](informational/cve-2026-139399-linux-kernel-amd-asoc-rollback-cleanup-flaw-cd1023.md)
+- [CVE-2026-139408: Linux Comedi dmm32at IRQ Validation Flaw](informational/cve-2026-139408-linux-comedi-dmm32at-irq-validation-flaw-c646c1.md)
 - [CVE-2026-139425: Unsafe IDR Iteration in Linux Kernel ath11k Driver](informational/cve-2026-139425-unsafe-idr-iteration-in-linux-kernel-ath11k-driv-8934eb.md)
 - [CVE-2026-139431: Linux Kernel btrfs Zoned Storage Double-List-Add Vulnerability](informational/cve-2026-139431-linux-kernel-btrfs-zoned-storage-double-list-add-4fe1ee.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
