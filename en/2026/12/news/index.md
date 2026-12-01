@@ -96,6 +96,7 @@ News
 - [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
+- [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
 - [OpenJPEG 2.3.0 Memory-Exhaustion Denial of Service Highlights the Importance of Decoder Resource Controls](informational/openjpeg-2-3-0-memory-exhaustion-denial-of-service-highlights-th-ab7c61.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
 
