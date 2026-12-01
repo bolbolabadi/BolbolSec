@@ -66,6 +66,7 @@
 - [CVE-2026-139456؛ اصلاح ردیابی اشاره‌گرهای پشته در BPF هسته Linux](informational/cve-2026-139456-bpf-linux-e0589d.md)
 - [CVE-2026-139459؛ بررسی اشاره‌گر آزادشده در زیرسیستم PCI/P2PDMA هسته لینوکس](informational/cve-2026-139459-pci-p2pdma-3f05ba.md)
 - [CVE-2026-139481؛ بررسی رقابت داده و تقسیم بر صفر در درایور stmmac هسته لینوکس](informational/cve-2026-139481-stmmac-688611.md)
+- [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [گوگل خروج مستقل از آموزش هوش مصنوعی را فعال کرد؛ تاریخچه جستوجو میماند](informational/item-cd4912.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
