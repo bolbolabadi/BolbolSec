@@ -23,6 +23,7 @@ News
 - [CVE-2026-139337: Linux IMA kexec parser reads beyond persisted buffer](informational/cve-2026-139337-linux-ima-kexec-parser-reads-beyond-persisted-bu-fa90b3.md)
 - [CVE-2026-139347: Linux Kernel ublk Zone Reporting Hands Duplicate Indexes to Userspace](informational/cve-2026-139347-linux-kernel-ublk-zone-reporting-hands-duplicate-959d0c.md)
 - [CVE-2026-139381: Linux Bluetooth L2CAP Locking Race](informational/cve-2026-139381-linux-bluetooth-l2cap-locking-race-29e20c.md)
+- [CVE-2026-139397: Linux axi-spi-engine driver can report SPI transfers complete prematurely](informational/cve-2026-139397-linux-axi-spi-engine-driver-can-report-spi-trans-91a6f0.md)
 - [CVE-2026-139399: Linux Kernel AMD ASoC Rollback Cleanup Flaw](informational/cve-2026-139399-linux-kernel-amd-asoc-rollback-cleanup-flaw-cd1023.md)
 - [CVE-2026-139407: Linux Comedi pcmmio IRQ validation gap](informational/cve-2026-139407-linux-comedi-pcmmio-irq-validation-gap-ffc986.md)
 - [CVE-2026-139408: Linux Comedi dmm32at IRQ Validation Flaw](informational/cve-2026-139408-linux-comedi-dmm32at-irq-validation-flaw-c646c1.md)
