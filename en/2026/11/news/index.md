@@ -169,6 +169,7 @@ News
 - [Google Workspace MCP Servers Go Public: 5,000 Free Daily Calls Per App and What It Means for Agentic Access](informational/google-workspace-mcp-servers-go-public-5-000-free-daily-calls-pe-cd0714.md)
 - [GreedyRat Monetizes Compromised Android TV Boxes Through Bandwidth Sharing](informational/greedyrat-monetizes-compromised-android-tv-boxes-through-bandwid-753421.md)
 - [Hidden WordPress Plugin Creates a 2FA Bypass Backdoor and Targets Site Visitors](informational/hidden-wordpress-plugin-creates-a-2fa-bypass-backdoor-and-target-5dcfa1.md)
+- [Horn3t and Visual Subdomain Reconnaissance: A Capability and Dual-Use Assessment](informational/horn3t-and-visual-subdomain-reconnaissance-a-capability-and-dual-a0859e.md)
 - [Hugging Face Spaces Became a Launchpad for AI-Built Brand Phishing](informational/hugging-face-spaces-became-a-launchpad-for-ai-built-brand-phishi-a3698d.md)
 - [iFood’s API-Driven Coding Agents Scale Repository Security Work](informational/ifood-s-api-driven-coding-agents-scale-repository-security-work-c99419.md)
 - [Inky Ganbold’s Hackathon Judging Turn Raises Questions About AI-Assisted Project Evaluation](informational/inky-ganbold-s-hackathon-judging-turn-raises-questions-about-ai--feeae8.md)
