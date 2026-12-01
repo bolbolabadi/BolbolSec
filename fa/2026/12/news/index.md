@@ -11,6 +11,7 @@
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
 - [CVE-2026-99828؛ دور زدن محدودیت‌های append-only و immutable در FUSE](medium/cve-2026-99828-append-only-immutable-fuse-5ba827.md)
+- [کرش MP4Box با یک فایل مخرب؛ بررسی آسیب‌پذیری CVE-2026-140121 در GPAC](medium/mp4box-cve-2026-140121-gpac-434e87.md)
 - [نشت اطلاعات دانشجویان در پی حمله سایبری Turnitin؛ آنچه مشخص و نامشخص است](medium/turnitin-e9c0ed.md)
 
 ## کم
