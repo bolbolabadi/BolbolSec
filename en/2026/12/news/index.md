@@ -36,3 +36,7 @@ News
 - [CVE-2026-139431: Linux Kernel btrfs Zoned Storage Double-List-Add Vulnerability](informational/cve-2026-139431-linux-kernel-btrfs-zoned-storage-double-list-add-4fe1ee.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
+
+## Critical
+
+- [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Administrator Account Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--323397.md)
