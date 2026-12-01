@@ -50,6 +50,7 @@ Vulnerabilities
 - [ASUS Control Center Express Authentication Bypass: Hard-coded Cryptographic Key Exposes Two CVEs Rated 9.0 and 10.0](critical/asus-control-center-express-authentication-bypass-hard-coded-cry-9476bd.md)
 - [CISA KEV Flags Four Actively Exploited Flaws in VMware vCenter, Cisco Expressway, Apache Roller, and SAP NetWeaver](critical/cisa-kev-flags-four-actively-exploited-flaws-in-vmware-vcenter-c-70147b.md)
 - [Critical Chrome Flaw CVE-2026-134401 Enables Code Execution Outside the Browser Sandbox](critical/critical-chrome-flaw-cve-2026-134401-enables-code-execution-outs-89795c.md)
+- [CVE-2023-48230: Limited Microsoft Advisory Data Leaves Impact and Exploitability Unresolved](critical/cve-2023-48230-limited-microsoft-advisory-data-leaves-impact-and-1f4547.md)
 - [CVE-2026-125812: WP Rocket Path Traversal RCE Exploited in the Wild](critical/cve-2026-125812-wp-rocket-path-traversal-rce-exploited-in-the-wi-829dcd.md)
 - [CVE-2026-126961: Unauthenticated RCE Flaw Found in Devman OpenCart Google Marketing Tools](critical/cve-2026-126961-unauthenticated-rce-flaw-found-in-devman-opencar-19f471.md)
 - [CVE-2026-129448: Critical Apache Roller Deserialization Flaw Under Active Exploitation](critical/cve-2026-129448-critical-apache-roller-deserialization-flaw-unde-d51129.md)
