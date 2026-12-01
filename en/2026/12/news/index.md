@@ -20,6 +20,7 @@ News
 - [CVE-2026-140035: Crafted VVC Stream Crashes Fraunhofer HHI VVdeC 3.3.0 Decoder](medium/cve-2026-140035-crafted-vvc-stream-crashes-fraunhofer-hhi-vvdec--ad621b.md)
 - [CVE-2026-140038: Insecure Temporary Directory Handling in Binutils gprofng Enables Local Symlink-Based File Clobbering](medium/cve-2026-140038-insecure-temporary-directory-handling-in-binutil-6bbdfb.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
+- [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-99828: Linux FUSE Passthrough Bypasses Append-Only and Immutable Inode Protections](medium/cve-2026-99828-linux-fuse-passthrough-bypasses-append-only-and-i-bdc573.md)
 - [CVE-2026-99903: Linux Ceph Inline-Read Flaw Can Expose Kernel Heap Memory](medium/cve-2026-99903-linux-ceph-inline-read-flaw-can-expose-kernel-hea-905fdc.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
