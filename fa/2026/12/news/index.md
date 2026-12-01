@@ -24,6 +24,7 @@
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-99828؛ دور زدن محدودیت‌های append-only و immutable در FUSE](medium/cve-2026-99828-append-only-immutable-fuse-5ba827.md)
+- [CVE-2026-99903: آسیب‌پذیری خواندن خارج از محدوده در زیرسامانه Ceph هسته لینوکس](medium/cve-2026-99903-ceph-1e5658.md)
 - [CVE-2026-99916: نشت داده‌های پنهان در مسیر truncate هسته لینوکس](medium/cve-2026-99916-truncate-2e0798.md)
 - [کرش MP4Box با یک فایل مخرب؛ بررسی آسیب‌پذیری CVE-2026-140121 در GPAC](medium/mp4box-cve-2026-140121-gpac-434e87.md)
 - [نشت اطلاعات دانشجویان در پی حمله سایبری Turnitin؛ آنچه مشخص و نامشخص است](medium/turnitin-e9c0ed.md)
