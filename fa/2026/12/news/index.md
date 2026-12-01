@@ -22,6 +22,7 @@
 - [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
 - [بررسی CVE-2026-139886 در ApodexAI FrontierAgent 0.1.0](medium/cve-2026-139886-apodexai-frontieragent-0-1-0-1f4edf.md)
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
+- [CVE-2026-140038: پوشه موقت قابل پیش‌بینی در gprofng از binutils و خطر بازنویسی فایل از راه پیوند نمادین](medium/cve-2026-140038-gprofng-binutils-8ead0f.md)
 - [CVE-2026-140052؛ افشای اطلاعات از راه دور در g-mr SmartCall](medium/cve-2026-140052-g-mr-smartcall-6eb92e.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
