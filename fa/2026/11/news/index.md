@@ -64,6 +64,7 @@
 - [CVE-2026-137188؛ افشای سرویس‌های داخلی از راه PinePaper MCP server](medium/cve-2026-137188-pinepaper-mcp-server-adf847.md)
 - [CVE-2026-137988؛ کنترل دسترسی ناکافی در SpeedyCache](medium/cve-2026-137988-speedycache-e6416d.md)
 - [CVE-2026-138400؛ تزریق SQL در itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-itsourcecode-stock-management-system-1-0-277faf.md)
+- [CVE-2026-138669؛ تزریق CSV در Leaderboard CSV Export کشف‌شده در SourceCodester CET-Tally System 1.0](medium/cve-2026-138669-csv-leaderboard-csv-export-sourcecodester-cet-ta-b1df29.md)
 - [CVE-2026-139007؛ اعتبارسنجی ناقص endpoint در درایور USB fotg210 لینوکس](medium/cve-2026-139007-endpoint-usb-fotg210-ff2487.md)
 - [CVE-2026-139022: سرریز بافر در decompress الگوریتم 842 کرنل لینوکس](medium/cve-2026-139022-decompress-842-cfb888.md)
 - [CVE-2026-139356؛ خواندن خارج از محدوده در مسیر inline درایور RDMA/rxe](medium/cve-2026-139356-inline-rdma-rxe-387f70.md)
