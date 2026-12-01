@@ -39,6 +39,7 @@ Vulnerabilities
 
 - [CVE-2014-3576 and Apache ActiveMQ: What the Available Record Does and Does Not Establish](informational/cve-2014-3576-and-apache-activemq-what-the-available-record-does-2319fd.md)
 - [CVE-2018-9988: A Microsoft-Sourced Vulnerability With No Verifiable Technical Detail in Current Intelligence](informational/cve-2018-9988-a-microsoft-sourced-vulnerability-with-no-verifiab-b05017.md)
+- [CVE-2021-33813: Official Microsoft Record Identifies the Vulnerability, but Key Technical Details Remain Unavailable](informational/cve-2021-33813-official-microsoft-record-identifies-the-vulnerab-c98274.md)
 - [CVE-2022-25852: What Microsoft’s Catalog Entry Confirms—and What Remains Unknown](informational/cve-2022-25852-what-microsoft-s-catalog-entry-confirms-and-what--618be7.md)
 - [Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets](informational/microsoft-fixes-azure-api-management-classic-flaw-as-actor-targe-e1c27a.md)
 - [Microsoft Releases KB5138318 Hotpatch for IPv6-Induced Windows Server 2025 Crashes](informational/microsoft-releases-kb5138318-hotpatch-for-ipv6-induced-windows-s-2a9798.md)
