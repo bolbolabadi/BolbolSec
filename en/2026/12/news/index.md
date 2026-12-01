@@ -11,6 +11,7 @@ News
 
 ## Medium
 
+- [CVE-2026-139857: Cross-Site Scripting in Dromara Jpom Web Console With Public Exploit](medium/cve-2026-139857-cross-site-scripting-in-dromara-jpom-web-console-c9f653.md)
 - [CVE-2026-139893: Remote Information Disclosure in 0xERR0R blocky Debug Handler](medium/cve-2026-139893-remote-information-disclosure-in-0xerr0r-blocky--7adbe1.md)
 - [CVE-2026-140035: Crafted VVC Stream Crashes Fraunhofer HHI VVdeC 3.3.0 Decoder](medium/cve-2026-140035-crafted-vvc-stream-crashes-fraunhofer-hhi-vvdec--ad621b.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
