@@ -70,6 +70,7 @@
 - [CVE-2026-139678؛ قفل‌شدگی نوتیفیکیشن kernfs در هسته لینوکس](medium/cve-2026-139678-kernfs-3eeecc.md)
 - [CVE-2026-139690؛ کرش هسته Linux هنگام ایجاد Work Queue بدون CQ در RDMA/uverbs](medium/cve-2026-139690-linux-work-queue-cq-rdma-uverbs-120f13.md)
 - [CVE-2026-140035؛ کرش کدگذر VVC در Fraunhofer HHI VVdeC 3.3.0](medium/cve-2026-140035-vvc-fraunhofer-hhi-vvdec-3-3-0-560972.md)
+- [آسیب‌پذیری HTML injection در UReport: تحلیل CVE-2026-138420 و CVE-2026-138422](medium/html-injection-ureport-cve-2026-138420-cve-2026-138422-cb4f14.md)
 - [جعل تماس تلفنی و تصاحب حساب ابری؛ کمپین جدید مهندسی اجتماعی علیه سازمان‌های مالی، سلامت و حقوقی](medium/item-0cc3f7.md)
 - [نشت داده در اپلیکیشن مک‌دونالدز ژاپن؛ تهدید خرید، موقعیت و حریم خصوصی مشتریان](medium/item-440fc2.md)
 - [نشت داده در اپلیکیشن مک‌دونالد ژاپن؛ سوابق خرید و داده‌های مکانی در دسترس قرار گرفت](medium/item-c72170.md)
