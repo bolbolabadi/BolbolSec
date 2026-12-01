@@ -10,6 +10,7 @@ News
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-139989: Jinja2 Template Injection Enables RCE in languagemodels 1.0.0](high/cve-2026-139989-jinja2-template-injection-enables-rce-in-languag-74a2f5.md)
 - [CVE-2026-140002 and CVE-2026-140015: websocket-driver Memory Exhaustion Enables Remote Denial of Service](high/cve-2026-140002-and-cve-2026-140015-websocket-driver-memory-exha-602149.md)
+- [CVE-2026-140003: websocket-driver draft76 handshake flaw enables remote denial of service](high/cve-2026-140003-websocket-driver-draft76-handshake-flaw-enables--683c12.md)
 - [CVE-2026-140010: Quadratic ReDoS in HTML Minifier and HTML Minifier Next via Ambiguous Ignore-Block Patterns](high/cve-2026-140010-quadratic-redos-in-html-minifier-and-html-minifi-591f13.md)
 - [CVE-2026-140011: Ruby WebSocket Compression Flaw Enables Memory Exhaustion](high/cve-2026-140011-ruby-websocket-compression-flaw-enables-memory-e-9dc205.md)
 - [CVE-2026-140095: ReDoS in python-semver Lets Crafted Version Strings Monopolize the Python Process](high/cve-2026-140095-redos-in-python-semver-lets-crafted-version-stri-b42c15.md)
