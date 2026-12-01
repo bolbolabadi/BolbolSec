@@ -16,6 +16,7 @@
 
 ## متوسط
 
+- [CVE-2026-107814 در MariaDB؛ مسیر داده‌ها می‌تواند به اجرای کد ختم شود](medium/cve-2026-107814-mariadb-77bdd3.md)
 - [CVE-2026-109101؛ سرریز بافر در بازیابی پیکربندی Zyxel GS1200-5v3](medium/cve-2026-109101-zyxel-gs1200-5v3-1585d4.md)
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
 - [CVE-2026-126783؛ پیش‌بینی توکن نشست در Fortra's Globalscape EFT](medium/cve-2026-126783-fortra-s-globalscape-eft-3e5a54.md)
