@@ -8,6 +8,7 @@
 - [CVE-2026-125089؛ پاسخ اشتباه از حافظه نهان در mutationهای GraphQL کونگ](high/cve-2026-125089-mutation-graphql-cc6969.md)
 - [CVE-2026-125092: دور زدن کنترل دسترسی در Kong Gateway Enterprise و Kong AI Gateway با URI fragment](high/cve-2026-125092-kong-gateway-enterprise-kong-ai-gateway-uri-frag-f8b19a.md)
 - [CVE-2026-139989: آسیب‌پذیری تزریق قالب Jinja2 در کتابخانه‌ی languagemodels 1.0.0](high/cve-2026-139989-jinja2-languagemodels-1-0-0-b6696b.md)
+- [CVE-2026-140003: یک هدر مخرب WebSocket می‌تواند سرویس شما را در چند ثانیه متوقف کند](high/cve-2026-140003-websocket-cf4b45.md)
 - [CVE-2026-140010؛ قفل شدن CPU در html-minifier با ورودی HTML طولانی](high/cve-2026-140010-cpu-html-minifier-html-774eb0.md)
 - [CVE-2026-140011؛ خطر خاموش فشرده‌سازی WebSocket و خستگی حافظه در Ruby](high/cve-2026-140011-websocket-ruby-a320ef.md)
 
