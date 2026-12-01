@@ -57,6 +57,7 @@ News
 - [CVE-2026-139425: Unsafe IDR Iteration in Linux Kernel ath11k Driver](informational/cve-2026-139425-unsafe-idr-iteration-in-linux-kernel-ath11k-driv-8934eb.md)
 - [CVE-2026-139431: Linux Kernel btrfs Zoned Storage Double-List-Add Vulnerability](informational/cve-2026-139431-linux-kernel-btrfs-zoned-storage-double-list-add-4fe1ee.md)
 - [CVE-2026-139456: Linux Kernel eBPF Verifier Mishandles Atomic Stack Spill Tracking](informational/cve-2026-139456-linux-kernel-ebpf-verifier-mishandles-atomic-sta-557173.md)
+- [CVE-2026-139459: Linux PCI P2PDMA Use-After-Free Exposes a Concurrency Race](informational/cve-2026-139459-linux-pci-p2pdma-use-after-free-exposes-a-concur-431412.md)
 - [CVE-2026-139481: Linux STMMAC Driver Contains Theoretical TX Coalescing Race and Division-by-Zero](informational/cve-2026-139481-linux-stmmac-driver-contains-theoretical-tx-coal-14a9c3.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
