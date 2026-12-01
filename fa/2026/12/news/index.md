@@ -15,6 +15,7 @@
 
 - [CVE-2026-138946؛ بررسی خطای NULL pointer dereference در درایور cxl_acpi هسته لینوکس](low/cve-2026-138946-null-pointer-dereference-cxl-acpi-e7d1f8.md)
 - [CVE-2026-139403 | اشاره‌گر NULL در درایور hisi_acc_vfio_pci هنگام pass through کارت شبکه به ماشین‌مجاز](low/cve-2026-139403-null-hisi-acc-vfio-pci-pass-through-5d6d26.md)
+- [آسیب‌پذیری CVE-2026-139997 در React Router؛ نقص اعتبارسنجی redirect و خطر فیشینگ](low/cve-2026-139997-react-router-redirect-8a6e9c.md)
 
 ## اطلاع‌رسانی
 
