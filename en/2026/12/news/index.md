@@ -64,6 +64,7 @@ News
 - [CVE-2026-138988: Stale OF Clock Provider in Linux Kernel Marvell MMP Camera Driver](informational/cve-2026-138988-stale-of-clock-provider-in-linux-kernel-marvell--ac3a19.md)
 - [CVE-2026-139020: Linux kernel gfs2 driver fails to reject out-of-range inode sizes](informational/cve-2026-139020-linux-kernel-gfs2-driver-fails-to-reject-out-of--21f02b.md)
 - [CVE-2026-139063: Linux remoteproc ELF Loader Contains an Out-of-Bounds Read](informational/cve-2026-139063-linux-remoteproc-elf-loader-contains-an-out-of-b-2ae72e.md)
+- [CVE-2026-139143: Linux Kernel Block-Layer Lock Cycle Under rq_qos_mutex](informational/cve-2026-139143-linux-kernel-block-layer-lock-cycle-under-rq-qos-12efa1.md)
 - [CVE-2026-139337: Linux IMA kexec parser reads beyond persisted buffer](informational/cve-2026-139337-linux-ima-kexec-parser-reads-beyond-persisted-bu-fa90b3.md)
 - [CVE-2026-139347: Linux Kernel ublk Zone Reporting Hands Duplicate Indexes to Userspace](informational/cve-2026-139347-linux-kernel-ublk-zone-reporting-hands-duplicate-959d0c.md)
 - [CVE-2026-139381: Linux Bluetooth L2CAP Locking Race](informational/cve-2026-139381-linux-bluetooth-l2cap-locking-race-29e20c.md)
