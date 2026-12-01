@@ -7,6 +7,7 @@
 - [CVE-2026-125019؛ ارتقای امتیازات مدیر واگذارشده در Kong Gateway Enterprise](high/cve-2026-125019-kong-gateway-enterprise-16480e.md)
 - [CVE-2026-125089؛ پاسخ اشتباه از حافظه نهان در mutationهای GraphQL کونگ](high/cve-2026-125089-mutation-graphql-cc6969.md)
 - [CVE-2026-125092: دور زدن کنترل دسترسی در Kong Gateway Enterprise و Kong AI Gateway با URI fragment](high/cve-2026-125092-kong-gateway-enterprise-kong-ai-gateway-uri-frag-f8b19a.md)
+- [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
 - [CVE-2026-139989: آسیب‌پذیری تزریق قالب Jinja2 در کتابخانه‌ی languagemodels 1.0.0](high/cve-2026-139989-jinja2-languagemodels-1-0-0-b6696b.md)
 - [CVE-2026-140002 و CVE-2026-140015؛ خطر فرسایش حافظه در websocket-driver](high/cve-2026-140002-cve-2026-140015-websocket-driver-1c25d9.md)
