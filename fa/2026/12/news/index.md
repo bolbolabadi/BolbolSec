@@ -31,5 +31,6 @@
 - [CVE-2026-139408؛ اعتبارسنجی‌نشدن IRQ در درایور comedi: dmm32at](informational/cve-2026-139408-irq-comedi-dmm32at-d30fb7.md)
 - [CVE-2026-139425؛ خطر هم‌زمانی در پاک‌سازی درخواست‌های مدیریتی Wi‑Fi در درایور ath11k](informational/cve-2026-139425-wi-fi-ath11k-902985.md)
 - [CVE-2026-139431؛ بررسی خطای double list add در btrfs zoned](informational/cve-2026-139431-double-list-add-btrfs-zoned-7b7a97.md)
+- [CVE-2026-139481؛ بررسی رقابت داده و تقسیم بر صفر در درایور stmmac هسته لینوکس](informational/cve-2026-139481-stmmac-688611.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [گوگل خروج مستقل از آموزش هوش مصنوعی را فعال کرد؛ تاریخچه جستوجو میماند](informational/item-cd4912.md)
