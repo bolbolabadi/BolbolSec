@@ -28,6 +28,7 @@ News
 - [CVE-2026-139893: Remote Information Disclosure in 0xERR0R blocky Debug Handler](medium/cve-2026-139893-remote-information-disclosure-in-0xerr0r-blocky--7adbe1.md)
 - [CVE-2026-140035: Crafted VVC Stream Crashes Fraunhofer HHI VVdeC 3.3.0 Decoder](medium/cve-2026-140035-crafted-vvc-stream-crashes-fraunhofer-hhi-vvdec--ad621b.md)
 - [CVE-2026-140038: Insecure Temporary Directory Handling in Binutils gprofng Enables Local Symlink-Based File Clobbering](medium/cve-2026-140038-insecure-temporary-directory-handling-in-binutil-6bbdfb.md)
+- [CVE-2026-140052: Information Disclosure in g-mr SmartCall smart-maxkb](medium/cve-2026-140052-information-disclosure-in-g-mr-smartcall-smart-m-d29601.md)
 - [CVE-2026-140121: NULL Pointer Dereference in GPAC MP4Box Disrupts MP4 Import](medium/cve-2026-140121-null-pointer-dereference-in-gpac-mp4box-disrupts-b424b8.md)
 - [CVE-2026-140132: Path Traversal Risk in engigu baihu-panel Backup Restoration](medium/cve-2026-140132-path-traversal-risk-in-engigu-baihu-panel-backup-c87b8e.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
