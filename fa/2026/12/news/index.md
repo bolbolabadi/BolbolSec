@@ -15,6 +15,7 @@
 - [CVE-2026-140010؛ قفل شدن CPU در html-minifier با ورودی HTML طولانی](high/cve-2026-140010-cpu-html-minifier-html-774eb0.md)
 - [CVE-2026-140011؛ خطر خاموش فشرده‌سازی WebSocket و خستگی حافظه در Ruby](high/cve-2026-140011-websocket-ruby-a320ef.md)
 - [CVE-2026-140095؛ خطر انکار سرویس در python-semver پیش از 3.1.3](high/cve-2026-140095-python-semver-3-1-3-dfe83a.md)
+- [CVE-2026-140129؛ حمله از راه دور به RTSP در Tenda CP3 و خطر انکار سرویس](high/cve-2026-140129-rtsp-tenda-cp3-ade144.md)
 
 ## متوسط
 
