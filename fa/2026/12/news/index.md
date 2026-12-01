@@ -80,6 +80,7 @@
 - [CVE-2026-139496؛ اختلال در جدا‌شدن درایور Wi-Fi لینوکس با MT7921AU](informational/cve-2026-139496-wi-fi-mt7921au-627367.md)
 - [CVE-2026-139497؛ خطای هم‌زمانی در مسیر بازنشانی درایور Wi-Fi mt76](informational/cve-2026-139497-wi-fi-mt76-72870c.md)
 - [CVE-2026-139518؛ خرابی هسته Linux در درایور floppy](informational/cve-2026-139518-linux-floppy-894f76.md)
+- [CVE-2026-139542؛ رقابت زمانی در PPL کرنل لینوکس و خطر ارجاع اشاره‌گر NULL](informational/cve-2026-139542-ppl-null-c86ce0.md)
 - [CVE-2026-139546؛ رقابت زمانی در جداول SMMUv3 هسته Linux](informational/cve-2026-139546-smmuv3-linux-cc4897.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
