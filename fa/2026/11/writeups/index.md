@@ -24,6 +24,7 @@
 - [GAP-Burp-Extension نسخه 6.3: ابزاری برای کشف پارامتر‌های پنهان در آزمون نفوذ](informational/gap-burp-extension-6-3-2c11d8.md)
 - [طراحی پروتئین با GPT‑6؛ از استدلال عمومی تا اتصال آزمایشگاهی](informational/gpt-6-923d31.md)
 - [پویش ایمن در شبکه‌های صنعتی با icsScanner؛ شناخت تجهیز پیش از ارسال هر درخواست](informational/icsscanner-937dd5.md)
+- [identYwaf و شناسایی کور لایه‌های حفاظت وب](informational/identywaf-326e62.md)
 - [مدیریت موارد افشایش‌شده در برابر کشف هوش مصنوعی: چرا سرعت اصلاح مهم‌تر شده است](informational/item-1267d5.md)
 - [کیت‌های فیشینگ چگونه از کنترل‌های امنیتی عبور می‌کنند؟](informational/item-192fc0.md)
 - [جمعه سیاه یا جمعه تقلب؟ هفت تله سایبری خرید آنلاین در ۲۰۲۶](informational/item-1e0846.md)
