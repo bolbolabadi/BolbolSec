@@ -150,6 +150,7 @@
 - [CVE-2026-139724: ضعف اعتبارسنجی در درایور scsi: mpi3mr هسته لینوکس و خطر دسترسی خارج از محدوده هنگام تغییر لینک](informational/cve-2026-139724-scsi-mpi3mr-27d4c4.md)
 - [CVE-2026-99941؛ تغییر غیرمجاز ساعت کمکی در هسته Linux](informational/cve-2026-99941-linux-c29ecb.md)
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
+- [DriveLife-PsTrojan؛ بارگذار بدافزار با قابلیت استخراج رمز ارز و گسترش شبکه‌ای](informational/drivelife-pstrojan-6c12b5.md)
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [نفوذ سایبری به بخشی از سامانه‌های FinCEN؛ خطر برای گزارش‌دهی مالی](informational/fincen-6ce16f.md)
