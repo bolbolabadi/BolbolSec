@@ -25,6 +25,7 @@
 - [CVE-2026-109101؛ سرریز بافر در بازیابی پیکربندی Zyxel GS1200-5v3](medium/cve-2026-109101-zyxel-gs1200-5v3-1585d4.md)
 - [CVE-2026-118699: آسیب‌پذیری ذخیره‌شده XSS در افزونه WP Express Checkout وردپرس](medium/cve-2026-118699-xss-wp-express-checkout-b8e4a5.md)
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
+- [CVE-2026-122025؛ افشای وضعیت حساب‌های محلی با تفاوت زمان پاسخ](medium/cve-2026-122025-206e98.md)
 - [CVE-2026-126783؛ پیش‌بینی توکن نشست در Fortra's Globalscape EFT](medium/cve-2026-126783-fortra-s-globalscape-eft-3e5a54.md)
 - [CVE-2026-129977: اشتباه در تطبیق قواعد wildcard در Net::PublicSuffixList و خطر جداسازی ضعیف دامنه‌ها](medium/cve-2026-129977-wildcard-net-publicsuffixlist-9ed959.md)
 - [CVE-2026-129979؛ دور زدن بررسی پسوند عمومی در Net::PublicSuffixList](medium/cve-2026-129979-net-publicsuffixlist-697ef0.md)
