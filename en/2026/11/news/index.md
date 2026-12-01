@@ -63,6 +63,7 @@ News
 - [CVE-2026-137188: PinePaper MCP Server SSRF Can Reach Internal Services](medium/cve-2026-137188-pinepaper-mcp-server-ssrf-can-reach-internal-ser-7df517.md)
 - [CVE-2026-137988: Missing Authorization Flaw Identified in SpeedyCache 1.4.3 and Earlier](medium/cve-2026-137988-missing-authorization-flaw-identified-in-speedyc-82e6c5.md)
 - [CVE-2026-138400: SQL Injection Exposed in itsourcecode Stock Management System 1.0](medium/cve-2026-138400-sql-injection-exposed-in-itsourcecode-stock-mana-0f3cf5.md)
+- [CVE-2026-138420 and CVE-2026-138422: HTML Injection Exposes youseries UReport Preview Interfaces](medium/cve-2026-138420-and-cve-2026-138422-html-injection-exposes-youse-2ac73b.md)
 - [CVE-2026-138669: CSV Injection in SourceCodester CET-Tally System 1.0 Exports](medium/cve-2026-138669-csv-injection-in-sourcecodester-cet-tally-system-8e8bd6.md)
 - [CVE-2026-139007: Linux Kernel fotg210 USB Driver Lacks Endpoint-Index Validation in ep0 Handlers](medium/cve-2026-139007-linux-kernel-fotg210-usb-driver-lacks-endpoint-i-4223da.md)
 - [CVE-2026-139022: Linux Kernel lib/842 Decompression Output Overflow in zram Writeback Path](medium/cve-2026-139022-linux-kernel-lib-842-decompression-output-overfl-d08ef1.md)
