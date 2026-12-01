@@ -45,6 +45,7 @@ News
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
 - [CVE-2026-138993: Linux Kernel `media: ir_toy` Driver Fixes Divide-by-Zero on Invalid Transmit Carrier](low/cve-2026-138993-linux-kernel-media-ir-toy-driver-fixes-divide-by-758f43.md)
 - [CVE-2026-139403: Linux Kernel hisi_acc_vfio_pci Reset Path NULL Dereference](low/cve-2026-139403-linux-kernel-hisi-acc-vfio-pci-reset-path-null-d-c27ae7.md)
+- [CVE-2026-139450 — Linux Kernel EROFS Bug Drops Shared METABOX xattrs When Metadata Compression Is Enabled](low/cve-2026-139450-linux-kernel-erofs-bug-drops-shared-metabox-xatt-634382.md)
 - [CVE-2026-139997: React Router Open Redirect Enables Phishing Through Loader and Action Responses](low/cve-2026-139997-react-router-open-redirect-enables-phishing-thro-bf1c29.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 
