@@ -207,6 +207,7 @@ News
 - [Trojanized Q-Dir and DesktopOK Downloads Turn Official Software Distribution into an Attack Channel](informational/trojanized-q-dir-and-desktopok-downloads-turn-official-software--48dcfc.md)
 - [Turla’s Cereal Malware Uncovers a Long-Hidden Espionage Cluster on Exchange Servers](informational/turla-s-cereal-malware-uncovers-a-long-hidden-espionage-cluster--ae3a31.md)
 - [Two Stream Decks Become a Live Control Panel for the Home](informational/two-stream-decks-become-a-live-control-panel-for-the-home-76da51.md)
+- [Ultralytics Feed Record Is a Repository Inventory Entry, Not a Vulnerability Advisory](informational/ultralytics-feed-record-is-a-repository-inventory-entry-not-a-vu-29b6d7.md)
 - [UMIX/86: A Handwritten Assembly OS on an 8088 Now Serving the Web — Security Implications of a Bespoke Stack on 640 KB](informational/umix-86-a-handwritten-assembly-os-on-an-8088-now-serving-the-web-79111d.md)
 - [US Air Force Cloud One Breach Highlights Rising Risk to Defense Cloud Workloads](informational/us-air-force-cloud-one-breach-highlights-rising-risk-to-defense--a3a9be.md)
 - [VMware 0-Day, Java4Shell, NGINX2Root, and Ruby2Shell: Access-Chain Risk Comes Into Focus](informational/vmware-0-day-java4shell-nginx2root-and-ruby2shell-access-chain-r-3e447e.md)
