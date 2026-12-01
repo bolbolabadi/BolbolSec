@@ -205,6 +205,7 @@
 - [خودکارسازی پشتیبانی مشتری با Richpanel و مدل‌های OpenAI](informational/richpanel-openai-7b6b5e.md)
 - [مدل زبانی به‌تنهایی ابزار امنیت برنامه نمی‌شود؛ نگاهی به استدلال Semgrep درباره‌ی آینده‌ی AppSec در عصر عامل‌ها](informational/semgrep-appsec-8da10e.md)
 - [ShinyHunters شاید تغییر چهره داده باشد؛ گزارش تازه اوکتا از خوشه‌ای به نام INCEPTION](informational/shinyhunters-inception-0b3bf0.md)
+- [Shuffle و زنجیره اتوماسیون امنیتی: چرا نبودِ یک آسیب‌پذیری هم یک خبر است](informational/shuffle-d95267.md)
 - [بازنگری بودجه SOC در سال ۲۰۲۷: پنج اولویت برای کاهش هزینه و ریسک سایبری](informational/soc-72bacd.md)
 - [SoftEther VPN Bridge تغییریافته؛ ابزار پنهان Webworm برای دسترسی از راه دور](informational/softether-vpn-bridge-webworm-1a5126.md)
 - [SplitSecure و معماری تازه کنترل دسترسی: تقسیم اسرار، چالشهای اعتماد و مسیر پذیرش سازمانی](informational/splitsecure-fa3b30.md)
