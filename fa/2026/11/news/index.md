@@ -92,6 +92,7 @@
 ## کم
 
 - [آسیب‌پذیری CVE-2026-100019 در هسته لینوکس؛ کانتینر می‌تواند از cgroup.kill جان سالم به در ببرد](low/cve-2026-100019-cgroup-kill-22c308.md)
+- [CVE-2026-137029 — دور زدن تشخیص کلون FIDO2 در Enclave OS Mini با شمارنده صفر](low/cve-2026-137029-fido2-enclave-os-mini-21e4b4.md)
 - [CVE-2026-138440: ضعف کنترل تلاش‌های احراز هویت در SkeekS CMS](low/cve-2026-138440-skeeks-cms-a1df8e.md)
 - [CVE-2026-139320؛ اشتباه verifier در BPF_JSET و خطر دسترسی خارج از map value در هسته‌های 32 بیتی](low/cve-2026-139320-verifier-bpf-jset-map-value-32-ca31df.md)
 - [CVE-2026-139507: ایراد اعتبارسنجی سطل‌های xattr در درایور ocfs2 هسته لینوکس](low/cve-2026-139507-xattr-ocfs2-81c960.md)
