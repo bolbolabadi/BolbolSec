@@ -40,3 +40,7 @@
 - [CVE-2026-139481؛ بررسی رقابت داده و تقسیم بر صفر در درایور stmmac هسته لینوکس](informational/cve-2026-139481-stmmac-688611.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [گوگل خروج مستقل از آموزش هوش مصنوعی را فعال کرد؛ تاریخچه جستوجو میماند](informational/item-cd4912.md)
+
+## Critical
+
+- [CVE-2026-124997؛ تصاحب حساب Administrator در افزونه frogerme WP Remote Users Sync](critical/cve-2026-124997-administrator-frogerme-wp-remote-users-sync-f5f51d.md)
