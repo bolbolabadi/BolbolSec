@@ -73,6 +73,7 @@
 - [CVE-2026-139450: نقص منطقی کش در EROFS هسته لینوکس و حذف xattrهای اشتراکی](low/cve-2026-139450-erofs-xattr-e9f7a1.md)
 - [آسیب‌پذیری CVE-2026-139997 در React Router؛ نقص اعتبارسنجی redirect و خطر فیشینگ](low/cve-2026-139997-react-router-redirect-8a6e9c.md)
 - [CVE-2026-140371؛ نشت داده در رمزگشای DJVU ایمیج‌مجیک](low/cve-2026-140371-djvu-246181.md)
+- [CVE-2026-140392؛ خطر درخواست‌های HTTP/1.1 مخفی در actix-http](low/cve-2026-140392-http-1-1-actix-http-423e01.md)
 - [آسیب‌پذیری MariaDB و خطر ارتقای امتیازات از مسیر parser نماها](low/mariadb-parser-56ea95.md)
 
 ## اطلاع‌رسانی
