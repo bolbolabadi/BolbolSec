@@ -140,6 +140,7 @@
 - [CVE-2026-139518؛ خرابی هسته Linux در درایور floppy](informational/cve-2026-139518-linux-floppy-894f76.md)
 - [CVE-2026-139542؛ رقابت زمانی در PPL کرنل لینوکس و خطر ارجاع اشاره‌گر NULL](informational/cve-2026-139542-ppl-null-c86ce0.md)
 - [CVE-2026-139546؛ رقابت زمانی در جداول SMMUv3 هسته Linux](informational/cve-2026-139546-smmuv3-linux-cc4897.md)
+- [CVE-2026-139705: آسیب‌پذیری درایور رمزنگاری mxs-dcp در هسته Linux](informational/cve-2026-139705-mxs-dcp-linux-1e29bf.md)
 - [CVE-2026-139718: خطای چرخه فرمان SCSI در درایور usb: image: microtek هسته لینوکس](informational/cve-2026-139718-scsi-usb-image-microtek-fa8681.md)
 - [CVE-2026-139734؛ خواندن خارج از محدوده در درایور mpi3mr هسته لینوکس](informational/cve-2026-139734-mpi3mr-9f7505.md)
 - [CVE-2026-139765؛ گم‌شدن تکمیل ارسال در درایور RDMA/hns لینوکس](informational/cve-2026-139765-rdma-hns-181c8d.md)
