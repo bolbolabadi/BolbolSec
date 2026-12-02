@@ -44,6 +44,7 @@ News
 - [CVE-2026-140132: Path Traversal Risk in engigu baihu-panel Backup Restoration](medium/cve-2026-140132-path-traversal-risk-in-engigu-baihu-panel-backup-c87b8e.md)
 - [CVE-2026-140268: SQL Injection in itsourcecode Stock Management System 1.0](medium/cve-2026-140268-sql-injection-in-itsourcecode-stock-management-s-facf31.md)
 - [CVE-2026-140272: SQL Injection Exposes itsourcecode Stock Management System 1.0](medium/cve-2026-140272-sql-injection-exposes-itsourcecode-stock-managem-941e46.md)
+- [CVE-2026-140415: Wasmtime wasmtime-wasi-http HTTP/2 Zero-Length Write Memory Exhaustion](medium/cve-2026-140415-wasmtime-wasmtime-wasi-http-http-2-zero-length-w-3c1695.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-99828: Linux FUSE Passthrough Bypasses Append-Only and Immutable Inode Protections](medium/cve-2026-99828-linux-fuse-passthrough-bypasses-append-only-and-i-bdc573.md)
