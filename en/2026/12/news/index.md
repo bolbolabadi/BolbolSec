@@ -104,6 +104,7 @@ News
 - [CVE-2026-138988: Stale OF Clock Provider in Linux Kernel Marvell MMP Camera Driver](informational/cve-2026-138988-stale-of-clock-provider-in-linux-kernel-marvell--ac3a19.md)
 - [CVE-2026-139020: Linux kernel gfs2 driver fails to reject out-of-range inode sizes](informational/cve-2026-139020-linux-kernel-gfs2-driver-fails-to-reject-out-of--21f02b.md)
 - [CVE-2026-139063: Linux remoteproc ELF Loader Contains an Out-of-Bounds Read](informational/cve-2026-139063-linux-remoteproc-elf-loader-contains-an-out-of-b-2ae72e.md)
+- [CVE-2026-139106: Linux kernel AppArmor silently bypasses SCTP connect restrictions](informational/cve-2026-139106-linux-kernel-apparmor-silently-bypasses-sctp-con-1853cd.md)
 - [CVE-2026-139143: Linux Kernel Block-Layer Lock Cycle Under rq_qos_mutex](informational/cve-2026-139143-linux-kernel-block-layer-lock-cycle-under-rq-qos-12efa1.md)
 - [CVE-2026-139200 Listed as Informational in Microsoft Vulnerability Guide](informational/cve-2026-139200-listed-as-informational-in-microsoft-vulnerabili-a1bbe4.md)
 - [CVE-2026-139252: A New Microsoft CVE Identifier With No Detail Attached](informational/cve-2026-139252-a-new-microsoft-cve-identifier-with-no-detail-at-95afbd.md)
