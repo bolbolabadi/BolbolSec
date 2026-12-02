@@ -50,6 +50,7 @@
 - [CVE-2026-140052؛ افشای اطلاعات از راه دور در g-mr SmartCall](medium/cve-2026-140052-g-mr-smartcall-6eb92e.md)
 - [CVE-2026-140132: مسیر‌پیمایی در بازیابی پشتیبان engigu baihu-panel — از کجا ضعف است و چه باید کرد](medium/cve-2026-140132-engigu-baihu-panel-ad1bfa.md)
 - [CVE-2026-140268؛ تزریق SQL در عملکرد چاپ سفارش itsourcecode Stock Management System 1.0](medium/cve-2026-140268-sql-itsourcecode-stock-management-system-1-0-935984.md)
+- [آسیب‌پذیری CVE-2026-140362 در ImageMagick؛ حلقه بی‌پایان در گزینه -rotational-blur](medium/cve-2026-140362-imagemagick-rotational-blur-c0d6ae.md)
 - [CVE-2026-140370؛ سرریز بافر هیپ در رمزگشای MAC تصاویر ImageMagick](medium/cve-2026-140370-mac-imagemagick-89ad43.md)
 - [آسیب‌پذیری CVE-2026-140372 در ImageMagick؛ خواندن فراتر از مرز حافظه با فایل HEIC](medium/cve-2026-140372-imagemagick-heic-8598e3.md)
 - [CVE-2026-140386: دور زدن سطح‌بندی دسترسی در phpMyFAQ پیش از نسخه‌ی ۴.۲.۰-RC.۲](medium/cve-2026-140386-phpmyfaq-rc-05417d.md)
