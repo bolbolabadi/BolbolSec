@@ -129,6 +129,7 @@
 - [CVE-2026-139408؛ اعتبارسنجی‌نشدن IRQ در درایور comedi: dmm32at](informational/cve-2026-139408-irq-comedi-dmm32at-d30fb7.md)
 - [CVE-2026-139425؛ خطر هم‌زمانی در پاک‌سازی درخواست‌های مدیریتی Wi‑Fi در درایور ath11k](informational/cve-2026-139425-wi-fi-ath11k-902985.md)
 - [CVE-2026-139431؛ بررسی خطای double list add در btrfs zoned](informational/cve-2026-139431-double-list-add-btrfs-zoned-7b7a97.md)
+- [CVE-2026-139442؛ بن‌بست محلی در ALSA کنترل LED کارت صوتی](informational/cve-2026-139442-alsa-led-c29fb4.md)
 - [CVE-2026-139446: نقص چرخه عمر در RDMA/mlx5 هسته لینوکس](informational/cve-2026-139446-rdma-mlx5-778c82.md)
 - [CVE-2026-139451؛ خطای هم‌زمانی در به‌روزرسانی PLT هسته Linux روی arm64](informational/cve-2026-139451-plt-linux-arm64-45b8df.md)
 - [CVE-2026-139456؛ اصلاح ردیابی اشاره‌گرهای پشته در BPF هسته Linux](informational/cve-2026-139456-bpf-linux-e0589d.md)
