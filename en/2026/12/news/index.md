@@ -95,6 +95,7 @@ News
 - [CVE-2026-140371: ImageMagick DJVU Decoder Information Disclosure](low/cve-2026-140371-imagemagick-djvu-decoder-information-disclosure-a43729.md)
 - [CVE-2026-140374: ImageMagick MSVG Decoder Resource-Consumption Vulnerability](low/cve-2026-140374-imagemagick-msvg-decoder-resource-consumption-vu-b4339f.md)
 - [CVE-2026-140392: actix-http Chunked-Body Parsing Flaw Opens Door to HTTP/1.1 Request Smuggling](low/cve-2026-140392-actix-http-chunked-body-parsing-flaw-opens-door--689f58.md)
+- [CVE-2026-58842: Improper Input Validation Enables Local Denial of Service in CppBOR](low/cve-2026-58842-improper-input-validation-enables-local-denial-of-7e7051.md)
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
 - [CVE-2026-59337: Full Prompts Exposed via WARN-Level Logs and Centralized Log Stores](low/cve-2026-59337-full-prompts-exposed-via-warn-level-logs-and-cent-4c2bbd.md)
 - [CVE-2026-59439: Spring Cloud Function Unbounded JSON Array Consumption](low/cve-2026-59439-spring-cloud-function-unbounded-json-array-consum-d818eb.md)
