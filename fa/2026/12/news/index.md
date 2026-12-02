@@ -146,6 +146,7 @@
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
+- [CVE-2026-58855؛ دور زدن مجوز در RemoteViews و خطر افشای اطلاعات محلی](informational/cve-2026-58855-remoteviews-39080f.md)
 - [CVE-2026-58890؛ آسیب‌پذیری استفاده پس از آزادسازی با پیامد انکار سرویس](informational/cve-2026-58890-251146.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [CVE-2026-99867: نشت متادیتای فرآیند‌ها از مسیر رویداد‌های SMI در درایور amdkfd](informational/cve-2026-99867-smi-amdkfd-e65722.md)
