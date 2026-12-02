@@ -23,6 +23,7 @@ News
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
+- [FCA Warns UK Financial Sector Is Unprepared for a Severe Cyber Crisis](high/fca-warns-uk-financial-sector-is-unprepared-for-a-severe-cyber-c-8ac313.md)
 - [From Defacement to Logic Tampering: TGR-STA-1128 Reshapes CyberAv3ngers ICS Attacks Against Exposed Plant Gear](high/from-defacement-to-logic-tampering-tgr-sta-1128-reshapes-cyberav-5a59c5.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
 - [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
