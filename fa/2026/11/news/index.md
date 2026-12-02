@@ -114,6 +114,7 @@
 - [نقطه کور صفحه مدیریت؛ خطر واقعی رخدادهای Cloud WAF و Azure API Management](informational/cloud-waf-azure-api-management-a4513f.md)
 - [Cloudflare ارسال ایمیل رایگان Workers Free را با SMTP و REST API گسترش داد](informational/cloudflare-workers-free-smtp-rest-api-024257.md)
 - [نشت داده در College Board؛ تغییرات ناخواسته رمز و مسیر جدید دسترسی به سامانههای کمک مالی](informational/college-board-fbc86d.md)
+- [توافق ۴۳٫۹ میلیارد دلاری CrowdStrike و Zscaler؛ پیوند پایش دستگاه با کنترل دسترسی ابری](informational/crowdstrike-zscaler-a3d2d6.md)
 - [CVE-2026-100004 — رفع ایراد NULL Pointer در زیرسیستم NTFS هستهٔ لینوکس](informational/cve-2026-100004-null-pointer-ntfs-2a5bc5.md)
 - [CVE-2026-100021؛ بررسی نقص زمان‌بندی در پردازش رویدادهای ورودی Linux kernel](informational/cve-2026-100021-linux-kernel-a2f5be.md)
 - [CVE-2026-100028؛ بررسی ایراد قفل در درایور corsair-cpro هسته لینوکس](informational/cve-2026-100028-corsair-cpro-1e8176.md)
