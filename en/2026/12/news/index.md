@@ -24,6 +24,7 @@ News
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
+- [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
 - [React2Keys Campaign Scales Next.js Exploitation to Steal Cloud, AI, and CI/CD Credentials](high/react2keys-campaign-scales-next-js-exploitation-to-steal-cloud-a-451827.md)
 - [Trojanized 'Authenticator' Apps on the Microsoft Store: A Signed-Path MFA Trap](high/trojanized-authenticator-apps-on-the-microsoft-store-a-signed-pa-9b40ca.md)
 
