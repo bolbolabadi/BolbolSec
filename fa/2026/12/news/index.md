@@ -23,6 +23,7 @@
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
 - [CVE-2026-140250؛ دور زدن کنترل مسیر در node-tar با پیوند‌های نمادین زنجیره‌ای](high/cve-2026-140250-node-tar-8bc2d9.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
+- [هشدار FCA: آمادگی بخش مالی بریتانیا برای بحران سایبری کافی نیست](high/fca-0d0cf2.md)
 - [بدافزار در بسته `microsoft-applicationinsights-common`: وقتی یک وابستگی کوچک، کل سیستم را آلوده می‌کند](high/microsoft-applicationinsights-common-a2de4c.md)
 - [برنامه‌های جعلی احراز هویت در Microsoft Store؛ کمپینی چندمرحل‌های برای آلودگی و خروج غیرمجاز داده](high/microsoft-store-9e1236.md)
 - [کمپین React2Keys؛ سرقت گسترده اعتبارنامه‌ها از طریق React2Shell در Next.js](high/react2keys-react2shell-next-js-91a4ea.md)
