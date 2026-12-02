@@ -231,6 +231,7 @@
 
 ## Critical
 
+- [سوءاستفاده از CyberPower PowerPanel Business برای اجرای کد روی کنترلر دامنه](critical/cyberpower-powerpanel-business-79c785.md)
 - [نفوذ ابری با CyberStrikeAI؛ ۳٬۳۹۲ حساب و ۵۰ کلید خصوصی SSH در معرض خطر](critical/cyberstrikeai-ssh-9c3c08.md)
 - [MoldyRoost؛ تله‌ای تبلیغاتی برای سرقت داده از آیفون](critical/moldyroost-7ba89b.md)
 - [بدافزار کنترل از راه دور در نصب‌کننده‌های رسمی Q-Dir و DesktopOK](critical/q-dir-desktopok-42e7a1.md)
