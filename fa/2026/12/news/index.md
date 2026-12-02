@@ -96,6 +96,7 @@
 - [CVE-2026-140392؛ خطر درخواست‌های HTTP/1.1 مخفی در actix-http](low/cve-2026-140392-http-1-1-actix-http-423e01.md)
 - [CVE-2026-59019؛ دور زدن مجوز با الگوی confused deputy و خطر افشای اطلاعات محلی](low/cve-2026-59019-confused-deputy-82176b.md)
 - [CVE-2026-59337؛ افشای متن Prompt در لاگ‌های متمرکز](low/cve-2026-59337-prompt-d06315.md)
+- [CVE-2026-59439؛ کنترل‌نشدن اندازه آرایه JSON در Spring Cloud Function](low/cve-2026-59439-json-spring-cloud-function-c9260f.md)
 - [سرریز بافر هیپ در ImageMagick؛ تحلیل CVE-2026-140359](low/imagemagick-cve-2026-140359-b2009b.md)
 - [آسیب‌پذیری MariaDB و خطر ارتقای امتیازات از مسیر parser نماها](low/mariadb-parser-56ea95.md)
 
