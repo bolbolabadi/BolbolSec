@@ -22,6 +22,7 @@
 - [CVE-2026-140129؛ حمله از راه دور به RTSP در Tenda CP3 و خطر انکار سرویس](high/cve-2026-140129-rtsp-tenda-cp3-ade144.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
 - [برنامه‌های جعلی احراز هویت در Microsoft Store؛ کمپینی چندمرحل‌های برای آلودگی و خروج غیرمجاز داده](high/microsoft-store-9e1236.md)
+- [کمپین React2Keys؛ سرقت گسترده اعتبارنامه‌ها از طریق React2Shell در Next.js](high/react2keys-react2shell-next-js-91a4ea.md)
 
 ## متوسط
 
