@@ -61,6 +61,7 @@ News
 ## Low
 
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
+- [CVE-2026-133352: EDocman Document Sharing Enables Unauthenticated Mail Relay Abuse](low/cve-2026-133352-edocman-document-sharing-enables-unauthenticated-13e541.md)
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
 - [CVE-2026-138993: Linux Kernel `media: ir_toy` Driver Fixes Divide-by-Zero on Invalid Transmit Carrier](low/cve-2026-138993-linux-kernel-media-ir-toy-driver-fixes-divide-by-758f43.md)
 - [CVE-2026-139403: Linux Kernel hisi_acc_vfio_pci Reset Path NULL Dereference](low/cve-2026-139403-linux-kernel-hisi-acc-vfio-pci-reset-path-null-d-c27ae7.md)
