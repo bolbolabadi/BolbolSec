@@ -157,6 +157,7 @@ News
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
 - [JERA Reports Data Theft After Intrusion but Says Power Operations Remain Unaffected](informational/jera-reports-data-theft-after-intrusion-but-says-power-operation-0fc475.md)
 - [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
+- [OpenAI Announces GPT-6.2 Cyber for AI-Assisted Security Testing](informational/openai-announces-gpt-6-2-cyber-for-ai-assisted-security-testing-12cadf.md)
 - [OpenJPEG 2.3.0 Memory-Exhaustion Denial of Service Highlights the Importance of Decoder Resource Controls](informational/openjpeg-2-3-0-memory-exhaustion-denial-of-service-highlights-th-ab7c61.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
