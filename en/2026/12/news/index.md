@@ -81,6 +81,7 @@ News
 - [CVE-2026-59434: Unsafe YAML Deserialization in Spring Cloud Kubernetes](medium/cve-2026-59434-unsafe-yaml-deserialization-in-spring-cloud-kuber-8e555e.md)
 - [CVE-2026-67095: Missing Email Verification in HCL BigFix Service Management Account Registration](medium/cve-2026-67095-missing-email-verification-in-hcl-bigfix-service--8c8e25.md)
 - [CVE-2026-67202: Unauthenticated File Disclosure in AppFlowy-Cloud's Storage API](medium/cve-2026-67202-unauthenticated-file-disclosure-in-appflowy-cloud-96efe8.md)
+- [CVE-2026-69177: Stored XSS via SVG File Upload in TastyIgniter Prior to 4.3.1](medium/cve-2026-69177-stored-xss-via-svg-file-upload-in-tastyigniter-pr-23c1cb.md)
 - [CVE-2026-99828: Linux FUSE Passthrough Bypasses Append-Only and Immutable Inode Protections](medium/cve-2026-99828-linux-fuse-passthrough-bypasses-append-only-and-i-bdc573.md)
 - [CVE-2026-99903: Linux Ceph Inline-Read Flaw Can Expose Kernel Heap Memory](medium/cve-2026-99903-linux-ceph-inline-read-flaw-can-expose-kernel-hea-905fdc.md)
 - [CVE-2026-99916: Linux Kernel Page-Cache Flaw Can Expose Stale File Data](medium/cve-2026-99916-linux-kernel-page-cache-flaw-can-expose-stale-fil-5054be.md)
