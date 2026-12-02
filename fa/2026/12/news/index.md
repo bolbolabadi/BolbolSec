@@ -127,6 +127,7 @@
 - [CVE-2026-140234؛ پاک‌سازی نام‌های ناامن در node-tar و خطر اختلال در استخراج](informational/cve-2026-140234-node-tar-63da2e.md)
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
+- [CVE-2026-99867: نشت متادیتای فرآیند‌ها از مسیر رویداد‌های SMI در درایور amdkfd](informational/cve-2026-99867-smi-amdkfd-e65722.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
 - [پایان پشتیبانی سه ابزار قدیمی Gmail در ژانویه ۲۰۲۷](informational/gmail-adbec8.md)
