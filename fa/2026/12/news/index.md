@@ -132,6 +132,7 @@
 - [CVE-2026-139200؛ راهنمای امنیتی ناقص در MSRC](informational/cve-2026-139200-msrc-0a2d6d.md)
 - [شناسه CVE-2026-139252 از مایکروسافت؛ رکوردی فراداده‌ای بدون جزئیات فنی](informational/cve-2026-139252-f5c6b1.md)
 - [CVE-2026-139255: شناسه‌ای کم‌اطلاعات در MSRC و آنچه هنوز نمی‌دانیم](informational/cve-2026-139255-msrc-1a6907.md)
+- [CVE-2026-139308: رکوردی منتشر‌شده اما خالی از جزئیات در پورتال مایکروسافت](informational/cve-2026-139308-9afc62.md)
 - [CVE-2026-139381؛ بررسی نقص قفل‌گذاری در Bluetooth L2CAP هسته Linux](informational/cve-2026-139381-bluetooth-l2cap-linux-cbf0c7.md)
 - [CVE-2026-139387؛ افشای حافظهٔ مقداردهی‌نشدهٔ کرنل در درایور صوتی ALSA: line6](informational/cve-2026-139387-alsa-line6-fe004c.md)
 - [CVE-2026-139397؛ اعلام زودهنگام پایان انتقال SPI در درایور axi-spi-engine](informational/cve-2026-139397-spi-axi-spi-engine-0edfa9.md)
