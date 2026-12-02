@@ -86,6 +86,7 @@ News
 - [CVE-2026-140354: Use-After-Free Flaw Disclosed in ImageMagick Splay Tree Implementation](low/cve-2026-140354-use-after-free-flaw-disclosed-in-imagemagick-spl-1c48a5.md)
 - [CVE-2026-140371: ImageMagick DJVU Decoder Information Disclosure](low/cve-2026-140371-imagemagick-djvu-decoder-information-disclosure-a43729.md)
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
+- [CVE-2026-59337: Full Prompts Exposed via WARN-Level Logs and Centralized Log Stores](low/cve-2026-59337-full-prompts-exposed-via-warn-level-logs-and-cent-4c2bbd.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 
