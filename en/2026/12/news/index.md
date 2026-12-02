@@ -21,6 +21,7 @@ News
 - [CVE-2026-140129: Public Exploit Targets Tenda CP3 RTSP Service](high/cve-2026-140129-public-exploit-targets-tenda-cp3-rtsp-service-5f107b.md)
 - [CVE-2026-140245: Silent Symlink Escape in isaacs node-tar via Trailing '/.' Entries](high/cve-2026-140245-silent-symlink-escape-in-isaacs-node-tar-via-tra-3130c3.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
+- [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
 - [React2Keys Campaign Scales Next.js Exploitation to Steal Cloud, AI, and CI/CD Credentials](high/react2keys-campaign-scales-next-js-exploitation-to-steal-cloud-a-451827.md)
 - [Trojanized 'Authenticator' Apps on the Microsoft Store: A Signed-Path MFA Trap](high/trojanized-authenticator-apps-on-the-microsoft-store-a-signed-pa-9b40ca.md)
 
