@@ -130,6 +130,7 @@ News
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
 - [CVE-2026-139718: Linux Kernel Microtek USB Scanner Driver Leaks URBs After SCSI Commands Are Already Completed](informational/cve-2026-139718-linux-kernel-microtek-usb-scanner-driver-leaks-u-d90747.md)
+- [CVE-2026-139734: Out-of-Bounds Read in the Linux Kernel mpi3mr BSG Handler](informational/cve-2026-139734-out-of-bounds-read-in-the-linux-kernel-mpi3mr-bs-ffe2aa.md)
 - [CVE-2026-140234: node-tar Flaw Enables NUL-Byte Path Differentials and Async Extraction Crashes](informational/cve-2026-140234-node-tar-flaw-enables-nul-byte-path-differential-930b59.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58890: Use-After-Free in `ptksa_cache_expire` Enables Remote Denial of Service](informational/cve-2026-58890-use-after-free-in-ptksa-cache-expire-enables-remo-3fe7e0.md)
