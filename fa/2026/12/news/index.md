@@ -59,6 +59,7 @@
 - [آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Hugo با شناسه CVE-2026-140394](medium/hugo-cve-2026-140394-be3b86.md)
 - [وقتی خروجی پشتیبان‌گیری MariaDB خودش تبدیل به سلاح می‌شود](medium/mariadb-c66b58.md)
 - [کرش MP4Box با یک فایل مخرب؛ بررسی آسیب‌پذیری CVE-2026-140121 در GPAC](medium/mp4box-cve-2026-140121-gpac-434e87.md)
+- [نفوذ احتمالی با کمک هوش مصنوعی در شبکه‌های دولت کانادا؛ NEXCOL چه چیزی از این رخداد نشان می‌دهد؟](medium/nexcol-71ae56.md)
 - [تزریق SQL از راه دور در itsourcecode Stock Management System 1.0 — CVE-2026-140272](medium/sql-itsourcecode-stock-management-system-1-0-cve-2026-140272-91e00d.md)
 - [دور زدن کنترل دسترسی در افزونه TCA API تایپو۳ (CVE-2026-138237)](medium/tca-api-cve-2026-138237-ccf9a0.md)
 - [نشت اطلاعات دانشجویان در پی حمله سایبری Turnitin؛ آنچه مشخص و نامشخص است](medium/turnitin-e9c0ed.md)
