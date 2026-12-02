@@ -118,6 +118,7 @@ News
 - [CVE-2026-139387: Residual Kernel Memory Exposed Through Linux ALSA line6](informational/cve-2026-139387-residual-kernel-memory-exposed-through-linux-als-1ab261.md)
 - [CVE-2026-139397: Linux axi-spi-engine driver can report SPI transfers complete prematurely](informational/cve-2026-139397-linux-axi-spi-engine-driver-can-report-spi-trans-91a6f0.md)
 - [CVE-2026-139399: Linux Kernel AMD ASoC Rollback Cleanup Flaw](informational/cve-2026-139399-linux-kernel-amd-asoc-rollback-cleanup-flaw-cd1023.md)
+- [CVE-2026-139402: Linux Kernel hisi_acc_vfio_pci Exposes Migration Registers Across the VFIO Guest Boundary](informational/cve-2026-139402-linux-kernel-hisi-acc-vfio-pci-exposes-migration-8c47cf.md)
 - [CVE-2026-139407: Linux Comedi pcmmio IRQ validation gap](informational/cve-2026-139407-linux-comedi-pcmmio-irq-validation-gap-ffc986.md)
 - [CVE-2026-139408: Linux Comedi dmm32at IRQ Validation Flaw](informational/cve-2026-139408-linux-comedi-dmm32at-irq-validation-flaw-c646c1.md)
 - [CVE-2026-139425: Unsafe IDR Iteration in Linux Kernel ath11k Driver](informational/cve-2026-139425-unsafe-idr-iteration-in-linux-kernel-ath11k-driv-8934eb.md)
