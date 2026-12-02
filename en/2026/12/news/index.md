@@ -70,6 +70,7 @@ News
 - [CVE-2026-140415: Wasmtime wasmtime-wasi-http HTTP/2 Zero-Length Write Memory Exhaustion](medium/cve-2026-140415-wasmtime-wasmtime-wasi-http-http-2-zero-length-w-3c1695.md)
 - [CVE-2026-140586: File and Directory Information Exposure in Anurag-cod4fun Voting-System Login Endpoint](medium/cve-2026-140586-file-and-directory-information-exposure-in-anura-5b4224.md)
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
+- [CVE-2026-142060: Netatalk afppasswd Setuid-Root Flaw Enables Local File Corruption](medium/cve-2026-142060-netatalk-afppasswd-setuid-root-flaw-enables-loca-3c5043.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-59348: RediSearch Query Injection in RedisChatMemoryRepository Broadens Search Scope](medium/cve-2026-59348-redisearch-query-injection-in-redischatmemoryrepo-27d69c.md)
