@@ -32,6 +32,7 @@
 - [CVE-2026-107140؛ افشای اطلاعات تجهیزات از طریق REST API بدون احراز هویت](medium/cve-2026-107140-rest-api-7fa356.md)
 - [CVE-2026-107814 در MariaDB؛ مسیر داده‌ها می‌تواند به اجرای کد ختم شود](medium/cve-2026-107814-mariadb-77bdd3.md)
 - [CVE-2026-109101؛ سرریز بافر در بازیابی پیکربندی Zyxel GS1200-5v3](medium/cve-2026-109101-zyxel-gs1200-5v3-1585d4.md)
+- [CVE-2026-110709؛ اسکریپتنویسی بینسایتی ذخیره‌شده در Contact Form 7 Connector](medium/cve-2026-110709-contact-form-7-connector-723f50.md)
 - [CVE-2026-118699: آسیب‌پذیری ذخیره‌شده XSS در افزونه WP Express Checkout وردپرس](medium/cve-2026-118699-xss-wp-express-checkout-b8e4a5.md)
 - [CVE-2026-119150 در Elasticsearch؛ پرس‌وجوی بازگشتی می‌تواند گره را از کار بیندازد](medium/cve-2026-119150-elasticsearch-73d931.md)
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
