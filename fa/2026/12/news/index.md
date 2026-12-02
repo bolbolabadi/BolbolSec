@@ -29,6 +29,7 @@
 - [هشدار FCA: آمادگی بخش مالی بریتانیا برای بحران سایبری کافی نیست](high/fca-0d0cf2.md)
 - [بدافزار در بسته `microsoft-applicationinsights-common`: وقتی یک وابستگی کوچک، کل سیستم را آلوده می‌کند](high/microsoft-applicationinsights-common-a2de4c.md)
 - [برنامه‌های جعلی احراز هویت در Microsoft Store؛ کمپینی چندمرحل‌های برای آلودگی و خروج غیرمجاز داده](high/microsoft-store-9e1236.md)
+- [PavokwiLoader؛ مرورگر پنهان، سرقت نشست و خطر اجرای فرمان روی ویندوز](high/pavokwiloader-e50552.md)
 - [کمپین React2Keys؛ سرقت گسترده اعتبارنامه‌ها از طریق React2Shell در Next.js](high/react2keys-react2shell-next-js-91a4ea.md)
 
 ## متوسط
