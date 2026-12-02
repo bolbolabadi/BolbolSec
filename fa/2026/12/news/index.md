@@ -82,6 +82,7 @@
 
 - [CVE-2026-107143؛ اعتبارسنجی ضعیف مسیر فایل در عملکرد TCP/IP snapshot](low/cve-2026-107143-tcp-ip-snapshot-cc2c07.md)
 - [CVE-2026-133352: آسیب‌پذیری رله ایمیل بدون احراز هویت در افزونه EDocman برای Joomla](low/cve-2026-133352-edocman-joomla-8b8fa0.md)
+- [آسیب‌پذیری CVE-2026-136334 در افزونه Easy Store جوملا؛ دور زدن کنترل دسترسی مدیریتی](low/cve-2026-136334-easy-store-50fa29.md)
 - [CVE-2026-138946؛ بررسی خطای NULL pointer dereference در درایور cxl_acpi هسته لینوکس](low/cve-2026-138946-null-pointer-dereference-cxl-acpi-e7d1f8.md)
 - [CVE-2026-138993؛ تقسیم بر صفر در درایور media: ir_toy هسته لینوکس](low/cve-2026-138993-media-ir-toy-c22b42.md)
 - [CVE-2026-139403 | اشاره‌گر NULL در درایور hisi_acc_vfio_pci هنگام pass through کارت شبکه به ماشین‌مجاز](low/cve-2026-139403-null-hisi-acc-vfio-pci-pass-through-5d6d26.md)
