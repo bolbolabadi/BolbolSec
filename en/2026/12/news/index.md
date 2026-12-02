@@ -111,6 +111,7 @@ News
 - [CVE-2026-139546: Arm SMMUv3 Memory-Ordering Flaw Can Publish Incomplete IOMMU Tables](informational/cve-2026-139546-arm-smmuv3-memory-ordering-flaw-can-publish-inco-1e4c1f.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
+- [CVE-2026-99867: Linux Kernel drm/amdkfd SMI Event Filter Bypassed Process Boundaries](informational/cve-2026-99867-linux-kernel-drm-amdkfd-smi-event-filter-bypassed-bc9803.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
