@@ -70,6 +70,7 @@
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
 - [CVE-2026-59434؛ خطر deserialization ناامن در Spring Cloud Kubernetes](medium/cve-2026-59434-deserialization-spring-cloud-kubernetes-7d61cc.md)
+- [CVE-2026-65682: دور زدن سطحبندی دسترسی در تبدیل پیش‌نویس به آیتم کاری در Plane](medium/cve-2026-65682-plane-2acdf5.md)
 - [CVE-2026-67202: دسترسی بدون احراز هویت به API فایل AppFlowy-Cloud و نبود وصله رسمی](medium/cve-2026-67202-api-appflowy-cloud-c1fa4e.md)
 - [CVE-2026-86848: نوشتن خارج از محدوده در vhost-crypto مربوط به DPDK با سوءاستفاده از رقابت زمان بررسی/زمان استفاده](medium/cve-2026-86848-vhost-crypto-dpdk-267597.md)
 - [CVE-2026-99828؛ دور زدن محدودیت‌های append-only و immutable در FUSE](medium/cve-2026-99828-append-only-immutable-fuse-5ba827.md)
