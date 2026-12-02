@@ -40,6 +40,7 @@ News
 - [CVE-2026-138947: Linux NTFS3 Integer Overflow Causes Out-of-Bounds Read](medium/cve-2026-138947-linux-ntfs3-integer-overflow-causes-out-of-bound-0adf20.md)
 - [CVE-2026-139857: Cross-Site Scripting in Dromara Jpom Web Console With Public Exploit](medium/cve-2026-139857-cross-site-scripting-in-dromara-jpom-web-console-c9f653.md)
 - [CVE-2026-139870: Authenticated Kibana Memory Exhaustion Enables Denial of Service](medium/cve-2026-139870-authenticated-kibana-memory-exhaustion-enables-d-897d24.md)
+- [CVE-2026-139879: Incorrect Authorization in Kibana Fleet Discloses Integration Credentials](medium/cve-2026-139879-incorrect-authorization-in-kibana-fleet-disclose-0e9862.md)
 - [CVE-2026-139886: Improper Authorization in ApodexAI FrontierAgent's PermissionStore.load](medium/cve-2026-139886-improper-authorization-in-apodexai-frontieragent-c71461.md)
 - [CVE-2026-139893: Remote Information Disclosure in 0xERR0R blocky Debug Handler](medium/cve-2026-139893-remote-information-disclosure-in-0xerr0r-blocky--7adbe1.md)
 - [CVE-2026-140035: Crafted VVC Stream Crashes Fraunhofer HHI VVdeC 3.3.0 Decoder](medium/cve-2026-140035-crafted-vvc-stream-crashes-fraunhofer-hhi-vvdec--ad621b.md)
