@@ -41,6 +41,7 @@
 - [آلودگی کانال رسمی Q-Dir و DesktopOK؛ نصبکنندههای دستکاریشده بدافزار Python را منتشر کردند](high/q-dir-desktopok-python-b6bc24.md)
 - [بدافزار RevStealer در اپ جعلی Claude؛ خطر سرقت رمزها و کیف پول](high/revstealer-claude-b7f811.md)
 - [زنجیره نفوذ ROMULUS: از طعمه ClickFix تا سرقت داده با Warden Stealer](high/romulus-clickfix-warden-stealer-d75f77.md)
+- [ساخت نسخه پنهان SoftEther VPN توسط Webworm؛ تهدیدی برای دسترسی طولانی‌مدت به شبکه‌های دولتی](high/softether-vpn-webworm-20081a.md)
 - [آسیبپذیری تزریق SQL در DIGIT Core v2.9؛ تهدیدی جدی برای دادههای سامانههای دولتی](high/sql-digit-core-v2-9-2bc75f.md)
 - [SYS01 و SYS010؛ چگونه حساب‌های تجاری Meta به سلاح تبلیغات بدافزار تبدیل می‌شوند](high/sys01-sys010-meta-88fb68.md)
 - [SYS010 با تبلیغات جعلی فیسبوک، حسابهای Meta Business و ایمیل را هدف میگیرد](high/sys010-meta-business-b7eba0.md)
