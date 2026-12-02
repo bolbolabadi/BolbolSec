@@ -43,6 +43,7 @@ News
 - [Trusted Signing Identities Hide a Browser-Stealing Malware Chain](high/trusted-signing-identities-hide-a-browser-stealing-malware-chain-855cd3.md)
 - [Vinci RAT Uses Microsoft Store Distribution to Establish Persistent Windows Access](high/vinci-rat-uses-microsoft-store-distribution-to-establish-persist-ccf44f.md)
 - [VMCloudoor Backdoor Targets Chinese Cloud VMs Through Legitimate-Looking Infrastructure](high/vmcloudoor-backdoor-targets-chinese-cloud-vms-through-legitimate-2effbe.md)
+- [Webworm APT Reshapes SoftEther VPN into Covert NtMonitor Access Tool](high/webworm-apt-reshapes-softether-vpn-into-covert-ntmonitor-access--174ed5.md)
 - [ZQAgent Linux Backdoor Turns AI-Assisted Intrusions into Long-Term Access](high/zqagent-linux-backdoor-turns-ai-assisted-intrusions-into-long-te-a9547a.md)
 - [ZQAgent Linux Backdoor Turns ARTEX Intrusions into Persistent Access](high/zqagent-linux-backdoor-turns-artex-intrusions-into-persistent-ac-eddb61.md)
 
