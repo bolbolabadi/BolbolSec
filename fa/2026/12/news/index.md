@@ -128,6 +128,7 @@
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
 - [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
 - [شناسه CVE-2026-134842؛ رکوردی ناقص در راهنمای امنیتی مایکروسافت](informational/cve-2026-134842-44c3fd.md)
+- [CVE-2026-136357؛ جعل درخواست و نبود کنترل دسترسی در درون‌ریزی CSV افزونه Easy Store](informational/cve-2026-136357-csv-easy-store-b4aff6.md)
 - [CVE-2026-138249: آسیب‌پذیری Path Traversal در افزونه‌ی t3import_export سامانه‌ی TYPO3](informational/cve-2026-138249-path-traversal-t3import-export-typo3-385de6.md)
 - [CVE-2026-138823: رفع اشکال ارجاع اشاره‌گر تهی در درایور udlfb هسته لینوکس](informational/cve-2026-138823-udlfb-d8b0e3.md)
 - [CVE-2026-138846: خطای مرز در `vfio/mlx5` و پیام‌هایی که در آخرین شیار بافر گم می‌شوند](informational/cve-2026-138846-vfio-mlx5-6184ab.md)
