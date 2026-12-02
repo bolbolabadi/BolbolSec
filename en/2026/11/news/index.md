@@ -90,6 +90,7 @@ News
 - [Vishing Relay Pages and Stolen Sessions: How Attackers Reach Microsoft 365 Data Without Breaking MFA](medium/vishing-relay-pages-and-stolen-sessions-how-attackers-reach-micr-d974c6.md)
 - [Vmcloudoor: A Linux Backdoor That Hides Inside Alibaba, Tencent and Huawei Cloud](medium/vmcloudoor-a-linux-backdoor-that-hides-inside-alibaba-tencent-an-0b21e4.md)
 - [Volant Manticore Expands Espionage Operations Against Cyprus and Saudi Arabia](medium/volant-manticore-expands-espionage-operations-against-cyprus-and-56f1b4.md)
+- [When the UPS Console Becomes a Domain Controller Backdoor: Abuse of CyberPower PowerPanel Business](medium/when-the-ups-console-becomes-a-domain-controller-backdoor-abuse--bb692b.md)
 
 ## Low
 
