@@ -90,6 +90,7 @@ News
 - [CVE-2026-140392: actix-http Chunked-Body Parsing Flaw Opens Door to HTTP/1.1 Request Smuggling](low/cve-2026-140392-actix-http-chunked-body-parsing-flaw-opens-door--689f58.md)
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
 - [CVE-2026-59337: Full Prompts Exposed via WARN-Level Logs and Centralized Log Stores](low/cve-2026-59337-full-prompts-exposed-via-warn-level-logs-and-cent-4c2bbd.md)
+- [CVE-2026-59439: Spring Cloud Function Unbounded JSON Array Consumption](low/cve-2026-59439-spring-cloud-function-unbounded-json-array-consum-d818eb.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 
