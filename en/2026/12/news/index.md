@@ -50,6 +50,7 @@ News
 - [CVE-2026-140362: ImageMagick Infinite Loop Enables CPU Exhaustion Through Malformed -rotational-blur Arguments](medium/cve-2026-140362-imagemagick-infinite-loop-enables-cpu-exhaustion-4af681.md)
 - [CVE-2026-140370: ImageMagick MAC Image Decoder Heap Overflow](medium/cve-2026-140370-imagemagick-mac-image-decoder-heap-overflow-e28d43.md)
 - [CVE-2026-140372: Heap Buffer Over-Read in ImageMagick's HEIC Decoder](medium/cve-2026-140372-heap-buffer-over-read-in-imagemagick-s-heic-deco-5fa736.md)
+- [CVE-2026-140386: phpMyFAQ Authorization Bypass Exposes Private Notes via Frontend FaqController](medium/cve-2026-140386-phpmyfaq-authorization-bypass-exposes-private-no-e496a1.md)
 - [CVE-2026-140415: Wasmtime wasmtime-wasi-http HTTP/2 Zero-Length Write Memory Exhaustion](medium/cve-2026-140415-wasmtime-wasmtime-wasi-http-http-2-zero-length-w-3c1695.md)
 - [CVE-2026-140586: File and Directory Information Exposure in Anurag-cod4fun Voting-System Login Endpoint](medium/cve-2026-140586-file-and-directory-information-exposure-in-anura-5b4224.md)
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
