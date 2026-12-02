@@ -139,6 +139,7 @@
 - [CVE-2026-139020: آسیب‌پذیری GFS2 در هسته لینوکس و خطر کرش و دسترسی خارج از محدوده](informational/cve-2026-139020-gfs2-2ced0a.md)
 - [CVE-2026-139080؛ بررسی کرش هسته در xattr فایل‌سیستم OCFS2](informational/cve-2026-139080-xattr-ocfs2-201036.md)
 - [CVE-2026-139106؛ دور زدن کنترل دسترسی AppArmor در مسیر‌های SCTP](informational/cve-2026-139106-apparmor-sctp-8cc9da.md)
+- [CVE-2026-139121؛ شرایط مسابقه در چرخه عمر صف‌های blk-mq](informational/cve-2026-139121-blk-mq-e81ed1.md)
 - [CVE-2026-139143: اصلاح چرخهٔ قفل در زیرسیستم بلاک هستهٔ لینوکس](informational/cve-2026-139143-5e2bc8.md)
 - [CVE-2026-139200؛ راهنمای امنیتی ناقص در MSRC](informational/cve-2026-139200-msrc-0a2d6d.md)
 - [شناسه CVE-2026-139252 از مایکروسافت؛ رکوردی فراداده‌ای بدون جزئیات فنی](informational/cve-2026-139252-f5c6b1.md)
