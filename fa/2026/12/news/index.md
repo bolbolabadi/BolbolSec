@@ -100,6 +100,7 @@
 - [CVE-2026-140371؛ نشت داده در رمزگشای DJVU ایمیج‌مجیک](low/cve-2026-140371-djvu-246181.md)
 - [CVE-2026-140374؛ مصرف کنترل‌نشده منابع در رمزگشای MSVG در ImageMagick](low/cve-2026-140374-msvg-imagemagick-0e7939.md)
 - [CVE-2026-140392؛ خطر درخواست‌های HTTP/1.1 مخفی در actix-http](low/cve-2026-140392-http-1-1-actix-http-423e01.md)
+- [CVE-2026-58842: آسیب‌پذیری انکار سرویس محلی در تابع parseRecursively فایل cppbor_parse.cpp](low/cve-2026-58842-parserecursively-cppbor-parse-cpp-5c57eb.md)
 - [CVE-2026-59019؛ دور زدن مجوز با الگوی confused deputy و خطر افشای اطلاعات محلی](low/cve-2026-59019-confused-deputy-82176b.md)
 - [CVE-2026-59337؛ افشای متن Prompt در لاگ‌های متمرکز](low/cve-2026-59337-prompt-d06315.md)
 - [CVE-2026-59439؛ کنترل‌نشدن اندازه آرایه JSON در Spring Cloud Function](low/cve-2026-59439-json-spring-cloud-function-c9260f.md)
