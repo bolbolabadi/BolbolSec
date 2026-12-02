@@ -105,6 +105,7 @@
 - [CVE-2026-138993؛ تقسیم بر صفر در درایور media: ir_toy هسته لینوکس](low/cve-2026-138993-media-ir-toy-c22b42.md)
 - [CVE-2026-139403 | اشاره‌گر NULL در درایور hisi_acc_vfio_pci هنگام pass through کارت شبکه به ماشین‌مجاز](low/cve-2026-139403-null-hisi-acc-vfio-pci-pass-through-5d6d26.md)
 - [CVE-2026-139450: نقص منطقی کش در EROFS هسته لینوکس و حذف xattrهای اشتراکی](low/cve-2026-139450-erofs-xattr-e9f7a1.md)
+- [CVE-2026-139795: نقص درایور mana در هسته لینوکس و خطر توقف صف‌های شبکه](low/cve-2026-139795-mana-07ae86.md)
 - [آسیب‌پذیری CVE-2026-139997 در React Router؛ نقص اعتبارسنجی redirect و خطر فیشینگ](low/cve-2026-139997-react-router-redirect-8a6e9c.md)
 - [CVE-2026-140354 — استفاده پس از آزادسازی در splay tree ایمیج‌می‌جیک](low/cve-2026-140354-splay-tree-f17b05.md)
 - [CVE-2026-140371؛ نشت داده در رمزگشای DJVU ایمیج‌مجیک](low/cve-2026-140371-djvu-246181.md)
