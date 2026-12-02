@@ -46,6 +46,7 @@
 - [CVE-2026-138947؛ خواندن خارج از محدوده در درایور NTFS3 هسته لینوکس](medium/cve-2026-138947-ntfs3-069b2d.md)
 - [CVE-2026-139127؛ خطای وضعیت flush در هسته لینوکس می‌تواند موفقیت کاذب fsync() بسازد](medium/cve-2026-139127-flush-fsync-67c0a5.md)
 - [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
+- [CVE-2026-139870: آسیب‌پذیری مصرف منابع در Kibana که می‌تواند سرویس را از کار بیندازد](medium/cve-2026-139870-kibana-e90295.md)
 - [CVE-2026-139879؛ نقص سطح‌بندی دسترسی در Kibana Fleet و خطر افشای credentialها](medium/cve-2026-139879-kibana-fleet-credential-af1f06.md)
 - [CVE-2026-139880؛ کرش FontForge هنگام وارد‌کردن فایل PCF دست‌کاری‌شده](medium/cve-2026-139880-fontforge-pcf-9bf4d0.md)
 - [بررسی CVE-2026-139886 در ApodexAI FrontierAgent 0.1.0](medium/cve-2026-139886-apodexai-frontieragent-0-1-0-1f4edf.md)
