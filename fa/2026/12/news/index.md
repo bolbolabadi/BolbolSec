@@ -37,6 +37,7 @@
 - [CVE-2026-129977: اشتباه در تطبیق قواعد wildcard در Net::PublicSuffixList و خطر جداسازی ضعیف دامنه‌ها](medium/cve-2026-129977-wildcard-net-publicsuffixlist-9ed959.md)
 - [CVE-2026-129979؛ دور زدن بررسی پسوند عمومی در Net::PublicSuffixList](medium/cve-2026-129979-net-publicsuffixlist-697ef0.md)
 - [CVE-2026-136009: نقص سطح‌بندی دسترسی در افزونه Bold Grid weForms](medium/cve-2026-136009-bold-grid-weforms-8f7b9a.md)
+- [CVE-2026-138591؛ نشت داده در پروکسی ضبط ARTEX](medium/cve-2026-138591-artex-e17242.md)
 - [CVE-2026-138947؛ خواندن خارج از محدوده در درایور NTFS3 هسته لینوکس](medium/cve-2026-138947-ntfs3-069b2d.md)
 - [CVE-2026-139127؛ خطای وضعیت flush در هسته لینوکس می‌تواند موفقیت کاذب fsync() بسازد](medium/cve-2026-139127-flush-fsync-67c0a5.md)
 - [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
