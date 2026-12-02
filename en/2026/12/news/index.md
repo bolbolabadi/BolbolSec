@@ -45,6 +45,7 @@ News
 - [CVE-2026-140132: Path Traversal Risk in engigu baihu-panel Backup Restoration](medium/cve-2026-140132-path-traversal-risk-in-engigu-baihu-panel-backup-c87b8e.md)
 - [CVE-2026-140268: SQL Injection in itsourcecode Stock Management System 1.0](medium/cve-2026-140268-sql-injection-in-itsourcecode-stock-management-s-facf31.md)
 - [CVE-2026-140272: SQL Injection Exposes itsourcecode Stock Management System 1.0](medium/cve-2026-140272-sql-injection-exposes-itsourcecode-stock-managem-941e46.md)
+- [CVE-2026-140362: ImageMagick Infinite Loop Enables CPU Exhaustion Through Malformed -rotational-blur Arguments](medium/cve-2026-140362-imagemagick-infinite-loop-enables-cpu-exhaustion-4af681.md)
 - [CVE-2026-140372: Heap Buffer Over-Read in ImageMagick's HEIC Decoder](medium/cve-2026-140372-heap-buffer-over-read-in-imagemagick-s-heic-deco-5fa736.md)
 - [CVE-2026-140415: Wasmtime wasmtime-wasi-http HTTP/2 Zero-Length Write Memory Exhaustion](medium/cve-2026-140415-wasmtime-wasmtime-wasi-http-http-2-zero-length-w-3c1695.md)
 - [CVE-2026-140586: File and Directory Information Exposure in Anurag-cod4fun Voting-System Login Endpoint](medium/cve-2026-140586-file-and-directory-information-exposure-in-anura-5b4224.md)
