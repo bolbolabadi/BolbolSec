@@ -76,6 +76,7 @@ News
 - [CVE-2026-139450 — Linux Kernel EROFS Bug Drops Shared METABOX xattrs When Metadata Compression Is Enabled](low/cve-2026-139450-linux-kernel-erofs-bug-drops-shared-metabox-xatt-634382.md)
 - [CVE-2026-139997: React Router Open Redirect Enables Phishing Through Loader and Action Responses](low/cve-2026-139997-react-router-open-redirect-enables-phishing-thro-bf1c29.md)
 - [CVE-2026-140371: ImageMagick DJVU Decoder Information Disclosure](low/cve-2026-140371-imagemagick-djvu-decoder-information-disclosure-a43729.md)
+- [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 
