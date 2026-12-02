@@ -1,0 +1,9 @@
+# Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages
+
+![Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9abed01b4391201/6b0f31bc1c4dde58ed056596/canadacyber_ADragan_shutterstock.jpg?width=720&quality=80&disable=upscale)
+
+The Office of the Chief Information Officer of the Government of Canada disclosed unauthorized activity in federal networks that apparently involved AI-enabled offensive tools, observed over several weeks. Separately, Global Affairs Canada confirmed that its New Export Controls Online (NEXCOL) system was breached on November 25 and kept offline until protective measures and testing were complete, with services restored on November 28. Officials warned that some public-facing websites and services could be taken offline temporarily as a precautionary patching measure, while the Canadian Centre for Cyber Security reported that ARTEX infrastructure accounted for roughly 46% of globally observed infrastructure tied to AI-enabled offensive tools, with CyberStrikeAI at 28% and PentAGI at 14%. The affected systems, patches, attacker identity, initial access vector and any data impact remain undisclosed, and Ottawa has not linked the federal activity to any named tool.
+
+[Full story](https://bolbolabadi.ir/en/news-article.php?slug=canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69)
+
+#Cybersecurity #AIEnabledAttacks #GovernmentNetworks #ARTEX #ThreatIntelligence #IncidentResponse
