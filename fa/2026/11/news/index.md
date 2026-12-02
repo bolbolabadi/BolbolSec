@@ -81,6 +81,7 @@
 - [حمله به کنترل سرمایش در اسلوونی؛ تنظیم فریزر روی ۱۰۰ درجه و مسدودشدن تکنسین](medium/item-f53ed1.md)
 - [نشت داده در Jagex؛ حساب‌های بازیکنان RuneScape در معرض ریسک سرقت اطلاعات ورود](medium/jagex-runescape-a4f461.md)
 - [بازگشت Jensen Huang به NVIDIA؛ تحقیق امنیتی هنوز تمام نشده است](medium/jensen-huang-nvidia-64adc7.md)
+- [اسب تروجان و گسترش MopsStealer؛ وقتی افزونه‌های هوش مصنوعی به دام می‌افتند](medium/mopsstealer-134617.md)
 - [نشت داده در netbeat: وقتی اطلاعات ورود مشتریان به دست مهاجم می‌افتد](medium/netbeat-097a53.md)
 - [۱۳ بسته مخرب NuGet: آزمون شغلی جعلی، تله‌ای برای توسعه‌دهندگان .NET](medium/nuget-net-2c56dd.md)
 - [نشت داده در شبکه پرداخت Octopus هنگ‌کنگ: زیرساخت پرداخت سالم، اما ۳۰ هزار هویت روی میز](medium/octopus-a431df.md)
