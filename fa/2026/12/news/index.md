@@ -54,6 +54,7 @@
 - [CVE-2026-99916: نشت داده‌های پنهان در مسیر truncate هسته لینوکس](medium/cve-2026-99916-truncate-2e0798.md)
 - [CVE-2026-99981؛ ناهماهنگی همگام‌سازی جدول صفحه در drm/amdgpu](medium/cve-2026-99981-drm-amdgpu-9b0f1d.md)
 - [اسب تروجان در ۴۸۷ ریپازیتوری GitHub: مهارت‌های جعلی Claude Code و سرقت کلید‌های CI](medium/github-claude-code-ci-369418.md)
+- [آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Hugo با شناسه CVE-2026-140394](medium/hugo-cve-2026-140394-be3b86.md)
 - [وقتی خروجی پشتیبان‌گیری MariaDB خودش تبدیل به سلاح می‌شود](medium/mariadb-c66b58.md)
 - [کرش MP4Box با یک فایل مخرب؛ بررسی آسیب‌پذیری CVE-2026-140121 در GPAC](medium/mp4box-cve-2026-140121-gpac-434e87.md)
 - [تزریق SQL از راه دور در itsourcecode Stock Management System 1.0 — CVE-2026-140272](medium/sql-itsourcecode-stock-management-system-1-0-cve-2026-140272-91e00d.md)
