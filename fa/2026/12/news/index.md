@@ -130,6 +130,7 @@
 - [CVE-2026-139546؛ رقابت زمانی در جداول SMMUv3 هسته Linux](informational/cve-2026-139546-smmuv3-linux-cc4897.md)
 - [CVE-2026-140234؛ پاک‌سازی نام‌های ناامن در node-tar و خطر اختلال در استخراج](informational/cve-2026-140234-node-tar-63da2e.md)
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
+- [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [CVE-2026-99867: نشت متادیتای فرآیند‌ها از مسیر رویداد‌های SMI در درایور amdkfd](informational/cve-2026-99867-smi-amdkfd-e65722.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
