@@ -30,6 +30,7 @@ News
 
 - [CVE-2026-107140: Unauthenticated REST API Access Exposes Device and Operational Data](medium/cve-2026-107140-unauthenticated-rest-api-access-exposes-device-a-885066.md)
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
+- [CVE-2026-110709: Stored XSS in Contact Form 7 Connector](medium/cve-2026-110709-stored-xss-in-contact-form-7-connector-34cb43.md)
 - [CVE-2026-118699: Configuration-Gated Stored XSS in WP Express Checkout](medium/cve-2026-118699-configuration-gated-stored-xss-in-wp-express-che-07113a.md)
 - [CVE-2026-119150: Authenticated Query Triggers Stack-Exhausting Recursion in Elasticsearch](medium/cve-2026-119150-authenticated-query-triggers-stack-exhausting-re-dda6f4.md)
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
