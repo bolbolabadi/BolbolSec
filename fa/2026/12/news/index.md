@@ -149,6 +149,7 @@
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-58816؛ بررسی اختلال احتمالی سرویس تلفن در Android](informational/cve-2026-58816-android-2bc270.md)
+- [CVE-2026-58830؛ نوشتن خارج از محدوده و خطر ارتقای امتیازات محلی](informational/cve-2026-58830-09c38f.md)
 - [CVE-2026-58855؛ دور زدن مجوز در RemoteViews و خطر افشای اطلاعات محلی](informational/cve-2026-58855-remoteviews-39080f.md)
 - [CVE-2026-58890؛ آسیب‌پذیری استفاده پس از آزادسازی با پیامد انکار سرویس](informational/cve-2026-58890-251146.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
