@@ -151,6 +151,7 @@ News
 - [CVE-2026-58830: Local Out-of-Bounds Write Could Enable Privilege Escalation](informational/cve-2026-58830-local-out-of-bounds-write-could-enable-privilege--3f802f.md)
 - [CVE-2026-58890: Use-After-Free in `ptksa_cache_expire` Enables Remote Denial of Service](informational/cve-2026-58890-use-after-free-in-ptksa-cache-expire-enables-remo-3fe7e0.md)
 - [CVE-2026-99867: Linux Kernel drm/amdkfd SMI Event Filter Bypassed Process Boundaries](informational/cve-2026-99867-linux-kernel-drm-amdkfd-smi-event-filter-bypassed-bc9803.md)
+- [CVE-2026-99924: Linux Kernel mishandles ordinary RAM in PFNMAP access paths](informational/cve-2026-99924-linux-kernel-mishandles-ordinary-ram-in-pfnmap-ac-718104.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
