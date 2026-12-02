@@ -44,6 +44,7 @@ News
 - [CVE-2026-138591: ARTEX Recording Proxy Leaks Cross-Host HTTP Traffic via Keep-Alive Reuse Flaw](medium/cve-2026-138591-artex-recording-proxy-leaks-cross-host-http-traf-5a191e.md)
 - [CVE-2026-138947: Linux NTFS3 Integer Overflow Causes Out-of-Bounds Read](medium/cve-2026-138947-linux-ntfs3-integer-overflow-causes-out-of-bound-0adf20.md)
 - [CVE-2026-139857: Cross-Site Scripting in Dromara Jpom Web Console With Public Exploit](medium/cve-2026-139857-cross-site-scripting-in-dromara-jpom-web-console-c9f653.md)
+- [CVE-2026-139865: Kibana Missing Authorization Can Expose Data Stream Logs](medium/cve-2026-139865-kibana-missing-authorization-can-expose-data-str-17fdd5.md)
 - [CVE-2026-139870: Authenticated Kibana Memory Exhaustion Enables Denial of Service](medium/cve-2026-139870-authenticated-kibana-memory-exhaustion-enables-d-897d24.md)
 - [CVE-2026-139879: Incorrect Authorization in Kibana Fleet Discloses Integration Credentials](medium/cve-2026-139879-incorrect-authorization-in-kibana-fleet-disclose-0e9862.md)
 - [CVE-2026-139886: Improper Authorization in ApodexAI FrontierAgent's PermissionStore.load](medium/cve-2026-139886-improper-authorization-in-apodexai-frontieragent-c71461.md)
