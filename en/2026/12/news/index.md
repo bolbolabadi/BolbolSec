@@ -95,6 +95,7 @@ News
 
 ## Informational
 
+- [1Password GitHub Account Compromise Highlights the Path from Private Code to Backend Access](informational/1password-github-account-compromise-highlights-the-path-from-pri-fa17e6.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [CVE-2026-138249: TYPO3 Import & Export Privilege Escalation](informational/cve-2026-138249-typo3-import-export-privilege-escalation-a49255.md)
