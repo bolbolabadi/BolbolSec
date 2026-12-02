@@ -29,6 +29,7 @@ News
 
 ## Medium
 
+- [Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](medium/canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69.md)
 - [CVE-2026-107140: Unauthenticated REST API Access Exposes Device and Operational Data](medium/cve-2026-107140-unauthenticated-rest-api-access-exposes-device-a-885066.md)
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
 - [CVE-2026-110709: Stored XSS in Contact Form 7 Connector](medium/cve-2026-110709-stored-xss-in-contact-form-7-connector-34cb43.md)
