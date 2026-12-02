@@ -124,6 +124,7 @@ News
 - [CVE-2026-139408: Linux Comedi dmm32at IRQ Validation Flaw](informational/cve-2026-139408-linux-comedi-dmm32at-irq-validation-flaw-c646c1.md)
 - [CVE-2026-139425: Unsafe IDR Iteration in Linux Kernel ath11k Driver](informational/cve-2026-139425-unsafe-idr-iteration-in-linux-kernel-ath11k-driv-8934eb.md)
 - [CVE-2026-139431: Linux Kernel btrfs Zoned Storage Double-List-Add Vulnerability](informational/cve-2026-139431-linux-kernel-btrfs-zoned-storage-double-list-add-4fe1ee.md)
+- [CVE-2026-139442: Linux Kernel ALSA control_led Deadlock Between sysfs Writes and Sound Card Disconnect](informational/cve-2026-139442-linux-kernel-alsa-control-led-deadlock-between-s-ad040b.md)
 - [CVE-2026-139446: Linux mlx5 RDMA Use-After-Free During EQ Teardown](informational/cve-2026-139446-linux-mlx5-rdma-use-after-free-during-eq-teardow-7e529b.md)
 - [CVE-2026-139451: Linux kernel arm64 BPF PLT update race causes kernel panic](informational/cve-2026-139451-linux-kernel-arm64-bpf-plt-update-race-causes-ke-a47e88.md)
 - [CVE-2026-139456: Linux Kernel eBPF Verifier Mishandles Atomic Stack Spill Tracking](informational/cve-2026-139456-linux-kernel-ebpf-verifier-mishandles-atomic-sta-557173.md)
