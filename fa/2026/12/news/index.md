@@ -52,6 +52,7 @@
 - [CVE-2026-129979؛ دور زدن بررسی پسوند عمومی در Net::PublicSuffixList](medium/cve-2026-129979-net-publicsuffixlist-697ef0.md)
 - [CVE-2026-135282؛ خطر اجرای کد در KAPT پیش از ارتقای JetBrains Kotlin](medium/cve-2026-135282-kapt-jetbrains-kotlin-c50aed.md)
 - [CVE-2026-136009: نقص سطح‌بندی دسترسی در افزونه Bold Grid weForms](medium/cve-2026-136009-bold-grid-weforms-8f7b9a.md)
+- [CVE-2026-136589: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه MW WP Form وردپرس](medium/cve-2026-136589-mw-wp-form-679533.md)
 - [CVE-2026-138591؛ نشت داده در پروکسی ضبط ARTEX](medium/cve-2026-138591-artex-e17242.md)
 - [CVE-2026-138947؛ خواندن خارج از محدوده در درایور NTFS3 هسته لینوکس](medium/cve-2026-138947-ntfs3-069b2d.md)
 - [CVE-2026-139127؛ خطای وضعیت flush در هسته لینوکس می‌تواند موفقیت کاذب fsync() بسازد](medium/cve-2026-139127-flush-fsync-67c0a5.md)
