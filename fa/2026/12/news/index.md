@@ -25,6 +25,7 @@
 
 ## متوسط
 
+- [افشای اطلاعات در سیستم رأی‌گیری Anurag-cod4fun — بررسی CVE-2026-140586](medium/anurag-cod4fun-cve-2026-140586-b5a365.md)
 - [آسیب‌پذیری CVE-2026-103652؛ تزریق LDAP در HAVELSAN Liman MYS پیش از نسخه 2.3.5 - 1132](medium/cve-2026-103652-ldap-havelsan-liman-mys-2-3-5-1132-effcb5.md)
 - [CVE-2026-107140؛ افشای اطلاعات تجهیزات از طریق REST API بدون احراز هویت](medium/cve-2026-107140-rest-api-7fa356.md)
 - [CVE-2026-107814 در MariaDB؛ مسیر داده‌ها می‌تواند به اجرای کد ختم شود](medium/cve-2026-107814-mariadb-77bdd3.md)
