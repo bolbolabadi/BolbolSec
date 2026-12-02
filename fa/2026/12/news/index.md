@@ -51,6 +51,7 @@
 - [CVE-2026-140268؛ تزریق SQL در عملکرد چاپ سفارش itsourcecode Stock Management System 1.0](medium/cve-2026-140268-sql-itsourcecode-stock-management-system-1-0-935984.md)
 - [CVE-2026-140370؛ سرریز بافر هیپ در رمزگشای MAC تصاویر ImageMagick](medium/cve-2026-140370-mac-imagemagick-89ad43.md)
 - [آسیب‌پذیری CVE-2026-140372 در ImageMagick؛ خواندن فراتر از مرز حافظه با فایل HEIC](medium/cve-2026-140372-imagemagick-heic-8598e3.md)
+- [CVE-2026-140386: دور زدن سطح‌بندی دسترسی در phpMyFAQ پیش از نسخه‌ی ۴.۲.۰-RC.۲](medium/cve-2026-140386-phpmyfaq-rc-05417d.md)
 - [CVE-2026-140415: تخلیه حافظه میزبان در Wasmtime با فریم‌های خالی HTTP/2](medium/cve-2026-140415-wasmtime-http-2-357ff7.md)
 - [CVE-2026-141312؛ نشت گسترده داده‌های کاربری در Zr.Admin.NET به‌خاطر نبود صافی سطح‌بندی دسترسی](medium/cve-2026-141312-zr-admin-net-d95d86.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
