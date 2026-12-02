@@ -73,6 +73,7 @@
 - [CVE-2026-140415: تخلیه حافظه میزبان در Wasmtime با فریم‌های خالی HTTP/2](medium/cve-2026-140415-wasmtime-http-2-357ff7.md)
 - [CVE-2026-141312؛ نشت گسترده داده‌های کاربری در Zr.Admin.NET به‌خاطر نبود صافی سطح‌بندی دسترسی](medium/cve-2026-141312-zr-admin-net-d95d86.md)
 - [CVE-2026-141601؛ سنجه سنگین Snarkdown و خطر انکار سرویس](medium/cve-2026-141601-snarkdown-8304d4.md)
+- [CVE-2026-142060؛ آلودگی فایل‌های root از طریق ابزار setuid در Netatalk](medium/cve-2026-142060-root-setuid-netatalk-351d0b.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
