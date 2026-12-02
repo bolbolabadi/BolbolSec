@@ -39,6 +39,7 @@
 - [CVE-2026-138947؛ خواندن خارج از محدوده در درایور NTFS3 هسته لینوکس](medium/cve-2026-138947-ntfs3-069b2d.md)
 - [CVE-2026-139127؛ خطای وضعیت flush در هسته لینوکس می‌تواند موفقیت کاذب fsync() بسازد](medium/cve-2026-139127-flush-fsync-67c0a5.md)
 - [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
+- [CVE-2026-139880؛ کرش FontForge هنگام وارد‌کردن فایل PCF دست‌کاری‌شده](medium/cve-2026-139880-fontforge-pcf-9bf4d0.md)
 - [بررسی CVE-2026-139886 در ApodexAI FrontierAgent 0.1.0](medium/cve-2026-139886-apodexai-frontieragent-0-1-0-1f4edf.md)
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
 - [CVE-2026-140038: پوشه موقت قابل پیش‌بینی در gprofng از binutils و خطر بازنویسی فایل از راه پیوند نمادین](medium/cve-2026-140038-gprofng-binutils-8ead0f.md)
