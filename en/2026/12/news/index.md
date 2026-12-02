@@ -137,6 +137,7 @@ News
 - [CVE-2026-139718: Linux Kernel Microtek USB Scanner Driver Leaks URBs After SCSI Commands Are Already Completed](informational/cve-2026-139718-linux-kernel-microtek-usb-scanner-driver-leaks-u-d90747.md)
 - [CVE-2026-139734: Out-of-Bounds Read in the Linux Kernel mpi3mr BSG Handler](informational/cve-2026-139734-out-of-bounds-read-in-the-linux-kernel-mpi3mr-bs-ffe2aa.md)
 - [CVE-2026-140234: node-tar Flaw Enables NUL-Byte Path Differentials and Async Extraction Crashes](informational/cve-2026-140234-node-tar-flaw-enables-nul-byte-path-differential-930b59.md)
+- [CVE-2026-140241: node-tar zstd Detection Flaw Enables Process-Terminating Denial of Service](informational/cve-2026-140241-node-tar-zstd-detection-flaw-enables-process-ter-62361d.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58830: Local Out-of-Bounds Write Could Enable Privilege Escalation](informational/cve-2026-58830-local-out-of-bounds-write-could-enable-privilege--3f802f.md)
 - [CVE-2026-58890: Use-After-Free in `ptksa_cache_expire` Enables Remote Denial of Service](informational/cve-2026-58890-use-after-free-in-ptksa-cache-expire-enables-remo-3fe7e0.md)
