@@ -152,6 +152,7 @@
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
 - [پایان پشتیبانی سه ابزار قدیمی Gmail در ژانویه ۲۰۲۷](informational/gmail-adbec8.md)
+- [GPT-6.2 Cyber و Daybreak: هوش مصنوعی در مسیر وصله امنیتی خودکار](informational/gpt-6-2-cyber-daybreak-eb770c.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [IEC 62443-3-3؛ چارچوب امنیتی عملی برای سامانه‌های صنعتی و OT](informational/iec-62443-3-3-ot-4649a6.md)
 - [شکست رمزنگاری با هوش مصنوعی؟ یافته‌ای نظری که هنوز تهدید عملی نیست](informational/item-08f976.md)
