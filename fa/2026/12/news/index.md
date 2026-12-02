@@ -48,6 +48,7 @@
 - [CVE-2026-122025؛ افشای وضعیت حساب‌های محلی با تفاوت زمان پاسخ](medium/cve-2026-122025-206e98.md)
 - [CVE-2026-124073 — اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه FIFU برای WordPress](medium/cve-2026-124073-fifu-wordpress-3a4770.md)
 - [CVE-2026-126783؛ پیش‌بینی توکن نشست در Fortra's Globalscape EFT](medium/cve-2026-126783-fortra-s-globalscape-eft-3e5a54.md)
+- [آسیب‌پذیری CVE-2026-128104 در افزونه اتصال Contact Form 7 به Google Sheets؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده با پیش‌شرط پیکربندی](medium/cve-2026-128104-contact-form-7-google-sheets-10e332.md)
 - [CVE-2026-129977: اشتباه در تطبیق قواعد wildcard در Net::PublicSuffixList و خطر جداسازی ضعیف دامنه‌ها](medium/cve-2026-129977-wildcard-net-publicsuffixlist-9ed959.md)
 - [CVE-2026-129979؛ دور زدن بررسی پسوند عمومی در Net::PublicSuffixList](medium/cve-2026-129979-net-publicsuffixlist-697ef0.md)
 - [CVE-2026-135282؛ خطر اجرای کد در KAPT پیش از ارتقای JetBrains Kotlin](medium/cve-2026-135282-kapt-jetbrains-kotlin-c50aed.md)
