@@ -176,6 +176,7 @@ News
 - [Cyberattacks Disrupt Court Operations in Illinois and Prompt Precautionary Shutdown in Alabama](informational/cyberattacks-disrupt-court-operations-in-illinois-and-prompt-pre-71e66f.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
+- [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
