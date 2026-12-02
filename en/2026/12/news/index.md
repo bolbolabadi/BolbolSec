@@ -39,6 +39,7 @@ News
 - [CVE-2026-119150: Authenticated Query Triggers Stack-Exhausting Recursion in Elasticsearch](medium/cve-2026-119150-authenticated-query-triggers-stack-exhausting-re-dda6f4.md)
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
 - [CVE-2026-122025: Account Status Enumeration Through Timing Differences](medium/cve-2026-122025-account-status-enumeration-through-timing-differ-dca089.md)
+- [CVE-2026-124073: Authenticated Stored XSS in Featured Image from URL (FIFU) for WordPress](medium/cve-2026-124073-authenticated-stored-xss-in-featured-image-from--663c31.md)
 - [CVE-2026-126783: Predictable Tokens Enable Session Hijacking in Fortra Globalscape EFT](medium/cve-2026-126783-predictable-tokens-enable-session-hijacking-in-f-d5de6a.md)
 - [CVE-2026-129977: Net::PublicSuffixList Wildcard Parsing Returns Suffixes One Label Too Short](medium/cve-2026-129977-net-publicsuffixlist-wildcard-parsing-returns-su-ee0d91.md)
 - [CVE-2026-129979: Net::PublicSuffixList IDNA Bypass Lets Internationalized Public Suffixes Slip Past Validation](medium/cve-2026-129979-net-publicsuffixlist-idna-bypass-lets-internatio-927f06.md)
