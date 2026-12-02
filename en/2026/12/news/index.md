@@ -113,6 +113,7 @@ News
 - [CVE-2026-139143: Linux Kernel Block-Layer Lock Cycle Under rq_qos_mutex](informational/cve-2026-139143-linux-kernel-block-layer-lock-cycle-under-rq-qos-12efa1.md)
 - [CVE-2026-139200 Listed as Informational in Microsoft Vulnerability Guide](informational/cve-2026-139200-listed-as-informational-in-microsoft-vulnerabili-a1bbe4.md)
 - [CVE-2026-139252: A New Microsoft CVE Identifier With No Detail Attached](informational/cve-2026-139252-a-new-microsoft-cve-identifier-with-no-detail-at-95afbd.md)
+- [CVE-2026-139255: A Microsoft CVE Without a Paper Trail](informational/cve-2026-139255-a-microsoft-cve-without-a-paper-trail-9ddde8.md)
 - [CVE-2026-139337: Linux IMA kexec parser reads beyond persisted buffer](informational/cve-2026-139337-linux-ima-kexec-parser-reads-beyond-persisted-bu-fa90b3.md)
 - [CVE-2026-139347: Linux Kernel ublk Zone Reporting Hands Duplicate Indexes to Userspace](informational/cve-2026-139347-linux-kernel-ublk-zone-reporting-hands-duplicate-959d0c.md)
 - [CVE-2026-139381: Linux Bluetooth L2CAP Locking Race](informational/cve-2026-139381-linux-bluetooth-l2cap-locking-race-29e20c.md)
