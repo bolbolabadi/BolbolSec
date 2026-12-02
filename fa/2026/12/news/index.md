@@ -109,6 +109,7 @@
 - [CVE-2026-138988: ایراد چرخهٔ عمر در درایور دوربین Marvell MMP هستهٔ لینوکس](informational/cve-2026-138988-marvell-mmp-9521d3.md)
 - [CVE-2026-139020: آسیب‌پذیری GFS2 در هسته لینوکس و خطر کرش و دسترسی خارج از محدوده](informational/cve-2026-139020-gfs2-2ced0a.md)
 - [CVE-2026-139143: اصلاح چرخهٔ قفل در زیرسیستم بلاک هستهٔ لینوکس](informational/cve-2026-139143-5e2bc8.md)
+- [CVE-2026-139200؛ راهنمای امنیتی ناقص در MSRC](informational/cve-2026-139200-msrc-0a2d6d.md)
 - [CVE-2026-139381؛ بررسی نقص قفل‌گذاری در Bluetooth L2CAP هسته Linux](informational/cve-2026-139381-bluetooth-l2cap-linux-cbf0c7.md)
 - [CVE-2026-139387؛ افشای حافظهٔ مقداردهی‌نشدهٔ کرنل در درایور صوتی ALSA: line6](informational/cve-2026-139387-alsa-line6-fe004c.md)
 - [CVE-2026-139397؛ اعلام زودهنگام پایان انتقال SPI در درایور axi-spi-engine](informational/cve-2026-139397-spi-axi-spi-engine-0edfa9.md)
