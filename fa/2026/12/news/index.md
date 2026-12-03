@@ -25,6 +25,7 @@
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
 - [CVE-2026-140248: فرار از ریشهٔ استخراج در node-tar با ترکیب دو سمبلیک لینک](high/cve-2026-140248-node-tar-e1d13b.md)
 - [CVE-2026-140250؛ دور زدن کنترل مسیر در node-tar با پیوند‌های نمادین زنجیره‌ای](high/cve-2026-140250-node-tar-8bc2d9.md)
+- [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
 - [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
