@@ -96,6 +96,7 @@ News
 - [CVE-2026-142643: Laravel exists and unique validation rules bypassed by JSON integer and boolean values on MySQL and MariaDB](medium/cve-2026-142643-laravel-exists-and-unique-validation-rules-bypas-6b230a.md)
 - [CVE-2026-142647: Laravel Signed URLs Can Bypass Expiration Controls](medium/cve-2026-142647-laravel-signed-urls-can-bypass-expiration-contro-ee8f11.md)
 - [CVE-2026-142698: Unauthenticated SSRF in ModStartCMS Before 10.2.0 Exposes Internal Services and Cloud Metadata](medium/cve-2026-142698-unauthenticated-ssrf-in-modstartcms-before-10-2--458315.md)
+- [CVE-2026-142948: Linux i2c-designware flaw enables local adapter denial of service](medium/cve-2026-142948-linux-i2c-designware-flaw-enables-local-adapter--da4294.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-59348: RediSearch Query Injection in RedisChatMemoryRepository Broadens Search Scope](medium/cve-2026-59348-redisearch-query-injection-in-redischatmemoryrepo-27d69c.md)
