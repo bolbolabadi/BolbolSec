@@ -130,6 +130,7 @@ News
 - [CVE-2026-140392: actix-http Chunked-Body Parsing Flaw Opens Door to HTTP/1.1 Request Smuggling](low/cve-2026-140392-actix-http-chunked-body-parsing-flaw-opens-door--689f58.md)
 - [CVE-2026-142329: HTML Injection in Habitica's Inbox Export Endpoint](low/cve-2026-142329-html-injection-in-habitica-s-inbox-export-endpoi-63d307.md)
 - [CVE-2026-142594: Rack Multipart Boundary Parsing Discrepancy Enables WAF Bypass](low/cve-2026-142594-rack-multipart-boundary-parsing-discrepancy-enab-59315e.md)
+- [CVE-2026-142777: Free Download Manager Weakness Bypasses Windows Mark-of-the-Web Protections](low/cve-2026-142777-free-download-manager-weakness-bypasses-windows--e2995a.md)
 - [CVE-2026-142947: Linux CXL debugfs Error Path Can Use a Released Parent Dentry](low/cve-2026-142947-linux-cxl-debugfs-error-path-can-use-a-released--09b9dc.md)
 - [CVE-2026-58842: Improper Input Validation Enables Local Denial of Service in CppBOR](low/cve-2026-58842-improper-input-validation-enables-local-denial-of-7e7051.md)
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
