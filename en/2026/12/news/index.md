@@ -122,6 +122,7 @@ News
 
 - [1Password GitHub Account Compromise Highlights the Path from Private Code to Backend Access](informational/1password-github-account-compromise-highlights-the-path-from-pri-fa17e6.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
+- [AI-Assisted Intrusion Campaign Breaches ISP Linux Systems and Exposes Subscriber Records](informational/ai-assisted-intrusion-campaign-breaches-isp-linux-systems-and-ex-76da76.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
 - [CISA and U.S. Army Guide Formalizes Defense Critical Infrastructure Coordination](informational/cisa-and-u-s-army-guide-formalizes-defense-critical-infrastructu-6c545e.md)
