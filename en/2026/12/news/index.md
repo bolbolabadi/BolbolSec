@@ -24,6 +24,7 @@ News
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
+- [CVE-2026-84107: Cleartext Sensitive-Data Logging in IBM Guardium Data Protection 12.2](high/cve-2026-84107-cleartext-sensitive-data-logging-in-ibm-guardium--c1f677.md)
 - [FCA Warns UK Financial Sector Is Unprepared for a Severe Cyber Crisis](high/fca-warns-uk-financial-sector-is-unprepared-for-a-severe-cyber-c-8ac313.md)
 - [From Defacement to Logic Tampering: TGR-STA-1128 Reshapes CyberAv3ngers ICS Attacks Against Exposed Plant Gear](high/from-defacement-to-logic-tampering-tgr-sta-1128-reshapes-cyberav-5a59c5.md)
 - [Global Affairs Canada Confirms NEXCOL Breach Affecting 125,000 Documents](high/global-affairs-canada-confirms-nexcol-breach-affecting-125-000-d-68723f.md)
