@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [CVE-2026-120601: High-Severity Command Execution Flaw in IBM Langflow OSS](high/cve-2026-120601-high-severity-command-execution-flaw-in-ibm-lang-91b883.md)
 - [CVE-2026-125019: Kong Gateway RBAC Flaw Enables Administrative Privilege Escalation](high/cve-2026-125019-kong-gateway-rbac-flaw-enables-administrative-pr-d35387.md)
 - [CVE-2026-125089: Kong GraphQL Caching Flaw Can Silently Drop Mutations](high/cve-2026-125089-kong-graphql-caching-flaw-can-silently-drop-muta-1afad9.md)
 - [CVE-2026-125092: Kong Gateway route confusion can bypass path-based access controls](high/cve-2026-125092-kong-gateway-route-confusion-can-bypass-path-bas-2b6f89.md)
