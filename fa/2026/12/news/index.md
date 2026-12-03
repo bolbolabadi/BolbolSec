@@ -86,6 +86,7 @@
 - [CVE-2026-142335 — افشای شمارش تسک‌ها و بچ‌ها در Meilisearch از طریق کلید API](medium/cve-2026-142335-meilisearch-api-ff2ca6.md)
 - [CVE-2026-142591 در Rack؛ فشار حافظه با درخواست‌های طولانی و بدون احراز هویت](medium/cve-2026-142591-rack-ddc011.md)
 - [CVE-2026-142634؛ دور زدن حفاظت Eloquent در Laravel](medium/cve-2026-142634-eloquent-laravel-28f47f.md)
+- [CVE-2026-142638؛ نقص escape در Blade و خطر اسکریپت‌نویسی بین‌سایتی در Laravel](medium/cve-2026-142638-escape-blade-laravel-f0c85e.md)
 - [CVE-2026-142643؛ دور زدن اعتبارسنجی exists و unique در Laravel](medium/cve-2026-142643-exists-unique-laravel-748e9c.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
