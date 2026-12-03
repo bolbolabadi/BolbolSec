@@ -27,6 +27,7 @@
 - [CVE-2026-140250؛ دور زدن کنترل مسیر در node-tar با پیوند‌های نمادین زنجیره‌ای](high/cve-2026-140250-node-tar-8bc2d9.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
+- [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
 - [CyberAv3ngers چگونه منطق ایمنی PLCهای اینترنت‌محور را دستکاری می‌کنند؟](high/cyberav3ngers-plc-a9b9a9.md)
 - [هشدار FCA: آمادگی بخش مالی بریتانیا برای بحران سایبری کافی نیست](high/fca-0d0cf2.md)
 - [بدافزار در بسته `microsoft-applicationinsights-common`: وقتی یک وابستگی کوچک، کل سیستم را آلوده می‌کند](high/microsoft-applicationinsights-common-a2de4c.md)
