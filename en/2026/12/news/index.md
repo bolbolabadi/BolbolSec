@@ -75,6 +75,7 @@ News
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
 - [CVE-2026-142060: Netatalk afppasswd Setuid-Root Flaw Enables Local File Corruption](medium/cve-2026-142060-netatalk-afppasswd-setuid-root-flaw-enables-loca-3c5043.md)
 - [CVE-2026-142281: Blind SSRF in Changedetection.io Notification Handler Bypasses Redirect Validation](medium/cve-2026-142281-blind-ssrf-in-changedetection-io-notification-ha-c74f5c.md)
+- [CVE-2026-142316: Memory Exhaustion Flaw in Gonic Avatar Upload Handler](medium/cve-2026-142316-memory-exhaustion-flaw-in-gonic-avatar-upload-ha-b77ef1.md)
 - [CVE-2026-142335: Meilisearch Task/Batch Count Leak Exposes Index Activity Across API Key Boundaries](medium/cve-2026-142335-meilisearch-task-batch-count-leak-exposes-index--76367f.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
