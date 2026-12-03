@@ -210,6 +210,7 @@ News
 - [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
 - [OpenAI Announces GPT-6.2 Cyber for AI-Assisted Security Testing](informational/openai-announces-gpt-6-2-cyber-for-ai-assisted-security-testing-12cadf.md)
 - [OpenJPEG 2.3.0 Memory-Exhaustion Denial of Service Highlights the Importance of Decoder Resource Controls](informational/openjpeg-2-3-0-memory-exhaustion-denial-of-service-highlights-th-ab7c61.md)
+- [OpenSSH 10.1 Highlights the Long-Term Risk of Classical SSH Key Exchange](informational/openssh-10-1-highlights-the-long-term-risk-of-classical-ssh-key--2d4a2c.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
