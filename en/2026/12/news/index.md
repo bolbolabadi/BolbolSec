@@ -81,6 +81,7 @@ News
 - [CVE-2026-142281: Blind SSRF in Changedetection.io Notification Handler Bypasses Redirect Validation](medium/cve-2026-142281-blind-ssrf-in-changedetection-io-notification-ha-c74f5c.md)
 - [CVE-2026-142316: Memory Exhaustion Flaw in Gonic Avatar Upload Handler](medium/cve-2026-142316-memory-exhaustion-flaw-in-gonic-avatar-upload-ha-b77ef1.md)
 - [CVE-2026-142335: Meilisearch Task/Batch Count Leak Exposes Index Activity Across API Key Boundaries](medium/cve-2026-142335-meilisearch-task-batch-count-leak-exposes-index--76367f.md)
+- [CVE-2026-142591: Rack QueryParser Regex Amplification Opens Door to Memory Exhaustion](medium/cve-2026-142591-rack-queryparser-regex-amplification-opens-door--98d84b.md)
 - [CVE-2026-142638: Laravel Blade Skips HTML Escaping for Bound Attributes in Class-Based Components, Enabling XSS](medium/cve-2026-142638-laravel-blade-skips-html-escaping-for-bound-attr-89665f.md)
 - [CVE-2026-142643: Laravel exists and unique validation rules bypassed by JSON integer and boolean values on MySQL and MariaDB](medium/cve-2026-142643-laravel-exists-and-unique-validation-rules-bypas-6b230a.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
