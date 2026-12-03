@@ -194,6 +194,7 @@
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
 - [CVE-2026-142860؛ سرریز یک‌واحدی در آرایه ساعت درایور MStar](informational/cve-2026-142860-mstar-2f37f9.md)
 - [CVE-2026-142901؛ اشکال استفاده پس از آزادسازی در درایور logitech-hidpp](informational/cve-2026-142901-logitech-hidpp-22d1bb.md)
+- [CVE-2026-142931؛ هشدار بی‌خطر در هسته لینوکس که به وصله‌ای ساده ختم شد](informational/cve-2026-142931-3b9555.md)
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-58816؛ بررسی اختلال احتمالی سرویس تلفن در Android](informational/cve-2026-58816-android-2bc270.md)
