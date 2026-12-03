@@ -198,6 +198,7 @@
 - [CVE-2026-140234؛ پاک‌سازی نام‌های ناامن در node-tar و خطر اختلال در استخراج](informational/cve-2026-140234-node-tar-63da2e.md)
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
+- [CVE-2026-142807؛ رقابت هنگام ثبت filecheck در درایور OCFS2 کرنل لینوکس](informational/cve-2026-142807-filecheck-ocfs2-7fcbf5.md)
 - [CVE-2026-142860؛ سرریز یک‌واحدی در آرایه ساعت درایور MStar](informational/cve-2026-142860-mstar-2f37f9.md)
 - [CVE-2026-142876؛ بررسی نقص هم‌زمانی در مدیریت صف‌های کاربری AMD GPU](informational/cve-2026-142876-amd-gpu-871d8e.md)
 - [CVE-2026-142901؛ اشکال استفاده پس از آزادسازی در درایور logitech-hidpp](informational/cve-2026-142901-logitech-hidpp-22d1bb.md)
