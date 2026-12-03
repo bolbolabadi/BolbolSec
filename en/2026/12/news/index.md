@@ -13,6 +13,7 @@ News
 - [CVE-2026-138251: Path Traversal in TYPO3 Media Upload Enables File Writes and Recursive Deletion](high/cve-2026-138251-path-traversal-in-typo3-media-upload-enables-fil-e131c0.md)
 - [CVE-2026-138252: TYPO3 Media Upload Extension Permits PHP Execution on Windows](high/cve-2026-138252-typo3-media-upload-extension-permits-php-executi-17bebc.md)
 - [CVE-2026-139989: Jinja2 Template Injection Enables RCE in languagemodels 1.0.0](high/cve-2026-139989-jinja2-template-injection-enables-rce-in-languag-74a2f5.md)
+- [CVE-2026-139998: React Router Polynomial-Time ReDoS Enables Remote Denial of Service](high/cve-2026-139998-react-router-polynomial-time-redos-enables-remot-b67653.md)
 - [CVE-2026-140002 and CVE-2026-140015: websocket-driver Memory Exhaustion Enables Remote Denial of Service](high/cve-2026-140002-and-cve-2026-140015-websocket-driver-memory-exha-602149.md)
 - [CVE-2026-140003: websocket-driver draft76 handshake flaw enables remote denial of service](high/cve-2026-140003-websocket-driver-draft76-handshake-flaw-enables--683c12.md)
 - [CVE-2026-140009: ws Unbounded Pong Queues Enable Remote Memory Exhaustion](high/cve-2026-140009-ws-unbounded-pong-queues-enable-remote-memory-ex-a24ed3.md)
