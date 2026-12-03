@@ -77,6 +77,7 @@
 - [CVE-2026-140386: دور زدن سطح‌بندی دسترسی در phpMyFAQ پیش از نسخه‌ی ۴.۲.۰-RC.۲](medium/cve-2026-140386-phpmyfaq-rc-05417d.md)
 - [CVE-2026-140415: تخلیه حافظه میزبان در Wasmtime با فریم‌های خالی HTTP/2](medium/cve-2026-140415-wasmtime-http-2-357ff7.md)
 - [CVE-2026-141312؛ نشت گسترده داده‌های کاربری در Zr.Admin.NET به‌خاطر نبود صافی سطح‌بندی دسترسی](medium/cve-2026-141312-zr-admin-net-d95d86.md)
+- [CVE-2026-141472؛ خواندن خارج از محدودهٔ حافظهٔ هیپ در TLS داخلی Mongoose](medium/cve-2026-141472-tls-mongoose-69836d.md)
 - [CVE-2026-141601؛ سنجه سنگین Snarkdown و خطر انکار سرویس](medium/cve-2026-141601-snarkdown-8304d4.md)
 - [CVE-2026-142048؛ دور زدن احراز هویت چندگانه در JetBrains Ktor پیش از 3.6.2](medium/cve-2026-142048-jetbrains-ktor-3-6-2-5c9535.md)
 - [CVE-2026-142049؛ افشای اطلاعات ورود proxy در JetBrains Ktor پیش از 3.6.2](medium/cve-2026-142049-proxy-jetbrains-ktor-3-6-2-05e29d.md)
