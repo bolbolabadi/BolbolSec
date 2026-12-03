@@ -189,6 +189,7 @@ News
 - [CVE-2026-142089: Netatalk NBP Out-of-Bounds Read Could Disrupt Same-Network Lookups](informational/cve-2026-142089-netatalk-nbp-out-of-bounds-read-could-disrupt-sa-225770.md)
 - [CVE-2026-142807: OCFS2 Filecheck Sysfs Registration Race Triggers NULL Pointer Dereference in Linux Kernel](informational/cve-2026-142807-ocfs2-filecheck-sysfs-registration-race-triggers-44377a.md)
 - [CVE-2026-142860: Off-by-One Out-of-Bounds Write in Linux Kernel MStar msc313-mpll Clock Driver](informational/cve-2026-142860-off-by-one-out-of-bounds-write-in-linux-kernel-m-421d86.md)
+- [CVE-2026-142876: Linux AMDGPU User Queue Race During GPU Reset](informational/cve-2026-142876-linux-amdgpu-user-queue-race-during-gpu-reset-535049.md)
 - [CVE-2026-142901: Use-After-Free in Linux Kernel logitech-hidpp Probe Error Path](informational/cve-2026-142901-use-after-free-in-linux-kernel-logitech-hidpp-pr-a84393.md)
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
