@@ -191,6 +191,7 @@
 - [CVE-2026-139718: خطای چرخه فرمان SCSI در درایور usb: image: microtek هسته لینوکس](informational/cve-2026-139718-scsi-usb-image-microtek-fa8681.md)
 - [CVE-2026-139734؛ خواندن خارج از محدوده در درایور mpi3mr هسته لینوکس](informational/cve-2026-139734-mpi3mr-9f7505.md)
 - [CVE-2026-139765؛ گم‌شدن تکمیل ارسال در درایور RDMA/hns لینوکس](informational/cve-2026-139765-rdma-hns-181c8d.md)
+- [CVE-2026-139805: آسیب‌پذیری خواندن خارج از محدوده در درایور HID: roccat: konepure هسته لینوکس](informational/cve-2026-139805-hid-roccat-konepure-f6f5e0.md)
 - [CVE-2026-140234؛ پاک‌سازی نام‌های ناامن در node-tar و خطر اختلال در استخراج](informational/cve-2026-140234-node-tar-63da2e.md)
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
