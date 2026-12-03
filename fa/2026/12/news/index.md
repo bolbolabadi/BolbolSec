@@ -81,6 +81,7 @@
 - [CVE-2026-142049؛ افشای اطلاعات ورود proxy در JetBrains Ktor پیش از 3.6.2](medium/cve-2026-142049-proxy-jetbrains-ktor-3-6-2-05e29d.md)
 - [CVE-2026-142060؛ آلودگی فایل‌های root از طریق ابزار setuid در Netatalk](medium/cve-2026-142060-root-setuid-netatalk-351d0b.md)
 - [CVE-2026-142281: آسیب‌پذیری SSRF کور در Changedetection.io تا نسخه ۰.۷۱.۱](medium/cve-2026-142281-ssrf-changedetection-io-55a0fb.md)
+- [CVE-2026-142316 در Gonic: بارگذاری آواتار با ابعاد غول‌پیکر و از کار انداختن سرویس](medium/cve-2026-142316-gonic-03a00a.md)
 - [CVE-2026-142335 — افشای شمارش تسک‌ها و بچ‌ها در Meilisearch از طریق کلید API](medium/cve-2026-142335-meilisearch-api-ff2ca6.md)
 - [CVE-2026-142591 در Rack؛ فشار حافظه با درخواست‌های طولانی و بدون احراز هویت](medium/cve-2026-142591-rack-ddc011.md)
 - [CVE-2026-142634؛ دور زدن حفاظت Eloquent در Laravel](medium/cve-2026-142634-eloquent-laravel-28f47f.md)
