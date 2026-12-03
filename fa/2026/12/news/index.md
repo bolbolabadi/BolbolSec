@@ -40,6 +40,7 @@
 - [CVE-2026-107140؛ افشای اطلاعات تجهیزات از طریق REST API بدون احراز هویت](medium/cve-2026-107140-rest-api-7fa356.md)
 - [CVE-2026-107814 در MariaDB؛ مسیر داده‌ها می‌تواند به اجرای کد ختم شود](medium/cve-2026-107814-mariadb-77bdd3.md)
 - [CVE-2026-109101؛ سرریز بافر در بازیابی پیکربندی Zyxel GS1200-5v3](medium/cve-2026-109101-zyxel-gs1200-5v3-1585d4.md)
+- [CVE-2026-109419؛ سرریز بافر در سرویس وب Advantech WISE-6610](medium/cve-2026-109419-advantech-wise-6610-dbc3a5.md)
 - [CVE-2026-110709؛ اسکریپتنویسی بینسایتی ذخیره‌شده در Contact Form 7 Connector](medium/cve-2026-110709-contact-form-7-connector-723f50.md)
 - [CVE-2026-118699: آسیب‌پذیری ذخیره‌شده XSS در افزونه WP Express Checkout وردپرس](medium/cve-2026-118699-xss-wp-express-checkout-b8e4a5.md)
 - [CVE-2026-118856؛ جعل ارتباطات TLS در روتر‌های Semtech AirLink OS](medium/cve-2026-118856-tls-semtech-airlink-os-d66e5f.md)
