@@ -45,6 +45,7 @@ News
 - [CVE-2026-122025: Account Status Enumeration Through Timing Differences](medium/cve-2026-122025-account-status-enumeration-through-timing-differ-dca089.md)
 - [CVE-2026-124073: Authenticated Stored XSS in Featured Image from URL (FIFU) for WordPress](medium/cve-2026-124073-authenticated-stored-xss-in-featured-image-from--663c31.md)
 - [CVE-2026-126783: Predictable Tokens Enable Session Hijacking in Fortra Globalscape EFT](medium/cve-2026-126783-predictable-tokens-enable-session-hijacking-in-f-d5de6a.md)
+- [CVE-2026-126926: Improper Certificate Validation in IBM AIX and VIOS NIM](medium/cve-2026-126926-improper-certificate-validation-in-ibm-aix-and-v-087df1.md)
 - [CVE-2026-128104: Conditional Stored XSS in WordPress Google Sheets Integration](medium/cve-2026-128104-conditional-stored-xss-in-wordpress-google-sheet-f0f8d4.md)
 - [CVE-2026-129977: Net::PublicSuffixList Wildcard Parsing Returns Suffixes One Label Too Short](medium/cve-2026-129977-net-publicsuffixlist-wildcard-parsing-returns-su-ee0d91.md)
 - [CVE-2026-129979: Net::PublicSuffixList IDNA Bypass Lets Internationalized Public Suffixes Slip Past Validation](medium/cve-2026-129979-net-publicsuffixlist-idna-bypass-lets-internatio-927f06.md)
