@@ -82,6 +82,7 @@
 - [CVE-2026-142060؛ آلودگی فایل‌های root از طریق ابزار setuid در Netatalk](medium/cve-2026-142060-root-setuid-netatalk-351d0b.md)
 - [CVE-2026-142281: آسیب‌پذیری SSRF کور در Changedetection.io تا نسخه ۰.۷۱.۱](medium/cve-2026-142281-ssrf-changedetection-io-55a0fb.md)
 - [CVE-2026-142335 — افشای شمارش تسک‌ها و بچ‌ها در Meilisearch از طریق کلید API](medium/cve-2026-142335-meilisearch-api-ff2ca6.md)
+- [CVE-2026-142591 در Rack؛ فشار حافظه با درخواست‌های طولانی و بدون احراز هویت](medium/cve-2026-142591-rack-ddc011.md)
 - [CVE-2026-142634؛ دور زدن حفاظت Eloquent در Laravel](medium/cve-2026-142634-eloquent-laravel-28f47f.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
