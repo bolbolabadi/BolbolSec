@@ -198,6 +198,7 @@
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
 - [CVE-2026-142860؛ سرریز یک‌واحدی در آرایه ساعت درایور MStar](informational/cve-2026-142860-mstar-2f37f9.md)
+- [CVE-2026-142876؛ بررسی نقص هم‌زمانی در مدیریت صف‌های کاربری AMD GPU](informational/cve-2026-142876-amd-gpu-871d8e.md)
 - [CVE-2026-142901؛ اشکال استفاده پس از آزادسازی در درایور logitech-hidpp](informational/cve-2026-142901-logitech-hidpp-22d1bb.md)
 - [CVE-2026-142930: اشاره‌گر‌های کهنه در درایور ath12k هسته لینوکس پس از هم‌ترازسازی payload](informational/cve-2026-142930-ath12k-payload-a1e078.md)
 - [CVE-2026-142931؛ هشدار بی‌خطر در هسته لینوکس که به وصله‌ای ساده ختم شد](informational/cve-2026-142931-3b9555.md)
