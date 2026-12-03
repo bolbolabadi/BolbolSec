@@ -75,6 +75,7 @@ News
 - [CVE-2026-140415: Wasmtime wasmtime-wasi-http HTTP/2 Zero-Length Write Memory Exhaustion](medium/cve-2026-140415-wasmtime-wasmtime-wasi-http-http-2-zero-length-w-3c1695.md)
 - [CVE-2026-140586: File and Directory Information Exposure in Anurag-cod4fun Voting-System Login Endpoint](medium/cve-2026-140586-file-and-directory-information-exposure-in-anura-5b4224.md)
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
+- [CVE-2026-141472: Heap Out-of-Bounds Read in Mongoose TLS Server Enables Remote Denial-of-Service](medium/cve-2026-141472-heap-out-of-bounds-read-in-mongoose-tls-server-e-bd03a0.md)
 - [CVE-2026-141598: CPU exhaustion in wcmatch glob matching](medium/cve-2026-141598-cpu-exhaustion-in-wcmatch-glob-matching-e83e68.md)
 - [CVE-2026-142048: Authentication Bypass Risk in JetBrains Ktor Before 3.6.2](medium/cve-2026-142048-authentication-bypass-risk-in-jetbrains-ktor-bef-9fe82c.md)
 - [CVE-2026-142049: JetBrains Ktor CIO Engine May Disclose Proxy Credentials](medium/cve-2026-142049-jetbrains-ktor-cio-engine-may-disclose-proxy-cre-cc7ac0.md)
