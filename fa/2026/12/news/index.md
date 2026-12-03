@@ -77,6 +77,7 @@
 - [CVE-2026-140415: تخلیه حافظه میزبان در Wasmtime با فریم‌های خالی HTTP/2](medium/cve-2026-140415-wasmtime-http-2-357ff7.md)
 - [CVE-2026-141312؛ نشت گسترده داده‌های کاربری در Zr.Admin.NET به‌خاطر نبود صافی سطح‌بندی دسترسی](medium/cve-2026-141312-zr-admin-net-d95d86.md)
 - [CVE-2026-141601؛ سنجه سنگین Snarkdown و خطر انکار سرویس](medium/cve-2026-141601-snarkdown-8304d4.md)
+- [CVE-2026-142049؛ افشای اطلاعات ورود proxy در JetBrains Ktor پیش از 3.6.2](medium/cve-2026-142049-proxy-jetbrains-ktor-3-6-2-05e29d.md)
 - [CVE-2026-142060؛ آلودگی فایل‌های root از طریق ابزار setuid در Netatalk](medium/cve-2026-142060-root-setuid-netatalk-351d0b.md)
 - [CVE-2026-142281: آسیب‌پذیری SSRF کور در Changedetection.io تا نسخه ۰.۷۱.۱](medium/cve-2026-142281-ssrf-changedetection-io-55a0fb.md)
 - [CVE-2026-142335 — افشای شمارش تسک‌ها و بچ‌ها در Meilisearch از طریق کلید API](medium/cve-2026-142335-meilisearch-api-ff2ca6.md)
