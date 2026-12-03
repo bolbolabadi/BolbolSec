@@ -182,6 +182,7 @@
 - [CVE-2026-140234؛ پاک‌سازی نام‌های ناامن در node-tar و خطر اختلال در استخراج](informational/cve-2026-140234-node-tar-63da2e.md)
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
+- [CVE-2026-142860؛ سرریز یک‌واحدی در آرایه ساعت درایور MStar](informational/cve-2026-142860-mstar-2f37f9.md)
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-58816؛ بررسی اختلال احتمالی سرویس تلفن در Android](informational/cve-2026-58816-android-2bc270.md)
