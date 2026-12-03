@@ -90,6 +90,7 @@
 - [CVE-2026-59413: آسیب‌پذیری تازه در نقاط actuator؛ دور زدن قوانین امنیتی با تغییر شکل URL](medium/cve-2026-59413-actuator-url-6e9f21.md)
 - [CVE-2026-59434؛ خطر deserialization ناامن در Spring Cloud Kubernetes](medium/cve-2026-59434-deserialization-spring-cloud-kubernetes-7d61cc.md)
 - [CVE-2026-65682: دور زدن سطحبندی دسترسی در تبدیل پیش‌نویس به آیتم کاری در Plane](medium/cve-2026-65682-plane-2acdf5.md)
+- [CVE-2026-67095؛ حسابسازی بدون تأیید ایمیل در HCL BigFix Service Management](medium/cve-2026-67095-hcl-bigfix-service-management-4f968b.md)
 - [CVE-2026-67202: دسترسی بدون احراز هویت به API فایل AppFlowy-Cloud و نبود وصله رسمی](medium/cve-2026-67202-api-appflowy-cloud-c1fa4e.md)
 - [CVE-2026-69177؛ اسکریپت‌نویسی بین‌سایتی از راه بارگذاری SVG در TastyIgniter](medium/cve-2026-69177-svg-tastyigniter-30e162.md)
 - [CVE-2026-75527؛ وقتی ایمیل HTML ساده، مرورگر را زمین می‌زند](medium/cve-2026-75527-html-2f8aad.md)
