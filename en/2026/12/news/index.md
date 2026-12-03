@@ -73,6 +73,7 @@ News
 - [CVE-2026-140415: Wasmtime wasmtime-wasi-http HTTP/2 Zero-Length Write Memory Exhaustion](medium/cve-2026-140415-wasmtime-wasmtime-wasi-http-http-2-zero-length-w-3c1695.md)
 - [CVE-2026-140586: File and Directory Information Exposure in Anurag-cod4fun Voting-System Login Endpoint](medium/cve-2026-140586-file-and-directory-information-exposure-in-anura-5b4224.md)
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
+- [CVE-2026-141598: CPU exhaustion in wcmatch glob matching](medium/cve-2026-141598-cpu-exhaustion-in-wcmatch-glob-matching-e83e68.md)
 - [CVE-2026-142060: Netatalk afppasswd Setuid-Root Flaw Enables Local File Corruption](medium/cve-2026-142060-netatalk-afppasswd-setuid-root-flaw-enables-loca-3c5043.md)
 - [CVE-2026-142086: Netatalk Symlink Flaw Enables File Deletion Beyond AFP Volume Boundaries](medium/cve-2026-142086-netatalk-symlink-flaw-enables-file-deletion-beyo-a9ad25.md)
 - [CVE-2026-142230: Pydantic httpx2 LineDecoder Memory Exhaustion Risk](medium/cve-2026-142230-pydantic-httpx2-linedecoder-memory-exhaustion-ri-b85429.md)
