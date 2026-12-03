@@ -80,6 +80,7 @@ News
 - [CVE-2026-142060: Netatalk afppasswd Setuid-Root Flaw Enables Local File Corruption](medium/cve-2026-142060-netatalk-afppasswd-setuid-root-flaw-enables-loca-3c5043.md)
 - [CVE-2026-142086: Netatalk Symlink Flaw Enables File Deletion Beyond AFP Volume Boundaries](medium/cve-2026-142086-netatalk-symlink-flaw-enables-file-deletion-beyo-a9ad25.md)
 - [CVE-2026-142230: Pydantic httpx2 LineDecoder Memory Exhaustion Risk](medium/cve-2026-142230-pydantic-httpx2-linedecoder-memory-exhaustion-ri-b85429.md)
+- [CVE-2026-142247: Koa Host Header Validation Flaw Enables Link Poisoning](medium/cve-2026-142247-koa-host-header-validation-flaw-enables-link-poi-4486a8.md)
 - [CVE-2026-142281: Blind SSRF in Changedetection.io Notification Handler Bypasses Redirect Validation](medium/cve-2026-142281-blind-ssrf-in-changedetection-io-notification-ha-c74f5c.md)
 - [CVE-2026-142316: Memory Exhaustion Flaw in Gonic Avatar Upload Handler](medium/cve-2026-142316-memory-exhaustion-flaw-in-gonic-avatar-upload-ha-b77ef1.md)
 - [CVE-2026-142335: Meilisearch Task/Batch Count Leak Exposes Index Activity Across API Key Boundaries](medium/cve-2026-142335-meilisearch-task-batch-count-leak-exposes-index--76367f.md)
