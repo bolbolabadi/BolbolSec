@@ -93,6 +93,7 @@ News
 - [CVE-2026-141472: Heap Out-of-Bounds Read in Mongoose TLS Server Enables Remote Denial-of-Service](medium/cve-2026-141472-heap-out-of-bounds-read-in-mongoose-tls-server-e-bd03a0.md)
 - [CVE-2026-141539: Addressable Host-Validation Bypass via Encoded NUL Bytes](medium/cve-2026-141539-addressable-host-validation-bypass-via-encoded-n-0a464e.md)
 - [CVE-2026-141598: CPU exhaustion in wcmatch glob matching](medium/cve-2026-141598-cpu-exhaustion-in-wcmatch-glob-matching-e83e68.md)
+- [CVE-2026-141947: Missing Authentication Flaw in Secure SignIn Service Package for DSM Allows Limited File Writes and Denial-of-Service](medium/cve-2026-141947-missing-authentication-flaw-in-secure-signin-ser-66498b.md)
 - [CVE-2026-142048: Authentication Bypass Risk in JetBrains Ktor Before 3.6.2](medium/cve-2026-142048-authentication-bypass-risk-in-jetbrains-ktor-bef-9fe82c.md)
 - [CVE-2026-142049: JetBrains Ktor CIO Engine May Disclose Proxy Credentials](medium/cve-2026-142049-jetbrains-ktor-cio-engine-may-disclose-proxy-cre-cc7ac0.md)
 - [CVE-2026-142060: Netatalk afppasswd Setuid-Root Flaw Enables Local File Corruption](medium/cve-2026-142060-netatalk-afppasswd-setuid-root-flaw-enables-loca-3c5043.md)
