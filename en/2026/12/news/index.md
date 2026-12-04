@@ -148,6 +148,7 @@ News
 - [Apache NiFi Process Group Flow Replacement Allows Parameter Provider Attachment Across Authorization Tiers (CVE-2026-107164)](low/apache-nifi-process-group-flow-replacement-allows-parameter-prov-6b8b79.md)
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
 - [CVE-2026-127042: Apache Camel Logs WhatsApp Routing Identifiers by Default](low/cve-2026-127042-apache-camel-logs-whatsapp-routing-identifiers-b-2feffc.md)
+- [CVE-2026-127929: Low-Severity Data Enumeration in Django Admin Changelists](low/cve-2026-127929-low-severity-data-enumeration-in-django-admin-ch-c0f6fe.md)
 - [CVE-2026-133352: EDocman Document Sharing Enables Unauthenticated Mail Relay Abuse](low/cve-2026-133352-edocman-document-sharing-enables-unauthenticated-13e541.md)
 - [CVE-2026-136334: Missing Access Check in joomshaper.com Easy Store Joomla Extension Exposes Backend Workflows](low/cve-2026-136334-missing-access-check-in-joomshaper-com-easy-stor-b0d39c.md)
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
