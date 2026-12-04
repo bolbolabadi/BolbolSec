@@ -135,7 +135,6 @@ News
 - [CVE-2026-144624: Quadratic-Time DoS Flaw Exposes Remarkable Markdown Parser to CPU Exhaustion](medium/cve-2026-144624-quadratic-time-dos-flaw-exposes-remarkable-markd-9b9a39.md)
 - [CVE-2026-144662: MariaDB CONNECT Engine Stack Buffer Overflow](medium/cve-2026-144662-mariadb-connect-engine-stack-buffer-overflow-b26218.md)
 - [CVE-2026-144735: Stored XSS in Interinfo S-HR Leaves HR Sessions Exposed to Malicious Attachments](medium/cve-2026-144735-stored-xss-in-interinfo-s-hr-leaves-hr-sessions--32cede.md)
-- [CVE-2026-144740: Public Path-Traversal Exploit Targets yinMrsir chunyu-cms Video Streaming](medium/cve-2026-144740-public-path-traversal-exploit-targets-yinmrsir-c-67fab8.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-59348: RediSearch Query Injection in RedisChatMemoryRepository Broadens Search Scope](medium/cve-2026-59348-redisearch-query-injection-in-redischatmemoryrepo-27d69c.md)
