@@ -4,4 +4,5 @@
 
 ## اطلاع‌رسانی
 
+- [Maigret؛ جست‌وجوی هویت دیجیتال با یک نام کاربری](informational/maigret-d1755d.md)
 - [دور زدن کنترل‌های TLS در برنامه‌های موبایل با Frida و APK پچ‌شده](informational/tls-frida-apk-0ba81a.md)
