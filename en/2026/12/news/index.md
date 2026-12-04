@@ -218,6 +218,7 @@ News
 - [CISA and U.S. Army Guide Formalizes Defense Critical Infrastructure Coordination](informational/cisa-and-u-s-army-guide-formalizes-defense-critical-infrastructu-6c545e.md)
 - [CISA Flags AI-Accelerated Intrusions Against U.S. Government and Critical Infrastructure](informational/cisa-flags-ai-accelerated-intrusions-against-u-s-government-and--5a39cf.md)
 - [CMMC Phase II Pause Does Not Suspend Defense-Contractor Cybersecurity Duties](informational/cmmc-phase-ii-pause-does-not-suspend-defense-contractor-cybersec-4ed714.md)
+- [CoughingDown Linked to Multi-Year Espionage Campaign Against Russia and Belarus](informational/coughingdown-linked-to-multi-year-espionage-campaign-against-rus-f12dd9.md)
 - [CVE-2026-116092 Withdrawn as Unused: No Vulnerability or Affected Products Identified](informational/cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208.md)
 - [CVE-2026-129745: Improper Input Sanitization Enables XSS in GVET Profile Editor](informational/cve-2026-129745-improper-input-sanitization-enables-xss-in-gvet--dd44df.md)
 - [CVE-2026-135114 Rejected Upstream: No Samba Vulnerability Confirmed](informational/cve-2026-135114-rejected-upstream-no-samba-vulnerability-confirm-e23ea7.md)
