@@ -91,6 +91,7 @@
 - [آسیب‌پذیری CVE-2026-140372 در ImageMagick؛ خواندن فراتر از مرز حافظه با فایل HEIC](medium/cve-2026-140372-imagemagick-heic-8598e3.md)
 - [CVE-2026-140386: دور زدن سطح‌بندی دسترسی در phpMyFAQ پیش از نسخه‌ی ۴.۲.۰-RC.۲](medium/cve-2026-140386-phpmyfaq-rc-05417d.md)
 - [CVE-2026-140415: تخلیه حافظه میزبان در Wasmtime با فریم‌های خالی HTTP/2](medium/cve-2026-140415-wasmtime-http-2-357ff7.md)
+- [CVE-2026-141085: آسیب‌پذیری کنترل دسترسی معیوب در افزونه Mail Mint وردپرس](medium/cve-2026-141085-mail-mint-f663c8.md)
 - [CVE-2026-141312؛ نشت گسترده داده‌های کاربری در Zr.Admin.NET به‌خاطر نبود صافی سطح‌بندی دسترسی](medium/cve-2026-141312-zr-admin-net-d95d86.md)
 - [CVE-2026-141472؛ خواندن خارج از محدودهٔ حافظهٔ هیپ در TLS داخلی Mongoose](medium/cve-2026-141472-tls-mongoose-69836d.md)
 - [CVE-2026-141539؛ دور زدن کنترل میزبان با نرمال‌سازی ناقص در Addressable](medium/cve-2026-141539-addressable-1ab22f.md)
