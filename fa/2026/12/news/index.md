@@ -54,6 +54,7 @@
 - [CVE-2026-109419؛ سرریز بافر در سرویس وب Advantech WISE-6610](medium/cve-2026-109419-advantech-wise-6610-dbc3a5.md)
 - [CVE-2026-109845؛ کرش بدون احراز هویت Guardian Air با پیام EAPOL-Key](medium/cve-2026-109845-guardian-air-eapol-key-b8d7db.md)
 - [CVE-2026-110709؛ اسکریپتنویسی بینسایتی ذخیره‌شده در Contact Form 7 Connector](medium/cve-2026-110709-contact-form-7-connector-723f50.md)
+- [CVE-2026-115868؛ اسکریپت‌نویسی بین‌سایتی در قطع متن HTML در Django](medium/cve-2026-115868-html-django-289f15.md)
 - [CVE-2026-118699: آسیب‌پذیری ذخیره‌شده XSS در افزونه WP Express Checkout وردپرس](medium/cve-2026-118699-xss-wp-express-checkout-b8e4a5.md)
 - [CVE-2026-118856؛ جعل ارتباطات TLS در روتر‌های Semtech AirLink OS](medium/cve-2026-118856-tls-semtech-airlink-os-d66e5f.md)
 - [CVE-2026-119150 در Elasticsearch؛ پرس‌وجوی بازگشتی می‌تواند گره را از کار بیندازد](medium/cve-2026-119150-elasticsearch-73d931.md)
