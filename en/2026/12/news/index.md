@@ -224,6 +224,7 @@ News
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
 - [CVE-2026-143250: Linux Kernel DRM Xe GuC Timeout Race During Device Unplug](informational/cve-2026-143250-linux-kernel-drm-xe-guc-timeout-race-during-devi-662d22.md)
 - [CVE-2026-143253: Linux Kernel IPv6 Mobile IP Flaw Allows Out-of-Bounds Write Through Stale Header Caching](informational/cve-2026-143253-linux-kernel-ipv6-mobile-ip-flaw-allows-out-of-b-d56adf.md)
+- [CVE-2026-143283: Linux nvmet-rdma Teardown Race Can Cause Kernel Resource Corruption](informational/cve-2026-143283-linux-nvmet-rdma-teardown-race-can-cause-kernel--340ef1.md)
 - [CVE-2026-143361: Linux Kernel BPF/cgroup SKB Offset Wraparound](informational/cve-2026-143361-linux-kernel-bpf-cgroup-skb-offset-wraparound-59f286.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
