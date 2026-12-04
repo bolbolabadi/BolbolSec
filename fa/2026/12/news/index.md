@@ -5,6 +5,7 @@
 ## بحرانی
 
 - [CAPTCHA جعلی و ClickFix؛ تله‌ای برای سرقت داده از ویندوز و مک](high/captcha-clickfix-8e0381.md)
+- [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [CVE-2026-124827 در Django: پارامتر name در RasterField و خطر اجرای کد از راه دور](high/cve-2026-124827-django-name-rasterfield-49596f.md)
 - [CVE-2026-125019؛ ارتقای امتیازات مدیر واگذارشده در Kong Gateway Enterprise](high/cve-2026-125019-kong-gateway-enterprise-16480e.md)
 - [CVE-2026-125089؛ پاسخ اشتباه از حافظه نهان در mutationهای GraphQL کونگ](high/cve-2026-125089-mutation-graphql-cc6969.md)
