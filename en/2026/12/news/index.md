@@ -321,6 +321,7 @@ News
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
 - [Iran’s State-Sponsored Cyber Capability: Strategic Context Without an Immediate Technical Alert](informational/iran-s-state-sponsored-cyber-capability-strategic-context-withou-872067.md)
 - [JERA Reports Data Theft After Intrusion but Says Power Operations Remain Unaffected](informational/jera-reports-data-theft-after-intrusion-but-says-power-operation-0fc475.md)
+- [Let’s Encrypt’s Quantum-Safe Certificate Plan Signals a Broader TLS Migration](informational/let-s-encrypt-s-quantum-safe-certificate-plan-signals-a-broader--7e4fbc.md)
 - [Linux Kernel CVE-2026-142933: Uninitialized S1G Rate Triggers mac80211 Warning During Station Teardown](informational/linux-kernel-cve-2026-142933-uninitialized-s1g-rate-triggers-mac-c8f129.md)
 - [Meta’s Scam Ads Face a Pivotal EU Compliance Test](informational/meta-s-scam-ads-face-a-pivotal-eu-compliance-test-9e4f8e.md)
 - [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
