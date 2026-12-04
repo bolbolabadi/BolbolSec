@@ -113,6 +113,7 @@ News
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-144204: BACnet Stack BBMD Authorization Flaw Enables Broadcast Injection](medium/cve-2026-144204-bacnet-stack-bbmd-authorization-flaw-enables-bro-ec7bbe.md)
 - [CVE-2026-144228: Electrum GUI Mode Exposes Credentials and Wallet Control over Cleartext RPC](medium/cve-2026-144228-electrum-gui-mode-exposes-credentials-and-wallet-0c14f5.md)
+- [CVE-2026-144239: RabbitMQ Memory Exhaustion via Incomplete AMQP Messages](medium/cve-2026-144239-rabbitmq-memory-exhaustion-via-incomplete-amqp-m-715513.md)
 - [CVE-2026-144247: Format String Flaw in RabbitMQ LDAP Authentication Enables DoS via Failed Logins](medium/cve-2026-144247-format-string-flaw-in-rabbitmq-ldap-authenticati-6a3ea1.md)
 - [CVE-2026-144266: Missing Authorization in CookTrace Recipe Endpoint Leaks Private Ingredient Metadata](medium/cve-2026-144266-missing-authorization-in-cooktrace-recipe-endpoi-1777f6.md)
 - [CVE-2026-144480: Heap Buffer Overflow in VLC's CEA-708 Caption Decoder](medium/cve-2026-144480-heap-buffer-overflow-in-vlc-s-cea-708-caption-de-0deebc.md)
