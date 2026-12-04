@@ -224,6 +224,7 @@
 - [CVE-2026-142930: اشاره‌گر‌های کهنه در درایور ath12k هسته لینوکس پس از هم‌ترازسازی payload](informational/cve-2026-142930-ath12k-payload-a1e078.md)
 - [CVE-2026-142931؛ هشدار بی‌خطر در هسته لینوکس که به وصله‌ای ساده ختم شد](informational/cve-2026-142931-3b9555.md)
 - [CVE-2026-142933؛ نقص last_rate در mac80211 و اثر آن بر ایستگاه‌های S1G](informational/cve-2026-142933-last-rate-mac80211-s1g-03b7b7.md)
+- [CVE-2026-143384: مسابقه شرایط در درایور ath12k لینوکس، WiFi را به سکوت می‌کش‌اند](informational/cve-2026-143384-ath12k-wifi-38f446.md)
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-58816؛ بررسی اختلال احتمالی سرویس تلفن در Android](informational/cve-2026-58816-android-2bc270.md)
