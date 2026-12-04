@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [ClickFix Meets EtherHiding: Fake CAPTCHA Lures on Hacked Legitimate Sites Deliver Cross-Platform Infostealers](high/clickfix-meets-etherhiding-fake-captcha-lures-on-hacked-legitima-6dc789.md)
 - [CVE-2026-120601: High-Severity Command Execution Flaw in IBM Langflow OSS](high/cve-2026-120601-high-severity-command-execution-flaw-in-ibm-lang-91b883.md)
 - [CVE-2026-125019: Kong Gateway RBAC Flaw Enables Administrative Privilege Escalation](high/cve-2026-125019-kong-gateway-rbac-flaw-enables-administrative-pr-d35387.md)
 - [CVE-2026-125089: Kong GraphQL Caching Flaw Can Silently Drop Mutations](high/cve-2026-125089-kong-graphql-caching-flaw-can-silently-drop-muta-1afad9.md)
