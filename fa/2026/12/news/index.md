@@ -177,6 +177,7 @@
 - [CVE-2026-59019؛ دور زدن مجوز با الگوی confused deputy و خطر افشای اطلاعات محلی](low/cve-2026-59019-confused-deputy-82176b.md)
 - [CVE-2026-59337؛ افشای متن Prompt در لاگ‌های متمرکز](low/cve-2026-59337-prompt-d06315.md)
 - [CVE-2026-59439؛ کنترل‌نشدن اندازه آرایه JSON در Spring Cloud Function](low/cve-2026-59439-json-spring-cloud-function-c9260f.md)
+- [CVE-2026-88713: آسیب‌پذیری SSRF در Vexa پیش از نسخه 0.12.27](low/cve-2026-88713-ssrf-vexa-0-12-27-97a081.md)
 - [سرریز بافر هیپ در ImageMagick؛ تحلیل CVE-2026-140359](low/imagemagick-cve-2026-140359-b2009b.md)
 - [آسیب‌پذیری MariaDB و خطر ارتقای امتیازات از مسیر parser نماها](low/mariadb-parser-56ea95.md)
 
