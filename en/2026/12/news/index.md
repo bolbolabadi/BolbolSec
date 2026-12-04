@@ -223,6 +223,7 @@ News
 - [CVE-2026-142901: Use-After-Free in Linux Kernel logitech-hidpp Probe Error Path](informational/cve-2026-142901-use-after-free-in-linux-kernel-logitech-hidpp-pr-a84393.md)
 - [CVE-2026-142930: Linux Kernel ath12k Wi-Fi 7 Driver Fixes Stale skb Pointers After TX Payload Alignment](informational/cve-2026-142930-linux-kernel-ath12k-wi-fi-7-driver-fixes-stale-s-29f633.md)
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
+- [CVE-2026-143249: Linux Kernel Xe GT Reset Worker Use-After-Free Race](informational/cve-2026-143249-linux-kernel-xe-gt-reset-worker-use-after-free-r-665146.md)
 - [CVE-2026-143250: Linux Kernel DRM Xe GuC Timeout Race During Device Unplug](informational/cve-2026-143250-linux-kernel-drm-xe-guc-timeout-race-during-devi-662d22.md)
 - [CVE-2026-143253: Linux Kernel IPv6 Mobile IP Flaw Allows Out-of-Bounds Write Through Stale Header Caching](informational/cve-2026-143253-linux-kernel-ipv6-mobile-ip-flaw-allows-out-of-b-d56adf.md)
 - [CVE-2026-143261: Linux Kernel libfs Directory Traversal Can Skip or Repeat Entries During Concurrent Mutations](informational/cve-2026-143261-linux-kernel-libfs-directory-traversal-can-skip--d6c113.md)
