@@ -128,6 +128,7 @@
 - [CVE-2026-69177؛ اسکریپت‌نویسی بین‌سایتی از راه بارگذاری SVG در TastyIgniter](medium/cve-2026-69177-svg-tastyigniter-30e162.md)
 - [CVE-2026-75527؛ وقتی ایمیل HTML ساده، مرورگر را زمین می‌زند](medium/cve-2026-75527-html-2f8aad.md)
 - [CVE-2026-86848: نوشتن خارج از محدوده در vhost-crypto مربوط به DPDK با سوءاستفاده از رقابت زمان بررسی/زمان استفاده](medium/cve-2026-86848-vhost-crypto-dpdk-267597.md)
+- [CVE-2026-93028؛ افشای فایل‌های بازیابی‌شده در Veeam Backup Enterprise Manager](medium/cve-2026-93028-veeam-backup-enterprise-manager-a7e3df.md)
 - [CVE-2026-99828؛ دور زدن محدودیت‌های append-only و immutable در FUSE](medium/cve-2026-99828-append-only-immutable-fuse-5ba827.md)
 - [CVE-2026-99903: آسیب‌پذیری خواندن خارج از محدوده در زیرسامانه Ceph هسته لینوکس](medium/cve-2026-99903-ceph-1e5658.md)
 - [CVE-2026-99916: نشت داده‌های پنهان در مسیر truncate هسته لینوکس](medium/cve-2026-99916-truncate-2e0798.md)
