@@ -246,6 +246,7 @@ News
 - [CVE-2026-142969: Linux Kernel Patches NULL-Deref in upd78f0730 USB Serial Driver](informational/cve-2026-142969-linux-kernel-patches-null-deref-in-upd78f0730-us-588ba5.md)
 - [CVE-2026-142995: Linux Samsung Serial Driver Leaks Clock References](informational/cve-2026-142995-linux-samsung-serial-driver-leaks-clock-referenc-2385c5.md)
 - [CVE-2026-143002: Linux Kernel VMCI Event-Subscribe Race Resurfaces a Kernel Use-After-Free Risk](informational/cve-2026-143002-linux-kernel-vmci-event-subscribe-race-resurface-4a393d.md)
+- [CVE-2026-143073: Linux kernel mac80211_hwsim mishandles non-generic netlink socket releases](informational/cve-2026-143073-linux-kernel-mac80211-hwsim-mishandles-non-gener-23f904.md)
 - [CVE-2026-143079: Linux Kernel LoongArch kexec_file Memory Leak](informational/cve-2026-143079-linux-kernel-loongarch-kexec-file-memory-leak-17d8d5.md)
 - [CVE-2026-143202: Linux Kernel UDP Early Demux Cross-Family Destination Confusion](informational/cve-2026-143202-linux-kernel-udp-early-demux-cross-family-destin-b26eb8.md)
 - [CVE-2026-143213: Linux fbnic DMA Teardown Race Can Leave Outbound Operations in Flight](informational/cve-2026-143213-linux-fbnic-dma-teardown-race-can-leave-outbound-0dec2c.md)
