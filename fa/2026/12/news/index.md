@@ -193,6 +193,7 @@
 
 - [نفوذ به 1Password از درِ گیت‌هاب؛ رمز‌های شما امن ماند، ولی زنجیره تأمین نه](informational/1password-936743.md)
 - [شبیهسازی ۱۵ مهاجم ایرانی؛ AttackIQ پوشش دفاعی سازمان‌ها را گسترش می‌دهد](informational/attackiq-3c485f.md)
+- [هشدار CISA درباره شتاب‌گیری نفوذ‌ها با کمک عامل‌های هوش مصنوعی](informational/cisa-6e3fb4.md)
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
 - [تعلیق فاز دوم CMMC؛ تعهدات سایبری پیمانکاران دفاعی همچنان پابرج‌است](informational/cmmc-adc553.md)
 - [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
