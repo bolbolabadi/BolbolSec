@@ -109,6 +109,7 @@
 - [CVE-2026-142638؛ نقص escape در Blade و خطر اسکریپت‌نویسی بین‌سایتی در Laravel](medium/cve-2026-142638-escape-blade-laravel-f0c85e.md)
 - [CVE-2026-142643؛ دور زدن اعتبارسنجی exists و unique در Laravel](medium/cve-2026-142643-exists-unique-laravel-748e9c.md)
 - [CVE-2026-142948؛ اختلال انتقال‌های I2C در درایور DesignWare هسته لینوکس](medium/cve-2026-142948-i2c-designware-a1f938.md)
+- [CVE-2026-143144؛ اشاره‌گر null در مسیریابی IPv6 هسته Linux](medium/cve-2026-143144-null-ipv6-linux-dc363f.md)
 - [CVE-2026-143150؛ رقابت زمانی خطرناک در پذیرش اتصال TCP Fast Open](medium/cve-2026-143150-tcp-fast-open-8e7ee7.md)
 - [CVE-2026-143822؛ افشای مسیر در outroll Vesta Control Panel](medium/cve-2026-143822-outroll-vesta-control-panel-9f8f8a.md)
 - [CVE-2026-143858؛ بارگذاری بدون محدودیت در PlayEdu](medium/cve-2026-143858-playedu-1838a7.md)
