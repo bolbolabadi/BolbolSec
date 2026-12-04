@@ -263,6 +263,7 @@
 - [CVE-2026-143051؛ نشت حافظه در OverlayFS هسته Linux](informational/cve-2026-143051-overlayfs-linux-644b36.md)
 - [CVE-2026-143073: آسیب‌پذیری منطقی در mac80211_hwsim هسته لینوکس](informational/cve-2026-143073-mac80211-hwsim-d899ee.md)
 - [CVE-2026-143079 — نشت خط فرمان اصلاح‌شده در حافظه هسته Linux روی LoongArch](informational/cve-2026-143079-linux-loongarch-457ee8.md)
+- [CVE-2026-143080؛ اشغال هویت در بازاحرازهویت NTLM کاربر ksmbd](informational/cve-2026-143080-ntlm-ksmbd-576a0c.md)
 - [CVE-2026-143166: نشت منابع در btrfs هسته لینوکس و تعلیق دائمی عملیات جایگزینی دستگاه](informational/cve-2026-143166-btrfs-75a0ba.md)
 - [CVE-2026-143202؛ اشتباه خانواده IPv4 و IPv6 در زودهنگام‌سازی UDP](informational/cve-2026-143202-ipv4-ipv6-udp-d57b3f.md)
 - [CVE-2026-143213؛ یک race condition در درایور fbnic هسته لینوکس که در جداسازی mailbox رخ می‌دهد](informational/cve-2026-143213-race-condition-fbnic-mailbox-92bee9.md)
