@@ -245,6 +245,7 @@
 - [CVE-2026-142931؛ هشدار بی‌خطر در هسته لینوکس که به وصله‌ای ساده ختم شد](informational/cve-2026-142931-3b9555.md)
 - [CVE-2026-142933؛ نقص last_rate در mac80211 و اثر آن بر ایستگاه‌های S1G](informational/cve-2026-142933-last-rate-mac80211-s1g-03b7b7.md)
 - [CVE-2026-142995؛ نشت آرام منابع در درایور سریال Samsung لینوکس](informational/cve-2026-142995-samsung-d9c19a.md)
+- [CVE-2026-143079 — نشت خط فرمان اصلاح‌شده در حافظه هسته Linux روی LoongArch](informational/cve-2026-143079-linux-loongarch-457ee8.md)
 - [CVE-2026-143249: آسیب‌پذیری Use-After-Free در درایور گرافیک اینتل Xe هسته لینوکس](informational/cve-2026-143249-use-after-free-xe-154bac.md)
 - [CVE-2026-143250؛ نقص همگام‌سازی در مسیر timeout زمان‌بند GuC هسته Linux](informational/cve-2026-143250-timeout-guc-linux-a5a2e9.md)
 - [CVE-2026-143253؛ خطر کهنگی offset در گزینه Home Address هسته Linux](informational/cve-2026-143253-offset-home-address-linux-9d94e0.md)
