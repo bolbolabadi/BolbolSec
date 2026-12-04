@@ -222,6 +222,7 @@ News
 - [CVE-2026-142901: Use-After-Free in Linux Kernel logitech-hidpp Probe Error Path](informational/cve-2026-142901-use-after-free-in-linux-kernel-logitech-hidpp-pr-a84393.md)
 - [CVE-2026-142930: Linux Kernel ath12k Wi-Fi 7 Driver Fixes Stale skb Pointers After TX Payload Alignment](informational/cve-2026-142930-linux-kernel-ath12k-wi-fi-7-driver-fixes-stale-s-29f633.md)
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
+- [CVE-2026-143253: Linux Kernel IPv6 Mobile IP Flaw Allows Out-of-Bounds Write Through Stale Header Caching](informational/cve-2026-143253-linux-kernel-ipv6-mobile-ip-flaw-allows-out-of-b-d56adf.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
 - [CVE-2026-58830: Local Out-of-Bounds Write Could Enable Privilege Escalation](informational/cve-2026-58830-local-out-of-bounds-write-could-enable-privilege--3f802f.md)
