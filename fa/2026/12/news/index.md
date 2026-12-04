@@ -192,6 +192,7 @@
 - [CVE-2026-142947؛ خطای مدیریت منابع در رابط debugfs کرنل Linux](low/cve-2026-142947-debugfs-linux-3d4685.md)
 - [CVE-2026-142953؛ سرریز بافر در درایور gpio-mpsse هسته لینوکس](low/cve-2026-142953-gpio-mpsse-13ca08.md)
 - [CVE-2026-142971: خواندن خارج از محدوده در درایور Garmin GPS لینوکس](low/cve-2026-142971-garmin-gps-e06ba3.md)
+- [CVE-2026-142990؛ تقسیم بر صفر در درایور usbtest هسته Linux](low/cve-2026-142990-usbtest-linux-b70e95.md)
 - [CVE-2026-143030؛ تحلیل آسیب‌پذیری use-after-free در زیرسیستم device mapper هسته لینوکس](low/cve-2026-143030-use-after-free-device-mapper-947c46.md)
 - [CVE-2026-143066: دور زدن سقف ایستگاه‌های IBSS در زیرسیستم mac80211 هسته لینوکس](low/cve-2026-143066-ibss-mac80211-731b06.md)
 - [CVE-2026-143163: خرابی هسته لینوکس در درایور mlx5e بدون نیاز به امتیاز](low/cve-2026-143163-mlx5e-76bd95.md)
