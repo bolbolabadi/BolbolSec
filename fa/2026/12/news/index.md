@@ -171,6 +171,7 @@
 - [CVE-2026-142953؛ سرریز بافر در درایور gpio-mpsse هسته لینوکس](low/cve-2026-142953-gpio-mpsse-13ca08.md)
 - [آسیب‌پذیری CVE-2026-144255 در RabbitMQ و خطر توقف مکرر صف‌های کلاسیک](low/cve-2026-144255-rabbitmq-e7e174.md)
 - [CVE-2026-144342؛ تأخیر دریافت قفل filelock روی ویندوز](low/cve-2026-144342-filelock-69c9a1.md)
+- [CVE-2026-144392: تأخیر قفل در filelock روی ویندوز](low/cve-2026-144392-filelock-c61687.md)
 - [CVE-2026-58842: آسیب‌پذیری انکار سرویس محلی در تابع parseRecursively فایل cppbor_parse.cpp](low/cve-2026-58842-parserecursively-cppbor-parse-cpp-5c57eb.md)
 - [CVE-2026-59019؛ دور زدن مجوز با الگوی confused deputy و خطر افشای اطلاعات محلی](low/cve-2026-59019-confused-deputy-82176b.md)
 - [CVE-2026-59337؛ افشای متن Prompt در لاگ‌های متمرکز](low/cve-2026-59337-prompt-d06315.md)
