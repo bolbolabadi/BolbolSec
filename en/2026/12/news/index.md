@@ -126,6 +126,7 @@ News
 - [CVE-2026-144247: Format String Flaw in RabbitMQ LDAP Authentication Enables DoS via Failed Logins](medium/cve-2026-144247-format-string-flaw-in-rabbitmq-ldap-authenticati-6a3ea1.md)
 - [CVE-2026-144266: Missing Authorization in CookTrace Recipe Endpoint Leaks Private Ingredient Metadata](medium/cve-2026-144266-missing-authorization-in-cooktrace-recipe-endpoi-1777f6.md)
 - [CVE-2026-144480: Heap Buffer Overflow in VLC's CEA-708 Caption Decoder](medium/cve-2026-144480-heap-buffer-overflow-in-vlc-s-cea-708-caption-de-0deebc.md)
+- [CVE-2026-144624: Quadratic-Time DoS Flaw Exposes Remarkable Markdown Parser to CPU Exhaustion](medium/cve-2026-144624-quadratic-time-dos-flaw-exposes-remarkable-markd-9b9a39.md)
 - [CVE-2026-144662: MariaDB CONNECT Engine Stack Buffer Overflow](medium/cve-2026-144662-mariadb-connect-engine-stack-buffer-overflow-b26218.md)
 - [CVE-2026-144735: Stored XSS in Interinfo S-HR Leaves HR Sessions Exposed to Malicious Attachments](medium/cve-2026-144735-stored-xss-in-interinfo-s-hr-leaves-hr-sessions--32cede.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
