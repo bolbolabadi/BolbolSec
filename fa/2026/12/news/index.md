@@ -245,6 +245,7 @@
 - [CVE-2026-142930: اشاره‌گر‌های کهنه در درایور ath12k هسته لینوکس پس از هم‌ترازسازی payload](informational/cve-2026-142930-ath12k-payload-a1e078.md)
 - [CVE-2026-142931؛ هشدار بی‌خطر در هسته لینوکس که به وصله‌ای ساده ختم شد](informational/cve-2026-142931-3b9555.md)
 - [CVE-2026-142933؛ نقص last_rate در mac80211 و اثر آن بر ایستگاه‌های S1G](informational/cve-2026-142933-last-rate-mac80211-s1g-03b7b7.md)
+- [CVE-2026-142972؛ اشکال پاک‌سازی منابع در درایور amdgpu هسته Linux](informational/cve-2026-142972-amdgpu-linux-98f2ab.md)
 - [CVE-2026-142995؛ نشت آرام منابع در درایور سریال Samsung لینوکس](informational/cve-2026-142995-samsung-d9c19a.md)
 - [CVE-2026-143002؛ بررسی رقابت زمانی در مسیر VMCI هسته لینوکس](informational/cve-2026-143002-vmci-d2cfdd.md)
 - [CVE-2026-143079 — نشت خط فرمان اصلاح‌شده در حافظه هسته Linux روی LoongArch](informational/cve-2026-143079-linux-loongarch-457ee8.md)
