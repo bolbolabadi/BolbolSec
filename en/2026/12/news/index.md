@@ -104,6 +104,7 @@ News
 - [CVE-2026-142948: Linux i2c-designware flaw enables local adapter denial of service](medium/cve-2026-142948-linux-i2c-designware-flaw-enables-local-adapter--da4294.md)
 - [CVE-2026-143857: Cross-Site Scripting Flaw in kkFileView Online Preview](medium/cve-2026-143857-cross-site-scripting-flaw-in-kkfileview-online-p-f9cc47.md)
 - [CVE-2026-143858: PlayEdu Student Avatar Upload Allows Unrestricted File Upload](medium/cve-2026-143858-playedu-student-avatar-upload-allows-unrestricte-1c8df9.md)
+- [CVE-2026-143962: Stored XSS in Master Addons for Elementor MA Info Box Widget](medium/cve-2026-143962-stored-xss-in-master-addons-for-elementor-ma-inf-86f2ba.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-59348: RediSearch Query Injection in RedisChatMemoryRepository Broadens Search Scope](medium/cve-2026-59348-redisearch-query-injection-in-redischatmemoryrepo-27d69c.md)
