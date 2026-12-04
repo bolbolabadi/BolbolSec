@@ -155,6 +155,7 @@
 - [CVE-2026-140374؛ مصرف کنترل‌نشده منابع در رمزگشای MSVG در ImageMagick](low/cve-2026-140374-msvg-imagemagick-0e7939.md)
 - [آسیب‌پذیری CVE-2026-140377 در ImageMagick؛ نقص «استفاده پس از آزادسازی» در رجیستری تصویر](low/cve-2026-140377-imagemagick-f89d19.md)
 - [CVE-2026-140392؛ خطر درخواست‌های HTTP/1.1 مخفی در actix-http](low/cve-2026-140392-http-1-1-actix-http-423e01.md)
+- [CVE-2026-142011؛ تحلیل اسکریپت‌نویسی بین‌سایتی در OpenCart تا نسخه 4.1.0.4](low/cve-2026-142011-opencart-4-1-0-4-5b191d.md)
 - [CVE-2026-142329؛ تزریق HTML در صادرات پیام‌های Habitica](low/cve-2026-142329-html-habitica-c9b1e6.md)
 - [CVE-2026-142594: ناهماهنگی تجزیه boundary در Rack و امکان عبور از بازرسی فایروال برنامه وب](low/cve-2026-142594-boundary-rack-1e2e48.md)
 - [CVE-2026-142947؛ خطای مدیریت منابع در رابط debugfs کرنل Linux](low/cve-2026-142947-debugfs-linux-3d4685.md)
