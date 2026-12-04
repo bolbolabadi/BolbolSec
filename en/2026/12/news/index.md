@@ -118,6 +118,7 @@ News
 - [CVE-2026-144247: Format String Flaw in RabbitMQ LDAP Authentication Enables DoS via Failed Logins](medium/cve-2026-144247-format-string-flaw-in-rabbitmq-ldap-authenticati-6a3ea1.md)
 - [CVE-2026-144266: Missing Authorization in CookTrace Recipe Endpoint Leaks Private Ingredient Metadata](medium/cve-2026-144266-missing-authorization-in-cooktrace-recipe-endpoi-1777f6.md)
 - [CVE-2026-144480: Heap Buffer Overflow in VLC's CEA-708 Caption Decoder](medium/cve-2026-144480-heap-buffer-overflow-in-vlc-s-cea-708-caption-de-0deebc.md)
+- [CVE-2026-144662: MariaDB CONNECT Engine Stack Buffer Overflow](medium/cve-2026-144662-mariadb-connect-engine-stack-buffer-overflow-b26218.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-59348: RediSearch Query Injection in RedisChatMemoryRepository Broadens Search Scope](medium/cve-2026-59348-redisearch-query-injection-in-redischatmemoryrepo-27d69c.md)
