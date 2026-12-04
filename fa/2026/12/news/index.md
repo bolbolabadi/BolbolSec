@@ -336,6 +336,7 @@
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
 - [وقتی امنیت با هوش مصنوعی علیه خودش بازی می‌کند؛ تهدید scannerها و MCP Serverها](informational/scanner-mcp-server-ac6246.md)
+- [نقض خواندن یک‌باره secret در OTS با رقابت هم‌زمان Redis](informational/secret-ots-redis-2ed224.md)
 - [راهنمای انتخاب ابزار خودکارسازی SOC برای پاسخ سریع‌تر به رخداد](informational/soc-ca454e.md)
 
 ## Critical
