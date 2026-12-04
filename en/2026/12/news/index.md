@@ -112,6 +112,7 @@ News
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-144204: BACnet Stack BBMD Authorization Flaw Enables Broadcast Injection](medium/cve-2026-144204-bacnet-stack-bbmd-authorization-flaw-enables-bro-ec7bbe.md)
 - [CVE-2026-144228: Electrum GUI Mode Exposes Credentials and Wallet Control over Cleartext RPC](medium/cve-2026-144228-electrum-gui-mode-exposes-credentials-and-wallet-0c14f5.md)
+- [CVE-2026-144266: Missing Authorization in CookTrace Recipe Endpoint Leaks Private Ingredient Metadata](medium/cve-2026-144266-missing-authorization-in-cooktrace-recipe-endpoi-1777f6.md)
 - [CVE-2026-144480: Heap Buffer Overflow in VLC's CEA-708 Caption Decoder](medium/cve-2026-144480-heap-buffer-overflow-in-vlc-s-cea-708-caption-de-0deebc.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
