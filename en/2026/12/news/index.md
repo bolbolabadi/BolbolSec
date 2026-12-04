@@ -211,6 +211,7 @@ News
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
 - [AT&T as Surveillance-as-a-Service: Inside the ICE Contract Built on Hemisphere's Shadow](informational/at-t-as-surveillance-as-a-service-inside-the-ice-contract-built--7803e4.md)
+- [Chrome to Retire Trust in P-256-Signed Certificates as Cryptographic Rumors Swirl](informational/chrome-to-retire-trust-in-p-256-signed-certificates-as-cryptogra-af6d13.md)
 - [CISA and U.S. Army Guide Formalizes Defense Critical Infrastructure Coordination](informational/cisa-and-u-s-army-guide-formalizes-defense-critical-infrastructu-6c545e.md)
 - [CISA Flags AI-Accelerated Intrusions Against U.S. Government and Critical Infrastructure](informational/cisa-flags-ai-accelerated-intrusions-against-u-s-government-and--5a39cf.md)
 - [CMMC Phase II Pause Does Not Suspend Defense-Contractor Cybersecurity Duties](informational/cmmc-phase-ii-pause-does-not-suspend-defense-contractor-cybersec-4ed714.md)
