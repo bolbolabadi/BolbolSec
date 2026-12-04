@@ -260,6 +260,7 @@ News
 - [CVE-2026-142901: Use-After-Free in Linux Kernel logitech-hidpp Probe Error Path](informational/cve-2026-142901-use-after-free-in-linux-kernel-logitech-hidpp-pr-a84393.md)
 - [CVE-2026-142930: Linux Kernel ath12k Wi-Fi 7 Driver Fixes Stale skb Pointers After TX Payload Alignment](informational/cve-2026-142930-linux-kernel-ath12k-wi-fi-7-driver-fixes-stale-s-29f633.md)
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
+- [CVE-2026-142950: Linux Kernel NVMe Deadlock Disrupts Controller Operations](informational/cve-2026-142950-linux-kernel-nvme-deadlock-disrupts-controller-o-eb2c11.md)
 - [CVE-2026-142969: Linux Kernel Patches NULL-Deref in upd78f0730 USB Serial Driver](informational/cve-2026-142969-linux-kernel-patches-null-deref-in-upd78f0730-us-588ba5.md)
 - [CVE-2026-142972: AMDGPU Error-Handling Flaw Can Trigger a Linux Kernel Crash](informational/cve-2026-142972-amdgpu-error-handling-flaw-can-trigger-a-linux-k-2bd5c4.md)
 - [CVE-2026-142995: Linux Samsung Serial Driver Leaks Clock References](informational/cve-2026-142995-linux-samsung-serial-driver-leaks-clock-referenc-2385c5.md)
