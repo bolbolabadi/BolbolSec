@@ -268,6 +268,7 @@ News
 - [CVE-2026-143079: Linux Kernel LoongArch kexec_file Memory Leak](informational/cve-2026-143079-linux-kernel-loongarch-kexec-file-memory-leak-17d8d5.md)
 - [CVE-2026-143080: Linux Kernel ksmbd NTLM Reauthentication Flaw Permits Expired-Session Identity Takeover](informational/cve-2026-143080-linux-kernel-ksmbd-ntlm-reauthentication-flaw-pe-c251cc.md)
 - [CVE-2026-143166: btrfs bioc leak on async checksum failure can hang device replace indefinitely](informational/cve-2026-143166-btrfs-bioc-leak-on-async-checksum-failure-can-ha-5e2196.md)
+- [CVE-2026-143183: Linux Kernel KEYS Subsystem Closes Description Length Bypass](informational/cve-2026-143183-linux-kernel-keys-subsystem-closes-description-l-947a65.md)
 - [CVE-2026-143202: Linux Kernel UDP Early Demux Cross-Family Destination Confusion](informational/cve-2026-143202-linux-kernel-udp-early-demux-cross-family-destin-b26eb8.md)
 - [CVE-2026-143213: Linux fbnic DMA Teardown Race Can Leave Outbound Operations in Flight](informational/cve-2026-143213-linux-fbnic-dma-teardown-race-can-leave-outbound-0dec2c.md)
 - [CVE-2026-143249: Linux Kernel Xe GT Reset Worker Use-After-Free Race](informational/cve-2026-143249-linux-kernel-xe-gt-reset-worker-use-after-free-r-665146.md)
