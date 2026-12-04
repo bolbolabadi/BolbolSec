@@ -114,6 +114,7 @@ News
 - [CVE-2026-143858: PlayEdu Student Avatar Upload Allows Unrestricted File Upload](medium/cve-2026-143858-playedu-student-avatar-upload-allows-unrestricte-1c8df9.md)
 - [CVE-2026-143962: Stored XSS in Master Addons for Elementor MA Info Box Widget](medium/cve-2026-143962-stored-xss-in-master-addons-for-elementor-ma-inf-86f2ba.md)
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
+- [CVE-2026-144185: Stored XSS in WEN Logo Slider Before Version 3.8](medium/cve-2026-144185-stored-xss-in-wen-logo-slider-before-version-3-8-e027bf.md)
 - [CVE-2026-144204: BACnet Stack BBMD Authorization Flaw Enables Broadcast Injection](medium/cve-2026-144204-bacnet-stack-bbmd-authorization-flaw-enables-bro-ec7bbe.md)
 - [CVE-2026-144228: Electrum GUI Mode Exposes Credentials and Wallet Control over Cleartext RPC](medium/cve-2026-144228-electrum-gui-mode-exposes-credentials-and-wallet-0c14f5.md)
 - [CVE-2026-144239: RabbitMQ Memory Exhaustion via Incomplete AMQP Messages](medium/cve-2026-144239-rabbitmq-memory-exhaustion-via-incomplete-amqp-m-715513.md)
