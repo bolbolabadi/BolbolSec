@@ -326,6 +326,7 @@
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [CVE-2026-99867: نشت متادیتای فرآیند‌ها از مسیر رویداد‌های SMI در درایور amdkfd](informational/cve-2026-99867-smi-amdkfd-e65722.md)
 - [CVE-2026-99924؛ بررسی نگاشت نامعتبر RAM در هستهٔ Linux](informational/cve-2026-99924-ram-linux-71f98c.md)
+- [سی‌است جدید DeepSeek و ریسک انتشار مدل‌های open-weight](informational/deepseek-open-weight-ca9e57.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
 - [ارزیابی اخطار امنیتی GHSA-VP89-2QRG-8FWC برای بسته gitlab-rails-ce](informational/ghsa-vp89-2qrg-8fwc-gitlab-rails-ce-9006bf.md)
