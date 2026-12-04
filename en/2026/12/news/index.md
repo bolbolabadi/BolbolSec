@@ -225,6 +225,7 @@ News
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
 - [CVE-2026-143250: Linux Kernel DRM Xe GuC Timeout Race During Device Unplug](informational/cve-2026-143250-linux-kernel-drm-xe-guc-timeout-race-during-devi-662d22.md)
 - [CVE-2026-143253: Linux Kernel IPv6 Mobile IP Flaw Allows Out-of-Bounds Write Through Stale Header Caching](informational/cve-2026-143253-linux-kernel-ipv6-mobile-ip-flaw-allows-out-of-b-d56adf.md)
+- [CVE-2026-143261: Linux Kernel libfs Directory Traversal Can Skip or Repeat Entries During Concurrent Mutations](informational/cve-2026-143261-linux-kernel-libfs-directory-traversal-can-skip--d6c113.md)
 - [CVE-2026-143283: Linux nvmet-rdma Teardown Race Can Cause Kernel Resource Corruption](informational/cve-2026-143283-linux-nvmet-rdma-teardown-race-can-cause-kernel--340ef1.md)
 - [CVE-2026-143299: Linux Kernel virtio_ring Split-Virtqueue Detach Path Inconsistency](informational/cve-2026-143299-linux-kernel-virtio-ring-split-virtqueue-detach--2bf592.md)
 - [CVE-2026-143361: Linux Kernel BPF/cgroup SKB Offset Wraparound](informational/cve-2026-143361-linux-kernel-bpf-cgroup-skb-offset-wraparound-59f286.md)
