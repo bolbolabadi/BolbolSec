@@ -95,6 +95,7 @@
 - [CVE-2026-142049؛ افشای اطلاعات ورود proxy در JetBrains Ktor پیش از 3.6.2](medium/cve-2026-142049-proxy-jetbrains-ktor-3-6-2-05e29d.md)
 - [CVE-2026-142060؛ آلودگی فایل‌های root از طریق ابزار setuid در Netatalk](medium/cve-2026-142060-root-setuid-netatalk-351d0b.md)
 - [CVE-2026-142086؛ حذف فایل خارج از حجم در Netatalk با پیوند نمادین](medium/cve-2026-142086-netatalk-914e55.md)
+- [CVE-2026-142230؛ سرور مخرب می‌تواند حافظه کلاینت Pydantic httpx2 را پر کند](medium/cve-2026-142230-pydantic-httpx2-5235dc.md)
 - [CVE-2026-142247؛ دور زدن فهرست میزبان مجاز در Koa و خطر تحریف لینک‌های حساس](medium/cve-2026-142247-koa-e12dd1.md)
 - [CVE-2026-142281: آسیب‌پذیری SSRF کور در Changedetection.io تا نسخه ۰.۷۱.۱](medium/cve-2026-142281-ssrf-changedetection-io-55a0fb.md)
 - [CVE-2026-142316 در Gonic: بارگذاری آواتار با ابعاد غول‌پیکر و از کار انداختن سرویس](medium/cve-2026-142316-gonic-03a00a.md)
