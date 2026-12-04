@@ -158,6 +158,7 @@ News
 - [CVE-2026-140371: ImageMagick DJVU Decoder Information Disclosure](low/cve-2026-140371-imagemagick-djvu-decoder-information-disclosure-a43729.md)
 - [CVE-2026-140374: ImageMagick MSVG Decoder Resource-Consumption Vulnerability](low/cve-2026-140374-imagemagick-msvg-decoder-resource-consumption-vu-b4339f.md)
 - [CVE-2026-140392: actix-http Chunked-Body Parsing Flaw Opens Door to HTTP/1.1 Request Smuggling](low/cve-2026-140392-actix-http-chunked-body-parsing-flaw-opens-door--689f58.md)
+- [CVE-2026-141537: Addressable Ruby Gem Faces Quadratic Unicode Normalization DoS](low/cve-2026-141537-addressable-ruby-gem-faces-quadratic-unicode-nor-fa22d0.md)
 - [CVE-2026-142011: Low-Severity XSS in OpenCart Information Controller Remains Unpatched](low/cve-2026-142011-low-severity-xss-in-opencart-information-control-711184.md)
 - [CVE-2026-142329: HTML Injection in Habitica's Inbox Export Endpoint](low/cve-2026-142329-html-injection-in-habitica-s-inbox-export-endpoi-63d307.md)
 - [CVE-2026-142594: Rack Multipart Boundary Parsing Discrepancy Enables WAF Bypass](low/cve-2026-142594-rack-multipart-boundary-parsing-discrepancy-enab-59315e.md)
