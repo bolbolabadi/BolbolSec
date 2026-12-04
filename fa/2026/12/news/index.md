@@ -118,6 +118,7 @@
 - [CVE-2026-144247؛ حمله بدون احراز هویت به RabbitMQ از مسیر AMQP](medium/cve-2026-144247-rabbitmq-amqp-25008e.md)
 - [CVE-2026-144266: نقص سطح‌بندی دسترسی در CookTrace و افشای دستور‌های خصوصی از راه فهرست خرید](medium/cve-2026-144266-cooktrace-231e52.md)
 - [CVE-2026-144480؛ سرریز بافر heap در VLC هنگام پردازش زیرنویس CEA-708](medium/cve-2026-144480-heap-vlc-cea-708-13c46f.md)
+- [آسیب‌پذیری CVE-2026-144662 در MariaDB؛ سرریز بافر پشته در موتور CONNECT](medium/cve-2026-144662-mariadb-connect-11370f.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
