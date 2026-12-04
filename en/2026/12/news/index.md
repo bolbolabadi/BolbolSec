@@ -160,6 +160,7 @@ News
 - [CVE-2026-142777: Free Download Manager Weakness Bypasses Windows Mark-of-the-Web Protections](low/cve-2026-142777-free-download-manager-weakness-bypasses-windows--e2995a.md)
 - [CVE-2026-142947: Linux CXL debugfs Error Path Can Use a Released Parent Dentry](low/cve-2026-142947-linux-cxl-debugfs-error-path-can-use-a-released--09b9dc.md)
 - [CVE-2026-142953: Linux gpio-mpsse Driver Rejects Oversized Copies from Malformed USB Endpoints](low/cve-2026-142953-linux-gpio-mpsse-driver-rejects-oversized-copies-134448.md)
+- [CVE-2026-143163: Linux Kernel mlx5e Driver NULL Pointer Dereference in Queue Statistics Path](low/cve-2026-143163-linux-kernel-mlx5e-driver-null-pointer-dereferen-4aea02.md)
 - [CVE-2026-144255: RabbitMQ Consistent-Hash Exchange Crash Creates Durable Denial of Service](low/cve-2026-144255-rabbitmq-consistent-hash-exchange-crash-creates--f3111a.md)
 - [CVE-2026-144342: Delayed StrictSoftFileLock Acquisition in filelock on Windows](low/cve-2026-144342-delayed-strictsoftfilelock-acquisition-in-filelo-7be756.md)
 - [CVE-2026-144392: filelock Windows oplock flaw can extend StrictSoftFileLock waits](low/cve-2026-144392-filelock-windows-oplock-flaw-can-extend-strictso-e14201.md)
