@@ -154,6 +154,7 @@
 - [CVE-2026-142329؛ تزریق HTML در صادرات پیام‌های Habitica](low/cve-2026-142329-html-habitica-c9b1e6.md)
 - [CVE-2026-142594: ناهماهنگی تجزیه boundary در Rack و امکان عبور از بازرسی فایروال برنامه وب](low/cve-2026-142594-boundary-rack-1e2e48.md)
 - [CVE-2026-142947؛ خطای مدیریت منابع در رابط debugfs کرنل Linux](low/cve-2026-142947-debugfs-linux-3d4685.md)
+- [CVE-2026-144342؛ تأخیر دریافت قفل filelock روی ویندوز](low/cve-2026-144342-filelock-69c9a1.md)
 - [CVE-2026-58842: آسیب‌پذیری انکار سرویس محلی در تابع parseRecursively فایل cppbor_parse.cpp](low/cve-2026-58842-parserecursively-cppbor-parse-cpp-5c57eb.md)
 - [CVE-2026-59019؛ دور زدن مجوز با الگوی confused deputy و خطر افشای اطلاعات محلی](low/cve-2026-59019-confused-deputy-82176b.md)
 - [CVE-2026-59337؛ افشای متن Prompt در لاگ‌های متمرکز](low/cve-2026-59337-prompt-d06315.md)
