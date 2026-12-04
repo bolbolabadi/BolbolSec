@@ -240,6 +240,7 @@
 - [یک برنامه امنیتی، چند قانون‌بازی: وقتی تعهد به عمل تبدیل می‌شود](informational/item-a8bddb.md)
 - [گوگل خروج مستقل از آموزش هوش مصنوعی را فعال کرد؛ تاریخچه جستوجو میماند](informational/item-cd4912.md)
 - [نفوذ سایبری به JERA؛ تأثیر عملیاتی مهار شد، خطر داده همچنان روشن نیست](informational/jera-049037.md)
+- [کمیسیون اروپا: توزیع گسترده تبلیغات جعلی در Meta احتمالاً با DSA نقض کرده است](informational/meta-dsa-1a56e1.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
 - [هشدار OpenSSH: ترافیک SSH امروز، رمزگشایی فردا با رایانه‌های کوانتومی](informational/openssh-ssh-196737.md)
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
