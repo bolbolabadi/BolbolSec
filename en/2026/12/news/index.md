@@ -163,6 +163,7 @@ News
 - [CVE-2026-138993: Linux Kernel `media: ir_toy` Driver Fixes Divide-by-Zero on Invalid Transmit Carrier](low/cve-2026-138993-linux-kernel-media-ir-toy-driver-fixes-divide-by-758f43.md)
 - [CVE-2026-139403: Linux Kernel hisi_acc_vfio_pci Reset Path NULL Dereference](low/cve-2026-139403-linux-kernel-hisi-acc-vfio-pci-reset-path-null-d-c27ae7.md)
 - [CVE-2026-139450 — Linux Kernel EROFS Bug Drops Shared METABOX xattrs When Metadata Compression Is Enabled](low/cve-2026-139450-linux-kernel-erofs-bug-drops-shared-metabox-xatt-634382.md)
+- [CVE-2026-139809: Linux Kernel hid-prodikeys Out-of-Bounds Read on Truncated MIDI Reports](low/cve-2026-139809-linux-kernel-hid-prodikeys-out-of-bounds-read-on-5d2de8.md)
 - [CVE-2026-139997: React Router Open Redirect Enables Phishing Through Loader and Action Responses](low/cve-2026-139997-react-router-open-redirect-enables-phishing-thro-bf1c29.md)
 - [CVE-2026-140354: Use-After-Free Flaw Disclosed in ImageMagick Splay Tree Implementation](low/cve-2026-140354-use-after-free-flaw-disclosed-in-imagemagick-spl-1c48a5.md)
 - [CVE-2026-140366: One-Byte Heap Overflow in ImageMagick's C++ readImages and montage API](low/cve-2026-140366-one-byte-heap-overflow-in-imagemagick-s-c-readim-5059ec.md)
