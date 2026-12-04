@@ -268,6 +268,7 @@ News
 - [CVE-2026-143025: Linux dm-pcache can persist incorrect writeback state after flush failure](informational/cve-2026-143025-linux-dm-pcache-can-persist-incorrect-writeback--325146.md)
 - [CVE-2026-143051: Linux Kernel OverlayFS Memory Leak in Lowerdata Redirect Path Resolved Upstream](informational/cve-2026-143051-linux-kernel-overlayfs-memory-leak-in-lowerdata--fd954a.md)
 - [CVE-2026-143073: Linux kernel mac80211_hwsim mishandles non-generic netlink socket releases](informational/cve-2026-143073-linux-kernel-mac80211-hwsim-mishandles-non-gener-23f904.md)
+- [CVE-2026-143075: Linux Kernel BTF Bitfield Parsing Flaw Enables Out-of-Bounds Writes](informational/cve-2026-143075-linux-kernel-btf-bitfield-parsing-flaw-enables-o-2395e0.md)
 - [CVE-2026-143079: Linux Kernel LoongArch kexec_file Memory Leak](informational/cve-2026-143079-linux-kernel-loongarch-kexec-file-memory-leak-17d8d5.md)
 - [CVE-2026-143080: Linux Kernel ksmbd NTLM Reauthentication Flaw Permits Expired-Session Identity Takeover](informational/cve-2026-143080-linux-kernel-ksmbd-ntlm-reauthentication-flaw-pe-c251cc.md)
 - [CVE-2026-143166: btrfs bioc leak on async checksum failure can hang device replace indefinitely](informational/cve-2026-143166-btrfs-bioc-leak-on-async-checksum-failure-can-ha-5e2196.md)
