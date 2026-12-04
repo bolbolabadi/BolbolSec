@@ -299,6 +299,7 @@
 - [CVE-2026-143166: نشت منابع در btrfs هسته لینوکس و تعلیق دائمی عملیات جایگزینی دستگاه](informational/cve-2026-143166-btrfs-75a0ba.md)
 - [CVE-2026-143179؛ بررسی رقاب زمانی تایمر در درایور mmc: omap هسته لینوکس](informational/cve-2026-143179-mmc-omap-03d284.md)
 - [CVE-2026-143183؛ اصلاح اعتبارسنجی طول توصیف کلید در زیرسیستم KEYS هسته لینوکس](informational/cve-2026-143183-keys-fa231e.md)
+- [CVE-2026-143192؛ اشتباه در تطبیق بسته‌های تونل IPv4 در Linux kernel](informational/cve-2026-143192-ipv4-linux-kernel-01f498.md)
 - [CVE-2026-143202؛ اشتباه خانواده IPv4 و IPv6 در زودهنگام‌سازی UDP](informational/cve-2026-143202-ipv4-ipv6-udp-d57b3f.md)
 - [CVE-2026-143213؛ یک race condition در درایور fbnic هسته لینوکس که در جداسازی mailbox رخ می‌دهد](informational/cve-2026-143213-race-condition-fbnic-mailbox-92bee9.md)
 - [CVE-2026-143249: آسیب‌پذیری Use-After-Free در درایور گرافیک اینتل Xe هسته لینوکس](informational/cve-2026-143249-use-after-free-xe-154bac.md)
