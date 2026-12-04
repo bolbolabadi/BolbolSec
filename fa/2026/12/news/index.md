@@ -134,6 +134,7 @@
 - [CVE-2026-67095؛ حسابسازی بدون تأیید ایمیل در HCL BigFix Service Management](medium/cve-2026-67095-hcl-bigfix-service-management-4f968b.md)
 - [CVE-2026-67202: دسترسی بدون احراز هویت به API فایل AppFlowy-Cloud و نبود وصله رسمی](medium/cve-2026-67202-api-appflowy-cloud-c1fa4e.md)
 - [CVE-2026-69177؛ اسکریپت‌نویسی بین‌سایتی از راه بارگذاری SVG در TastyIgniter](medium/cve-2026-69177-svg-tastyigniter-30e162.md)
+- [آسیب‌پذیری CVE-2026-69515 در Azure Portal؛ ارتقای امتیازات با یک ورودی نامعتبر](medium/cve-2026-69515-azure-portal-cba0e1.md)
 - [CVE-2026-75527؛ وقتی ایمیل HTML ساده، مرورگر را زمین می‌زند](medium/cve-2026-75527-html-2f8aad.md)
 - [CVE-2026-86848: نوشتن خارج از محدوده در vhost-crypto مربوط به DPDK با سوءاستفاده از رقابت زمان بررسی/زمان استفاده](medium/cve-2026-86848-vhost-crypto-dpdk-267597.md)
 - [CVE-2026-93028؛ افشای فایل‌های بازیابی‌شده در Veeam Backup Enterprise Manager](medium/cve-2026-93028-veeam-backup-enterprise-manager-a7e3df.md)
