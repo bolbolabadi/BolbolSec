@@ -168,6 +168,7 @@
 - [CVE-2026-139795: نقص درایور mana در هسته لینوکس و خطر توقف صف‌های شبکه](low/cve-2026-139795-mana-07ae86.md)
 - [آسیب‌پذیری CVE-2026-139997 در React Router؛ نقص اعتبارسنجی redirect و خطر فیشینگ](low/cve-2026-139997-react-router-redirect-8a6e9c.md)
 - [CVE-2026-140354 — استفاده پس از آزادسازی در splay tree ایمیج‌می‌جیک](low/cve-2026-140354-splay-tree-f17b05.md)
+- [CVE-2026-140366: سرریز هرم یک‌بایتی در API سی‌پلاس‌پلاس ImageMagick](low/cve-2026-140366-api-imagemagick-7ab69e.md)
 - [CVE-2026-140371؛ نشت داده در رمزگشای DJVU ایمیج‌مجیک](low/cve-2026-140371-djvu-246181.md)
 - [CVE-2026-140374؛ مصرف کنترل‌نشده منابع در رمزگشای MSVG در ImageMagick](low/cve-2026-140374-msvg-imagemagick-0e7939.md)
 - [آسیب‌پذیری CVE-2026-140377 در ImageMagick؛ نقص «استفاده پس از آزادسازی» در رجیستری تصویر](low/cve-2026-140377-imagemagick-f89d19.md)
