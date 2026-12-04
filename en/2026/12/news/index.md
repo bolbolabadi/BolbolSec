@@ -175,6 +175,7 @@ News
 - [CVE-2026-142928: Linux Kernel RSASSA-PKCS1 v1.5 Verification Out-of-Bounds Read](low/cve-2026-142928-linux-kernel-rsassa-pkcs1-v1-5-verification-out--fedc55.md)
 - [CVE-2026-142947: Linux CXL debugfs Error Path Can Use a Released Parent Dentry](low/cve-2026-142947-linux-cxl-debugfs-error-path-can-use-a-released--09b9dc.md)
 - [CVE-2026-142953: Linux gpio-mpsse Driver Rejects Oversized Copies from Malformed USB Endpoints](low/cve-2026-142953-linux-gpio-mpsse-driver-rejects-oversized-copies-134448.md)
+- [CVE-2026-142971: Linux Kernel garmin_gps Driver Length-Validation Flaw](low/cve-2026-142971-linux-kernel-garmin-gps-driver-length-validation-dc876a.md)
 - [CVE-2026-142990: Divide-by-Zero Flaw in Linux Kernel usbtest Driver Causes Local Kernel Crash](low/cve-2026-142990-divide-by-zero-flaw-in-linux-kernel-usbtest-driv-afaa34.md)
 - [CVE-2026-143030: Linux kernel device-mapper zone-reset fix removes a double-drop use-after-free in error paths](low/cve-2026-143030-linux-kernel-device-mapper-zone-reset-fix-remove-7a2983.md)
 - [CVE-2026-143163: Linux Kernel mlx5e Driver NULL Pointer Dereference in Queue Statistics Path](low/cve-2026-143163-linux-kernel-mlx5e-driver-null-pointer-dereferen-4aea02.md)
