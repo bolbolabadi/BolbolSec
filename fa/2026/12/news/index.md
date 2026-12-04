@@ -226,6 +226,7 @@
 - [CVE-2026-142930: اشاره‌گر‌های کهنه در درایور ath12k هسته لینوکس پس از هم‌ترازسازی payload](informational/cve-2026-142930-ath12k-payload-a1e078.md)
 - [CVE-2026-142931؛ هشدار بی‌خطر در هسته لینوکس که به وصله‌ای ساده ختم شد](informational/cve-2026-142931-3b9555.md)
 - [CVE-2026-142933؛ نقص last_rate در mac80211 و اثر آن بر ایستگاه‌های S1G](informational/cve-2026-142933-last-rate-mac80211-s1g-03b7b7.md)
+- [CVE-2026-143253؛ خطر کهنگی offset در گزینه Home Address هسته Linux](informational/cve-2026-143253-offset-home-address-linux-9d94e0.md)
 - [CVE-2026-143261؛ پیمایش دایرکتوری در هسته لینوکس و خطر حذف یا تکرار فایل‌ها](informational/cve-2026-143261-1865ae.md)
 - [CVE-2026-143269؛ اصلاح گزارش طول صف ارسال در TCP Fast Open](informational/cve-2026-143269-tcp-fast-open-ca6187.md)
 - [CVE-2026-143283: یک شرایط مسابقه پنهان در مسیر حذف nvmet-rdma در هسته لینوکس](informational/cve-2026-143283-nvmet-rdma-73d086.md)
