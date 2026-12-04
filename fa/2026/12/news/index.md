@@ -109,6 +109,7 @@
 - [CVE-2026-143962؛ اجرای اسکریپت در آسیب‌پذیری ذخیره‌شده Master Addons for Elementor](medium/cve-2026-143962-master-addons-for-elementor-2334eb.md)
 - [CVE-2026-143975؛ افشای نشانی ایمیل داخلی HireZoot از طریق فرم استخدام](medium/cve-2026-143975-hirezoot-a2fc40.md)
 - [CVE-2026-144204؛ تزریق پیام پخشی بدون احراز هویت در bacnet-stack](medium/cve-2026-144204-bacnet-stack-d1fba2.md)
+- [CVE-2026-144228: شنود ترافیک Electrum و خطر دسترسی به کیف پول](medium/cve-2026-144228-electrum-52e15d.md)
 - [CVE-2026-144480؛ سرریز بافر heap در VLC هنگام پردازش زیرنویس CEA-708](medium/cve-2026-144480-heap-vlc-cea-708-13c46f.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
