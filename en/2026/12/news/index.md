@@ -178,6 +178,7 @@ News
 - [CVE-2026-142971: Linux Kernel garmin_gps Driver Length-Validation Flaw](low/cve-2026-142971-linux-kernel-garmin-gps-driver-length-validation-dc876a.md)
 - [CVE-2026-142990: Divide-by-Zero Flaw in Linux Kernel usbtest Driver Causes Local Kernel Crash](low/cve-2026-142990-divide-by-zero-flaw-in-linux-kernel-usbtest-driv-afaa34.md)
 - [CVE-2026-143030: Linux kernel device-mapper zone-reset fix removes a double-drop use-after-free in error paths](low/cve-2026-143030-linux-kernel-device-mapper-zone-reset-fix-remove-7a2983.md)
+- [CVE-2026-143066: Linux Kernel mac80211 IBSS Station Limit Bypass](low/cve-2026-143066-linux-kernel-mac80211-ibss-station-limit-bypass-c96e13.md)
 - [CVE-2026-143163: Linux Kernel mlx5e Driver NULL Pointer Dereference in Queue Statistics Path](low/cve-2026-143163-linux-kernel-mlx5e-driver-null-pointer-dereferen-4aea02.md)
 - [CVE-2026-143394: Linux kernel xfrm replay notifications leak uninitialised stack data to netlink listeners](low/cve-2026-143394-linux-kernel-xfrm-replay-notifications-leak-unin-cfe072.md)
 - [CVE-2026-144255: RabbitMQ Consistent-Hash Exchange Crash Creates Durable Denial of Service](low/cve-2026-144255-rabbitmq-consistent-hash-exchange-crash-creates--f3111a.md)
