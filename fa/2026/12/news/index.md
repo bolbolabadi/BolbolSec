@@ -206,6 +206,7 @@
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
 - [تعلیق فاز دوم CMMC؛ تعهدات سایبری پیمانکاران دفاعی همچنان پابرج‌است](informational/cmmc-adc553.md)
 - [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
+- [CVE-2026-116092 لغو شده است؛ آسیب‌پذیری قابل‌بهره‌برداری تأیید نشده](informational/cve-2026-116092-680ba5.md)
 - [CVE-2026-129745؛ اجرای اسکریپت در GVET از راه پارامتر profile[name]](informational/cve-2026-129745-gvet-profile-name-659774.md)
 - [شناسه CVE-2026-134842؛ رکوردی ناقص در راهنمای امنیتی مایکروسافت](informational/cve-2026-134842-44c3fd.md)
 - [CVE-2026-135114 رد‌شده است؛ چه معنایی برای Samba دارد؟](informational/cve-2026-135114-samba-c25e86.md)
