@@ -74,6 +74,7 @@ News
 - [CVE-2026-139879: Incorrect Authorization in Kibana Fleet Discloses Integration Credentials](medium/cve-2026-139879-incorrect-authorization-in-kibana-fleet-disclose-0e9862.md)
 - [CVE-2026-139886: Improper Authorization in ApodexAI FrontierAgent's PermissionStore.load](medium/cve-2026-139886-improper-authorization-in-apodexai-frontieragent-c71461.md)
 - [CVE-2026-139893: Remote Information Disclosure in 0xERR0R blocky Debug Handler](medium/cve-2026-139893-remote-information-disclosure-in-0xerr0r-blocky--7adbe1.md)
+- [CVE-2026-139967: ash_authentication Audit Logs Expose Plaintext API Keys and Tokens](medium/cve-2026-139967-ash-authentication-audit-logs-expose-plaintext-a-4e324a.md)
 - [CVE-2026-139976: Reflected XSS Affects WP Spell Check 12.5 and Earlier](medium/cve-2026-139976-reflected-xss-affects-wp-spell-check-12-5-and-ea-aea40c.md)
 - [CVE-2026-140035: Crafted VVC Stream Crashes Fraunhofer HHI VVdeC 3.3.0 Decoder](medium/cve-2026-140035-crafted-vvc-stream-crashes-fraunhofer-hhi-vvdec--ad621b.md)
 - [CVE-2026-140038: Insecure Temporary Directory Handling in Binutils gprofng Enables Local Symlink-Based File Clobbering](medium/cve-2026-140038-insecure-temporary-directory-handling-in-binutil-6bbdfb.md)
