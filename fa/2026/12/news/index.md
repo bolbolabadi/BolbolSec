@@ -63,6 +63,7 @@
 - [CVE-2026-129746: بررسی اسکریپت‌نویسی بین‌سایتی در GVET web application](medium/cve-2026-129746-gvet-web-application-a6f2db.md)
 - [CVE-2026-129977: اشتباه در تطبیق قواعد wildcard در Net::PublicSuffixList و خطر جداسازی ضعیف دامنه‌ها](medium/cve-2026-129977-wildcard-net-publicsuffixlist-9ed959.md)
 - [CVE-2026-129979؛ دور زدن بررسی پسوند عمومی در Net::PublicSuffixList](medium/cve-2026-129979-net-publicsuffixlist-697ef0.md)
+- [CVE-2026-133731: آسیب‌پذیری Apache OFBiz که با یک حساب ساده، فایل‌ها را لو می‌دهد و قالب مخرب اجرا می‌کند](medium/cve-2026-133731-apache-ofbiz-28b067.md)
 - [CVE-2026-135282؛ خطر اجرای کد در KAPT پیش از ارتقای JetBrains Kotlin](medium/cve-2026-135282-kapt-jetbrains-kotlin-c50aed.md)
 - [CVE-2026-135918؛ اشتراک اشتباه کلاینت Kinesis در Apache Camel](medium/cve-2026-135918-kinesis-apache-camel-0c7aa1.md)
 - [CVE-2026-136009: نقص سطح‌بندی دسترسی در افزونه Bold Grid weForms](medium/cve-2026-136009-bold-grid-weforms-8f7b9a.md)
