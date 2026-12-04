@@ -172,6 +172,7 @@ News
 - [CVE-2026-142928: Linux Kernel RSASSA-PKCS1 v1.5 Verification Out-of-Bounds Read](low/cve-2026-142928-linux-kernel-rsassa-pkcs1-v1-5-verification-out--fedc55.md)
 - [CVE-2026-142947: Linux CXL debugfs Error Path Can Use a Released Parent Dentry](low/cve-2026-142947-linux-cxl-debugfs-error-path-can-use-a-released--09b9dc.md)
 - [CVE-2026-142953: Linux gpio-mpsse Driver Rejects Oversized Copies from Malformed USB Endpoints](low/cve-2026-142953-linux-gpio-mpsse-driver-rejects-oversized-copies-134448.md)
+- [CVE-2026-143030: Linux kernel device-mapper zone-reset fix removes a double-drop use-after-free in error paths](low/cve-2026-143030-linux-kernel-device-mapper-zone-reset-fix-remove-7a2983.md)
 - [CVE-2026-143163: Linux Kernel mlx5e Driver NULL Pointer Dereference in Queue Statistics Path](low/cve-2026-143163-linux-kernel-mlx5e-driver-null-pointer-dereferen-4aea02.md)
 - [CVE-2026-143394: Linux kernel xfrm replay notifications leak uninitialised stack data to netlink listeners](low/cve-2026-143394-linux-kernel-xfrm-replay-notifications-leak-unin-cfe072.md)
 - [CVE-2026-144255: RabbitMQ Consistent-Hash Exchange Crash Creates Durable Denial of Service](low/cve-2026-144255-rabbitmq-consistent-hash-exchange-crash-creates--f3111a.md)
