@@ -119,6 +119,7 @@
 - [CVE-2026-143858؛ بارگذاری بدون محدودیت در PlayEdu](medium/cve-2026-143858-playedu-1838a7.md)
 - [CVE-2026-143962؛ اجرای اسکریپت در آسیب‌پذیری ذخیره‌شده Master Addons for Elementor](medium/cve-2026-143962-master-addons-for-elementor-2334eb.md)
 - [CVE-2026-143975؛ افشای نشانی ایمیل داخلی HireZoot از طریق فرم استخدام](medium/cve-2026-143975-hirezoot-a2fc40.md)
+- [CVE-2026-144185؛ اجرای اسکریپت ذخیره‌شده در WEN Logo Slider](medium/cve-2026-144185-wen-logo-slider-df3d28.md)
 - [CVE-2026-144204؛ تزریق پیام پخشی بدون احراز هویت در bacnet-stack](medium/cve-2026-144204-bacnet-stack-d1fba2.md)
 - [CVE-2026-144228: شنود ترافیک Electrum و خطر دسترسی به کیف پول](medium/cve-2026-144228-electrum-52e15d.md)
 - [CVE-2026-144239؛ آسیب‌پذیری RabbitMQ که با ارسال پیام ناقص، کل سرویس را زمین می‌زند](medium/cve-2026-144239-rabbitmq-9a43f8.md)
