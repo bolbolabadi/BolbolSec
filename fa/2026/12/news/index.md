@@ -227,6 +227,7 @@
 - [CVE-2026-142931؛ هشدار بی‌خطر در هسته لینوکس که به وصله‌ای ساده ختم شد](informational/cve-2026-142931-3b9555.md)
 - [CVE-2026-142933؛ نقص last_rate در mac80211 و اثر آن بر ایستگاه‌های S1G](informational/cve-2026-142933-last-rate-mac80211-s1g-03b7b7.md)
 - [CVE-2026-143261؛ پیمایش دایرکتوری در هسته لینوکس و خطر حذف یا تکرار فایل‌ها](informational/cve-2026-143261-1865ae.md)
+- [CVE-2026-143269؛ اصلاح گزارش طول صف ارسال در TCP Fast Open](informational/cve-2026-143269-tcp-fast-open-ca6187.md)
 - [CVE-2026-143283: یک شرایط مسابقه پنهان در مسیر حذف nvmet-rdma در هسته لینوکس](informational/cve-2026-143283-nvmet-rdma-73d086.md)
 - [CVE-2026-143287؛ اختلال دریافت TLS در مسیر nvmet-tcp لینوکس](informational/cve-2026-143287-tls-nvmet-tcp-f30996.md)
 - [CVE-2026-143384: مسابقه شرایط در درایور ath12k لینوکس، WiFi را به سکوت می‌کش‌اند](informational/cve-2026-143384-ath12k-wifi-38f446.md)
