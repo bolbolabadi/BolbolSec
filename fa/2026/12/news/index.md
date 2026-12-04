@@ -33,6 +33,7 @@
 - [CyberAv3ngers چگونه منطق ایمنی PLCهای اینترنت‌محور را دستکاری می‌کنند؟](high/cyberav3ngers-plc-a9b9a9.md)
 - [نفوذ‌های لینوکسی با CyberStrikeAI: از سرقت داده تا گسترش در چند دقیقه](high/cyberstrikeai-afaf8d.md)
 - [هشدار FCA: آمادگی بخش مالی بریتانیا برای بحران سایبری کافی نیست](high/fca-0d0cf2.md)
+- [شبکه پنهان LapDogs؛ زیرساختی چندلایه برای حملات سایبری](high/lapdogs-9230e9.md)
 - [بدافزار در بسته `microsoft-applicationinsights-common`: وقتی یک وابستگی کوچک، کل سیستم را آلوده می‌کند](high/microsoft-applicationinsights-common-a2de4c.md)
 - [برنامه‌های جعلی احراز هویت در Microsoft Store؛ کمپینی چندمرحل‌های برای آلودگی و خروج غیرمجاز داده](high/microsoft-store-9e1236.md)
 - [PavokwiLoader؛ مرورگر پنهان، سرقت نشست و خطر اجرای فرمان روی ویندوز](high/pavokwiloader-e50552.md)
