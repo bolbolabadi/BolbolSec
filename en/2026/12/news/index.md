@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [CJDoor: A Linux Backdoor Hidden Inside a Legitimate Mesh Network](high/cjdoor-a-linux-backdoor-hidden-inside-a-legitimate-mesh-network-8cbfd2.md)
 - [ClickFix Meets EtherHiding: Fake CAPTCHA Lures on Hacked Legitimate Sites Deliver Cross-Platform Infostealers](high/clickfix-meets-etherhiding-fake-captcha-lures-on-hacked-legitima-6dc789.md)
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
 - [CVE-2026-120601: High-Severity Command Execution Flaw in IBM Langflow OSS](high/cve-2026-120601-high-severity-command-execution-flaw-in-ibm-lang-91b883.md)
@@ -158,6 +159,7 @@ News
 ## Low
 
 - [Apache NiFi Process Group Flow Replacement Allows Parameter Provider Attachment Across Authorization Tiers (CVE-2026-107164)](low/apache-nifi-process-group-flow-replacement-allows-parameter-prov-6b8b79.md)
+- [CVE-2026-103516: CSRF Enables Price-History Deletion in HuCommerce WooCommerce Plugin](low/cve-2026-103516-csrf-enables-price-history-deletion-in-hucommerc-e54449.md)
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
 - [CVE-2026-127042: Apache Camel Logs WhatsApp Routing Identifiers by Default](low/cve-2026-127042-apache-camel-logs-whatsapp-routing-identifiers-b-2feffc.md)
 - [CVE-2026-127929: Low-Severity Data Enumeration in Django Admin Changelists](low/cve-2026-127929-low-severity-data-enumeration-in-django-admin-ch-c0f6fe.md)
