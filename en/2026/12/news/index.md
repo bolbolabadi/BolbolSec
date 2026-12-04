@@ -60,6 +60,7 @@ News
 - [CVE-2026-129746: Stored XSS Identified in GVET Product Editing](medium/cve-2026-129746-stored-xss-identified-in-gvet-product-editing-be59dd.md)
 - [CVE-2026-129977: Net::PublicSuffixList Wildcard Parsing Returns Suffixes One Label Too Short](medium/cve-2026-129977-net-publicsuffixlist-wildcard-parsing-returns-su-ee0d91.md)
 - [CVE-2026-129979: Net::PublicSuffixList IDNA Bypass Lets Internationalized Public Suffixes Slip Past Validation](medium/cve-2026-129979-net-publicsuffixlist-idna-bypass-lets-internatio-927f06.md)
+- [CVE-2026-133731: Apache OFBiz MimeTypeHtmlTemplate Flaw Enables Local File Reads and Template Execution](medium/cve-2026-133731-apache-ofbiz-mimetypehtmltemplate-flaw-enables-l-f646db.md)
 - [CVE-2026-135918: Apache Camel’s Shared Kinesis Client Blurs AWS Trust Boundaries](medium/cve-2026-135918-apache-camel-s-shared-kinesis-client-blurs-aws-t-0c2543.md)
 - [CVE-2026-136009: Missing Authorization Flaw in Bold Grid weForms WordPress Plugin](medium/cve-2026-136009-missing-authorization-flaw-in-bold-grid-weforms--22d2de.md)
 - [CVE-2026-138237: Broken Access Control in TYPO3 'TCA API' Extension Discloses Group-Restricted Records](medium/cve-2026-138237-broken-access-control-in-typo3-tca-api-extension-f1d1be.md)
