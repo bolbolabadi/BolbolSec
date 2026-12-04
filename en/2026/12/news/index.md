@@ -230,6 +230,7 @@ News
 - [CVE-2026-143283: Linux nvmet-rdma Teardown Race Can Cause Kernel Resource Corruption](informational/cve-2026-143283-linux-nvmet-rdma-teardown-race-can-cause-kernel--340ef1.md)
 - [CVE-2026-143287: Linux Kernel nvmet-tcp Stale TLS Record-Type Handling Causes Queue Stalls](informational/cve-2026-143287-linux-kernel-nvmet-tcp-stale-tls-record-type-han-7057b3.md)
 - [CVE-2026-143294: Linux zloop Restore Flaw Leaves a Released File in Use](informational/cve-2026-143294-linux-zloop-restore-flaw-leaves-a-released-file--899623.md)
+- [CVE-2026-143296: Linux virtio-blk Reports Incorrect LBAs for Polled Zone-Append Writes](informational/cve-2026-143296-linux-virtio-blk-reports-incorrect-lbas-for-poll-16f0c5.md)
 - [CVE-2026-143299: Linux Kernel virtio_ring Split-Virtqueue Detach Path Inconsistency](informational/cve-2026-143299-linux-kernel-virtio-ring-split-virtqueue-detach--2bf592.md)
 - [CVE-2026-143361: Linux Kernel BPF/cgroup SKB Offset Wraparound](informational/cve-2026-143361-linux-kernel-bpf-cgroup-skb-offset-wraparound-59f286.md)
 - [CVE-2026-143384: Linux Kernel ath12k AHB IRQ Disable Imbalance Stalls Wi-Fi on IPQ5332](informational/cve-2026-143384-linux-kernel-ath12k-ahb-irq-disable-imbalance-st-5c4fd9.md)
