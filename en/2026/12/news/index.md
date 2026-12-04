@@ -247,6 +247,7 @@ News
 - [CVE-2026-142930: Linux Kernel ath12k Wi-Fi 7 Driver Fixes Stale skb Pointers After TX Payload Alignment](informational/cve-2026-142930-linux-kernel-ath12k-wi-fi-7-driver-fixes-stale-s-29f633.md)
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
 - [CVE-2026-142969: Linux Kernel Patches NULL-Deref in upd78f0730 USB Serial Driver](informational/cve-2026-142969-linux-kernel-patches-null-deref-in-upd78f0730-us-588ba5.md)
+- [CVE-2026-142972: AMDGPU Error-Handling Flaw Can Trigger a Linux Kernel Crash](informational/cve-2026-142972-amdgpu-error-handling-flaw-can-trigger-a-linux-k-2bd5c4.md)
 - [CVE-2026-142995: Linux Samsung Serial Driver Leaks Clock References](informational/cve-2026-142995-linux-samsung-serial-driver-leaks-clock-referenc-2385c5.md)
 - [CVE-2026-143002: Linux Kernel VMCI Event-Subscribe Race Resurfaces a Kernel Use-After-Free Risk](informational/cve-2026-143002-linux-kernel-vmci-event-subscribe-race-resurface-4a393d.md)
 - [CVE-2026-143025: Linux dm-pcache can persist incorrect writeback state after flush failure](informational/cve-2026-143025-linux-dm-pcache-can-persist-incorrect-writeback--325146.md)
