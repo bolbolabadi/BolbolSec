@@ -166,6 +166,7 @@
 - [CVE-2026-142011؛ تحلیل اسکریپت‌نویسی بین‌سایتی در OpenCart تا نسخه 4.1.0.4](low/cve-2026-142011-opencart-4-1-0-4-5b191d.md)
 - [CVE-2026-142329؛ تزریق HTML در صادرات پیام‌های Habitica](low/cve-2026-142329-html-habitica-c9b1e6.md)
 - [CVE-2026-142594: ناهماهنگی تجزیه boundary در Rack و امکان عبور از بازرسی فایروال برنامه وب](low/cve-2026-142594-boundary-rack-1e2e48.md)
+- [CVE-2026-142777؛ دور زدن Mark-of-the-Web در Free Download Manager برای ویندوز](low/cve-2026-142777-mark-of-the-web-free-download-manager-cb94a8.md)
 - [CVE-2026-142947؛ خطای مدیریت منابع در رابط debugfs کرنل Linux](low/cve-2026-142947-debugfs-linux-3d4685.md)
 - [آسیب‌پذیری CVE-2026-144255 در RabbitMQ و خطر توقف مکرر صف‌های کلاسیک](low/cve-2026-144255-rabbitmq-e7e174.md)
 - [CVE-2026-144342؛ تأخیر دریافت قفل filelock روی ویندوز](low/cve-2026-144342-filelock-69c9a1.md)
