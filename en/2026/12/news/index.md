@@ -90,6 +90,7 @@ News
 - [CVE-2026-140386: phpMyFAQ Authorization Bypass Exposes Private Notes via Frontend FaqController](medium/cve-2026-140386-phpmyfaq-authorization-bypass-exposes-private-no-e496a1.md)
 - [CVE-2026-140415: Wasmtime wasmtime-wasi-http HTTP/2 Zero-Length Write Memory Exhaustion](medium/cve-2026-140415-wasmtime-wasmtime-wasi-http-http-2-zero-length-w-3c1695.md)
 - [CVE-2026-140586: File and Directory Information Exposure in Anurag-cod4fun Voting-System Login Endpoint](medium/cve-2026-140586-file-and-directory-information-exposure-in-anura-5b4224.md)
+- [CVE-2026-141085: Missing Authorization Flaw in WPFunnels Mail Mint Plugin Before 1.32.2](medium/cve-2026-141085-missing-authorization-flaw-in-wpfunnels-mail-min-6ff869.md)
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
 - [CVE-2026-141472: Heap Out-of-Bounds Read in Mongoose TLS Server Enables Remote Denial-of-Service](medium/cve-2026-141472-heap-out-of-bounds-read-in-mongoose-tls-server-e-bd03a0.md)
 - [CVE-2026-141539: Addressable Host-Validation Bypass via Encoded NUL Bytes](medium/cve-2026-141539-addressable-host-validation-bypass-via-encoded-n-0a464e.md)
