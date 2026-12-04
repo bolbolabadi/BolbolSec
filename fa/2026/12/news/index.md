@@ -182,6 +182,7 @@
 - [CVE-2026-142928؛ خواندن خارج از محدوده در تأیید امضای RSA در هسته Linux](low/cve-2026-142928-rsa-linux-8c906a.md)
 - [CVE-2026-142947؛ خطای مدیریت منابع در رابط debugfs کرنل Linux](low/cve-2026-142947-debugfs-linux-3d4685.md)
 - [CVE-2026-142953؛ سرریز بافر در درایور gpio-mpsse هسته لینوکس](low/cve-2026-142953-gpio-mpsse-13ca08.md)
+- [CVE-2026-143030؛ تحلیل آسیب‌پذیری use-after-free در زیرسیستم device mapper هسته لینوکس](low/cve-2026-143030-use-after-free-device-mapper-947c46.md)
 - [CVE-2026-143163: خرابی هسته لینوکس در درایور mlx5e بدون نیاز به امتیاز](low/cve-2026-143163-mlx5e-76bd95.md)
 - [آسیب‌پذیری CVE-2026-144255 در RabbitMQ و خطر توقف مکرر صف‌های کلاسیک](low/cve-2026-144255-rabbitmq-e7e174.md)
 - [CVE-2026-144342؛ تأخیر دریافت قفل filelock روی ویندوز](low/cve-2026-144342-filelock-69c9a1.md)
