@@ -172,6 +172,7 @@
 - [CVE-2026-142329؛ تزریق HTML در صادرات پیام‌های Habitica](low/cve-2026-142329-html-habitica-c9b1e6.md)
 - [CVE-2026-142594: ناهماهنگی تجزیه boundary در Rack و امکان عبور از بازرسی فایروال برنامه وب](low/cve-2026-142594-boundary-rack-1e2e48.md)
 - [CVE-2026-142777؛ دور زدن Mark-of-the-Web در Free Download Manager برای ویندوز](low/cve-2026-142777-mark-of-the-web-free-download-manager-cb94a8.md)
+- [CVE-2026-142928؛ خواندن خارج از محدوده در تأیید امضای RSA در هسته Linux](low/cve-2026-142928-rsa-linux-8c906a.md)
 - [CVE-2026-142947؛ خطای مدیریت منابع در رابط debugfs کرنل Linux](low/cve-2026-142947-debugfs-linux-3d4685.md)
 - [CVE-2026-142953؛ سرریز بافر در درایور gpio-mpsse هسته لینوکس](low/cve-2026-142953-gpio-mpsse-13ca08.md)
 - [CVE-2026-143163: خرابی هسته لینوکس در درایور mlx5e بدون نیاز به امتیاز](low/cve-2026-143163-mlx5e-76bd95.md)
