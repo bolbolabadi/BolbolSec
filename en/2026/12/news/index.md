@@ -165,6 +165,7 @@ News
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
 - [CISA and U.S. Army Guide Formalizes Defense Critical Infrastructure Coordination](informational/cisa-and-u-s-army-guide-formalizes-defense-critical-infrastructu-6c545e.md)
+- [CVE-2026-129745: Improper Input Sanitization Enables XSS in GVET Profile Editor](informational/cve-2026-129745-improper-input-sanitization-enables-xss-in-gvet--dd44df.md)
 - [CVE-2026-135114 Rejected Upstream: No Samba Vulnerability Confirmed](informational/cve-2026-135114-rejected-upstream-no-samba-vulnerability-confirm-e23ea7.md)
 - [CVE-2026-138249: TYPO3 Import & Export Privilege Escalation](informational/cve-2026-138249-typo3-import-export-privilege-escalation-a49255.md)
 - [CVE-2026-138823: Linux udlfb Driver Error-Handling Flaw Can Trigger a Kernel Crash](informational/cve-2026-138823-linux-udlfb-driver-error-handling-flaw-can-trigg-72c7b5.md)
