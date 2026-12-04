@@ -230,6 +230,7 @@
 - [CVE-2026-143269؛ اصلاح گزارش طول صف ارسال در TCP Fast Open](informational/cve-2026-143269-tcp-fast-open-ca6187.md)
 - [CVE-2026-143283: یک شرایط مسابقه پنهان در مسیر حذف nvmet-rdma در هسته لینوکس](informational/cve-2026-143283-nvmet-rdma-73d086.md)
 - [CVE-2026-143287؛ اختلال دریافت TLS در مسیر nvmet-tcp لینوکس](informational/cve-2026-143287-tls-nvmet-tcp-f30996.md)
+- [CVE-2026-143296: نقص منطقی درایور virtio-blk لینوکس و گزارش اشتباه sector در zone append](informational/cve-2026-143296-virtio-blk-sector-zone-append-30d14f.md)
 - [CVE-2026-143384: مسابقه شرایط در درایور ath12k لینوکس، WiFi را به سکوت می‌کش‌اند](informational/cve-2026-143384-ath12k-wifi-38f446.md)
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
