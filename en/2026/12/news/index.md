@@ -111,6 +111,7 @@ News
 - [CVE-2026-142948: Linux i2c-designware flaw enables local adapter denial of service](medium/cve-2026-142948-linux-i2c-designware-flaw-enables-local-adapter--da4294.md)
 - [CVE-2026-143144: Linux Kernel IPv6 Routing Flaw Can Cause a NULL Pointer Dereference](medium/cve-2026-143144-linux-kernel-ipv6-routing-flaw-can-cause-a-null--990e7a.md)
 - [CVE-2026-143150: Linux Kernel TCP Fast Open Request-Socket Use-After-Free](medium/cve-2026-143150-linux-kernel-tcp-fast-open-request-socket-use-af-a9d0ea.md)
+- [CVE-2026-143180: Linux ALSA USB-Audio Out-of-Bounds Read Can Trigger Kernel Crashes](medium/cve-2026-143180-linux-alsa-usb-audio-out-of-bounds-read-can-trig-f3d94c.md)
 - [CVE-2026-143292: Linux Kernel TCP TIME_WAIT Teardown Race Triggers Use-After-Free in inet_twsk_kill()](medium/cve-2026-143292-linux-kernel-tcp-time-wait-teardown-race-trigger-b088a8.md)
 - [CVE-2026-143822: Public Path Traversal Exposes outroll Vesta Control Panel Web API](medium/cve-2026-143822-public-path-traversal-exposes-outroll-vesta-cont-092f9d.md)
 - [CVE-2026-143857: Cross-Site Scripting Flaw in kkFileView Online Preview](medium/cve-2026-143857-cross-site-scripting-flaw-in-kkfileview-online-p-f9cc47.md)
