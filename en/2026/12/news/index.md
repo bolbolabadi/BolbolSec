@@ -125,6 +125,7 @@ News
 - [CVE-2026-143962: Stored XSS in Master Addons for Elementor MA Info Box Widget](medium/cve-2026-143962-stored-xss-in-master-addons-for-elementor-ma-inf-86f2ba.md)
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-143985: Broken Access Control in Booking Activities WordPress Plugin](medium/cve-2026-143985-broken-access-control-in-booking-activities-word-ede8cc.md)
+- [CVE-2026-144038: Sensitive Data Exposure Risk in POSIMYTH Innovations Nexter Extension](medium/cve-2026-144038-sensitive-data-exposure-risk-in-posimyth-innovat-4fda96.md)
 - [CVE-2026-144185: Stored XSS in WEN Logo Slider Before Version 3.8](medium/cve-2026-144185-stored-xss-in-wen-logo-slider-before-version-3-8-e027bf.md)
 - [CVE-2026-144204: BACnet Stack BBMD Authorization Flaw Enables Broadcast Injection](medium/cve-2026-144204-bacnet-stack-bbmd-authorization-flaw-enables-bro-ec7bbe.md)
 - [CVE-2026-144228: Electrum GUI Mode Exposes Credentials and Wallet Control over Cleartext RPC](medium/cve-2026-144228-electrum-gui-mode-exposes-credentials-and-wallet-0c14f5.md)
