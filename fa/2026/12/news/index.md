@@ -232,6 +232,7 @@
 - [CVE-2026-143269؛ اصلاح گزارش طول صف ارسال در TCP Fast Open](informational/cve-2026-143269-tcp-fast-open-ca6187.md)
 - [CVE-2026-143283: یک شرایط مسابقه پنهان در مسیر حذف nvmet-rdma در هسته لینوکس](informational/cve-2026-143283-nvmet-rdma-73d086.md)
 - [CVE-2026-143287؛ اختلال دریافت TLS در مسیر nvmet-tcp لینوکس](informational/cve-2026-143287-tls-nvmet-tcp-f30996.md)
+- [آسیب‌پذیری CVE-2026-143294 در هسته لینوکس؛ استفاده پس از آزادسازی در درایور zloop](informational/cve-2026-143294-zloop-7b00ba.md)
 - [CVE-2026-143296: نقص منطقی درایور virtio-blk لینوکس و گزارش اشتباه sector در zone append](informational/cve-2026-143296-virtio-blk-sector-zone-append-30d14f.md)
 - [CVE-2026-143299: ایراد همگام‌سازی در درایور virtio_ring هسته لینوکس](informational/cve-2026-143299-virtio-ring-b76f63.md)
 - [CVE-2026-143361؛ اشاره‌گر نامعتبر در پردازش بسته‌های BPF و cgroup](informational/cve-2026-143361-bpf-cgroup-33274e.md)
