@@ -281,6 +281,7 @@ News
 - [CVE-2026-143269: Linux Kernel TCP Fast Open Reports Misleading Send-Queue Lengths](informational/cve-2026-143269-linux-kernel-tcp-fast-open-reports-misleading-se-eea344.md)
 - [CVE-2026-143283: Linux nvmet-rdma Teardown Race Can Cause Kernel Resource Corruption](informational/cve-2026-143283-linux-nvmet-rdma-teardown-race-can-cause-kernel--340ef1.md)
 - [CVE-2026-143287: Linux Kernel nvmet-tcp Stale TLS Record-Type Handling Causes Queue Stalls](informational/cve-2026-143287-linux-kernel-nvmet-tcp-stale-tls-record-type-han-7057b3.md)
+- [CVE-2026-143293: Linux virtio_blk Queue Inconsistency Can Stall Block I/O](informational/cve-2026-143293-linux-virtio-blk-queue-inconsistency-can-stall-b-3a6e89.md)
 - [CVE-2026-143294: Linux zloop Restore Flaw Leaves a Released File in Use](informational/cve-2026-143294-linux-zloop-restore-flaw-leaves-a-released-file--899623.md)
 - [CVE-2026-143296: Linux virtio-blk Reports Incorrect LBAs for Polled Zone-Append Writes](informational/cve-2026-143296-linux-virtio-blk-reports-incorrect-lbas-for-poll-16f0c5.md)
 - [CVE-2026-143299: Linux Kernel virtio_ring Split-Virtqueue Detach Path Inconsistency](informational/cve-2026-143299-linux-kernel-virtio-ring-split-virtqueue-detach--2bf592.md)
