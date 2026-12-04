@@ -39,6 +39,7 @@ News
 
 ## Medium
 
+- [Apache Camel CVE-2026-129893: Secrets Exposed in Logs](medium/apache-camel-cve-2026-129893-secrets-exposed-in-logs-323a5c.md)
 - [Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](medium/canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69.md)
 - [CVE-2026-107140: Unauthenticated REST API Access Exposes Device and Operational Data](medium/cve-2026-107140-unauthenticated-rest-api-access-exposes-device-a-885066.md)
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
