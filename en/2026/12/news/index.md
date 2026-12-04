@@ -150,6 +150,7 @@ News
 - [CVE-2026-142777: Free Download Manager Weakness Bypasses Windows Mark-of-the-Web Protections](low/cve-2026-142777-free-download-manager-weakness-bypasses-windows--e2995a.md)
 - [CVE-2026-142947: Linux CXL debugfs Error Path Can Use a Released Parent Dentry](low/cve-2026-142947-linux-cxl-debugfs-error-path-can-use-a-released--09b9dc.md)
 - [CVE-2026-144342: Delayed StrictSoftFileLock Acquisition in filelock on Windows](low/cve-2026-144342-delayed-strictsoftfilelock-acquisition-in-filelo-7be756.md)
+- [CVE-2026-144392: filelock Windows oplock flaw can extend StrictSoftFileLock waits](low/cve-2026-144392-filelock-windows-oplock-flaw-can-extend-strictso-e14201.md)
 - [CVE-2026-58842: Improper Input Validation Enables Local Denial of Service in CppBOR](low/cve-2026-58842-improper-input-validation-enables-local-denial-of-7e7051.md)
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
 - [CVE-2026-59337: Full Prompts Exposed via WARN-Level Logs and Centralized Log Stores](low/cve-2026-59337-full-prompts-exposed-via-warn-level-logs-and-cent-4c2bbd.md)
