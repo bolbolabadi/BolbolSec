@@ -101,6 +101,7 @@
 - [CVE-2026-142643؛ دور زدن اعتبارسنجی exists و unique در Laravel](medium/cve-2026-142643-exists-unique-laravel-748e9c.md)
 - [CVE-2026-142948؛ اختلال انتقال‌های I2C در درایور DesignWare هسته لینوکس](medium/cve-2026-142948-i2c-designware-a1f938.md)
 - [CVE-2026-143858؛ بارگذاری بدون محدودیت در PlayEdu](medium/cve-2026-143858-playedu-1838a7.md)
+- [CVE-2026-143962؛ اجرای اسکریپت در آسیب‌پذیری ذخیره‌شده Master Addons for Elementor](medium/cve-2026-143962-master-addons-for-elementor-2334eb.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
