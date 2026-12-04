@@ -104,6 +104,7 @@ News
 - [CVE-2026-142647: Laravel Signed URLs Can Bypass Expiration Controls](medium/cve-2026-142647-laravel-signed-urls-can-bypass-expiration-contro-ee8f11.md)
 - [CVE-2026-142698: Unauthenticated SSRF in ModStartCMS Before 10.2.0 Exposes Internal Services and Cloud Metadata](medium/cve-2026-142698-unauthenticated-ssrf-in-modstartcms-before-10-2--458315.md)
 - [CVE-2026-142948: Linux i2c-designware flaw enables local adapter denial of service](medium/cve-2026-142948-linux-i2c-designware-flaw-enables-local-adapter--da4294.md)
+- [CVE-2026-143822: Public Path Traversal Exposes outroll Vesta Control Panel Web API](medium/cve-2026-143822-public-path-traversal-exposes-outroll-vesta-cont-092f9d.md)
 - [CVE-2026-143857: Cross-Site Scripting Flaw in kkFileView Online Preview](medium/cve-2026-143857-cross-site-scripting-flaw-in-kkfileview-online-p-f9cc47.md)
 - [CVE-2026-143858: PlayEdu Student Avatar Upload Allows Unrestricted File Upload](medium/cve-2026-143858-playedu-student-avatar-upload-allows-unrestricte-1c8df9.md)
 - [CVE-2026-143962: Stored XSS in Master Addons for Elementor MA Info Box Widget](medium/cve-2026-143962-stored-xss-in-master-addons-for-elementor-ma-inf-86f2ba.md)
