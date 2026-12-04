@@ -79,6 +79,7 @@
 - [CVE-2026-139880؛ کرش FontForge هنگام وارد‌کردن فایل PCF دست‌کاری‌شده](medium/cve-2026-139880-fontforge-pcf-9bf4d0.md)
 - [بررسی CVE-2026-139886 در ApodexAI FrontierAgent 0.1.0](medium/cve-2026-139886-apodexai-frontieragent-0-1-0-1f4edf.md)
 - [آسیب‌پذیری CVE-2026-139893 در 0xERR0R blocky؛ افشای اطلاعات از راه دور](medium/cve-2026-139893-0xerr0r-blocky-90b333.md)
+- [CVE-2026-139967؛ افشای کلید‌های API در گزارش ممیزی team-alembic ash_authentication](medium/cve-2026-139967-api-team-alembic-ash-authentication-3b2508.md)
 - [CVE-2026-139976؛ اسکریپت‌نویسی بین‌سایتی بازتابی در WP Spell Check برای WordPress](medium/cve-2026-139976-wp-spell-check-wordpress-e9f0d4.md)
 - [CVE-2026-140038: پوشه موقت قابل پیش‌بینی در gprofng از binutils و خطر بازنویسی فایل از راه پیوند نمادین](medium/cve-2026-140038-gprofng-binutils-8ead0f.md)
 - [CVE-2026-140052؛ افشای اطلاعات از راه دور در g-mr SmartCall](medium/cve-2026-140052-g-mr-smartcall-6eb92e.md)
