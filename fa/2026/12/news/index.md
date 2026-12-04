@@ -264,6 +264,7 @@
 - [CVE-2026-142972؛ اشکال پاک‌سازی منابع در درایور amdgpu هسته Linux](informational/cve-2026-142972-amdgpu-linux-98f2ab.md)
 - [CVE-2026-142995؛ نشت آرام منابع در درایور سریال Samsung لینوکس](informational/cve-2026-142995-samsung-d9c19a.md)
 - [CVE-2026-143002؛ بررسی رقابت زمانی در مسیر VMCI هسته لینوکس](informational/cve-2026-143002-vmci-d2cfdd.md)
+- [CVE-2026-143025؛ آسیب‌پذیری dm-pcache در هسته لینوکس و خطر از دست رفتن داده](informational/cve-2026-143025-dm-pcache-debef7.md)
 - [CVE-2026-143051؛ نشت حافظه در OverlayFS هسته Linux](informational/cve-2026-143051-overlayfs-linux-644b36.md)
 - [CVE-2026-143073: آسیب‌پذیری منطقی در mac80211_hwsim هسته لینوکس](informational/cve-2026-143073-mac80211-hwsim-d899ee.md)
 - [CVE-2026-143079 — نشت خط فرمان اصلاح‌شده در حافظه هسته Linux روی LoongArch](informational/cve-2026-143079-linux-loongarch-457ee8.md)
