@@ -228,6 +228,7 @@ News
 - [CVE-2026-143261: Linux Kernel libfs Directory Traversal Can Skip or Repeat Entries During Concurrent Mutations](informational/cve-2026-143261-linux-kernel-libfs-directory-traversal-can-skip--d6c113.md)
 - [CVE-2026-143269: Linux Kernel TCP Fast Open Reports Misleading Send-Queue Lengths](informational/cve-2026-143269-linux-kernel-tcp-fast-open-reports-misleading-se-eea344.md)
 - [CVE-2026-143283: Linux nvmet-rdma Teardown Race Can Cause Kernel Resource Corruption](informational/cve-2026-143283-linux-nvmet-rdma-teardown-race-can-cause-kernel--340ef1.md)
+- [CVE-2026-143287: Linux Kernel nvmet-tcp Stale TLS Record-Type Handling Causes Queue Stalls](informational/cve-2026-143287-linux-kernel-nvmet-tcp-stale-tls-record-type-han-7057b3.md)
 - [CVE-2026-143299: Linux Kernel virtio_ring Split-Virtqueue Detach Path Inconsistency](informational/cve-2026-143299-linux-kernel-virtio-ring-split-virtqueue-detach--2bf592.md)
 - [CVE-2026-143361: Linux Kernel BPF/cgroup SKB Offset Wraparound](informational/cve-2026-143361-linux-kernel-bpf-cgroup-skb-offset-wraparound-59f286.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
