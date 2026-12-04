@@ -56,6 +56,7 @@ News
 - [CVE-2026-128104: Conditional Stored XSS in WordPress Google Sheets Integration](medium/cve-2026-128104-conditional-stored-xss-in-wordpress-google-sheet-f0f8d4.md)
 - [CVE-2026-128879: Incomplete Credential Redaction Exposes API Keys in IBM Langflow OSS Logs](medium/cve-2026-128879-incomplete-credential-redaction-exposes-api-keys-efb6be.md)
 - [CVE-2026-128982: Shared State Breaks Apache Camel WordPress Endpoint Isolation](medium/cve-2026-128982-shared-state-breaks-apache-camel-wordpress-endpo-cb951d.md)
+- [CVE-2026-129746: Stored XSS Identified in GVET Product Editing](medium/cve-2026-129746-stored-xss-identified-in-gvet-product-editing-be59dd.md)
 - [CVE-2026-129977: Net::PublicSuffixList Wildcard Parsing Returns Suffixes One Label Too Short](medium/cve-2026-129977-net-publicsuffixlist-wildcard-parsing-returns-su-ee0d91.md)
 - [CVE-2026-129979: Net::PublicSuffixList IDNA Bypass Lets Internationalized Public Suffixes Slip Past Validation](medium/cve-2026-129979-net-publicsuffixlist-idna-bypass-lets-internatio-927f06.md)
 - [CVE-2026-136009: Missing Authorization Flaw in Bold Grid weForms WordPress Plugin](medium/cve-2026-136009-missing-authorization-flaw-in-bold-grid-weforms--22d2de.md)
