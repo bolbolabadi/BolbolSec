@@ -258,6 +258,7 @@ News
 - [CVE-2026-142995: Linux Samsung Serial Driver Leaks Clock References](informational/cve-2026-142995-linux-samsung-serial-driver-leaks-clock-referenc-2385c5.md)
 - [CVE-2026-143002: Linux Kernel VMCI Event-Subscribe Race Resurfaces a Kernel Use-After-Free Risk](informational/cve-2026-143002-linux-kernel-vmci-event-subscribe-race-resurface-4a393d.md)
 - [CVE-2026-143025: Linux dm-pcache can persist incorrect writeback state after flush failure](informational/cve-2026-143025-linux-dm-pcache-can-persist-incorrect-writeback--325146.md)
+- [CVE-2026-143051: Linux Kernel OverlayFS Memory Leak in Lowerdata Redirect Path Resolved Upstream](informational/cve-2026-143051-linux-kernel-overlayfs-memory-leak-in-lowerdata--fd954a.md)
 - [CVE-2026-143073: Linux kernel mac80211_hwsim mishandles non-generic netlink socket releases](informational/cve-2026-143073-linux-kernel-mac80211-hwsim-mishandles-non-gener-23f904.md)
 - [CVE-2026-143079: Linux Kernel LoongArch kexec_file Memory Leak](informational/cve-2026-143079-linux-kernel-loongarch-kexec-file-memory-leak-17d8d5.md)
 - [CVE-2026-143080: Linux Kernel ksmbd NTLM Reauthentication Flaw Permits Expired-Session Identity Takeover](informational/cve-2026-143080-linux-kernel-ksmbd-ntlm-reauthentication-flaw-pe-c251cc.md)
