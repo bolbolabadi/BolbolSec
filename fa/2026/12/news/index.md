@@ -73,6 +73,7 @@
 - [CVE-2026-135282؛ خطر اجرای کد در KAPT پیش از ارتقای JetBrains Kotlin](medium/cve-2026-135282-kapt-jetbrains-kotlin-c50aed.md)
 - [CVE-2026-135918؛ اشتراک اشتباه کلاینت Kinesis در Apache Camel](medium/cve-2026-135918-kinesis-apache-camel-0c7aa1.md)
 - [CVE-2026-136009: نقص سطح‌بندی دسترسی در افزونه Bold Grid weForms](medium/cve-2026-136009-bold-grid-weforms-8f7b9a.md)
+- [CVE-2026-136365؛ سوءاستفاده از درخواست بین‌سایتی در عملیات مدیریت JoomMedia](medium/cve-2026-136365-joommedia-60d287.md)
 - [CVE-2026-136589: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه MW WP Form وردپرس](medium/cve-2026-136589-mw-wp-form-679533.md)
 - [CVE-2026-138591؛ نشت داده در پروکسی ضبط ARTEX](medium/cve-2026-138591-artex-e17242.md)
 - [CVE-2026-138947؛ خواندن خارج از محدوده در درایور NTFS3 هسته لینوکس](medium/cve-2026-138947-ntfs3-069b2d.md)
