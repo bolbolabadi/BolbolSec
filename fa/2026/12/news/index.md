@@ -256,6 +256,7 @@
 - [CVE-2026-143073: آسیب‌پذیری منطقی در mac80211_hwsim هسته لینوکس](informational/cve-2026-143073-mac80211-hwsim-d899ee.md)
 - [CVE-2026-143079 — نشت خط فرمان اصلاح‌شده در حافظه هسته Linux روی LoongArch](informational/cve-2026-143079-linux-loongarch-457ee8.md)
 - [CVE-2026-143202؛ اشتباه خانواده IPv4 و IPv6 در زودهنگام‌سازی UDP](informational/cve-2026-143202-ipv4-ipv6-udp-d57b3f.md)
+- [CVE-2026-143213؛ یک race condition در درایور fbnic هسته لینوکس که در جداسازی mailbox رخ می‌دهد](informational/cve-2026-143213-race-condition-fbnic-mailbox-92bee9.md)
 - [CVE-2026-143249: آسیب‌پذیری Use-After-Free در درایور گرافیک اینتل Xe هسته لینوکس](informational/cve-2026-143249-use-after-free-xe-154bac.md)
 - [CVE-2026-143250؛ نقص همگام‌سازی در مسیر timeout زمان‌بند GuC هسته Linux](informational/cve-2026-143250-timeout-guc-linux-a5a2e9.md)
 - [CVE-2026-143253؛ خطر کهنگی offset در گزینه Home Address هسته Linux](informational/cve-2026-143253-offset-home-address-linux-9d94e0.md)
