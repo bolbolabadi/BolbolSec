@@ -308,6 +308,7 @@ News
 - [CVE-2026-142122: Authenticated SQL Injection in Joomla JooDatabase Extension (joodb.feenders.de)](informational/cve-2026-142122-authenticated-sql-injection-in-joomla-joodatabas-b2bc33.md)
 - [CVE-2026-142163: Authentication Throttling Flaw Plagues Drupal E-mail OTP Login Module](informational/cve-2026-142163-authentication-throttling-flaw-plagues-drupal-e--5fd291.md)
 - [CVE-2026-142424: Drupal Webhook Receiver Timing Side Channel Lowers the Cost of Brute-Force Attacks](informational/cve-2026-142424-drupal-webhook-receiver-timing-side-channel-lowe-bb5b20.md)
+- [CVE-2026-142791: Linux Kernel XFS Shortform Attribute Buffer Overrun Parsing Flaw](informational/cve-2026-142791-linux-kernel-xfs-shortform-attribute-buffer-over-f07ef9.md)
 - [CVE-2026-142807: OCFS2 Filecheck Sysfs Registration Race Triggers NULL Pointer Dereference in Linux Kernel](informational/cve-2026-142807-ocfs2-filecheck-sysfs-registration-race-triggers-44377a.md)
 - [CVE-2026-142848: Linux Kernel Floppy Driver Keeps Dangling Pointer to Stack Buffer in Timeout Message](informational/cve-2026-142848-linux-kernel-floppy-driver-keeps-dangling-pointe-66ff8a.md)
 - [CVE-2026-142860: Off-by-One Out-of-Bounds Write in Linux Kernel MStar msc313-mpll Clock Driver](informational/cve-2026-142860-off-by-one-out-of-bounds-write-in-linux-kernel-m-421d86.md)
