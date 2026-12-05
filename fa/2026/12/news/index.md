@@ -123,6 +123,7 @@
 - [CVE-2026-142643؛ دور زدن اعتبارسنجی exists و unique در Laravel](medium/cve-2026-142643-exists-unique-laravel-748e9c.md)
 - [CVE-2026-142647: مهاجم می‌تواند اعتبار زمانی نشانی‌های امضا‌شده Laravel را بی‌اثر کند](medium/cve-2026-142647-laravel-31028a.md)
 - [CVE-2026-142948؛ اختلال انتقال‌های I2C در درایور DesignWare هسته لینوکس](medium/cve-2026-142948-i2c-designware-a1f938.md)
+- [CVE-2026-142955؛ اختلال کرنل در مسیر تونل FOU و GUE](medium/cve-2026-142955-fou-gue-5a75e8.md)
 - [CVE-2026-143144؛ اشاره‌گر null در مسیریابی IPv6 هسته Linux](medium/cve-2026-143144-null-ipv6-linux-dc363f.md)
 - [CVE-2026-143150؛ رقابت زمانی خطرناک در پذیرش اتصال TCP Fast Open](medium/cve-2026-143150-tcp-fast-open-8e7ee7.md)
 - [CVE-2026-143180؛ خواندن خارج از محدوده در درایور صوتی USB هسته لینوکس](medium/cve-2026-143180-usb-a877ff.md)
