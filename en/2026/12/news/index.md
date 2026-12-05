@@ -387,6 +387,7 @@ News
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
+- [Propaganda Defacement Hits DTEK's Kyiv Outage Website During Ongoing Blackouts](informational/propaganda-defacement-hits-dtek-s-kyiv-outage-website-during-ong-0d76ea.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
