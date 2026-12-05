@@ -95,6 +95,7 @@
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
 - [CVE-2026-137773؛ هدایت کاربران به سایت‌های بیرونی در افزونه Quick Download Button](informational/cve-2026-137773-quick-download-button-fd4f0e.md)
 - [CVE-2026-138987؛ اشکال چرخه عمر منابع در درایور media: go7007 هسته Linux](informational/cve-2026-138987-media-go7007-linux-b58fa6.md)
+- [CVE-2026-139011؛ آزادسازی دوباره منابع SATA در هسته لینوکس](informational/cve-2026-139011-sata-3aa327.md)
 - [CVE-2026-139112؛ انتشار زودهنگام sess_dev در rnbd-srv هسته لینوکس](informational/cve-2026-139112-sess-dev-rnbd-srv-01999b.md)
 - [CVE-2026-139360؛ اصلاح شکست DMA در درایور OMAP2 McSPI هسته Linux](informational/cve-2026-139360-dma-omap2-mcspi-linux-e61053.md)
 - [CVE-2026-139637؛ اشکال چرخه عمر در درایور سریال SH-SCI هسته لینوکس](informational/cve-2026-139637-sh-sci-a657d0.md)
