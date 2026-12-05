@@ -16,6 +16,7 @@
 - [CVE-2026-115984: یک پورتلت، هفت خطر؛ دور زدن کنترل دسترسی در dotCMS](medium/cve-2026-115984-dotcms-d30990.md)
 - [آسیب‌پذیری CVE-2026-126925 در سرویس NIM محصولات IBM AIX و VIOS؛ دور زدن کنترل سطح دسترسی با گواهی کلاینت معتبر](medium/cve-2026-126925-nim-ibm-aix-vios-7852e8.md)
 - [CVE-2026-129981؛ خطر اشتراک داده کهنه در cache مشترک undici](medium/cve-2026-129981-cache-undici-8da39a.md)
+- [CVE-2026-132114: افشای کلید رمزنگاری شرکت در dotCMS از مسیر Workflow](medium/cve-2026-132114-dotcms-workflow-24f0f9.md)
 - [CVE-2026-134967؛ کنترل دسترسی ناکافی در LearnPress و خطر دست‌کاری سطح‌های امنیتی](medium/cve-2026-134967-learnpress-f3ddd0.md)
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
 - [CVE-2026-135014: ضعف XSS در افزونه‌ی LA-Studio Element Kit برای Elementor](medium/cve-2026-135014-xss-la-studio-element-kit-elementor-05c569.md)
