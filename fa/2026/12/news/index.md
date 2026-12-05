@@ -343,6 +343,7 @@
 - [CVE-2026-58830؛ نوشتن خارج از محدوده و خطر ارتقای امتیازات محلی](informational/cve-2026-58830-09c38f.md)
 - [CVE-2026-58855؛ دور زدن مجوز در RemoteViews و خطر افشای اطلاعات محلی](informational/cve-2026-58855-remoteviews-39080f.md)
 - [CVE-2026-58890؛ آسیب‌پذیری استفاده پس از آزادسازی با پیامد انکار سرویس](informational/cve-2026-58890-251146.md)
+- [CVE-2026-81170؛ رزروی که هنوز حرفی برای گفتن ندارد](informational/cve-2026-81170-1aab1e.md)
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [CVE-2026-99867: نشت متادیتای فرآیند‌ها از مسیر رویداد‌های SMI در درایور amdkfd](informational/cve-2026-99867-smi-amdkfd-e65722.md)
 - [CVE-2026-99924؛ بررسی نگاشت نامعتبر RAM در هستهٔ Linux](informational/cve-2026-99924-ram-linux-71f98c.md)
