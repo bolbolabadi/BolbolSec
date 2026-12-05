@@ -221,6 +221,7 @@ News
 - [CVE-2026-143163: Linux Kernel mlx5e Driver NULL Pointer Dereference in Queue Statistics Path](low/cve-2026-143163-linux-kernel-mlx5e-driver-null-pointer-dereferen-4aea02.md)
 - [CVE-2026-143244: Linux AMD SOF ACP Driver NULL Pointer Dereference in IRQ Handling](low/cve-2026-143244-linux-amd-sof-acp-driver-null-pointer-dereferenc-7c15d1.md)
 - [CVE-2026-143394: Linux kernel xfrm replay notifications leak uninitialised stack data to netlink listeners](low/cve-2026-143394-linux-kernel-xfrm-replay-notifications-leak-unin-cfe072.md)
+- [CVE-2026-143435: Linux Kernel ALSA Channel-Map Read Race](low/cve-2026-143435-linux-kernel-alsa-channel-map-read-race-bb09b1.md)
 - [CVE-2026-144242: Predictable RabbitMQ Direct Reply-To Keys Enable RPC Reply Forgery](low/cve-2026-144242-predictable-rabbitmq-direct-reply-to-keys-enable-25fac4.md)
 - [CVE-2026-144255: RabbitMQ Consistent-Hash Exchange Crash Creates Durable Denial of Service](low/cve-2026-144255-rabbitmq-consistent-hash-exchange-crash-creates--f3111a.md)
 - [CVE-2026-144342: Delayed StrictSoftFileLock Acquisition in filelock on Windows](low/cve-2026-144342-delayed-strictsoftfilelock-acquisition-in-filelo-7be756.md)
