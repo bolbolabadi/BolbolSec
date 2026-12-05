@@ -146,6 +146,7 @@
 - [CVE-2026-144737: نقص‌های ترکیبی سطح کنترل Nokia SR Linux و راهکار کاهش](medium/cve-2026-144737-nokia-sr-linux-9f0303.md)
 - [CVE-2026-144740؛ خطر خواندن فایل‌های خارج از مسیر در chunyu-cms](medium/cve-2026-144740-chunyu-cms-1626c8.md)
 - [CVE-2026-144888؛ سرریز بافر مبتنی بر پشته در vgmstream](medium/cve-2026-144888-vgmstream-06875b.md)
+- [CVE-2026-144958؛ خطر تزریق اسکریپت در Masterminds html5-php پیش از 2.12.0](medium/cve-2026-144958-masterminds-html5-php-2-12-0-a5d9af.md)
 - [CVE-2026-145071؛ دستکاری پیام‌های سنجاق‌شده در گفت‌وگوهای خصوصی Stoatchat](medium/cve-2026-145071-stoatchat-da9840.md)
 - [CVE-2026-145084؛ سرریز بافر سراسری و استفاده از حافظه آزاد‌شده در FreeRDP](medium/cve-2026-145084-freerdp-eddf41.md)
 - [آسیب‌پذیری CVE-2026-145094 در WWBN AVideo؛ افشای داده‌های AI ویدئوهای خصوصی](medium/cve-2026-145094-wwbn-avideo-ai-fc159c.md)
