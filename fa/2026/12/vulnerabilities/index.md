@@ -21,6 +21,7 @@
 - [CVE-2026-145175؛ اجرای اسکریپت در نشست کاربر OpenCATS](medium/cve-2026-145175-opencats-dc40b4.md)
 - [CVE-2026-89233 در هسته Unisoc؛ همراه با نقص خواندن خارج از محدوده در Qt](medium/cve-2026-89233-unisoc-qt-add833.md)
 - [CVE-2026-93360: تزریق دستور root در گیت‌وی Advantech WISE-6610 از مسیر تغییر PIN سیم‌کارت LTE](medium/cve-2026-93360-root-advantech-wise-6610-pin-lte-971c32.md)
+- [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
 - [آسیب‌پذیری‌های تازه درایور psqlODBC؛ نشت داده و دستکاری فایل گزارش از مسیر محلی](medium/psqlodbc-9d96e8.md)
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
 
