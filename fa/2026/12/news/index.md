@@ -146,6 +146,7 @@
 - [CVE-2026-145258؛ افشای وضعیت نشست و گفت‌وگو در ag-ui-adk](medium/cve-2026-145258-ag-ui-adk-cd8ea0.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
+- [آسیب‌پذیری CVE-2026-47677 در FacturaScripts؛ دور زدن احراز هویت دومرحله‌ای با حمله جست‌وجوی فراگیر](medium/cve-2026-47677-facturascripts-f13198.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
 - [CVE-2026-59353؛ جعل پاسخ در مؤلفه‌ی XmppSenderConnection بدون بررسی JID فرستنده](medium/cve-2026-59353-xmppsenderconnection-jid-a87862.md)
 - [CVE-2026-59413: آسیب‌پذیری تازه در نقاط actuator؛ دور زدن قوانین امنیتی با تغییر شکل URL](medium/cve-2026-59413-actuator-url-6e9f21.md)
