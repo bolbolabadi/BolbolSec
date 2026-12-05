@@ -50,6 +50,7 @@
 - [افشای اسرار در گزارش‌های Apache Camel با CVE-2026-129893](medium/apache-camel-cve-2026-129893-25557a.md)
 - [افشای کلید API در لاگ‌های IBM Langflow OSS با CVE-2026-128879](medium/api-ibm-langflow-oss-cve-2026-128879-d2e10f.md)
 - [آسیب‌پذیری CVE-2026-103652؛ تزریق LDAP در HAVELSAN Liman MYS پیش از نسخه 2.3.5 - 1132](medium/cve-2026-103652-ldap-havelsan-liman-mys-2-3-5-1132-effcb5.md)
+- [CVE-2026-106479؛ افزونه Splunk plugin به‌عنوان واسط غیرمقصود Splunk REST API](medium/cve-2026-106479-splunk-plugin-splunk-rest-api-0a482a.md)
 - [CVE-2026-107140؛ افشای اطلاعات تجهیزات از طریق REST API بدون احراز هویت](medium/cve-2026-107140-rest-api-7fa356.md)
 - [CVE-2026-107814 در MariaDB؛ مسیر داده‌ها می‌تواند به اجرای کد ختم شود](medium/cve-2026-107814-mariadb-77bdd3.md)
 - [CVE-2026-109101؛ سرریز بافر در بازیابی پیکربندی Zyxel GS1200-5v3](medium/cve-2026-109101-zyxel-gs1200-5v3-1585d4.md)
