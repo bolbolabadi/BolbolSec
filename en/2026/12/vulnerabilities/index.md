@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## High
 
+- [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
 - [CVE-2026-141996: undici Reuses TLS Servername Across Cross-Origin Redirects, Weakening Certificate Validation](high/cve-2026-141996-undici-reuses-tls-servername-across-cross-origin-5ae490.md)
