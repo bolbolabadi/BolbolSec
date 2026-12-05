@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
+- [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
 - [CVE-2026-145029: SiYuan Reader Role Can Trigger API Resource Exhaustion](medium/cve-2026-145029-siyuan-reader-role-can-trigger-api-resource-exha-1caf48.md)
 - [CVE-2026-145030: Unauthenticated XSS in WWBN AVideo YPTSocket Plugin via WebSocket Token Manipulation](medium/cve-2026-145030-unauthenticated-xss-in-wwbn-avideo-yptsocket-plu-7460f9.md)
 - [CVE-2026-145056: SiYuan Reader Information Disclosure via Block API](medium/cve-2026-145056-siyuan-reader-information-disclosure-via-block-a-efcb4f.md)
