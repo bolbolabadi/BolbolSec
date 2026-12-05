@@ -113,6 +113,7 @@ News
 - [CVE-2026-142281: Blind SSRF in Changedetection.io Notification Handler Bypasses Redirect Validation](medium/cve-2026-142281-blind-ssrf-in-changedetection-io-notification-ha-c74f5c.md)
 - [CVE-2026-142316: Memory Exhaustion Flaw in Gonic Avatar Upload Handler](medium/cve-2026-142316-memory-exhaustion-flaw-in-gonic-avatar-upload-ha-b77ef1.md)
 - [CVE-2026-142335: Meilisearch Task/Batch Count Leak Exposes Index Activity Across API Key Boundaries](medium/cve-2026-142335-meilisearch-task-batch-count-leak-exposes-index--76367f.md)
+- [CVE-2026-142430: Stored XSS Flaw Documented in Drupal Redirect Bulk Module](medium/cve-2026-142430-stored-xss-flaw-documented-in-drupal-redirect-bu-67482d.md)
 - [CVE-2026-142454: HTTP Request Smuggling via Control-Character Normalization in Netty netty-codec-http](medium/cve-2026-142454-http-request-smuggling-via-control-character-nor-ece2d0.md)
 - [CVE-2026-142591: Rack QueryParser Regex Amplification Opens Door to Memory Exhaustion](medium/cve-2026-142591-rack-queryparser-regex-amplification-opens-door--98d84b.md)
 - [CVE-2026-142634: Laravel Eloquent Guard Bypass via Alternate Attribute Names](medium/cve-2026-142634-laravel-eloquent-guard-bypass-via-alternate-attr-e129e0.md)
