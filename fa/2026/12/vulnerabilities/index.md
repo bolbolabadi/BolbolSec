@@ -56,6 +56,7 @@
 - [CVE-2026-144617؛ خطر توقف سرویس Traccar با جریان ویدیویی JT/T 1078](medium/cve-2026-144617-traccar-jt-t-1078-97c373.md)
 - [CVE-2026-144911 | ضعف کنترل دسترسی در Bytedance DeerFlow نسخه‌های ۲.۱.۰ و ۲.۲.۰](medium/cve-2026-144911-bytedance-deerflow-ff3d0c.md)
 - [CVE-2026-144917؛ دسترسی از راه دور به فایل‌ها در eosphoros-ai DB-GPT](medium/cve-2026-144917-eosphoros-ai-db-gpt-e218e1.md)
+- [CVE-2026-144936؛ افشای اطلاعات در SourceCodester Online Clothing Store 1.0](medium/cve-2026-144936-sourcecodester-online-clothing-store-1-0-6d60e6.md)
 - [CVE-2026-145029؛ کاهش دسترس‌پذیری API در SiYuan با محتوای تودرتو](medium/cve-2026-145029-api-siyuan-20ad4b.md)
 - [CVE-2026-145030؛ تزریق HTML در پنل مدیریت WWBN AVideo](medium/cve-2026-145030-html-wwbn-avideo-4ef420.md)
 - [CVE-2026-145056؛ افشای وجود یادداشت‌های خصوصی در SiYuan](medium/cve-2026-145056-siyuan-86bfe8.md)
