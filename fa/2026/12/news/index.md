@@ -326,6 +326,7 @@
 - [CVE-2026-143330: آسیب‌پذیری use-after-free در هسته لینوکس در مسیر vhost-vdpa](informational/cve-2026-143330-use-after-free-vhost-vdpa-8aa68d.md)
 - [CVE-2026-143361؛ اشاره‌گر نامعتبر در پردازش بسته‌های BPF و cgroup](informational/cve-2026-143361-bpf-cgroup-33274e.md)
 - [CVE-2026-143384: مسابقه شرایط در درایور ath12k لینوکس، WiFi را به سکوت می‌کش‌اند](informational/cve-2026-143384-ath12k-wifi-38f446.md)
+- [CVE-2026-143790؛ شناسه‌ای لغو‌شده و بدون جزئیات فنی](informational/cve-2026-143790-e3f241.md)
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-58816؛ بررسی اختلال احتمالی سرویس تلفن در Android](informational/cve-2026-58816-android-2bc270.md)
