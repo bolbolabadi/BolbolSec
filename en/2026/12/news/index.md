@@ -12,6 +12,7 @@ News
 - [CVE-2026-125089: Kong GraphQL Caching Flaw Can Silently Drop Mutations](high/cve-2026-125089-kong-graphql-caching-flaw-can-silently-drop-muta-1afad9.md)
 - [CVE-2026-125092: Kong Gateway route confusion can bypass path-based access controls](high/cve-2026-125092-kong-gateway-route-confusion-can-bypass-path-bas-2b6f89.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
+- [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-138251: Path Traversal in TYPO3 Media Upload Enables File Writes and Recursive Deletion](high/cve-2026-138251-path-traversal-in-typo3-media-upload-enables-fil-e131c0.md)
 - [CVE-2026-138252: TYPO3 Media Upload Extension Permits PHP Execution on Windows](high/cve-2026-138252-typo3-media-upload-extension-permits-php-executi-17bebc.md)
