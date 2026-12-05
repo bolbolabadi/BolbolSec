@@ -143,6 +143,7 @@ News
 - [CVE-2026-144735: Stored XSS in Interinfo S-HR Leaves HR Sessions Exposed to Malicious Attachments](medium/cve-2026-144735-stored-xss-in-interinfo-s-hr-leaves-hr-sessions--32cede.md)
 - [CVE-2026-144740: Public Path-Traversal Exploit Targets yinMrsir chunyu-cms Video Streaming](medium/cve-2026-144740-public-path-traversal-exploit-targets-yinmrsir-c-67fab8.md)
 - [CVE-2026-145071: Stoatchat Direct-Message Pinning Authorization Flaw](medium/cve-2026-145071-stoatchat-direct-message-pinning-authorization-f-b35709.md)
+- [CVE-2026-145084: Memory-Safety Flaws in the FreeRDP Client Location Channel](medium/cve-2026-145084-memory-safety-flaws-in-the-freerdp-client-locati-c54056.md)
 - [CVE-2026-145257: HTML Injection in Mealie Group Invitations Enables Instance-Branded Phishing](medium/cve-2026-145257-html-injection-in-mealie-group-invitations-enabl-c69bdb.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
