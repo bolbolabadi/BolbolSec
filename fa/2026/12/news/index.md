@@ -408,6 +408,7 @@
 - [نقض خواندن یک‌باره secret در OTS با رقابت هم‌زمان Redis](informational/secret-ots-redis-2ed224.md)
 - [Semgrep Guardian؛ کنترل هوشمند کد تولید‌شده توسط عامل‌های کدنویسی](informational/semgrep-guardian-099c28.md)
 - [راهنمای انتخاب ابزار خودکارسازی SOC برای پاسخ سریع‌تر به رخداد](informational/soc-ca454e.md)
+- [دوره آموزشی امنیت ابری Techonquer: خبر شروع ثبت‌نام، نه یک آسیب‌پذیری](informational/techonquer-b1ee42.md)
 
 ## Critical
 
