@@ -223,6 +223,7 @@ News
 - [CoughingDown Linked to Multi-Year Espionage Campaign Against Russia and Belarus](informational/coughingdown-linked-to-multi-year-espionage-campaign-against-rus-f12dd9.md)
 - [CVE-2026-116092 Withdrawn as Unused: No Vulnerability or Affected Products Identified](informational/cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208.md)
 - [CVE-2026-129745: Improper Input Sanitization Enables XSS in GVET Profile Editor](informational/cve-2026-129745-improper-input-sanitization-enables-xss-in-gvet--dd44df.md)
+- [CVE-2026-134842 Appears in Microsoft Security Portal with No Underlying Vulnerability Record](informational/cve-2026-134842-appears-in-microsoft-security-portal-with-no-und-5c61e1.md)
 - [CVE-2026-135114 Rejected Upstream: No Samba Vulnerability Confirmed](informational/cve-2026-135114-rejected-upstream-no-samba-vulnerability-confirm-e23ea7.md)
 - [CVE-2026-138249: TYPO3 Import & Export Privilege Escalation](informational/cve-2026-138249-typo3-import-export-privilege-escalation-a49255.md)
 - [CVE-2026-138823: Linux udlfb Driver Error-Handling Flaw Can Trigger a Kernel Crash](informational/cve-2026-138823-linux-udlfb-driver-error-handling-flaw-can-trigg-72c7b5.md)
