@@ -13,6 +13,7 @@ Vulnerabilities
 - [CVE-2026-103652: LDAP Injection Risk in HAVELSAN A.Ş. Liman MYS](medium/cve-2026-103652-ldap-injection-risk-in-havelsan-a-liman-mys-288c02.md)
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
+- [CVE-2026-134967: LearnPress Authorization Flaw Affects Versions Before 4.5.1](medium/cve-2026-134967-learnpress-authorization-flaw-affects-versions-b-3e7de1.md)
 - [CVE-2026-135007: Missing Authorization in LA-Studio Element Kit for Elementor](medium/cve-2026-135007-missing-authorization-in-la-studio-element-kit-f-649dcd.md)
 - [CVE-2026-135986: XSS Risk in BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-xss-risk-in-bdthemes-element-pack-elementor-addo-2940c5.md)
 - [CVE-2026-136023: Stored or Reflected XSS Risk in Motov.net Ebook Store](medium/cve-2026-136023-stored-or-reflected-xss-risk-in-motov-net-ebook--5c7340.md)
