@@ -26,6 +26,7 @@
 - [CVE-2026-136023؛ اسکریپت‌نویسی بین‌سایتی در پلاگین Motov.net Ebook Store](medium/cve-2026-136023-motov-net-ebook-store-e97f1d.md)
 - [CVE-2026-136039؛ ضعف سطح‌بندی دسترسی در افزونه Codection Products Restricted Users for WooCommerce](medium/cve-2026-136039-codection-products-restricted-users-for-woocomme-3817be.md)
 - [CVE-2026-136041: آسیب‌پذیری نبود سطح‌بندی دسترسی در افزونه WPMasterToolKit وردپرس](medium/cve-2026-136041-wpmastertoolkit-6bed37.md)
+- [CVE-2026-136370؛ کنترل سطح‌بندی دسترسی در افزونه JoomInvoice](medium/cve-2026-136370-joominvoice-2bec7f.md)
 - [CVE-2026-138487؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Unlimited Elements For Elementor](medium/cve-2026-138487-unlimited-elements-for-elementor-c7eedc.md)
 - [CVE-2026-138490؛ کنترل ناقص دسترسی در افزونه PluginUs.Net FOX woocommerce-currency-switcher](medium/cve-2026-138490-pluginus-net-fox-woocommerce-currency-switcher-0525f3.md)
 - [CVE-2026-138497؛ کنترل دسترسی ناکافی در NSquared Simply Schedule Appointments](medium/cve-2026-138497-nsquared-simply-schedule-appointments-968661.md)
