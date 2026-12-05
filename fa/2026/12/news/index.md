@@ -212,6 +212,7 @@
 - [CVE-2026-141537؛ مصرف CPU در Addressable و خطر انکار سرویس](low/cve-2026-141537-cpu-addressable-975988.md)
 - [CVE-2026-142011؛ تحلیل اسکریپت‌نویسی بین‌سایتی در OpenCart تا نسخه 4.1.0.4](low/cve-2026-142011-opencart-4-1-0-4-5b191d.md)
 - [CVE-2026-142329؛ تزریق HTML در صادرات پیام‌های Habitica](low/cve-2026-142329-html-habitica-c9b1e6.md)
+- [CVE-2026-142415: نقص سطح‌بندی دسترسی در ماژول Drupal که فیلد‌های محافظت‌شده را در معرض دید قرار می‌دهد](low/cve-2026-142415-drupal-3cf805.md)
 - [CVE-2026-142594: ناهماهنگی تجزیه boundary در Rack و امکان عبور از بازرسی فایروال برنامه وب](low/cve-2026-142594-boundary-rack-1e2e48.md)
 - [CVE-2026-142777؛ دور زدن Mark-of-the-Web در Free Download Manager برای ویندوز](low/cve-2026-142777-mark-of-the-web-free-download-manager-cb94a8.md)
 - [CVE-2026-142928؛ خواندن خارج از محدوده در تأیید امضای RSA در هسته Linux](low/cve-2026-142928-rsa-linux-8c906a.md)
