@@ -39,6 +39,7 @@ Vulnerabilities
 - [CVE-2026-142232: Unbounded Memory Growth in quinn-proto Unordered Stream Receiver](medium/cve-2026-142232-unbounded-memory-growth-in-quinn-proto-unordered-58e0d0.md)
 - [CVE-2026-142418: Authentication Bypass in Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-authentication-bypass-in-drupal-two-factor-authe-e208d2.md)
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
+- [CVE-2026-142946: Linux ASoC AMD ACP ES8336 Use-After-Free and Reference-Counting Flaws](medium/cve-2026-142946-linux-asoc-amd-acp-es8336-use-after-free-and-ref-904561.md)
 - [CVE-2026-143254: Linux CALIPSO Request-Socket Leak Can Disrupt IPv6 Connections](medium/cve-2026-143254-linux-calipso-request-socket-leak-can-disrupt-ip-df605a.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
