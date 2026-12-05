@@ -157,6 +157,7 @@ News
 - [CVE-2026-69177: Stored XSS via SVG File Upload in TastyIgniter Prior to 4.3.1](medium/cve-2026-69177-stored-xss-via-svg-file-upload-in-tastyigniter-pr-23c1cb.md)
 - [CVE-2026-69515: Azure Portal Privilege Escalation via Improper Input Validation](medium/cve-2026-69515-azure-portal-privilege-escalation-via-improper-in-364571.md)
 - [CVE-2026-75527: Deeply Nested HTML Can Cause Denial of Service in lettersanitizer](medium/cve-2026-75527-deeply-nested-html-can-cause-denial-of-service-in-f8a771.md)
+- [CVE-2026-8146: Improper Access Control in Thermaltake TT RGB PLUS Driver](medium/cve-2026-8146-improper-access-control-in-thermaltake-tt-rgb-plus-ea30c5.md)
 - [CVE-2026-93028: Authorization Flaw Exposes Restored Files in Veeam Backup Enterprise Manager](medium/cve-2026-93028-authorization-flaw-exposes-restored-files-in-veea-dea283.md)
 - [CVE-2026-99828: Linux FUSE Passthrough Bypasses Append-Only and Immutable Inode Protections](medium/cve-2026-99828-linux-fuse-passthrough-bypasses-append-only-and-i-bdc573.md)
 - [CVE-2026-99903: Linux Ceph Inline-Read Flaw Can Expose Kernel Heap Memory](medium/cve-2026-99903-linux-ceph-inline-read-flaw-can-expose-kernel-hea-905fdc.md)
