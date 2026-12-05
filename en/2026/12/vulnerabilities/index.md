@@ -15,6 +15,7 @@ Vulnerabilities
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-134967: LearnPress Authorization Flaw Affects Versions Before 4.5.1](medium/cve-2026-134967-learnpress-authorization-flaw-affects-versions-b-3e7de1.md)
 - [CVE-2026-135007: Missing Authorization in LA-Studio Element Kit for Elementor](medium/cve-2026-135007-missing-authorization-in-la-studio-element-kit-f-649dcd.md)
+- [CVE-2026-135014: Stored XSS Flaw Patched in LA-Studio Element Kit for Elementor](medium/cve-2026-135014-stored-xss-flaw-patched-in-la-studio-element-kit-541960.md)
 - [CVE-2026-135986: XSS Risk in BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-xss-risk-in-bdthemes-element-pack-elementor-addo-2940c5.md)
 - [CVE-2026-135989: Stored XSS Flaw Discovered in Premium Addons for Elementor WordPress Plugin](medium/cve-2026-135989-stored-xss-flaw-discovered-in-premium-addons-for-a6fde1.md)
 - [CVE-2026-136023: Stored or Reflected XSS Risk in Motov.net Ebook Store](medium/cve-2026-136023-stored-or-reflected-xss-risk-in-motov-net-ebook--5c7340.md)
