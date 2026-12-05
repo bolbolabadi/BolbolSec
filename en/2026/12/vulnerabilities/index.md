@@ -40,6 +40,7 @@ Vulnerabilities
 - [CVE-2026-143128: Linux Kernel Use-After-Free and NULL Pointer Dereference in Network Namespace Teardown](informational/cve-2026-143128-linux-kernel-use-after-free-and-null-pointer-der-021000.md)
 - [CVE-2026-143170: Linux Kernel mm/page_alloc Race Condition Can Stall Memory Hot-Offline](informational/cve-2026-143170-linux-kernel-mm-page-alloc-race-condition-can-st-543190.md)
 - [CVE-2026-143252: Linux Kernel Tracing/Probes Trace-Record Overwrite Risk](informational/cve-2026-143252-linux-kernel-tracing-probes-trace-record-overwri-e3cede.md)
+- [CVE-2026-143352: Linux Kernel BPF Header-Adjustment Flaw Can Mislead Packet Offsets](informational/cve-2026-143352-linux-kernel-bpf-header-adjustment-flaw-can-misl-cc9a56.md)
 
 ## Critical
 
