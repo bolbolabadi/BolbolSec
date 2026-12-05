@@ -32,6 +32,7 @@ Vulnerabilities
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
+- [CVE-2026-144301: JoomShopping Predictable Tokens Permit Unauthorized Access to Paid Downloads](medium/cve-2026-144301-joomshopping-predictable-tokens-permit-unauthori-912d08.md)
 - [CVE-2026-144418: Istio BackendTLSPolicy Fails Open to Plaintext on Sidecar Proxies](medium/cve-2026-144418-istio-backendtlspolicy-fails-open-to-plaintext-o-078f7b.md)
 - [CVE-2026-144452: greptimedb-mcp-server security_gate Read-Only Mode Bypass Lets Injected SQL Execute Writes](medium/cve-2026-144452-greptimedb-mcp-server-security-gate-read-only-mo-e6d7c9.md)
 - [CVE-2026-144894: Buffer Overflow in vgmstream's SEAD Metadata Parser Fixed in r2168](medium/cve-2026-144894-buffer-overflow-in-vgmstream-s-sead-metadata-par-c42f3e.md)
