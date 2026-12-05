@@ -47,6 +47,7 @@ News
 
 - [Apache Camel CVE-2026-129893: Secrets Exposed in Logs](medium/apache-camel-cve-2026-129893-secrets-exposed-in-logs-323a5c.md)
 - [Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](medium/canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69.md)
+- [CVE-2026-106479: Splunk Plugin Query Users Can Enumerate REST API Objects](medium/cve-2026-106479-splunk-plugin-query-users-can-enumerate-rest-api-bfb555.md)
 - [CVE-2026-107140: Unauthenticated REST API Access Exposes Device and Operational Data](medium/cve-2026-107140-unauthenticated-rest-api-access-exposes-device-a-885066.md)
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
 - [CVE-2026-109419: Stack-Based Buffer Overflow in Advantech WISE-6610 EdgeLink WebService](medium/cve-2026-109419-stack-based-buffer-overflow-in-advantech-wise-66-d965e7.md)
