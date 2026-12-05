@@ -12,6 +12,7 @@ Vulnerabilities
 
 - [CVE-2026-103652: LDAP Injection Risk in HAVELSAN A.Ş. Liman MYS](medium/cve-2026-103652-ldap-injection-risk-in-havelsan-a-liman-mys-288c02.md)
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
+- [CVE-2026-135007: Missing Authorization in LA-Studio Element Kit for Elementor](medium/cve-2026-135007-missing-authorization-in-la-studio-element-kit-f-649dcd.md)
 - [CVE-2026-136023: Stored or Reflected XSS Risk in Motov.net Ebook Store](medium/cve-2026-136023-stored-or-reflected-xss-risk-in-motov-net-ebook--5c7340.md)
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
