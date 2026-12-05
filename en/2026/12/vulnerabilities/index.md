@@ -44,6 +44,7 @@ Vulnerabilities
 - [CVE-2026-142946: Linux ASoC AMD ACP ES8336 Use-After-Free and Reference-Counting Flaws](medium/cve-2026-142946-linux-asoc-amd-acp-es8336-use-after-free-and-ref-904561.md)
 - [CVE-2026-143254: Linux CALIPSO Request-Socket Leak Can Disrupt IPv6 Connections](medium/cve-2026-143254-linux-calipso-request-socket-leak-can-disrupt-ip-df605a.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
+- [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
 - [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
 - [CVE-2026-144301: JoomShopping Predictable Tokens Permit Unauthorized Access to Paid Downloads](medium/cve-2026-144301-joomshopping-predictable-tokens-permit-unauthori-912d08.md)
 - [CVE-2026-144418: Istio BackendTLSPolicy Fails Open to Plaintext on Sidecar Proxies](medium/cve-2026-144418-istio-backendtlspolicy-fails-open-to-plaintext-o-078f7b.md)
