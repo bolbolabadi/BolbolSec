@@ -18,4 +18,5 @@
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
 - [CVE-2026-143128؛ نقص همزمانی در چرخه عمر netns و دستگاه‌های شبکه در هسته Linux](informational/cve-2026-143128-netns-linux-0717cd.md)
+- [آسیب‌پذیری CVE-2026-143252 در هسته لینوکس؛ سرریز رکورد trace در tracing/probes](informational/cve-2026-143252-trace-tracing-probes-aa76ef.md)
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
