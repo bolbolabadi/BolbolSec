@@ -172,6 +172,7 @@
 
 ## کم
 
+- [CVE-2026-103516؛ حذف غیرمجاز تاریخچه قیمت محصول در افزونه HuCommerce](low/cve-2026-103516-hucommerce-4bb3cd.md)
 - [CVE-2026-107143؛ اعتبارسنجی ضعیف مسیر فایل در عملکرد TCP/IP snapshot](low/cve-2026-107143-tcp-ip-snapshot-cc2c07.md)
 - [CVE-2026-107164: دور زدن سطح‌بندی دسترسی در Apache NiFi هنگام جایگزینی flow](low/cve-2026-107164-apache-nifi-flow-27cb1d.md)
 - [CVE-2026-127042 — نشت شناسه‌های مخاطب WhatsApp به لاگ برنامه در مؤلفه camel-whatsapp](low/cve-2026-127042-whatsapp-camel-whatsapp-18ed91.md)
