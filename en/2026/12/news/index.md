@@ -312,6 +312,7 @@ News
 - [CVE-2026-142860: Off-by-One Out-of-Bounds Write in Linux Kernel MStar msc313-mpll Clock Driver](informational/cve-2026-142860-off-by-one-out-of-bounds-write-in-linux-kernel-m-421d86.md)
 - [CVE-2026-142876: Linux AMDGPU User Queue Race During GPU Reset](informational/cve-2026-142876-linux-amdgpu-user-queue-race-during-gpu-reset-535049.md)
 - [CVE-2026-142901: Use-After-Free in Linux Kernel logitech-hidpp Probe Error Path](informational/cve-2026-142901-use-after-free-in-linux-kernel-logitech-hidpp-pr-a84393.md)
+- [CVE-2026-142925: Linux RDMA/irdma large-memory registration failure](informational/cve-2026-142925-linux-rdma-irdma-large-memory-registration-failu-56f7e4.md)
 - [CVE-2026-142930: Linux Kernel ath12k Wi-Fi 7 Driver Fixes Stale skb Pointers After TX Payload Alignment](informational/cve-2026-142930-linux-kernel-ath12k-wi-fi-7-driver-fixes-stale-s-29f633.md)
 - [CVE-2026-142931: Linux Kernel GICv3 ITS Turns Recoverable Allocation Failure into Kernel Panic](informational/cve-2026-142931-linux-kernel-gicv3-its-turns-recoverable-allocat-d7c0c0.md)
 - [CVE-2026-142950: Linux Kernel NVMe Deadlock Disrupts Controller Operations](informational/cve-2026-142950-linux-kernel-nvme-deadlock-disrupts-controller-o-eb2c11.md)
