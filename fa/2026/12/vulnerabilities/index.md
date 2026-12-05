@@ -23,6 +23,7 @@
 - [CVE-2026-138490؛ کنترل ناقص دسترسی در افزونه PluginUs.Net FOX woocommerce-currency-switcher](medium/cve-2026-138490-pluginus-net-fox-woocommerce-currency-switcher-0525f3.md)
 - [CVE-2026-138497؛ کنترل دسترسی ناکافی در NSquared Simply Schedule Appointments](medium/cve-2026-138497-nsquared-simply-schedule-appointments-968661.md)
 - [CVE-2026-141004؛ کنترل دسترسی ناقص در CURCY – WooCommerce Multi Currency](medium/cve-2026-141004-curcy-woocommerce-multi-currency-a5f34b.md)
+- [CVE-2026-141069: اسکریپت‌نویسی بین‌سایتی در WP ManageNinja LLC FluentForm fluentform](medium/cve-2026-141069-wp-manageninja-llc-fluentform-fluentform-6b734b.md)
 - [آسیب‌پذیری CVE-2026-141270: حمله ذخیره‌شده XSS در افزونه Transliterator وردپرس](medium/cve-2026-141270-xss-transliterator-d3f596.md)
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
 - [CVE-2026-142236؛ افشای توکن Seqera Platform در Nextflow از راه مسابقه زمانی](medium/cve-2026-142236-seqera-platform-nextflow-3723f1.md)
