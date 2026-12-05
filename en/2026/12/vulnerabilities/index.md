@@ -2,6 +2,10 @@
 
 Vulnerabilities
 
+## High
+
+- [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
+
 ## Medium
 
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
