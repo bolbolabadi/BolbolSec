@@ -109,6 +109,7 @@ Vulnerabilities
 - [CVE-2026-79932 Reserved with No Public Vulnerability Details](informational/cve-2026-79932-reserved-with-no-public-vulnerability-details-405ea6.md)
 - [CVE-2026-99937: Out-of-Bounds Read in Linux Kernel UFS SCSI BSG Request Handlers](informational/cve-2026-99937-out-of-bounds-read-in-linux-kernel-ufs-scsi-bsg-r-26f3cc.md)
 - [Empty OSV Bulletin CGA-4CMG-WFPW-59F7 Highlights Gaps in Vulnerability Metadata](informational/empty-osv-bulletin-cga-4cmg-wfpw-59f7-highlights-gaps-in-vulnera-53086f.md)
+- [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
 - [Hidden File Attachments in xdg-email Create a Local Information-Disclosure Risk](informational/hidden-file-attachments-in-xdg-email-create-a-local-information--73d852.md)
 - [IDNA Rust Crate Flaw Lets Crafted Punycode Labels Slip Past Hostname Checks (CVE-2024-12224)](informational/idna-rust-crate-flaw-lets-crafted-punycode-labels-slip-past-host-5dda6b.md)
 - [Linux Kernel Race in mlx5e IPsec Path: Analyzing CVE-2026-143208](informational/linux-kernel-race-in-mlx5e-ipsec-path-analyzing-cve-2026-143208-e2f856.md)
