@@ -36,6 +36,7 @@ Vulnerabilities
 - [CVE-2026-141069: FluentForm Basic XSS Allows Script Injection](medium/cve-2026-141069-fluentform-basic-xss-allows-script-injection-9d8fa0.md)
 - [CVE-2026-141319: Hard-Coded AES Key in SQLBot Exposes Stored Datasource Credentials](medium/cve-2026-141319-hard-coded-aes-key-in-sqlbot-exposes-stored-data-b72992.md)
 - [CVE-2026-141423: Stored XSS in Like Button Rating ♥ LikeBtn WordPress Plugin Affects All Versions Through 2.6.66](medium/cve-2026-141423-stored-xss-in-like-button-rating-3-likebtn-wordp-15955a.md)
+- [CVE-2026-142217: pysaml2 XML Signature Wrapping Flaw Breaks SAML Element Binding](medium/cve-2026-142217-pysaml2-xml-signature-wrapping-flaw-breaks-saml--cf42db.md)
 - [CVE-2026-142232: Unbounded Memory Growth in quinn-proto Unordered Stream Receiver](medium/cve-2026-142232-unbounded-memory-growth-in-quinn-proto-unordered-58e0d0.md)
 - [CVE-2026-142418: Authentication Bypass in Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-authentication-bypass-in-drupal-two-factor-authe-e208d2.md)
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
