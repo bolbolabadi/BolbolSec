@@ -126,6 +126,7 @@ News
 - [CVE-2026-143180: Linux ALSA USB-Audio Out-of-Bounds Read Can Trigger Kernel Crashes](medium/cve-2026-143180-linux-alsa-usb-audio-out-of-bounds-read-can-trig-f3d94c.md)
 - [CVE-2026-143292: Linux Kernel TCP TIME_WAIT Teardown Race Triggers Use-After-Free in inet_twsk_kill()](medium/cve-2026-143292-linux-kernel-tcp-time-wait-teardown-race-trigger-b088a8.md)
 - [CVE-2026-143822: Public Path Traversal Exposes outroll Vesta Control Panel Web API](medium/cve-2026-143822-public-path-traversal-exposes-outroll-vesta-cont-092f9d.md)
+- [CVE-2026-143831: Server-Side Request Forgery in JetLinks Protocol Management Loader](medium/cve-2026-143831-server-side-request-forgery-in-jetlinks-protocol-16a884.md)
 - [CVE-2026-143857: Cross-Site Scripting Flaw in kkFileView Online Preview](medium/cve-2026-143857-cross-site-scripting-flaw-in-kkfileview-online-p-f9cc47.md)
 - [CVE-2026-143858: PlayEdu Student Avatar Upload Allows Unrestricted File Upload](medium/cve-2026-143858-playedu-student-avatar-upload-allows-unrestricte-1c8df9.md)
 - [CVE-2026-143962: Stored XSS in Master Addons for Elementor MA Info Box Widget](medium/cve-2026-143962-stored-xss-in-master-addons-for-elementor-ma-inf-86f2ba.md)
