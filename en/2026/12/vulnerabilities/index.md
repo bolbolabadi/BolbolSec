@@ -18,6 +18,7 @@ Vulnerabilities
 ## Low
 
 - [CVE-2026-143046: Linux Kernel SMB Client SID Comparison Out-of-Bounds Read](low/cve-2026-143046-linux-kernel-smb-client-sid-comparison-out-of-bo-adebb5.md)
+- [CVE-2026-143113: Linux Kernel CAAM Driver Flaw Enables Out-of-Bounds Write via Malformed RSA CRT Keys](low/cve-2026-143113-linux-kernel-caam-driver-flaw-enables-out-of-bou-a69fc6.md)
 
 ## Informational
 
