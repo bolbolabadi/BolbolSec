@@ -49,6 +49,7 @@ Vulnerabilities
 - [CVE-2026-145175: Reflected XSS in OpenCATS Questionnaire Rendering](medium/cve-2026-145175-reflected-xss-in-opencats-questionnaire-renderin-7fa322.md)
 - [CVE-2026-145492: CRLF Injection Enables Multipart Field Smuggling in form-data](medium/cve-2026-145492-crlf-injection-enables-multipart-field-smuggling-bc5ac0.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
+- [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
 - [CVE-2026-89233 and JLSEC-2026-2403: Bounded Out-of-Bounds Defects in Unisoc core_ctl and Qt QTextCodec](medium/cve-2026-89233-and-jlsec-2026-2403-bounded-out-of-bounds-defects-cacf98.md)
 - [CVE-2026-92988: Unauthenticated SQL Injection Discovered in SendPress Newsletters WordPress Plugin](medium/cve-2026-92988-unauthenticated-sql-injection-discovered-in-sendp-22500c.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
