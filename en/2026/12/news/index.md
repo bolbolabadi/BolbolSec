@@ -299,6 +299,7 @@ News
 - [CVE-2026-140241: node-tar zstd Detection Flaw Enables Process-Terminating Denial of Service](informational/cve-2026-140241-node-tar-zstd-detection-flaw-enables-process-ter-62361d.md)
 - [CVE-2026-142089: Netatalk NBP Out-of-Bounds Read Could Disrupt Same-Network Lookups](informational/cve-2026-142089-netatalk-nbp-out-of-bounds-read-could-disrupt-sa-225770.md)
 - [CVE-2026-142122: Authenticated SQL Injection in Joomla JooDatabase Extension (joodb.feenders.de)](informational/cve-2026-142122-authenticated-sql-injection-in-joomla-joodatabas-b2bc33.md)
+- [CVE-2026-142163: Authentication Throttling Flaw Plagues Drupal E-mail OTP Login Module](informational/cve-2026-142163-authentication-throttling-flaw-plagues-drupal-e--5fd291.md)
 - [CVE-2026-142807: OCFS2 Filecheck Sysfs Registration Race Triggers NULL Pointer Dereference in Linux Kernel](informational/cve-2026-142807-ocfs2-filecheck-sysfs-registration-race-triggers-44377a.md)
 - [CVE-2026-142848: Linux Kernel Floppy Driver Keeps Dangling Pointer to Stack Buffer in Timeout Message](informational/cve-2026-142848-linux-kernel-floppy-driver-keeps-dangling-pointe-66ff8a.md)
 - [CVE-2026-142860: Off-by-One Out-of-Bounds Write in Linux Kernel MStar msc313-mpll Clock Driver](informational/cve-2026-142860-off-by-one-out-of-bounds-write-in-linux-kernel-m-421d86.md)
