@@ -79,6 +79,7 @@
 - [CVE-2026-118968: آسیب‌پذیری انکار سرویس در رمزگشایی WAV در Qt Multimedia](informational/cve-2026-118968-wav-qt-multimedia-5aa648.md)
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
 - [CVE-2026-137773؛ هدایت کاربران به سایت‌های بیرونی در افزونه Quick Download Button](informational/cve-2026-137773-quick-download-button-fd4f0e.md)
+- [CVE-2026-139360؛ اصلاح شکست DMA در درایور OMAP2 McSPI هسته Linux](informational/cve-2026-139360-dma-omap2-mcspi-linux-e61053.md)
 - [CVE-2026-139655؛ اصلاح خواب در بافت اتمی در درایور ST1202 هسته لینوکس](informational/cve-2026-139655-st1202-00858f.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
 - [CVE-2026-143116؛ فرایند Linux پس از thaw همچنان frozen می‌ماند](informational/cve-2026-143116-linux-thaw-frozen-efbb20.md)
