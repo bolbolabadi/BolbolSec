@@ -129,6 +129,7 @@
 - [CVE-2026-143405؛ سرریز بافر پشته در درایور SPI NPCM FIU هسته لینوکس](informational/cve-2026-143405-spi-npcm-fiu-57b6e6.md)
 - [CVE-2026-143407: استفاده از قفل تخریب‌شده در درایور Intel QAT هسته Linux](informational/cve-2026-143407-intel-qat-linux-553939.md)
 - [CVE-2026-143423؛ گم‌شدن پردازنده در مسیر SDEI هسته لینوکس روی arm64](informational/cve-2026-143423-sdei-arm64-9ae1cf.md)
+- [CVE-2026-143432 — آسیب‌پذیری تازه در مسیر PPPoE هسته لینوکس](informational/cve-2026-143432-pppoe-259d0f.md)
 - [CVE-2026-79932؛ وقتی هنوز نمی‌دانیم با چه روبه‌رو هستیم](informational/cve-2026-79932-dd6557.md)
 - [CVE-2026-90852؛ وقتی یک شناسهٔ تازه بدون شرح فنی منتشر می‌شود](informational/cve-2026-90852-6b4b5a.md)
 - [CVE-2026-99937: آسیب‌پذیری هسته لینوکس در مسیر SCSI UFS BSG](informational/cve-2026-99937-scsi-ufs-bsg-aa67ef.md)
