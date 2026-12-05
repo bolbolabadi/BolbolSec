@@ -68,6 +68,7 @@ News
 - [CVE-2026-133731: Apache OFBiz MimeTypeHtmlTemplate Flaw Enables Local File Reads and Template Execution](medium/cve-2026-133731-apache-ofbiz-mimetypehtmltemplate-flaw-enables-l-f646db.md)
 - [CVE-2026-135918: Apache Camel’s Shared Kinesis Client Blurs AWS Trust Boundaries](medium/cve-2026-135918-apache-camel-s-shared-kinesis-client-blurs-aws-t-0c2543.md)
 - [CVE-2026-136009: Missing Authorization Flaw in Bold Grid weForms WordPress Plugin](medium/cve-2026-136009-missing-authorization-flaw-in-bold-grid-weforms--22d2de.md)
+- [CVE-2026-136365: CSRF Flaw in Joomla JoomMedia Administrator Maintenance Tasks](medium/cve-2026-136365-csrf-flaw-in-joomla-joommedia-administrator-main-481302.md)
 - [CVE-2026-138237: Broken Access Control in TYPO3 'TCA API' Extension Discloses Group-Restricted Records](medium/cve-2026-138237-broken-access-control-in-typo3-tca-api-extension-f1d1be.md)
 - [CVE-2026-138591: ARTEX Recording Proxy Leaks Cross-Host HTTP Traffic via Keep-Alive Reuse Flaw](medium/cve-2026-138591-artex-recording-proxy-leaks-cross-host-http-traf-5a191e.md)
 - [CVE-2026-138947: Linux NTFS3 Integer Overflow Causes Out-of-Bounds Read](medium/cve-2026-138947-linux-ntfs3-integer-overflow-causes-out-of-bound-0adf20.md)
@@ -208,6 +209,7 @@ News
 - [1Password GitHub Account Compromise Highlights the Path from Private Code to Backend Access](informational/1password-github-account-compromise-highlights-the-path-from-pri-fa17e6.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
 - [AI-Assisted Intrusion Campaign Breaches ISP Linux Systems and Exposes Subscriber Records](informational/ai-assisted-intrusion-campaign-breaches-isp-linux-systems-and-ex-76da76.md)
+- [AI Frontier Models Press Post-Quantum Cryptography Into the Spotlight: What the CISA–NSA Warning Actually Changes](informational/ai-frontier-models-press-post-quantum-cryptography-into-the-spot-7849c8.md)
 - [AI Security Tooling Faces New Trust Boundaries: Prompt Injection, Autonomous Attackers, and MCP Testing Gaps](informational/ai-security-tooling-faces-new-trust-boundaries-prompt-injection--93b5a0.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
@@ -340,6 +342,7 @@ News
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
+- [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
 
 ## Critical
