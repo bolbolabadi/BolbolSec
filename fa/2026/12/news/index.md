@@ -167,6 +167,7 @@
 - [CVE-2026-99916: نشت داده‌های پنهان در مسیر truncate هسته لینوکس](medium/cve-2026-99916-truncate-2e0798.md)
 - [CVE-2026-99981؛ ناهماهنگی همگام‌سازی جدول صفحه در drm/amdgpu](medium/cve-2026-99981-drm-amdgpu-9b0f1d.md)
 - [آسیب‌پذیری CVE-۲۰۲۶-۱۴۴۶۲۴ در کتابخانه Remarkable؛ انکار سرویس با یک فایل Markdown بزرگ](medium/cve-remarkable-markdown-aba246.md)
+- [آسیب‌پذیری ذخیره‌شده اسکریپت‌نویسی بین‌سایتی در ماژول Drupal Redirect Bulk — CVE-2026-142430](medium/drupal-redirect-bulk-cve-2026-142430-af34e7.md)
 - [اسب تروجان در ۴۸۷ ریپازیتوری GitHub: مهارت‌های جعلی Claude Code و سرقت کلید‌های CI](medium/github-claude-code-ci-369418.md)
 - [آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Hugo با شناسه CVE-2026-140394](medium/hugo-cve-2026-140394-be3b86.md)
 - [افشای JWT در لاگ dotCMS؛ CVE-2026-115978](medium/jwt-dotcms-cve-2026-115978-538500.md)
