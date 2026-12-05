@@ -62,6 +62,7 @@
 - [CVE-2026-89233 در هسته Unisoc؛ همراه با نقص خواندن خارج از محدوده در Qt](medium/cve-2026-89233-unisoc-qt-add833.md)
 - [CVE-2026-92988؛ تزریق SQL بدون احراز هویت در افزونه SendPress Newsletters وردپرس](medium/cve-2026-92988-sql-sendpress-newsletters-3aed53.md)
 - [CVE-2026-93360: تزریق دستور root در گیت‌وی Advantech WISE-6610 از مسیر تغییر PIN سیم‌کارت LTE](medium/cve-2026-93360-root-advantech-wise-6610-pin-lte-971c32.md)
+- [CVE-2026-99831؛ نشت منابع AppArmor هنگام شکست بارگذاری سی‌است](medium/cve-2026-99831-apparmor-64a98e.md)
 - [افشای اطلاعات حساس در مولفه Elasticsearchِ Apache Camel؛ CVE-2026-111556](medium/elasticsearch-apache-camel-cve-2026-111556-b83679.md)
 - [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
 - [آسیب‌پذیری ذخیره‌شده اسکریپت‌نویسی بین‌سایتی در LA-Studio Element Kit برای Elementor با شناسه CVE-2026-135998](medium/la-studio-element-kit-elementor-cve-2026-135998-3ae5c7.md)
