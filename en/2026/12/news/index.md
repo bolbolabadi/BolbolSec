@@ -198,6 +198,7 @@ News
 - [CVE-2026-142009: Reflected XSS in OpenCart Category Handler Affects Releases Up to 4.1.0.4](low/cve-2026-142009-reflected-xss-in-opencart-category-handler-affec-da8708.md)
 - [CVE-2026-142011: Low-Severity XSS in OpenCart Information Controller Remains Unpatched](low/cve-2026-142011-low-severity-xss-in-opencart-information-control-711184.md)
 - [CVE-2026-142329: HTML Injection in Habitica's Inbox Export Endpoint](low/cve-2026-142329-html-injection-in-habitica-s-inbox-export-endpoi-63d307.md)
+- [CVE-2026-142415: Incorrect Authorization in Drupal Entity Access by Role Field](low/cve-2026-142415-incorrect-authorization-in-drupal-entity-access--5dc484.md)
 - [CVE-2026-142594: Rack Multipart Boundary Parsing Discrepancy Enables WAF Bypass](low/cve-2026-142594-rack-multipart-boundary-parsing-discrepancy-enab-59315e.md)
 - [CVE-2026-142777: Free Download Manager Weakness Bypasses Windows Mark-of-the-Web Protections](low/cve-2026-142777-free-download-manager-weakness-bypasses-windows--e2995a.md)
 - [CVE-2026-142928: Linux Kernel RSASSA-PKCS1 v1.5 Verification Out-of-Bounds Read](low/cve-2026-142928-linux-kernel-rsassa-pkcs1-v1-5-verification-out--fedc55.md)
