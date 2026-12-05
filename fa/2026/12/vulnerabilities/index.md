@@ -29,6 +29,7 @@
 - [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
 - [آسیب‌پذیری‌های تازه درایور psqlODBC؛ نشت داده و دستکاری فایل گزارش از مسیر محلی](medium/psqlodbc-9d96e8.md)
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
+- [سرریز بافر در vgmstream: تحلیل CVE-2026-144894 و راهکار‌های کاهش ریسک](medium/vgmstream-cve-2026-144894-cd305e.md)
 
 ## کم
 
