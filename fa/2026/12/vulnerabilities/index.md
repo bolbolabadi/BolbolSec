@@ -9,6 +9,7 @@
 ## متوسط
 
 - [CVE-2026-115984: یک پورتلت، هفت خطر؛ دور زدن کنترل دسترسی در dotCMS](medium/cve-2026-115984-dotcms-d30990.md)
+- [آسیب‌پذیری CVE-2026-126925 در سرویس NIM محصولات IBM AIX و VIOS؛ دور زدن کنترل سطح دسترسی با گواهی کلاینت معتبر](medium/cve-2026-126925-nim-ibm-aix-vios-7852e8.md)
 - [آسیب‌پذیری CVE-2026-141270: حمله ذخیره‌شده XSS در افزونه Transliterator وردپرس](medium/cve-2026-141270-xss-transliterator-d3f596.md)
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
