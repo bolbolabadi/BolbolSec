@@ -368,6 +368,7 @@
 - [نفوذ سایبری به JERA؛ تأثیر عملیاتی مهار شد، خطر داده همچنان روشن نیست](informational/jera-049037.md)
 - [نفوذ چندسالهٔ گروه چینی‌زبان به سازمان‌های روسیه و بلاروس؛ روایت Kaspersky از عملیات CoughingDown](informational/kaspersky-coughingdown-350d64.md)
 - [کمیسیون اروپا: توزیع گسترده تبلیغات جعلی در Meta احتمالاً با DSA نقض کرده است](informational/meta-dsa-1a56e1.md)
+- [MongoDB و Liquibase Secure؛ کنترل تغییرات شِما در مسیر توسعهٔ هوش مصنوعی](informational/mongodb-liquibase-secure-3d19ed.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
 - [هشدار OpenSSH: ترافیک SSH امروز، رمزگشایی فردا با رایانه‌های کوانتومی](informational/openssh-ssh-196737.md)
 - [شناسه OSV:CGA-2CJH-9FQQ-R92J؛ رکوردی بدون جزئیات فنی و فعلاً اطلاع‌رسانی](informational/osv-cga-2cjh-9fqq-r92j-022ab1.md)
