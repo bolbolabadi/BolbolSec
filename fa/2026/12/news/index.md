@@ -279,6 +279,7 @@
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
 - [CVE-2026-142122؛ تزریق SQL در افزونه JooDatabase برای Joomla](informational/cve-2026-142122-sql-joodatabase-joomla-3826db.md)
 - [CVE-2026-142807؛ رقابت هنگام ثبت filecheck در درایور OCFS2 کرنل لینوکس](informational/cve-2026-142807-filecheck-ocfs2-7fcbf5.md)
+- [CVE-2026-142848؛ خواندن پشته کرنل لینوکس در درایور فلاپیدیسک](informational/cve-2026-142848-a0f830.md)
 - [CVE-2026-142860؛ سرریز یک‌واحدی در آرایه ساعت درایور MStar](informational/cve-2026-142860-mstar-2f37f9.md)
 - [CVE-2026-142876؛ بررسی نقص هم‌زمانی در مدیریت صف‌های کاربری AMD GPU](informational/cve-2026-142876-amd-gpu-871d8e.md)
 - [CVE-2026-142901؛ اشکال استفاده پس از آزادسازی در درایور logitech-hidpp](informational/cve-2026-142901-logitech-hidpp-22d1bb.md)
