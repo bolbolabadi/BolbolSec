@@ -38,6 +38,7 @@
 - [CVE-2026-143254 — نشت حسابداری حافظه در CALIPSO هسته لینوکس و ریسک انکار سرویس روی listenerهای IPv6](medium/cve-2026-143254-calipso-listener-ipv6-2c9848.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
 - [CVE-2026-144241: آسیب‌پذیری تزریق HTML در افزونه مدیریت RabbitMQ](medium/cve-2026-144241-html-rabbitmq-c2898b.md)
+- [CVE-2026-144301؛ افشای فایل‌های پولی در JoomShopping با توکن دانلود قابل‌پیش‌بینی](medium/cve-2026-144301-joomshopping-db0a98.md)
 - [CVE-2026-144418 در Istio: ارسال متن آشکار میان سرویس‌ها](medium/cve-2026-144418-istio-59e431.md)
 - [CVE-2026-144452؛ دور زدن حالت فقط‌خواندنی در greptimedb-mcp-server](medium/cve-2026-144452-greptimedb-mcp-server-6c3ee2.md)
 - [CVE-2026-144617؛ خطر توقف سرویس Traccar با جریان ویدیویی JT/T 1078](medium/cve-2026-144617-traccar-jt-t-1078-97c373.md)
