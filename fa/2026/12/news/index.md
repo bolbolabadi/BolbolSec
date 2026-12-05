@@ -140,6 +140,7 @@
 - [آسیب‌پذیری CVE-2026-144662 در MariaDB؛ سرریز بافر پشته در موتور CONNECT](medium/cve-2026-144662-mariadb-connect-11370f.md)
 - [آسیب‌پذیری CVE-2026-144735 در سامانه S-HR شرکت Interinfo؛ اسکریپت‌نویسی بین‌سایتی از مسیر آپلود پیوست HTML](medium/cve-2026-144735-s-hr-interinfo-html-d96f4b.md)
 - [CVE-2026-144740؛ خطر خواندن فایل‌های خارج از مسیر در chunyu-cms](medium/cve-2026-144740-chunyu-cms-1626c8.md)
+- [CVE-2026-144888؛ سرریز بافر مبتنی بر پشته در vgmstream](medium/cve-2026-144888-vgmstream-06875b.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
