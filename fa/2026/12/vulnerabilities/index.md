@@ -67,6 +67,7 @@
 - [CVE-2026-145175؛ اجرای اسکریپت در نشست کاربر OpenCATS](medium/cve-2026-145175-opencats-dc40b4.md)
 - [CVE-2026-145492؛ تزریق CRLF در کتابخانه‌ی form-data، نسخه‌های ≤ ۴.۰.۶ در خطر](medium/cve-2026-145492-crlf-form-data-4a2e08.md)
 - [CVE-2026-81132؛ آسیب‌پذیری تزریق فرمان در Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-dell-secure-connect-gateway-virtual-edition-706955.md)
+- [آسیب‌پذیری CVE-2026-81150 در Dell Secure Connect Gateway؛ Path Traversal محلی با دسترسی به فایل‌سیستم](medium/cve-2026-81150-dell-secure-connect-gateway-path-traversal-ebbada.md)
 - [CVE-2026-89233 در هسته Unisoc؛ همراه با نقص خواندن خارج از محدوده در Qt](medium/cve-2026-89233-unisoc-qt-add833.md)
 - [CVE-2026-92988؛ تزریق SQL بدون احراز هویت در افزونه SendPress Newsletters وردپرس](medium/cve-2026-92988-sql-sendpress-newsletters-3aed53.md)
 - [CVE-2026-93360: تزریق دستور root در گیت‌وی Advantech WISE-6610 از مسیر تغییر PIN سیم‌کارت LTE](medium/cve-2026-93360-root-advantech-wise-6610-pin-lte-971c32.md)
