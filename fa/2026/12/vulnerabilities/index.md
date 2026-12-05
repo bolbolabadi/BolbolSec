@@ -12,6 +12,7 @@
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
 - [CVE-2026-144418 در Istio: ارسال متن آشکار میان سرویس‌ها](medium/cve-2026-144418-istio-59e431.md)
+- [CVE-2026-144452؛ دور زدن حالت فقط‌خواندنی در greptimedb-mcp-server](medium/cve-2026-144452-greptimedb-mcp-server-6c3ee2.md)
 - [CVE-2026-145029؛ کاهش دسترس‌پذیری API در SiYuan با محتوای تودرتو](medium/cve-2026-145029-api-siyuan-20ad4b.md)
 - [CVE-2026-145030؛ تزریق HTML در پنل مدیریت WWBN AVideo](medium/cve-2026-145030-html-wwbn-avideo-4ef420.md)
 - [CVE-2026-145056؛ افشای وجود یادداشت‌های خصوصی در SiYuan](medium/cve-2026-145056-siyuan-86bfe8.md)
