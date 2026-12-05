@@ -51,6 +51,7 @@ News
 - [CVE-2026-109845: Unauthenticated Denial-of-Service Flaw in Guardian Air WPA Handshake Handling](medium/cve-2026-109845-unauthenticated-denial-of-service-flaw-in-guardi-a0a2f5.md)
 - [CVE-2026-110709: Stored XSS in Contact Form 7 Connector](medium/cve-2026-110709-stored-xss-in-contact-form-7-connector-34cb43.md)
 - [CVE-2026-115868: Edge-Case XSS in Django's truncatechars_html Filter](medium/cve-2026-115868-edge-case-xss-in-django-s-truncatechars-html-fil-7c2348.md)
+- [CVE-2026-115978: dotCMS Push Publishing Receiver Logs Exposed JWTs](medium/cve-2026-115978-dotcms-push-publishing-receiver-logs-exposed-jwt-735972.md)
 - [CVE-2026-118699: Configuration-Gated Stored XSS in WP Express Checkout](medium/cve-2026-118699-configuration-gated-stored-xss-in-wp-express-che-07113a.md)
 - [CVE-2026-118856: Semtech AOS Trusts Recoverable eMudhra Intermediate CA Keys](medium/cve-2026-118856-semtech-aos-trusts-recoverable-emudhra-intermedi-7a0e4d.md)
 - [CVE-2026-119150: Authenticated Query Triggers Stack-Exhausting Recursion in Elasticsearch](medium/cve-2026-119150-authenticated-query-triggers-stack-exhausting-re-dda6f4.md)
