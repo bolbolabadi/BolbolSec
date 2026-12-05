@@ -69,6 +69,7 @@
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
 - [CVE-2026-137773؛ هدایت کاربران به سایت‌های بیرونی در افزونه Quick Download Button](informational/cve-2026-137773-quick-download-button-fd4f0e.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
+- [CVE-2026-143116؛ فرایند Linux پس از thaw همچنان frozen می‌ماند](informational/cve-2026-143116-linux-thaw-frozen-efbb20.md)
 - [CVE-2026-143128؛ نقص همزمانی در چرخه عمر netns و دستگاه‌های شبکه در هسته Linux](informational/cve-2026-143128-netns-linux-0717cd.md)
 - [CVE-2026-143170؛ گیر‌کردن عملیات hotplug حافظه در هسته لینوکس](informational/cve-2026-143170-hotplug-dc2705.md)
 - [CVE-2026-143223؛ سرریز شاخص در AF_UNIX و حذف اشتباه داده‌های سوکت](informational/cve-2026-143223-af-unix-d0647c.md)
