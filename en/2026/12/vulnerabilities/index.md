@@ -13,6 +13,7 @@ Vulnerabilities
 ## Medium
 
 - [CVE-2026-103652: LDAP Injection Risk in HAVELSAN A.Ş. Liman MYS](medium/cve-2026-103652-ldap-injection-risk-in-havelsan-a-liman-mys-288c02.md)
+- [CVE-2026-105418: Zephyr SocketCAN NULL Pointer Dereference Enables Local Denial of Service](medium/cve-2026-105418-zephyr-socketcan-null-pointer-dereference-enable-8cde95.md)
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-134940: Sensitive Data Exposure in Arraytics Booktics](medium/cve-2026-134940-sensitive-data-exposure-in-arraytics-booktics-82d959.md)
