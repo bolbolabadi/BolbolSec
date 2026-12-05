@@ -144,6 +144,7 @@ News
 - [CVE-2026-144624: Quadratic-Time DoS Flaw Exposes Remarkable Markdown Parser to CPU Exhaustion](medium/cve-2026-144624-quadratic-time-dos-flaw-exposes-remarkable-markd-9b9a39.md)
 - [CVE-2026-144662: MariaDB CONNECT Engine Stack Buffer Overflow](medium/cve-2026-144662-mariadb-connect-engine-stack-buffer-overflow-b26218.md)
 - [CVE-2026-144735: Stored XSS in Interinfo S-HR Leaves HR Sessions Exposed to Malicious Attachments](medium/cve-2026-144735-stored-xss-in-interinfo-s-hr-leaves-hr-sessions--32cede.md)
+- [CVE-2026-144737: Nokia SR Linux Control-Plane Flaws Enable Resets or Code Execution](medium/cve-2026-144737-nokia-sr-linux-control-plane-flaws-enable-resets-4ff952.md)
 - [CVE-2026-144740: Public Path-Traversal Exploit Targets yinMrsir chunyu-cms Video Streaming](medium/cve-2026-144740-public-path-traversal-exploit-targets-yinmrsir-c-67fab8.md)
 - [CVE-2026-144888: vgmstream Windows Stack Overflow in fopen_win](medium/cve-2026-144888-vgmstream-windows-stack-overflow-in-fopen-win-0c91aa.md)
 - [CVE-2026-145071: Stoatchat Direct-Message Pinning Authorization Flaw](medium/cve-2026-145071-stoatchat-direct-message-pinning-authorization-f-b35709.md)
