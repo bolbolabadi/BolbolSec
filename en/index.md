@@ -1,7 +1,7 @@
 # BolbolSec — English Archive
 
 - [2026.12.vulnerabilities](2026/12/vulnerabilities/index.md) — 2
-- [2026.12.news](2026/12/news/index.md) — 376
+- [2026.12.news](2026/12/news/index.md) — 377
 - [2026.11.writeups](2026/11/writeups/index.md) — 29
 - [2026.11.vulnerabilities](2026/11/vulnerabilities/index.md) — 53
 - [2026.11.tools](2026/11/tools/index.md) — 5
