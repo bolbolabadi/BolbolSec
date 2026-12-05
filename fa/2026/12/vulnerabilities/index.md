@@ -102,6 +102,7 @@
 - [CVE-2026-139655؛ اصلاح خواب در بافت اتمی در درایور ST1202 هسته لینوکس](informational/cve-2026-139655-st1202-00858f.md)
 - [CVE-2026-141073 رد شد؛ آیا واقعاً آسیب‌پذیری معتبری وجود دارد؟](informational/cve-2026-141073-6038ff.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
+- [CVE-2026-143094؛ نشت نگاشت DMA در درایور QSPI هسته Linux](informational/cve-2026-143094-dma-qspi-linux-091a9c.md)
 - [CVE-2026-143116؛ فرایند Linux پس از thaw همچنان frozen می‌ماند](informational/cve-2026-143116-linux-thaw-frozen-efbb20.md)
 - [CVE-2026-143128؛ نقص همزمانی در چرخه عمر netns و دستگاه‌های شبکه در هسته Linux](informational/cve-2026-143128-netns-linux-0717cd.md)
 - [CVE-2026-143170؛ گیر‌کردن عملیات hotplug حافظه در هسته لینوکس](informational/cve-2026-143170-hotplug-dc2705.md)
