@@ -70,6 +70,7 @@ Vulnerabilities
 
 ## Informational
 
+- [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
 - [CVE-2026-136643: A Rejected CVE Reservation Closes Without Publication](informational/cve-2026-136643-a-rejected-cve-reservation-closes-without-public-6ad7b6.md)
 - [CVE-2026-137773: Quick Download Button WordPress Plugin Open Redirect](informational/cve-2026-137773-quick-download-button-wordpress-plugin-open-redi-378333.md)
