@@ -142,6 +142,7 @@
 - [CVE-2026-144480؛ سرریز بافر heap در VLC هنگام پردازش زیرنویس CEA-708](medium/cve-2026-144480-heap-vlc-cea-708-13c46f.md)
 - [آسیب‌پذیری CVE-2026-144662 در MariaDB؛ سرریز بافر پشته در موتور CONNECT](medium/cve-2026-144662-mariadb-connect-11370f.md)
 - [آسیب‌پذیری CVE-2026-144735 در سامانه S-HR شرکت Interinfo؛ اسکریپت‌نویسی بین‌سایتی از مسیر آپلود پیوست HTML](medium/cve-2026-144735-s-hr-interinfo-html-d96f4b.md)
+- [CVE-2026-144737: نقص‌های ترکیبی سطح کنترل Nokia SR Linux و راهکار کاهش](medium/cve-2026-144737-nokia-sr-linux-9f0303.md)
 - [CVE-2026-144740؛ خطر خواندن فایل‌های خارج از مسیر در chunyu-cms](medium/cve-2026-144740-chunyu-cms-1626c8.md)
 - [CVE-2026-144888؛ سرریز بافر مبتنی بر پشته در vgmstream](medium/cve-2026-144888-vgmstream-06875b.md)
 - [CVE-2026-145071؛ دستکاری پیام‌های سنجاق‌شده در گفت‌وگوهای خصوصی Stoatchat](medium/cve-2026-145071-stoatchat-da9840.md)
