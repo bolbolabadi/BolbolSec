@@ -193,6 +193,7 @@
 - [CVE-2026-103516؛ حذف غیرمجاز تاریخچه قیمت محصول در افزونه HuCommerce](low/cve-2026-103516-hucommerce-4bb3cd.md)
 - [CVE-2026-107143؛ اعتبارسنجی ضعیف مسیر فایل در عملکرد TCP/IP snapshot](low/cve-2026-107143-tcp-ip-snapshot-cc2c07.md)
 - [CVE-2026-107164: دور زدن سطح‌بندی دسترسی در Apache NiFi هنگام جایگزینی flow](low/cve-2026-107164-apache-nifi-flow-27cb1d.md)
+- [آسیب‌پذیری CVE-2026-120100 در dotCMS؛ اختلال در جست‌وجوی سایت با دسترسی محدود](low/cve-2026-120100-dotcms-de7ec6.md)
 - [CVE-2026-127042 — نشت شناسه‌های مخاطب WhatsApp به لاگ برنامه در مؤلفه camel-whatsapp](low/cve-2026-127042-whatsapp-camel-whatsapp-18ed91.md)
 - [CVE-2026-127929؛ افشای داده در جست‌وجوی پنل مدیریت Django](low/cve-2026-127929-django-5038cf.md)
 - [آسیب‌پذیری CVE-2026-132099 در dotCMS؛ دور زدن سطحبندی دسترسی در سرویس برچسب‌ها](low/cve-2026-132099-dotcms-11cfa7.md)
