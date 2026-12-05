@@ -33,6 +33,7 @@ Vulnerabilities
 - [CVE-2026-136370: Missing Authorization in JoomBoost JoomInvoice Lets Unauthenticated Actors Manipulate Quotes and Invoice Emails](medium/cve-2026-136370-missing-authorization-in-joomboost-joominvoice-l-4366f4.md)
 - [CVE-2026-138490: Missing Authorization Flaw in FOX woocommerce-currency-switcher](medium/cve-2026-138490-missing-authorization-flaw-in-fox-woocommerce-cu-ff29a1.md)
 - [CVE-2026-138497: Missing Authorization Flaw in Simply Schedule Appointments Plugin Fixed in 1.6.13.13](medium/cve-2026-138497-missing-authorization-flaw-in-simply-schedule-ap-b00dc9.md)
+- [CVE-2026-138513: Missing Authorization Flaw in Sunshine Photo Cart](medium/cve-2026-138513-missing-authorization-flaw-in-sunshine-photo-car-017f2c.md)
 - [CVE-2026-138833: Linux Kernel proc/task_mmu PMD Flaw Enables Local Kernel Crashes](medium/cve-2026-138833-linux-kernel-proc-task-mmu-pmd-flaw-enables-loca-c21c47.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
