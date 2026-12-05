@@ -13,6 +13,7 @@
 - [آسیب‌پذیری CVE-2026-126925 در سرویس NIM محصولات IBM AIX و VIOS؛ دور زدن کنترل سطح دسترسی با گواهی کلاینت معتبر](medium/cve-2026-126925-nim-ibm-aix-vios-7852e8.md)
 - [CVE-2026-129981؛ خطر اشتراک داده کهنه در cache مشترک undici](medium/cve-2026-129981-cache-undici-8da39a.md)
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
+- [CVE-2026-136023؛ اسکریپت‌نویسی بین‌سایتی در پلاگین Motov.net Ebook Store](medium/cve-2026-136023-motov-net-ebook-store-e97f1d.md)
 - [CVE-2026-136039؛ ضعف سطح‌بندی دسترسی در افزونه Codection Products Restricted Users for WooCommerce](medium/cve-2026-136039-codection-products-restricted-users-for-woocomme-3817be.md)
 - [CVE-2026-136041: آسیب‌پذیری نبود سطح‌بندی دسترسی در افزونه WPMasterToolKit وردپرس](medium/cve-2026-136041-wpmastertoolkit-6bed37.md)
 - [CVE-2026-138490؛ کنترل ناقص دسترسی در افزونه PluginUs.Net FOX woocommerce-currency-switcher](medium/cve-2026-138490-pluginus-net-fox-woocommerce-currency-switcher-0525f3.md)
