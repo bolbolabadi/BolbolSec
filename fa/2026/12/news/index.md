@@ -128,6 +128,7 @@
 - [CVE-2026-143962؛ اجرای اسکریپت در آسیب‌پذیری ذخیره‌شده Master Addons for Elementor](medium/cve-2026-143962-master-addons-for-elementor-2334eb.md)
 - [CVE-2026-143975؛ افشای نشانی ایمیل داخلی HireZoot از طریق فرم استخدام](medium/cve-2026-143975-hirezoot-a2fc40.md)
 - [CVE-2026-143985؛ کنترل دسترسی ناقص در افزونه Booking Activities وردپرس](medium/cve-2026-143985-booking-activities-5d2033.md)
+- [CVE-2026-144038؛ افشای اطلاعات حساس در POSIMYTH Innovations Nexter Extension](medium/cve-2026-144038-posimyth-innovations-nexter-extension-eea67e.md)
 - [CVE-2026-144185؛ اجرای اسکریپت ذخیره‌شده در WEN Logo Slider](medium/cve-2026-144185-wen-logo-slider-df3d28.md)
 - [CVE-2026-144204؛ تزریق پیام پخشی بدون احراز هویت در bacnet-stack](medium/cve-2026-144204-bacnet-stack-d1fba2.md)
 - [CVE-2026-144228: شنود ترافیک Electrum و خطر دسترسی به کیف پول](medium/cve-2026-144228-electrum-52e15d.md)
