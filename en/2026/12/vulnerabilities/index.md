@@ -5,6 +5,7 @@ Vulnerabilities
 ## Medium
 
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
+- [CVE-2026-145029: SiYuan Reader Role Can Trigger API Resource Exhaustion](medium/cve-2026-145029-siyuan-reader-role-can-trigger-api-resource-exha-1caf48.md)
 - [CVE-2026-145030: Unauthenticated XSS in WWBN AVideo YPTSocket Plugin via WebSocket Token Manipulation](medium/cve-2026-145030-unauthenticated-xss-in-wwbn-avideo-yptsocket-plu-7460f9.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
