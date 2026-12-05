@@ -45,6 +45,7 @@
 - [CVE-2026-143170؛ گیر‌کردن عملیات hotplug حافظه در هسته لینوکس](informational/cve-2026-143170-hotplug-dc2705.md)
 - [آسیب‌پذیری CVE-2026-143252 در هسته لینوکس؛ سرریز رکورد trace در tracing/probes](informational/cve-2026-143252-trace-tracing-probes-aa76ef.md)
 - [CVE-2026-143352؛ اشاره‌گر‌های ناهماهنگ هدر در BPF هسته Linux](informational/cve-2026-143352-bpf-linux-32beec.md)
+- [CVE-2026-143423؛ گم‌شدن پردازنده در مسیر SDEI هسته لینوکس روی arm64](informational/cve-2026-143423-sdei-arm64-9ae1cf.md)
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
 
 ## Critical
