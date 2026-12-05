@@ -9,3 +9,4 @@ Vulnerabilities
 ## Informational
 
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
+- [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
