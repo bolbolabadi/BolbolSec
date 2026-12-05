@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-135007: Missing Authorization in LA-Studio Element Kit for Elementor](medium/cve-2026-135007-missing-authorization-in-la-studio-element-kit-f-649dcd.md)
+- [CVE-2026-135986: XSS Risk in BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-xss-risk-in-bdthemes-element-pack-elementor-addo-2940c5.md)
 - [CVE-2026-136023: Stored or Reflected XSS Risk in Motov.net Ebook Store](medium/cve-2026-136023-stored-or-reflected-xss-risk-in-motov-net-ebook--5c7340.md)
 - [CVE-2026-136039: Authorization Weakness in Products Restricted Users for WooCommerce](medium/cve-2026-136039-authorization-weakness-in-products-restricted-us-e6a58c.md)
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
