@@ -74,6 +74,7 @@ Vulnerabilities
 - [CVE-2026-143405: Linux NPCM FIU SPI Driver Contains a Stack Buffer Overflow](informational/cve-2026-143405-linux-npcm-fiu-spi-driver-contains-a-stack-buffe-6b68a8.md)
 - [CVE-2026-143423: Linux arm64 SDEI Flaw Can Loop CPUs Under KPTI](informational/cve-2026-143423-linux-arm64-sdei-flaw-can-loop-cpus-under-kpti-87f11b.md)
 - [Empty OSV Bulletin CGA-4CMG-WFPW-59F7 Highlights Gaps in Vulnerability Metadata](informational/empty-osv-bulletin-cga-4cmg-wfpw-59f7-highlights-gaps-in-vulnera-53086f.md)
+- [Hidden File Attachments in xdg-email Create a Local Information-Disclosure Risk](informational/hidden-file-attachments-in-xdg-email-create-a-local-information--73d852.md)
 
 ## Critical
 
