@@ -60,6 +60,7 @@
 - [CVE-2026-93360: تزریق دستور root در گیت‌وی Advantech WISE-6610 از مسیر تغییر PIN سیم‌کارت LTE](medium/cve-2026-93360-root-advantech-wise-6610-pin-lte-971c32.md)
 - [افشای اطلاعات حساس در مولفه Elasticsearchِ Apache Camel؛ CVE-2026-111556](medium/elasticsearch-apache-camel-cve-2026-111556-b83679.md)
 - [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
+- [نشت شارژ حافظه در هسته Linux؛ اخطار امنیتی CVE-2026-99930 و ریسک انکار سرویس محلی](medium/linux-cve-2026-99930-04aeed.md)
 - [آسیب‌پذیری‌های تازه درایور psqlODBC؛ نشت داده و دستکاری فایل گزارش از مسیر محلی](medium/psqlodbc-9d96e8.md)
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
 - [سرریز بافر در vgmstream: تحلیل CVE-2026-144894 و راهکار‌های کاهش ریسک](medium/vgmstream-cve-2026-144894-cd305e.md)
