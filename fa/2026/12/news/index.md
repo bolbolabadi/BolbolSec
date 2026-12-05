@@ -169,6 +169,7 @@
 - [آسیب‌پذیری CVE-۲۰۲۶-۱۴۴۶۲۴ در کتابخانه Remarkable؛ انکار سرویس با یک فایل Markdown بزرگ](medium/cve-remarkable-markdown-aba246.md)
 - [اسب تروجان در ۴۸۷ ریپازیتوری GitHub: مهارت‌های جعلی Claude Code و سرقت کلید‌های CI](medium/github-claude-code-ci-369418.md)
 - [آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Hugo با شناسه CVE-2026-140394](medium/hugo-cve-2026-140394-be3b86.md)
+- [افشای JWT در لاگ dotCMS؛ CVE-2026-115978](medium/jwt-dotcms-cve-2026-115978-538500.md)
 - [آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در kekingcn kkFileView با شناسه CVE-2026-143857](medium/kekingcn-kkfileview-cve-2026-143857-696caa.md)
 - [افشای داده در Kibana با CVE-2026-139865؛ دسترسی Streams از مرز مجوز عبور می‌کند](medium/kibana-cve-2026-139865-streams-d56507.md)
 - [وقتی خروجی پشتیبان‌گیری MariaDB خودش تبدیل به سلاح می‌شود](medium/mariadb-c66b58.md)
