@@ -15,6 +15,7 @@
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
 - [CVE-2026-136039؛ ضعف سطح‌بندی دسترسی در افزونه Codection Products Restricted Users for WooCommerce](medium/cve-2026-136039-codection-products-restricted-users-for-woocomme-3817be.md)
 - [CVE-2026-136041: آسیب‌پذیری نبود سطح‌بندی دسترسی در افزونه WPMasterToolKit وردپرس](medium/cve-2026-136041-wpmastertoolkit-6bed37.md)
+- [CVE-2026-138490؛ کنترل ناقص دسترسی در افزونه PluginUs.Net FOX woocommerce-currency-switcher](medium/cve-2026-138490-pluginus-net-fox-woocommerce-currency-switcher-0525f3.md)
 - [آسیب‌پذیری CVE-2026-141270: حمله ذخیره‌شده XSS در افزونه Transliterator وردپرس](medium/cve-2026-141270-xss-transliterator-d3f596.md)
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
 - [CVE-2026-142236؛ افشای توکن Seqera Platform در Nextflow از راه مسابقه زمانی](medium/cve-2026-142236-seqera-platform-nextflow-3723f1.md)
