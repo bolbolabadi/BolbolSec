@@ -140,6 +140,7 @@ News
 - [CVE-2026-144740: Public Path-Traversal Exploit Targets yinMrsir chunyu-cms Video Streaming](medium/cve-2026-144740-public-path-traversal-exploit-targets-yinmrsir-c-67fab8.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
+- [CVE-2026-47677: FacturaScripts TOTP Authentication Bypass](medium/cve-2026-47677-facturascripts-totp-authentication-bypass-d3c626.md)
 - [CVE-2026-59348: RediSearch Query Injection in RedisChatMemoryRepository Broadens Search Scope](medium/cve-2026-59348-redisearch-query-injection-in-redischatmemoryrepo-27d69c.md)
 - [CVE-2026-59434: Unsafe YAML Deserialization in Spring Cloud Kubernetes](medium/cve-2026-59434-unsafe-yaml-deserialization-in-spring-cloud-kuber-8e555e.md)
 - [CVE-2026-67095: Missing Email Verification in HCL BigFix Service Management Account Registration](medium/cve-2026-67095-missing-email-verification-in-hcl-bigfix-service--8c8e25.md)
