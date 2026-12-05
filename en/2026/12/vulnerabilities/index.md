@@ -76,6 +76,7 @@ Vulnerabilities
 - [CVE-2026-143170: Linux Kernel mm/page_alloc Race Condition Can Stall Memory Hot-Offline](informational/cve-2026-143170-linux-kernel-mm-page-alloc-race-condition-can-st-543190.md)
 - [CVE-2026-143252: Linux Kernel Tracing/Probes Trace-Record Overwrite Risk](informational/cve-2026-143252-linux-kernel-tracing-probes-trace-record-overwri-e3cede.md)
 - [CVE-2026-143255: Linux Kernel Netlink Locking Flaw Lets Unprivileged Users Trigger Deadlock](informational/cve-2026-143255-linux-kernel-netlink-locking-flaw-lets-unprivile-1caf7d.md)
+- [CVE-2026-143350: Linux Kernel BPF LWT Transmit Path Leaks Packet and Socket Resources](informational/cve-2026-143350-linux-kernel-bpf-lwt-transmit-path-leaks-packet--9f45ab.md)
 - [CVE-2026-143352: Linux Kernel BPF Header-Adjustment Flaw Can Mislead Packet Offsets](informational/cve-2026-143352-linux-kernel-bpf-header-adjustment-flaw-can-misl-cc9a56.md)
 - [CVE-2026-143405: Linux NPCM FIU SPI Driver Contains a Stack Buffer Overflow](informational/cve-2026-143405-linux-npcm-fiu-spi-driver-contains-a-stack-buffe-6b68a8.md)
 - [CVE-2026-143407: Linux QAT Driver Uses Destroyed vf2pf_lock During VF Restart](informational/cve-2026-143407-linux-qat-driver-uses-destroyed-vf2pf-lock-durin-d40b38.md)
