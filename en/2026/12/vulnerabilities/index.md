@@ -22,6 +22,7 @@ Vulnerabilities
 
 - [CVE-2026-143046: Linux Kernel SMB Client SID Comparison Out-of-Bounds Read](low/cve-2026-143046-linux-kernel-smb-client-sid-comparison-out-of-bo-adebb5.md)
 - [CVE-2026-143113: Linux Kernel CAAM Driver Flaw Enables Out-of-Bounds Write via Malformed RSA CRT Keys](low/cve-2026-143113-linux-kernel-caam-driver-flaw-enables-out-of-bou-a69fc6.md)
+- [CVE-2026-143459: Linux Kernel ACPI PCIe Error Logging Flaw](low/cve-2026-143459-linux-kernel-acpi-pcie-error-logging-flaw-d4f159.md)
 
 ## Informational
 
