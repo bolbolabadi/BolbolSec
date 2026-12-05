@@ -124,6 +124,7 @@ News
 - [CVE-2026-142647: Laravel Signed URLs Can Bypass Expiration Controls](medium/cve-2026-142647-laravel-signed-urls-can-bypass-expiration-contro-ee8f11.md)
 - [CVE-2026-142698: Unauthenticated SSRF in ModStartCMS Before 10.2.0 Exposes Internal Services and Cloud Metadata](medium/cve-2026-142698-unauthenticated-ssrf-in-modstartcms-before-10-2--458315.md)
 - [CVE-2026-142948: Linux i2c-designware flaw enables local adapter denial of service](medium/cve-2026-142948-linux-i2c-designware-flaw-enables-local-adapter--da4294.md)
+- [CVE-2026-142955: Linux Kernel FOU/GUE Tunnel Headroom Flaw](medium/cve-2026-142955-linux-kernel-fou-gue-tunnel-headroom-flaw-9c0af8.md)
 - [CVE-2026-143144: Linux Kernel IPv6 Routing Flaw Can Cause a NULL Pointer Dereference](medium/cve-2026-143144-linux-kernel-ipv6-routing-flaw-can-cause-a-null--990e7a.md)
 - [CVE-2026-143150: Linux Kernel TCP Fast Open Request-Socket Use-After-Free](medium/cve-2026-143150-linux-kernel-tcp-fast-open-request-socket-use-af-a9d0ea.md)
 - [CVE-2026-143180: Linux ALSA USB-Audio Out-of-Bounds Read Can Trigger Kernel Crashes](medium/cve-2026-143180-linux-alsa-usb-audio-out-of-bounds-read-can-trig-f3d94c.md)
