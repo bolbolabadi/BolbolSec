@@ -26,6 +26,7 @@
 - [CVE-2026-141069: اسکریپت‌نویسی بین‌سایتی در WP ManageNinja LLC FluentForm fluentform](medium/cve-2026-141069-wp-manageninja-llc-fluentform-fluentform-6b734b.md)
 - [آسیب‌پذیری CVE-2026-141270: حمله ذخیره‌شده XSS در افزونه Transliterator وردپرس](medium/cve-2026-141270-xss-transliterator-d3f596.md)
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
+- [CVE-2026-142232؛ مصرف کنترل‌نشده حافظه در quinn-proto](medium/cve-2026-142232-quinn-proto-db13a3.md)
 - [CVE-2026-142236؛ افشای توکن Seqera Platform در Nextflow از راه مسابقه زمانی](medium/cve-2026-142236-seqera-platform-nextflow-3723f1.md)
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
