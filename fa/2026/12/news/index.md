@@ -296,6 +296,7 @@
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
 - [CVE-2026-142122؛ تزریق SQL در افزونه JooDatabase برای Joomla](informational/cve-2026-142122-sql-joodatabase-joomla-3826db.md)
 - [CVE-2026-142163؛ کنترل ناکافی تلاش‌های ورود در Drupal E-mail OTP Login](informational/cve-2026-142163-drupal-e-mail-otp-login-fd085e.md)
+- [CVE-2026-142424؛ اختلاف زمان پاسخ در Drupal Webhook Receiver و خطر جست‌وجوی فراگیر](informational/cve-2026-142424-drupal-webhook-receiver-55f782.md)
 - [CVE-2026-142807؛ رقابت هنگام ثبت filecheck در درایور OCFS2 کرنل لینوکس](informational/cve-2026-142807-filecheck-ocfs2-7fcbf5.md)
 - [CVE-2026-142848؛ خواندن پشته کرنل لینوکس در درایور فلاپیدیسک](informational/cve-2026-142848-a0f830.md)
 - [CVE-2026-142860؛ سرریز یک‌واحدی در آرایه ساعت درایور MStar](informational/cve-2026-142860-mstar-2f37f9.md)
