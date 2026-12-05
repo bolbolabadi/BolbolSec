@@ -257,6 +257,7 @@
 - [رکورد ناقص CGA-JP76-HPQ9-73PG؛ چرا نباید آن را یک آسیب‌پذیری جدی دانست؟](informational/cga-jp76-hpq9-73pg-b018fa.md)
 - [Chrome و الگوریتم P-256: تغییر سی‌است اعتماد، نه تأیید یک ضعف رمزنگاری](informational/chrome-p-256-bec06f.md)
 - [هشدار CISA درباره شتاب‌گیری نفوذ‌ها با کمک عامل‌های هوش مصنوعی](informational/cisa-6e3fb4.md)
+- [نقش در حال تحول CISO: از مدیریت ریسک تا ساختن تاب‌آوری سایبری](informational/ciso-dae70f.md)
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
 - [تعلیق فاز دوم CMMC؛ تعهدات سایبری پیمانکاران دفاعی همچنان پابرج‌است](informational/cmmc-adc553.md)
 - [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
