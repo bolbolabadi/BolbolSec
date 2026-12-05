@@ -30,6 +30,7 @@ Vulnerabilities
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
 - [CVE-2026-141069: FluentForm Basic XSS Allows Script Injection](medium/cve-2026-141069-fluentform-basic-xss-allows-script-injection-9d8fa0.md)
 - [CVE-2026-141423: Stored XSS in Like Button Rating ♥ LikeBtn WordPress Plugin Affects All Versions Through 2.6.66](medium/cve-2026-141423-stored-xss-in-like-button-rating-3-likebtn-wordp-15955a.md)
+- [CVE-2026-142232: Unbounded Memory Growth in quinn-proto Unordered Stream Receiver](medium/cve-2026-142232-unbounded-memory-growth-in-quinn-proto-unordered-58e0d0.md)
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
