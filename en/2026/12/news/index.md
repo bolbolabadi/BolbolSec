@@ -287,6 +287,7 @@ News
 - [CVE-2026-142965: Linux io_edgeport USB Driver FIFO Corruption](informational/cve-2026-142965-linux-io-edgeport-usb-driver-fifo-corruption-354554.md)
 - [CVE-2026-142969: Linux Kernel Patches NULL-Deref in upd78f0730 USB Serial Driver](informational/cve-2026-142969-linux-kernel-patches-null-deref-in-upd78f0730-us-588ba5.md)
 - [CVE-2026-142972: AMDGPU Error-Handling Flaw Can Trigger a Linux Kernel Crash](informational/cve-2026-142972-amdgpu-error-handling-flaw-can-trigger-a-linux-k-2bd5c4.md)
+- [CVE-2026-142993: Linux Kernel garmin_gps Driver Deadlock — Low-Severity Local DoS on Reset](informational/cve-2026-142993-linux-kernel-garmin-gps-driver-deadlock-low-seve-29ccb7.md)
 - [CVE-2026-142995: Linux Samsung Serial Driver Leaks Clock References](informational/cve-2026-142995-linux-samsung-serial-driver-leaks-clock-referenc-2385c5.md)
 - [CVE-2026-143002: Linux Kernel VMCI Event-Subscribe Race Resurfaces a Kernel Use-After-Free Risk](informational/cve-2026-143002-linux-kernel-vmci-event-subscribe-race-resurface-4a393d.md)
 - [CVE-2026-143025: Linux dm-pcache can persist incorrect writeback state after flush failure](informational/cve-2026-143025-linux-dm-pcache-can-persist-incorrect-writeback--325146.md)
