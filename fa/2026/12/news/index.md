@@ -143,6 +143,7 @@
 - [CVE-2026-144888؛ سرریز بافر مبتنی بر پشته در vgmstream](medium/cve-2026-144888-vgmstream-06875b.md)
 - [CVE-2026-145084؛ سرریز بافر سراسری و استفاده از حافظه آزاد‌شده در FreeRDP](medium/cve-2026-145084-freerdp-eddf41.md)
 - [آسیب‌پذیری CVE-2026-145094 در WWBN AVideo؛ افشای داده‌های AI ویدئوهای خصوصی](medium/cve-2026-145094-wwbn-avideo-ai-fc159c.md)
+- [CVE-2026-145258؛ افشای وضعیت نشست و گفت‌وگو در ag-ui-adk](medium/cve-2026-145258-ag-ui-adk-cd8ea0.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
