@@ -59,6 +59,7 @@
 - [CVE-2026-118699: آسیب‌پذیری ذخیره‌شده XSS در افزونه WP Express Checkout وردپرس](medium/cve-2026-118699-xss-wp-express-checkout-b8e4a5.md)
 - [CVE-2026-118856؛ جعل ارتباطات TLS در روتر‌های Semtech AirLink OS](medium/cve-2026-118856-tls-semtech-airlink-os-d66e5f.md)
 - [CVE-2026-119150 در Elasticsearch؛ پرس‌وجوی بازگشتی می‌تواند گره را از کار بیندازد](medium/cve-2026-119150-elasticsearch-73d931.md)
+- [CVE-2026-120038؛ خطر نشت کلید OpenAI در IBM Langflow OSS](medium/cve-2026-120038-openai-ibm-langflow-oss-4785f3.md)
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
 - [CVE-2026-122025؛ افشای وضعیت حساب‌های محلی با تفاوت زمان پاسخ](medium/cve-2026-122025-206e98.md)
 - [CVE-2026-124073 — اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه FIFU برای WordPress](medium/cve-2026-124073-fifu-wordpress-3a4770.md)
