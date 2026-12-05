@@ -90,6 +90,7 @@
 - [CVE-2026-143405؛ سرریز بافر پشته در درایور SPI NPCM FIU هسته لینوکس](informational/cve-2026-143405-spi-npcm-fiu-57b6e6.md)
 - [CVE-2026-143407: استفاده از قفل تخریب‌شده در درایور Intel QAT هسته Linux](informational/cve-2026-143407-intel-qat-linux-553939.md)
 - [CVE-2026-143423؛ گم‌شدن پردازنده در مسیر SDEI هسته لینوکس روی arm64](informational/cve-2026-143423-sdei-arm64-9ae1cf.md)
+- [CVE-2026-79932؛ وقتی هنوز نمی‌دانیم با چه روبه‌رو هستیم](informational/cve-2026-79932-dd6557.md)
 - [CVE-2026-99937: آسیب‌پذیری هسته لینوکس در مسیر SCSI UFS BSG](informational/cve-2026-99937-scsi-ufs-bsg-aa67ef.md)
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
 - [آسیب‌پذیری xdg-email و خطر پیوست پنهان در نشانی‌های mailto](informational/xdg-email-mailto-aacc36.md)
