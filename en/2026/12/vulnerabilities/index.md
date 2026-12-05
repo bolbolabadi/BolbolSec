@@ -36,6 +36,7 @@ Vulnerabilities
 - [CVE-2026-144452: greptimedb-mcp-server security_gate Read-Only Mode Bypass Lets Injected SQL Execute Writes](medium/cve-2026-144452-greptimedb-mcp-server-security-gate-read-only-mo-e6d7c9.md)
 - [CVE-2026-144894: Buffer Overflow in vgmstream's SEAD Metadata Parser Fixed in r2168](medium/cve-2026-144894-buffer-overflow-in-vgmstream-s-sead-metadata-par-c42f3e.md)
 - [CVE-2026-144911: Improper Authorization in Bytedance DeerFlow Sandbox Authorization Gate](medium/cve-2026-144911-improper-authorization-in-bytedance-deerflow-san-bc3976.md)
+- [CVE-2026-144913: Remote Information Disclosure in Youzan ZanProxy Manager Service](medium/cve-2026-144913-remote-information-disclosure-in-youzan-zanproxy-89a53d.md)
 - [CVE-2026-145029: SiYuan Reader Role Can Trigger API Resource Exhaustion](medium/cve-2026-145029-siyuan-reader-role-can-trigger-api-resource-exha-1caf48.md)
 - [CVE-2026-145030: Unauthenticated XSS in WWBN AVideo YPTSocket Plugin via WebSocket Token Manipulation](medium/cve-2026-145030-unauthenticated-xss-in-wwbn-avideo-yptsocket-plu-7460f9.md)
 - [CVE-2026-145056: SiYuan Reader Information Disclosure via Block API](medium/cve-2026-145056-siyuan-reader-information-disclosure-via-block-a-efcb4f.md)
