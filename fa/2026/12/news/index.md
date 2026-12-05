@@ -250,6 +250,7 @@
 ## اطلاع‌رسانی
 
 - [نفوذ به 1Password از درِ گیت‌هاب؛ رمز‌های شما امن ماند، ولی زنجیره تأمین نه](informational/1password-936743.md)
+- [پیش از گسترش هارنس AppSec: هزینه‌های پنهان هوش مصنوعی و اهمیت بازبینی انسانی](informational/appsec-74f456.md)
 - [شبیهسازی ۱۵ مهاجم ایرانی؛ AttackIQ پوشش دفاعی سازمان‌ها را گسترش می‌دهد](informational/attackiq-3c485f.md)
 - [کمپین CaptiveCrunch؛ تهدیدی برای کاربران وای‌فای هتل و سالن‌های کنفرانس](informational/captivecrunch-bbaff5.md)
 - [رکورد ناقص CGA-JP76-HPQ9-73PG؛ چرا نباید آن را یک آسیب‌پذیری جدی دانست؟](informational/cga-jp76-hpq9-73pg-b018fa.md)
