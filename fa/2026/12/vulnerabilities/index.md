@@ -31,6 +31,7 @@
 - [CVE-2026-138490؛ کنترل ناقص دسترسی در افزونه PluginUs.Net FOX woocommerce-currency-switcher](medium/cve-2026-138490-pluginus-net-fox-woocommerce-currency-switcher-0525f3.md)
 - [CVE-2026-138497؛ کنترل دسترسی ناکافی در NSquared Simply Schedule Appointments](medium/cve-2026-138497-nsquared-simply-schedule-appointments-968661.md)
 - [CVE-2026-138513؛ کنترل دسترسی ناقص در Sunshine Photo Cart وردپرس](medium/cve-2026-138513-sunshine-photo-cart-f7ca48.md)
+- [CVE-2026-138521؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در GamiPress پیش از 8.2.0](medium/cve-2026-138521-gamipress-8-2-0-c111cc.md)
 - [CVE-2026-138833: اشکال PMD ویژه در کرنل لینوکس و خطر کرش هسته](medium/cve-2026-138833-pmd-b45fac.md)
 - [CVE-2026-141004؛ کنترل دسترسی ناقص در CURCY – WooCommerce Multi Currency](medium/cve-2026-141004-curcy-woocommerce-multi-currency-a5f34b.md)
 - [CVE-2026-141069: اسکریپت‌نویسی بین‌سایتی در WP ManageNinja LLC FluentForm fluentform](medium/cve-2026-141069-wp-manageninja-llc-fluentform-fluentform-6b734b.md)
