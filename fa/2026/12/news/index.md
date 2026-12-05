@@ -127,6 +127,7 @@
 - [CVE-2026-143180؛ خواندن خارج از محدوده در درایور صوتی USB هسته لینوکس](medium/cve-2026-143180-usb-a877ff.md)
 - [CVE-2026-143292؛ رقابت زمان‌بندی در پاک‌سازی TIME_WAIT هسته لینوکس](medium/cve-2026-143292-time-wait-8c3865.md)
 - [CVE-2026-143822؛ افشای مسیر در outroll Vesta Control Panel](medium/cve-2026-143822-outroll-vesta-control-panel-9f8f8a.md)
+- [آسیب‌پذیری CVE-2026-143831 در jetlinks؛ جعل درخواست سمت سرور در مدیریت پروتکل با اکسپلویت عمومی](medium/cve-2026-143831-jetlinks-d48349.md)
 - [CVE-2026-143858؛ بارگذاری بدون محدودیت در PlayEdu](medium/cve-2026-143858-playedu-1838a7.md)
 - [CVE-2026-143962؛ اجرای اسکریپت در آسیب‌پذیری ذخیره‌شده Master Addons for Elementor](medium/cve-2026-143962-master-addons-for-elementor-2334eb.md)
 - [CVE-2026-143975؛ افشای نشانی ایمیل داخلی HireZoot از طریق فرم استخدام](medium/cve-2026-143975-hirezoot-a2fc40.md)
