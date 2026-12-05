@@ -37,6 +37,7 @@
 - [CVE-2026-144241: آسیب‌پذیری تزریق HTML در افزونه مدیریت RabbitMQ](medium/cve-2026-144241-html-rabbitmq-c2898b.md)
 - [CVE-2026-144418 در Istio: ارسال متن آشکار میان سرویس‌ها](medium/cve-2026-144418-istio-59e431.md)
 - [CVE-2026-144452؛ دور زدن حالت فقط‌خواندنی در greptimedb-mcp-server](medium/cve-2026-144452-greptimedb-mcp-server-6c3ee2.md)
+- [CVE-2026-144617؛ خطر توقف سرویس Traccar با جریان ویدیویی JT/T 1078](medium/cve-2026-144617-traccar-jt-t-1078-97c373.md)
 - [CVE-2026-144911 | ضعف کنترل دسترسی در Bytedance DeerFlow نسخه‌های ۲.۱.۰ و ۲.۲.۰](medium/cve-2026-144911-bytedance-deerflow-ff3d0c.md)
 - [CVE-2026-144917؛ دسترسی از راه دور به فایل‌ها در eosphoros-ai DB-GPT](medium/cve-2026-144917-eosphoros-ai-db-gpt-e218e1.md)
 - [CVE-2026-145029؛ کاهش دسترس‌پذیری API در SiYuan با محتوای تودرتو](medium/cve-2026-145029-api-siyuan-20ad4b.md)
