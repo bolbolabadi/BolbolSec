@@ -82,6 +82,7 @@
 - [CVE-2026-143223؛ سرریز شاخص در AF_UNIX و حذف اشتباه داده‌های سوکت](informational/cve-2026-143223-af-unix-d0647c.md)
 - [آسیب‌پذیری CVE-2026-143252 در هسته لینوکس؛ سرریز رکورد trace در tracing/probes](informational/cve-2026-143252-trace-tracing-probes-aa76ef.md)
 - [CVE-2026-143255؛ خطر بن‌بست قفل در هسته Linux هنگام شکست bind در Netlink](informational/cve-2026-143255-linux-bind-netlink-d26639.md)
+- [CVE-2026-143350؛ نشت بافر شبکه در مسیر BPF LWT هسته لینوکس](informational/cve-2026-143350-bpf-lwt-4b3882.md)
 - [CVE-2026-143352؛ اشاره‌گر‌های ناهماهنگ هدر در BPF هسته Linux](informational/cve-2026-143352-bpf-linux-32beec.md)
 - [CVE-2026-143405؛ سرریز بافر پشته در درایور SPI NPCM FIU هسته لینوکس](informational/cve-2026-143405-spi-npcm-fiu-57b6e6.md)
 - [CVE-2026-143407: استفاده از قفل تخریب‌شده در درایور Intel QAT هسته Linux](informational/cve-2026-143407-intel-qat-linux-553939.md)
