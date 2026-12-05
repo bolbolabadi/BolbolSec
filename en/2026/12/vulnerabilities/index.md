@@ -18,6 +18,7 @@ Vulnerabilities
 - [CVE-2026-136039: Authorization Weakness in Products Restricted Users for WooCommerce](medium/cve-2026-136039-authorization-weakness-in-products-restricted-us-e6a58c.md)
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
+- [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
 - [CVE-2026-141069: FluentForm Basic XSS Allows Script Injection](medium/cve-2026-141069-fluentform-basic-xss-allows-script-injection-9d8fa0.md)
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
