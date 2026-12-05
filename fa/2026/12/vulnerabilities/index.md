@@ -48,6 +48,7 @@
 - [CVE-2026-142946؛ استفاده پس از آزادسازی در راه‌انداز صوتی ASoC برای AMD ACP و ES8336](medium/cve-2026-142946-asoc-amd-acp-es8336-b9e5bc.md)
 - [CVE-2026-143254 — نشت حسابداری حافظه در CALIPSO هسته لینوکس و ریسک انکار سرویس روی listenerهای IPv6](medium/cve-2026-143254-calipso-listener-ipv6-2c9848.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
+- [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
 - [CVE-2026-144241: آسیب‌پذیری تزریق HTML در افزونه مدیریت RabbitMQ](medium/cve-2026-144241-html-rabbitmq-c2898b.md)
 - [CVE-2026-144301؛ افشای فایل‌های پولی در JoomShopping با توکن دانلود قابل‌پیش‌بینی](medium/cve-2026-144301-joomshopping-db0a98.md)
 - [CVE-2026-144418 در Istio: ارسال متن آشکار میان سرویس‌ها](medium/cve-2026-144418-istio-59e431.md)
