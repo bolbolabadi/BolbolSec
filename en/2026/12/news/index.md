@@ -195,6 +195,7 @@ News
 - [CVE-2026-140371: ImageMagick DJVU Decoder Information Disclosure](low/cve-2026-140371-imagemagick-djvu-decoder-information-disclosure-a43729.md)
 - [CVE-2026-140374: ImageMagick MSVG Decoder Resource-Consumption Vulnerability](low/cve-2026-140374-imagemagick-msvg-decoder-resource-consumption-vu-b4339f.md)
 - [CVE-2026-140392: actix-http Chunked-Body Parsing Flaw Opens Door to HTTP/1.1 Request Smuggling](low/cve-2026-140392-actix-http-chunked-body-parsing-flaw-opens-door--689f58.md)
+- [CVE-2026-141531: Addressable IDNA Display and Reparse Discrepancy](low/cve-2026-141531-addressable-idna-display-and-reparse-discrepancy-1cd401.md)
 - [CVE-2026-141537: Addressable Ruby Gem Faces Quadratic Unicode Normalization DoS](low/cve-2026-141537-addressable-ruby-gem-faces-quadratic-unicode-nor-fa22d0.md)
 - [CVE-2026-142009: Reflected XSS in OpenCart Category Handler Affects Releases Up to 4.1.0.4](low/cve-2026-142009-reflected-xss-in-opencart-category-handler-affec-da8708.md)
 - [CVE-2026-142011: Low-Severity XSS in OpenCart Information Controller Remains Unpatched](low/cve-2026-142011-low-severity-xss-in-opencart-information-control-711184.md)
