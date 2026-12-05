@@ -26,6 +26,7 @@ Vulnerabilities
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
 - [CVE-2026-138490: Missing Authorization Flaw in FOX woocommerce-currency-switcher](medium/cve-2026-138490-missing-authorization-flaw-in-fox-woocommerce-cu-ff29a1.md)
 - [CVE-2026-138497: Missing Authorization Flaw in Simply Schedule Appointments Plugin Fixed in 1.6.13.13](medium/cve-2026-138497-missing-authorization-flaw-in-simply-schedule-ap-b00dc9.md)
+- [CVE-2026-138833: Linux Kernel proc/task_mmu PMD Flaw Enables Local Kernel Crashes](medium/cve-2026-138833-linux-kernel-proc-task-mmu-pmd-flaw-enables-loca-c21c47.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
 - [CVE-2026-141069: FluentForm Basic XSS Allows Script Injection](medium/cve-2026-141069-fluentform-basic-xss-allows-script-injection-9d8fa0.md)
