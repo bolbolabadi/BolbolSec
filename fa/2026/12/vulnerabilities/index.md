@@ -9,6 +9,7 @@
 - [CVE-2026-145029؛ کاهش دسترس‌پذیری API در SiYuan با محتوای تودرتو](medium/cve-2026-145029-api-siyuan-20ad4b.md)
 - [CVE-2026-145030؛ تزریق HTML در پنل مدیریت WWBN AVideo](medium/cve-2026-145030-html-wwbn-avideo-4ef420.md)
 - [CVE-2026-145056؛ افشای وجود یادداشت‌های خصوصی در SiYuan](medium/cve-2026-145056-siyuan-86bfe8.md)
+- [CVE-2026-145175؛ اجرای اسکریپت در نشست کاربر OpenCATS](medium/cve-2026-145175-opencats-dc40b4.md)
 - [CVE-2026-89233 در هسته Unisoc؛ همراه با نقص خواندن خارج از محدوده در Qt](medium/cve-2026-89233-unisoc-qt-add833.md)
 - [آسیب‌پذیری‌های تازه درایور psqlODBC؛ نشت داده و دستکاری فایل گزارش از مسیر محلی](medium/psqlodbc-9d96e8.md)
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
