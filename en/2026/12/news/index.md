@@ -147,6 +147,7 @@ News
 - [CVE-2026-145084: Memory-Safety Flaws in the FreeRDP Client Location Channel](medium/cve-2026-145084-memory-safety-flaws-in-the-freerdp-client-locati-c54056.md)
 - [CVE-2026-145094: IDOR Flaw in WWBN AVideo AI Plugin Exposes Private Video Transcripts](medium/cve-2026-145094-idor-flaw-in-wwbn-avideo-ai-plugin-exposes-priva-c298dc.md)
 - [CVE-2026-145257: HTML Injection in Mealie Group Invitations Enables Instance-Branded Phishing](medium/cve-2026-145257-html-injection-in-mealie-group-invitations-enabl-c69bdb.md)
+- [CVE-2026-145258: Unauthenticated Access to ag-ui-adk Session Data](medium/cve-2026-145258-unauthenticated-access-to-ag-ui-adk-session-data-9567a3.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-47677: FacturaScripts TOTP Authentication Bypass](medium/cve-2026-47677-facturascripts-totp-authentication-bypass-d3c626.md)
