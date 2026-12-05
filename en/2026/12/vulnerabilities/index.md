@@ -23,6 +23,7 @@ Vulnerabilities
 - [CVE-2026-135014: Stored XSS Flaw Patched in LA-Studio Element Kit for Elementor](medium/cve-2026-135014-stored-xss-flaw-patched-in-la-studio-element-kit-541960.md)
 - [CVE-2026-135986: XSS Risk in BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-xss-risk-in-bdthemes-element-pack-elementor-addo-2940c5.md)
 - [CVE-2026-135989: Stored XSS Flaw Discovered in Premium Addons for Elementor WordPress Plugin](medium/cve-2026-135989-stored-xss-flaw-discovered-in-premium-addons-for-a6fde1.md)
+- [CVE-2026-135998: Stored XSS Patched in LA-Studio Element Kit for Elementor Plugin](medium/cve-2026-135998-stored-xss-patched-in-la-studio-element-kit-for--a51e25.md)
 - [CVE-2026-136023: Stored or Reflected XSS Risk in Motov.net Ebook Store](medium/cve-2026-136023-stored-or-reflected-xss-risk-in-motov-net-ebook--5c7340.md)
 - [CVE-2026-136039: Authorization Weakness in Products Restricted Users for WooCommerce](medium/cve-2026-136039-authorization-weakness-in-products-restricted-us-e6a58c.md)
 - [CVE-2026-136041: Missing Authorization Flaw Exposes Webdeclic WPMasterToolKit Management Functions](medium/cve-2026-136041-missing-authorization-flaw-exposes-webdeclic-wpm-7fb541.md)
