@@ -38,6 +38,7 @@
 - [CVE-2026-142236؛ افشای توکن Seqera Platform در Nextflow از راه مسابقه زمانی](medium/cve-2026-142236-seqera-platform-nextflow-3723f1.md)
 - [CVE-2026-142418؛ بررسی دور زدن احراز هویت در Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-drupal-two-factor-authentication-tfa-passwordles-1da0f1.md)
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
+- [CVE-2026-142946؛ استفاده پس از آزادسازی در راه‌انداز صوتی ASoC برای AMD ACP و ES8336](medium/cve-2026-142946-asoc-amd-acp-es8336-b9e5bc.md)
 - [CVE-2026-143254 — نشت حسابداری حافظه در CALIPSO هسته لینوکس و ریسک انکار سرویس روی listenerهای IPv6](medium/cve-2026-143254-calipso-listener-ipv6-2c9848.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
 - [CVE-2026-144241: آسیب‌پذیری تزریق HTML در افزونه مدیریت RabbitMQ](medium/cve-2026-144241-html-rabbitmq-c2898b.md)
