@@ -9,6 +9,10 @@ Vulnerabilities
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
 
+## Low
+
+- [CVE-2026-143046: Linux Kernel SMB Client SID Comparison Out-of-Bounds Read](low/cve-2026-143046-linux-kernel-smb-client-sid-comparison-out-of-bo-adebb5.md)
+
 ## Informational
 
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
