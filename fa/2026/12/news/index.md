@@ -405,6 +405,7 @@
 - [شناسه OSV:CGA-2CJH-9FQQ-R92J؛ رکوردی بدون جزئیات فنی و فعلاً اطلاع‌رسانی](informational/osv-cga-2cjh-9fqq-r92j-022ab1.md)
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
+- [پاسخ ۴۸ ساعته به گزارش آسیب‌پذیری در شرکت‌های نوپای SaaS](informational/saas-868262.md)
 - [وقتی امنیت با هوش مصنوعی علیه خودش بازی می‌کند؛ تهدید scannerها و MCP Serverها](informational/scanner-mcp-server-ac6246.md)
 - [نقض خواندن یک‌باره secret در OTS با رقابت هم‌زمان Redis](informational/secret-ots-redis-2ed224.md)
 - [Semgrep Guardian؛ کنترل هوشمند کد تولید‌شده توسط عامل‌های کدنویسی](informational/semgrep-guardian-099c28.md)
