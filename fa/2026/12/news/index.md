@@ -188,6 +188,7 @@
 - [CVE-2026-107164: دور زدن سطح‌بندی دسترسی در Apache NiFi هنگام جایگزینی flow](low/cve-2026-107164-apache-nifi-flow-27cb1d.md)
 - [CVE-2026-127042 — نشت شناسه‌های مخاطب WhatsApp به لاگ برنامه در مؤلفه camel-whatsapp](low/cve-2026-127042-whatsapp-camel-whatsapp-18ed91.md)
 - [CVE-2026-127929؛ افشای داده در جست‌وجوی پنل مدیریت Django](low/cve-2026-127929-django-5038cf.md)
+- [آسیب‌پذیری CVE-2026-132099 در dotCMS؛ دور زدن سطحبندی دسترسی در سرویس برچسب‌ها](low/cve-2026-132099-dotcms-11cfa7.md)
 - [CVE-2026-133352: آسیب‌پذیری رله ایمیل بدون احراز هویت در افزونه EDocman برای Joomla](low/cve-2026-133352-edocman-joomla-8b8fa0.md)
 - [آسیب‌پذیری CVE-2026-136334 در افزونه Easy Store جوملا؛ دور زدن کنترل دسترسی مدیریتی](low/cve-2026-136334-easy-store-50fa29.md)
 - [CVE-2026-138946؛ بررسی خطای NULL pointer dereference در درایور cxl_acpi هسته لینوکس](low/cve-2026-138946-null-pointer-dereference-cxl-acpi-e7d1f8.md)
