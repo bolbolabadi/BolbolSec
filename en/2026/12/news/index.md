@@ -206,6 +206,7 @@ News
 - [CVE-2026-143066: Linux Kernel mac80211 IBSS Station Limit Bypass](low/cve-2026-143066-linux-kernel-mac80211-ibss-station-limit-bypass-c96e13.md)
 - [CVE-2026-143163: Linux Kernel mlx5e Driver NULL Pointer Dereference in Queue Statistics Path](low/cve-2026-143163-linux-kernel-mlx5e-driver-null-pointer-dereferen-4aea02.md)
 - [CVE-2026-143394: Linux kernel xfrm replay notifications leak uninitialised stack data to netlink listeners](low/cve-2026-143394-linux-kernel-xfrm-replay-notifications-leak-unin-cfe072.md)
+- [CVE-2026-144242: Predictable RabbitMQ Direct Reply-To Keys Enable RPC Reply Forgery](low/cve-2026-144242-predictable-rabbitmq-direct-reply-to-keys-enable-25fac4.md)
 - [CVE-2026-144255: RabbitMQ Consistent-Hash Exchange Crash Creates Durable Denial of Service](low/cve-2026-144255-rabbitmq-consistent-hash-exchange-crash-creates--f3111a.md)
 - [CVE-2026-144342: Delayed StrictSoftFileLock Acquisition in filelock on Windows](low/cve-2026-144342-delayed-strictsoftfilelock-acquisition-in-filelo-7be756.md)
 - [CVE-2026-144392: filelock Windows oplock flaw can extend StrictSoftFileLock waits](low/cve-2026-144392-filelock-windows-oplock-flaw-can-extend-strictso-e14201.md)
