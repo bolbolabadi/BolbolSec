@@ -36,4 +36,5 @@
 
 ## Critical
 
+- [CVE-2025-25257: آسیب‌پذیری بحرانی تزریق SQL در Fortinet FortiWeb با قابلیت ارتقا به اجرای کد از راه دور](critical/cve-2025-25257-sql-fortinet-fortiweb-3443b6.md)
 - [آسیب‌پذیری CVE-2026-108122 در FreeIPA؛ وقتی NT hash صفر، در را به روی مهاجم باز می‌کند](critical/cve-2026-108122-freeipa-nt-hash-518776.md)
