@@ -14,6 +14,7 @@
 - [CVE-2026-129981؛ خطر اشتراک داده کهنه در cache مشترک undici](medium/cve-2026-129981-cache-undici-8da39a.md)
 - [CVE-2026-134967؛ کنترل دسترسی ناکافی در LearnPress و خطر دست‌کاری سطح‌های امنیتی](medium/cve-2026-134967-learnpress-f3ddd0.md)
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
+- [تحلیل CVE-2026-135986: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-bdthemes-element-pack-elementor-addons-b6121f.md)
 - [CVE-2026-135989؛ بررسی اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Premium Addons for Elementor](medium/cve-2026-135989-premium-addons-for-elementor-92724f.md)
 - [CVE-2026-136023؛ اسکریپت‌نویسی بین‌سایتی در پلاگین Motov.net Ebook Store](medium/cve-2026-136023-motov-net-ebook-store-e97f1d.md)
 - [CVE-2026-136039؛ ضعف سطح‌بندی دسترسی در افزونه Codection Products Restricted Users for WooCommerce](medium/cve-2026-136039-codection-products-restricted-users-for-woocomme-3817be.md)
