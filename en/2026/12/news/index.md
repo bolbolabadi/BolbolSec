@@ -139,6 +139,7 @@ News
 - [CVE-2026-144662: MariaDB CONNECT Engine Stack Buffer Overflow](medium/cve-2026-144662-mariadb-connect-engine-stack-buffer-overflow-b26218.md)
 - [CVE-2026-144735: Stored XSS in Interinfo S-HR Leaves HR Sessions Exposed to Malicious Attachments](medium/cve-2026-144735-stored-xss-in-interinfo-s-hr-leaves-hr-sessions--32cede.md)
 - [CVE-2026-144740: Public Path-Traversal Exploit Targets yinMrsir chunyu-cms Video Streaming](medium/cve-2026-144740-public-path-traversal-exploit-targets-yinmrsir-c-67fab8.md)
+- [CVE-2026-145257: HTML Injection in Mealie Group Invitations Enables Instance-Branded Phishing](medium/cve-2026-145257-html-injection-in-mealie-group-invitations-enabl-c69bdb.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-47677: FacturaScripts TOTP Authentication Bypass](medium/cve-2026-47677-facturascripts-totp-authentication-bypass-d3c626.md)
