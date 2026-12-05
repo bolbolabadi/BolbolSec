@@ -28,3 +28,7 @@ Vulnerabilities
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
 - [CVE-2026-143128: Linux Kernel Use-After-Free and NULL Pointer Dereference in Network Namespace Teardown](informational/cve-2026-143128-linux-kernel-use-after-free-and-null-pointer-der-021000.md)
 - [CVE-2026-143170: Linux Kernel mm/page_alloc Race Condition Can Stall Memory Hot-Offline](informational/cve-2026-143170-linux-kernel-mm-page-alloc-race-condition-can-st-543190.md)
+
+## Critical
+
+- [CVE-2026-108122: FreeIPA Predictable NT Hash Lets Remote Attackers Bypass Samba Authentication on RHEL 10](critical/cve-2026-108122-freeipa-predictable-nt-hash-lets-remote-attacker-f4e56d.md)
