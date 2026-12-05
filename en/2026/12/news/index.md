@@ -331,6 +331,7 @@ News
 - [CVE-2026-143330: Linux vhost-vdpa and VDUSE Use-After-Free](informational/cve-2026-143330-linux-vhost-vdpa-and-vduse-use-after-free-e997da.md)
 - [CVE-2026-143361: Linux Kernel BPF/cgroup SKB Offset Wraparound](informational/cve-2026-143361-linux-kernel-bpf-cgroup-skb-offset-wraparound-59f286.md)
 - [CVE-2026-143384: Linux Kernel ath12k AHB IRQ Disable Imbalance Stalls Wi-Fi on IPQ5332](informational/cve-2026-143384-linux-kernel-ath12k-ahb-irq-disable-imbalance-st-5c4fd9.md)
+- [CVE-2026-143790 Withdrawn: No Public Vulnerability Details Available](informational/cve-2026-143790-withdrawn-no-public-vulnerability-details-availa-56f90b.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
 - [CVE-2026-58830: Local Out-of-Bounds Write Could Enable Privilege Escalation](informational/cve-2026-58830-local-out-of-bounds-write-could-enable-privilege--3f802f.md)
