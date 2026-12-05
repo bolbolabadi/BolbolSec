@@ -36,6 +36,7 @@
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
 - [CVE-2026-142232؛ مصرف کنترل‌نشده حافظه در quinn-proto](medium/cve-2026-142232-quinn-proto-db13a3.md)
 - [CVE-2026-142236؛ افشای توکن Seqera Platform در Nextflow از راه مسابقه زمانی](medium/cve-2026-142236-seqera-platform-nextflow-3723f1.md)
+- [CVE-2026-142418؛ بررسی دور زدن احراز هویت در Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-drupal-two-factor-authentication-tfa-passwordles-1da0f1.md)
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
 - [CVE-2026-143254 — نشت حسابداری حافظه در CALIPSO هسته لینوکس و ریسک انکار سرویس روی listenerهای IPv6](medium/cve-2026-143254-calipso-listener-ipv6-2c9848.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
