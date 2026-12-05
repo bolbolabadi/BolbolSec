@@ -22,6 +22,7 @@
 - [CVE-2026-145030؛ تزریق HTML در پنل مدیریت WWBN AVideo](medium/cve-2026-145030-html-wwbn-avideo-4ef420.md)
 - [CVE-2026-145056؛ افشای وجود یادداشت‌های خصوصی در SiYuan](medium/cve-2026-145056-siyuan-86bfe8.md)
 - [CVE-2026-145175؛ اجرای اسکریپت در نشست کاربر OpenCATS](medium/cve-2026-145175-opencats-dc40b4.md)
+- [CVE-2026-145492؛ تزریق CRLF در کتابخانه‌ی form-data، نسخه‌های ≤ ۴.۰.۶ در خطر](medium/cve-2026-145492-crlf-form-data-4a2e08.md)
 - [CVE-2026-89233 در هسته Unisoc؛ همراه با نقص خواندن خارج از محدوده در Qt](medium/cve-2026-89233-unisoc-qt-add833.md)
 - [CVE-2026-92988؛ تزریق SQL بدون احراز هویت در افزونه SendPress Newsletters وردپرس](medium/cve-2026-92988-sql-sendpress-newsletters-3aed53.md)
 - [CVE-2026-93360: تزریق دستور root در گیت‌وی Advantech WISE-6610 از مسیر تغییر PIN سیم‌کارت LTE](medium/cve-2026-93360-root-advantech-wise-6610-pin-lte-971c32.md)
