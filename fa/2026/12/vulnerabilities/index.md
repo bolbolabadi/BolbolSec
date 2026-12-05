@@ -75,6 +75,7 @@
 
 - [اطلاعیه امنیتی CGA-4CMG-WFPW-59F7؛ چرا نبود جزئیات فنی، ریسک را مبهم می‌کند](informational/cga-4cmg-wfpw-59f7-8db1ec.md)
 - [بولتن خالی CGA-F8Q8-5MH4-8WX9؛ چرا نباید آن را تهدید فعال دانست؟](informational/cga-f8q8-5mh4-8wx9-c3158a.md)
+- [CVE-2024-12224: خطر جعل نام میزبان در کتابخانه idna](informational/cve-2024-12224-idna-1143eb.md)
 - [CVE-2026-100016؛ بررسی سرریز بافر در ALSA Compress هسته لینوکس](informational/cve-2026-100016-alsa-compress-175dfd.md)
 - [CVE-2026-118968: آسیب‌پذیری انکار سرویس در رمزگشایی WAV در Qt Multimedia](informational/cve-2026-118968-wav-qt-multimedia-5aa648.md)
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
