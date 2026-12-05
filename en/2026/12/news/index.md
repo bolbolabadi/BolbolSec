@@ -149,6 +149,7 @@ News
 - [CVE-2026-144737: Nokia SR Linux Control-Plane Flaws Enable Resets or Code Execution](medium/cve-2026-144737-nokia-sr-linux-control-plane-flaws-enable-resets-4ff952.md)
 - [CVE-2026-144740: Public Path-Traversal Exploit Targets yinMrsir chunyu-cms Video Streaming](medium/cve-2026-144740-public-path-traversal-exploit-targets-yinmrsir-c-67fab8.md)
 - [CVE-2026-144888: vgmstream Windows Stack Overflow in fopen_win](medium/cve-2026-144888-vgmstream-windows-stack-overflow-in-fopen-win-0c91aa.md)
+- [CVE-2026-144958: XSS Flaw in Masterminds html5-php Namespace Serialization](medium/cve-2026-144958-xss-flaw-in-masterminds-html5-php-namespace-seri-674fa2.md)
 - [CVE-2026-145071: Stoatchat Direct-Message Pinning Authorization Flaw](medium/cve-2026-145071-stoatchat-direct-message-pinning-authorization-f-b35709.md)
 - [CVE-2026-145084: Memory-Safety Flaws in the FreeRDP Client Location Channel](medium/cve-2026-145084-memory-safety-flaws-in-the-freerdp-client-locati-c54056.md)
 - [CVE-2026-145094: IDOR Flaw in WWBN AVideo AI Plugin Exposes Private Video Transcripts](medium/cve-2026-145094-idor-flaw-in-wwbn-avideo-ai-plugin-exposes-priva-c298dc.md)
