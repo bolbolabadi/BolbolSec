@@ -239,6 +239,7 @@ News
 
 - [1Password GitHub Account Compromise Highlights the Path from Private Code to Backend Access](informational/1password-github-account-compromise-highlights-the-path-from-pri-fa17e6.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
+- [AI-Assisted AppSec Harnesses Need a Maintenance Plan Before They Scale](informational/ai-assisted-appsec-harnesses-need-a-maintenance-plan-before-they-7a9a8f.md)
 - [AI-Assisted Intrusion Campaign Breaches ISP Linux Systems and Exposes Subscriber Records](informational/ai-assisted-intrusion-campaign-breaches-isp-linux-systems-and-ex-76da76.md)
 - [AI Frontier Models Press Post-Quantum Cryptography Into the Spotlight: What the CISA–NSA Warning Actually Changes](informational/ai-frontier-models-press-post-quantum-cryptography-into-the-spot-7849c8.md)
 - [AI Security Tooling Faces New Trust Boundaries: Prompt Injection, Autonomous Attackers, and MCP Testing Gaps](informational/ai-security-tooling-faces-new-trust-boundaries-prompt-injection--93b5a0.md)
