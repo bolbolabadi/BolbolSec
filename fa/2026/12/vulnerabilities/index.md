@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
 - [دور زدن حفاظت SSRF در کتابخانه curl_cffi؛ شناسه CVE-2026-144579](high/ssrf-curl-cffi-cve-2026-144579-d02792.md)
 
 ## متوسط
