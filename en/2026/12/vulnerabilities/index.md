@@ -9,6 +9,7 @@ Vulnerabilities
 
 ## Medium
 
+- [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-145029: SiYuan Reader Role Can Trigger API Resource Exhaustion](medium/cve-2026-145029-siyuan-reader-role-can-trigger-api-resource-exha-1caf48.md)
