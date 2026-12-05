@@ -231,6 +231,7 @@
 - [CVE-2026-143163: خرابی هسته لینوکس در درایور mlx5e بدون نیاز به امتیاز](low/cve-2026-143163-mlx5e-76bd95.md)
 - [CVE-2026-143244؛ اشاره‌گر تهی در راه‌انداز صدای AMD SOF](low/cve-2026-143244-amd-sof-716354.md)
 - [CVE-2026-143394؛ نشت داده از پشته هسته لینوکس در اعلان‌های xfrm](low/cve-2026-143394-xfrm-c501cd.md)
+- [CVE-2026-143435؛ نقص هم‌زمانی هسته لینوکس در مسیر کنترل channel-map زیرسیستم ALSA](low/cve-2026-143435-channel-map-alsa-a10da2.md)
 - [CVE-2026-144242؛ پیش‌بینی‌پذیری کلید reply-to و جعل پاسخ RPC در RabbitMQ Server](low/cve-2026-144242-reply-to-rpc-rabbitmq-server-99a34f.md)
 - [آسیب‌پذیری CVE-2026-144255 در RabbitMQ و خطر توقف مکرر صف‌های کلاسیک](low/cve-2026-144255-rabbitmq-e7e174.md)
 - [CVE-2026-144342؛ تأخیر دریافت قفل filelock روی ویندوز](low/cve-2026-144342-filelock-69c9a1.md)
