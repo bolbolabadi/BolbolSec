@@ -352,6 +352,7 @@ News
 - [CVE-2026-58855: Confused-Deputy Permission Bypass in RemoteViews.java](informational/cve-2026-58855-confused-deputy-permission-bypass-in-remoteviews--1d1115.md)
 - [CVE-2026-58890: Use-After-Free in `ptksa_cache_expire` Enables Remote Denial of Service](informational/cve-2026-58890-use-after-free-in-ptksa-cache-expire-enables-remo-3fe7e0.md)
 - [CVE-2026-79925 Reserved as Technical Details Await Disclosure](informational/cve-2026-79925-reserved-as-technical-details-await-disclosure-650606.md)
+- [CVE-2026-79927 Remains an Informational Placeholder Pending Disclosure](informational/cve-2026-79927-remains-an-informational-placeholder-pending-disc-6e567f.md)
 - [CVE-2026-79935: A Reserved Identifier With No Disclosed Impact Yet](informational/cve-2026-79935-a-reserved-identifier-with-no-disclosed-impact-ye-c5217b.md)
 - [CVE-2026-81170: A Reserved Identifier Without Technical Disclosure](informational/cve-2026-81170-a-reserved-identifier-without-technical-disclosur-7902e1.md)
 - [CVE-2026-99867: Linux Kernel drm/amdkfd SMI Event Filter Bypassed Process Boundaries](informational/cve-2026-99867-linux-kernel-drm-amdkfd-smi-event-filter-bypassed-bc9803.md)
