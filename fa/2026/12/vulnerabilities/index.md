@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [CVE-2026-133638 در Apache Struts؛ ضعف CSRF در ترکیب Execute and Wait](high/cve-2026-133638-apache-struts-csrf-execute-and-wait-eb58ad.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
 - [CVE-2026-141996؛ دور زدن اعتبارسنجی گواهی TLS در undici هنگام ریدایرکشن بین‌دامنه‌ای](high/cve-2026-141996-tls-undici-529934.md)
