@@ -100,6 +100,7 @@ Vulnerabilities
 - [CVE-2026-143459: Linux Kernel ACPI PCIe Error Logging Flaw](low/cve-2026-143459-linux-kernel-acpi-pcie-error-logging-flaw-d4f159.md)
 - [CVE-2026-144352: filelock ReadWriteLock Synchronization Flaw](low/cve-2026-144352-filelock-readwritelock-synchronization-flaw-25caa7.md)
 - [CVE-2026-145491: Argo CD Authorization Bypass Lets Repository Contributors Evade clusterResourceBlacklist via generateName Delete Hooks](low/cve-2026-145491-argo-cd-authorization-bypass-lets-repository-con-618465.md)
+- [CVE-2026-145577: SQLite Authorizer Bypass Allows Protected Data to Be Copied](low/cve-2026-145577-sqlite-authorizer-bypass-allows-protected-data-t-525c7d.md)
 - [CVE-2026-81222: Dell Secure Connect Gateway Virtual Edition Improper Certificate Validation](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-impro-da564e.md)
 - [Linux Kernel CVE-2026-139409: Missing IRQ Validation in comedi dt2814 Driver Enables Kernel Use-After-Free](low/linux-kernel-cve-2026-139409-missing-irq-validation-in-comedi-dt-0a0369.md)
 
