@@ -379,6 +379,7 @@ News
 - [CVE-2026-99924: Linux Kernel mishandles ordinary RAM in PFNMAP access paths](informational/cve-2026-99924-linux-kernel-mishandles-ordinary-ram-in-pfnmap-ac-718104.md)
 - [Cyberattacks Disrupt Court Operations in Illinois and Prompt Precautionary Shutdown in Alabama](informational/cyberattacks-disrupt-court-operations-in-illinois-and-prompt-pre-71e66f.md)
 - [DeepSeek’s New Open-Weight Release Policy Signals a Shift Toward Capability-Based AI Security Gates](informational/deepseek-s-new-open-weight-release-policy-signals-a-shift-toward-a41bfc.md)
+- [DoorDash Data Breach Report: AI-Driven Attack Claim Requires Primary-Source Verification](informational/doordash-data-breach-report-ai-driven-attack-claim-requires-prim-b7380c.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
