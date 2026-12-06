@@ -68,6 +68,7 @@ Vulnerabilities
 - [CVE-2026-142217: pysaml2 XML Signature Wrapping Flaw Breaks SAML Element Binding](medium/cve-2026-142217-pysaml2-xml-signature-wrapping-flaw-breaks-saml--cf42db.md)
 - [CVE-2026-142232: Unbounded Memory Growth in quinn-proto Unordered Stream Receiver](medium/cve-2026-142232-unbounded-memory-growth-in-quinn-proto-unordered-58e0d0.md)
 - [CVE-2026-142418: Authentication Bypass in Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-authentication-bypass-in-drupal-two-factor-authe-e208d2.md)
+- [CVE-2026-142497: Crafted HEIF Grid Files Can Deadlock libheif Decoding](medium/cve-2026-142497-crafted-heif-grid-files-can-deadlock-libheif-dec-82caba.md)
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
 - [CVE-2026-142946: Linux ASoC AMD ACP ES8336 Use-After-Free and Reference-Counting Flaws](medium/cve-2026-142946-linux-asoc-amd-acp-es8336-use-after-free-and-ref-904561.md)
 - [CVE-2026-143254: Linux CALIPSO Request-Socket Leak Can Disrupt IPv6 Connections](medium/cve-2026-143254-linux-calipso-request-socket-leak-can-disrupt-ip-df605a.md)
