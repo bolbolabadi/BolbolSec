@@ -119,6 +119,7 @@ Vulnerabilities
 - [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
 - [CVE-2026-100097: f2fs Inline Quota File Bug Could Corrupt or Stall Linux Kernel Mounts](informational/cve-2026-100097-f2fs-inline-quota-file-bug-could-corrupt-or-stal-62402d.md)
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
+- [CVE-2026-120089: dotCMS User API Exposes Sensitive Account Metadata](informational/cve-2026-120089-dotcms-user-api-exposes-sensitive-account-metada-33d6bf.md)
 - [CVE-2026-135657 Rejected: No Actionable Vulnerability Details Available](informational/cve-2026-135657-rejected-no-actionable-vulnerability-details-ava-5210d7.md)
 - [CVE-2026-136643: A Rejected CVE Reservation Closes Without Publication](informational/cve-2026-136643-a-rejected-cve-reservation-closes-without-public-6ad7b6.md)
 - [CVE-2026-137773: Quick Download Button WordPress Plugin Open Redirect](informational/cve-2026-137773-quick-download-button-wordpress-plugin-open-redi-378333.md)
