@@ -228,6 +228,7 @@
 - [Spring AI 2.1 و عامل‌های کدنویسی: خبر فناوری با اثر امنیتی نامشخص](informational/spring-ai-2-1-a440e7.md)
 - [راهنمای انتخاب برند گواهی SSL: Comodo، Sectigo، DigiCert، GeoTrust و RapidSSL](informational/ssl-comodo-sectigo-digicert-geotrust-rapidssl-173038.md)
 - [دو دوره جدید امنیت سایبری Techonquer: VAPT و SOC](informational/techonquer-vapt-soc-8e4450.md)
+- [TelemetryCleaner و کنترل داده‌های تله‌متری در گوشی‌های اندرویدی چین](informational/telemetrycleaner-4342e4.md)
 - [UMIX/86؛ وقتی یک 8088 با ۶۴۰ کیلوبایت RAM می‌خواهد وب‌سرور اینترنت باشد](informational/umix-86-8088-ram-cadd59.md)
 - [کمپین Volant Manticore و بدافزار KuboShell؛ تهدیدی هدفمند علیه هوافضا و سلامت](informational/volant-manticore-kuboshell-300a20.md)
 - [Volant Manticore و در پشتی KuboShell: جاسوسی سایبری با اتکا به IPFS](informational/volant-manticore-kuboshell-ipfs-78ff85.md)
