@@ -79,6 +79,7 @@ Vulnerabilities
 - [CVE-2026-145492: CRLF Injection Enables Multipart Field Smuggling in form-data](medium/cve-2026-145492-crlf-injection-enables-multipart-field-smuggling-bc5ac0.md)
 - [CVE-2026-145552: ProFTPD Access Control Bypass Lets Authenticated Users Escape DefaultRoot Confinement](medium/cve-2026-145552-proftpd-access-control-bypass-lets-authenticated-7cdc58.md)
 - [CVE-2026-145566: SiYuan Zip Bomb Exhausts Disk Through Archive Unzip Paths](medium/cve-2026-145566-siyuan-zip-bomb-exhausts-disk-through-archive-un-e443d8.md)
+- [CVE-2026-145568: rhukster dom-sanitizer CSS Filter Bypass Enables External Resource Requests](medium/cve-2026-145568-rhukster-dom-sanitizer-css-filter-bypass-enables-6184ac.md)
 - [CVE-2026-145569: lockfile-lint-api Validation Bypass Can Redirect npm Package Resolution](medium/cve-2026-145569-lockfile-lint-api-validation-bypass-can-redirect-fd7826.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
 - [CVE-2026-77530: FacturaScripts ListAccount Flaw Enables Unauthorized Accounting Configuration Changes](medium/cve-2026-77530-facturascripts-listaccount-flaw-enables-unauthori-2cceec.md)
