@@ -164,6 +164,7 @@
 - [CVE-2026-139554؛ خواندن اشتباه WPTR در صف‌های کاربری AMDGPU](informational/cve-2026-139554-wptr-amdgpu-e4cd20.md)
 - [CVE-2026-139637؛ اشکال چرخه عمر در درایور سریال SH-SCI هسته لینوکس](informational/cve-2026-139637-sh-sci-a657d0.md)
 - [CVE-2026-139655؛ اصلاح خواب در بافت اتمی در درایور ST1202 هسته لینوکس](informational/cve-2026-139655-st1202-00858f.md)
+- [CVE-2026-139736؛ نشت منابع IRQ در درایور Wi-Fi ath12k لینوکس](informational/cve-2026-139736-irq-wi-fi-ath12k-e6e321.md)
 - [CVE-2026-139741: ایراد استفاده پس از آزادسازی در درایور at_hdmac هسته لینوکس](informational/cve-2026-139741-at-hdmac-f232a8.md)
 - [CVE-2026-141073 رد شد؛ آیا واقعاً آسیب‌پذیری معتبری وجود دارد؟](informational/cve-2026-141073-6038ff.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
