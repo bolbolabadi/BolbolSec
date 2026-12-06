@@ -32,6 +32,7 @@ Vulnerabilities
 - [CVE-2026-136041: Missing Authorization Flaw Exposes Webdeclic WPMasterToolKit Management Functions](medium/cve-2026-136041-missing-authorization-flaw-exposes-webdeclic-wpm-7fb541.md)
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
 - [CVE-2026-136370: Missing Authorization in JoomBoost JoomInvoice Lets Unauthenticated Actors Manipulate Quotes and Invoice Emails](medium/cve-2026-136370-missing-authorization-in-joomboost-joominvoice-l-4366f4.md)
+- [CVE-2026-137991: Basic XSS Flaw in SpeedyCache WordPress Plugin Fixed in 1.4.4](medium/cve-2026-137991-basic-xss-flaw-in-speedycache-wordpress-plugin-f-fbe1c1.md)
 - [CVE-2026-138490: Missing Authorization Flaw in FOX woocommerce-currency-switcher](medium/cve-2026-138490-missing-authorization-flaw-in-fox-woocommerce-cu-ff29a1.md)
 - [CVE-2026-138497: Missing Authorization Flaw in Simply Schedule Appointments Plugin Fixed in 1.6.13.13](medium/cve-2026-138497-missing-authorization-flaw-in-simply-schedule-ap-b00dc9.md)
 - [CVE-2026-138513: Missing Authorization Flaw in Sunshine Photo Cart](medium/cve-2026-138513-missing-authorization-flaw-in-sunshine-photo-car-017f2c.md)
