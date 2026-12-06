@@ -105,6 +105,7 @@ News
 - [CVE-2026-81059: Sensitive Information Logged in Dell Secure Connect Gateway – Virtual Edition](low/cve-2026-81059-sensitive-information-logged-in-dell-secure-conne-855753.md)
 - [Linux Kernel md Driver Flaw Lets Crafted v0.90 Superblocks Cause Out-of-Bounds Writes (CVE-2026-139683)](low/linux-kernel-md-driver-flaw-lets-crafted-v0-90-superblocks-cause-6f82d1.md)
 - [McDonald’s Japan App Database Breach: Purchase Histories, IPs and Location Data Exposed — What the Disclosure Leaves Unanswered](low/mcdonald-s-japan-app-database-breach-purchase-histories-ips-and--8320d0.md)
+- [pCloud Pass Login Alerts Trigger Account-Security Review After Conflicting MFA Claims](low/pcloud-pass-login-alerts-trigger-account-security-review-after-c-71bf4e.md)
 - [Zodia Custody Breach Exposes Institutional Client and Employee Contact Data](low/zodia-custody-breach-exposes-institutional-client-and-employee-c-bd1753.md)
 
 ## Informational
