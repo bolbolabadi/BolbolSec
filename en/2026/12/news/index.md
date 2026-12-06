@@ -235,6 +235,7 @@ News
 - [CVE-2026-88713: SSRF in vexa.ai Vexa Exposes Deployment-Internal Hosts Below 0.12.27](low/cve-2026-88713-ssrf-in-vexa-ai-vexa-exposes-deployment-internal--a48bae.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
+- [Sweden’s ChatGPT and Claude Block Targets Shadow AI, Not the Models](low/sweden-s-chatgpt-and-claude-block-targets-shadow-ai-not-the-mode-e6bd6f.md)
 
 ## Informational
 
@@ -256,7 +257,7 @@ News
 - [CISA Flags AI-Accelerated Intrusions Against U.S. Government and Critical Infrastructure](informational/cisa-flags-ai-accelerated-intrusions-against-u-s-government-and--5a39cf.md)
 - [CMMC Phase II Pause Does Not Suspend Defense-Contractor Cybersecurity Duties](informational/cmmc-phase-ii-pause-does-not-suspend-defense-contractor-cybersec-4ed714.md)
 - [CoughingDown Linked to Multi-Year Espionage Campaign Against Russia and Belarus](informational/coughingdown-linked-to-multi-year-espionage-campaign-against-rus-f12dd9.md)
-- [cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208](informational/cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208.md)
+- [CVE-2026-116092 Withdrawn as Unused: No Vulnerability or Affected Products Identified](informational/cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208.md)
 - [CVE-2026-129745: Improper Input Sanitization Enables XSS in GVET Profile Editor](informational/cve-2026-129745-improper-input-sanitization-enables-xss-in-gvet--dd44df.md)
 - [CVE-2026-134842 Appears in Microsoft Security Portal with No Underlying Vulnerability Record](informational/cve-2026-134842-appears-in-microsoft-security-portal-with-no-und-5c61e1.md)
 - [CVE-2026-135114 Rejected Upstream: No Samba Vulnerability Confirmed](informational/cve-2026-135114-rejected-upstream-no-samba-vulnerability-confirm-e23ea7.md)
