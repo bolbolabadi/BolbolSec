@@ -162,6 +162,7 @@
 - [CVE-2026-137773؛ هدایت کاربران به سایت‌های بیرونی در افزونه Quick Download Button](informational/cve-2026-137773-quick-download-button-fd4f0e.md)
 - [CVE-2026-138987؛ اشکال چرخه عمر منابع در درایور media: go7007 هسته Linux](informational/cve-2026-138987-media-go7007-linux-b58fa6.md)
 - [CVE-2026-139011؛ آزادسازی دوباره منابع SATA در هسته لینوکس](informational/cve-2026-139011-sata-3aa327.md)
+- [CVE-2026-139050؛ بررسی نشت نگاشت در درایور ndfc هسته Linux](informational/cve-2026-139050-ndfc-linux-e9681b.md)
 - [CVE-2026-139112؛ انتشار زودهنگام sess_dev در rnbd-srv هسته لینوکس](informational/cve-2026-139112-sess-dev-rnbd-srv-01999b.md)
 - [CVE-2026-139134؛ نشت حافظه در بازسازی پیام‌های MCTP در Linux Linux](informational/cve-2026-139134-mctp-linux-linux-553f26.md)
 - [CVE-2026-139323؛ خرابی نقشه‌های BPF در هسته Linux و خطر توقف بی‌پایان](informational/cve-2026-139323-bpf-linux-163f06.md)
