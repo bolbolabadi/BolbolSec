@@ -254,6 +254,7 @@
 - [اخطار امنیتی برای lede-17.01.3 و CVE-2019-12272؛ چرا فعلاً informational است؟](informational/lede-17-01-3-cve-2019-12272-informational-c08760.md)
 - [فراخوان NSA برای تسریع رمزنگاری پساکوانتومی؛ تهدیدی آینده‌نگر با پیامد‌های خرید سخت‌افزاری](informational/nsa-bacde9.md)
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
+- [گزارش prompt injection در عامل‌های هوش مصنوعی Alibaba Cloud](informational/prompt-injection-alibaba-cloud-4cb316.md)
 - [سه اخطار امنیتی تازه در Qt و libcurl؛ خطر برای پردازش تصویر و اتصال‌های ویندوز](informational/qt-libcurl-22fd10.md)
 - [خواندن دلخواه فایل در WPvivid Plugins Pro؛ تهدیدی واقعی برای حساب‌های کم‌اعتبار](informational/wpvivid-plugins-pro-9038c0.md)
 - [آسیب‌پذیری xdg-email و خطر پیوست پنهان در نشانی‌های mailto](informational/xdg-email-mailto-aacc36.md)
