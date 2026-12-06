@@ -38,6 +38,7 @@
 - [CVE-2026-135496؛ اجرای اسکریپت ذخیره‌شده در افزونه VS Event List وردپرس](medium/cve-2026-135496-vs-event-list-507a8b.md)
 - [تحلیل CVE-2026-135986: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-bdthemes-element-pack-elementor-addons-b6121f.md)
 - [CVE-2026-135989؛ بررسی اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Premium Addons for Elementor](medium/cve-2026-135989-premium-addons-for-elementor-92724f.md)
+- [CVE-2026-136001؛ آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Graphina برای Elementor](medium/cve-2026-136001-graphina-elementor-d6e196.md)
 - [CVE-2026-136023؛ اسکریپت‌نویسی بین‌سایتی در پلاگین Motov.net Ebook Store](medium/cve-2026-136023-motov-net-ebook-store-e97f1d.md)
 - [CVE-2026-136039؛ ضعف سطح‌بندی دسترسی در افزونه Codection Products Restricted Users for WooCommerce](medium/cve-2026-136039-codection-products-restricted-users-for-woocomme-3817be.md)
 - [CVE-2026-136041: آسیب‌پذیری نبود سطح‌بندی دسترسی در افزونه WPMasterToolKit وردپرس](medium/cve-2026-136041-wpmastertoolkit-6bed37.md)
