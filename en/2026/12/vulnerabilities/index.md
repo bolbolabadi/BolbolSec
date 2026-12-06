@@ -164,6 +164,7 @@ Vulnerabilities
 - [CVE-2026-139134: Linux Kernel MCTP Reassembly Memory Leak](informational/cve-2026-139134-linux-kernel-mctp-reassembly-memory-leak-47c08e.md)
 - [CVE-2026-139360: Linux Kernel spi: omap2-mcspi Driver Ignores DMA Setup Failures on TI OMAP2 SoCs](informational/cve-2026-139360-linux-kernel-spi-omap2-mcspi-driver-ignores-dma--941143.md)
 - [CVE-2026-139386: Linux Kernel us16x08 Mixer Indexing Flaw Assessed Low Risk](informational/cve-2026-139386-linux-kernel-us16x08-mixer-indexing-flaw-assesse-6f7844.md)
+- [CVE-2026-139430: Linux Kernel btrfs Log-Replay Logic Bug Can Leave Replayed Extents Unallocated](informational/cve-2026-139430-linux-kernel-btrfs-log-replay-logic-bug-can-leav-8e7fd1.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
 - [CVE-2026-139741: Linux Kernel `at_hdmac` Use-After-Free in DMA Cleanup](informational/cve-2026-139741-linux-kernel-at-hdmac-use-after-free-in-dma-clea-1cd13b.md)
