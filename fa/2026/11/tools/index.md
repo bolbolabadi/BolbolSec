@@ -7,5 +7,6 @@
 - [Azur3Alph4؛ ابزار پس از نفوذ برای گسترش دسترسی در Azure](informational/azur3alph4-azure-f8d2df.md)
 - [hashcat v8.1.0 و افزایش سرعت شکستن رمز‌های نشت‌کرده](informational/hashcat-v8-1-0-414f5c.md)
 - [Maigret؛ جست‌وجوی هویت دیجیتال با یک نام کاربری](informational/maigret-d1755d.md)
+- [SRTQuickLook؛ پیش‌نمایش زیرنویس در macOS و نکته‌ای مهم درباره شناسایی فایل](informational/srtquicklook-macos-a11577.md)
 - [دور زدن کنترل‌های TLS در برنامه‌های موبایل با Frida و APK پچ‌شده](informational/tls-frida-apk-0ba81a.md)
 - [Zen؛ ابزار جمع‌آوری ایمیل‌های عمومی در GitHub و خطر سوءاستفاده از داده‌ها](informational/zen-github-b1fff0.md)
