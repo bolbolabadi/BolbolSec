@@ -211,6 +211,7 @@
 - [CVE-2026-90852؛ وقتی یک شناسهٔ تازه بدون شرح فنی منتشر می‌شود](informational/cve-2026-90852-6b4b5a.md)
 - [CVE-2026-99937: آسیب‌پذیری هسته لینوکس در مسیر SCSI UFS BSG](informational/cve-2026-99937-scsi-ufs-bsg-aa67ef.md)
 - [منفعت مشروع زیر ذره‌بین EDPB: راهنمای جدید و کاربرد آن برای سازمان‌ها](informational/edpb-31a1f5.md)
+- [FBI Countershift؛ آمادگی برای مهاجمانی که در کمتر از سه ساعت دسترسی می‌گیرند](informational/fbi-countershift-7ad050.md)
 - [GHSA-RG63-G45R-JC58؛ رکوردی اطلاعاتی با جزئیات فنی ناکافی](informational/ghsa-rg63-g45r-jc58-f935f4.md)
 - [اخطار امنیتی برای lede-17.01.3 و CVE-2019-12272؛ چرا فعلاً informational است؟](informational/lede-17-01-3-cve-2019-12272-informational-c08760.md)
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
