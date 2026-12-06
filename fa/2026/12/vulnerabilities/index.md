@@ -121,6 +121,7 @@
 - [CVE-2026-145662؛ افشای داده از داخل شبکه با آسیب‌پذیری SSRF در BaaRai ARTEX](medium/cve-2026-145662-ssrf-baarai-artex-68fe8e.md)
 - [CVE-2026-145665؛ بمب فشرده‌سازی، فضای دیسک pyLoad را پر می‌کند](medium/cve-2026-145665-pyload-cee758.md)
 - [CVE-2026-145666: دور زدن محافظ SSRF در pyLoad از راه SafeAiaChaser](medium/cve-2026-145666-ssrf-pyload-safeaiachaser-d4bae3.md)
+- [CVE-2026-145821: دور زدن کنترل پیشوند در Sim و افشای فایل‌های خصوصی Azure Blob](medium/cve-2026-145821-sim-azure-blob-342ce4.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-59379؛ هدایت پاسخ‌های Spring WS به مقصد‌های داخلی](medium/cve-2026-59379-spring-ws-9b6dbd.md)
 - [آسیب‌پذیری CVE-2026-59394 در Spring Framework؛ وقتی حذف اسلش، کاربر را به دامنه مهاجم می‌برد](medium/cve-2026-59394-spring-framework-61c147.md)
