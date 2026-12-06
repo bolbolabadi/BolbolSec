@@ -411,6 +411,7 @@ News
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Propaganda Defacement Hits DTEK's Kyiv Outage Website During Ongoing Blackouts](informational/propaganda-defacement-hits-dtek-s-kyiv-outage-website-during-ong-0d76ea.md)
+- [Roblox Anti-Cheat Warnings Can Masquerade as Windows Notifications](informational/roblox-anti-cheat-warnings-can-masquerade-as-windows-notificatio-403956.md)
 - [Signal or Noise? Reading the Techevonquer Cloud Security Engineer Program Announcement](informational/signal-or-noise-reading-the-techevonquer-cloud-security-engineer-08db78.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
