@@ -241,6 +241,7 @@
 - [Volant Manticore و در پشتی KuboShell: جاسوسی سایبری با اتکا به IPFS](informational/volant-manticore-kuboshell-ipfs-78ff85.md)
 - [کمپین WeaveLotus؛ جاسوسی سایبری هدفمند در قلب جغرافیایی جنوب شرق آسیا](informational/weavelotus-653784.md)
 - [انتقال درایورهای وای‌فای Windows 11 به حالت کاربر؛ کاهش خطر کرش هسته](informational/windows-11-b1da4c.md)
+- [چرا Windows 11 File Explorer مدام «در حال بارگذاری» می‌ماند؟](informational/windows-11-file-explorer-d9a288.md)
 - [مایکروسافت Windows 12 را در Infinity نگه داشت؛ تمرکز روی پایداری Windows 11](informational/windows-12-infinity-windows-11-4b38fb.md)
 - [Windows Server 2028 و اختیاری‌شدن WoW64؛ کاهش سطح حمله با ریسک شکست سازگاری](informational/windows-server-2028-wow64-a032e9.md)
 - [در پشتی در افزونههای WP Connect؛ خطر اجرای فرمان بدون ورود به وردپرس](informational/wp-connect-129a39.md)
