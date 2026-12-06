@@ -250,6 +250,7 @@ News
 - [Anatomy of an Empty OSV Bulletin: CGA-JP76-HPQ9-73PG Offers No Vulnerability Signal](informational/anatomy-of-an-empty-osv-bulletin-cga-jp76-hpq9-73pg-offers-no-vu-a55974.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Anthropic’s Theoretical Cryptography Research Sparks RSA-2048 False Alarm](informational/anthropic-s-theoretical-cryptography-research-sparks-rsa-2048-fa-2eafe7.md)
+- [ARTE Breach Exposes 576,724 Accounts, Raising Credential Reuse Concerns](informational/arte-breach-exposes-576-724-accounts-raising-credential-reuse-co-e35625.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
 - [AT&T as Surveillance-as-a-Service: Inside the ICE Contract Built on Hemisphere's Shadow](informational/at-t-as-surveillance-as-a-service-inside-the-ice-contract-built--7803e4.md)
 - [CaptiveCrunch Campaign Abuses Hotel and Conference Wi-Fi Portals](informational/captivecrunch-campaign-abuses-hotel-and-conference-wi-fi-portals-2ecf45.md)
