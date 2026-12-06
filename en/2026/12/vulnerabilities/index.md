@@ -148,6 +148,7 @@ Vulnerabilities
 - [CVE-2026-139360: Linux Kernel spi: omap2-mcspi Driver Ignores DMA Setup Failures on TI OMAP2 SoCs](informational/cve-2026-139360-linux-kernel-spi-omap2-mcspi-driver-ignores-dma--941143.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
+- [CVE-2026-141073 Withdrawn as Not a Valid Vulnerability](informational/cve-2026-141073-withdrawn-as-not-a-valid-vulnerability-5281f5.md)
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
 - [CVE-2026-143094: Linux kernel Tegra QSPI DMA mapping leak threatens availability](informational/cve-2026-143094-linux-kernel-tegra-qspi-dma-mapping-leak-threate-a6f5d8.md)
 - [CVE-2026-143116: Linux cgroup v1 Freezer Can Leave Exiting Tasks Permanently Frozen](informational/cve-2026-143116-linux-cgroup-v1-freezer-can-leave-exiting-tasks--da96d9.md)
