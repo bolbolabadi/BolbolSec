@@ -217,6 +217,7 @@
 - [CVE-2026-141073 رد شد؛ آیا واقعاً آسیب‌پذیری معتبری وجود دارد؟](informational/cve-2026-141073-6038ff.md)
 - [CVE-2026-142797؛ خطر استفاده پس از آزادسازی در درایور media: s5p-mfc هسته لینوکس](informational/cve-2026-142797-media-s5p-mfc-664070.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
+- [CVE-2026-142829؛ اشکال کم‌اثر در مدیریت payload نمایشگر AMD در هسته لینوکس](informational/cve-2026-142829-payload-amd-71f23d.md)
 - [CVE-2026-143094؛ نشت نگاشت DMA در درایور QSPI هسته Linux](informational/cve-2026-143094-dma-qspi-linux-091a9c.md)
 - [CVE-2026-143104؛ ناهماهنگی حالت GCS در هسته لینوکس روی arm64](informational/cve-2026-143104-gcs-arm64-b0267c.md)
 - [CVE-2026-143116؛ فرایند Linux پس از thaw همچنان frozen می‌ماند](informational/cve-2026-143116-linux-thaw-frozen-efbb20.md)
