@@ -158,6 +158,7 @@
 - [CVE-2026-145491: دور زدن فهرست سیاه منابع خوشه‌ای در Argo CD با هوک‌های حذف](low/cve-2026-145491-argo-cd-4f914f.md)
 - [CVE-2026-145577: دور زدن SQLite Authorizer با انتقال داده بین جدول‌ها](low/cve-2026-145577-sqlite-authorizer-750d9f.md)
 - [CVE-2026-59441؛ تطبیق پیشوندی بسته و deserialization در Kafka Binder](low/cve-2026-59441-deserialization-kafka-binder-17da07.md)
+- [CVE-2026-81134؛ آسیب‌پذیری تزریق آرگومان در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81134-dell-secure-connect-gateway-virtual-edition-9c9dca.md)
 - [CVE-2026-81222؛ ضعف اعتبارسنجی گواهی در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-fa8a6a.md)
 - [افشای اطلاعات احراز هویت پراکسی در undici با CVE-2026-144348](low/undici-cve-2026-144348-863088.md)
 
