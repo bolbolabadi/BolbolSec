@@ -18,6 +18,7 @@
 - [CVE-2026-105418: اشاره‌گر NULL در لایه SocketCAN پروژه Zephyr و ریست کرنل](medium/cve-2026-105418-null-socketcan-zephyr-eee2fe.md)
 - [CVE-2026-115976: آسیب‌پذیری تزریق SQL ذخیره‌شده در تنظیم مرتب‌سازی container در dotCMS](medium/cve-2026-115976-sql-container-dotcms-7cc50c.md)
 - [CVE-2026-115984: یک پورتلت، هفت خطر؛ دور زدن کنترل دسترسی در dotCMS](medium/cve-2026-115984-dotcms-d30990.md)
+- [CVE-2026-115987؛ آسیب‌پذیری XSS بازتابی در dotCMS که session مدیر را هدف می‌گیرد](medium/cve-2026-115987-xss-dotcms-session-b2fa9e.md)
 - [CVE-2026-126116؛ دور زدن سطح‌بندی دسترسی در dotCMS از مسیر /api/js](medium/cve-2026-126116-dotcms-api-js-1c6165.md)
 - [آسیب‌پذیری CVE-2026-126925 در سرویس NIM محصولات IBM AIX و VIOS؛ دور زدن کنترل سطح دسترسی با گواهی کلاینت معتبر](medium/cve-2026-126925-nim-ibm-aix-vios-7852e8.md)
 - [CVE-2026-129981؛ خطر اشتراک داده کهنه در cache مشترک undici](medium/cve-2026-129981-cache-undici-8da39a.md)
