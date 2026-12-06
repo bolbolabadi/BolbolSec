@@ -386,6 +386,7 @@
 - [سی‌است جدید DeepSeek و ریسک انتشار مدل‌های open-weight](informational/deepseek-open-weight-ca9e57.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
+- [اعلان‌های جعلی از File Explorer: نقد ماژول ضدتقلب Hyperion در Roblox](informational/file-explorer-hyperion-roblox-b74471.md)
 - [بن‌بست در درایور garmin_gps کرنل لینوکس؛ CVE-2026-142993 یک وصله پایداری است، نه یک حمله](informational/garmin-gps-cve-2026-142993-9e3b5e.md)
 - [ارزیابی اخطار امنیتی GHSA-VP89-2QRG-8FWC برای بسته gitlab-rails-ce](informational/ghsa-vp89-2qrg-8fwc-gitlab-rails-ce-9006bf.md)
 - [پایان پشتیبانی سه ابزار قدیمی Gmail در ژانویه ۲۰۲۷](informational/gmail-adbec8.md)
