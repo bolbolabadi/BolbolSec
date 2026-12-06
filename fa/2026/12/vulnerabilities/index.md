@@ -82,6 +82,7 @@
 - [CVE-2026-142217: آسیب‌پذیری پیچش امضای XML در کتابخانه IdentityPython pysaml2](medium/cve-2026-142217-xml-identitypython-pysaml2-1d33de.md)
 - [CVE-2026-142232؛ مصرف کنترل‌نشده حافظه در quinn-proto](medium/cve-2026-142232-quinn-proto-db13a3.md)
 - [CVE-2026-142236؛ افشای توکن Seqera Platform در Nextflow از راه مسابقه زمانی](medium/cve-2026-142236-seqera-platform-nextflow-3723f1.md)
+- [CVE-2026-142293؛ اسکریپت‌نویسی بین‌سایتی در Jackett چگونه از راه توضیحات release فعال می‌شود؟](medium/cve-2026-142293-jackett-release-04faee.md)
 - [CVE-2026-142418؛ بررسی دور زدن احراز هویت در Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-drupal-two-factor-authentication-tfa-passwordles-1da0f1.md)
 - [CVE-2026-142457: رشد نامحدود حافظه در Netty با چند خط HTTP معتبر](medium/cve-2026-142457-netty-http-b87df1.md)
 - [CVE-2026-142497: بن‌بست در libheif هنگام رمزگشایی HEIF grid — خطر انکار سرویس برای پردازش تصویر](medium/cve-2026-142497-libheif-heif-grid-4805f2.md)
