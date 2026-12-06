@@ -103,6 +103,7 @@ Vulnerabilities
 - [CVE-2026-145029: SiYuan Reader Role Can Trigger API Resource Exhaustion](medium/cve-2026-145029-siyuan-reader-role-can-trigger-api-resource-exha-1caf48.md)
 - [CVE-2026-145030: Unauthenticated XSS in WWBN AVideo YPTSocket Plugin via WebSocket Token Manipulation](medium/cve-2026-145030-unauthenticated-xss-in-wwbn-avideo-yptsocket-plu-7460f9.md)
 - [CVE-2026-145056: SiYuan Reader Information Disclosure via Block API](medium/cve-2026-145056-siyuan-reader-information-disclosure-via-block-a-efcb4f.md)
+- [CVE-2026-145070: SurrealDB Stale Sessions Can Recreate Dropped Namespaces](medium/cve-2026-145070-surrealdb-stale-sessions-can-recreate-dropped-na-a291d0.md)
 - [CVE-2026-145098: SQL Injection in itsourcecode Restaurant Management System 1.0](medium/cve-2026-145098-sql-injection-in-itsourcecode-restaurant-managem-960739.md)
 - [CVE-2026-145175: Reflected XSS in OpenCATS Questionnaire Rendering](medium/cve-2026-145175-reflected-xss-in-opencats-questionnaire-renderin-7fa322.md)
 - [CVE-2026-145492: CRLF Injection Enables Multipart Field Smuggling in form-data](medium/cve-2026-145492-crlf-injection-enables-multipart-field-smuggling-bc5ac0.md)
