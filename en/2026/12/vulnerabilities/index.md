@@ -160,6 +160,7 @@ Vulnerabilities
 - [CVE-2026-139121: Linux kernel blk-mq teardown race can orphan hardware contexts during concurrent queue reconfiguration](informational/cve-2026-139121-linux-kernel-blk-mq-teardown-race-can-orphan-har-8b1240.md)
 - [CVE-2026-139134: Linux Kernel MCTP Reassembly Memory Leak](informational/cve-2026-139134-linux-kernel-mctp-reassembly-memory-leak-47c08e.md)
 - [CVE-2026-139360: Linux Kernel spi: omap2-mcspi Driver Ignores DMA Setup Failures on TI OMAP2 SoCs](informational/cve-2026-139360-linux-kernel-spi-omap2-mcspi-driver-ignores-dma--941143.md)
+- [CVE-2026-139386: Linux Kernel us16x08 Mixer Indexing Flaw Assessed Low Risk](informational/cve-2026-139386-linux-kernel-us16x08-mixer-indexing-flaw-assesse-6f7844.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
 - [CVE-2026-141073 Withdrawn as Not a Valid Vulnerability](informational/cve-2026-141073-withdrawn-as-not-a-valid-vulnerability-5281f5.md)
