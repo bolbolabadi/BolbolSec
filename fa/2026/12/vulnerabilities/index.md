@@ -71,6 +71,7 @@
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
 - [CVE-2026-142946؛ استفاده پس از آزادسازی در راه‌انداز صوتی ASoC برای AMD ACP و ES8336](medium/cve-2026-142946-asoc-amd-acp-es8336-b9e5bc.md)
 - [CVE-2026-143254 — نشت حسابداری حافظه در CALIPSO هسته لینوکس و ریسک انکار سرویس روی listenerهای IPv6](medium/cve-2026-143254-calipso-listener-ipv6-2c9848.md)
+- [CVE-2026-143313؛ رقابت زمانی RCU در زیرساخت Bluetooth هسته Linux](medium/cve-2026-143313-rcu-bluetooth-linux-b40579.md)
 - [CVE-2026-143455؛ اشاره‌گر NULL در governor حرارتی Linux kernel](medium/cve-2026-143455-null-governor-linux-kernel-39dcbd.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
 - [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
