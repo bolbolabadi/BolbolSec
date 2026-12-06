@@ -7,3 +7,4 @@
 - [CodeFlow؛ وقتی ابزار تحلیل کد، خودش هم یک اسکنر امنیتی دارد](informational/codeflow-8b0f33.md)
 - [ابزار cookiescanner؛ بررسی ساده و یکدست پیکربندی کوکی‌ها در چند وب‌سرور](informational/cookiescanner-f8cb8a.md)
 - [بررسی امنیتی scrcpy v5.0.1؛ هشدار واقعی یا فقط معرفی ابزار؟](informational/scrcpy-v5-0-1-1de9ec.md)
+- [بررسی tracy برای کشف اسکریپت‌نویسی بین‌سایتی در وب‌اپلیکیشن‌ها](informational/tracy-4c8de3.md)
