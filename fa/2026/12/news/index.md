@@ -258,6 +258,7 @@
 ## اطلاع‌رسانی
 
 - [نفوذ به 1Password از درِ گیت‌هاب؛ رمز‌های شما امن ماند، ولی زنجیره تأمین نه](informational/1password-936743.md)
+- [معرفی Agentic Investigations در Doppel؛ خودکارسازی تحقیقات URL مشکوک](informational/agentic-investigations-doppel-url-4985ce.md)
 - [پیش از گسترش هارنس AppSec: هزینه‌های پنهان هوش مصنوعی و اهمیت بازبینی انسانی](informational/appsec-74f456.md)
 - [نشت داده ARTE؛ خطر اصلی برای حساب‌هایی با رمز‌های تکراری](informational/arte-bfab1b.md)
 - [پس از برچیده‌شدن ARTEX، کنسول‌های تازه چه معنایی برای امنیت دارند؟](informational/artex-1eb84c.md)
