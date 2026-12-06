@@ -32,6 +32,7 @@ Vulnerabilities
 - [CVE-2026-115987: Reflected XSS in dotCMS Rules Include Endpoint](medium/cve-2026-115987-reflected-xss-in-dotcms-rules-include-endpoint-2f87c5.md)
 - [CVE-2026-120106: Stored XSS in dotCMS Legacy Content Preview](medium/cve-2026-120106-stored-xss-in-dotcms-legacy-content-preview-f3995c.md)
 - [CVE-2026-120768: dotCMS Legacy Translation Endpoint Leaks Metadata on Restricted Contentlets](medium/cve-2026-120768-dotcms-legacy-translation-endpoint-leaks-metadat-1e6147.md)
+- [CVE-2026-124956: Improper Validation of BLE Commands on Logitech Room Devices Enables Request Forgery](medium/cve-2026-124956-improper-validation-of-ble-commands-on-logitech--4d9b0e.md)
 - [CVE-2026-126116: dotCMS /api/js Module Loader Reads Cross-Site JavaScript Modules with System Privileges](medium/cve-2026-126116-dotcms-api-js-module-loader-reads-cross-site-jav-679917.md)
 - [CVE-2026-126117: dotCMS Edit Mode Anywhere Proxy SSRF Exposes Internal Requests and Page Data](medium/cve-2026-126117-dotcms-edit-mode-anywhere-proxy-ssrf-exposes-int-3ffcd8.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
