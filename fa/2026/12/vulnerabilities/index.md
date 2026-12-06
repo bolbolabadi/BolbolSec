@@ -34,6 +34,7 @@
 - [CVE-2026-134967؛ کنترل دسترسی ناکافی در LearnPress و خطر دست‌کاری سطح‌های امنیتی](medium/cve-2026-134967-learnpress-f3ddd0.md)
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
 - [CVE-2026-135014: ضعف XSS در افزونه‌ی LA-Studio Element Kit برای Elementor](medium/cve-2026-135014-xss-la-studio-element-kit-elementor-05c569.md)
+- [CVE-2026-135496؛ اجرای اسکریپت ذخیره‌شده در افزونه VS Event List وردپرس](medium/cve-2026-135496-vs-event-list-507a8b.md)
 - [تحلیل CVE-2026-135986: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-bdthemes-element-pack-elementor-addons-b6121f.md)
 - [CVE-2026-135989؛ بررسی اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Premium Addons for Elementor](medium/cve-2026-135989-premium-addons-for-elementor-92724f.md)
 - [CVE-2026-136023؛ اسکریپت‌نویسی بین‌سایتی در پلاگین Motov.net Ebook Store](medium/cve-2026-136023-motov-net-ebook-store-e97f1d.md)
