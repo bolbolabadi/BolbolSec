@@ -135,6 +135,7 @@ Vulnerabilities
 ## Low
 
 - [CVE-2026-132113: Missing Authorization in dotCMS Legacy Content Import Leaks CSV Template Schemas](low/cve-2026-132113-missing-authorization-in-dotcms-legacy-content-i-5b2c24.md)
+- [CVE-2026-141320: Metapi IP Allowlist Bypass via Spoofed X-Forwarded-For Header](low/cve-2026-141320-metapi-ip-allowlist-bypass-via-spoofed-x-forward-04bead.md)
 - [CVE-2026-142330: Mixpost OAuth CSRF Can Link an Attacker-Controlled Social Account](low/cve-2026-142330-mixpost-oauth-csrf-can-link-an-attacker-controll-8048bd.md)
 - [CVE-2026-142498: Heap Out-of-Bounds Read in libheif AOM and x265 Encoder Paths](low/cve-2026-142498-heap-out-of-bounds-read-in-libheif-aom-and-x265--bfd8d3.md)
 - [CVE-2026-142626: Laravel Markdown Mail Escaping Bypass in Precompiled Views](low/cve-2026-142626-laravel-markdown-mail-escaping-bypass-in-precomp-434ad8.md)
