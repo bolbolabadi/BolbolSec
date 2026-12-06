@@ -195,6 +195,7 @@
 - [سایه تردید بر آسمان بادی سوزلون؛ رخداد سایبری در بزرگ‌ترین سازنده توربین بادی هند](informational/item-ddb12b.md)
 - [راهنمای خرید ۱۲ سرویس پایش وب تاریک برای سال ۲۰۲۶؛ کدام سرویس واقعاً به‌دردتان می‌خورد؟](informational/item-e34b89.md)
 - [دو استریم‌دکک برای کنترل زنده خانه هوشمند](informational/item-f2d6ca.md)
+- [پیام تأیید محیط: نشانه‌ای برای ارزیابی، نه اثبات یک حمله سایبری](informational/item-f4a515.md)
 - [فراتر از آزمون نفوذ سالانه: ساخت برنامه امنیت تهاجمی پیوسته](informational/item-fb7e46.md)
 - [آزمون بدافزار علیه Microsoft Defender؛ چرا صفحه هشدار خالی کافی نیست؟](informational/microsoft-defender-a40000.md)
 - [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
