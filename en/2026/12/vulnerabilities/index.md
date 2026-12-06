@@ -163,6 +163,7 @@ Vulnerabilities
 - [CVE-2026-137773: Quick Download Button WordPress Plugin Open Redirect](informational/cve-2026-137773-quick-download-button-wordpress-plugin-open-redi-378333.md)
 - [CVE-2026-138987: Linux go7007 Driver Fixes Incomplete USB Probe Cleanup](informational/cve-2026-138987-linux-go7007-driver-fixes-incomplete-usb-probe-c-b915a9.md)
 - [CVE-2026-139011: Linux Kernel libata Flaw Can Release SATA Host Resources Twice](informational/cve-2026-139011-linux-kernel-libata-flaw-can-release-sata-host-r-5f7942.md)
+- [CVE-2026-139050: Linux Kernel ndfc Driver Mapping Leak](informational/cve-2026-139050-linux-kernel-ndfc-driver-mapping-leak-9942ec.md)
 - [CVE-2026-139112: Linux rnbd-srv Race Condition Can Expose an Incompletely Initialized Session Object](informational/cve-2026-139112-linux-rnbd-srv-race-condition-can-expose-an-inco-0a76c0.md)
 - [CVE-2026-139121: Linux kernel blk-mq teardown race can orphan hardware contexts during concurrent queue reconfiguration](informational/cve-2026-139121-linux-kernel-blk-mq-teardown-race-can-orphan-har-8b1240.md)
 - [CVE-2026-139134: Linux Kernel MCTP Reassembly Memory Leak](informational/cve-2026-139134-linux-kernel-mctp-reassembly-memory-leak-47c08e.md)
