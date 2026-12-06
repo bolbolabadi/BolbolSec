@@ -44,6 +44,7 @@
 - [رخداد NEXCOL کانادا؛ ۱۲۵ هزار سند صادراتی در معرض دسترسی غیرمجاز](high/nexcol-3b59d6.md)
 - [PavokwiLoader؛ مرورگر پنهان، سرقت نشست و خطر اجرای فرمان روی ویندوز](high/pavokwiloader-e50552.md)
 - [کمپین React2Keys؛ سرقت گسترده اعتبارنامه‌ها از طریق React2Shell در Next.js](high/react2keys-react2shell-next-js-91a4ea.md)
+- [بدافزار اندرویدی TZRat؛ نظارت مخفیانه بر گوشی‌ها در رومانی و امارات](high/tzrat-09ea6c.md)
 - [UltraMob؛ جاسوسی تجاری گوشی با پوشش رسمی App Store](high/ultramob-app-store-5a5b7f.md)
 
 ## متوسط
