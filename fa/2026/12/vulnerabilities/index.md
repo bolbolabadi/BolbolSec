@@ -85,6 +85,7 @@
 - [CVE-2026-145568؛ دور زدن پالایش CSS در rhukster dom-sanitizer و افشای داده مرورگر](medium/cve-2026-145568-css-rhukster-dom-sanitizer-9f33d0.md)
 - [CVE-2026-145569: دور زدن اعتبارسنجی نام بسته در lockfile-lint-api و خطر حمله زنجیره تأمین در npm](medium/cve-2026-145569-lockfile-lint-api-npm-bc44af.md)
 - [CVE-2026-145662؛ افشای داده از داخل شبکه با آسیب‌پذیری SSRF در BaaRai ARTEX](medium/cve-2026-145662-ssrf-baarai-artex-68fe8e.md)
+- [CVE-2026-145665؛ بمب فشرده‌سازی، فضای دیسک pyLoad را پر می‌کند](medium/cve-2026-145665-pyload-cee758.md)
 - [CVE-2026-81132؛ آسیب‌پذیری تزریق فرمان در Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-dell-secure-connect-gateway-virtual-edition-706955.md)
 - [آسیب‌پذیری CVE-2026-81150 در Dell Secure Connect Gateway؛ Path Traversal محلی با دسترسی به فایل‌سیستم](medium/cve-2026-81150-dell-secure-connect-gateway-path-traversal-ebbada.md)
 - [CVE-2026-81230: تزریق اسکریپت در Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81230-dell-secure-connect-gateway-virtual-edition-488acc.md)
