@@ -162,6 +162,7 @@
 - [CVE-2024-12224: خطر جعل نام میزبان در کتابخانه idna](informational/cve-2024-12224-idna-1143eb.md)
 - [CVE-2026-100016؛ بررسی سرریز بافر در ALSA Compress هسته لینوکس](informational/cve-2026-100016-alsa-compress-175dfd.md)
 - [CVE-2026-100097: خرابی فایل quota و Deadlock در درایور f2fs لینوکس با بلوک‌های بزرگ‌تر از 4KB](informational/cve-2026-100097-quota-deadlock-f2fs-4kb-7eae18.md)
+- [CVE-2026-111944؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Custom CSS and JS](informational/cve-2026-111944-custom-css-and-js-e303d3.md)
 - [CVE-2026-118968: آسیب‌پذیری انکار سرویس در رمزگشایی WAV در Qt Multimedia](informational/cve-2026-118968-wav-qt-multimedia-5aa648.md)
 - [CVE-2026-119782؛ خطر دسترسی مهمان به حافظه آزاد‌شده در Xen](informational/cve-2026-119782-xen-736c25.md)
 - [CVE-2026-135074: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در پرداخت Apache OFBiz](informational/cve-2026-135074-apache-ofbiz-a4f669.md)
