@@ -94,6 +94,7 @@ Vulnerabilities
 - [CVE-2026-143113: Linux Kernel CAAM Driver Flaw Enables Out-of-Bounds Write via Malformed RSA CRT Keys](low/cve-2026-143113-linux-kernel-caam-driver-flaw-enables-out-of-bou-a69fc6.md)
 - [CVE-2026-143427: Linux ksmbd DACL Out-of-Bounds Read Remains Low Risk](low/cve-2026-143427-linux-ksmbd-dacl-out-of-bounds-read-remains-low--f76f89.md)
 - [CVE-2026-143459: Linux Kernel ACPI PCIe Error Logging Flaw](low/cve-2026-143459-linux-kernel-acpi-pcie-error-logging-flaw-d4f159.md)
+- [CVE-2026-144352: filelock ReadWriteLock Synchronization Flaw](low/cve-2026-144352-filelock-readwritelock-synchronization-flaw-25caa7.md)
 - [CVE-2026-145491: Argo CD Authorization Bypass Lets Repository Contributors Evade clusterResourceBlacklist via generateName Delete Hooks](low/cve-2026-145491-argo-cd-authorization-bypass-lets-repository-con-618465.md)
 - [Linux Kernel CVE-2026-139409: Missing IRQ Validation in comedi dt2814 Driver Enables Kernel Use-After-Free](low/linux-kernel-cve-2026-139409-missing-irq-validation-in-comedi-dt-0a0369.md)
 
