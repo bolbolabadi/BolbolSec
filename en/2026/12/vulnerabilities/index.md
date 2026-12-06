@@ -168,6 +168,7 @@ Vulnerabilities
 - [CVE-2026-139554: Linux Kernel AMDGPU User-Queue Reads WPTR from Wrong Buffer Offset](informational/cve-2026-139554-linux-kernel-amdgpu-user-queue-reads-wptr-from-w-83189b.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
+- [CVE-2026-139736: Linux ath12k Driver Fixes IRQ Resource Leak During Probe Failures](informational/cve-2026-139736-linux-ath12k-driver-fixes-irq-resource-leak-duri-6a737b.md)
 - [CVE-2026-139741: Linux Kernel `at_hdmac` Use-After-Free in DMA Cleanup](informational/cve-2026-139741-linux-kernel-at-hdmac-use-after-free-in-dma-clea-1cd13b.md)
 - [CVE-2026-141073 Withdrawn as Not a Valid Vulnerability](informational/cve-2026-141073-withdrawn-as-not-a-valid-vulnerability-5281f5.md)
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
