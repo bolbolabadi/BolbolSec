@@ -21,6 +21,7 @@ Vulnerabilities
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-131646: Stored XSS in Events Manager for WordPress](medium/cve-2026-131646-stored-xss-in-events-manager-for-wordpress-2a021f.md)
+- [CVE-2026-132105: dotCMS $crypt Authorization Flaw Exposes Company-Key Secrets](medium/cve-2026-132105-dotcms-crypt-authorization-flaw-exposes-company--8f82c1.md)
 - [CVE-2026-134940: Sensitive Data Exposure in Arraytics Booktics](medium/cve-2026-134940-sensitive-data-exposure-in-arraytics-booktics-82d959.md)
 - [CVE-2026-134967: LearnPress Authorization Flaw Affects Versions Before 4.5.1](medium/cve-2026-134967-learnpress-authorization-flaw-affects-versions-b-3e7de1.md)
 - [CVE-2026-135007: Missing Authorization in LA-Studio Element Kit for Elementor](medium/cve-2026-135007-missing-authorization-in-la-studio-element-kit-f-649dcd.md)
