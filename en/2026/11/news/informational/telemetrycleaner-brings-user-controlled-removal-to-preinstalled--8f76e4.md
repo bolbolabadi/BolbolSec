@@ -1,0 +1,9 @@
+# TelemetryCleaner Brings User-Controlled Removal to Preinstalled Carrier Telemetry on Chinese-Market Android Devices
+
+![TelemetryCleaner Brings User-Controlled Removal to Preinstalled Carrier Telemetry on Chinese-Market Android Devices](telemetrycleaner-brings-user-controlled-removal-to-preinstalled--8f76e4.png)
+
+TelemetryCleaner is a new open-source Android utility that detects, inspects, and reversibly removes known carrier-related preinstalled components on selected Chinese-market Android phones without Root, using Shizuku or Dhizuku authorization. The underlying issue is not a software vulnerability but a privacy and transparency concern: certain operator components run with preinstalled privileges, lack normal launcher icons, cannot be uninstalled through standard package management, and are reported to collect and upload phone numbers, device and SIM identifiers, geolocation, base-station data, installed-application lists, and per-application traffic statistics. The tool supports Android 10 and later, preserves the original system-partition packages so removals can be undone, and gained close to 3,800 GitHub stars within roughly half a month of its 11 November launch. Because removal can affect carrier-dependent functions such as handset activation, registration, and network operations, scanning first and keeping a restore path open remain the sensible approach.
+
+[Full story](https://bolbolabadi.ir/en/news-article.php?slug=telemetrycleaner-brings-user-controlled-removal-to-preinstalled--8f76e4)
+
+#Android #TelemetryCleaner #PreinstalledApps #Privacy #Shizuku #CarrierTelemetry
