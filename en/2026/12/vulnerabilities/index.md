@@ -154,6 +154,7 @@ Vulnerabilities
 - [CVE-2026-143128: Linux Kernel Use-After-Free and NULL Pointer Dereference in Network Namespace Teardown](informational/cve-2026-143128-linux-kernel-use-after-free-and-null-pointer-der-021000.md)
 - [CVE-2026-143170: Linux Kernel mm/page_alloc Race Condition Can Stall Memory Hot-Offline](informational/cve-2026-143170-linux-kernel-mm-page-alloc-race-condition-can-st-543190.md)
 - [CVE-2026-143205: Linux Kernel GUE GRO Packet-Mixing Flaw](informational/cve-2026-143205-linux-kernel-gue-gro-packet-mixing-flaw-02e16d.md)
+- [CVE-2026-143248: Linux kernel drm/xe stale BO mapping vulnerability](informational/cve-2026-143248-linux-kernel-drm-xe-stale-bo-mapping-vulnerabili-614a52.md)
 - [CVE-2026-143252: Linux Kernel Tracing/Probes Trace-Record Overwrite Risk](informational/cve-2026-143252-linux-kernel-tracing-probes-trace-record-overwri-e3cede.md)
 - [CVE-2026-143255: Linux Kernel Netlink Locking Flaw Lets Unprivileged Users Trigger Deadlock](informational/cve-2026-143255-linux-kernel-netlink-locking-flaw-lets-unprivile-1caf7d.md)
 - [CVE-2026-143260: Linux AMD IBS Perf Subsystem Kernel Address Leak](informational/cve-2026-143260-linux-amd-ibs-perf-subsystem-kernel-address-leak-6aaeeb.md)
