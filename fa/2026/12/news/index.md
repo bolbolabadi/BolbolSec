@@ -391,6 +391,7 @@
 - [مدل‌های GGUF پرطرفدارتر شدند؛ این رتبه‌بندی چه چیزی درباره امنیت می‌گوید؟](informational/gguf-c4e834.md)
 - [ارزیابی اخطار امنیتی GHSA-VP89-2QRG-8FWC برای بسته gitlab-rails-ce](informational/ghsa-vp89-2qrg-8fwc-gitlab-rails-ce-9006bf.md)
 - [پایان پشتیبانی سه ابزار قدیمی Gmail در ژانویه ۲۰۲۷](informational/gmail-adbec8.md)
+- [تغییر شرایط استفاده از Google Antigravity؛ چه چیزی مجاز است و چه چیزی نیست؟](informational/google-antigravity-ccf41f.md)
 - [GPT-6.2 Cyber و Daybreak: هوش مصنوعی در مسیر وصله امنیتی خودکار](informational/gpt-6-2-cyber-daybreak-eb770c.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [گواهی‌های HTTPS مقاوم در برابر کوانتوم؛ Let’s Encrypt مسیر پیش‌رو را تسریع می‌کند](informational/https-let-s-encrypt-b713b3.md)
