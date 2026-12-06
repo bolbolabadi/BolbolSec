@@ -91,6 +91,7 @@ Vulnerabilities
 - [CVE-2026-145568: rhukster dom-sanitizer CSS Filter Bypass Enables External Resource Requests](medium/cve-2026-145568-rhukster-dom-sanitizer-css-filter-bypass-enables-6184ac.md)
 - [CVE-2026-145569: lockfile-lint-api Validation Bypass Can Redirect npm Package Resolution](medium/cve-2026-145569-lockfile-lint-api-validation-bypass-can-redirect-fd7826.md)
 - [CVE-2026-145573: Memory Leak in UltraJSON Can Enable Denial of Service](medium/cve-2026-145573-memory-leak-in-ultrajson-can-enable-denial-of-se-7b336d.md)
+- [CVE-2026-145662: Authenticated SSRF in BaaRai ARTEX Exposes Partial Internal Responses](medium/cve-2026-145662-authenticated-ssrf-in-baarai-artex-exposes-parti-0c0fdd.md)
 - [CVE-2026-145664: pyLoad XDCC Downloader SSRF Enables Internal Network Probing](medium/cve-2026-145664-pyload-xdcc-downloader-ssrf-enables-internal-net-2e71be.md)
 - [CVE-2026-145665: pyLoad Decompression Bomb Can Exhaust Disk Space](medium/cve-2026-145665-pyload-decompression-bomb-can-exhaust-disk-space-ef6b92.md)
 - [CVE-2026-145666: pyLoad SafeAiaChaser SSRF Guard Bypass](medium/cve-2026-145666-pyload-safeaiachaser-ssrf-guard-bypass-829fd9.md)
