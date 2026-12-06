@@ -151,6 +151,7 @@ Vulnerabilities
 - [CVE-2026-139011: Linux Kernel libata Flaw Can Release SATA Host Resources Twice](informational/cve-2026-139011-linux-kernel-libata-flaw-can-release-sata-host-r-5f7942.md)
 - [CVE-2026-139112: Linux rnbd-srv Race Condition Can Expose an Incompletely Initialized Session Object](informational/cve-2026-139112-linux-rnbd-srv-race-condition-can-expose-an-inco-0a76c0.md)
 - [CVE-2026-139121: Linux kernel blk-mq teardown race can orphan hardware contexts during concurrent queue reconfiguration](informational/cve-2026-139121-linux-kernel-blk-mq-teardown-race-can-orphan-har-8b1240.md)
+- [CVE-2026-139134: Linux Kernel MCTP Reassembly Memory Leak](informational/cve-2026-139134-linux-kernel-mctp-reassembly-memory-leak-47c08e.md)
 - [CVE-2026-139360: Linux Kernel spi: omap2-mcspi Driver Ignores DMA Setup Failures on TI OMAP2 SoCs](informational/cve-2026-139360-linux-kernel-spi-omap2-mcspi-driver-ignores-dma--941143.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
