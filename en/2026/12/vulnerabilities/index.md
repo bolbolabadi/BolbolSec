@@ -151,6 +151,7 @@ Vulnerabilities
 
 ## Informational
 
+- [CVE-2019-12272 in lede-17.01.3: Incomplete Evidence Leaves Exposure Undefined](informational/cve-2019-12272-in-lede-17-01-3-incomplete-evidence-leaves-exposu-a5a3b9.md)
 - [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
 - [CVE-2026-100097: f2fs Inline Quota File Bug Could Corrupt or Stall Linux Kernel Mounts](informational/cve-2026-100097-f2fs-inline-quota-file-bug-could-corrupt-or-stal-62402d.md)
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
