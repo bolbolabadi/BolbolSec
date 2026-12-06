@@ -197,6 +197,7 @@
 
 ## کم
 
+- [بلاک ChatGPT در سوئد؛ چه چیزی واقعاً بسته شد؟](low/chatgpt-1622b3.md)
 - [CVE-2026-103516؛ حذف غیرمجاز تاریخچه قیمت محصول در افزونه HuCommerce](low/cve-2026-103516-hucommerce-4bb3cd.md)
 - [CVE-2026-107143؛ اعتبارسنجی ضعیف مسیر فایل در عملکرد TCP/IP snapshot](low/cve-2026-107143-tcp-ip-snapshot-cc2c07.md)
 - [CVE-2026-107164: دور زدن سطح‌بندی دسترسی در Apache NiFi هنگام جایگزینی flow](low/cve-2026-107164-apache-nifi-flow-27cb1d.md)
