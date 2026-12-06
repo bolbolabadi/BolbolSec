@@ -212,6 +212,7 @@ Vulnerabilities
 - [Linux Kernel Race in mlx5e IPsec Path: Analyzing CVE-2026-143208](informational/linux-kernel-race-in-mlx5e-ipsec-path-analyzing-cve-2026-143208-e2f856.md)
 - [NSA Calls for Faster Post-Quantum Cryptography Migration After AI-Assisted Research](informational/nsa-calls-for-faster-post-quantum-cryptography-migration-after-a-f718e9.md)
 - [Three Qt and libcurl Defects Surface in the Vulners Feed: SVG Integer Overflow, XBM Buffer Over-Read, and Schannel Cache Mismatch](informational/three-qt-and-libcurl-defects-surface-in-the-vulners-feed-svg-int-05105d.md)
+- [WPvivid Plugins Pro 2.2.53 and Earlier: Authenticated Arbitrary File Read](informational/wpvivid-plugins-pro-2-2-53-and-earlier-authenticated-arbitrary-f-aeccb7.md)
 
 ## Critical
 
