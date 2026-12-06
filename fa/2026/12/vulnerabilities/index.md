@@ -29,6 +29,7 @@
 - [CVE-2026-136023؛ اسکریپت‌نویسی بین‌سایتی در پلاگین Motov.net Ebook Store](medium/cve-2026-136023-motov-net-ebook-store-e97f1d.md)
 - [CVE-2026-136039؛ ضعف سطح‌بندی دسترسی در افزونه Codection Products Restricted Users for WooCommerce](medium/cve-2026-136039-codection-products-restricted-users-for-woocomme-3817be.md)
 - [CVE-2026-136041: آسیب‌پذیری نبود سطح‌بندی دسترسی در افزونه WPMasterToolKit وردپرس](medium/cve-2026-136041-wpmastertoolkit-6bed37.md)
+- [CVE-2026-136075؛ کنترل ناقص سطح‌بندی دسترسی در SiteLeads](medium/cve-2026-136075-siteleads-bc2a60.md)
 - [CVE-2026-136370؛ کنترل سطح‌بندی دسترسی در افزونه JoomInvoice](medium/cve-2026-136370-joominvoice-2bec7f.md)
 - [CVE-2026-137991: آسیب‌پذیری XSS ساده در افزونه SpeedyCache وردپرس و خطر تزریق کد](medium/cve-2026-137991-xss-speedycache-385a7d.md)
 - [CVE-2026-138450؛ کنترل دسترسی ناقص در Visibility Logic for Elementor](medium/cve-2026-138450-visibility-logic-for-elementor-333ee0.md)
