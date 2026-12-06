@@ -31,6 +31,7 @@
 - [CVE-2026-124956: اعتبارسنجی ناکافی فرمان‌های BLE در دستگاه‌های اتاق جلسه Logitech](medium/cve-2026-124956-ble-logitech-998441.md)
 - [CVE-2026-126116؛ دور زدن سطح‌بندی دسترسی در dotCMS از مسیر /api/js](medium/cve-2026-126116-dotcms-api-js-1c6165.md)
 - [آسیب‌پذیری CVE-2026-126925 در سرویس NIM محصولات IBM AIX و VIOS؛ دور زدن کنترل سطح دسترسی با گواهی کلاینت معتبر](medium/cve-2026-126925-nim-ibm-aix-vios-7852e8.md)
+- [CVE-2026-129268؛ تحلیل انکار سرویس در IBM Db2](medium/cve-2026-129268-ibm-db2-328c76.md)
 - [CVE-2026-129981؛ خطر اشتراک داده کهنه در cache مشترک undici](medium/cve-2026-129981-cache-undici-8da39a.md)
 - [آسیب‌پذیری CVE-2026-131646 در افزونه Events Manager وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده با پیش‌شرط ثبت ناشناس](medium/cve-2026-131646-events-manager-3b5464.md)
 - [CVE-2026-132105؛ کنترل دسترسی ناکافی در ابزار رمزگشایی Velocity در dotCMS](medium/cve-2026-132105-velocity-dotcms-350ef5.md)
