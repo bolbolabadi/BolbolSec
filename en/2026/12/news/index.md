@@ -381,6 +381,7 @@ News
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
 - [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
+- [Google Clarifies Antigravity Integration Rules for AI Agents](informational/google-clarifies-antigravity-integration-rules-for-ai-agents-9fa301.md)
 - [Google Decouples Search History From AI Training Consent: A Quiet Shift in User Privacy Controls](informational/google-decouples-search-history-from-ai-training-consent-a-quiet-464839.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
