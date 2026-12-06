@@ -269,6 +269,7 @@
 - [رکورد ناقص CGA-JP76-HPQ9-73PG؛ چرا نباید آن را یک آسیب‌پذیری جدی دانست؟](informational/cga-jp76-hpq9-73pg-b018fa.md)
 - [Chrome و الگوریتم P-256: تغییر سی‌است اعتماد، نه تأیید یک ضعف رمزنگاری](informational/chrome-p-256-bec06f.md)
 - [هشدار CISA درباره شتاب‌گیری نفوذ‌ها با کمک عامل‌های هوش مصنوعی](informational/cisa-6e3fb4.md)
+- [جبران خدمت CISOها در آمریکا: بازار امنیت و مسئولیت‌های هوش مصنوعی](informational/ciso-861ea5.md)
 - [نقش در حال تحول CISO: از مدیریت ریسک تا ساختن تاب‌آوری سایبری](informational/ciso-dae70f.md)
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
 - [Cloudflare مهاجرت پساکوانتومی را به ۲۰۲۷ جلو انداخت](informational/cloudflare-19601a.md)
