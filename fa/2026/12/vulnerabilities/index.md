@@ -141,6 +141,7 @@
 - [CVE-2026-100097: خرابی فایل quota و Deadlock در درایور f2fs لینوکس با بلوک‌های بزرگ‌تر از 4KB](informational/cve-2026-100097-quota-deadlock-f2fs-4kb-7eae18.md)
 - [CVE-2026-118968: آسیب‌پذیری انکار سرویس در رمزگشایی WAV در Qt Multimedia](informational/cve-2026-118968-wav-qt-multimedia-5aa648.md)
 - [CVE-2026-119782؛ خطر دسترسی مهمان به حافظه آزاد‌شده در Xen](informational/cve-2026-119782-xen-736c25.md)
+- [CVE-2026-135074: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در پرداخت Apache OFBiz](informational/cve-2026-135074-apache-ofbiz-a4f669.md)
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
 - [CVE-2026-137773؛ هدایت کاربران به سایت‌های بیرونی در افزونه Quick Download Button](informational/cve-2026-137773-quick-download-button-fd4f0e.md)
 - [CVE-2026-138987؛ اشکال چرخه عمر منابع در درایور media: go7007 هسته Linux](informational/cve-2026-138987-media-go7007-linux-b58fa6.md)
