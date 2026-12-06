@@ -208,6 +208,7 @@
 - [CVE-2026-139722؛ خواندن خارج از محدوده در درایور mpi3mr هسته Linux](informational/cve-2026-139722-mpi3mr-linux-e41939.md)
 - [CVE-2026-139736؛ نشت منابع IRQ در درایور Wi-Fi ath12k لینوکس](informational/cve-2026-139736-irq-wi-fi-ath12k-e6e321.md)
 - [CVE-2026-139741: ایراد استفاده پس از آزادسازی در درایور at_hdmac هسته لینوکس](informational/cve-2026-139741-at-hdmac-f232a8.md)
+- [CVE-2026-139752؛ خواندن خارج از محدوده در گزارش خطای PCIe در Linux kernel](informational/cve-2026-139752-pcie-linux-kernel-5f7ceb.md)
 - [CVE-2026-139775؛ خطر تغییر حالت اجرایی در هسته Linux روی معماری microblaze](informational/cve-2026-139775-linux-microblaze-1a9a50.md)
 - [CVE-2026-139804؛ خواندن خارج از محدوده در درایور hid-roccat هسته لینوکس](informational/cve-2026-139804-hid-roccat-762d0e.md)
 - [CVE-2026-141073 رد شد؛ آیا واقعاً آسیب‌پذیری معتبری وجود دارد؟](informational/cve-2026-141073-6038ff.md)
