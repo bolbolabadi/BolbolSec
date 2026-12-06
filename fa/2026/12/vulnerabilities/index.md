@@ -91,6 +91,7 @@
 - [CVE-2026-145029؛ کاهش دسترس‌پذیری API در SiYuan با محتوای تودرتو](medium/cve-2026-145029-api-siyuan-20ad4b.md)
 - [CVE-2026-145030؛ تزریق HTML در پنل مدیریت WWBN AVideo](medium/cve-2026-145030-html-wwbn-avideo-4ef420.md)
 - [CVE-2026-145056؛ افشای وجود یادداشت‌های خصوصی در SiYuan](medium/cve-2026-145056-siyuan-86bfe8.md)
+- [CVE-2026-145070؛ بازسازی غیرمجاز فضای نام در SurrealDB](medium/cve-2026-145070-surrealdb-28787a.md)
 - [CVE-2026-145098؛ تزریق SQL از راه دور در itsourcecode Restaurant Management System 1.0](medium/cve-2026-145098-sql-itsourcecode-restaurant-management-system-1--3d21c4.md)
 - [CVE-2026-145175؛ اجرای اسکریپت در نشست کاربر OpenCATS](medium/cve-2026-145175-opencats-dc40b4.md)
 - [CVE-2026-145492؛ تزریق CRLF در کتابخانه‌ی form-data، نسخه‌های ≤ ۴.۰.۶ در خطر](medium/cve-2026-145492-crlf-form-data-4a2e08.md)
