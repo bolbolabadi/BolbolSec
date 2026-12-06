@@ -38,4 +38,5 @@ Write-ups
 - [PTaaS Platforms in 2026: A Practical Guide to Faster Retesting and Better Security Workflows](informational/ptaas-platforms-in-2026-a-practical-guide-to-faster-retesting-an-e8929b.md)
 - [Security Control Validation: The CTEM Stage That Turns Exposure into Evidence](informational/security-control-validation-the-ctem-stage-that-turns-exposure-i-209d40.md)
 - [Tag Leakage: When Consent Banners Fail to Stop Third-Party Tracking](informational/tag-leakage-when-consent-banners-fail-to-stop-third-party-tracki-bd36ec.md)
+- [When gosu Hangs Forever: Ubuntu 26.04 AppArmor Label Stacking Silently Drops Go Runtime Signals](informational/when-gosu-hangs-forever-ubuntu-26-04-apparmor-label-stacking-sil-b81e27.md)
 - [Why Perplexity Could Become a Shared Signal for AI Progress and Safety](informational/why-perplexity-could-become-a-shared-signal-for-ai-progress-and--8e885e.md)
