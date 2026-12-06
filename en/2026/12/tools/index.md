@@ -8,3 +8,4 @@ Tools
 - [cookiescanner: An Open-Source Utility for Auditing Cookie Security Attributes Across Multiple Hosts](informational/cookiescanner-an-open-source-utility-for-auditing-cookie-securit-d2c111.md)
 - [Inside ProjectDiscovery subfinder: Security Posture of a Go-Based Passive Subdomain Enumeration Tool](informational/inside-projectdiscovery-subfinder-security-posture-of-a-go-based-e6b9f9.md)
 - [scrcpy v5.0.1 Lands With an Expanded Feature Set — and a Standing Warning About Where to Download It](informational/scrcpy-v5-0-1-lands-with-an-expanded-feature-set-and-a-standing--37e992.md)
+- [tracy Browser Extension for Source-to-Sink Mapping and XSS Discovery](informational/tracy-browser-extension-for-source-to-sink-mapping-and-xss-disco-795f42.md)
