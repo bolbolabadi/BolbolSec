@@ -103,6 +103,7 @@
 - [CVE-2026-143459: ضعف اعتبارسنجی در مسیر گزارش خطای PCIe هسته لینوکس](low/cve-2026-143459-pcie-4b594a.md)
 - [CVE-2026-144352؛ نقض انحصار قفل نوشتن در filelock پیش از نسخه 4.3.0](low/cve-2026-144352-filelock-4-3-0-62d506.md)
 - [CVE-2026-145491: دور زدن فهرست سیاه منابع خوشه‌ای در Argo CD با هوک‌های حذف](low/cve-2026-145491-argo-cd-4f914f.md)
+- [CVE-2026-81222؛ ضعف اعتبارسنجی گواهی در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-fa8a6a.md)
 
 ## اطلاع‌رسانی
 
