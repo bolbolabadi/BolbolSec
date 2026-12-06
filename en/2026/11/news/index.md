@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [1Password GitHub Breach Exposes the Premium on Developer Identity](high/1password-github-breach-exposes-the-premium-on-developer-identit-fbdeb6.md)
 - [AI Agents Turned a Path Traversal Bug Into Root on a Medical Imaging Server in Minutes](high/ai-agents-turned-a-path-traversal-bug-into-root-on-a-medical-ima-ca7b74.md)
 - [AI-Assisted Attacks Drive Unauthorized Payments Across Indian Financial Services](high/ai-assisted-attacks-drive-unauthorized-payments-across-indian-fi-d0ab4a.md)
 - [AI Offensive Agents Are Turning Kubernetes Credential Chains Into Cloud Breaches](high/ai-offensive-agents-are-turning-kubernetes-credential-chains-int-df33ae.md)
