@@ -36,6 +36,7 @@
 - [CVE-2026-138490؛ کنترل ناقص دسترسی در افزونه PluginUs.Net FOX woocommerce-currency-switcher](medium/cve-2026-138490-pluginus-net-fox-woocommerce-currency-switcher-0525f3.md)
 - [CVE-2026-138497؛ کنترل دسترسی ناکافی در NSquared Simply Schedule Appointments](medium/cve-2026-138497-nsquared-simply-schedule-appointments-968661.md)
 - [CVE-2026-138501: آسیب‌پذیری سطح‌بندی دسترسی در افزونه WC Vendors Marketplace](medium/cve-2026-138501-wc-vendors-marketplace-bc54de.md)
+- [CVE-2026-138512؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در The Pack Elementor addons](medium/cve-2026-138512-the-pack-elementor-addons-2a4272.md)
 - [CVE-2026-138513؛ کنترل دسترسی ناقص در Sunshine Photo Cart وردپرس](medium/cve-2026-138513-sunshine-photo-cart-f7ca48.md)
 - [CVE-2026-138521؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در GamiPress پیش از 8.2.0](medium/cve-2026-138521-gamipress-8-2-0-c111cc.md)
 - [CVE-2026-138542: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Visual Composer Website Builder](medium/cve-2026-138542-visual-composer-website-builder-95e2ee.md)
