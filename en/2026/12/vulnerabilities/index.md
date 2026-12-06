@@ -21,6 +21,7 @@ Vulnerabilities
 - [CVE-2026-111556: Apache Camel Elasticsearch Component Discloses Credentials on Cross-Origin Redirects](medium/cve-2026-111556-apache-camel-elasticsearch-component-discloses-c-a915e3.md)
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-115987: Reflected XSS in dotCMS Rules Include Endpoint](medium/cve-2026-115987-reflected-xss-in-dotcms-rules-include-endpoint-2f87c5.md)
+- [CVE-2026-126116: dotCMS /api/js Module Loader Reads Cross-Site JavaScript Modules with System Privileges](medium/cve-2026-126116-dotcms-api-js-module-loader-reads-cross-site-jav-679917.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-131646: Stored XSS in Events Manager for WordPress](medium/cve-2026-131646-stored-xss-in-events-manager-for-wordpress-2a021f.md)
 - [CVE-2026-132105: dotCMS $crypt Authorization Flaw Exposes Company-Key Secrets](medium/cve-2026-132105-dotcms-crypt-authorization-flaw-exposes-company--8f82c1.md)
