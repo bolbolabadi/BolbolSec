@@ -61,6 +61,7 @@ Vulnerabilities
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
 - [CVE-2026-141012: Missing Authorization in CodePeople2 Sell Downloads](medium/cve-2026-141012-missing-authorization-in-codepeople2-sell-downlo-d994a4.md)
+- [CVE-2026-141045: Stored XSS Vulnerability in WP SYNTEX Polylang](medium/cve-2026-141045-stored-xss-vulnerability-in-wp-syntex-polylang-030e0a.md)
 - [CVE-2026-141069: FluentForm Basic XSS Allows Script Injection](medium/cve-2026-141069-fluentform-basic-xss-allows-script-injection-9d8fa0.md)
 - [CVE-2026-141319: Hard-Coded AES Key in SQLBot Exposes Stored Datasource Credentials](medium/cve-2026-141319-hard-coded-aes-key-in-sqlbot-exposes-stored-data-b72992.md)
 - [CVE-2026-141423: Stored XSS in Like Button Rating ♥ LikeBtn WordPress Plugin Affects All Versions Through 2.6.66](medium/cve-2026-141423-stored-xss-in-like-button-rating-3-likebtn-wordp-15955a.md)
