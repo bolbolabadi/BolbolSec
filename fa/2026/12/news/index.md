@@ -408,6 +408,7 @@
 - [MongoDB و Liquibase Secure؛ کنترل تغییرات شِما در مسیر توسعهٔ هوش مصنوعی](informational/mongodb-liquibase-secure-3d19ed.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
 - [هشدار OpenSSH: ترافیک SSH امروز، رمزگشایی فردا با رایانه‌های کوانتومی](informational/openssh-ssh-196737.md)
+- [نفوذ به اسکریپت‌های Optimizely؛ خطری برای وب‌سایت‌های متکی به کد شخص ثالث](informational/optimizely-8172ca.md)
 - [شناسه OSV:CGA-2CJH-9FQQ-R92J؛ رکوردی بدون جزئیات فنی و فعلاً اطلاع‌رسانی](informational/osv-cga-2cjh-9fqq-r92j-022ab1.md)
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
