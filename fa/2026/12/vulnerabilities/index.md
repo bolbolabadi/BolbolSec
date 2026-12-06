@@ -17,6 +17,7 @@
 ## متوسط
 
 - [نشت داده‌های حساس در Arraytics Booktics — آسیب‌پذیری CVE-2026-134940](medium/arraytics-booktics-cve-2026-134940-a2d6c2.md)
+- [نقص CSRF و ACL در افزونه JoomInvoice جوملا (CVE-2026-136371)](medium/csrf-acl-joominvoice-cve-2026-136371-81ca6b.md)
 - [CVE-2026-105418: اشاره‌گر NULL در لایه SocketCAN پروژه Zephyr و ریست کرنل](medium/cve-2026-105418-null-socketcan-zephyr-eee2fe.md)
 - [CVE-2026-115976: آسیب‌پذیری تزریق SQL ذخیره‌شده در تنظیم مرتب‌سازی container در dotCMS](medium/cve-2026-115976-sql-container-dotcms-7cc50c.md)
 - [CVE-2026-115984: یک پورتلت، هفت خطر؛ دور زدن کنترل دسترسی در dotCMS](medium/cve-2026-115984-dotcms-d30990.md)
