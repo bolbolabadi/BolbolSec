@@ -104,6 +104,7 @@ Vulnerabilities
 - [CVE-2026-145665: pyLoad Decompression Bomb Can Exhaust Disk Space](medium/cve-2026-145665-pyload-decompression-bomb-can-exhaust-disk-space-ef6b92.md)
 - [CVE-2026-145666: pyLoad SafeAiaChaser SSRF Guard Bypass](medium/cve-2026-145666-pyload-safeaiachaser-ssrf-guard-bypass-829fd9.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
+- [CVE-2026-59394: Spring Framework UrlHandlerFilter Open Redirect Risk](medium/cve-2026-59394-spring-framework-urlhandlerfilter-open-redirect-r-5d02f2.md)
 - [CVE-2026-77530: FacturaScripts ListAccount Flaw Enables Unauthorized Accounting Configuration Changes](medium/cve-2026-77530-facturascripts-listaccount-flaw-enables-unauthori-2cceec.md)
 - [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
 - [CVE-2026-81150: Path Traversal in Dell Secure Connect Gateway Virtual Edition](medium/cve-2026-81150-path-traversal-in-dell-secure-connect-gateway-vir-d2dbfd.md)
