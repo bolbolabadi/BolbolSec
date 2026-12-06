@@ -49,6 +49,7 @@ Vulnerabilities
 - [CVE-2026-136023: Stored or Reflected XSS Risk in Motov.net Ebook Store](medium/cve-2026-136023-stored-or-reflected-xss-risk-in-motov-net-ebook--5c7340.md)
 - [CVE-2026-136039: Authorization Weakness in Products Restricted Users for WooCommerce](medium/cve-2026-136039-authorization-weakness-in-products-restricted-us-e6a58c.md)
 - [CVE-2026-136041: Missing Authorization Flaw Exposes Webdeclic WPMasterToolKit Management Functions](medium/cve-2026-136041-missing-authorization-flaw-exposes-webdeclic-wpm-7fb541.md)
+- [CVE-2026-136051: Missing Authorization Flaw in W3 Total Cache](medium/cve-2026-136051-missing-authorization-flaw-in-w3-total-cache-dcf490.md)
 - [CVE-2026-136075: Authorization Weakness in SiteLeads WordPress Plugin](medium/cve-2026-136075-authorization-weakness-in-siteleads-wordpress-pl-6c1d35.md)
 - [CVE-2026-136358: Unauthenticated SQL Injection in JoomMedia Joomla Extension 1.0.0–6.1.5](medium/cve-2026-136358-unauthenticated-sql-injection-in-joommedia-jooml-0909d6.md)
 - [CVE-2026-136370: Missing Authorization in JoomBoost JoomInvoice Lets Unauthenticated Actors Manipulate Quotes and Invoice Emails](medium/cve-2026-136370-missing-authorization-in-joomboost-joominvoice-l-4366f4.md)
