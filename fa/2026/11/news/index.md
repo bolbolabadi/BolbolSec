@@ -158,6 +158,7 @@
 - [Dario بازیکن است، نه بازی؛ خوانشی انتقادی از نقش مدیران هوش مصنوعی در آینده اجتماعی](informational/dario-b013c8.md)
 - [DriveLife-PsTrojan؛ بارگذار بدافزار با قابلیت استخراج رمز ارز و گسترش شبکه‌ای](informational/drivelife-pstrojan-6c12b5.md)
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
+- [بررسی امنیتی بخشش رایگان سه بازی در Epic Games؛ شواهدی از آسیب‌پذیری وجود ندارد](informational/epic-games-1a9426.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
 - [نفوذ سایبری به بخشی از سامانه‌های FinCEN؛ خطر برای گزارش‌دهی مالی](informational/fincen-6ce16f.md)
 - [دسترسی پنهان به Gmail از طریق Remus Stealer؛ ادعای ماندگاری هنوز اثبات نشده است](informational/gmail-remus-stealer-20b333.md)
