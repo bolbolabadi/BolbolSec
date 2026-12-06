@@ -386,6 +386,7 @@
 - [GPT-6.2 Cyber و Daybreak: هوش مصنوعی در مسیر وصله امنیتی خودکار](informational/gpt-6-2-cyber-daybreak-eb770c.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [گواهی‌های HTTPS مقاوم در برابر کوانتوم؛ Let’s Encrypt مسیر پیش‌رو را تسریع می‌کند](informational/https-let-s-encrypt-b713b3.md)
+- [طعمه‌های جعلی ابزار تقلب بازی در Hugging Face و GitHub؛ تهدیدی علیه کاربران](informational/hugging-face-github-fda617.md)
 - [IEC 62443-3-3؛ چارچوب امنیتی عملی برای سامانه‌های صنعتی و OT](informational/iec-62443-3-3-ot-4649a6.md)
 - [حمله به سرور‌های یک ISP با کمک CyberStrikeAI؛ هوش مصنوعی سرعت نفوذ را بالا برد](informational/isp-cyberstrikeai-70e25e.md)
 - [شکست رمزنگاری با هوش مصنوعی؟ یافته‌ای نظری که هنوز تهدید عملی نیست](informational/item-08f976.md)
