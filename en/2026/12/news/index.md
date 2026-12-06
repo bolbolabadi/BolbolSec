@@ -391,6 +391,7 @@ News
 - [OpenAI Announces GPT-6.2 Cyber for AI-Assisted Security Testing](informational/openai-announces-gpt-6-2-cyber-for-ai-assisted-security-testing-12cadf.md)
 - [OpenJPEG 2.3.0 Memory-Exhaustion Denial of Service Highlights the Importance of Decoder Resource Controls](informational/openjpeg-2-3-0-memory-exhaustion-denial-of-service-highlights-th-ab7c61.md)
 - [OpenSSH 10.1 Highlights the Long-Term Risk of Classical SSH Key Exchange](informational/openssh-10-1-highlights-the-long-term-risk-of-classical-ssh-key--2d4a2c.md)
+- [Ornith-1.5-9B-GGUF Tops Hugging Face Model Downloads in 30-Day Snapshot](informational/ornith-1-5-9b-gguf-tops-hugging-face-model-downloads-in-30-day-s-40a260.md)
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
