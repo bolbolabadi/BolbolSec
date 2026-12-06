@@ -19,6 +19,7 @@ Vulnerabilities
 - [CVE-2026-103652: LDAP Injection Risk in HAVELSAN A.Ş. Liman MYS](medium/cve-2026-103652-ldap-injection-risk-in-havelsan-a-liman-mys-288c02.md)
 - [CVE-2026-105418: Zephyr SocketCAN NULL Pointer Dereference Enables Local Denial of Service](medium/cve-2026-105418-zephyr-socketcan-null-pointer-dereference-enable-8cde95.md)
 - [CVE-2026-111556: Apache Camel Elasticsearch Component Discloses Credentials on Cross-Origin Redirects](medium/cve-2026-111556-apache-camel-elasticsearch-component-discloses-c-a915e3.md)
+- [CVE-2026-115976: Stored SQL Injection in dotCMS Container Sorting](medium/cve-2026-115976-stored-sql-injection-in-dotcms-container-sorting-ed7584.md)
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-115987: Reflected XSS in dotCMS Rules Include Endpoint](medium/cve-2026-115987-reflected-xss-in-dotcms-rules-include-endpoint-2f87c5.md)
 - [CVE-2026-120768: dotCMS Legacy Translation Endpoint Leaks Metadata on Restricted Contentlets](medium/cve-2026-120768-dotcms-legacy-translation-endpoint-leaks-metadat-1e6147.md)
