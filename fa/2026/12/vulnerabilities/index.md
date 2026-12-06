@@ -156,6 +156,7 @@
 - [CVE-2026-140368؛ سرریز بافر heap در ImageMagick هنگام پردازش تصاویر ۱۲ بیتی](low/cve-2026-140368-heap-imagemagick-ab0e0c.md)
 - [CVE-2026-140417؛ کرش شدن میزبان Wasmtime از راه یک ماژول WebAssembly مخرب](low/cve-2026-140417-wasmtime-webassembly-91b993.md)
 - [CVE-2026-141320؛ دور زدن فهرست IP مدیریتی در Metapi پیش از 1.3.1](low/cve-2026-141320-ip-metapi-1-3-1-16d5e0.md)
+- [CVE-2026-142012؛ اسکریپت‌نویسی بین‌سایتی در Admin Language Editor/OpenCart](low/cve-2026-142012-admin-language-editor-opencart-228a81.md)
 - [CVE-2026-142330: آسیب‌پذیری CSRF در جریان OAuth نرم‌افزار می‌کس‌پست](low/cve-2026-142330-csrf-oauth-d2d75b.md)
 - [CVE-2026-142408: دور زدن احراز هویت در ماژول Drupal CAS](low/cve-2026-142408-drupal-cas-595886.md)
 - [CVE-2026-142498: خواندن خارج از محدودهٔ heap در libheif پیش از نسخهٔ 1.23.4](low/cve-2026-142498-heap-libheif-1-23-4-e7e137.md)
