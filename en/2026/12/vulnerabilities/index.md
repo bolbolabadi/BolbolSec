@@ -11,6 +11,7 @@ Vulnerabilities
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
+- [CVE-2026-145652: Obot MCP URL Template Injection Can Redirect Connections and Expose Sensitive Headers](high/cve-2026-145652-obot-mcp-url-template-injection-can-redirect-con-af627f.md)
 - [CVE-2026-145658: BaaRai ARTEX Task Asset Scope Bypass Enables Unauthorized Data Disclosure](high/cve-2026-145658-baarai-artex-task-asset-scope-bypass-enables-una-07f861.md)
 - [CVE-2026-145661: ARTEX Workspace API Exposes MITM CA Private Keys](high/cve-2026-145661-artex-workspace-api-exposes-mitm-ca-private-keys-136e56.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
