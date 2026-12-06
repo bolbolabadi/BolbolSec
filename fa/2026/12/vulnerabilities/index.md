@@ -35,6 +35,7 @@
 - [CVE-2026-138497؛ کنترل دسترسی ناکافی در NSquared Simply Schedule Appointments](medium/cve-2026-138497-nsquared-simply-schedule-appointments-968661.md)
 - [CVE-2026-138513؛ کنترل دسترسی ناقص در Sunshine Photo Cart وردپرس](medium/cve-2026-138513-sunshine-photo-cart-f7ca48.md)
 - [CVE-2026-138521؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در GamiPress پیش از 8.2.0](medium/cve-2026-138521-gamipress-8-2-0-c111cc.md)
+- [CVE-2026-138542: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Visual Composer Website Builder](medium/cve-2026-138542-visual-composer-website-builder-95e2ee.md)
 - [CVE-2026-138833: اشکال PMD ویژه در کرنل لینوکس و خطر کرش هسته](medium/cve-2026-138833-pmd-b45fac.md)
 - [CVE-2026-141004؛ کنترل دسترسی ناقص در CURCY – WooCommerce Multi Currency](medium/cve-2026-141004-curcy-woocommerce-multi-currency-a5f34b.md)
 - [CVE-2026-141012؛ کنترل دسترسی ناقص در افزونه CodePeople2 Sell Downloads](medium/cve-2026-141012-codepeople2-sell-downloads-2431ae.md)
