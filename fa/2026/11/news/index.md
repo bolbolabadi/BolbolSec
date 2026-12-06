@@ -215,6 +215,7 @@
 - [Operation OPSON XV؛ گشودن ۱۸ شبکه تقلب غذایی با توقیف ۷۹ میلیون یورو کالای جعلی](informational/operation-opson-xv-f1fe4c.md)
 - [حمله سایبری به pCloud Pass؛ نشانه‌های افشای ایمیل و تلاش‌های ورود](informational/pcloud-pass-31eac5.md)
 - [حفاظت از phishing صوتی در Microsoft Teams؛ سپری در برابر جعل عمیق هویت با هوش مصنوعی](informational/phishing-microsoft-teams-bcf25e.md)
+- [دسترسی Pi به سهمیه Google AI Ultra؛ پیش‌نویس مجاز یا راهی برای دور زدن محدودیت‌ها؟](informational/pi-google-ai-ultra-ed9c2b.md)
 - [Picus در Frost Radar ۲۰۲۶: از شمارش CVE تا اولویت‌بندی واقعی ریسک](informational/picus-frost-radar-cve-64be23.md)
 - [ویندوز ۱۱ کم‌مصرف‌تر شد؛ کاهش نزدیک به ۹۰۰ مگابایتی مصرف RAM](informational/ram-883ab7.md)
 - [ارزیابی امنیتی RedAmon v8.0.0: معرفی محصول یا آسیب‌پذیری تأییدشده؟](informational/redamon-v8-0-0-4b5901.md)
