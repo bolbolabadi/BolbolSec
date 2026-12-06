@@ -220,6 +220,7 @@ News
 - [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
 - [SplitSecure Introduces Secret-Splitting Platform for Privileged Access and AI Agents](informational/splitsecure-introduces-secret-splitting-platform-for-privileged--d8a449.md)
 - [Spring AI 2.1 Extends AI Application Development to Java and Spring Boot](informational/spring-ai-2-1-extends-ai-application-development-to-java-and-spr-2d8cd7.md)
+- [Strata 0.2.23 Brings Inkling-2-Mini Support and a Speculative-Decoding Swap](informational/strata-0-2-23-brings-inkling-2-mini-support-and-a-speculative-de-2dc775.md)
 - [Suzlon Energy Cyberattack: Corporate Disclosure Leaves the OT Question Unanswered](informational/suzlon-energy-cyberattack-corporate-disclosure-leaves-the-ot-que-840326.md)
 - [Switzerland Confirms First AI-Agent-Assisted Intrusions Against Critical Infrastructure](informational/switzerland-confirms-first-ai-agent-assisted-intrusions-against--54c1f3.md)
 - [Techonquer Announces Live VAPT and SOC Training Cohorts](informational/techonquer-announces-live-vapt-and-soc-training-cohorts-c00f28.md)
