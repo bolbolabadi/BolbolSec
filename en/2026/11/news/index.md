@@ -179,6 +179,7 @@ News
 - [Google Expands SMS Recovery After an Automated Account Suspension Error](informational/google-expands-sms-recovery-after-an-automated-account-suspensio-ce6537.md)
 - [Google Play Trader Status Rules Could Put Solo Developers’ Home Addresses on Public App Pages](informational/google-play-trader-status-rules-could-put-solo-developers-home-a-e90a47.md)
 - [Google Workspace MCP Servers Go Public: 5,000 Free Daily Calls Per App and What It Means for Agentic Access](informational/google-workspace-mcp-servers-go-public-5-000-free-daily-calls-pe-cd0714.md)
+- [Google Workspace’s MCP Shift Gives AI Agents a Metered Future](informational/google-workspace-s-mcp-shift-gives-ai-agents-a-metered-future-904853.md)
 - [GreedyRat Monetizes Compromised Android TV Boxes Through Bandwidth Sharing](informational/greedyrat-monetizes-compromised-android-tv-boxes-through-bandwid-753421.md)
 - [Hidden WordPress Plugin Creates a 2FA Bypass Backdoor and Targets Site Visitors](informational/hidden-wordpress-plugin-creates-a-2fa-bypass-backdoor-and-target-5dcfa1.md)
 - [Horn3t and Visual Subdomain Reconnaissance: A Capability and Dual-Use Assessment](informational/horn3t-and-visual-subdomain-reconnaissance-a-capability-and-dual-a0859e.md)
