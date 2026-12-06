@@ -43,6 +43,7 @@ Vulnerabilities
 - [CVE-2026-138501: WC Vendors Marketplace Authorization Flaw Affects Versions Before 2.7.4](medium/cve-2026-138501-wc-vendors-marketplace-authorization-flaw-affect-beb522.md)
 - [CVE-2026-138512: Stored XSS Affects Ashraf The Pack Elementor Addons Before 2.1.9](medium/cve-2026-138512-stored-xss-affects-ashraf-the-pack-elementor-add-3dc33a.md)
 - [CVE-2026-138513: Missing Authorization Flaw in Sunshine Photo Cart](medium/cve-2026-138513-missing-authorization-flaw-in-sunshine-photo-car-017f2c.md)
+- [CVE-2026-138515: Stored XSS Flaw Patched in Better Post & Filter Widgets for Elementor](medium/cve-2026-138515-stored-xss-flaw-patched-in-better-post-filter-wi-97b70c.md)
 - [CVE-2026-138542: Stored XSS Risk in Visual Composer Website Builder](medium/cve-2026-138542-stored-xss-risk-in-visual-composer-website-build-668944.md)
 - [CVE-2026-138833: Linux Kernel proc/task_mmu PMD Flaw Enables Local Kernel Crashes](medium/cve-2026-138833-linux-kernel-proc-task-mmu-pmd-flaw-enables-loca-c21c47.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
