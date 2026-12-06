@@ -388,6 +388,7 @@
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
 - [اعلان‌های جعلی از File Explorer: نقد ماژول ضدتقلب Hyperion در Roblox](informational/file-explorer-hyperion-roblox-b74471.md)
 - [بن‌بست در درایور garmin_gps کرنل لینوکس؛ CVE-2026-142993 یک وصله پایداری است، نه یک حمله](informational/garmin-gps-cve-2026-142993-9e3b5e.md)
+- [مدل‌های GGUF پرطرفدارتر شدند؛ این رتبه‌بندی چه چیزی درباره امنیت می‌گوید؟](informational/gguf-c4e834.md)
 - [ارزیابی اخطار امنیتی GHSA-VP89-2QRG-8FWC برای بسته gitlab-rails-ce](informational/ghsa-vp89-2qrg-8fwc-gitlab-rails-ce-9006bf.md)
 - [پایان پشتیبانی سه ابزار قدیمی Gmail در ژانویه ۲۰۲۷](informational/gmail-adbec8.md)
 - [GPT-6.2 Cyber و Daybreak: هوش مصنوعی در مسیر وصله امنیتی خودکار](informational/gpt-6-2-cyber-daybreak-eb770c.md)
