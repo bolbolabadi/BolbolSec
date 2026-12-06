@@ -103,6 +103,7 @@
 - [CVE-2026-139683: آسیب‌پذیری اعتبارسنجی در زیرسیستم md هسته لینوکس](low/cve-2026-139683-md-83016a.md)
 - [CVE-2026-139701: بن‌بست احتمالی در درایور accel/amdxdna هسته Linux](low/cve-2026-139701-accel-amdxdna-linux-745d19.md)
 - [CVE-2026-81059؛ افشای اطلاعات حساس در فایل log محصول Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81059-log-dell-secure-connect-gateway-virtual-edition-ead7e8.md)
+- [ابهام در اعلان‌های ورود pCloud Pass؛ آیا حساب‌ها واقعاً در معرض دسترسی قرار گرفته‌اند؟](low/pcloud-pass-d83028.md)
 
 ## اطلاع‌رسانی
 
