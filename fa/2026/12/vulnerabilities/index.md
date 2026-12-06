@@ -188,6 +188,7 @@
 - [CVE-2026-143208؛ رقابت کم‌احتمال در درایور mlx5e برای IPsec](informational/cve-2026-143208-mlx5e-ipsec-952d31.md)
 - [CVE-2026-143223؛ سرریز شاخص در AF_UNIX و حذف اشتباه داده‌های سوکت](informational/cve-2026-143223-af-unix-d0647c.md)
 - [CVE-2026-143230؛ اشکال آزادسازی بافر در درایور ice هسته Linux](informational/cve-2026-143230-ice-linux-ead5d8.md)
+- [CVE-2026-143246؛ نشت descriptor در gpiod_get_array() هسته لینوکس](informational/cve-2026-143246-descriptor-gpiod-get-array-2547e3.md)
 - [CVE-2026-143248؛ نگاشت قدیمی buffer در زیرسیستم گرافیکی drm/xe هسته Linux](informational/cve-2026-143248-buffer-drm-xe-linux-ce52fd.md)
 - [آسیب‌پذیری CVE-2026-143252 در هسته لینوکس؛ سرریز رکورد trace در tracing/probes](informational/cve-2026-143252-trace-tracing-probes-aa76ef.md)
 - [CVE-2026-143255؛ خطر بن‌بست قفل در هسته Linux هنگام شکست bind در Netlink](informational/cve-2026-143255-linux-bind-netlink-d26639.md)
