@@ -17,6 +17,7 @@ Vulnerabilities
 - [CVE-2026-145653: Obot OAuth Account Linking Flaw Enables Cross-User MCP Access](high/cve-2026-145653-obot-oauth-account-linking-flaw-enables-cross-us-8b31ca.md)
 - [CVE-2026-145658: BaaRai ARTEX Task Asset Scope Bypass Enables Unauthorized Data Disclosure](high/cve-2026-145658-baarai-artex-task-asset-scope-bypass-enables-una-07f861.md)
 - [CVE-2026-145661: ARTEX Workspace API Exposes MITM CA Private Keys](high/cve-2026-145661-artex-workspace-api-exposes-mitm-ca-private-keys-136e56.md)
+- [CVE-2026-145824: Local Privilege Escalation in Red Star OS 3.0](high/cve-2026-145824-local-privilege-escalation-in-red-star-os-3-0-69eeda.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 
