@@ -85,6 +85,7 @@ Vulnerabilities
 - [CVE-2026-145568: rhukster dom-sanitizer CSS Filter Bypass Enables External Resource Requests](medium/cve-2026-145568-rhukster-dom-sanitizer-css-filter-bypass-enables-6184ac.md)
 - [CVE-2026-145569: lockfile-lint-api Validation Bypass Can Redirect npm Package Resolution](medium/cve-2026-145569-lockfile-lint-api-validation-bypass-can-redirect-fd7826.md)
 - [CVE-2026-145573: Memory Leak in UltraJSON Can Enable Denial of Service](medium/cve-2026-145573-memory-leak-in-ultrajson-can-enable-denial-of-se-7b336d.md)
+- [CVE-2026-145664: pyLoad XDCC Downloader SSRF Enables Internal Network Probing](medium/cve-2026-145664-pyload-xdcc-downloader-ssrf-enables-internal-net-2e71be.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
 - [CVE-2026-77530: FacturaScripts ListAccount Flaw Enables Unauthorized Accounting Configuration Changes](medium/cve-2026-77530-facturascripts-listaccount-flaw-enables-unauthori-2cceec.md)
 - [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
