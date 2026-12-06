@@ -79,6 +79,7 @@
 - [CVE-2026-145492؛ تزریق CRLF در کتابخانه‌ی form-data، نسخه‌های ≤ ۴.۰.۶ در خطر](medium/cve-2026-145492-crlf-form-data-4a2e08.md)
 - [آسیب‌پذیری CVE-2026-145552 در ProFTPD؛ دور زدن DefaultRoot با یک حساب معتبر](medium/cve-2026-145552-proftpd-defaultroot-76e146.md)
 - [CVE-2026-145566: بمب فشرده در SiYuan و خطر پر شدن فضای دیسک](medium/cve-2026-145566-siyuan-b8c34a.md)
+- [CVE-2026-145568؛ دور زدن پالایش CSS در rhukster dom-sanitizer و افشای داده مرورگر](medium/cve-2026-145568-css-rhukster-dom-sanitizer-9f33d0.md)
 - [CVE-2026-145569: دور زدن اعتبارسنجی نام بسته در lockfile-lint-api و خطر حمله زنجیره تأمین در npm](medium/cve-2026-145569-lockfile-lint-api-npm-bc44af.md)
 - [CVE-2026-81132؛ آسیب‌پذیری تزریق فرمان در Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-dell-secure-connect-gateway-virtual-edition-706955.md)
 - [آسیب‌پذیری CVE-2026-81150 در Dell Secure Connect Gateway؛ Path Traversal محلی با دسترسی به فایل‌سیستم](medium/cve-2026-81150-dell-secure-connect-gateway-path-traversal-ebbada.md)
