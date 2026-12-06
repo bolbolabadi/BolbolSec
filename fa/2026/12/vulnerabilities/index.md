@@ -67,6 +67,7 @@
 - [CVE-2026-139411؛ آسیب‌پذیری درایور comedi_parport هسته لینوکس](medium/cve-2026-139411-comedi-parport-dc6973.md)
 - [CVE-2026-139419؛ خواندن die_id می‌تواند باعث oops در هسته Linux شود](medium/cve-2026-139419-die-id-oops-linux-caa088.md)
 - [CVE-2026-140271؛ تزریق SQL از راه دور در itsourcecode Stock Management System 1.0](medium/cve-2026-140271-sql-itsourcecode-stock-management-system-1-0-34ec95.md)
+- [CVE-2026-140991؛ دور زدن سطح‌بندی دسترسی در Eclipse BaSyx Go Components](medium/cve-2026-140991-eclipse-basyx-go-components-b1b72a.md)
 - [CVE-2026-141004؛ کنترل دسترسی ناقص در CURCY – WooCommerce Multi Currency](medium/cve-2026-141004-curcy-woocommerce-multi-currency-a5f34b.md)
 - [CVE-2026-141012؛ کنترل دسترسی ناقص در افزونه CodePeople2 Sell Downloads](medium/cve-2026-141012-codepeople2-sell-downloads-2431ae.md)
 - [CVE-2026-141045؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در WP SYNTEX Polylang polylang](medium/cve-2026-141045-wp-syntex-polylang-polylang-c99850.md)
