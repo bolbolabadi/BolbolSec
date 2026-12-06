@@ -161,6 +161,7 @@
 - [CVE-2026-139360؛ اصلاح شکست DMA در درایور OMAP2 McSPI هسته Linux](informational/cve-2026-139360-dma-omap2-mcspi-linux-e61053.md)
 - [CVE-2026-139386: نقص اندیس می‌کسر USB در هسته لینوکس؛ تئوری‌ای که فعلاً بهره‌برداری نمی‌شود](informational/cve-2026-139386-usb-77df61.md)
 - [CVE-2026-139430؛ اشکال مدیریت خطا در بازپخش لاگ btrfs](informational/cve-2026-139430-btrfs-ba4310.md)
+- [CVE-2026-139554؛ خواندن اشتباه WPTR در صف‌های کاربری AMDGPU](informational/cve-2026-139554-wptr-amdgpu-e4cd20.md)
 - [CVE-2026-139637؛ اشکال چرخه عمر در درایور سریال SH-SCI هسته لینوکس](informational/cve-2026-139637-sh-sci-a657d0.md)
 - [CVE-2026-139655؛ اصلاح خواب در بافت اتمی در درایور ST1202 هسته لینوکس](informational/cve-2026-139655-st1202-00858f.md)
 - [CVE-2026-139741: ایراد استفاده پس از آزادسازی در درایور at_hdmac هسته لینوکس](informational/cve-2026-139741-at-hdmac-f232a8.md)
