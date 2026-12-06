@@ -106,6 +106,7 @@ Vulnerabilities
 - [CVE-2026-143427: Linux ksmbd DACL Out-of-Bounds Read Remains Low Risk](low/cve-2026-143427-linux-ksmbd-dacl-out-of-bounds-read-remains-low--f76f89.md)
 - [CVE-2026-143445: Qualcomm Linux Driver Teardown Race Causes Use-After-Free](low/cve-2026-143445-qualcomm-linux-driver-teardown-race-causes-use-a-144b15.md)
 - [CVE-2026-143459: Linux Kernel ACPI PCIe Error Logging Flaw](low/cve-2026-143459-linux-kernel-acpi-pcie-error-logging-flaw-d4f159.md)
+- [CVE-2026-144250: RabbitMQ vhost Name Enumeration via Stream Management API](low/cve-2026-144250-rabbitmq-vhost-name-enumeration-via-stream-manag-a19b37.md)
 - [CVE-2026-144352: filelock ReadWriteLock Synchronization Flaw](low/cve-2026-144352-filelock-readwritelock-synchronization-flaw-25caa7.md)
 - [CVE-2026-145491: Argo CD Authorization Bypass Lets Repository Contributors Evade clusterResourceBlacklist via generateName Delete Hooks](low/cve-2026-145491-argo-cd-authorization-bypass-lets-repository-con-618465.md)
 - [CVE-2026-145577: SQLite Authorizer Bypass Allows Protected Data to Be Copied](low/cve-2026-145577-sqlite-authorizer-bypass-allows-protected-data-t-525c7d.md)
