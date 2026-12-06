@@ -199,6 +199,7 @@
 - [CVE-2026-143423؛ گم‌شدن پردازنده در مسیر SDEI هسته لینوکس روی arm64](informational/cve-2026-143423-sdei-arm64-9ae1cf.md)
 - [CVE-2026-143432 — آسیب‌پذیری تازه در مسیر PPPoE هسته لینوکس](informational/cve-2026-143432-pppoe-259d0f.md)
 - [CVE-2026-79932؛ وقتی هنوز نمی‌دانیم با چه روبه‌رو هستیم](informational/cve-2026-79932-dd6557.md)
+- [CVE-2026-79933؛ شناسه‌ای رزرو‌شده و هنوز بدون جزئیات فنی](informational/cve-2026-79933-32e58e.md)
 - [CVE-2026-90852؛ وقتی یک شناسهٔ تازه بدون شرح فنی منتشر می‌شود](informational/cve-2026-90852-6b4b5a.md)
 - [CVE-2026-99937: آسیب‌پذیری هسته لینوکس در مسیر SCSI UFS BSG](informational/cve-2026-99937-scsi-ufs-bsg-aa67ef.md)
 - [GHSA-RG63-G45R-JC58؛ رکوردی اطلاعاتی با جزئیات فنی ناکافی](informational/ghsa-rg63-g45r-jc58-f935f4.md)
