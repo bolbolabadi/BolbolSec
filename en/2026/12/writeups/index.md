@@ -4,6 +4,7 @@ Write-ups
 
 ## Medium
 
+- [AI-Assisted Exploitation Reshapes the Economics of Known-Vulnerability Attacks](medium/ai-assisted-exploitation-reshapes-the-economics-of-known-vulnera-f42194.md)
 - [Autonomous Offensive Frameworks Are Accelerating the Attack Lifecycle](medium/autonomous-offensive-frameworks-are-accelerating-the-attack-life-0c96d0.md)
 
 ## Informational
