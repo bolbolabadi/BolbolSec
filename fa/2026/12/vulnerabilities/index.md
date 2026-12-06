@@ -130,6 +130,7 @@
 
 - [آسیب‌پذیری CVE-2026-132113 در dotCMS؛ نشت ساختار Content Type از مسیر قدیمی واردسازی محتوا](low/cve-2026-132113-dotcms-content-type-a7a5bf.md)
 - [CVE-2026-139409: آسیب‌پذیری use-after-free در راه‌انداز comedi/dt2814 هسته لینوکس](low/cve-2026-139409-use-after-free-comedi-dt2814-693070.md)
+- [CVE-2026-141320؛ دور زدن فهرست IP مدیریتی در Metapi پیش از 1.3.1](low/cve-2026-141320-ip-metapi-1-3-1-16d5e0.md)
 - [CVE-2026-142330: آسیب‌پذیری CSRF در جریان OAuth نرم‌افزار می‌کس‌پست](low/cve-2026-142330-csrf-oauth-d2d75b.md)
 - [CVE-2026-142498: خواندن خارج از محدودهٔ heap در libheif پیش از نسخهٔ 1.23.4](low/cve-2026-142498-heap-libheif-1-23-4-e7e137.md)
 - [CVE-2026-142626: دور زدن رمزنگاری امن ایمیل‌های Markdown در Laravel به‌خاطر کش view](low/cve-2026-142626-markdown-laravel-view-cc9886.md)
