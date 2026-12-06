@@ -267,6 +267,7 @@
 - [نقش در حال تحول CISO: از مدیریت ریسک تا ساختن تاب‌آوری سایبری](informational/ciso-dae70f.md)
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
 - [Cloudflare مهاجرت پساکوانتومی را به ۲۰۲۷ جلو انداخت](informational/cloudflare-19601a.md)
+- [هوش مصنوعی هم دفاع می‌کند، هم حمله می‌کند؛ مروری بر گزارش «وضعیت امنیت سایبری در عصر AI»](informational/cluster-0240293c-460d8f.md)
 - [گوگل کنترل آموزش مدل‌های AI را از تاریخچه جست‌وجو جدا کرد](informational/cluster-c2f366e5-29b182.md)
 - [تعلیق فاز دوم CMMC؛ تعهدات سایبری پیمانکاران دفاعی همچنان پابرج‌است](informational/cmmc-adc553.md)
 - [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
