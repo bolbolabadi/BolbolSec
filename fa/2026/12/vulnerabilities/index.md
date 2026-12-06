@@ -82,6 +82,7 @@
 - [CVE-2026-144301؛ افشای فایل‌های پولی در JoomShopping با توکن دانلود قابل‌پیش‌بینی](medium/cve-2026-144301-joomshopping-db0a98.md)
 - [CVE-2026-144418 در Istio: ارسال متن آشکار میان سرویس‌ها](medium/cve-2026-144418-istio-59e431.md)
 - [CVE-2026-144452؛ دور زدن حالت فقط‌خواندنی در greptimedb-mcp-server](medium/cve-2026-144452-greptimedb-mcp-server-6c3ee2.md)
+- [تحلیل CVE-2026-144569؛ انکار سرویس در NervJS taro-css-to-react-native](medium/cve-2026-144569-nervjs-taro-css-to-react-native-417c34.md)
 - [CVE-2026-144589: تزریق آرگومان در turbo-graph و خطر بازنویسی فایل‌های توسعه‌دهنده](medium/cve-2026-144589-turbo-graph-eecb1a.md)
 - [CVE-2026-144617؛ خطر توقف سرویس Traccar با جریان ویدیویی JT/T 1078](medium/cve-2026-144617-traccar-jt-t-1078-97c373.md)
 - [CVE-2026-144666؛ نوشتن فایل دلخواه در کلاینت SCP کتابخانه AsyncSSH](medium/cve-2026-144666-scp-asyncssh-be19e4.md)
