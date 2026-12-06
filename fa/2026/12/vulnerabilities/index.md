@@ -99,6 +99,7 @@
 - [CVE-2026-145665؛ بمب فشرده‌سازی، فضای دیسک pyLoad را پر می‌کند](medium/cve-2026-145665-pyload-cee758.md)
 - [CVE-2026-145666: دور زدن محافظ SSRF در pyLoad از راه SafeAiaChaser](medium/cve-2026-145666-ssrf-pyload-safeaiachaser-d4bae3.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
+- [CVE-2026-59379؛ هدایت پاسخ‌های Spring WS به مقصد‌های داخلی](medium/cve-2026-59379-spring-ws-9b6dbd.md)
 - [آسیب‌پذیری CVE-2026-59394 در Spring Framework؛ وقتی حذف اسلش، کاربر را به دامنه مهاجم می‌برد](medium/cve-2026-59394-spring-framework-61c147.md)
 - [CVE-2026-77530: آسیب‌پذیری restore-special در FacturaScripts که حساب‌های ویژه را بازنویسی می‌کند](medium/cve-2026-77530-restore-special-facturascripts-b90848.md)
 - [CVE-2026-81132؛ آسیب‌پذیری تزریق فرمان در Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-dell-secure-connect-gateway-virtual-edition-706955.md)
