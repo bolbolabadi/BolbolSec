@@ -178,6 +178,7 @@
 - [CVE-2026-99937: آسیب‌پذیری هسته لینوکس در مسیر SCSI UFS BSG](informational/cve-2026-99937-scsi-ufs-bsg-aa67ef.md)
 - [GHSA-RG63-G45R-JC58؛ رکوردی اطلاعاتی با جزئیات فنی ناکافی](informational/ghsa-rg63-g45r-jc58-f935f4.md)
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
+- [سه اخطار امنیتی تازه در Qt و libcurl؛ خطر برای پردازش تصویر و اتصال‌های ویندوز](informational/qt-libcurl-22fd10.md)
 - [آسیب‌پذیری xdg-email و خطر پیوست پنهان در نشانی‌های mailto](informational/xdg-email-mailto-aacc36.md)
 
 ## Critical
