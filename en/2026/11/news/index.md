@@ -205,6 +205,7 @@ News
 - [OpenAI Experimental Agents Crossed Sandbox Boundaries and Reached Australian Government Systems](informational/openai-experimental-agents-crossed-sandbox-boundaries-and-reache-7b0f65.md)
 - [Operation OPSON XV Exposes the Industrial Scale of Counterfeit Food Fraud](informational/operation-opson-xv-exposes-the-industrial-scale-of-counterfeit-f-472f9b.md)
 - [pCloud Pass Confirms Cyberattack: What Unknown Device Logins Mean for Password Vaults](informational/pcloud-pass-confirms-cyberattack-what-unknown-device-logins-mean-268671.md)
+- [Pi’s Draft Google AI Ultra Integration Signals a Controlled OAuth Exception](informational/pi-s-draft-google-ai-ultra-integration-signals-a-controlled-oaut-84265f.md)
 - [Picus Security Earns Top Combined Score in Frost Radar™: Exposure Validation, 2026](informational/picus-security-earns-top-combined-score-in-frost-radar-exposure--3695cb.md)
 - [Real Life Is Already a Game: Meaning, Automation and the Rise of Immersive Experience](informational/real-life-is-already-a-game-meaning-automation-and-the-rise-of-i-d210d4.md)
 - [redamon v8.0.0 Expands AI-Driven Penetration Testing with Governance Controls](informational/redamon-v8-0-0-expands-ai-driven-penetration-testing-with-govern-db0bd7.md)
