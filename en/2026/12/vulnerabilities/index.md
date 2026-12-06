@@ -66,6 +66,7 @@ Vulnerabilities
 - [CVE-2026-145056: SiYuan Reader Information Disclosure via Block API](medium/cve-2026-145056-siyuan-reader-information-disclosure-via-block-a-efcb4f.md)
 - [CVE-2026-145175: Reflected XSS in OpenCATS Questionnaire Rendering](medium/cve-2026-145175-reflected-xss-in-opencats-questionnaire-renderin-7fa322.md)
 - [CVE-2026-145492: CRLF Injection Enables Multipart Field Smuggling in form-data](medium/cve-2026-145492-crlf-injection-enables-multipart-field-smuggling-bc5ac0.md)
+- [CVE-2026-145552: ProFTPD Access Control Bypass Lets Authenticated Users Escape DefaultRoot Confinement](medium/cve-2026-145552-proftpd-access-control-bypass-lets-authenticated-7cdc58.md)
 - [CVE-2026-145566: SiYuan Zip Bomb Exhausts Disk Through Archive Unzip Paths](medium/cve-2026-145566-siyuan-zip-bomb-exhausts-disk-through-archive-un-e443d8.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
 - [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
