@@ -270,6 +270,7 @@
 - [هوش مصنوعی هم دفاع می‌کند، هم حمله می‌کند؛ مروری بر گزارش «وضعیت امنیت سایبری در عصر AI»](informational/cluster-0240293c-460d8f.md)
 - [گوگل کنترل آموزش مدل‌های AI را از تاریخچه جست‌وجو جدا کرد](informational/cluster-c2f366e5-29b182.md)
 - [تعلیق فاز دوم CMMC؛ تعهدات سایبری پیمانکاران دفاعی همچنان پابرج‌است](informational/cmmc-adc553.md)
+- [هدایت مخرب کاربران روی روتر‌های خانگی: گزارش CNCERT درباره دستکاری DNS](informational/cncert-dns-d7b53f.md)
 - [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
 - [CVE-2026-116092 لغو شده است؛ آسیب‌پذیری قابل‌بهره‌برداری تأیید نشده](informational/cve-2026-116092-680ba5.md)
 - [CVE-2026-129745؛ اجرای اسکریپت در GVET از راه پارامتر profile[name]](informational/cve-2026-129745-gvet-profile-name-659774.md)
