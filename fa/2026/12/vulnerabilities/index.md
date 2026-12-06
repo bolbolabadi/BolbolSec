@@ -224,6 +224,7 @@
 - [CVE-2026-79932؛ وقتی هنوز نمی‌دانیم با چه روبه‌رو هستیم](informational/cve-2026-79932-dd6557.md)
 - [CVE-2026-79933؛ شناسه‌ای رزرو‌شده و هنوز بدون جزئیات فنی](informational/cve-2026-79933-32e58e.md)
 - [CVE-2026-90852؛ وقتی یک شناسهٔ تازه بدون شرح فنی منتشر می‌شود](informational/cve-2026-90852-6b4b5a.md)
+- [CVE-2026-99823؛ اصلاح منطق کاهش TSA در هسته Linux روی AMD Zen5](informational/cve-2026-99823-tsa-linux-amd-zen5-74e6a2.md)
 - [CVE-2026-99937: آسیب‌پذیری هسته لینوکس در مسیر SCSI UFS BSG](informational/cve-2026-99937-scsi-ufs-bsg-aa67ef.md)
 - [CVE-2026-99973؛ نشت منابع در مسیر حذف endpoint PCIe مبتنی بر Qualcomm در هسته Linux](informational/cve-2026-99973-endpoint-pcie-qualcomm-linux-6e86b2.md)
 - [منفعت مشروع زیر ذره‌بین EDPB: راهنمای جدید و کاربرد آن برای سازمان‌ها](informational/edpb-31a1f5.md)
