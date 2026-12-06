@@ -393,6 +393,7 @@
 - [طعمه‌های جعلی ابزار تقلب بازی در Hugging Face و GitHub؛ تهدیدی علیه کاربران](informational/hugging-face-github-fda617.md)
 - [IEC 62443-3-3؛ چارچوب امنیتی عملی برای سامانه‌های صنعتی و OT](informational/iec-62443-3-3-ot-4649a6.md)
 - [حمله به سرور‌های یک ISP با کمک CyberStrikeAI؛ هوش مصنوعی سرعت نفوذ را بالا برد](informational/isp-cyberstrikeai-70e25e.md)
+- [iStat Menus 7؛ ابزار پایش macOS با پیشنهاد خرید تخفیف‌دار](informational/istat-menus-7-macos-4b16b0.md)
 - [شکست رمزنگاری با هوش مصنوعی؟ یافته‌ای نظری که هنوز تهدید عملی نیست](informational/item-08f976.md)
 - [وقتی فراداده تماس به ابزار نظارت دولتی تبدیل می‌شود](informational/item-157b15.md)
 - [هکر‌های روسی صفحه اصلی سایت برق کی‌یف را تغییر دادند؛ چه چیزی واقعاً آسیب دید؟](informational/item-1622cf.md)
