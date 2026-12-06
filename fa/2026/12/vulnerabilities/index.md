@@ -164,6 +164,7 @@
 - [CVE-2026-139011؛ آزادسازی دوباره منابع SATA در هسته لینوکس](informational/cve-2026-139011-sata-3aa327.md)
 - [CVE-2026-139112؛ انتشار زودهنگام sess_dev در rnbd-srv هسته لینوکس](informational/cve-2026-139112-sess-dev-rnbd-srv-01999b.md)
 - [CVE-2026-139134؛ نشت حافظه در بازسازی پیام‌های MCTP در Linux Linux](informational/cve-2026-139134-mctp-linux-linux-553f26.md)
+- [CVE-2026-139323؛ خرابی نقشه‌های BPF در هسته Linux و خطر توقف بی‌پایان](informational/cve-2026-139323-bpf-linux-163f06.md)
 - [CVE-2026-139360؛ اصلاح شکست DMA در درایور OMAP2 McSPI هسته Linux](informational/cve-2026-139360-dma-omap2-mcspi-linux-e61053.md)
 - [CVE-2026-139386: نقص اندیس می‌کسر USB در هسته لینوکس؛ تئوری‌ای که فعلاً بهره‌برداری نمی‌شود](informational/cve-2026-139386-usb-77df61.md)
 - [CVE-2026-139430؛ اشکال مدیریت خطا در بازپخش لاگ btrfs](informational/cve-2026-139430-btrfs-ba4310.md)
