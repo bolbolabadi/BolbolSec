@@ -39,6 +39,7 @@
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
 - [CVE-2026-135014: ضعف XSS در افزونه‌ی LA-Studio Element Kit برای Elementor](medium/cve-2026-135014-xss-la-studio-element-kit-elementor-05c569.md)
 - [CVE-2026-135496؛ اجرای اسکریپت ذخیره‌شده در افزونه VS Event List وردپرس](medium/cve-2026-135496-vs-event-list-507a8b.md)
+- [CVE-2026-135915؛ اشتراک اشتباه وضعیت OAuth در WebSocket های Apache Camel](medium/cve-2026-135915-oauth-websocket-apache-camel-3e459b.md)
 - [تحلیل CVE-2026-135986: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-bdthemes-element-pack-elementor-addons-b6121f.md)
 - [CVE-2026-135989؛ بررسی اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Premium Addons for Elementor](medium/cve-2026-135989-premium-addons-for-elementor-92724f.md)
 - [CVE-2026-136001؛ آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Graphina برای Elementor](medium/cve-2026-136001-graphina-elementor-d6e196.md)
