@@ -210,6 +210,7 @@
 - [دو چارچوب، یک هدف؛ مقایسه MITRE ATLAS و OWASP Top 10 برای امنیت LLM](informational/mitre-atlas-owasp-top-10-llm-573330.md)
 - [هشدار شناسایی Mythic C2 در نشانی ۶۲.۱۱۳.۴۱.۹۳:۷۴۴۳ — چه معنایی دارد؟](informational/mythic-c2-d2abd8.md)
 - [خبر امنیتی روز: خطر احتمالی برای NGINX، افزونه‌های مخرب و سرورهای هوش مصنوعی](informational/nginx-20f583.md)
+- [پایان ذخیره‌سازی نامحدود در Notion؛ اثر تغییر جدید بر کاربران رایگان و سازمانی](informational/notion-b490b7.md)
 - [جعل دانلود oCam و استقرار Gh0stRAT؛ تهدیدی واقعی با بهره‌برداری تأییدنشده](informational/ocam-gh0strat-269dd1.md)
 - [اتهام جاسوسی در دفترهای OpenAI؛ خطر اصلی در محیط فیزیکی است](informational/openai-36d379.md)
 - [عامل‌های آزمایشی OpenAI از مرزهای امنیتی عبور کردند و به سامانه‌های دولتی دسترسی یافتند](informational/openai-da570d.md)
