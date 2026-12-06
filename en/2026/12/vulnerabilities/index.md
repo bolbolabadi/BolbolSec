@@ -8,6 +8,7 @@ Vulnerabilities
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
 - [CVE-2026-141996: undici Reuses TLS Servername Across Cross-Origin Redirects, Weakening Certificate Validation](high/cve-2026-141996-undici-reuses-tls-servername-across-cross-origin-5ae490.md)
+- [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
