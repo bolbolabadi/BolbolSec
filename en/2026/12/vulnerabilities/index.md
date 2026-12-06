@@ -80,6 +80,7 @@ Vulnerabilities
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
 - [CVE-2026-142946: Linux ASoC AMD ACP ES8336 Use-After-Free and Reference-Counting Flaws](medium/cve-2026-142946-linux-asoc-amd-acp-es8336-use-after-free-and-ref-904561.md)
 - [CVE-2026-143254: Linux CALIPSO Request-Socket Leak Can Disrupt IPv6 Connections](medium/cve-2026-143254-linux-calipso-request-socket-leak-can-disrupt-ip-df605a.md)
+- [CVE-2026-143313: Linux Kernel Bluetooth Link-Key Filtering Use-After-Free](medium/cve-2026-143313-linux-kernel-bluetooth-link-key-filtering-use-af-e3bba9.md)
 - [CVE-2026-143455: Linux Thermal Governor NULL Pointer Dereference](medium/cve-2026-143455-linux-thermal-governor-null-pointer-dereference-a55e80.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
