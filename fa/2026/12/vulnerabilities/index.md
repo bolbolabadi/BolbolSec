@@ -57,6 +57,7 @@
 - [CVE-2026-144301؛ افشای فایل‌های پولی در JoomShopping با توکن دانلود قابل‌پیش‌بینی](medium/cve-2026-144301-joomshopping-db0a98.md)
 - [CVE-2026-144418 در Istio: ارسال متن آشکار میان سرویس‌ها](medium/cve-2026-144418-istio-59e431.md)
 - [CVE-2026-144452؛ دور زدن حالت فقط‌خواندنی در greptimedb-mcp-server](medium/cve-2026-144452-greptimedb-mcp-server-6c3ee2.md)
+- [CVE-2026-144589: تزریق آرگومان در turbo-graph و خطر بازنویسی فایل‌های توسعه‌دهنده](medium/cve-2026-144589-turbo-graph-eecb1a.md)
 - [CVE-2026-144617؛ خطر توقف سرویس Traccar با جریان ویدیویی JT/T 1078](medium/cve-2026-144617-traccar-jt-t-1078-97c373.md)
 - [CVE-2026-144666؛ نوشتن فایل دلخواه در کلاینت SCP کتابخانه AsyncSSH](medium/cve-2026-144666-scp-asyncssh-be19e4.md)
 - [CVE-2026-144911 | ضعف کنترل دسترسی در Bytedance DeerFlow نسخه‌های ۲.۱.۰ و ۲.۲.۰](medium/cve-2026-144911-bytedance-deerflow-ff3d0c.md)
