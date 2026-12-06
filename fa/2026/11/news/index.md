@@ -17,6 +17,7 @@
 - [پسا‌تعطیلی EvilTokens؛ تهدیدی که با بستن سرویس متوقف نشد](high/eviltokens-17f380.md)
 - [زیرساخت EvilTokens دوباره فعال شد؛ تهدید جدید برای حساب‌های Microsoft 365](high/eviltokens-microsoft-365-2f9bf0.md)
 - [کمپین Gh0stRAT با جعل نرم‌افزار OhSoft oCam؛ توزیع احتمالی از راه SEO poisoning](high/gh0strat-ohsoft-ocam-seo-poisoning-b6f3a8.md)
+- [رخداد GitHub در 1Password: حساب توسعه‌دهنده به دروازه‌ای برای نشت داده و دستکاری backend](high/github-1password-backend-95a5e3.md)
 - [بارگذارهای مخفی پایتون در GitHub؛ زنجیره تازه کمپین PolinRider](high/github-polinrider-0b8a48.md)
 - [نفوذ به GoodCloud و آلودگی روترهای GL.iNet؛ مسیر ابری بسته شد، اما پاک‌سازی دستگاه‌ها ادامه دارد](high/goodcloud-gl-inet-cf6d25.md)
 - [افزونه جعلی Google Sheets در Chrome؛ مسیر تازه سرقت ایمیل و کد تأیید با Remus Stealer](high/google-sheets-chrome-remus-stealer-985ebd.md)
