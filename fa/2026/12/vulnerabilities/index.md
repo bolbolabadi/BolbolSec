@@ -76,6 +76,7 @@
 - [CVE-2026-142418؛ بررسی دور زدن احراز هویت در Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-drupal-two-factor-authentication-tfa-passwordles-1da0f1.md)
 - [CVE-2026-142457: رشد نامحدود حافظه در Netty با چند خط HTTP معتبر](medium/cve-2026-142457-netty-http-b87df1.md)
 - [CVE-2026-142497: بن‌بست در libheif هنگام رمزگشایی HEIF grid — خطر انکار سرویس برای پردازش تصویر](medium/cve-2026-142497-libheif-heif-grid-4805f2.md)
+- [CVE-2026-142500؛ فایل HEIF کوچک می‌تواند حافظه libheif را از کنترل خارج کند](medium/cve-2026-142500-heif-libheif-91b617.md)
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
 - [CVE-2026-142946؛ استفاده پس از آزادسازی در راه‌انداز صوتی ASoC برای AMD ACP و ES8336](medium/cve-2026-142946-asoc-amd-acp-es8336-b9e5bc.md)
 - [CVE-2026-143254 — نشت حسابداری حافظه در CALIPSO هسته لینوکس و ریسک انکار سرویس روی listenerهای IPv6](medium/cve-2026-143254-calipso-listener-ipv6-2c9848.md)
