@@ -110,6 +110,7 @@ Vulnerabilities
 - [CVE-2026-145666: pyLoad SafeAiaChaser SSRF Guard Bypass](medium/cve-2026-145666-pyload-safeaiachaser-ssrf-guard-bypass-829fd9.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
+- [CVE-2026-59379: Spring WS Incomplete SSRF Safeguard in WS-Addressing Out-of-Band Replies](medium/cve-2026-59379-spring-ws-incomplete-ssrf-safeguard-in-ws-address-d551f6.md)
 - [CVE-2026-59394: Spring Framework UrlHandlerFilter Open Redirect Risk](medium/cve-2026-59394-spring-framework-urlhandlerfilter-open-redirect-r-5d02f2.md)
 - [CVE-2026-77530: FacturaScripts ListAccount Flaw Enables Unauthorized Accounting Configuration Changes](medium/cve-2026-77530-facturascripts-listaccount-flaw-enables-unauthori-2cceec.md)
 - [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
