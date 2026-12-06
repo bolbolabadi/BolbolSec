@@ -22,6 +22,7 @@ Vulnerabilities
 
 ## Medium
 
+- [CVE-2026-100057: Linux Kernel ERSPAN Transmit Path Deadlock](medium/cve-2026-100057-linux-kernel-erspan-transmit-path-deadlock-9dfb59.md)
 - [CVE-2026-103652: LDAP Injection Risk in HAVELSAN A.Ş. Liman MYS](medium/cve-2026-103652-ldap-injection-risk-in-havelsan-a-liman-mys-288c02.md)
 - [CVE-2026-105418: Zephyr SocketCAN NULL Pointer Dereference Enables Local Denial of Service](medium/cve-2026-105418-zephyr-socketcan-null-pointer-dereference-enable-8cde95.md)
 - [CVE-2026-111556: Apache Camel Elasticsearch Component Discloses Credentials on Cross-Origin Redirects](medium/cve-2026-111556-apache-camel-elasticsearch-component-discloses-c-a915e3.md)
@@ -57,7 +58,7 @@ Vulnerabilities
 - [CVE-2026-138512: Stored XSS Affects Ashraf The Pack Elementor Addons Before 2.1.9](medium/cve-2026-138512-stored-xss-affects-ashraf-the-pack-elementor-add-3dc33a.md)
 - [CVE-2026-138513: Missing Authorization Flaw in Sunshine Photo Cart](medium/cve-2026-138513-missing-authorization-flaw-in-sunshine-photo-car-017f2c.md)
 - [CVE-2026-138515: Stored XSS Flaw Patched in Better Post & Filter Widgets for Elementor](medium/cve-2026-138515-stored-xss-flaw-patched-in-better-post-filter-wi-97b70c.md)
-- [cve-2026-138542-stored-xss-risk-in-visual-composer-website-build-668944](medium/cve-2026-138542-stored-xss-risk-in-visual-composer-website-build-668944.md)
+- [CVE-2026-138542: Stored XSS Risk in Visual Composer Website Builder](medium/cve-2026-138542-stored-xss-risk-in-visual-composer-website-build-668944.md)
 - [CVE-2026-138833: Linux Kernel proc/task_mmu PMD Flaw Enables Local Kernel Crashes](medium/cve-2026-138833-linux-kernel-proc-task-mmu-pmd-flaw-enables-loca-c21c47.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
