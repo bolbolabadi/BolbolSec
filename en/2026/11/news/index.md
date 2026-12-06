@@ -229,6 +229,7 @@ News
 - [Webz.io Launches Self-Service Dark Web APIs for Credential and Session Exposure Monitoring](informational/webz-io-launches-self-service-dark-web-apis-for-credential-and-s-57d303.md)
 - [WhatsApp Adds In-App Travel eSIMs and Tests View-Once Text Messages](informational/whatsapp-adds-in-app-travel-esims-and-tests-view-once-text-messa-4e66c6.md)
 - [Why a Frontier LLM Is Not an Application-Security Program](informational/why-a-frontier-llm-is-not-an-application-security-program-6f3d8a.md)
+- [Why Windows 11 File Explorer Keeps Spinning: Microsoft Explains the UI Thread Bottleneck](informational/why-windows-11-file-explorer-keeps-spinning-microsoft-explains-t-d03147.md)
 - [Windows 12 Has No Date: Microsoft Bet on Windows 11 Reliability First](informational/windows-12-has-no-date-microsoft-bet-on-windows-11-reliability-f-07318f.md)
 - [Windows Server 2028 Ships 64-Bit Only: WoW64 Becomes an Optional Compatibility Layer](informational/windows-server-2028-ships-64-bit-only-wow64-becomes-an-optional--9332c3.md)
 - [WordPress Blocks Six Backdoored WP Connect Plugins Before Release](informational/wordpress-blocks-six-backdoored-wp-connect-plugins-before-releas-07cdd1.md)
