@@ -202,6 +202,7 @@
 - [دو استریم‌دکک برای کنترل زنده خانه هوشمند](informational/item-f2d6ca.md)
 - [پیام تأیید محیط: نشانه‌ای برای ارزیابی، نه اثبات یک حمله سایبری](informational/item-f4a515.md)
 - [فراتر از آزمون نفوذ سالانه: ساخت برنامه امنیت تهاجمی پیوسته](informational/item-fb7e46.md)
+- [تحلیل امنیتی Lab-RATS-v1.6: مدیریت از راه دور اندروید با ارتباط مستقیم IPv6](informational/lab-rats-v1-6-ipv6-85d90d.md)
 - [آزمون بدافزار علیه Microsoft Defender؛ چرا صفحه هشدار خالی کافی نیست؟](informational/microsoft-defender-a40000.md)
 - [Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control](informational/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-f92dec.md)
 - [دو چارچوب، یک هدف؛ مقایسه MITRE ATLAS و OWASP Top 10 برای امنیت LLM](informational/mitre-atlas-owasp-top-10-llm-573330.md)
