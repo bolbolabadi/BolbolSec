@@ -120,6 +120,7 @@ Vulnerabilities
 
 - [CVE-2026-142498: Heap Out-of-Bounds Read in libheif AOM and x265 Encoder Paths](low/cve-2026-142498-heap-out-of-bounds-read-in-libheif-aom-and-x265--bfd8d3.md)
 - [CVE-2026-142626: Laravel Markdown Mail Escaping Bypass in Precompiled Views](low/cve-2026-142626-laravel-markdown-mail-escaping-bypass-in-precomp-434ad8.md)
+- [CVE-2026-142899: Linux Kernel FUSE Folio Validation Flaw](low/cve-2026-142899-linux-kernel-fuse-folio-validation-flaw-577c82.md)
 - [CVE-2026-143046: Linux Kernel SMB Client SID Comparison Out-of-Bounds Read](low/cve-2026-143046-linux-kernel-smb-client-sid-comparison-out-of-bo-adebb5.md)
 - [CVE-2026-143113: Linux Kernel CAAM Driver Flaw Enables Out-of-Bounds Write via Malformed RSA CRT Keys](low/cve-2026-143113-linux-kernel-caam-driver-flaw-enables-out-of-bou-a69fc6.md)
 - [CVE-2026-143427: Linux ksmbd DACL Out-of-Bounds Read Remains Low Risk](low/cve-2026-143427-linux-ksmbd-dacl-out-of-bounds-read-remains-low--f76f89.md)
