@@ -149,6 +149,7 @@ Vulnerabilities
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
+- [CVE-2026-143094: Linux kernel Tegra QSPI DMA mapping leak threatens availability](informational/cve-2026-143094-linux-kernel-tegra-qspi-dma-mapping-leak-threate-a6f5d8.md)
 - [CVE-2026-143116: Linux cgroup v1 Freezer Can Leave Exiting Tasks Permanently Frozen](informational/cve-2026-143116-linux-cgroup-v1-freezer-can-leave-exiting-tasks--da96d9.md)
 - [CVE-2026-143128: Linux Kernel Use-After-Free and NULL Pointer Dereference in Network Namespace Teardown](informational/cve-2026-143128-linux-kernel-use-after-free-and-null-pointer-der-021000.md)
 - [CVE-2026-143170: Linux Kernel mm/page_alloc Race Condition Can Stall Memory Hot-Offline](informational/cve-2026-143170-linux-kernel-mm-page-alloc-race-condition-can-st-543190.md)
