@@ -391,6 +391,7 @@ News
 - [iStat Menus 7 Drops to Lifetime-License Pricing on BundleHunt: A Promotional Note, Not a Security Advisory](informational/istat-menus-7-drops-to-lifetime-license-pricing-on-bundlehunt-a--a935c5.md)
 - [JERA Reports Data Theft After Intrusion but Says Power Operations Remain Unaffected](informational/jera-reports-data-theft-after-intrusion-but-says-power-operation-0fc475.md)
 - [Jian'ou and Fujian’s River Systems: Geography, History, and No Security Impact](informational/jian-ou-and-fujian-s-river-systems-geography-history-and-no-secu-305364.md)
+- [Let’s Encrypt Prepares MTC Certificates as Chrome Plans ECDSA P-256 Distrust](informational/let-s-encrypt-prepares-mtc-certificates-as-chrome-plans-ecdsa-p--153b44.md)
 - [Let’s Encrypt’s Quantum-Safe Certificate Plan Signals a Broader TLS Migration](informational/let-s-encrypt-s-quantum-safe-certificate-plan-signals-a-broader--7e4fbc.md)
 - [Linux Kernel CVE-2026-142933: Uninitialized S1G Rate Triggers mac80211 Warning During Station Teardown](informational/linux-kernel-cve-2026-142933-uninitialized-s1g-rate-triggers-mac-c8f129.md)
 - [Meta’s Scam Ads Face a Pivotal EU Compliance Test](informational/meta-s-scam-ads-face-a-pivotal-eu-compliance-test-9e4f8e.md)
