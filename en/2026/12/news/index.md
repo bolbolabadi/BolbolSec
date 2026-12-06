@@ -254,6 +254,7 @@ News
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
 - [AT&T as Surveillance-as-a-Service: Inside the ICE Contract Built on Hemisphere's Shadow](informational/at-t-as-surveillance-as-a-service-inside-the-ice-contract-built--7803e4.md)
 - [Azure CSPM Platforms in 2026: Defender for Cloud and the Layered Posture Question](informational/azure-cspm-platforms-in-2026-defender-for-cloud-and-the-layered--3e6216.md)
+- [Canada Reports AI-Driven Attack on Export-Licensing System: What Is Confirmed and What Remains Unknown](informational/canada-reports-ai-driven-attack-on-export-licensing-system-what--8c9113.md)
 - [CaptiveCrunch Campaign Abuses Hotel and Conference Wi-Fi Portals](informational/captivecrunch-campaign-abuses-hotel-and-conference-wi-fi-portals-2ecf45.md)
 - [CGA-2CJH-9FQQ-R92J: Empty OSV Bulletin Offers No Actionable Vulnerability Details](informational/cga-2cjh-9fqq-r92j-empty-osv-bulletin-offers-no-actionable-vulne-f858e4.md)
 - [Chrome to Retire Trust in P-256-Signed Certificates as Cryptographic Rumors Swirl](informational/chrome-to-retire-trust-in-p-256-signed-certificates-as-cryptogra-af6d13.md)
