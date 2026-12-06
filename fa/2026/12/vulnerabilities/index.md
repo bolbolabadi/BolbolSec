@@ -149,6 +149,7 @@
 - [CVE-2026-133734؛ کنترل ضعیف دسترسی در Phoca Commander](low/cve-2026-133734-phoca-commander-451407.md)
 - [CVE-2026-139409: آسیب‌پذیری use-after-free در راه‌انداز comedi/dt2814 هسته لینوکس](low/cve-2026-139409-use-after-free-comedi-dt2814-693070.md)
 - [CVE-2026-139684؛ اشکال بیدار‌کردن در ماژول md/raid10 هسته لینوکس و گیر‌کردن رشته raid10d](low/cve-2026-139684-md-raid10-raid10d-4ce2f6.md)
+- [CVE-2026-140368؛ سرریز بافر heap در ImageMagick هنگام پردازش تصاویر ۱۲ بیتی](low/cve-2026-140368-heap-imagemagick-ab0e0c.md)
 - [CVE-2026-140417؛ کرش شدن میزبان Wasmtime از راه یک ماژول WebAssembly مخرب](low/cve-2026-140417-wasmtime-webassembly-91b993.md)
 - [CVE-2026-141320؛ دور زدن فهرست IP مدیریتی در Metapi پیش از 1.3.1](low/cve-2026-141320-ip-metapi-1-3-1-16d5e0.md)
 - [CVE-2026-142330: آسیب‌پذیری CSRF در جریان OAuth نرم‌افزار می‌کس‌پست](low/cve-2026-142330-csrf-oauth-d2d75b.md)
