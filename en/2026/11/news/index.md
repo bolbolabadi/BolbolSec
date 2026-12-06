@@ -219,6 +219,7 @@ News
 - [Techonquer Announces Live VAPT and SOC Training Cohorts](informational/techonquer-announces-live-vapt-and-soc-training-cohorts-c00f28.md)
 - [The Management-Plane Blind Spot: Why API Security Must Extend Beyond the Data Plane](informational/the-management-plane-blind-spot-why-api-security-must-extend-bey-2fa7ba.md)
 - [ThreatsDay Highlights Exposed NGINX Services, Malicious Extensions, and AI Supply-Chain Risks](informational/threatsday-highlights-exposed-nginx-services-malicious-extension-c0c045.md)
+- [TorBot v4.4.0 Introduces Evidence-First Analysis for Dark Web Investigations](informational/torbot-v4-4-0-introduces-evidence-first-analysis-for-dark-web-in-83b9cf.md)
 - [Trojanized Q-Dir and DesktopOK Downloads Turn Official Software Distribution into an Attack Channel](informational/trojanized-q-dir-and-desktopok-downloads-turn-official-software--48dcfc.md)
 - [Turla’s Cereal Malware Uncovers a Long-Hidden Espionage Cluster on Exchange Servers](informational/turla-s-cereal-malware-uncovers-a-long-hidden-espionage-cluster--ae3a31.md)
 - [Two Stream Decks Become a Live Control Panel for the Home](informational/two-stream-decks-become-a-live-control-panel-for-the-home-76da51.md)
