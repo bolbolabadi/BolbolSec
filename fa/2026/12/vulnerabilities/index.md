@@ -200,6 +200,7 @@
 - [CVE-2026-139736؛ نشت منابع IRQ در درایور Wi-Fi ath12k لینوکس](informational/cve-2026-139736-irq-wi-fi-ath12k-e6e321.md)
 - [CVE-2026-139741: ایراد استفاده پس از آزادسازی در درایور at_hdmac هسته لینوکس](informational/cve-2026-139741-at-hdmac-f232a8.md)
 - [CVE-2026-139775؛ خطر تغییر حالت اجرایی در هسته Linux روی معماری microblaze](informational/cve-2026-139775-linux-microblaze-1a9a50.md)
+- [CVE-2026-139804؛ خواندن خارج از محدوده در درایور hid-roccat هسته لینوکس](informational/cve-2026-139804-hid-roccat-762d0e.md)
 - [CVE-2026-141073 رد شد؛ آیا واقعاً آسیب‌پذیری معتبری وجود دارد؟](informational/cve-2026-141073-6038ff.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
 - [CVE-2026-143094؛ نشت نگاشت DMA در درایور QSPI هسته Linux](informational/cve-2026-143094-dma-qspi-linux-091a9c.md)
