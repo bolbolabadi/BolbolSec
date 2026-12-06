@@ -387,6 +387,7 @@ News
 - [Google Clarifies Antigravity Integration Rules for AI Agents](informational/google-clarifies-antigravity-integration-rules-for-ai-agents-9fa301.md)
 - [Google Decouples Search History From AI Training Consent: A Quiet Shift in User Privacy Controls](informational/google-decouples-search-history-from-ai-training-consent-a-quiet-464839.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
+- [Google Wins NanoBanana.com Arbitration as Brand-Impersonation Risks Rise](informational/google-wins-nanobanana-com-arbitration-as-brand-impersonation-ri-e3be07.md)
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
 - [Iran’s State-Sponsored Cyber Capability: Strategic Context Without an Immediate Technical Alert](informational/iran-s-state-sponsored-cyber-capability-strategic-context-withou-872067.md)
 - [iStat Menus 7 Drops to Lifetime-License Pricing on BundleHunt: A Promotional Note, Not a Security Advisory](informational/istat-menus-7-drops-to-lifetime-license-pricing-on-bundlehunt-a--a935c5.md)
