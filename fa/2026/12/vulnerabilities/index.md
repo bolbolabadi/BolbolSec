@@ -41,6 +41,7 @@
 - [CVE-2026-136075؛ کنترل ناقص سطح‌بندی دسترسی در SiteLeads](medium/cve-2026-136075-siteleads-bc2a60.md)
 - [CVE-2026-136370؛ کنترل سطح‌بندی دسترسی در افزونه JoomInvoice](medium/cve-2026-136370-joominvoice-2bec7f.md)
 - [CVE-2026-137991: آسیب‌پذیری XSS ساده در افزونه SpeedyCache وردپرس و خطر تزریق کد](medium/cve-2026-137991-xss-speedycache-385a7d.md)
+- [CVE-2026-138104؛ در‌گیری‌پذیری سمت سرور در Workbench Push Interface محصول ssssssss-team magic-api](medium/cve-2026-138104-workbench-push-interface-ssssssss-team-magic-api-522b8f.md)
 - [CVE-2026-138450؛ کنترل دسترسی ناقص در Visibility Logic for Elementor](medium/cve-2026-138450-visibility-logic-for-elementor-333ee0.md)
 - [CVE-2026-138487؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Unlimited Elements For Elementor](medium/cve-2026-138487-unlimited-elements-for-elementor-c7eedc.md)
 - [CVE-2026-138490؛ کنترل ناقص دسترسی در افزونه PluginUs.Net FOX woocommerce-currency-switcher](medium/cve-2026-138490-pluginus-net-fox-woocommerce-currency-switcher-0525f3.md)
