@@ -10,4 +10,5 @@ Write-ups
 ## Informational
 
 - [Anthropic's AI-Assisted Quantum Cryptanalysis: Theoretical Result, No Practical Threat to ML-KEM and ML-DSA](informational/anthropic-s-ai-assisted-quantum-cryptanalysis-theoretical-result-c50f6f.md)
+- [Does Prompt Order Change How Well LLMs Explain Hard Topics? A Look at the ELI5 Ordering Experiment](informational/does-prompt-order-change-how-well-llms-explain-hard-topics-a-loo-8ba753.md)
 - [Gargoyle Research Explores Transient Memory States Across Windows Architectures](informational/gargoyle-research-explores-transient-memory-states-across-window-0d97e0.md)
