@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## High
 
+- [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
@@ -56,7 +57,7 @@ Vulnerabilities
 - [CVE-2026-138512: Stored XSS Affects Ashraf The Pack Elementor Addons Before 2.1.9](medium/cve-2026-138512-stored-xss-affects-ashraf-the-pack-elementor-add-3dc33a.md)
 - [CVE-2026-138513: Missing Authorization Flaw in Sunshine Photo Cart](medium/cve-2026-138513-missing-authorization-flaw-in-sunshine-photo-car-017f2c.md)
 - [CVE-2026-138515: Stored XSS Flaw Patched in Better Post & Filter Widgets for Elementor](medium/cve-2026-138515-stored-xss-flaw-patched-in-better-post-filter-wi-97b70c.md)
-- [CVE-2026-138542: Stored XSS Risk in Visual Composer Website Builder](medium/cve-2026-138542-stored-xss-risk-in-visual-composer-website-build-668944.md)
+- [cve-2026-138542-stored-xss-risk-in-visual-composer-website-build-668944](medium/cve-2026-138542-stored-xss-risk-in-visual-composer-website-build-668944.md)
 - [CVE-2026-138833: Linux Kernel proc/task_mmu PMD Flaw Enables Local Kernel Crashes](medium/cve-2026-138833-linux-kernel-proc-task-mmu-pmd-flaw-enables-loca-c21c47.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
