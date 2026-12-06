@@ -52,6 +52,7 @@ Vulnerabilities
 - [CVE-2026-136370: Missing Authorization in JoomBoost JoomInvoice Lets Unauthenticated Actors Manipulate Quotes and Invoice Emails](medium/cve-2026-136370-missing-authorization-in-joomboost-joominvoice-l-4366f4.md)
 - [CVE-2026-136371: JoomInvoice Administrator Actions Lack ACL and CSRF Checks](medium/cve-2026-136371-joominvoice-administrator-actions-lack-acl-and-c-3c90ca.md)
 - [CVE-2026-137991: Basic XSS Flaw in SpeedyCache WordPress Plugin Fixed in 1.4.4](medium/cve-2026-137991-basic-xss-flaw-in-speedycache-wordpress-plugin-f-fbe1c1.md)
+- [CVE-2026-138104: Server-Side Request Forgery in ssssssss-team magic-api Workbench Push Interface](medium/cve-2026-138104-server-side-request-forgery-in-ssssssss-team-mag-ef1555.md)
 - [CVE-2026-138450: Missing Authorization Reported in StaxWP Visibility Logic for Elementor Plugin](medium/cve-2026-138450-missing-authorization-reported-in-staxwp-visibil-570438.md)
 - [CVE-2026-138490: Missing Authorization Flaw in FOX woocommerce-currency-switcher](medium/cve-2026-138490-missing-authorization-flaw-in-fox-woocommerce-cu-ff29a1.md)
 - [CVE-2026-138497: Missing Authorization Flaw in Simply Schedule Appointments Plugin Fixed in 1.6.13.13](medium/cve-2026-138497-missing-authorization-flaw-in-simply-schedule-ap-b00dc9.md)
