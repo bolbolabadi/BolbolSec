@@ -192,6 +192,7 @@ Vulnerabilities
 - [Hidden File Attachments in xdg-email Create a Local Information-Disclosure Risk](informational/hidden-file-attachments-in-xdg-email-create-a-local-information--73d852.md)
 - [IDNA Rust Crate Flaw Lets Crafted Punycode Labels Slip Past Hostname Checks (CVE-2024-12224)](informational/idna-rust-crate-flaw-lets-crafted-punycode-labels-slip-past-host-5dda6b.md)
 - [Linux Kernel Race in mlx5e IPsec Path: Analyzing CVE-2026-143208](informational/linux-kernel-race-in-mlx5e-ipsec-path-analyzing-cve-2026-143208-e2f856.md)
+- [NSA Calls for Faster Post-Quantum Cryptography Migration After AI-Assisted Research](informational/nsa-calls-for-faster-post-quantum-cryptography-migration-after-a-f718e9.md)
 
 ## Critical
 
