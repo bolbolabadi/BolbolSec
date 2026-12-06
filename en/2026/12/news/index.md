@@ -398,6 +398,7 @@ News
 - [Let’s Encrypt’s Quantum-Safe Certificate Plan Signals a Broader TLS Migration](informational/let-s-encrypt-s-quantum-safe-certificate-plan-signals-a-broader--7e4fbc.md)
 - [Linux Kernel CVE-2026-142933: Uninitialized S1G Rate Triggers mac80211 Warning During Station Teardown](informational/linux-kernel-cve-2026-142933-uninitialized-s1g-rate-triggers-mac-c8f129.md)
 - [Meta’s Scam Ads Face a Pivotal EU Compliance Test](informational/meta-s-scam-ads-face-a-pivotal-eu-compliance-test-9e4f8e.md)
+- [Misrouted Intelligence: A Song Dynasty Genealogy Essay Lands in the Vulnerability Pipeline](informational/misrouted-intelligence-a-song-dynasty-genealogy-essay-lands-in-t-29ceaf.md)
 - [MongoDB and Liquibase Secure Bring Governance to AI-Era Database Changes](informational/mongodb-and-liquibase-secure-bring-governance-to-ai-era-database-8d71b8.md)
 - [NVIDIA Tightens Export-Control Compliance for Neocloud Providers Worldwide](informational/nvidia-tightens-export-control-compliance-for-neocloud-providers-d4a75c.md)
 - [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
