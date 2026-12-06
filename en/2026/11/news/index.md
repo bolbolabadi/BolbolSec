@@ -201,6 +201,7 @@ News
 - [MITRE ATLAS and the OWASP Top 10 for LLM Applications: A Practical Security Blueprint](informational/mitre-atlas-and-the-owasp-top-10-for-llm-applications-a-practica-6b1fde.md)
 - [Multiple GitHub Accounts: A Misconfiguration Risk for Accidental Secret Exposure](informational/multiple-github-accounts-a-misconfiguration-risk-for-accidental--cf858a.md)
 - [Mythic C2 Infrastructure Observed at 62.113.41.93:7443: Reading a Single Indicator on Its Own Merits](informational/mythic-c2-infrastructure-observed-at-62-113-41-93-7443-reading-a-5a3e02.md)
+- [Notion Ends Unlimited Free Storage, Putting AI and Collaboration Workflows Under New Capacity Pressure](informational/notion-ends-unlimited-free-storage-putting-ai-and-collaboration--14d48a.md)
 - [NVIDIA Restores Jensen Huang as CEO While National-Security Inquiries Remain Open](informational/nvidia-restores-jensen-huang-as-ceo-while-national-security-inqu-2ccfe4.md)
 - [Okta Ties ShinyHunters-Successor Cluster O-UNC-053 to New INCEPTION Leak Site](informational/okta-ties-shinyhunters-successor-cluster-o-unc-053-to-new-incept-47d4ea.md)
 - [OpenAI Calls for Capability Gates and Shared Standards for Advanced AI Development](informational/openai-calls-for-capability-gates-and-shared-standards-for-advan-1bd12a.md)
