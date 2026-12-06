@@ -207,6 +207,7 @@ News
 - [pCloud Pass Confirms Cyberattack: What Unknown Device Logins Mean for Password Vaults](informational/pcloud-pass-confirms-cyberattack-what-unknown-device-logins-mean-268671.md)
 - [Picus Security Earns Top Combined Score in Frost Radar™: Exposure Validation, 2026](informational/picus-security-earns-top-combined-score-in-frost-radar-exposure--3695cb.md)
 - [Real Life Is Already a Game: Meaning, Automation and the Rise of Immersive Experience](informational/real-life-is-already-a-game-meaning-automation-and-the-rise-of-i-d210d4.md)
+- [redamon v8.0.0 Expands AI-Driven Penetration Testing with Governance Controls](informational/redamon-v8-0-0-expands-ai-driven-penetration-testing-with-govern-db0bd7.md)
 - [Reg1c1de Exposes Weak Windows Registry Permissions for Privilege-Escalation Auditing](informational/reg1c1de-exposes-weak-windows-registry-permissions-for-privilege-ab79aa.md)
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
 - [Richpanel Uses OpenAI Models to Automate AI Customer Support Workflows](informational/richpanel-uses-openai-models-to-automate-ai-customer-support-wor-7f28a9.md)
