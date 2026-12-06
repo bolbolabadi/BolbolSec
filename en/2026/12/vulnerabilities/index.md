@@ -171,6 +171,7 @@ Vulnerabilities
 - [CVE-2026-139112: Linux rnbd-srv Race Condition Can Expose an Incompletely Initialized Session Object](informational/cve-2026-139112-linux-rnbd-srv-race-condition-can-expose-an-inco-0a76c0.md)
 - [CVE-2026-139121: Linux kernel blk-mq teardown race can orphan hardware contexts during concurrent queue reconfiguration](informational/cve-2026-139121-linux-kernel-blk-mq-teardown-race-can-orphan-har-8b1240.md)
 - [CVE-2026-139134: Linux Kernel MCTP Reassembly Memory Leak](informational/cve-2026-139134-linux-kernel-mctp-reassembly-memory-leak-47c08e.md)
+- [CVE-2026-139323: Linux Kernel eBPF Hash-Map Race Can Corrupt Bucket Chains](informational/cve-2026-139323-linux-kernel-ebpf-hash-map-race-can-corrupt-buck-fe4432.md)
 - [CVE-2026-139360: Linux Kernel spi: omap2-mcspi Driver Ignores DMA Setup Failures on TI OMAP2 SoCs](informational/cve-2026-139360-linux-kernel-spi-omap2-mcspi-driver-ignores-dma--941143.md)
 - [CVE-2026-139386: Linux Kernel us16x08 Mixer Indexing Flaw Assessed Low Risk](informational/cve-2026-139386-linux-kernel-us16x08-mixer-indexing-flaw-assesse-6f7844.md)
 - [CVE-2026-139430: Linux Kernel btrfs Log-Replay Logic Bug Can Leave Replayed Extents Unallocated](informational/cve-2026-139430-linux-kernel-btrfs-log-replay-logic-bug-can-leav-8e7fd1.md)
