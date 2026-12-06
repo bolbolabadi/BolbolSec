@@ -111,6 +111,7 @@ Vulnerabilities
 - [CVE-2026-89233 and JLSEC-2026-2403: Bounded Out-of-Bounds Defects in Unisoc core_ctl and Qt QTextCodec](medium/cve-2026-89233-and-jlsec-2026-2403-bounded-out-of-bounds-defects-cacf98.md)
 - [CVE-2026-92988: Unauthenticated SQL Injection Discovered in SendPress Newsletters WordPress Plugin](medium/cve-2026-92988-unauthenticated-sql-injection-discovered-in-sendp-22500c.md)
 - [CVE-2026-97405: Stored XSS in the Events Manager WordPress Plugin via 'categories_label' Shortcode Attribute](medium/cve-2026-97405-stored-xss-in-the-events-manager-wordpress-plugin-491e64.md)
+- [CVE-2026-99831: Linux AppArmor Policy-Load Failure Leaks Kernel Resources](medium/cve-2026-99831-linux-apparmor-policy-load-failure-leaks-kernel-r-362ac3.md)
 - [CVE-2026-99930: Linux Kernel Commit-Charge Leak on Failed MAP_FIXED mmap Lets Local Users Skew Global Accounting](medium/cve-2026-99930-linux-kernel-commit-charge-leak-on-failed-map-fix-01a231.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
 - [Stored XSS Flaw Disclosed in GamiPress WordPress Plugin (CVE-2026-138521) — Upgrade to 8.2.0 to Mitigate](medium/stored-xss-flaw-disclosed-in-gamipress-wordpress-plugin-cve-2026-836e1a.md)
