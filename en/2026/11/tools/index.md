@@ -8,4 +8,5 @@ Tools
 - [Frida and apk-mitm Reveal the Limits of Mobile Certificate Pinning](informational/frida-and-apk-mitm-reveal-the-limits-of-mobile-certificate-pinni-168369.md)
 - [hashcat v8.1.0 Expands the Compute Toolkit for Offline Password Recovery](informational/hashcat-v8-1-0-expands-the-compute-toolkit-for-offline-password--d4a0a7.md)
 - [Maigret Expands Username OSINT with Recursive Correlation, Reports, and Optional AI Analysis](informational/maigret-expands-username-osint-with-recursive-correlation-report-db2d68.md)
+- [SRTQuickLook Teaches macOS to Preview Subtitles—Then Leaves an Unexpected Footprint](informational/srtquicklook-teaches-macos-to-preview-subtitles-then-leaves-an-u-6e39a1.md)
 - [Zen Turns GitHub Activity into Email Intelligence](informational/zen-turns-github-activity-into-email-intelligence-e74546.md)
