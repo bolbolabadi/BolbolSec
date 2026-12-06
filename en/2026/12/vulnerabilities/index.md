@@ -160,6 +160,7 @@ Vulnerabilities
 - [CVE-2026-143423: Linux arm64 SDEI Flaw Can Loop CPUs Under KPTI](informational/cve-2026-143423-linux-arm64-sdei-flaw-can-loop-cpus-under-kpti-87f11b.md)
 - [CVE-2026-143432: Linux Kernel PPPoE Discovery Frames Can Trigger Uninitialized Memory Read](informational/cve-2026-143432-linux-kernel-pppoe-discovery-frames-can-trigger--4b55b3.md)
 - [CVE-2026-79932 Reserved with No Public Vulnerability Details](informational/cve-2026-79932-reserved-with-no-public-vulnerability-details-405ea6.md)
+- [CVE-2026-90852: What the Microsoft Security Record Does — and Does Not — Tell Us](informational/cve-2026-90852-what-the-microsoft-security-record-does-and-does--2c5b9d.md)
 - [CVE-2026-99937: Out-of-Bounds Read in Linux Kernel UFS SCSI BSG Request Handlers](informational/cve-2026-99937-out-of-bounds-read-in-linux-kernel-ufs-scsi-bsg-r-26f3cc.md)
 - [Empty OSV Bulletin CGA-4CMG-WFPW-59F7 Highlights Gaps in Vulnerability Metadata](informational/empty-osv-bulletin-cga-4cmg-wfpw-59f7-highlights-gaps-in-vulnera-53086f.md)
 - [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
