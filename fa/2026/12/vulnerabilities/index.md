@@ -100,6 +100,7 @@
 - [نشت شارژ حافظه در هسته Linux؛ اخطار امنیتی CVE-2026-99930 و ریسک انکار سرویس محلی](medium/linux-cve-2026-99930-04aeed.md)
 - [آسیب‌پذیری‌های تازه درایور psqlODBC؛ نشت داده و دستکاری فایل گزارش از مسیر محلی](medium/psqlodbc-9d96e8.md)
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
+- [آسیب‌پذیری SSRF در pyLoad با شناسه CVE-2026-145664؛ پروب سرویس‌های داخلی از مسیر XDCC](medium/ssrf-pyload-cve-2026-145664-xdcc-dd9e6c.md)
 - [سرریز بافر در vgmstream: تحلیل CVE-2026-144894 و راهکار‌های کاهش ریسک](medium/vgmstream-cve-2026-144894-cd305e.md)
 - [افشای اطلاعات در Youzan ZanProxy با شناسه CVE-2026-144913](medium/youzan-zanproxy-cve-2026-144913-932fa9.md)
 
