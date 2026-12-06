@@ -188,6 +188,7 @@
 - [CVE-2026-143116؛ فرایند Linux پس از thaw همچنان frozen می‌ماند](informational/cve-2026-143116-linux-thaw-frozen-efbb20.md)
 - [CVE-2026-143128؛ نقص همزمانی در چرخه عمر netns و دستگاه‌های شبکه در هسته Linux](informational/cve-2026-143128-netns-linux-0717cd.md)
 - [CVE-2026-143170؛ گیر‌کردن عملیات hotplug حافظه در هسته لینوکس](informational/cve-2026-143170-hotplug-dc2705.md)
+- [CVE-2026-143196؛ اشکال آزادسازی meter در HWS و خطر اختلال در درایور net/mlx5](informational/cve-2026-143196-meter-hws-net-mlx5-fb5142.md)
 - [CVE-2026-143205: وقتی هسته Linux بسته‌های GUE را اشتباه کنار هم می‌گذارد](informational/cve-2026-143205-linux-gue-0ef82e.md)
 - [CVE-2026-143208؛ رقابت کم‌احتمال در درایور mlx5e برای IPsec](informational/cve-2026-143208-mlx5e-ipsec-952d31.md)
 - [CVE-2026-143223؛ سرریز شاخص در AF_UNIX و حذف اشتباه داده‌های سوکت](informational/cve-2026-143223-af-unix-d0647c.md)
