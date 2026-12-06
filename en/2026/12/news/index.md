@@ -43,6 +43,7 @@ News
 - [Ransomware Activity Hits Record November as Healthcare Exposure and Extortion Pressure Rise](high/ransomware-activity-hits-record-november-as-healthcare-exposure--a014ee.md)
 - [React2Keys Campaign Scales Next.js Exploitation to Steal Cloud, AI, and CI/CD Credentials](high/react2keys-campaign-scales-next-js-exploitation-to-steal-cloud-a-451827.md)
 - [Trojanized 'Authenticator' Apps on the Microsoft Store: A Signed-Path MFA Trap](high/trojanized-authenticator-apps-on-the-microsoft-store-a-signed-pa-9b40ca.md)
+- [UltraMob Spyware Used the Apple App Store and Phishing Sites to Target Italian Mobile Users](high/ultramob-spyware-used-the-apple-app-store-and-phishing-sites-to--94e70b.md)
 
 ## Medium
 
