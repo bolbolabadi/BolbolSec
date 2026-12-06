@@ -9,3 +9,4 @@
 ## اطلاع‌رسانی
 
 - [Gargoyle؛ وقتی یک اثبات مفهوم قدیمی دوباره به‌روز می‌شود](informational/gargoyle-b03cc7.md)
+- [شایعه شکستن RSA-2048 واقعیت دارد؟ پژوهش Anthropic و اهمیت چابکی رمزنگاری](informational/rsa-2048-anthropic-fe43c4.md)
