@@ -10,6 +10,7 @@
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
 - [CVE-2026-141996؛ دور زدن اعتبارسنجی گواهی TLS در undici هنگام ریدایرکشن بین‌دامنه‌ای](high/cve-2026-141996-tls-undici-529934.md)
+- [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
 - [CVE-2026-145652 — تزریق قالب URL در Obot: اتصال‌های MCP را به میزبان خودت ببر و توکن‌های مدیر را بگیر](high/cve-2026-145652-url-obot-mcp-538bf7.md)
 - [CVE-2026-145653: سوءاستفاده از توکن OAuth در Obot و خطر اجرای ابزار‌های MCP به‌جای قربانی](high/cve-2026-145653-oauth-obot-mcp-30fc06.md)
