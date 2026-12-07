@@ -183,6 +183,7 @@ Vulnerabilities
 
 ## Informational
 
+- [CVE-2017-8917 Public Exploit Listing Highlights Persistent Risk in Legacy Joomla! 3.7.0](informational/cve-2017-8917-public-exploit-listing-highlights-persistent-risk--4a0927.md)
 - [CVE-2019-12272 in lede-17.01.3: Incomplete Evidence Leaves Exposure Undefined](informational/cve-2019-12272-in-lede-17-01-3-incomplete-evidence-leaves-exposu-a5a3b9.md)
 - [CVE-2023-32243: Sparse Public Record Leaves Impact and Exploitability Undetermined](informational/cve-2023-32243-sparse-public-record-leaves-impact-and-exploitabi-1589a0.md)
 - [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
