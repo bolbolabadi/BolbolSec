@@ -255,6 +255,7 @@
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
 - [CVE-2026-137773؛ هدایت کاربران به سایت‌های بیرونی در افزونه Quick Download Button](informational/cve-2026-137773-quick-download-button-fd4f0e.md)
 - [CVE-2026-138907؛ رقابت زمانی در راننده JPEG مدیاتک لینوکس](informational/cve-2026-138907-jpeg-b6d854.md)
+- [CVE-2026-138919؛ افشای محدود حافظه و اختلال hypervisor در KVM/arm64](informational/cve-2026-138919-hypervisor-kvm-arm64-854657.md)
 - [CVE-2026-138957؛ اشکال ارجاع NULL در درایور max11205 هسته لینوکس](informational/cve-2026-138957-null-max11205-4f68c9.md)
 - [CVE-2026-138987؛ اشکال چرخه عمر منابع در درایور media: go7007 هسته Linux](informational/cve-2026-138987-media-go7007-linux-b58fa6.md)
 - [CVE-2026-139006؛ نشت حافظه در مسیر‌های خطای md/raid5 در Linux kernel](informational/cve-2026-139006-md-raid5-linux-kernel-235180.md)
