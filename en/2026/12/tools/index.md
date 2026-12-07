@@ -24,6 +24,7 @@ Tools
 - [Modo: An Open-Source AI IDE with Spec-Driven Development and Agent Automation](informational/modo-an-open-source-ai-ide-with-spec-driven-development-and-agen-61c54a.md)
 - [OreNPMGuard 2.0.0 Expands Detection for Shai-Hulud npm Supply-Chain Attacks](informational/orenpmguard-2-0-0-expands-detection-for-shai-hulud-npm-supply-ch-aadd26.md)
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
+- [Recon-Scan Review: Passive Reconnaissance and Reporting for Web Security Teams](informational/recon-scan-review-passive-reconnaissance-and-reporting-for-web-s-0e7ebb.md)
 - [Scoring Engine: Open-Source Platform for Automating Red/White/Blue Team Competitions](informational/scoring-engine-open-source-platform-for-automating-red-white-blu-8fd699.md)
 - [scrcpy v5.0.1 Lands With an Expanded Feature Set — and a Standing Warning About Where to Download It](informational/scrcpy-v5-0-1-lands-with-an-expanded-feature-set-and-a-standing--37e992.md)
 - [Subfindr Tool Review: Repository Evidence and Security Assessment](informational/subfindr-tool-review-repository-evidence-and-security-assessment-95e8ae.md)
