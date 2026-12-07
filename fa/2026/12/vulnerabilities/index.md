@@ -213,6 +213,7 @@
 - [CVE-2026-139112؛ انتشار زودهنگام sess_dev در rnbd-srv هسته لینوکس](informational/cve-2026-139112-sess-dev-rnbd-srv-01999b.md)
 - [تحلیل CVE-2026-139113: آزادسازی پس از استفاده در rnbd-srv کرنل لینوکس](informational/cve-2026-139113-rnbd-srv-7f0023.md)
 - [CVE-2026-139134؛ نشت حافظه در بازسازی پیام‌های MCTP در Linux Linux](informational/cve-2026-139134-mctp-linux-linux-553f26.md)
+- [آسیب‌پذیری CVE-2026-139137: شرایط مسابقه در درایور ice هسته لینوکس که زمان‌بندی timestamp را به‌هم می‌ریزد](informational/cve-2026-139137-ice-timestamp-87e7c9.md)
 - [CVE-2026-139140؛ رقابت زمانی در درج مسیر‌های چندمسیره IPv6 در هسته Linux](informational/cve-2026-139140-ipv6-linux-8c4c43.md)
 - [CVE-2026-139323؛ خرابی نقشه‌های BPF در هسته Linux و خطر توقف بی‌پایان](informational/cve-2026-139323-bpf-linux-163f06.md)
 - [CVE-2026-139360؛ اصلاح شکست DMA در درایور OMAP2 McSPI هسته Linux](informational/cve-2026-139360-dma-omap2-mcspi-linux-e61053.md)
