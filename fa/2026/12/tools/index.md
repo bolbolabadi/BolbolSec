@@ -9,6 +9,7 @@
 - [ابزار cookiescanner؛ بررسی ساده و یکدست پیکربندی کوکی‌ها در چند وب‌سرور](informational/cookiescanner-f8cb8a.md)
 - [راهنمای فنی Elevate-System-Trusted-BOF برای ارتقای امتیازات در ویندوز](informational/elevate-system-trusted-bof-02ddca.md)
 - [HtmlSanitizer؛ سپر دفاعی دات‌نت در برابر XSS، نه یک آسیب‌پذیری](informational/htmlsanitizer-xss-293cf0.md)
+- [Modo؛ محیط توسعه هوش مصنوعی مبتنی بر مشخصات](informational/modo-9296bd.md)
 - [بررسی امنیتی scrcpy v5.0.1؛ هشدار واقعی یا فقط معرفی ابزار؟](informational/scrcpy-v5-0-1-1de9ec.md)
 - [بررسی tracy برای کشف اسکریپت‌نویسی بین‌سایتی در وب‌اپلیکیشن‌ها](informational/tracy-4c8de3.md)
 - [راهنمای عملی Trivy v0.77.0 برای اسکن آسیب‌پذیری، secret و پیکربندی نادرست](informational/trivy-v0-77-0-secret-21de2a.md)
