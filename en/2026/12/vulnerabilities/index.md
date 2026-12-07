@@ -88,6 +88,7 @@ Vulnerabilities
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-140239: node-tar PAX Global Header linkpath Injection Lets Crafted Archives Stamp Path Values onto Plain File Entries](medium/cve-2026-140239-node-tar-pax-global-header-linkpath-injection-le-797401.md)
 - [CVE-2026-140271: SQL Injection in itsourcecode Stock Management System 1.0 Order Removal](medium/cve-2026-140271-sql-injection-in-itsourcecode-stock-management-s-673700.md)
+- [CVE-2026-140991: Eclipse BaSyx Go Components ABAC bypass lets authenticated users slip past deny rules](medium/cve-2026-140991-eclipse-basyx-go-components-abac-bypass-lets-aut-5569c0.md)
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
 - [CVE-2026-141012: Missing Authorization in CodePeople2 Sell Downloads](medium/cve-2026-141012-missing-authorization-in-codepeople2-sell-downlo-d994a4.md)
 - [CVE-2026-141045: Stored XSS Vulnerability in WP SYNTEX Polylang](medium/cve-2026-141045-stored-xss-vulnerability-in-wp-syntex-polylang-030e0a.md)
