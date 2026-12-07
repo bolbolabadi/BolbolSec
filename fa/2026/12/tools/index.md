@@ -6,6 +6,10 @@
 
 - [CVE-2021-40444؛ اجرای کد از راه دور در Microsoft Office Word با یک سند مخرب](high/cve-2021-40444-microsoft-office-word-13f30a.md)
 
+## متوسط
+
+- [combine_harvester؛ تهدید دامپ‌گیری LSASS با callback سفارشی](medium/combine-harvester-lsass-callback-95472c.md)
+
 ## کم
 
 - [آسیب‌پذیری CVE-2023-40477 در WinRAR: وقتی یک فایل RAR دست‌کاری‌شده برنامه را زمین می‌زند](low/cve-2023-40477-winrar-rar-5a50a7.md)
