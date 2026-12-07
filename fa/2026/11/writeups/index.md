@@ -43,3 +43,4 @@
 - [زنجیره اسکریپت‌نویسی بین‌سایتی تا اجرای کد از راه دور در MyBB](informational/mybb-ea67cb.md)
 - [راهنمای انتخاب سکوی Penetration Testing as a Service در ۲۰۲۶](informational/penetration-testing-as-a-service-9b6a06.md)
 - [PersistenceSniper: ابزار دفاعی برای شناسایی مسیر‌های ماندگاری در ویندوز](informational/persistencesniper-eb7bda.md)
+- [Sandboxed Untrusted Code Execution Runner؛ ابزار ایزوله‌سازی کد ناشناس، نه آسیب‌پذیری تأیید‌شده](informational/sandboxed-untrusted-code-execution-runner-b9c0d5.md)
