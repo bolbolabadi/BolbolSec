@@ -46,6 +46,7 @@
 - [NfSpy؛ بررسی ابزار جعل هویت UID و GID در NFS قدیمی](informational/nfspy-uid-gid-nfs-014fc4.md)
 - [آشنایی با Obex: ابزاری برای مسدودسازی DLL و آزمون دفاع‌های مبتنی بر ماژول](informational/obex-dll-6fa8af.md)
 - [ObfuscatedSharpCollection: بررسی ابزار‌های تهاجمی C# برای Active Directory](informational/obfuscatedsharpcollection-c-active-directory-84880a.md)
+- [بررسی افزونه OpenAI Daybreak برای Codex: کشف آسیب‌پذیری، وصله پیشنهادی و اتصال به GitHub، Wiz و Snyk](informational/openai-daybreak-codex-github-wiz-snyk-2cdcde.md)
 - [OreNPMGuard نسخه 2.0.0؛ سپر دفاعی npm در برابر زنجیره حمله Shai-Hulud](informational/orenpmguard-2-0-0-npm-shai-hulud-825879.md)
 - [PatrowlHears: یک معرفی پروژه، نه یک آسیب‌پذیری](informational/patrowlhears-37ee98.md)
 - [PowerSploit؛ جعبه‌ابزار متروک PowerShell و ریسک‌های امنیتی آن](informational/powersploit-powershell-54cdb7.md)
