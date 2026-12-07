@@ -194,6 +194,7 @@ Vulnerabilities
 - [CVE-2017-8917 Public Exploit Listing Highlights Persistent Risk in Legacy Joomla! 3.7.0](informational/cve-2017-8917-public-exploit-listing-highlights-persistent-risk--4a0927.md)
 - [CVE-2019-12272 in lede-17.01.3: Incomplete Evidence Leaves Exposure Undefined](informational/cve-2019-12272-in-lede-17-01-3-incomplete-evidence-leaves-exposu-a5a3b9.md)
 - [CVE-2020-15916: Public PoC Targets Unauthorized LAN Configuration Changes](informational/cve-2020-15916-public-poc-targets-unauthorized-lan-configuration-41d517.md)
+- [CVE-2021-44228: Public Payload Tooling Highlights Critical Apache Log4j2 RCE Risk](informational/cve-2021-44228-public-payload-tooling-highlights-critical-apache-5dca4d.md)
 - [CVE-2023-32243: Sparse Public Record Leaves Impact and Exploitability Undetermined](informational/cve-2023-32243-sparse-public-record-leaves-impact-and-exploitabi-1589a0.md)
 - [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
 - [CVE-2026-100097: f2fs Inline Quota File Bug Could Corrupt or Stall Linux Kernel Mounts](informational/cve-2026-100097-f2fs-inline-quota-file-bug-could-corrupt-or-stal-62402d.md)
