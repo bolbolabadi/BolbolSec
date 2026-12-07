@@ -148,6 +148,7 @@ Vulnerabilities
 - [CVE-2026-99831: Linux AppArmor Policy-Load Failure Leaks Kernel Resources](medium/cve-2026-99831-linux-apparmor-policy-load-failure-leaks-kernel-r-362ac3.md)
 - [CVE-2026-99930: Linux Kernel Commit-Charge Leak on Failed MAP_FIXED mmap Lets Local Users Skew Global Accounting](medium/cve-2026-99930-linux-kernel-commit-charge-leak-on-failed-map-fix-01a231.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
+- [Rclone B2 Backend Leaked Account Tokens Through Redirects Until 1.75.2](medium/rclone-b2-backend-leaked-account-tokens-through-redirects-until--f248b6.md)
 - [Stored XSS Flaw Disclosed in GamiPress WordPress Plugin (CVE-2026-138521) — Upgrade to 8.2.0 to Mitigate](medium/stored-xss-flaw-disclosed-in-gamipress-wordpress-plugin-cve-2026-836e1a.md)
 - [Stored XSS in Unlimited Elements For Elementor Plugin (CVE-2026-138487): What Site Owners Need to Know](medium/stored-xss-in-unlimited-elements-for-elementor-plugin-cve-2026-1-47590e.md)
 
