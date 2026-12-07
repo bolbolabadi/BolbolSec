@@ -230,6 +230,7 @@ Vulnerabilities
 - [CVE-2026-143432: Linux Kernel PPPoE Discovery Frames Can Trigger Uninitialized Memory Read](informational/cve-2026-143432-linux-kernel-pppoe-discovery-frames-can-trigger--4b55b3.md)
 - [CVE-2026-143491: Linux Kernel vhost Workers Can Bypass Effective cgroup CPU Throttling](informational/cve-2026-143491-linux-kernel-vhost-workers-can-bypass-effective--717279.md)
 - [CVE-2026-143502: Linux CIFS Persistent-Handle Reopen Races Unmount Teardown](informational/cve-2026-143502-linux-cifs-persistent-handle-reopen-races-unmoun-e846d7.md)
+- [CVE-2026-143601: Linux Kernel GPIO Flag Update Race Can Lose Concurrent Changes](informational/cve-2026-143601-linux-kernel-gpio-flag-update-race-can-lose-conc-3f6b20.md)
 - [CVE-2026-143658: Linux Kernel drm/xe DMA-BUF Export Accounting Flaw Leaves Allocation Charges With the Importer](informational/cve-2026-143658-linux-kernel-drm-xe-dma-buf-export-accounting-fl-4e1db5.md)
 - [CVE-2026-143676: Linux Kernel TCP MSG_ZEROCOPY Append Can Drive Forward Memory Negative](informational/cve-2026-143676-linux-kernel-tcp-msg-zerocopy-append-can-drive-f-84d595.md)
 - [CVE-2026-143734: Linux TUN Zerocopy Descriptor Leak Can Hang vhost-net Teardown](informational/cve-2026-143734-linux-tun-zerocopy-descriptor-leak-can-hang-vhos-2b28a9.md)
