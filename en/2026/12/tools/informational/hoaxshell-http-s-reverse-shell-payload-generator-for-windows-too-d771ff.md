@@ -112,6 +112,5 @@ HoaxShell's value is its simplicity: a one-file Python listener, transparent Pow
 - Use HoaxShell-generated samples in purple-team exercises to validate detection coverage end-to-end.
 - Keep credentials segmented and rotate them whenever a compromise involving this class of tooling is suspected.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=hoaxshell-http-s-reverse-shell-payload-generator-for-windows-too-d771ff)
 
 #HoaxShell #ReverseShell #PowerShell #RedTeam #PenetrationTesting #CybersecTools
