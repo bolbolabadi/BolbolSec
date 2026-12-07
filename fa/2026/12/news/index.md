@@ -269,6 +269,7 @@
 - [مدیریت وضعیت امنیتی Azure؛ مقایسه Defender for Cloud با سکوهای ثالث](informational/azure-defender-for-cloud-36e419.md)
 - [کمپین CaptiveCrunch؛ تهدیدی برای کاربران وای‌فای هتل و سالن‌های کنفرانس](informational/captivecrunch-bbaff5.md)
 - [رکورد ناقص CGA-JP76-HPQ9-73PG؛ چرا نباید آن را یک آسیب‌پذیری جدی دانست؟](informational/cga-jp76-hpq9-73pg-b018fa.md)
+- [گسترش Chrome 自动浏览 در Google AI Plus؛ فرصت خودکارسازی با نیاز به کنترل انسانی](informational/chrome-google-ai-plus-0cf088.md)
 - [Chrome و الگوریتم P-256: تغییر سی‌است اعتماد، نه تأیید یک ضعف رمزنگاری](informational/chrome-p-256-bec06f.md)
 - [هشدار CISA درباره شتاب‌گیری نفوذ‌ها با کمک عامل‌های هوش مصنوعی](informational/cisa-6e3fb4.md)
 - [جبران خدمت CISOها در آمریکا: بازار امنیت و مسئولیت‌های هوش مصنوعی](informational/ciso-861ea5.md)
