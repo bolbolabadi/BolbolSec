@@ -102,6 +102,5 @@ The available intelligence is best treated as an educational integration-platfor
 
 The project may still be useful as an architectural artifact. Its documentation illustrates how a university workflow can be distributed across domain services, how Kong can mediate API traffic, how Kafka/Redpanda can coordinate state changes, and how observability and fault injection can support resilience testing. Its principal weakness from a public-indexing perspective is that sensitive design details and test credentials may be exposed without context about the deployment boundary.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=abc-university-enrollment-poc-architecture-review-not-a-confirme-fe084f)
 
 #ApplicationSecurity #MicroservicesSecurity #RBAC #CyberSecurity #SoftwareSupplyChain
