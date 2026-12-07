@@ -279,6 +279,7 @@ Vulnerabilities
 - [CVE-2026-108122: FreeIPA Predictable NT Hash Lets Remote Attackers Bypass Samba Authentication on RHEL 10](critical/cve-2026-108122-freeipa-predictable-nt-hash-lets-remote-attacker-f4e56d.md)
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
+- [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
 - [CVE-2026-145650: pnpm Path Traversal Can Escape the Global Virtual Store](critical/cve-2026-145650-pnpm-path-traversal-can-escape-the-global-virtua-16ed2c.md)
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
 - [Two Critical Database Flaws: CouchDB Role Escalation and OrientDB Server-Side Code Execution](critical/two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897.md)
