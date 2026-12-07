@@ -43,3 +43,7 @@ Tools
 - [tracy Browser Extension for Source-to-Sink Mapping and XSS Discovery](informational/tracy-browser-extension-for-source-to-sink-mapping-and-xss-disco-795f42.md)
 - [When an 'Exploit' Listing Is Just a README: A Look at MasterParser v2.5](informational/when-an-exploit-listing-is-just-a-readme-a-look-at-masterparser--c09e57.md)
 - [Wifi-Dumper and Fern-Wifi-Cracker: Wireless Security Auditing Tools Compared](informational/wifi-dumper-and-fern-wifi-cracker-wireless-security-auditing-too-354ea2.md)
+
+## Critical
+
+- [FreeBSD CVE-2026-7270 Privilege-Escalation Research: Reproducing the exec_args_adjust_args Out-of-Bounds memmove Proof of Concept](critical/freebsd-cve-2026-7270-privilege-escalation-research-reproducing--62f25a.md)
