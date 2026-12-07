@@ -12,5 +12,6 @@ Tools
 - [HtmlSanitizer Catalog Entry: A .NET XSS Defense Reviewed, Not a Vulnerability](informational/htmlsanitizer-catalog-entry-a-net-xss-defense-reviewed-not-a-vul-06cfd8.md)
 - [Inside ProjectDiscovery subfinder: Security Posture of a Go-Based Passive Subdomain Enumeration Tool](informational/inside-projectdiscovery-subfinder-security-posture-of-a-go-based-e6b9f9.md)
 - [IODIDE Review: Open-Source IOS Debugging and Disassembly Environment](informational/iodide-review-open-source-ios-debugging-and-disassembly-environm-21e8e1.md)
+- [jscythe Technical Overview: Local Inspector-Based Code Execution for Node.js and Electron](informational/jscythe-technical-overview-local-inspector-based-code-execution--8ea24c.md)
 - [scrcpy v5.0.1 Lands With an Expanded Feature Set — and a Standing Warning About Where to Download It](informational/scrcpy-v5-0-1-lands-with-an-expanded-feature-set-and-a-standing--37e992.md)
 - [tracy Browser Extension for Source-to-Sink Mapping and XSS Discovery](informational/tracy-browser-extension-for-source-to-sink-mapping-and-xss-disco-795f42.md)
