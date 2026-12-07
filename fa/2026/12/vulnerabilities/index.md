@@ -142,6 +142,7 @@
 - [CVE-2026-145566: بمب فشرده در SiYuan و خطر پر شدن فضای دیسک](medium/cve-2026-145566-siyuan-b8c34a.md)
 - [CVE-2026-145568؛ دور زدن پالایش CSS در rhukster dom-sanitizer و افشای داده مرورگر](medium/cve-2026-145568-css-rhukster-dom-sanitizer-9f33d0.md)
 - [CVE-2026-145569: دور زدن اعتبارسنجی نام بسته در lockfile-lint-api و خطر حمله زنجیره تأمین در npm](medium/cve-2026-145569-lockfile-lint-api-npm-bc44af.md)
+- [CVE-2026-145638؛ نقض جداسازی چندشرکتی در Snipe-IT](medium/cve-2026-145638-snipe-it-5ebc0c.md)
 - [CVE-2026-145640: دور زدن سطحبندی دسترسی در Snipe-IT و ثبت تحویل دارایی بدون مجوز](medium/cve-2026-145640-snipe-it-746ab6.md)
 - [CVE-2026-145662؛ افشای داده از داخل شبکه با آسیب‌پذیری SSRF در BaaRai ARTEX](medium/cve-2026-145662-ssrf-baarai-artex-68fe8e.md)
 - [CVE-2026-145665؛ بمب فشرده‌سازی، فضای دیسک pyLoad را پر می‌کند](medium/cve-2026-145665-pyload-cee758.md)
