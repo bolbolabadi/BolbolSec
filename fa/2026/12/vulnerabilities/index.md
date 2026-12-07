@@ -204,6 +204,7 @@
 
 ## اطلاع‌رسانی
 
+- [آسیب‌پذیری واقعی نیست: ابزار Adalanche و ریسک افشای ساختار Active Directory](informational/adalanche-active-directory-007ba0.md)
 - [اطلاعیه امنیتی CGA-4CMG-WFPW-59F7؛ چرا نبود جزئیات فنی، ریسک را مبهم می‌کند](informational/cga-4cmg-wfpw-59f7-8db1ec.md)
 - [بولتن خالی CGA-F8Q8-5MH4-8WX9؛ چرا نباید آن را تهدید فعال دانست؟](informational/cga-f8q8-5mh4-8wx9-c3158a.md)
 - [CVE-2023-32243؛ بررسی یک رکورد ناقص و نامشخص](informational/cve-2023-32243-cdf78f.md)
