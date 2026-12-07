@@ -22,6 +22,7 @@ Write-ups
 - [Checkmarx’s 2027 AppSec Predictions: From Finding Vulnerabilities to Proving Security](informational/checkmarx-s-2027-appsec-predictions-from-finding-vulnerabilities-0c404d.md)
 - [Cloud Email Security in 2026: Why API-Native, Post-Delivery Defense Is Reshaping the Market](informational/cloud-email-security-in-2026-why-api-native-post-delivery-defens-0fbd5e.md)
 - [Credential Remediation Is Slow When You Don't Know What Will Break](informational/credential-remediation-is-slow-when-you-don-t-know-what-will-bre-8354b7.md)
+- [CVE-2022-30190 Follina Re-examined: MSDT URI Handler Remains a Practical RCE Path Despite Patch Availability](informational/cve-2022-30190-follina-re-examined-msdt-uri-handler-remains-a-pr-1bdffe.md)
 - [Digital Risk Protection in 2026: Why Takedown Capability Matters More Than Alert Volume](informational/digital-risk-protection-in-2026-why-takedown-capability-matters--942318.md)
 - [efiXplorer Expands Automated UEFI Firmware Analysis in IDA](informational/efixplorer-expands-automated-uefi-firmware-analysis-in-ida-56f5a3.md)
 - [Frogy 2.0 and Orbis: Automated Attack-Surface Discovery Enters the Reconnaissance Toolkit](informational/frogy-2-0-and-orbis-automated-attack-surface-discovery-enters-th-beeb48.md)
