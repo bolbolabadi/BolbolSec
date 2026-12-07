@@ -104,6 +104,7 @@ Vulnerabilities
 - [CVE-2026-142217: pysaml2 XML Signature Wrapping Flaw Breaks SAML Element Binding](medium/cve-2026-142217-pysaml2-xml-signature-wrapping-flaw-breaks-saml--cf42db.md)
 - [CVE-2026-142232: Unbounded Memory Growth in quinn-proto Unordered Stream Receiver](medium/cve-2026-142232-unbounded-memory-growth-in-quinn-proto-unordered-58e0d0.md)
 - [CVE-2026-142285: Stored XSS in WriteFreely XML Post Views](medium/cve-2026-142285-stored-xss-in-writefreely-xml-post-views-46b921.md)
+- [CVE-2026-142293: Jackett XSS via Unsanitized Indexer Release Descriptions](medium/cve-2026-142293-jackett-xss-via-unsanitized-indexer-release-desc-cb22c4.md)
 - [CVE-2026-142418: Authentication Bypass in Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-authentication-bypass-in-drupal-two-factor-authe-e208d2.md)
 - [CVE-2026-142457: Netty WebSocket Server Extension Handler Enables Unbounded Memory Growth and Denial of Service](medium/cve-2026-142457-netty-websocket-server-extension-handler-enables-f3ff53.md)
 - [CVE-2026-142497: Crafted HEIF Grid Files Can Deadlock libheif Decoding](medium/cve-2026-142497-crafted-heif-grid-files-can-deadlock-libheif-dec-82caba.md)
