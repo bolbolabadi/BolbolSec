@@ -206,6 +206,7 @@
 - [CVE-2026-139016؛ کنترل مرز ناقص در dm vdo indexer کرنل لینوکس](informational/cve-2026-139016-dm-vdo-indexer-9697f7.md)
 - [CVE-2026-139050؛ بررسی نشت نگاشت در درایور ndfc هسته Linux](informational/cve-2026-139050-ndfc-linux-e9681b.md)
 - [CVE-2026-139077؛ درخواست صفر در drm/nouveau می‌تواند پنجره DMA بزرگی بسازد](informational/cve-2026-139077-drm-nouveau-dma-d8a99e.md)
+- [CVE-2026-139101؛ بررسی اشکال مدیریت fragmentهای XDP در درایور bnxt](informational/cve-2026-139101-fragment-xdp-bnxt-e9f1cb.md)
 - [CVE-2026-139112؛ انتشار زودهنگام sess_dev در rnbd-srv هسته لینوکس](informational/cve-2026-139112-sess-dev-rnbd-srv-01999b.md)
 - [تحلیل CVE-2026-139113: آزادسازی پس از استفاده در rnbd-srv کرنل لینوکس](informational/cve-2026-139113-rnbd-srv-7f0023.md)
 - [CVE-2026-139134؛ نشت حافظه در بازسازی پیام‌های MCTP در Linux Linux](informational/cve-2026-139134-mctp-linux-linux-553f26.md)
