@@ -302,6 +302,7 @@
 - [CVE-2026-99973؛ نشت منابع در مسیر حذف endpoint PCIe مبتنی بر Qualcomm در هسته Linux](informational/cve-2026-99973-endpoint-pcie-qualcomm-linux-6e86b2.md)
 - [منفعت مشروع زیر ذره‌بین EDPB: راهنمای جدید و کاربرد آن برای سازمان‌ها](informational/edpb-31a1f5.md)
 - [FBI Countershift؛ آمادگی برای مهاجمانی که در کمتر از سه ساعت دسترسی می‌گیرند](informational/fbi-countershift-7ad050.md)
+- [FileWatchTower (FWT): ابزار بایگانی‌شدهٔ تحلیل فایل و پایش فایل با Sysmon](informational/filewatchtower-fwt-sysmon-c2ada9.md)
 - [GHSA-RG63-G45R-JC58؛ رکوردی اطلاعاتی با جزئیات فنی ناکافی](informational/ghsa-rg63-g45r-jc58-f935f4.md)
 - [نقص hyper-threading در پردازنده‌های اینتل؛ ریشه‌ای سخت‌افزاری با پیامد‌های نرم‌افزاری](informational/hyper-threading-e234b7.md)
 - [اخطار امنیتی برای lede-17.01.3 و CVE-2019-12272؛ چرا فعلاً informational است؟](informational/lede-17-01-3-cve-2019-12272-informational-c08760.md)
