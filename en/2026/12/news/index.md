@@ -421,6 +421,7 @@ News
 - [Ornith-1.5-9B-GGUF Tops Hugging Face Model Downloads in 30-Day Snapshot](informational/ornith-1-5-9b-gguf-tops-hugging-face-model-downloads-in-30-day-s-40a260.md)
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
+- [Port of Rotterdam Authority Confirms Employee Data Exposure After Cyberattack](informational/port-of-rotterdam-authority-confirms-employee-data-exposure-afte-cf81c9.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Propaganda Defacement Hits DTEK's Kyiv Outage Website During Ongoing Blackouts](informational/propaganda-defacement-hits-dtek-s-kyiv-outage-website-during-ong-0d76ea.md)
 - [Roblox Anti-Cheat Warnings Can Masquerade as Windows Notifications](informational/roblox-anti-cheat-warnings-can-masquerade-as-windows-notificatio-403956.md)
