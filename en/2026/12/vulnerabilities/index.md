@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## High
 
+- [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
