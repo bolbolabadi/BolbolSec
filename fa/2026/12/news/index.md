@@ -405,6 +405,7 @@
 - [تغییر شرایط استفاده از Google Antigravity؛ چه چیزی مجاز است و چه چیزی نیست؟](informational/google-antigravity-ccf41f.md)
 - [GPT-6.2 Cyber و Daybreak: هوش مصنوعی در مسیر وصله امنیتی خودکار](informational/gpt-6-2-cyber-daybreak-eb770c.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
+- [HttpDoom؛ ابزار شناسایی گسترده سرویس‌های HTTP و نکات کلیدی ارزیابی ریسک](informational/httpdoom-http-5c151d.md)
 - [گواهی‌های HTTPS مقاوم در برابر کوانتوم؛ Let’s Encrypt مسیر پیش‌رو را تسریع می‌کند](informational/https-let-s-encrypt-b713b3.md)
 - [طعمه‌های جعلی ابزار تقلب بازی در Hugging Face و GitHub؛ تهدیدی علیه کاربران](informational/hugging-face-github-fda617.md)
 - [IEC 62443-3-3؛ چارچوب امنیتی عملی برای سامانه‌های صنعتی و OT](informational/iec-62443-3-3-ot-4649a6.md)
