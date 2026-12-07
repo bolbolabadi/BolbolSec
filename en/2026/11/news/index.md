@@ -177,6 +177,7 @@ News
 - [Exposed AWS Credentials in AI Prompts Enable Rapid Cloud Reconnaissance](informational/exposed-aws-credentials-in-ai-prompts-enable-rapid-cloud-reconna-a682fc.md)
 - [FinCEN Takes Systems Offline Following Unauthorized Intrusion](informational/fincen-takes-systems-offline-following-unauthorized-intrusion-59a4e0.md)
 - [Fraud Detection Software in 2026: A Buyer’s Guide to Vertical Fit, Signals and Control Design](informational/fraud-detection-software-in-2026-a-buyer-s-guide-to-vertical-fit-a96327.md)
+- [FreeSWITCH mod_xml_rpc Exploit Targets Administrative API for OS Command Execution](informational/freeswitch-mod-xml-rpc-exploit-targets-administrative-api-for-os-7dd19b.md)
 - [Gmail Will End Third-Party “Send as”, Gmailify and Web POP Support in January 2027](informational/gmail-will-end-third-party-send-as-gmailify-and-web-pop-support--6af140.md)
 - [Google Expands SMS Recovery After an Automated Account Suspension Error](informational/google-expands-sms-recovery-after-an-automated-account-suspensio-ce6537.md)
 - [Google Play Trader Status Rules Could Put Solo Developers’ Home Addresses on Public App Pages](informational/google-play-trader-status-rules-could-put-solo-developers-home-a-e90a47.md)
