@@ -34,6 +34,7 @@
 - [وقتی Parallels Desktop فرار از ماشین مجازی را ممکن می‌کند](medium/parallels-desktop-6017db.md)
 - [هفت ایراد بحرانی PHP: پیامدهای اجرای کد از راه دور و مسیرهای کاهش ریسک](medium/php-d3c78b.md)
 - [pip در خطر؛ آسیب‌پذیری روز صفر ZDI-26-1066 و ارتقای امتیازات محلی](medium/pip-zdi-26-1066-423aa3.md)
+- [باز کردن قفل بوت‌لودر و روت Realme C53 با CVE-2022-38694؛ آیا این ابزار یک تهدید واقعی است؟](medium/realme-c53-cve-2022-38694-e68917.md)
 - [آسیب‌پذیری روز صفر در Rocket.Chat؛ نشت اطلاعات از مسیر SSRF احراز هویت‌شده](medium/rocket-chat-ssrf-3ea0b6.md)
 - [آسیب‌پذیری ارتقای امتیازات محلی در RustDesk Client؛ وصله منتشر شد](medium/rustdesk-client-ddaed5.md)
 - [نقص TOCTOU در Parallels Desktop؛ یک راه گریز کوچک از مهمان به میزبان](medium/toctou-parallels-desktop-98ef8e.md)
