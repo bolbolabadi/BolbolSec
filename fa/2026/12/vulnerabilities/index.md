@@ -175,6 +175,7 @@
 - [CVE-2026-144250؛ نشت نام vhostها در RabbitMQ Server](low/cve-2026-144250-vhost-rabbitmq-server-2ad137.md)
 - [CVE-2026-144352؛ نقض انحصار قفل نوشتن در filelock پیش از نسخه 4.3.0](low/cve-2026-144352-filelock-4-3-0-62d506.md)
 - [CVE-2026-144823؛ شرایط رقابتی در لغو سفارش gz-yami mall4j](low/cve-2026-144823-gz-yami-mall4j-9df8b8.md)
+- [CVE-2026-144910؛ نقص سطح‌بندی دسترسی در AIPentest CyberStrikeAI و اثر آن بر تأیید انسانی (HITL)](low/cve-2026-144910-aipentest-cyberstrikeai-hitl-6f4611.md)
 - [CVE-2026-145491: دور زدن فهرست سیاه منابع خوشه‌ای در Argo CD با هوک‌های حذف](low/cve-2026-145491-argo-cd-4f914f.md)
 - [CVE-2026-145577: دور زدن SQLite Authorizer با انتقال داده بین جدول‌ها](low/cve-2026-145577-sqlite-authorizer-750d9f.md)
 - [CVE-2026-59441؛ تطبیق پیشوندی بسته و deserialization در Kafka Binder](low/cve-2026-59441-deserialization-kafka-binder-17da07.md)
