@@ -120,6 +120,7 @@ Vulnerabilities
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
+- [CVE-2026-144129: Stored XSS in Iqonic Designs Graphina – Charts and Graphs For Elementor](medium/cve-2026-144129-stored-xss-in-iqonic-designs-graphina-charts-and-b20494.md)
 - [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
 - [CVE-2026-144301: JoomShopping Predictable Tokens Permit Unauthorized Access to Paid Downloads](medium/cve-2026-144301-joomshopping-predictable-tokens-permit-unauthori-912d08.md)
 - [CVE-2026-144418: Istio BackendTLSPolicy Fails Open to Plaintext on Sidecar Proxies](medium/cve-2026-144418-istio-backendtlspolicy-fails-open-to-plaintext-o-078f7b.md)
