@@ -198,6 +198,7 @@ Vulnerabilities
 - [CVE-2026-143116: Linux cgroup v1 Freezer Can Leave Exiting Tasks Permanently Frozen](informational/cve-2026-143116-linux-cgroup-v1-freezer-can-leave-exiting-tasks--da96d9.md)
 - [CVE-2026-143128: Linux Kernel Use-After-Free and NULL Pointer Dereference in Network Namespace Teardown](informational/cve-2026-143128-linux-kernel-use-after-free-and-null-pointer-der-021000.md)
 - [CVE-2026-143170: Linux Kernel mm/page_alloc Race Condition Can Stall Memory Hot-Offline](informational/cve-2026-143170-linux-kernel-mm-page-alloc-race-condition-can-st-543190.md)
+- [CVE-2026-143196: Linux Kernel net/mlx5 HWS Flow-Meter Use-After-Free](informational/cve-2026-143196-linux-kernel-net-mlx5-hws-flow-meter-use-after-f-b36e47.md)
 - [CVE-2026-143205: Linux Kernel GUE GRO Packet-Mixing Flaw](informational/cve-2026-143205-linux-kernel-gue-gro-packet-mixing-flaw-02e16d.md)
 - [CVE-2026-143230: Linux Kernel `ice` XSK Zero-Copy Flaw May Cause Kernel Crashes](informational/cve-2026-143230-linux-kernel-ice-xsk-zero-copy-flaw-may-cause-ke-431610.md)
 - [CVE-2026-143248: Linux kernel drm/xe stale BO mapping vulnerability](informational/cve-2026-143248-linux-kernel-drm-xe-stale-bo-mapping-vulnerabili-614a52.md)
