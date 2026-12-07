@@ -177,6 +177,7 @@ Vulnerabilities
 - [CVE-2026-133734: Phoca Commander Authorization Flaw Enables Unauthorized File Operations](low/cve-2026-133734-phoca-commander-authorization-flaw-enables-unaut-bb758d.md)
 - [CVE-2026-139684: Linux Kernel MD RAID10 Missing Wakeup Can Hang raid10d Thread](low/cve-2026-139684-linux-kernel-md-raid10-missing-wakeup-can-hang-r-7e27c0.md)
 - [CVE-2026-139795: Linux mana Driver Can Stall Networking Queues Under Event-Queue Pressure](low/cve-2026-139795-linux-mana-driver-can-stall-networking-queues-un-a8a7db.md)
+- [CVE-2026-140368: Heap buffer overflow affects ImageMagick 12-bit image encoders](low/cve-2026-140368-heap-buffer-overflow-affects-imagemagick-12-bit--dbda00.md)
 - [CVE-2026-140417: Wasmtime Caller::get_module_export Panic Enables Host-Process Denial of Service](low/cve-2026-140417-wasmtime-caller-get-module-export-panic-enables--f43879.md)
 - [CVE-2026-141320: Metapi IP Allowlist Bypass via Spoofed X-Forwarded-For Header](low/cve-2026-141320-metapi-ip-allowlist-bypass-via-spoofed-x-forward-04bead.md)
 - [CVE-2026-142329: HTML Injection in Habitica's Inbox Export Endpoint](low/cve-2026-142329-html-injection-in-habitica-s-inbox-export-endpoi-63d307.md)
