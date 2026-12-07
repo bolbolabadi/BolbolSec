@@ -271,6 +271,7 @@ Vulnerabilities
 
 - [CVE-2025-25257: Critical Unauthenticated SQL Injection in Fortinet FortiWeb](critical/cve-2025-25257-critical-unauthenticated-sql-injection-in-fortine-05e53f.md)
 - [CVE-2026-108122: FreeIPA Predictable NT Hash Lets Remote Attackers Bypass Samba Authentication on RHEL 10](critical/cve-2026-108122-freeipa-predictable-nt-hash-lets-remote-attacker-f4e56d.md)
+- [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-145650: pnpm Path Traversal Can Escape the Global Virtual Store](critical/cve-2026-145650-pnpm-path-traversal-can-escape-the-global-virtua-16ed2c.md)
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
