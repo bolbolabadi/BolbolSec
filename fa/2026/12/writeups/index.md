@@ -9,6 +9,7 @@
 
 ## اطلاع‌رسانی
 
+- [پروژه دانشگاهی ABC University؛ اشتباه‌گیری Proof of Concept با اکسپلویت](informational/abc-university-proof-of-concept-9cc0b2.md)
 - [ELI5 با مدل‌های زبانی: کدام روش توضیح ساده‌تر و دقیق‌تر می‌سازد؟](informational/eli5-6426f6.md)
 - [کلید سخت‌افزاری FIDO2 در بانک‌ها؛ انتخاب روش مقاوم در برابر فیشینگ](informational/fido2-938951.md)
 - [Gargoyle؛ وقتی یک اثبات مفهوم قدیمی دوباره به‌روز می‌شود](informational/gargoyle-b03cc7.md)
