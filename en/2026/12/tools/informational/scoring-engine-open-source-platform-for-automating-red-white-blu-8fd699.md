@@ -165,6 +165,5 @@ Because the check engine needs to reach the services under test, and because adm
 
 The sources describe Scoring Engine's own architecture and feature set but do not provide a direct side-by-side against competing platforms. The meaningful differentiators visible in the documentation are architectural rather than feature-checklist items: the platform is built on Flask, Celery, Redis, MySQL/MariaDB and Nginx, supports airgapped packaging, ships 28 built-in checks with a Python extension point, and provides a JSON API in addition to its web scoreboard. Teams comparing it with other competition scorers should weigh those points — especially offline operation and API-driven result consumption — against the operational cost of running the distributed stack themselves.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=scoring-engine-open-source-platform-for-automating-red-white-blu-8fd699)
 
 #ScoringEngine #CyberRange #RedTeamBlueTeam #CybersecurityTooling #DockerSecurity #SecurityAutomation
