@@ -254,6 +254,7 @@ Vulnerabilities
 - [CVE-2026-79933 Reserved Without Public Technical Details](informational/cve-2026-79933-reserved-without-public-technical-details-8b2072.md)
 - [CVE-2026-90852: What the Microsoft Security Record Does — and Does Not — Tell Us](informational/cve-2026-90852-what-the-microsoft-security-record-does-and-does--2c5b9d.md)
 - [CVE-2026-99823: Linux Kernel Closes AMD Zen5 TSA and TSA_FILL Mitigation Gap in x86/bugs](informational/cve-2026-99823-linux-kernel-closes-amd-zen5-tsa-and-tsa-fill-mit-627343.md)
+- [CVE-2026-99901: Linux Ceph Client Fixes Unsafe Network Message Decoding](informational/cve-2026-99901-linux-ceph-client-fixes-unsafe-network-message-de-03b49a.md)
 - [CVE-2026-99937: Out-of-Bounds Read in Linux Kernel UFS SCSI BSG Request Handlers](informational/cve-2026-99937-out-of-bounds-read-in-linux-kernel-ufs-scsi-bsg-r-26f3cc.md)
 - [CVE-2026-99973: Linux Kernel Qualcomm PCIe Endpoint Driver Skips Cleanup on Remove](informational/cve-2026-99973-linux-kernel-qualcomm-pcie-endpoint-driver-skips--0d4897.md)
 - [EDPB Updates Guidance on Legitimate Interest Under the GDPR](informational/edpb-updates-guidance-on-legitimate-interest-under-the-gdpr-6bca36.md)
