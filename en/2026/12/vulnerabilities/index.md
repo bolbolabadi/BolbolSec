@@ -235,6 +235,7 @@ Vulnerabilities
 - [CVE-2026-139775: Linux Kernel MicroBlaze ptrace Flaw Permits Local Supervisor-Mode Entry](informational/cve-2026-139775-linux-kernel-microblaze-ptrace-flaw-permits-loca-3fee3e.md)
 - [CVE-2026-139804: Linux Kernel HID ROCCAT Pyra Driver Affected by Out-of-Bounds Read on Short Button Reports](informational/cve-2026-139804-linux-kernel-hid-roccat-pyra-driver-affected-by--2abcff.md)
 - [CVE-2026-141073 Withdrawn as Not a Valid Vulnerability](informational/cve-2026-141073-withdrawn-as-not-a-valid-vulnerability-5281f5.md)
+- [CVE-2026-142797: Linux s5p-mfc Driver Teardown Race Can Lead to Use-After-Free](informational/cve-2026-142797-linux-s5p-mfc-driver-teardown-race-can-lead-to-u-2e1480.md)
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
 - [CVE-2026-143094: Linux kernel Tegra QSPI DMA mapping leak threatens availability](informational/cve-2026-143094-linux-kernel-tegra-qspi-dma-mapping-leak-threate-a6f5d8.md)
 - [CVE-2026-143104: Linux Kernel arm64 GCS Signal-Return State Inconsistency Resolved Upstream](informational/cve-2026-143104-linux-kernel-arm64-gcs-signal-return-state-incon-db9c19.md)
