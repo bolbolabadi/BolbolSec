@@ -196,6 +196,7 @@ Vulnerabilities
 - [Adalanche Turns Active Directory ACL Drift into a Visible Privilege-Path Problem](informational/adalanche-turns-active-directory-acl-drift-into-a-visible-privil-42ae9c.md)
 - [CVE-2017-16562 Scanner Identifies a UserPro Authentication Flaw](informational/cve-2017-16562-scanner-identifies-a-userpro-authentication-flaw-833a93.md)
 - [CVE-2017-8917 Public Exploit Listing Highlights Persistent Risk in Legacy Joomla! 3.7.0](informational/cve-2017-8917-public-exploit-listing-highlights-persistent-risk--4a0927.md)
+- [CVE-2018-10933: A Critical-Scored Exploit Surfaces in Public Exploit Indexes](informational/cve-2018-10933-a-critical-scored-exploit-surfaces-in-public-expl-a1d18c.md)
 - [CVE-2019-12272 in lede-17.01.3: Incomplete Evidence Leaves Exposure Undefined](informational/cve-2019-12272-in-lede-17-01-3-incomplete-evidence-leaves-exposu-a5a3b9.md)
 - [CVE-2020-15916: Public PoC Targets Unauthorized LAN Configuration Changes](informational/cve-2020-15916-public-poc-targets-unauthorized-lan-configuration-41d517.md)
 - [CVE-2021-44228: Public Payload Tooling Highlights Critical Apache Log4j2 RCE Risk](informational/cve-2021-44228-public-payload-tooling-highlights-critical-apache-5dca4d.md)
