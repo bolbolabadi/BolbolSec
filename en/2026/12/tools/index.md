@@ -12,6 +12,7 @@ Tools
 - [CodeFlow Security Review: Architecture Visualization Tool Without a Confirmed Vulnerability](informational/codeflow-security-review-architecture-visualization-tool-without-374758.md)
 - [cookiescanner: An Open-Source Utility for Auditing Cookie Security Attributes Across Multiple Hosts](informational/cookiescanner-an-open-source-utility-for-auditing-cookie-securit-d2c111.md)
 - [Decepticon Review: Autonomous Red Team Agent with Local Orchestration](informational/decepticon-review-autonomous-red-team-agent-with-local-orchestra-d46136.md)
+- [Dwarf: A Cross-Platform Debugger for Frida-Powered Reverse Engineering](informational/dwarf-a-cross-platform-debugger-for-frida-powered-reverse-engine-8a41b1.md)
 - [Elevate-System-Trusted-BOF: Cobalt Strike Windows Privilege Escalation](informational/elevate-system-trusted-bof-cobalt-strike-windows-privilege-escal-c8978b.md)
 - [Fuxi 2.1: Practical Deployment and Operation Guide for a Cross-Platform Python Tool](informational/fuxi-2-1-practical-deployment-and-operation-guide-for-a-cross-pl-2ebc22.md)
 - [hardened_malloc: A Security-Focused Memory Allocator for Bionic, musl and glibc](informational/hardened-malloc-a-security-focused-memory-allocator-for-bionic-m-322809.md)
