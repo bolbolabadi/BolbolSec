@@ -38,6 +38,7 @@ News
 - [GeoVision Camera Software Exploitation Leads to XMRig Deployment on Windows Systems](high/geovision-camera-software-exploitation-leads-to-xmrig-deployment-20c828.md)
 - [GL.iNet GoodCloud Compromise: Cloud-Side Permission Error Pushed Rogue Commands to Routers and KVMs](high/gl-inet-goodcloud-compromise-cloud-side-permission-error-pushed--2c4722.md)
 - [Global Affairs Canada Confirms NEXCOL Breach Affecting 125,000 Documents](high/global-affairs-canada-confirms-nexcol-breach-affecting-125-000-d-68723f.md)
+- [GreedyRat Botnet Monetizes 450,000 Compromised Android TV Boxes Through Proxyjacking and Cloud-Phone Rental](high/greedyrat-botnet-monetizes-450-000-compromised-android-tv-boxes--799946.md)
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
 - [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
