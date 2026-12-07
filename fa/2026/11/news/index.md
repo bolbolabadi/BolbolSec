@@ -233,6 +233,7 @@
 - [Spring AI 2.1 و عامل‌های کدنویسی: خبر فناوری با اثر امنیتی نامشخص](informational/spring-ai-2-1-a440e7.md)
 - [راهنمای انتخاب برند گواهی SSL: Comodo، Sectigo، DigiCert، GeoTrust و RapidSSL](informational/ssl-comodo-sectigo-digicert-geotrust-rapidssl-173038.md)
 - [Strata 0.2.23 و Inkling-2-Mini: اجرای مدل‌های بزرگ محلی با سرعت و حافظه کمتر](informational/strata-0-2-23-inkling-2-mini-915819.md)
+- [Sysmon Modular؛ مدیریت دقیق‌تر تله‌متری Sysmon بدون سرریز لاگ](informational/sysmon-modular-sysmon-8c42ec.md)
 - [دو دوره جدید امنیت سایبری Techonquer: VAPT و SOC](informational/techonquer-vapt-soc-8e4450.md)
 - [TelemetryCleaner و کنترل داده‌های تله‌متری در گوشی‌های اندرویدی چین](informational/telemetrycleaner-4342e4.md)
 - [TorBot v4.4.0؛ ابزار خزش شبکه Tor بدون آسیب‌پذیری تأیید‌شده](informational/torbot-v4-4-0-tor-8b2fe5.md)
