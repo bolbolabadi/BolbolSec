@@ -95,6 +95,5 @@ The commit `a9e94aa4` (BSL-14) rewrites the substitution logic. The `tests` valu
 
 Both defects are independently serious: an arbitrary file write gated by an admin endpoint, and a SQL injection against patient data gated by authentication. The combination — same product, same disclosure window, same version range, healthcare context — raises real-world risk beyond either item taken alone. Confidence in the assessment is limited by the fact that the published artifacts are Java models rather than live end-to-end exploits, and by the absence of stated exploitation in the wild. Severity is rated high on that balance.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=two-sibling-flaws-in-bahmni-core-expose-patient-data-and-file-sy-130128)
 
 #BahmniCore #path_traversal #sql_injection #healthcare_security #CWE_22 #CWE_89
