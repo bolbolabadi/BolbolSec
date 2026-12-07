@@ -33,6 +33,7 @@
 - [اخطار‌های اطلاعات تهدید NCC Group؛ شناخت سازوکار یک سامانه هشداردهی امنیتی](informational/ncc-group-ff6f83.md)
 - [راهنمای کاربردی NCC Ransomware Simulator برای آزمون دفاعی و پاسخ به رخداد](informational/ncc-ransomware-simulator-db7865.md)
 - [آشنایی با NetScout: ابزار OSINT برای کشف زیردامنه، endpoint و فایل](informational/netscout-osint-endpoint-c5dd3f.md)
+- [NfSpy؛ بررسی ابزار جعل هویت UID و GID در NFS قدیمی](informational/nfspy-uid-gid-nfs-014fc4.md)
 - [آشنایی با Obex: ابزاری برای مسدودسازی DLL و آزمون دفاع‌های مبتنی بر ماژول](informational/obex-dll-6fa8af.md)
 - [ObfuscatedSharpCollection: بررسی ابزار‌های تهاجمی C# برای Active Directory](informational/obfuscatedsharpcollection-c-active-directory-84880a.md)
 - [PatrowlHears: یک معرفی پروژه، نه یک آسیب‌پذیری](informational/patrowlhears-37ee98.md)
