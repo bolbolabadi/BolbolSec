@@ -405,6 +405,7 @@ News
 - [Let’s Encrypt Prepares MTC Certificates as Chrome Plans ECDSA P-256 Distrust](informational/let-s-encrypt-prepares-mtc-certificates-as-chrome-plans-ecdsa-p--153b44.md)
 - [Let’s Encrypt’s Quantum-Safe Certificate Plan Signals a Broader TLS Migration](informational/let-s-encrypt-s-quantum-safe-certificate-plan-signals-a-broader--7e4fbc.md)
 - [Linux Kernel CVE-2026-142933: Uninitialized S1G Rate Triggers mac80211 Warning During Station Teardown](informational/linux-kernel-cve-2026-142933-uninitialized-s1g-rate-triggers-mac-c8f129.md)
+- [Linux Kernel Removes 8,931 Lines of Obsolete VME Driver Code Amid AI Report Flood](informational/linux-kernel-removes-8-931-lines-of-obsolete-vme-driver-code-ami-16dec4.md)
 - [Meta’s Scam Ads Face a Pivotal EU Compliance Test](informational/meta-s-scam-ads-face-a-pivotal-eu-compliance-test-9e4f8e.md)
 - [Misrouted Intelligence: A Song Dynasty Genealogy Essay Lands in the Vulnerability Pipeline](informational/misrouted-intelligence-a-song-dynasty-genealogy-essay-lands-in-t-29ceaf.md)
 - [MongoDB and Liquibase Secure Bring Governance to AI-Era Database Changes](informational/mongodb-and-liquibase-secure-bring-governance-to-ai-era-database-8d71b8.md)
