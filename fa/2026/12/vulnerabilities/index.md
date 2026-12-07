@@ -274,6 +274,7 @@
 - [CVE-2026-143601؛ رقابت زمانی در پیکربندی GPIO کرنل لینوکس](informational/cve-2026-143601-gpio-73c3ff.md)
 - [CVE-2026-143658: نقص حسابداری حافظه در زیرسیستم drm/xe هسته Linux](informational/cve-2026-143658-drm-xe-linux-473867.md)
 - [CVE-2026-143676: نقص حسابداری حافظه در مسیر TCP هسته لینوکس با MSG_ZEROCOPY](informational/cve-2026-143676-tcp-msg-zerocopy-87c01a.md)
+- [CVE-2026-143712؛ اشکال بازیابی coalescing در درایور systemport هسته Linux](informational/cve-2026-143712-coalescing-systemport-linux-9a13ce.md)
 - [CVE-2026-143765؛ مشکل قفل‌گذاری در مسیر حذف پایشگر‌های تبلیغات بلوتوث در هسته لینوکس](informational/cve-2026-143765-fa3a92.md)
 - [CVE-2026-143783: توقف کانال BLE در لینوکس به‌خاطر مدیریت نادرست شناسه L2CAP](informational/cve-2026-143783-ble-l2cap-7ae75e.md)
 - [CVE-2026-143789؛ شناسه‌ای پس‌گرفته‌شده بدون جزئیات فنی](informational/cve-2026-143789-8002cd.md)
