@@ -33,6 +33,7 @@
 - [HtmlSanitizer؛ سپر دفاعی دات‌نت در برابر XSS، نه یک آسیب‌پذیری](informational/htmlsanitizer-xss-293cf0.md)
 - [iDictPy: یک ابزار آزمایش‌نشده، نه آسیب‌پذیری واقعی اپل](informational/idictpy-a2a82c.md)
 - [ابزار Krakatau: دیس‌اسمبلر، اسمبلر و دیکامپایلر اختصاصی بایت‌کد Java](informational/krakatau-java-92599d.md)
+- [llm-guard-service یک ابزار دفاعی است، نه یک آسیب‌پذیری تأیید‌شده](informational/llm-guard-service-2db79f.md)
 - [افشای گذرواژه LUKS در فایل‌های نصب Ubuntu Server 20.04](informational/luks-ubuntu-server-20-04-a3dc16.md)
 - [MasterParser v2.5 ابزار تحلیل لاگ لینوکس است، نه یک آسیب‌پذیری تأیید‌شده](informational/masterparser-v2-5-0c77e6.md)
 - [Modo؛ محیط توسعه هوش مصنوعی مبتنی بر مشخصات](informational/modo-9296bd.md)
