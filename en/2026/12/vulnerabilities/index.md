@@ -241,6 +241,7 @@ Vulnerabilities
 - [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
 - [Hidden File Attachments in xdg-email Create a Local Information-Disclosure Risk](informational/hidden-file-attachments-in-xdg-email-create-a-local-information--73d852.md)
 - [IDNA Rust Crate Flaw Lets Crafted Punycode Labels Slip Past Hostname Checks (CVE-2024-12224)](informational/idna-rust-crate-flaw-lets-crafted-punycode-labels-slip-past-host-5dda6b.md)
+- [英特尔多代酷睿处理器新增超线程勘误，影响范围与安全影响仍待明确](informational/item-bed62f.md)
 - [Linux Kernel Race in mlx5e IPsec Path: Analyzing CVE-2026-143208](informational/linux-kernel-race-in-mlx5e-ipsec-path-analyzing-cve-2026-143208-e2f856.md)
 - [NSA Calls for Faster Post-Quantum Cryptography Migration After AI-Assisted Research](informational/nsa-calls-for-faster-post-quantum-cryptography-migration-after-a-f718e9.md)
 - [Three Qt and libcurl Defects Surface in the Vulners Feed: SVG Integer Overflow, XBM Buffer Over-Read, and Schannel Cache Mismatch](informational/three-qt-and-libcurl-defects-surface-in-the-vulners-feed-svg-int-05105d.md)
