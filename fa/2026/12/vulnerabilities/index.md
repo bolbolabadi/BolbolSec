@@ -36,6 +36,7 @@
 - [CVE-2026-129269؛ اختلال در دسترس‌پذیری IBM Db2 با حساب معتبر](medium/cve-2026-129269-ibm-db2-9f1bfb.md)
 - [CVE-2026-129981؛ خطر اشتراک داده کهنه در cache مشترک undici](medium/cve-2026-129981-cache-undici-8da39a.md)
 - [آسیب‌پذیری CVE-2026-131646 در افزونه Events Manager وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده با پیش‌شرط ثبت ناشناس](medium/cve-2026-131646-events-manager-3b5464.md)
+- [CVE-2026-132104؛ شناسایی حساب‌های dotCMS از راه اختلاف زمان پاسخ](medium/cve-2026-132104-dotcms-e97d99.md)
 - [CVE-2026-132105؛ کنترل دسترسی ناکافی در ابزار رمزگشایی Velocity در dotCMS](medium/cve-2026-132105-velocity-dotcms-350ef5.md)
 - [CVE-2026-132114: افشای کلید رمزنگاری شرکت در dotCMS از مسیر Workflow](medium/cve-2026-132114-dotcms-workflow-24f0f9.md)
 - [CVE-2026-133936؛ دور زدن سطح‌بندی دسترسی در LatePoint و خطر تصاحب حساب مشتری](medium/cve-2026-133936-latepoint-3bca9d.md)
