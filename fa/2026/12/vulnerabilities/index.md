@@ -62,6 +62,7 @@
 - [CVE-2026-134967؛ کنترل دسترسی ناکافی در LearnPress و خطر دست‌کاری سطح‌های امنیتی](medium/cve-2026-134967-learnpress-f3ddd0.md)
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
 - [CVE-2026-135014: ضعف XSS در افزونه‌ی LA-Studio Element Kit برای Elementor](medium/cve-2026-135014-xss-la-studio-element-kit-elementor-05c569.md)
+- [CVE-2026-135491: دور زدن تأیید پرداخت در XenForo پیش از ۲.۳.۱۴](medium/cve-2026-135491-xenforo-346a75.md)
 - [CVE-2026-135496؛ اجرای اسکریپت ذخیره‌شده در افزونه VS Event List وردپرس](medium/cve-2026-135496-vs-event-list-507a8b.md)
 - [CVE-2026-135915؛ اشتراک اشتباه وضعیت OAuth در WebSocket های Apache Camel](medium/cve-2026-135915-oauth-websocket-apache-camel-3e459b.md)
 - [CVE-2026-135918؛ اشتراک اشتباه کلاینت Kinesis در Apache Camel](medium/cve-2026-135918-kinesis-apache-camel-0c7aa1.md)
