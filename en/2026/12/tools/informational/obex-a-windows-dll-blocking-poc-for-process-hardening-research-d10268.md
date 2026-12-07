@@ -102,6 +102,5 @@ Public writeups position Obex as a research aid for studying how user-mode secur
 - Obex on Sploitus: https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-DIS0RDER0X00-OBEX&utm_source=rss&utm_medium=rss
 - Obex source repository: https://github.com/DIS0RDER0X00/OBEX
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=obex-a-windows-dll-blocking-poc-for-process-hardening-research-d10268)
 
 #Obex #WindowsSecurity #AMSI #EDR_Research #DLL_Loading #Cybersecurity
