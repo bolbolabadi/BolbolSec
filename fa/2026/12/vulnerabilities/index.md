@@ -136,6 +136,7 @@
 - [CVE-2026-144606: افشای اطلاعات محرمانه Arq Backup از مسیر مجوز‌های نادرست](medium/cve-2026-144606-arq-backup-1ccc07.md)
 - [CVE-2026-144617؛ خطر توقف سرویس Traccar با جریان ویدیویی JT/T 1078](medium/cve-2026-144617-traccar-jt-t-1078-97c373.md)
 - [CVE-2026-144666؛ نوشتن فایل دلخواه در کلاینت SCP کتابخانه AsyncSSH](medium/cve-2026-144666-scp-asyncssh-be19e4.md)
+- [CVE-2026-144685؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در پیوست‌های GitBucket](medium/cve-2026-144685-gitbucket-d79b9a.md)
 - [CVE-2026-144895: آسیب‌پذیری نوشتن خارج از محدوده در vgmstream هنگام پردازش فایل PSB](medium/cve-2026-144895-vgmstream-psb-b5e718.md)
 - [تحلیل CVE-2026-144907؛ افشای محتوای assertion در مؤلفه SAML identity brokering محصول Keycloak](medium/cve-2026-144907-assertion-saml-identity-brokering-keycloak-51f883.md)
 - [CVE-2026-144911 | ضعف کنترل دسترسی در Bytedance DeerFlow نسخه‌های ۲.۱.۰ و ۲.۲.۰](medium/cve-2026-144911-bytedance-deerflow-ff3d0c.md)
