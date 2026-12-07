@@ -20,6 +20,7 @@ Tools
 - [Dwarf: A Cross-Platform Debugger for Frida-Powered Reverse Engineering](informational/dwarf-a-cross-platform-debugger-for-frida-powered-reverse-engine-8a41b1.md)
 - [Elevate-System-Trusted-BOF: Cobalt Strike Windows Privilege Escalation](informational/elevate-system-trusted-bof-cobalt-strike-windows-privilege-escal-c8978b.md)
 - [Fuxi 2.1: Practical Deployment and Operation Guide for a Cross-Platform Python Tool](informational/fuxi-2-1-practical-deployment-and-operation-guide-for-a-cross-pl-2ebc22.md)
+- [get_Team_Pass Exposes TeamViewer Credentials After Valid Windows Logon](informational/get-team-pass-exposes-teamviewer-credentials-after-valid-windows-ed4cac.md)
 - [hardened_malloc: A Security-Focused Memory Allocator for Bionic, musl and glibc](informational/hardened-malloc-a-security-focused-memory-allocator-for-bionic-m-322809.md)
 - [HtmlSanitizer Catalog Entry: A .NET XSS Defense Reviewed, Not a Vulnerability](informational/htmlsanitizer-catalog-entry-a-net-xss-defense-reviewed-not-a-vul-06cfd8.md)
 - [iDictPy Publication Is a Credential-Testing Tool, Not a Confirmed Apple Vulnerability](informational/idictpy-publication-is-a-credential-testing-tool-not-a-confirmed-e78e7d.md)
