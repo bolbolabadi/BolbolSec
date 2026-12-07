@@ -206,6 +206,7 @@ Vulnerabilities
 - [CVE-2026-139323: Linux Kernel eBPF Hash-Map Race Can Corrupt Bucket Chains](informational/cve-2026-139323-linux-kernel-ebpf-hash-map-race-can-corrupt-buck-fe4432.md)
 - [CVE-2026-139360: Linux Kernel spi: omap2-mcspi Driver Ignores DMA Setup Failures on TI OMAP2 SoCs](informational/cve-2026-139360-linux-kernel-spi-omap2-mcspi-driver-ignores-dma--941143.md)
 - [CVE-2026-139386: Linux Kernel us16x08 Mixer Indexing Flaw Assessed Low Risk](informational/cve-2026-139386-linux-kernel-us16x08-mixer-indexing-flaw-assesse-6f7844.md)
+- [CVE-2026-139394: Linux Meson SPI Driver Fixes Invalid DMA Unmap on Mapping Failure](informational/cve-2026-139394-linux-meson-spi-driver-fixes-invalid-dma-unmap-o-09af92.md)
 - [CVE-2026-139430: Linux Kernel btrfs Log-Replay Logic Bug Can Leave Replayed Extents Unallocated](informational/cve-2026-139430-linux-kernel-btrfs-log-replay-logic-bug-can-leav-8e7fd1.md)
 - [CVE-2026-139554: Linux Kernel AMDGPU User-Queue Reads WPTR from Wrong Buffer Offset](informational/cve-2026-139554-linux-kernel-amdgpu-user-queue-reads-wptr-from-w-83189b.md)
 - [CVE-2026-139558: Linux Kernel Scheduler Tracepoint Re-entrancy Can Trigger a Kernel Stack Overflow](informational/cve-2026-139558-linux-kernel-scheduler-tracepoint-re-entrancy-ca-2440b0.md)
