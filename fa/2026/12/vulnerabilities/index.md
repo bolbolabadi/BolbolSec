@@ -148,6 +148,7 @@
 - [CVE-2026-145665؛ بمب فشرده‌سازی، فضای دیسک pyLoad را پر می‌کند](medium/cve-2026-145665-pyload-cee758.md)
 - [CVE-2026-145666: دور زدن محافظ SSRF در pyLoad از راه SafeAiaChaser](medium/cve-2026-145666-ssrf-pyload-safeaiachaser-d4bae3.md)
 - [CVE-2026-145821: دور زدن کنترل پیشوند در Sim و افشای فایل‌های خصوصی Azure Blob](medium/cve-2026-145821-sim-azure-blob-342ce4.md)
+- [CVE-2026-145877؛ ارجاع به اشاره‌گر تهی در D-Link DIR-842R5 نسخه 4.5.1](medium/cve-2026-145877-d-link-dir-842r5-4-5-1-d067b0.md)
 - [CVE-2026-145906؛ اعتبارسنجی ناقص پاسخ میان‌افزار در درایور SCMI لینوکس](medium/cve-2026-145906-scmi-fe25ad.md)
 - [CVE-2026-145908؛ رقابت زمانی در درایور w1_therm هسته Linux و خطر استفاده پس از آزادسازی حافظه](medium/cve-2026-145908-w1-therm-linux-3e9970.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
