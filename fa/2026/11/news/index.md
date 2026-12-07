@@ -225,6 +225,7 @@
 - [Reg1c1de؛ ابزار شناسایی مسیر‌های ارتقای امتیازات در رجیستری ویندوز](informational/reg1c1de-c24bc0.md)
 - [خودکارسازی پشتیبانی مشتری با Richpanel و مدل‌های OpenAI](informational/richpanel-openai-7b6b5e.md)
 - [مدل زبانی به‌تنهایی ابزار امنیت برنامه نمی‌شود؛ نگاهی به استدلال Semgrep درباره‌ی آینده‌ی AppSec در عصر عامل‌ها](informational/semgrep-appsec-8da10e.md)
+- [Sherlock: ابزار پیدا کردن نام کاربری در ۴۰۰ شبکهٔ اجتماعی — ریسک واقعی چیست؟](informational/sherlock-5658a6.md)
 - [ShinyHunters شاید تغییر چهره داده باشد؛ گزارش تازه اوکتا از خوشه‌ای به نام INCEPTION](informational/shinyhunters-inception-0b3bf0.md)
 - [Shuffle و زنجیره اتوماسیون امنیتی: چرا نبودِ یک آسیب‌پذیری هم یک خبر است](informational/shuffle-d95267.md)
 - [بازنگری بودجه SOC در سال ۲۰۲۷: پنج اولویت برای کاهش هزینه و ریسک سایبری](informational/soc-72bacd.md)
