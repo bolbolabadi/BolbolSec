@@ -80,6 +80,7 @@ Vulnerabilities
 - [CVE-2026-141319: Hard-Coded AES Key in SQLBot Exposes Stored Datasource Credentials](medium/cve-2026-141319-hard-coded-aes-key-in-sqlbot-exposes-stored-data-b72992.md)
 - [CVE-2026-141423: Stored XSS in Like Button Rating ♥ LikeBtn WordPress Plugin Affects All Versions Through 2.6.66](medium/cve-2026-141423-stored-xss-in-like-button-rating-3-likebtn-wordp-15955a.md)
 - [CVE-2026-141555: Parser/Display Mismatch in lxml-html-clean Enables Click-Free XSS via noscript Comments](medium/cve-2026-141555-parser-display-mismatch-in-lxml-html-clean-enabl-8654de.md)
+- [CVE-2026-142187: SQL Injection Flaw in GORM's Migrator.CreateView via Backslash Handling](medium/cve-2026-142187-sql-injection-flaw-in-gorm-s-migrator-createview-99163e.md)
 - [CVE-2026-142217: pysaml2 XML Signature Wrapping Flaw Breaks SAML Element Binding](medium/cve-2026-142217-pysaml2-xml-signature-wrapping-flaw-breaks-saml--cf42db.md)
 - [CVE-2026-142232: Unbounded Memory Growth in quinn-proto Unordered Stream Receiver](medium/cve-2026-142232-unbounded-memory-growth-in-quinn-proto-unordered-58e0d0.md)
 - [CVE-2026-142285: Stored XSS in WriteFreely XML Post Views](medium/cve-2026-142285-stored-xss-in-writefreely-xml-post-views-46b921.md)
