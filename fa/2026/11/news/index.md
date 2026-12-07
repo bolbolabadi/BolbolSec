@@ -161,6 +161,7 @@
 - [شیرودو؛ دفاع خودگردان با eBPF برای سرورهای Linux](informational/ebpf-linux-d34206.md)
 - [بررسی امنیتی بخشش رایگان سه بازی در Epic Games؛ شواهدی از آسیب‌پذیری وجود ندارد](informational/epic-games-1a9426.md)
 - [واتساپ حالا فروشنده eSIM سفر است: بیست‌ویک قابلیت جدید و پیام‌های متنی یک‌بار‌مشاهده](informational/esim-184070.md)
+- [بررسی امنیتی exploit مربوط به FreeSWITCH و ماژول mod_xml_rpc](informational/exploit-freeswitch-mod-xml-rpc-f88967.md)
 - [نفوذ سایبری به بخشی از سامانه‌های FinCEN؛ خطر برای گزارش‌دهی مالی](informational/fincen-6ce16f.md)
 - [مدیریت امن چند حساب GitHub؛ خطری واقعی در مسیر اشتباه](informational/github-ea84d8.md)
 - [تغییرات Gmail در ژانویه ۲۰۲۷ و اثر آن بر پاسخ‌گویی با دامنه سفارشی](informational/gmail-127cb5.md)
