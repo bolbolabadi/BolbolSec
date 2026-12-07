@@ -228,6 +228,7 @@ Vulnerabilities
 - [CVE-2026-143407: Linux QAT Driver Uses Destroyed vf2pf_lock During VF Restart](informational/cve-2026-143407-linux-qat-driver-uses-destroyed-vf2pf-lock-durin-d40b38.md)
 - [CVE-2026-143423: Linux arm64 SDEI Flaw Can Loop CPUs Under KPTI](informational/cve-2026-143423-linux-arm64-sdei-flaw-can-loop-cpus-under-kpti-87f11b.md)
 - [CVE-2026-143432: Linux Kernel PPPoE Discovery Frames Can Trigger Uninitialized Memory Read](informational/cve-2026-143432-linux-kernel-pppoe-discovery-frames-can-trigger--4b55b3.md)
+- [CVE-2026-143491: Linux Kernel vhost Workers Can Bypass Effective cgroup CPU Throttling](informational/cve-2026-143491-linux-kernel-vhost-workers-can-bypass-effective--717279.md)
 - [CVE-2026-143502: Linux CIFS Persistent-Handle Reopen Races Unmount Teardown](informational/cve-2026-143502-linux-cifs-persistent-handle-reopen-races-unmoun-e846d7.md)
 - [CVE-2026-143658: Linux Kernel drm/xe DMA-BUF Export Accounting Flaw Leaves Allocation Charges With the Importer](informational/cve-2026-143658-linux-kernel-drm-xe-dma-buf-export-accounting-fl-4e1db5.md)
 - [CVE-2026-143734: Linux TUN Zerocopy Descriptor Leak Can Hang vhost-net Teardown](informational/cve-2026-143734-linux-tun-zerocopy-descriptor-leak-can-hang-vhos-2b28a9.md)
