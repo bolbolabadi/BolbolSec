@@ -125,6 +125,5 @@ namespace شبکه خصوصی است و رابط `lo` در حالت down قرا�
 
 ارزیابی برای پذیرش عملیاتی، باید بر راستی‌آزمایی کرنل، کنترل دسترسی API و صحت محدودیت‌های منابع متمرکز شود. ادعاهای مستندات، جای آزمون مستقل را نمی‌گیرند.
 
-[متن کامل](http://127.0.0.1:8090/fa/writeup.php?slug=sandboxed-untrusted-code-execution-runner-b9c0d5)
 
 #Sandboxed_Untrusted_Code_Execution_Runner #Linux_Sandbox #seccomp_BPF #cgroups_v2 #Container_Security
