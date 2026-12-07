@@ -173,6 +173,7 @@ Vulnerabilities
 
 ## Low
 
+- [CVE-2026-109906: Use-After-Free in SUSE-Specific grub2 Bootloader Patches](low/cve-2026-109906-use-after-free-in-suse-specific-grub2-bootloader-6a292b.md)
 - [CVE-2026-132113: Missing Authorization in dotCMS Legacy Content Import Leaks CSV Template Schemas](low/cve-2026-132113-missing-authorization-in-dotcms-legacy-content-i-5b2c24.md)
 - [CVE-2026-133734: Phoca Commander Authorization Flaw Enables Unauthorized File Operations](low/cve-2026-133734-phoca-commander-authorization-flaw-enables-unaut-bb758d.md)
 - [CVE-2026-139684: Linux Kernel MD RAID10 Missing Wakeup Can Hang raid10d Thread](low/cve-2026-139684-linux-kernel-md-raid10-missing-wakeup-can-hang-r-7e27c0.md)
