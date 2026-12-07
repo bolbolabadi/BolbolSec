@@ -257,6 +257,7 @@
 - [CVE-2026-139637؛ اشکال چرخه عمر در درایور سریال SH-SCI هسته لینوکس](informational/cve-2026-139637-sh-sci-a657d0.md)
 - [CVE-2026-139643؛ اشکال در آزادسازی منابع مشترک RDMA/mlx5](informational/cve-2026-139643-rdma-mlx5-38944d.md)
 - [CVE-2026-139655؛ اصلاح خواب در بافت اتمی در درایور ST1202 هسته لینوکس](informational/cve-2026-139655-st1202-00858f.md)
+- [CVE-2026-139664؛ نشت منابع در RDMA/uverbs هسته Linux](informational/cve-2026-139664-rdma-uverbs-linux-557f05.md)
 - [CVE-2026-139722؛ خواندن خارج از محدوده در درایور mpi3mr هسته Linux](informational/cve-2026-139722-mpi3mr-linux-e41939.md)
 - [CVE-2026-139727؛ نشت مرجع در درایور mpi3mr هسته لینوکس](informational/cve-2026-139727-mpi3mr-cc7184.md)
 - [CVE-2026-139736؛ نشت منابع IRQ در درایور Wi-Fi ath12k لینوکس](informational/cve-2026-139736-irq-wi-fi-ath12k-e6e321.md)
