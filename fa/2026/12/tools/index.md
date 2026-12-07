@@ -56,3 +56,4 @@
 ## Critical
 
 - [Craft CMS در معرض آسیب‌پذیری‌های بحرانی؛ مسیر تسلیم حساب مدیر بدون ورود](critical/craft-cms-62c7b3.md)
+- [آزمایشگاه CVE-2026-7270 در FreeBSD: تحلیل زنجیره ارتقای امتیازات محلی](critical/cve-2026-7270-freebsd-b00abb.md)
