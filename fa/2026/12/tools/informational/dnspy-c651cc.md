@@ -72,6 +72,5 @@ dnSpy یک ابزار ایستا و پویای مهندسی معکوس است، 
 
 آنچه می‌ماند، مدیریت استفاده از ابزار در سازمان است. و اگر روزی رکورد رسمی آسیب‌پذیری برای این مسیر منتشر شد، آن‌وقت می‌شود درباره‌ی وصله و شدت جدی حرف زد.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=dnspy-c651cc)
 
 #dnSpy #ReverseEngineering #.NETAssembly #MalwareAnalysis #SecurityTooling #ApplicationControl
