@@ -14,6 +14,7 @@
 - [ابزار cookiescanner؛ بررسی ساده و یکدست پیکربندی کوکی‌ها در چند وب‌سرور](informational/cookiescanner-f8cb8a.md)
 - [dnSpy: ابزار قدرتمند مهندسی معکوس دات‌نت که هم می‌تواند نجات‌بخش باشد هم خطرساز](informational/dnspy-c651cc.md)
 - [راهنمای فنی Elevate-System-Trusted-BOF برای ارتقای امتیازات در ویندوز](informational/elevate-system-trusted-bof-02ddca.md)
+- [بررسی ابزار frameworks_av-r33 و اشاره CVE-2022-20413](informational/frameworks-av-r33-cve-2022-20413-73e94d.md)
 - [بررسی git-scan و رکورد‌های اکسپلویت CVE-2025-4322 و CVE-2025-6058](informational/git-scan-cve-2025-4322-cve-2025-6058-d0d5c3.md)
 - [آشنایی با HoaxShell: ابزار آزمون نفوذ PowerShell روی Windows](informational/hoaxshell-powershell-windows-6c4df1.md)
 - [HtmlSanitizer؛ سپر دفاعی دات‌نت در برابر XSS، نه یک آسیب‌پذیری](informational/htmlsanitizer-xss-293cf0.md)
