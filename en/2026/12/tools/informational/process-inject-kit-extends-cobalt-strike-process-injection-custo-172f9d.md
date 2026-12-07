@@ -54,6 +54,5 @@ Its real-world impact is conditional. Risk rises when defenders rely on narrow b
 
 No vendor patch or version-based remediation is applicable because the release modifies an offensive framework rather than repairing a defect. Defensive posture should remain centered on monitoring, access control, detection coverage, and governance.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=process-inject-kit-extends-cobalt-strike-process-injection-custo-172f9d)
 
 #CobaltStrike #ProcessInjection #BOF #EndpointSecurity #ThreatDetection #DualUse
