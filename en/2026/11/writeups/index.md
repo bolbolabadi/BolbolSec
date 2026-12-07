@@ -34,6 +34,7 @@ Write-ups
 - [LLM Supply Chain Attacks: How Trusted AI Components Become the Attack Path](informational/llm-supply-chain-attacks-how-trusted-ai-components-become-the-at-237d7b.md)
 - [Mitigate First Against AI Attackers: Closing the Patch-Latency Gap](informational/mitigate-first-against-ai-attackers-closing-the-patch-latency-ga-434977.md)
 - [MyBB XSS-to-RCE Proof-of-Concept Resurfaces: Anatomy of CVE-2021-27889, CVE-2021-27890, and CVE-2021-27891](informational/mybb-xss-to-rce-proof-of-concept-resurfaces-anatomy-of-cve-2021--e763af.md)
+- [PersistenceSniper Brings Repeatable Windows Persistence Hunting to PowerShell](informational/persistencesniper-brings-repeatable-windows-persistence-hunting--68386e.md)
 - [Phishing Kits That Outmaneuver Layered Security Controls](informational/phishing-kits-that-outmaneuver-layered-security-controls-39618f.md)
 - [Post-Quantum Cryptography in 2026: A Buyer’s Guide to Migration, Not a Quick Algorithm Swap](informational/post-quantum-cryptography-in-2026-a-buyer-s-guide-to-migration-n-173c88.md)
 - [PTaaS Platforms in 2026: A Practical Guide to Faster Retesting and Better Security Workflows](informational/ptaas-platforms-in-2026-a-practical-guide-to-faster-retesting-an-e8929b.md)
