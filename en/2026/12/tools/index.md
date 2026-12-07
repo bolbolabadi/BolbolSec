@@ -20,6 +20,7 @@ Tools
 - [IODIDE Review: Open-Source IOS Debugging and Disassembly Environment](informational/iodide-review-open-source-ios-debugging-and-disassembly-environm-21e8e1.md)
 - [jscythe Technical Overview: Local Inspector-Based Code Execution for Node.js and Electron](informational/jscythe-technical-overview-local-inspector-based-code-execution--8ea24c.md)
 - [Krakatau Java Bytecode Toolkit: Disassembly, Assembly, and Roundtrip Analysis](informational/krakatau-java-bytecode-toolkit-disassembly-assembly-and-roundtri-03959e.md)
+- [llm-guard-service: Defensive LLM Security Tool, Not a Disclosed Exploit](informational/llm-guard-service-defensive-llm-security-tool-not-a-disclosed-ex-809957.md)
 - [OreNPMGuard 2.0.0 Expands Detection for Shai-Hulud npm Supply-Chain Attacks](informational/orenpmguard-2-0-0-expands-detection-for-shai-hulud-npm-supply-ch-aadd26.md)
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
 - [Scoring Engine: Open-Source Platform for Automating Red/White/Blue Team Competitions](informational/scoring-engine-open-source-platform-for-automating-red-white-blu-8fd699.md)
