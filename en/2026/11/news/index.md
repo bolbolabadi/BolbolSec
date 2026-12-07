@@ -218,6 +218,7 @@ News
 - [Remus Stealer 1.3.9 Adds a Mailbox-Viewing Feature: Persistent Gmail Access Claims Remain Unverified](informational/remus-stealer-1-3-9-adds-a-mailbox-viewing-feature-persistent-gm-56832a.md)
 - [Richpanel Uses OpenAI Models to Automate AI Customer Support Workflows](informational/richpanel-uses-openai-models-to-automate-ai-customer-support-wor-7f28a9.md)
 - [Security Metrics That Keep Pace with AI-Era Attackers](informational/security-metrics-that-keep-pace-with-ai-era-attackers-a008a3.md)
+- [Sherlock Username Enumeration: An OSINT Tool Mislabeled as an Exploit](informational/sherlock-username-enumeration-an-osint-tool-mislabeled-as-an-exp-a0b98e.md)
 - [SOC Budget Reset: Turning Analyst Time into Measurable Risk Reduction](informational/soc-budget-reset-turning-analyst-time-into-measurable-risk-reduc-104f0b.md)
 - [SplitSecure Introduces Secret-Splitting Platform for Privileged Access and AI Agents](informational/splitsecure-introduces-secret-splitting-platform-for-privileged--d8a449.md)
 - [Spring AI 2.1 Extends AI Application Development to Java and Spring Boot](informational/spring-ai-2-1-extends-ai-application-development-to-java-and-spr-2d8cd7.md)
