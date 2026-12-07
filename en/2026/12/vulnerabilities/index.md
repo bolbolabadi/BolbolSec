@@ -224,6 +224,7 @@ Vulnerabilities
 - [CVE-2026-143407: Linux QAT Driver Uses Destroyed vf2pf_lock During VF Restart](informational/cve-2026-143407-linux-qat-driver-uses-destroyed-vf2pf-lock-durin-d40b38.md)
 - [CVE-2026-143423: Linux arm64 SDEI Flaw Can Loop CPUs Under KPTI](informational/cve-2026-143423-linux-arm64-sdei-flaw-can-loop-cpus-under-kpti-87f11b.md)
 - [CVE-2026-143432: Linux Kernel PPPoE Discovery Frames Can Trigger Uninitialized Memory Read](informational/cve-2026-143432-linux-kernel-pppoe-discovery-frames-can-trigger--4b55b3.md)
+- [CVE-2026-143734: Linux TUN Zerocopy Descriptor Leak Can Hang vhost-net Teardown](informational/cve-2026-143734-linux-tun-zerocopy-descriptor-leak-can-hang-vhos-2b28a9.md)
 - [CVE-2026-79932 Reserved with No Public Vulnerability Details](informational/cve-2026-79932-reserved-with-no-public-vulnerability-details-405ea6.md)
 - [CVE-2026-79933 Reserved Without Public Technical Details](informational/cve-2026-79933-reserved-without-public-technical-details-8b2072.md)
 - [CVE-2026-90852: What the Microsoft Security Record Does — and Does Not — Tell Us](informational/cve-2026-90852-what-the-microsoft-security-record-does-and-does--2c5b9d.md)
