@@ -262,6 +262,7 @@
 - [CVE-2026-143407: استفاده از قفل تخریب‌شده در درایور Intel QAT هسته Linux](informational/cve-2026-143407-intel-qat-linux-553939.md)
 - [CVE-2026-143423؛ گم‌شدن پردازنده در مسیر SDEI هسته لینوکس روی arm64](informational/cve-2026-143423-sdei-arm64-9ae1cf.md)
 - [CVE-2026-143432 — آسیب‌پذیری تازه در مسیر PPPoE هسته لینوکس](informational/cve-2026-143432-pppoe-259d0f.md)
+- [CVE-2026-143491: دور زدن محدودیت cgroup توسط کارگر‌های vhost در هسته لینوکس](informational/cve-2026-143491-cgroup-vhost-7db3fe.md)
 - [CVE-2026-143502؛ نقص هم‌زمانی در unmount کلاینت SMB/CIFS لینوکس](informational/cve-2026-143502-unmount-smb-cifs-66f3e5.md)
 - [CVE-2026-143601؛ رقابت زمانی در پیکربندی GPIO کرنل لینوکس](informational/cve-2026-143601-gpio-73c3ff.md)
 - [CVE-2026-143658: نقص حسابداری حافظه در زیرسیستم drm/xe هسته Linux](informational/cve-2026-143658-drm-xe-linux-473867.md)
