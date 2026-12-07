@@ -311,6 +311,7 @@
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
 - [گزارش prompt injection در عامل‌های هوش مصنوعی Alibaba Cloud](informational/prompt-injection-alibaba-cloud-4cb316.md)
 - [سه اخطار امنیتی تازه در Qt و libcurl؛ خطر برای پردازش تصویر و اتصال‌های ویندوز](informational/qt-libcurl-22fd10.md)
+- [بررسی امنیتی Skydive: صفحه «Exploit Code» بدون شواهد کافی برای بهره‌برداری](informational/skydive-exploit-code-69efb4.md)
 - [خواندن دلخواه فایل در WPvivid Plugins Pro؛ تهدیدی واقعی برای حساب‌های کم‌اعتبار](informational/wpvivid-plugins-pro-9038c0.md)
 - [آسیب‌پذیری xdg-email و خطر پیوست پنهان در نشانی‌های mailto](informational/xdg-email-mailto-aacc36.md)
 - [نشت بافر zerocopy در درایور tun لینوکس: CVE-2026-143734 و قفل‌شدن دائمی vhost-net](informational/zerocopy-tun-cve-2026-143734-vhost-net-86e315.md)
