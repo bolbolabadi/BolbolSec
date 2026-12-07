@@ -448,6 +448,7 @@
 - [نشت داده در Port of Rotterdam Authority؛ عملیات بندر بدون اختلال ماند](informational/port-of-rotterdam-authority-8c388c.md)
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
+- [کلاستر «ronin» در فهرست اکسپلویت‌ها: معرفی یک جعبه‌ابزار امنیتی، نه گزارش یک آسیب‌پذیری](informational/ronin-fc0d92.md)
 - [شایعه شکست RSA-2048؛ پژوهش نظری Anthropic و ریسک ارتباطات امنیتی](informational/rsa-2048-anthropic-180d73.md)
 - [پاسخ ۴۸ ساعته به گزارش آسیب‌پذیری در شرکت‌های نوپای SaaS](informational/saas-868262.md)
 - [وقتی امنیت با هوش مصنوعی علیه خودش بازی می‌کند؛ تهدید scannerها و MCP Serverها](informational/scanner-mcp-server-ac6246.md)
