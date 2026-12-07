@@ -22,6 +22,7 @@
 - [Modo؛ محیط توسعه هوش مصنوعی مبتنی بر مشخصات](informational/modo-9296bd.md)
 - [Mr.SIP: ابزار دو‌مصرفه شناسایی و آزمون حملات SIP](informational/mr-sip-sip-774f5e.md)
 - [اخطار‌های اطلاعات تهدید NCC Group؛ شناخت سازوکار یک سامانه هشداردهی امنیتی](informational/ncc-group-ff6f83.md)
+- [آشنایی با NetScout: ابزار OSINT برای کشف زیردامنه، endpoint و فایل](informational/netscout-osint-endpoint-c5dd3f.md)
 - [آشنایی با Obex: ابزاری برای مسدودسازی DLL و آزمون دفاع‌های مبتنی بر ماژول](informational/obex-dll-6fa8af.md)
 - [ObfuscatedSharpCollection: بررسی ابزار‌های تهاجمی C# برای Active Directory](informational/obfuscatedsharpcollection-c-active-directory-84880a.md)
 - [PatrowlHears: یک معرفی پروژه، نه یک آسیب‌پذیری](informational/patrowlhears-37ee98.md)
