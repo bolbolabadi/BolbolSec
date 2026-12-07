@@ -244,6 +244,7 @@ News
 - [WeaveLotus: Suspected Vietnam-Linked Espionage Targets Southeast Asian Defense Institutions](informational/weavelotus-suspected-vietnam-linked-espionage-targets-southeast--bc93cc.md)
 - [Webworm Reportedly Deploys a Stealth-Modified SoftEther VPN Bridge for Covert Remote Access](informational/webworm-reportedly-deploys-a-stealth-modified-softether-vpn-brid-795386.md)
 - [Webz.io Launches Self-Service Dark Web APIs for Credential and Session Exposure Monitoring](informational/webz-io-launches-self-service-dark-web-apis-for-credential-and-s-57d303.md)
+- [WFacebook exploit: A Public Tooling Repository, Not a Characterized Vulnerability](informational/wfacebook-exploit-a-public-tooling-repository-not-a-characterize-0ac99f.md)
 - [WhatsApp Adds In-App Travel eSIMs and Tests View-Once Text Messages](informational/whatsapp-adds-in-app-travel-esims-and-tests-view-once-text-messa-4e66c6.md)
 - [When AI Writes the Medical Record: Clinical Accuracy Comes Under Pressure](informational/when-ai-writes-the-medical-record-clinical-accuracy-comes-under--8face0.md)
 - [Whole-Document Evaluation Exposes Hidden Document-Parsing Failures](informational/whole-document-evaluation-exposes-hidden-document-parsing-failur-1436b8.md)
