@@ -97,6 +97,7 @@ Vulnerabilities
 - [CVE-2026-142457: Netty WebSocket Server Extension Handler Enables Unbounded Memory Growth and Denial of Service](medium/cve-2026-142457-netty-websocket-server-extension-handler-enables-f3ff53.md)
 - [CVE-2026-142497: Crafted HEIF Grid Files Can Deadlock libheif Decoding](medium/cve-2026-142497-crafted-heif-grid-files-can-deadlock-libheif-dec-82caba.md)
 - [CVE-2026-142500: libheif unci Codec Memory Exhaustion Enables File-Based Denial of Service](medium/cve-2026-142500-libheif-unci-codec-memory-exhaustion-enables-fil-cbbe93.md)
+- [CVE-2026-142505: CyberPanel Missing Authorization Flaw Exposes WordPress Backups to Cross-Tenant Exfiltration](medium/cve-2026-142505-cyberpanel-missing-authorization-flaw-exposes-wo-dda3b5.md)
 - [CVE-2026-142687: Session-expiration flaw in YunaiV ruoyi-vue-pro user management](medium/cve-2026-142687-session-expiration-flaw-in-yunaiv-ruoyi-vue-pro--15b969.md)
 - [CVE-2026-142946: Linux ASoC AMD ACP ES8336 Use-After-Free and Reference-Counting Flaws](medium/cve-2026-142946-linux-asoc-amd-acp-es8336-use-after-free-and-ref-904561.md)
 - [CVE-2026-143254: Linux CALIPSO Request-Socket Leak Can Disrupt IPv6 Connections](medium/cve-2026-143254-linux-calipso-request-socket-leak-can-disrupt-ip-df605a.md)
