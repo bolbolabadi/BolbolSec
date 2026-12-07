@@ -37,6 +37,7 @@ Vulnerabilities
 - [CVE-2026-124956: Improper Validation of BLE Commands on Logitech Room Devices Enables Request Forgery](medium/cve-2026-124956-improper-validation-of-ble-commands-on-logitech--4d9b0e.md)
 - [CVE-2026-126116: dotCMS /api/js Module Loader Reads Cross-Site JavaScript Modules with System Privileges](medium/cve-2026-126116-dotcms-api-js-module-loader-reads-cross-site-jav-679917.md)
 - [CVE-2026-126117: dotCMS Edit Mode Anywhere Proxy SSRF Exposes Internal Requests and Page Data](medium/cve-2026-126117-dotcms-edit-mode-anywhere-proxy-ssrf-exposes-int-3ffcd8.md)
+- [CVE-2026-129268: Authenticated Denial-of-Service Risk in IBM Db2](medium/cve-2026-129268-authenticated-denial-of-service-risk-in-ibm-db2-ca23c3.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-131646: Stored XSS in Events Manager for WordPress](medium/cve-2026-131646-stored-xss-in-events-manager-for-wordpress-2a021f.md)
 - [CVE-2026-132105: dotCMS $crypt Authorization Flaw Exposes Company-Key Secrets](medium/cve-2026-132105-dotcms-crypt-authorization-flaw-exposes-company--8f82c1.md)
