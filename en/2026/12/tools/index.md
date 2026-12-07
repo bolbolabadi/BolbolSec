@@ -14,6 +14,7 @@ Tools
 - [Decepticon Review: Autonomous Red Team Agent with Local Orchestration](informational/decepticon-review-autonomous-red-team-agent-with-local-orchestra-d46136.md)
 - [Elevate-System-Trusted-BOF: Cobalt Strike Windows Privilege Escalation](informational/elevate-system-trusted-bof-cobalt-strike-windows-privilege-escal-c8978b.md)
 - [HtmlSanitizer Catalog Entry: A .NET XSS Defense Reviewed, Not a Vulnerability](informational/htmlsanitizer-catalog-entry-a-net-xss-defense-reviewed-not-a-vul-06cfd8.md)
+- [iDictPy Publication Is a Credential-Testing Tool, Not a Confirmed Apple Vulnerability](informational/idictpy-publication-is-a-credential-testing-tool-not-a-confirmed-e78e7d.md)
 - [Inside ProjectDiscovery subfinder: Security Posture of a Go-Based Passive Subdomain Enumeration Tool](informational/inside-projectdiscovery-subfinder-security-posture-of-a-go-based-e6b9f9.md)
 - [IODIDE Review: Open-Source IOS Debugging and Disassembly Environment](informational/iodide-review-open-source-ios-debugging-and-disassembly-environm-21e8e1.md)
 - [jscythe Technical Overview: Local Inspector-Based Code Execution for Node.js and Electron](informational/jscythe-technical-overview-local-inspector-based-code-execution--8ea24c.md)
