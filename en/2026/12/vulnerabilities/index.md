@@ -274,6 +274,7 @@ Vulnerabilities
 - [CVE-2026-139804: Linux Kernel HID ROCCAT Pyra Driver Affected by Out-of-Bounds Read on Short Button Reports](informational/cve-2026-139804-linux-kernel-hid-roccat-pyra-driver-affected-by--2abcff.md)
 - [CVE-2026-140234: node-tar Flaw Enables NUL-Byte Path Differentials and Async Extraction Crashes](informational/cve-2026-140234-node-tar-flaw-enables-nul-byte-path-differential-930b59.md)
 - [CVE-2026-141073 Withdrawn as Not a Valid Vulnerability](informational/cve-2026-141073-withdrawn-as-not-a-valid-vulnerability-5281f5.md)
+- [CVE-2026-141137: Windows Command Injection in hexpm hex_core OAuth Device Flow](informational/cve-2026-141137-windows-command-injection-in-hexpm-hex-core-oaut-3c11fd.md)
 - [CVE-2026-142797: Linux s5p-mfc Driver Teardown Race Can Lead to Use-After-Free](informational/cve-2026-142797-linux-s5p-mfc-driver-teardown-race-can-lead-to-u-2e1480.md)
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
 - [CVE-2026-142876: Linux AMDGPU User Queue Race During GPU Reset](informational/cve-2026-142876-linux-amdgpu-user-queue-race-during-gpu-reset-535049.md)
