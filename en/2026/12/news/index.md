@@ -184,6 +184,7 @@ News
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
+- [Perplexity Halves Automated Cloud-Credential Campaign After 48,000-Request Burst](medium/perplexity-halves-automated-cloud-credential-campaign-after-48-0-400c64.md)
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
 - [Trojan Pony Campaign Weaponizes Fake Claude Code Skills in 487 GitHub Repositories](medium/trojan-pony-campaign-weaponizes-fake-claude-code-skills-in-487-g-424166.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
