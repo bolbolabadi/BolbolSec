@@ -97,6 +97,5 @@ TrustedSec Specula در منبع موجود فقط با یک عنوان کوتا
 
 این ابزار باید تا زمان بررسی مستندات رسمی، فقط در محیط آزمایشی و با کمترین دسترسی نگهداری شود. همچنین بهتر است خروجی آن بدون شرح فنی و شواهد روشن، مبنای تصمیم امنیتی یا اثبات بهره‌برداری قرار نگیرد.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=trustedsec-specula-github-b7a045)
 
 #TrustedSecSpecula #GitHubSecurity #SecurityTools #ExploitAnalysis #ThreatIntelligence
