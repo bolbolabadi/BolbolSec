@@ -337,6 +337,7 @@
 ## Critical
 
 - [دو مسیر قدیمی برای تسلط بر پایگاه داده: ارتقای امتیازات در Apache CouchDB و اجرای کد در OrientDB](critical/apache-couchdb-orientdb-858532.md)
+- [دو مسیر بحرانی در Bahmni Core: نوشتن فایل از راه دور و تزریق SQL](critical/bahmni-core-sql-3fa1c3.md)
 - [CVE-2017-17733؛ اجرای کد از راه دور در Maccms 8.x](critical/cve-2017-17733-maccms-8-x-613783.md)
 - [CVE-2025-10353: بارگذاری بدون محدودیت فایل در ماژول melis-cms-slider و اجرای کد از راه دور](critical/cve-2025-10353-melis-cms-slider-b883da.md)
 - [CVE-2025-25257: آسیب‌پذیری بحرانی تزریق SQL در Fortinet FortiWeb با قابلیت ارتقا به اجرای کد از راه دور](critical/cve-2025-25257-sql-fortinet-fortiweb-3443b6.md)
