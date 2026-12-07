@@ -35,6 +35,7 @@
 - [CVE-2026-100057: بن‌بست قفل در مسیر ارسال ERSPAN در Linux kernel — تحلیل فنی و راهکار کاهش](medium/cve-2026-100057-erspan-linux-kernel-f8378a.md)
 - [CVE-2026-104373؛ افشای مسیر داخلی SMB در اسکریپت ساخت dce-web](medium/cve-2026-104373-smb-dce-web-1495e1.md)
 - [CVE-2026-105418: اشاره‌گر NULL در لایه SocketCAN پروژه Zephyr و ریست کرنل](medium/cve-2026-105418-null-socketcan-zephyr-eee2fe.md)
+- [CVE-2026-107690؛ تزریق SQL در Black Duck Cloud Native Coverity](medium/cve-2026-107690-sql-black-duck-cloud-native-coverity-2ec0c2.md)
 - [CVE-2026-115976: آسیب‌پذیری تزریق SQL ذخیره‌شده در تنظیم مرتب‌سازی container در dotCMS](medium/cve-2026-115976-sql-container-dotcms-7cc50c.md)
 - [CVE-2026-115984: یک پورتلت، هفت خطر؛ دور زدن کنترل دسترسی در dotCMS](medium/cve-2026-115984-dotcms-d30990.md)
 - [CVE-2026-115987؛ آسیب‌پذیری XSS بازتابی در dotCMS که session مدیر را هدف می‌گیرد](medium/cve-2026-115987-xss-dotcms-session-b2fa9e.md)
