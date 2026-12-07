@@ -145,6 +145,7 @@
 - [هر کاربر لاگین‌شده dotCMS می‌تواند سرور را به هر URL دلخواه هدایت کند (CVE-2026-126117)](medium/dotcms-url-cve-2026-126117-3df415.md)
 - [افشای اطلاعات حساس در مولفه Elasticsearchِ Apache Camel؛ CVE-2026-111556](medium/elasticsearch-apache-camel-cve-2026-111556-b83679.md)
 - [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
+- [آسیب‌پذیری کنترل دسترسی ناقص در Frontend Admin by DynamiApps](medium/frontend-admin-by-dynamiapps-bf5e5e.md)
 - [آسیب‌پذیری ذخیره‌شده اسکریپت‌نویسی بین‌سایتی در LA-Studio Element Kit برای Elementor با شناسه CVE-2026-135998](medium/la-studio-element-kit-elementor-cve-2026-135998-3ae5c7.md)
 - [نشت شارژ حافظه در هسته Linux؛ اخطار امنیتی CVE-2026-99930 و ریسک انکار سرویس محلی](medium/linux-cve-2026-99930-04aeed.md)
 - [گواهی‌های P-256 در Chrome: مهلت مهاجرت برای وب‌سایت‌ها](medium/p-256-chrome-d7cd60.md)
