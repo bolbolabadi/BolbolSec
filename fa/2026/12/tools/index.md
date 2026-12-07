@@ -16,5 +16,6 @@
 - [Process Inject Kit: پورت کد تزریق فرایند از Cobalt Strike به قالب BOF](informational/process-inject-kit-cobalt-strike-bof-792e9a.md)
 - [بررسی امنیتی scrcpy v5.0.1؛ هشدار واقعی یا فقط معرفی ابزار؟](informational/scrcpy-v5-0-1-1de9ec.md)
 - [Subfindr؛ ابزار GitHub برای کشف زیرساخت‌های زیر submeter](informational/subfindr-github-submeter-d212d3.md)
+- [subjack: اسکنر هم‌زمان تصرف DNS به زبان Go](informational/subjack-dns-go-f422ea.md)
 - [بررسی tracy برای کشف اسکریپت‌نویسی بین‌سایتی در وب‌اپلیکیشن‌ها](informational/tracy-4c8de3.md)
 - [راهنمای عملی Trivy v0.77.0 برای اسکن آسیب‌پذیری، secret و پیکربندی نادرست](informational/trivy-v0-77-0-secret-21de2a.md)
