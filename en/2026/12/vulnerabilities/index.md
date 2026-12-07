@@ -212,6 +212,7 @@ Vulnerabilities
 - [CVE-2026-139554: Linux Kernel AMDGPU User-Queue Reads WPTR from Wrong Buffer Offset](informational/cve-2026-139554-linux-kernel-amdgpu-user-queue-reads-wptr-from-w-83189b.md)
 - [CVE-2026-139558: Linux Kernel Scheduler Tracepoint Re-entrancy Can Trigger a Kernel Stack Overflow](informational/cve-2026-139558-linux-kernel-scheduler-tracepoint-re-entrancy-ca-2440b0.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
+- [CVE-2026-139643: Linux mlx5 RDMA Steering Anchor Use-After-Free](informational/cve-2026-139643-linux-mlx5-rdma-steering-anchor-use-after-free-dbddd3.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
 - [CVE-2026-139736: Linux ath12k Driver Fixes IRQ Resource Leak During Probe Failures](informational/cve-2026-139736-linux-ath12k-driver-fixes-irq-resource-leak-duri-6a737b.md)
 - [CVE-2026-139741: Linux Kernel `at_hdmac` Use-After-Free in DMA Cleanup](informational/cve-2026-139741-linux-kernel-at-hdmac-use-after-free-in-dma-clea-1cd13b.md)
