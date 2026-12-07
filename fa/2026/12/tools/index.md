@@ -2,6 +2,10 @@
 
 ابزارها
 
+## کم
+
+- [آسیب‌پذیری CVE-2023-40477 در WinRAR: وقتی یک فایل RAR دست‌کاری‌شده برنامه را زمین می‌زند](low/cve-2023-40477-winrar-rar-5a50a7.md)
+
 ## اطلاع‌رسانی
 
 - [معرفی و بررسی adit برای شناسایی و ممیزی Active Directory](informational/adit-active-directory-377c75.md)
