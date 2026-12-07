@@ -240,6 +240,7 @@ News
 - [VMware 0-Day, Java4Shell, NGINX2Root, and Ruby2Shell: Access-Chain Risk Comes Into Focus](informational/vmware-0-day-java4shell-nginx2root-and-ruby2shell-access-chain-r-3e447e.md)
 - [Volant Manticore’s KuboShell Backdoor Brings IPFS Into Targeted Espionage Operations](informational/volant-manticore-s-kuboshell-backdoor-brings-ipfs-into-targeted--fe7449.md)
 - [Volant Manticore Targets Airlines and Hospitals with KuboShell Backdoor](informational/volant-manticore-targets-airlines-and-hospitals-with-kuboshell-b-95abdf.md)
+- [Vulners Software Audit Plugin: Passive Vulnerability Correlation, Not an Exploit](informational/vulners-software-audit-plugin-passive-vulnerability-correlation--008785.md)
 - [WeaveLotus: Suspected Vietnam-Linked Espionage Targets Southeast Asian Defense Institutions](informational/weavelotus-suspected-vietnam-linked-espionage-targets-southeast--bc93cc.md)
 - [Webworm Reportedly Deploys a Stealth-Modified SoftEther VPN Bridge for Covert Remote Access](informational/webworm-reportedly-deploys-a-stealth-modified-softether-vpn-brid-795386.md)
 - [Webz.io Launches Self-Service Dark Web APIs for Credential and Session Exposure Monitoring](informational/webz-io-launches-self-service-dark-web-apis-for-credential-and-s-57d303.md)
