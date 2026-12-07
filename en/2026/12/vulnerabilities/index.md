@@ -147,6 +147,7 @@ Vulnerabilities
 - [CVE-2026-133734: Phoca Commander Authorization Flaw Enables Unauthorized File Operations](low/cve-2026-133734-phoca-commander-authorization-flaw-enables-unaut-bb758d.md)
 - [CVE-2026-141320: Metapi IP Allowlist Bypass via Spoofed X-Forwarded-For Header](low/cve-2026-141320-metapi-ip-allowlist-bypass-via-spoofed-x-forward-04bead.md)
 - [CVE-2026-142330: Mixpost OAuth CSRF Can Link an Attacker-Controlled Social Account](low/cve-2026-142330-mixpost-oauth-csrf-can-link-an-attacker-controll-8048bd.md)
+- [CVE-2026-142408: Authentication Bypass in Drupal CAS Module Leaves SSO Login Path Exposed](low/cve-2026-142408-authentication-bypass-in-drupal-cas-module-leave-e4503a.md)
 - [CVE-2026-142498: Heap Out-of-Bounds Read in libheif AOM and x265 Encoder Paths](low/cve-2026-142498-heap-out-of-bounds-read-in-libheif-aom-and-x265--bfd8d3.md)
 - [CVE-2026-142626: Laravel Markdown Mail Escaping Bypass in Precompiled Views](low/cve-2026-142626-laravel-markdown-mail-escaping-bypass-in-precomp-434ad8.md)
 - [CVE-2026-142899: Linux Kernel FUSE Folio Validation Flaw](low/cve-2026-142899-linux-kernel-fuse-folio-validation-flaw-577c82.md)
