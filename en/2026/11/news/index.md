@@ -224,6 +224,7 @@ News
 - [Strata 0.2.23 Brings Inkling-2-Mini Support and a Speculative-Decoding Swap](informational/strata-0-2-23-brings-inkling-2-mini-support-and-a-speculative-de-2dc775.md)
 - [Suzlon Energy Cyberattack: Corporate Disclosure Leaves the OT Question Unanswered](informational/suzlon-energy-cyberattack-corporate-disclosure-leaves-the-ot-que-840326.md)
 - [Switzerland Confirms First AI-Agent-Assisted Intrusions Against Critical Infrastructure](informational/switzerland-confirms-first-ai-agent-assisted-intrusions-against--54c1f3.md)
+- [Sysmon Modular Turns Sysmon Configuration into a Managed Telemetry Workflow](informational/sysmon-modular-turns-sysmon-configuration-into-a-managed-telemet-e566c8.md)
 - [Techonquer Announces Live VAPT and SOC Training Cohorts](informational/techonquer-announces-live-vapt-and-soc-training-cohorts-c00f28.md)
 - [TelemetryCleaner Brings User-Controlled Removal to Preinstalled Carrier Telemetry on Chinese-Market Android Devices](informational/telemetrycleaner-brings-user-controlled-removal-to-preinstalled--8f76e4.md)
 - [The Management-Plane Blind Spot: Why API Security Must Extend Beyond the Data Plane](informational/the-management-plane-blind-spot-why-api-security-must-extend-bey-2fa7ba.md)
