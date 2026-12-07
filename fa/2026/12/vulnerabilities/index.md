@@ -153,6 +153,7 @@
 - [CVE-2026-92988؛ تزریق SQL بدون احراز هویت در افزونه SendPress Newsletters وردپرس](medium/cve-2026-92988-sql-sendpress-newsletters-3aed53.md)
 - [CVE-2026-93360: تزریق دستور root در گیت‌وی Advantech WISE-6610 از مسیر تغییر PIN سیم‌کارت LTE](medium/cve-2026-93360-root-advantech-wise-6610-pin-lte-971c32.md)
 - [CVE-2026-99831؛ نشت منابع AppArmor هنگام شکست بارگذاری سی‌است](medium/cve-2026-99831-apparmor-64a98e.md)
+- [آسیب‌پذیری ارتقای امتیازات در Dell Secure Connect Gateway - Virtual Edition (CVE-2026-81223)](medium/dell-secure-connect-gateway-virtual-edition-cve-2026-81223-5aab44.md)
 - [هر کاربر لاگین‌شده dotCMS می‌تواند سرور را به هر URL دلخواه هدایت کند (CVE-2026-126117)](medium/dotcms-url-cve-2026-126117-3df415.md)
 - [افشای اطلاعات حساس در مولفه Elasticsearchِ Apache Camel؛ CVE-2026-111556](medium/elasticsearch-apache-camel-cve-2026-111556-b83679.md)
 - [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
