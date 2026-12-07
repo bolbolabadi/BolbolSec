@@ -71,6 +71,5 @@ For readers looking for traditional vulnerability or incident reporting, several
 
 That absence is consistent with the source: this is a product capability announcement rather than a threat disclosure. Its relevance to threat intelligence reporting is as tooling that may shape how external social engineering campaigns are investigated and scoped.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=doppel-introduces-agentic-investigations-for-suspicious-url-tria-e757f2)
 
 #Doppel #Agentic_AI #ThreatIntelligence #Phishing #SocialEngineering #URL_Investigation
