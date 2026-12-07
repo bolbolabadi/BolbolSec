@@ -40,6 +40,7 @@ Tools
 - [NCC Group Threat Intelligence Alerts: A Signal Source, Not a Standalone Exploit Advisory](informational/ncc-group-threat-intelligence-alerts-a-signal-source-not-a-stand-d6fb0b.md)
 - [NetScout: A Modular Go-Based OSINT Tool for Asset Discovery and Reconnaissance](informational/netscout-a-modular-go-based-osint-tool-for-asset-discovery-and-r-e64d97.md)
 - [Obex: A Windows DLL-Blocking PoC for Process Hardening Research](informational/obex-a-windows-dll-blocking-poc-for-process-hardening-research-d10268.md)
+- [Obfuscated SharpCollection: Automated Builds for Offensive C# Security Tools](informational/obfuscated-sharpcollection-automated-builds-for-offensive-c-secu-6beb35.md)
 - [OreNPMGuard 2.0.0 Expands Detection for Shai-Hulud npm Supply-Chain Attacks](informational/orenpmguard-2-0-0-expands-detection-for-shai-hulud-npm-supply-ch-aadd26.md)
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
 - [PowerSploit Returns to the Threat Landscape as Unsupported Offensive Tooling](informational/powersploit-returns-to-the-threat-landscape-as-unsupported-offen-0d7fb6.md)
