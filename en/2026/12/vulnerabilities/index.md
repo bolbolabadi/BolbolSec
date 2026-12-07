@@ -202,6 +202,7 @@ Vulnerabilities
 - [CVE-2026-143196: Linux Kernel net/mlx5 HWS Flow-Meter Use-After-Free](informational/cve-2026-143196-linux-kernel-net-mlx5-hws-flow-meter-use-after-f-b36e47.md)
 - [CVE-2026-143205: Linux Kernel GUE GRO Packet-Mixing Flaw](informational/cve-2026-143205-linux-kernel-gue-gro-packet-mixing-flaw-02e16d.md)
 - [CVE-2026-143230: Linux Kernel `ice` XSK Zero-Copy Flaw May Cause Kernel Crashes](informational/cve-2026-143230-linux-kernel-ice-xsk-zero-copy-flaw-may-cause-ke-431610.md)
+- [CVE-2026-143246: Linux Kernel gpiolib Leaks a GPIO Descriptor When Array Allocation Fails](informational/cve-2026-143246-linux-kernel-gpiolib-leaks-a-gpio-descriptor-whe-5a79ce.md)
 - [CVE-2026-143248: Linux kernel drm/xe stale BO mapping vulnerability](informational/cve-2026-143248-linux-kernel-drm-xe-stale-bo-mapping-vulnerabili-614a52.md)
 - [CVE-2026-143252: Linux Kernel Tracing/Probes Trace-Record Overwrite Risk](informational/cve-2026-143252-linux-kernel-tracing-probes-trace-record-overwri-e3cede.md)
 - [CVE-2026-143255: Linux Kernel Netlink Locking Flaw Lets Unprivileged Users Trigger Deadlock](informational/cve-2026-143255-linux-kernel-netlink-locking-flaw-lets-unprivile-1caf7d.md)
