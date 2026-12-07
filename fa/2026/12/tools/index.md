@@ -4,6 +4,7 @@
 
 ## اطلاع‌رسانی
 
+- [معرفی و بررسی adit برای شناسایی و ممیزی Active Directory](informational/adit-active-directory-377c75.md)
 - [CodeFlow؛ وقتی ابزار تحلیل کد، خودش هم یک اسکنر امنیتی دارد](informational/codeflow-8b0f33.md)
 - [ابزار cookiescanner؛ بررسی ساده و یکدست پیکربندی کوکی‌ها در چند وب‌سرور](informational/cookiescanner-f8cb8a.md)
 - [راهنمای فنی Elevate-System-Trusted-BOF برای ارتقای امتیازات در ویندوز](informational/elevate-system-trusted-bof-02ddca.md)
