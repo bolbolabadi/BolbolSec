@@ -71,6 +71,5 @@ PersistenceSniper’s main significance is operational: it gives Windows defende
 
 Where a graphical examination workflow is the priority, Sysinternals' Autoruns remains a practical alternative. Where command-line execution, repeatable collection, and multi-host comparison are the priority, PersistenceSniper fills a distinct niche.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=persistencesniper-brings-repeatable-windows-persistence-hunting--68386e)
 
 #PersistenceSniper #PowerShell #WindowsSecurity #PersistenceDetection #IncidentResponse #ThreatHunting
