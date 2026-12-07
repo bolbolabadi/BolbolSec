@@ -9,6 +9,7 @@ Write-ups
 
 ## Informational
 
+- [ABC University Enrollment POC: Architecture Review, Not a Confirmed Exploit](informational/abc-university-enrollment-poc-architecture-review-not-a-confirme-fe084f.md)
 - [Anthropic's AI-Assisted Quantum Cryptanalysis: Theoretical Result, No Practical Threat to ML-KEM and ML-DSA](informational/anthropic-s-ai-assisted-quantum-cryptanalysis-theoretical-result-c50f6f.md)
 - [Anthropic’s Lattice-Cryptography Research Raises a Theoretical Threat, Not an RSA Break](informational/anthropic-s-lattice-cryptography-research-raises-a-theoretical-t-eb985b.md)
 - [Choosing the Right FIDO2 Authenticator for Banking Workforces: Security Keys, Device-Bound Platform Authenticators and Synced Passkeys](informational/choosing-the-right-fido2-authenticator-for-banking-workforces-se-fa4d2f.md)
