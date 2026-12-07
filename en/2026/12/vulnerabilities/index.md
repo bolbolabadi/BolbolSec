@@ -209,6 +209,7 @@ Vulnerabilities
 - [CVE-2026-139736: Linux ath12k Driver Fixes IRQ Resource Leak During Probe Failures](informational/cve-2026-139736-linux-ath12k-driver-fixes-irq-resource-leak-duri-6a737b.md)
 - [CVE-2026-139741: Linux Kernel `at_hdmac` Use-After-Free in DMA Cleanup](informational/cve-2026-139741-linux-kernel-at-hdmac-use-after-free-in-dma-clea-1cd13b.md)
 - [CVE-2026-139775: Linux Kernel MicroBlaze ptrace Flaw Permits Local Supervisor-Mode Entry](informational/cve-2026-139775-linux-kernel-microblaze-ptrace-flaw-permits-loca-3fee3e.md)
+- [CVE-2026-139804: Linux Kernel HID ROCCAT Pyra Driver Affected by Out-of-Bounds Read on Short Button Reports](informational/cve-2026-139804-linux-kernel-hid-roccat-pyra-driver-affected-by--2abcff.md)
 - [CVE-2026-141073 Withdrawn as Not a Valid Vulnerability](informational/cve-2026-141073-withdrawn-as-not-a-valid-vulnerability-5281f5.md)
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
 - [CVE-2026-143094: Linux kernel Tegra QSPI DMA mapping leak threatens availability](informational/cve-2026-143094-linux-kernel-tegra-qspi-dma-mapping-leak-threate-a6f5d8.md)
