@@ -18,6 +18,7 @@
 
 - [معرفی و بررسی adit برای شناسایی و ممیزی Active Directory](informational/adit-active-directory-377c75.md)
 - [آشنایی با avscript: ابزار پژوهشی مفسر JavaScript آنتی‌ویروس Avast](informational/avscript-javascript-avast-2ca3a3.md)
+- [CertVerify: شناسایی فایل‌های اجرایی ویندوز با گواهی امضای نامعتبر](informational/certverify-45f6ad.md)
 - [Claude-BugHunter: بررسی ادعای اکسپلویت Claude و ریسک مصرف کنترل‌نشده](informational/claude-bughunter-claude-80df86.md)
 - [CodeFlow؛ وقتی ابزار تحلیل کد، خودش هم یک اسکنر امنیتی دارد](informational/codeflow-8b0f33.md)
 - [ابزار cookiescanner؛ بررسی ساده و یکدست پیکربندی کوکی‌ها در چند وب‌سرور](informational/cookiescanner-f8cb8a.md)
