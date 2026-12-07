@@ -283,6 +283,7 @@ Vulnerabilities
 
 ## Critical
 
+- [Critical Unauthenticated File Upload in Melis Platform melis-cms-slider: Dissecting CVE-2025-10353](critical/critical-unauthenticated-file-upload-in-melis-platform-melis-cms-4d346d.md)
 - [CVE-2025-25257: Critical Unauthenticated SQL Injection in Fortinet FortiWeb](critical/cve-2025-25257-critical-unauthenticated-sql-injection-in-fortine-05e53f.md)
 - [CVE-2026-108122: FreeIPA Predictable NT Hash Lets Remote Attackers Bypass Samba Authentication on RHEL 10](critical/cve-2026-108122-freeipa-predictable-nt-hash-lets-remote-attacker-f4e56d.md)
 - [CVE-2026-111057: Unauthenticated Terminal Access in Mercury 3.0.0–3.2.3](critical/cve-2026-111057-unauthenticated-terminal-access-in-mercury-3-0-0-8b3185.md)
