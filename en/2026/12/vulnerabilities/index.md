@@ -25,6 +25,7 @@ Vulnerabilities
 - [CVE-2026-145824: Local Privilege Escalation in Red Star OS 3.0](high/cve-2026-145824-local-privilege-escalation-in-red-star-os-3-0-69eeda.md)
 - [CVE-2026-146432: Pandora Analysis Exposes Submission Data Through Missing Authorization Checks](high/cve-2026-146432-pandora-analysis-exposes-submission-data-through-ed9fd8.md)
 - [CVE-2026-146661: chessimg2pos Insecure Deserialization Enables Arbitrary Code Execution](high/cve-2026-146661-chessimg2pos-insecure-deserialization-enables-ar-d32fd4.md)
+- [CVE-2026-146677: Privilege Escalation Flaw in JetBrains YouTrack User-Merging Feature](high/cve-2026-146677-privilege-escalation-flaw-in-jetbrains-youtrack--10b5bd.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
