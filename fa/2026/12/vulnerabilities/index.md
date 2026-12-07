@@ -247,6 +247,7 @@
 - [CVE-2026-79933؛ شناسه‌ای رزرو‌شده و هنوز بدون جزئیات فنی](informational/cve-2026-79933-32e58e.md)
 - [CVE-2026-90852؛ وقتی یک شناسهٔ تازه بدون شرح فنی منتشر می‌شود](informational/cve-2026-90852-6b4b5a.md)
 - [CVE-2026-99823؛ اصلاح منطق کاهش TSA در هسته Linux روی AMD Zen5](informational/cve-2026-99823-tsa-linux-amd-zen5-74e6a2.md)
+- [افشای داده‌های کرنل در CVE-2026-99884؛ تزریق بسته کوتاه به دستگاه ثبت‌شده](informational/cve-2026-99884-c2ccde.md)
 - [CVE-2026-99901؛ اصلاح خواندن خارج از محدوده در libceph هسته Linux](informational/cve-2026-99901-libceph-linux-4e8c26.md)
 - [CVE-2026-99937: آسیب‌پذیری هسته لینوکس در مسیر SCSI UFS BSG](informational/cve-2026-99937-scsi-ufs-bsg-aa67ef.md)
 - [CVE-2026-99973؛ نشت منابع در مسیر حذف endpoint PCIe مبتنی بر Qualcomm در هسته Linux](informational/cve-2026-99973-endpoint-pcie-qualcomm-linux-6e86b2.md)
