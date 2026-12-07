@@ -125,6 +125,5 @@ jscythe can execute code with the permissions of the selected process. Testing s
 
 The tool's operational value lies in demonstrating a specific local trust-boundary failure: a process that appears to have debugging disabled may still expose an inspector through a runtime signal. That makes jscythe useful for validating local process isolation, sandboxing, and endpoint-detection controls.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=jscythe-technical-overview-local-inspector-based-code-execution--8ea24c)
 
 #jscythe #NodeJS #Electron #V8Inspector #ApplicationSecurity #OffensiveSecurity
