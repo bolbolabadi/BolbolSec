@@ -23,6 +23,7 @@
 - [Claude-BugHunter: بررسی ادعای اکسپلویت Claude و ریسک مصرف کنترل‌نشده](informational/claude-bughunter-claude-80df86.md)
 - [CodeFlow؛ وقتی ابزار تحلیل کد، خودش هم یک اسکنر امنیتی دارد](informational/codeflow-8b0f33.md)
 - [ابزار cookiescanner؛ بررسی ساده و یکدست پیکربندی کوکی‌ها در چند وب‌سرور](informational/cookiescanner-f8cb8a.md)
+- [DiagTrackEoP: اثبات مفهوم ارتقای امتیازات از مدیر به SYSTEM در ویندوز با سرویس DiagTrack](informational/diagtrackeop-system-diagtrack-ef170a.md)
 - [dnSpy: ابزار قدرتمند مهندسی معکوس دات‌نت که هم می‌تواند نجات‌بخش باشد هم خطرساز](informational/dnspy-c651cc.md)
 - [راهنمای فنی Elevate-System-Trusted-BOF برای ارتقای امتیازات در ویندوز](informational/elevate-system-trusted-bof-02ddca.md)
 - [بررسی ابزار frameworks_av-r33 و اشاره CVE-2022-20413](informational/frameworks-av-r33-cve-2022-20413-73e94d.md)
