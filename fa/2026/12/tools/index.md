@@ -11,6 +11,7 @@
 - [آشنایی با HoaxShell: ابزار آزمون نفوذ PowerShell روی Windows](informational/hoaxshell-powershell-windows-6c4df1.md)
 - [HtmlSanitizer؛ سپر دفاعی دات‌نت در برابر XSS، نه یک آسیب‌پذیری](informational/htmlsanitizer-xss-293cf0.md)
 - [Modo؛ محیط توسعه هوش مصنوعی مبتنی بر مشخصات](informational/modo-9296bd.md)
+- [اخطار‌های اطلاعات تهدید NCC Group؛ شناخت سازوکار یک سامانه هشداردهی امنیتی](informational/ncc-group-ff6f83.md)
 - [ObfuscatedSharpCollection: بررسی ابزار‌های تهاجمی C# برای Active Directory](informational/obfuscatedsharpcollection-c-active-directory-84880a.md)
 - [Process Inject Kit: پورت کد تزریق فرایند از Cobalt Strike به قالب BOF](informational/process-inject-kit-cobalt-strike-bof-792e9a.md)
 - [بررسی امنیتی scrcpy v5.0.1؛ هشدار واقعی یا فقط معرفی ابزار؟](informational/scrcpy-v5-0-1-1de9ec.md)
