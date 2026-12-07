@@ -161,6 +161,7 @@
 ## کم
 
 - [تحلیل CVE-2026-109906؛ نقص use-after-free در SUSE specific grub2 patches](low/cve-2026-109906-use-after-free-suse-specific-grub2-patches-66bf9e.md)
+- [CVE-2026-115532؛ چهار بایت از حافظه کرنل illumos از مسیر SCTP لو می‌رود](low/cve-2026-115532-illumos-sctp-1dcb7f.md)
 - [آسیب‌پذیری CVE-2026-132113 در dotCMS؛ نشت ساختار Content Type از مسیر قدیمی واردسازی محتوا](low/cve-2026-132113-dotcms-content-type-a7a5bf.md)
 - [CVE-2026-133734؛ کنترل ضعیف دسترسی در Phoca Commander](low/cve-2026-133734-phoca-commander-451407.md)
 - [CVE-2026-139409: آسیب‌پذیری use-after-free در راه‌انداز comedi/dt2814 هسته لینوکس](low/cve-2026-139409-use-after-free-comedi-dt2814-693070.md)
