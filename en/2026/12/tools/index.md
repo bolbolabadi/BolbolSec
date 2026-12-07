@@ -2,6 +2,10 @@
 
 Tools
 
+## High
+
+- [CVE-2021-40444: Understanding the Microsoft MSHTML Remote Code Execution Chain](high/cve-2021-40444-understanding-the-microsoft-mshtml-remote-code-ex-d53e02.md)
+
 ## Medium
 
 - [“combine” Targets Windows LSASS Memory Through Custom MiniDump Callbacks](medium/combine-targets-windows-lsass-memory-through-custom-minidump-cal-cf0e6f.md)
