@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [جعل به‌روزرسانی Adobe؛ توزیع RAT با کمک ایمیل‌های فیشینگ](high/adobe-rat-3841d2.md)
 - [CAPTCHA جعلی و ClickFix؛ تله‌ای برای سرقت داده از ویندوز و مک](high/captcha-clickfix-8e0381.md)
 - [CJDoor؛ بدافزار لینوکسی پنهان‌شده در شبکه مش cjdns](high/cjdoor-cjdns-7290b4.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
