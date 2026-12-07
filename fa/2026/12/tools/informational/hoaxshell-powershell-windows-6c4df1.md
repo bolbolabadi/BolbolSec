@@ -165,6 +165,5 @@ HoaxShell یک ابزار آزمایشگاهی برای اجرای فرمان Po
 
 > فقط از HoaxShell در محدوده آزمون نفوذ دارای مجوز استفاده کنید. تولید و اجرای payload روی سامانه‌های شخصی یا سازمانی بدون رضایت صریح می‌تواند پیامد قانونی و عملیاتی جدی داشته باشد.
 
-[متن کامل](http://127.0.0.1:8090/cice-sync.php/fa/tool.php?slug=hoaxshell-powershell-windows-6c4df1)
 
 #HoaxShell #آزموننفوذ #ReverseShell #PowerShell #امنیتسایبری #پایششبکه
