@@ -265,6 +265,7 @@
 - [CVE-2026-143260؛ افشای آدرس هسته در ماژول perf/amd/ibs لینوکس](informational/cve-2026-143260-perf-amd-ibs-8eac2a.md)
 - [CVE-2026-143350؛ نشت بافر شبکه در مسیر BPF LWT هسته لینوکس](informational/cve-2026-143350-bpf-lwt-4b3882.md)
 - [CVE-2026-143352؛ اشاره‌گر‌های ناهماهنگ هدر در BPF هسته Linux](informational/cve-2026-143352-bpf-linux-32beec.md)
+- [CVE-2026-143362؛ جداسازی غیرمجاز برنامه BPF از cgroup در هسته لینوکس](informational/cve-2026-143362-bpf-cgroup-559556.md)
 - [CVE-2026-143405؛ سرریز بافر پشته در درایور SPI NPCM FIU هسته لینوکس](informational/cve-2026-143405-spi-npcm-fiu-57b6e6.md)
 - [CVE-2026-143407: استفاده از قفل تخریب‌شده در درایور Intel QAT هسته Linux](informational/cve-2026-143407-intel-qat-linux-553939.md)
 - [CVE-2026-143423؛ گم‌شدن پردازنده در مسیر SDEI هسته لینوکس روی arm64](informational/cve-2026-143423-sdei-arm64-9ae1cf.md)
