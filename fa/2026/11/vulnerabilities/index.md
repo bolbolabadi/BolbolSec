@@ -46,6 +46,7 @@
 ## اطلاع‌رسانی
 
 - [آسیب‌پذیری AJP Smuggling در IBM QRadar؛ خطر آلودگی صف پاسخ HTTP](informational/ajp-smuggling-ibm-qradar-http-1daf51.md)
+- [CVE-2012-1143 و CVE-2012-1495-Webcalendar: دو شناسه، دو مسیر، یک اشتباه رایج](informational/cve-2012-1143-cve-2012-1495-webcalendar-08ed09.md)
 - [CVE-2014-3576 و Apache ActiveMQ: آنچه از شواهد فعلی می‌دانیم](informational/cve-2014-3576-apache-activemq-0fd94a.md)
 - [CVE-2021-4034 و CVE-2021-41648؛ دو مسیر بحرانی برای تسلط بر سامانه](informational/cve-2021-4034-cve-2021-41648-73d044.md)
 - [تغییر یک بیت در فایل .NET؛ دور زدن دو لایه حفاظتی ویندوز با یک ترفند ساده](informational/net-a89cad.md)
