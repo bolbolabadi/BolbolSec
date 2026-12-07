@@ -53,6 +53,7 @@ Tools
 - [tracy Browser Extension for Source-to-Sink Mapping and XSS Discovery](informational/tracy-browser-extension-for-source-to-sink-mapping-and-xss-disco-795f42.md)
 - [When an 'Exploit' Listing Is Just a README: A Look at MasterParser v2.5](informational/when-an-exploit-listing-is-just-a-readme-a-look-at-masterparser--c09e57.md)
 - [Wifi-Dumper and Fern-Wifi-Cracker: Wireless Security Auditing Tools Compared](informational/wifi-dumper-and-fern-wifi-cracker-wireless-security-auditing-too-354ea2.md)
+- [wpCrack v1.0: A WordPress Password-Cracking Tool, Not a New Vulnerability](informational/wpcrack-v1-0-a-wordpress-password-cracking-tool-not-a-new-vulner-ba90b9.md)
 
 ## Critical
 
