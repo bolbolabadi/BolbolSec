@@ -316,6 +316,7 @@
 - [CVE-2026-139804؛ خواندن خارج از محدوده در درایور hid-roccat هسته لینوکس](informational/cve-2026-139804-hid-roccat-762d0e.md)
 - [CVE-2026-139805: آسیب‌پذیری خواندن خارج از محدوده در درایور HID: roccat: konepure هسته لینوکس](informational/cve-2026-139805-hid-roccat-konepure-f6f5e0.md)
 - [CVE-2026-141073 رد شد؛ آیا واقعاً آسیب‌پذیری معتبری وجود دارد؟](informational/cve-2026-141073-6038ff.md)
+- [CVE-2026-141137؛ تزریق فرمان در جریان OAuth دستگاه در hex_core](informational/cve-2026-141137-oauth-hex-core-11961f.md)
 - [CVE-2026-142797؛ خطر استفاده پس از آزادسازی در درایور media: s5p-mfc هسته لینوکس](informational/cve-2026-142797-media-s5p-mfc-664070.md)
 - [CVE-2026-142817؛ اصلاح کنترل ایجاد ترد در هسته لینوکس](informational/cve-2026-142817-7c7b4b.md)
 - [CVE-2026-142829؛ اشکال کم‌اثر در مدیریت payload نمایشگر AMD در هسته لینوکس](informational/cve-2026-142829-payload-amd-71f23d.md)
