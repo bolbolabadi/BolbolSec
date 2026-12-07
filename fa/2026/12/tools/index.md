@@ -19,3 +19,7 @@
 - [subjack: اسکنر هم‌زمان تصرف DNS به زبان Go](informational/subjack-dns-go-f422ea.md)
 - [بررسی tracy برای کشف اسکریپت‌نویسی بین‌سایتی در وب‌اپلیکیشن‌ها](informational/tracy-4c8de3.md)
 - [راهنمای عملی Trivy v0.77.0 برای اسکن آسیب‌پذیری، secret و پیکربندی نادرست](informational/trivy-v0-77-0-secret-21de2a.md)
+
+## Critical
+
+- [Craft CMS در معرض آسیب‌پذیری‌های بحرانی؛ مسیر تسلیم حساب مدیر بدون ورود](critical/craft-cms-62c7b3.md)
