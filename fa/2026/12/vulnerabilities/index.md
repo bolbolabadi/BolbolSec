@@ -287,6 +287,7 @@
 - [سه اخطار امنیتی تازه در Qt و libcurl؛ خطر برای پردازش تصویر و اتصال‌های ویندوز](informational/qt-libcurl-22fd10.md)
 - [خواندن دلخواه فایل در WPvivid Plugins Pro؛ تهدیدی واقعی برای حساب‌های کم‌اعتبار](informational/wpvivid-plugins-pro-9038c0.md)
 - [آسیب‌پذیری xdg-email و خطر پیوست پنهان در نشانی‌های mailto](informational/xdg-email-mailto-aacc36.md)
+- [نشت بافر zerocopy در درایور tun لینوکس: CVE-2026-143734 و قفل‌شدن دائمی vhost-net](informational/zerocopy-tun-cve-2026-143734-vhost-net-86e315.md)
 
 ## Critical
 
