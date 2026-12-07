@@ -6,6 +6,10 @@ Tools
 
 - [“combine” Targets Windows LSASS Memory Through Custom MiniDump Callbacks](medium/combine-targets-windows-lsass-memory-through-custom-minidump-cal-cf0e6f.md)
 
+## Low
+
+- [Public Proof-of-Concept Released for WinRAR Recovery Volume Flaw (CVE-2023-40477)](low/public-proof-of-concept-released-for-winrar-recovery-volume-flaw-bcf056.md)
+
 ## Informational
 
 - [adit Review: Read-Only Active Directory Reconnaissance and Audit over ADWS](informational/adit-review-read-only-active-directory-reconnaissance-and-audit--cbc4fb.md)
