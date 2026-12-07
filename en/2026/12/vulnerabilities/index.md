@@ -179,6 +179,7 @@ Vulnerabilities
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
 - [CVE-2026-119782: Xen Stale TLB Entry Can Permit Access to Reused Guest Pages](informational/cve-2026-119782-xen-stale-tlb-entry-can-permit-access-to-reused--83dea7.md)
 - [CVE-2026-120089: dotCMS User API Exposes Sensitive Account Metadata](informational/cve-2026-120089-dotcms-user-api-exposes-sensitive-account-metada-33d6bf.md)
+- [CVE-2026-129522: mdex FragmentParser quadratic-time DoS affects streamed Markdown](informational/cve-2026-129522-mdex-fragmentparser-quadratic-time-dos-affects-s-4b67f1.md)
 - [CVE-2026-135074: Apache OFBiz Checkout Flaw Enables Cross-Account Payment Authorization](informational/cve-2026-135074-apache-ofbiz-checkout-flaw-enables-cross-account-09e71a.md)
 - [CVE-2026-135657 Rejected: No Actionable Vulnerability Details Available](informational/cve-2026-135657-rejected-no-actionable-vulnerability-details-ava-5210d7.md)
 - [CVE-2026-136643: A Rejected CVE Reservation Closes Without Publication](informational/cve-2026-136643-a-rejected-cve-reservation-closes-without-public-6ad7b6.md)
