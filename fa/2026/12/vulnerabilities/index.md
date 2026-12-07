@@ -101,6 +101,7 @@
 - [CVE-2026-143455؛ اشاره‌گر NULL در governor حرارتی Linux kernel](medium/cve-2026-143455-null-governor-linux-kernel-39dcbd.md)
 - [آسیب‌پذیری CVE-2026-143552 در هسته لینوکس؛ رد ن‌کردن توصیفگر‌های بافر با طول صفر در RDMA/srpt](medium/cve-2026-143552-rdma-srpt-4ecb0d.md)
 - [CVE-2026-143645؛ رقابت همزمان در eviction حافظه SVM با GPU های AMD](medium/cve-2026-143645-eviction-svm-gpu-amd-391703.md)
+- [CVE-2026-143744؛ رقابت هم‌زمانی در درایور mlx5e هسته لینوکس](medium/cve-2026-143744-mlx5e-d58613.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
 - [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
 - [CVE-2026-144241: آسیب‌پذیری تزریق HTML در افزونه مدیریت RabbitMQ](medium/cve-2026-144241-html-rabbitmq-c2898b.md)
