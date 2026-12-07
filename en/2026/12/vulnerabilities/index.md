@@ -268,6 +268,7 @@ Vulnerabilities
 - [CVE-2026-139722: Linux Kernel `mpi3mr` Driver Contains an Out-of-Bounds Read](informational/cve-2026-139722-linux-kernel-mpi3mr-driver-contains-an-out-of-bo-951b6e.md)
 - [CVE-2026-139736: Linux ath12k Driver Fixes IRQ Resource Leak During Probe Failures](informational/cve-2026-139736-linux-ath12k-driver-fixes-irq-resource-leak-duri-6a737b.md)
 - [CVE-2026-139741: Linux Kernel `at_hdmac` Use-After-Free in DMA Cleanup](informational/cve-2026-139741-linux-kernel-at-hdmac-use-after-free-in-dma-clea-1cd13b.md)
+- [CVE-2026-139752: Linux Kernel ACPI extlog PCIe AER Out-of-Bounds Read](informational/cve-2026-139752-linux-kernel-acpi-extlog-pcie-aer-out-of-bounds--d4dc35.md)
 - [CVE-2026-139775: Linux Kernel MicroBlaze ptrace Flaw Permits Local Supervisor-Mode Entry](informational/cve-2026-139775-linux-kernel-microblaze-ptrace-flaw-permits-loca-3fee3e.md)
 - [CVE-2026-139804: Linux Kernel HID ROCCAT Pyra Driver Affected by Out-of-Bounds Read on Short Button Reports](informational/cve-2026-139804-linux-kernel-hid-roccat-pyra-driver-affected-by--2abcff.md)
 - [CVE-2026-140234: node-tar Flaw Enables NUL-Byte Path Differentials and Async Extraction Crashes](informational/cve-2026-140234-node-tar-flaw-enables-nul-byte-path-differential-930b59.md)
