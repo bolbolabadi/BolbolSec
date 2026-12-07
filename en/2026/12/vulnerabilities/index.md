@@ -194,6 +194,7 @@ Vulnerabilities
 - [CVE-2026-140368: Heap buffer overflow affects ImageMagick 12-bit image encoders](low/cve-2026-140368-heap-buffer-overflow-affects-imagemagick-12-bit--dbda00.md)
 - [CVE-2026-140417: Wasmtime Caller::get_module_export Panic Enables Host-Process Denial of Service](low/cve-2026-140417-wasmtime-caller-get-module-export-panic-enables--f43879.md)
 - [CVE-2026-141320: Metapi IP Allowlist Bypass via Spoofed X-Forwarded-For Header](low/cve-2026-141320-metapi-ip-allowlist-bypass-via-spoofed-x-forward-04bead.md)
+- [CVE-2026-142012: OpenCart Admin Language Editor XSS Exposes Administrative Sessions](low/cve-2026-142012-opencart-admin-language-editor-xss-exposes-admin-1deced.md)
 - [CVE-2026-142329: HTML Injection in Habitica's Inbox Export Endpoint](low/cve-2026-142329-html-injection-in-habitica-s-inbox-export-endpoi-63d307.md)
 - [CVE-2026-142330: Mixpost OAuth CSRF Can Link an Attacker-Controlled Social Account](low/cve-2026-142330-mixpost-oauth-csrf-can-link-an-attacker-controll-8048bd.md)
 - [CVE-2026-142408: Authentication Bypass in Drupal CAS Module Leaves SSO Login Path Exposed](low/cve-2026-142408-authentication-bypass-in-drupal-cas-module-leave-e4503a.md)
