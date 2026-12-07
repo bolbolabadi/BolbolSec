@@ -17,6 +17,7 @@ Vulnerabilities
 
 - [Bitcoin Core Wallet Rebroadcasting May Link Watched Addresses to Node IPs](medium/bitcoin-core-wallet-rebroadcasting-may-link-watched-addresses-to-5c40f8.md)
 - [CVE-2020-17530: Apache Struts Forced OGNL Evaluation Enables Remote Code Execution](medium/cve-2020-17530-apache-struts-forced-ognl-evaluation-enables-remo-f74442.md)
+- [CVE-2026-103873: Apache Camel Spring-WS Leaks Internal Headers in SOAP Responses](medium/cve-2026-103873-apache-camel-spring-ws-leaks-internal-headers-in-6be44e.md)
 - [CVE-2026-121755: Parallels Desktop Handle-Based Rename TOCTOU Information Disclosure](medium/cve-2026-121755-parallels-desktop-handle-based-rename-toctou-inf-6e8a96.md)
 - [CVE-2026-131816: ChargePoint Home Flex SSH Authentication Bypass via Hard-Coded Credentials](medium/cve-2026-131816-chargepoint-home-flex-ssh-authentication-bypass--6aaa36.md)
 - [CVE-2026-131819: ChargePoint Home Flex Authentication Bypass in the Serial Debug Interface](medium/cve-2026-131819-chargepoint-home-flex-authentication-bypass-in-t-4aa1c5.md)
@@ -41,6 +42,7 @@ Vulnerabilities
 - [CVE-2018-9988: A Microsoft-Sourced Vulnerability With No Verifiable Technical Detail in Current Intelligence](informational/cve-2018-9988-a-microsoft-sourced-vulnerability-with-no-verifiab-b05017.md)
 - [CVE-2021-33813: Official Microsoft Record Identifies the Vulnerability, but Key Technical Details Remain Unavailable](informational/cve-2021-33813-official-microsoft-record-identifies-the-vulnerab-c98274.md)
 - [CVE-2022-25852: What Microsoft’s Catalog Entry Confirms—and What Remains Unknown](informational/cve-2022-25852-what-microsoft-s-catalog-entry-confirms-and-what--618be7.md)
+- [CVE-2026-139677: Linux kernfs readdir lock contention can stall sysfs and cgroupfs](informational/cve-2026-139677-linux-kernfs-readdir-lock-contention-can-stall-s-40d101.md)
 - [Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets](informational/microsoft-fixes-azure-api-management-classic-flaw-as-actor-targe-e1c27a.md)
 - [Microsoft Releases KB5138318 Hotpatch for IPv6-Induced Windows Server 2025 Crashes](informational/microsoft-releases-kb5138318-hotpatch-for-ipv6-induced-windows-s-2a9798.md)
 - [NIST AI RMF 1.0: The Governance Layer That Doesn't Tell You Which Attacks to Test For](informational/nist-ai-rmf-1-0-the-governance-layer-that-doesn-t-tell-you-which-4ff063.md)
