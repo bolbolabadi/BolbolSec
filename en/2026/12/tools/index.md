@@ -26,6 +26,7 @@ Tools
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
 - [Recon-Scan Review: Passive Reconnaissance and Reporting for Web Security Teams](informational/recon-scan-review-passive-reconnaissance-and-reporting-for-web-s-0e7ebb.md)
 - [RedELK Documentation Cataloged as Exploit Code, but No Vulnerability Is Identified](informational/redelk-documentation-cataloged-as-exploit-code-but-no-vulnerabil-89fa3a.md)
+- [rtpnatscan: An Introduction to an RTP-over-NAT Scanning Tool Linked in the Sploitus Catalog](informational/rtpnatscan-an-introduction-to-an-rtp-over-nat-scanning-tool-link-95c130.md)
 - [Scoring Engine: Open-Source Platform for Automating Red/White/Blue Team Competitions](informational/scoring-engine-open-source-platform-for-automating-red-white-blu-8fd699.md)
 - [scrcpy v5.0.1 Lands With an Expanded Feature Set — and a Standing Warning About Where to Download It](informational/scrcpy-v5-0-1-lands-with-an-expanded-feature-set-and-a-standing--37e992.md)
 - [Subfindr Tool Review: Repository Evidence and Security Assessment](informational/subfindr-tool-review-repository-evidence-and-security-assessment-95e8ae.md)
