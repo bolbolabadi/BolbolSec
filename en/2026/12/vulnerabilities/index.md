@@ -199,6 +199,7 @@ Vulnerabilities
 - [CVE-2026-139050: Linux Kernel ndfc Driver Mapping Leak](informational/cve-2026-139050-linux-kernel-ndfc-driver-mapping-leak-9942ec.md)
 - [CVE-2026-139077: Linux Nouveau Driver Zero-Size Notifier Allocation Flaw](informational/cve-2026-139077-linux-nouveau-driver-zero-size-notifier-allocati-3a80e4.md)
 - [CVE-2026-139112: Linux rnbd-srv Race Condition Can Expose an Incompletely Initialized Session Object](informational/cve-2026-139112-linux-rnbd-srv-race-condition-can-expose-an-inco-0a76c0.md)
+- [CVE-2026-139113: Linux rnbd-srv Use-After-Free Exposes Remote Session Teardown Race](informational/cve-2026-139113-linux-rnbd-srv-use-after-free-exposes-remote-ses-87c2c8.md)
 - [CVE-2026-139121: Linux kernel blk-mq teardown race can orphan hardware contexts during concurrent queue reconfiguration](informational/cve-2026-139121-linux-kernel-blk-mq-teardown-race-can-orphan-har-8b1240.md)
 - [CVE-2026-139134: Linux Kernel MCTP Reassembly Memory Leak](informational/cve-2026-139134-linux-kernel-mctp-reassembly-memory-leak-47c08e.md)
 - [CVE-2026-139323: Linux Kernel eBPF Hash-Map Race Can Corrupt Bucket Chains](informational/cve-2026-139323-linux-kernel-ebpf-hash-map-race-can-corrupt-buck-fe4432.md)
