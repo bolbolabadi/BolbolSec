@@ -92,6 +92,7 @@ Vulnerabilities
 - [CVE-2026-143313: Linux Kernel Bluetooth Link-Key Filtering Use-After-Free](medium/cve-2026-143313-linux-kernel-bluetooth-link-key-filtering-use-af-e3bba9.md)
 - [CVE-2026-143455: Linux Thermal Governor NULL Pointer Dereference](medium/cve-2026-143455-linux-thermal-governor-null-pointer-dereference-a55e80.md)
 - [CVE-2026-143552: Linux Kernel RDMA/srpt Zero-Length Descriptor Can Trigger Kernel Crash](medium/cve-2026-143552-linux-kernel-rdma-srpt-zero-length-descriptor-ca-630ea2.md)
+- [CVE-2026-143645: AMD KFD SVM eviction race can corrupt reused memory](medium/cve-2026-143645-amd-kfd-svm-eviction-race-can-corrupt-reused-mem-e101b9.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
 - [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
