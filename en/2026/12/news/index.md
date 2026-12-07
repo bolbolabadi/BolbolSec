@@ -431,6 +431,7 @@ News
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
 - [The CISO’s Expanding Mandate: From Risk Management to Cyber Resilience](informational/the-ciso-s-expanding-mandate-from-risk-management-to-cyber-resil-9da084.md)
 - [The First 48 Hours After a Vulnerability Report: A SaaS Startup Playbook](informational/the-first-48-hours-after-a-vulnerability-report-a-saas-startup-p-4699fd.md)
+- [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
 
