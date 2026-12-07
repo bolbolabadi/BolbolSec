@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## High
 
+- [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
@@ -168,6 +169,7 @@ Vulnerabilities
 - [CVE-2026-144823: Race Condition in gz-yami mall4j Order Cancellation and Stock Restoration](low/cve-2026-144823-race-condition-in-gz-yami-mall4j-order-cancellat-c1ab42.md)
 - [CVE-2026-145491: Argo CD Authorization Bypass Lets Repository Contributors Evade clusterResourceBlacklist via generateName Delete Hooks](low/cve-2026-145491-argo-cd-authorization-bypass-lets-repository-con-618465.md)
 - [CVE-2026-145577: SQLite Authorizer Bypass Allows Protected Data to Be Copied](low/cve-2026-145577-sqlite-authorizer-bypass-allows-protected-data-t-525c7d.md)
+- [CVE-2026-145862: Reflected/Stored XSS in Edimax BR-6288ACL formFilter Handler](low/cve-2026-145862-reflected-stored-xss-in-edimax-br-6288acl-formfi-f919f3.md)
 - [CVE-2026-59441: Package-Prefix Trust Weakness Enables Subpackage Deserialization in Spring Cloud Stream's Kafka Binder](low/cve-2026-59441-package-prefix-trust-weakness-enables-subpackage--ff4687.md)
 - [CVE-2026-81134: Argument Injection in Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81134-argument-injection-in-dell-secure-connect-gateway-4eb68e.md)
 - [CVE-2026-81222: Dell Secure Connect Gateway Virtual Edition Improper Certificate Validation](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-impro-da564e.md)
