@@ -99,6 +99,7 @@
 - [CVE-2026-141069: اسکریپت‌نویسی بین‌سایتی در WP ManageNinja LLC FluentForm fluentform](medium/cve-2026-141069-wp-manageninja-llc-fluentform-fluentform-6b734b.md)
 - [آسیب‌پذیری CVE-2026-141270: حمله ذخیره‌شده XSS در افزونه Transliterator وردپرس](medium/cve-2026-141270-xss-transliterator-d3f596.md)
 - [CVE-2026-141319؛ کلید AES ثابت SQLBot و خطر افشای اطلاعات اتصال](medium/cve-2026-141319-aes-sqlbot-da8ab2.md)
+- [CVE-2026-141337: آسیب‌پذیری IDOR بین‌مستاجری در Vereinfacht که رسید‌ها و عکس اعضا را در دسترس باشگاه‌های دیگر می‌گذارد](medium/cve-2026-141337-idor-vereinfacht-bd9dca.md)
 - [CVE-2026-141423؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Like Button Rating ♥ LikeBtn وردپرس](medium/cve-2026-141423-like-button-rating-3-likebtn-3f8f71.md)
 - [CVE-2026-141472؛ خواندن خارج از محدودهٔ حافظهٔ هیپ در TLS داخلی Mongoose](medium/cve-2026-141472-tls-mongoose-69836d.md)
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
