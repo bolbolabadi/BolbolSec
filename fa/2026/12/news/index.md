@@ -394,6 +394,7 @@
 - [CVE-2026-99867: نشت متادیتای فرآیند‌ها از مسیر رویداد‌های SMI در درایور amdkfd](informational/cve-2026-99867-smi-amdkfd-e65722.md)
 - [CVE-2026-99924؛ بررسی نگاشت نامعتبر RAM در هستهٔ Linux](informational/cve-2026-99924-ram-linux-71f98c.md)
 - [سی‌است جدید DeepSeek و ریسک انتشار مدل‌های open-weight](informational/deepseek-open-weight-ca9e57.md)
+- [بررسی فنی dex: صفحهٔ معرفی ابزار، نه آسیب‌پذیری تأیید‌شده](informational/dex-194b6e.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
 - [اعلان‌های جعلی از File Explorer: نقد ماژول ضدتقلب Hyperion در Roblox](informational/file-explorer-hyperion-roblox-b74471.md)
