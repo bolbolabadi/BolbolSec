@@ -28,6 +28,7 @@ Tools
 - [Krakatau Java Bytecode Toolkit: Disassembly, Assembly, and Roundtrip Analysis](informational/krakatau-java-bytecode-toolkit-disassembly-assembly-and-roundtri-03959e.md)
 - [llm-guard-service: Defensive LLM Security Tool, Not a Disclosed Exploit](informational/llm-guard-service-defensive-llm-security-tool-not-a-disclosed-ex-809957.md)
 - [Modo: An Open-Source AI IDE with Spec-Driven Development and Agent Automation](informational/modo-an-open-source-ai-ide-with-spec-driven-development-and-agen-61c54a.md)
+- [NetScout: A Modular Go-Based OSINT Tool for Asset Discovery and Reconnaissance](informational/netscout-a-modular-go-based-osint-tool-for-asset-discovery-and-r-e64d97.md)
 - [OreNPMGuard 2.0.0 Expands Detection for Shai-Hulud npm Supply-Chain Attacks](informational/orenpmguard-2-0-0-expands-detection-for-shai-hulud-npm-supply-ch-aadd26.md)
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
 - [Recon-Scan Review: Passive Reconnaissance and Reporting for Web Security Teams](informational/recon-scan-review-passive-reconnaissance-and-reporting-for-web-s-0e7ebb.md)
