@@ -80,6 +80,7 @@
 - [CVE-2026-139419؛ خواندن die_id می‌تواند باعث oops در هسته Linux شود](medium/cve-2026-139419-die-id-oops-linux-caa088.md)
 - [CVE-2026-139566؛ ناسازگاری آمار صف‌ها در درایور ice هسته لینوکس](medium/cve-2026-139566-ice-bfeb4d.md)
 - [آسیب‌پذیری CVE-2026-140046 در Binalyze AIR: حذف عامل با توکن خارج از دامنه مجاز](medium/cve-2026-140046-binalyze-air-db8db5.md)
+- [CVE-2026-140239 — تزریق linkpath از طریق PAX Global Header در کتابخانه node-tar](medium/cve-2026-140239-linkpath-pax-global-header-node-tar-680555.md)
 - [CVE-2026-140271؛ تزریق SQL از راه دور در itsourcecode Stock Management System 1.0](medium/cve-2026-140271-sql-itsourcecode-stock-management-system-1-0-34ec95.md)
 - [CVE-2026-140991؛ دور زدن سطح‌بندی دسترسی در Eclipse BaSyx Go Components](medium/cve-2026-140991-eclipse-basyx-go-components-b1b72a.md)
 - [CVE-2026-141004؛ کنترل دسترسی ناقص در CURCY – WooCommerce Multi Currency](medium/cve-2026-141004-curcy-woocommerce-multi-currency-a5f34b.md)
