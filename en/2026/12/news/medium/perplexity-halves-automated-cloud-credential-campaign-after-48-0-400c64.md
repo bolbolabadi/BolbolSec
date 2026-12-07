@@ -82,6 +82,5 @@ Perplexity's official incident report said existing defenses stopped the campaig
 
 Separate reporting cited in the source states that Google documented Cairn in other real-world intrusions and that a CISA AI hacking warning also named the framework. Those reports do not, according to the supplied context, establish that the other incidents were directly linked to the Perplexity campaign. Cairn should therefore be treated as an observed tool used in multiple contexts, not as proof of a single actor across all incidents.
 
-[Full story](http://127.0.0.1:8090/en/news-article.php?slug=perplexity-halves-automated-cloud-credential-campaign-after-48-0-400c64)
 
 #Perplexity #AI_Security #Cloud_Credential_Theft #SSRF #AWS_Security #Cyber_Incident
