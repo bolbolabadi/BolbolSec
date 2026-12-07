@@ -85,6 +85,7 @@
 - [CVE-2026-138833: اشکال PMD ویژه در کرنل لینوکس و خطر کرش هسته](medium/cve-2026-138833-pmd-b45fac.md)
 - [CVE-2026-139411؛ آسیب‌پذیری درایور comedi_parport هسته لینوکس](medium/cve-2026-139411-comedi-parport-dc6973.md)
 - [CVE-2026-139419؛ خواندن die_id می‌تواند باعث oops در هسته Linux شود](medium/cve-2026-139419-die-id-oops-linux-caa088.md)
+- [CVE-2026-139437؛ رقابت هم‌زمانی در نوشتن مستقیم روی دستگاه‌های بلوکی Linux](medium/cve-2026-139437-linux-36cff7.md)
 - [CVE-2026-139566؛ ناسازگاری آمار صف‌ها در درایور ice هسته لینوکس](medium/cve-2026-139566-ice-bfeb4d.md)
 - [آسیب‌پذیری CVE-2026-140046 در Binalyze AIR: حذف عامل با توکن خارج از دامنه مجاز](medium/cve-2026-140046-binalyze-air-db8db5.md)
 - [CVE-2026-140239 — تزریق linkpath از طریق PAX Global Header در کتابخانه node-tar](medium/cve-2026-140239-linkpath-pax-global-header-node-tar-680555.md)
