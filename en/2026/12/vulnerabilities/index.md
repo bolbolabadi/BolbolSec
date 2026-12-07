@@ -200,6 +200,7 @@ Vulnerabilities
 - [CVE-2020-15916: Public PoC Targets Unauthorized LAN Configuration Changes](informational/cve-2020-15916-public-poc-targets-unauthorized-lan-configuration-41d517.md)
 - [CVE-2021-44228: Public Payload Tooling Highlights Critical Apache Log4j2 RCE Risk](informational/cve-2021-44228-public-payload-tooling-highlights-critical-apache-5dca4d.md)
 - [CVE-2023-32243: Sparse Public Record Leaves Impact and Exploitability Undetermined](informational/cve-2023-32243-sparse-public-record-leaves-impact-and-exploitabi-1589a0.md)
+- [CVE-2025-63729: Exploit Listing Points to Syrotech SY-GPON-1110, but Technical Detail Is Absent](informational/cve-2025-63729-exploit-listing-points-to-syrotech-sy-gpon-1110-b-2e4c0d.md)
 - [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
 - [CVE-2026-100097: f2fs Inline Quota File Bug Could Corrupt or Stall Linux Kernel Mounts](informational/cve-2026-100097-f2fs-inline-quota-file-bug-could-corrupt-or-stal-62402d.md)
 - [CVE-2026-111944: Stored XSS in Custom CSS and JS WordPress Plugin](informational/cve-2026-111944-stored-xss-in-custom-css-and-js-wordpress-plugin-7ea619.md)
