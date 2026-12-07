@@ -151,6 +151,7 @@
 - [CVE-2026-145877؛ ارجاع به اشاره‌گر تهی در D-Link DIR-842R5 نسخه 4.5.1](medium/cve-2026-145877-d-link-dir-842r5-4-5-1-d067b0.md)
 - [CVE-2026-145906؛ اعتبارسنجی ناقص پاسخ میان‌افزار در درایور SCMI لینوکس](medium/cve-2026-145906-scmi-fe25ad.md)
 - [CVE-2026-145908؛ رقابت زمانی در درایور w1_therm هسته Linux و خطر استفاده پس از آزادسازی حافظه](medium/cve-2026-145908-w1-therm-linux-3e9970.md)
+- [CVE-2026-146443: افشای seed دسترسی و دست‌کاری وضعیت capture در Lookyloo](medium/cve-2026-146443-seed-capture-lookyloo-9e5651.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-59379؛ هدایت پاسخ‌های Spring WS به مقصد‌های داخلی](medium/cve-2026-59379-spring-ws-9b6dbd.md)
 - [آسیب‌پذیری CVE-2026-59394 در Spring Framework؛ وقتی حذف اسلش، کاربر را به دامنه مهاجم می‌برد](medium/cve-2026-59394-spring-framework-61c147.md)
