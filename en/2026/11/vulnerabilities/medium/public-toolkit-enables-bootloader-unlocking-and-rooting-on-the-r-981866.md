@@ -88,6 +88,5 @@ The Android 14 and Android 15 split also illustrates why root tooling must be as
 
 Finally, a locked bootloader should be treated as one signal within a layered device-integrity model. The strongest assurance combines a hardware-backed boot state, current security patches, protected management enrollment, application attestation, secure credential storage, and incident-response procedures capable of identifying changes that occurred before relocking.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=public-toolkit-enables-bootloader-unlocking-and-rooting-on-the-r-981866)
 
 #Realme_C53 #RMX3760 #Unisoc_T612 #CVE-2022-38694 #BootloaderUnlock #MobileSecurity
