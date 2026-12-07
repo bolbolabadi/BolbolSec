@@ -2,6 +2,10 @@
 
 Tools
 
+## Medium
+
+- [“combine” Targets Windows LSASS Memory Through Custom MiniDump Callbacks](medium/combine-targets-windows-lsass-memory-through-custom-minidump-cal-cf0e6f.md)
+
 ## Informational
 
 - [adit Review: Read-Only Active Directory Reconnaissance and Audit over ADWS](informational/adit-review-read-only-active-directory-reconnaissance-and-audit--cbc4fb.md)
