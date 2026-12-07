@@ -9,6 +9,7 @@
 ## متوسط
 
 - [combine_harvester؛ تهدید دامپ‌گیری LSASS با callback سفارشی](medium/combine-harvester-lsass-callback-95472c.md)
+- [کاوش اکسپلویت‌های Metasploit: از سرریز بافر تا ارتقای امتیازات در سامانه‌های قدیمی](medium/metasploit-2089ff.md)
 
 ## کم
 
