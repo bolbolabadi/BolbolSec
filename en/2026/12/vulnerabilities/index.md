@@ -226,6 +226,7 @@ Vulnerabilities
 - [CVE-2026-79933 Reserved Without Public Technical Details](informational/cve-2026-79933-reserved-without-public-technical-details-8b2072.md)
 - [CVE-2026-90852: What the Microsoft Security Record Does — and Does Not — Tell Us](informational/cve-2026-90852-what-the-microsoft-security-record-does-and-does--2c5b9d.md)
 - [CVE-2026-99937: Out-of-Bounds Read in Linux Kernel UFS SCSI BSG Request Handlers](informational/cve-2026-99937-out-of-bounds-read-in-linux-kernel-ufs-scsi-bsg-r-26f3cc.md)
+- [CVE-2026-99973: Linux Kernel Qualcomm PCIe Endpoint Driver Skips Cleanup on Remove](informational/cve-2026-99973-linux-kernel-qualcomm-pcie-endpoint-driver-skips--0d4897.md)
 - [EDPB Updates Guidance on Legitimate Interest Under the GDPR](informational/edpb-updates-guidance-on-legitimate-interest-under-the-gdpr-6bca36.md)
 - [Empty OSV Bulletin CGA-4CMG-WFPW-59F7 Highlights Gaps in Vulnerability Metadata](informational/empty-osv-bulletin-cga-4cmg-wfpw-59f7-highlights-gaps-in-vulnera-53086f.md)
 - [FBI Countershift: A 90-Day National Campaign Built Around Six Threat Shifts](informational/fbi-countershift-a-90-day-national-campaign-built-around-six-thr-be85b1.md)
