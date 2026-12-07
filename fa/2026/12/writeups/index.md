@@ -13,3 +13,4 @@
 - [کلید سخت‌افزاری FIDO2 در بانک‌ها؛ انتخاب روش مقاوم در برابر فیشینگ](informational/fido2-938951.md)
 - [Gargoyle؛ وقتی یک اثبات مفهوم قدیمی دوباره به‌روز می‌شود](informational/gargoyle-b03cc7.md)
 - [شایعه شکستن RSA-2048 واقعیت دارد؟ پژوهش Anthropic و اهمیت چابکی رمزنگاری](informational/rsa-2048-anthropic-fe43c4.md)
+- [رکورد جدید سایت sploitus درباره تزریق SQL؛ محتوای آموزشی است، نه تهدید عملیاتی](informational/sploitus-sql-324d5a.md)
