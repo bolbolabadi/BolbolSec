@@ -28,6 +28,7 @@ Tools
 - [Fuxi 2.1: Practical Deployment and Operation Guide for a Cross-Platform Python Tool](informational/fuxi-2-1-practical-deployment-and-operation-guide-for-a-cross-pl-2ebc22.md)
 - [get_Team_Pass Exposes TeamViewer Credentials After Valid Windows Logon](informational/get-team-pass-exposes-teamviewer-credentials-after-valid-windows-ed4cac.md)
 - [hardened_malloc: A Security-Focused Memory Allocator for Bionic, musl and glibc](informational/hardened-malloc-a-security-focused-memory-allocator-for-bionic-m-322809.md)
+- [HoaxShell: HTTP(S) Reverse Shell Payload Generator for Windows — Tools Review](informational/hoaxshell-http-s-reverse-shell-payload-generator-for-windows-too-d771ff.md)
 - [HtmlSanitizer Catalog Entry: A .NET XSS Defense Reviewed, Not a Vulnerability](informational/htmlsanitizer-catalog-entry-a-net-xss-defense-reviewed-not-a-vul-06cfd8.md)
 - [iDictPy Publication Is a Credential-Testing Tool, Not a Confirmed Apple Vulnerability](informational/idictpy-publication-is-a-credential-testing-tool-not-a-confirmed-e78e7d.md)
 - [Inside ProjectDiscovery subfinder: Security Posture of a Go-Based Passive Subdomain Enumeration Tool](informational/inside-projectdiscovery-subfinder-security-posture-of-a-go-based-e6b9f9.md)
