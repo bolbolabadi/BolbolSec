@@ -200,6 +200,7 @@
 - [CVE-2026-138987؛ اشکال چرخه عمر منابع در درایور media: go7007 هسته Linux](informational/cve-2026-138987-media-go7007-linux-b58fa6.md)
 - [CVE-2026-139006؛ نشت حافظه در مسیر‌های خطای md/raid5 در Linux kernel](informational/cve-2026-139006-md-raid5-linux-kernel-235180.md)
 - [CVE-2026-139011؛ آزادسازی دوباره منابع SATA در هسته لینوکس](informational/cve-2026-139011-sata-3aa327.md)
+- [CVE-2026-139016؛ کنترل مرز ناقص در dm vdo indexer کرنل لینوکس](informational/cve-2026-139016-dm-vdo-indexer-9697f7.md)
 - [CVE-2026-139050؛ بررسی نشت نگاشت در درایور ndfc هسته Linux](informational/cve-2026-139050-ndfc-linux-e9681b.md)
 - [CVE-2026-139077؛ درخواست صفر در drm/nouveau می‌تواند پنجره DMA بزرگی بسازد](informational/cve-2026-139077-drm-nouveau-dma-d8a99e.md)
 - [CVE-2026-139112؛ انتشار زودهنگام sess_dev در rnbd-srv هسته لینوکس](informational/cve-2026-139112-sess-dev-rnbd-srv-01999b.md)
