@@ -28,6 +28,7 @@
 - [آشنایی با Obex: ابزاری برای مسدودسازی DLL و آزمون دفاع‌های مبتنی بر ماژول](informational/obex-dll-6fa8af.md)
 - [ObfuscatedSharpCollection: بررسی ابزار‌های تهاجمی C# برای Active Directory](informational/obfuscatedsharpcollection-c-active-directory-84880a.md)
 - [PatrowlHears: یک معرفی پروژه، نه یک آسیب‌پذیری](informational/patrowlhears-37ee98.md)
+- [PowerSploit؛ جعبه‌ابزار متروک PowerShell و ریسک‌های امنیتی آن](informational/powersploit-powershell-54cdb7.md)
 - [Process Inject Kit: پورت کد تزریق فرایند از Cobalt Strike به قالب BOF](informational/process-inject-kit-cobalt-strike-bof-792e9a.md)
 - [RedELK؛ ابزار پایش عملیات تیم قرمز با حساسیت بالای داده](informational/redelk-047ded.md)
 - [بررسی rtpnatscan و ابزار بهره‌برداری KIТPLOIT:TOOLS-GITHUB-KAPEJOD-RTPNATSCAN](informational/rtpnatscan-ki-ploit-tools-github-kapejod-rtpnatscan-ac451a.md)
