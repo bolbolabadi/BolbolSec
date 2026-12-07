@@ -279,6 +279,7 @@
 - [منفعت مشروع زیر ذره‌بین EDPB: راهنمای جدید و کاربرد آن برای سازمان‌ها](informational/edpb-31a1f5.md)
 - [FBI Countershift؛ آمادگی برای مهاجمانی که در کمتر از سه ساعت دسترسی می‌گیرند](informational/fbi-countershift-7ad050.md)
 - [GHSA-RG63-G45R-JC58؛ رکوردی اطلاعاتی با جزئیات فنی ناکافی](informational/ghsa-rg63-g45r-jc58-f935f4.md)
+- [نقص hyper-threading در پردازنده‌های اینتل؛ ریشه‌ای سخت‌افزاری با پیامد‌های نرم‌افزاری](informational/hyper-threading-e234b7.md)
 - [اخطار امنیتی برای lede-17.01.3 و CVE-2019-12272؛ چرا فعلاً informational است؟](informational/lede-17-01-3-cve-2019-12272-informational-c08760.md)
 - [فراخوان NSA برای تسریع رمزنگاری پساکوانتومی؛ تهدیدی آینده‌نگر با پیامد‌های خرید سخت‌افزاری](informational/nsa-bacde9.md)
 - [از کرش Perl تا Telnet بدون احراز هویت: تحلیل CVE-2022-50995، CVE-2022-50996 و CVE-2022-46080](informational/perl-telnet-cve-2022-50995-cve-2022-50996-cve-2022-46080-81461d.md)
