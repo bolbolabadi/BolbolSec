@@ -19,6 +19,7 @@
 - [سه آسیب‌پذیری ارتقای امتیاز محلی در شارژرهای ChargePoint Home Flex](medium/chargepoint-home-flex-3f8b48.md)
 - [دور زدن احراز هویت در رابط دیباگ ChargePoint Home Flex](medium/chargepoint-home-flex-7693fa.md)
 - [CVE-2020-17530؛ خطر ارزیابی OGNL در Apache Struts](medium/cve-2020-17530-ognl-apache-struts-97d1e8.md)
+- [CVE-2024-1086 و زنجیره آسیب‌پذیری‌های مرتبط: از ارتقای امتیازات کرنل تا compromise زنجیره تأمین](medium/cve-2024-1086-compromise-2c5224.md)
 - [CVE-2026-103873؛ افشای هدر‌های داخلی Camel در پاسخ‌های SOAP](medium/cve-2026-103873-camel-soap-9de543.md)
 - [آسیب‌پذیری CVE-2026-131816 در شارژرهای ChargePoint Home Flex؛ ورود بدون رمز به SSH](medium/cve-2026-131816-chargepoint-home-flex-ssh-a49631.md)
 - [آسیب‌پذیری بحرانی CVE-2026-134401 در Google Chrome؛ خطر اجرای کد در خارج از sandbox](medium/cve-2026-134401-google-chrome-sandbox-0473c9.md)
