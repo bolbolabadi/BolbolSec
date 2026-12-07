@@ -99,6 +99,7 @@
 - [CVE-2026-142457: رشد نامحدود حافظه در Netty با چند خط HTTP معتبر](medium/cve-2026-142457-netty-http-b87df1.md)
 - [CVE-2026-142497: بن‌بست در libheif هنگام رمزگشایی HEIF grid — خطر انکار سرویس برای پردازش تصویر](medium/cve-2026-142497-libheif-heif-grid-4805f2.md)
 - [CVE-2026-142500؛ فایل HEIF کوچک می‌تواند حافظه libheif را از کنترل خارج کند](medium/cve-2026-142500-heif-libheif-91b617.md)
+- [CVE-2026-142505؛ خطر دسترسی بین‌مستأجری در CyberPanel](medium/cve-2026-142505-cyberpanel-085b2d.md)
 - [CVE-2026-142687؛ قطع نشست کاربران در YunaiV ruoyi-vue-pro](medium/cve-2026-142687-yunaiv-ruoyi-vue-pro-132b36.md)
 - [CVE-2026-142946؛ استفاده پس از آزادسازی در راه‌انداز صوتی ASoC برای AMD ACP و ES8336](medium/cve-2026-142946-asoc-amd-acp-es8336-b9e5bc.md)
 - [CVE-2026-143118: باگ چرخه عمر کانال L2CAP در هسته Linux و کرش زیرکنترلی Bluetooth](medium/cve-2026-143118-l2cap-linux-bluetooth-8f478e.md)
