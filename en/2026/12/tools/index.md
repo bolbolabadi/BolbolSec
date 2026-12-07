@@ -20,6 +20,7 @@ Tools
 - [adit Review: Read-Only Active Directory Reconnaissance and Audit over ADWS](informational/adit-review-read-only-active-directory-reconnaissance-and-audit--cbc4fb.md)
 - [CodeFlow Security Review: Architecture Visualization Tool Without a Confirmed Vulnerability](informational/codeflow-security-review-architecture-visualization-tool-without-374758.md)
 - [cookiescanner: An Open-Source Utility for Auditing Cookie Security Attributes Across Multiple Hosts](informational/cookiescanner-an-open-source-utility-for-auditing-cookie-securit-d2c111.md)
+- [CVE-2020-11932 Exposes LUKS Passphrases in Ubuntu Server Installer Artifacts](informational/cve-2020-11932-exposes-luks-passphrases-in-ubuntu-server-install-6501e7.md)
 - [Decepticon Review: Autonomous Red Team Agent with Local Orchestration](informational/decepticon-review-autonomous-red-team-agent-with-local-orchestra-d46136.md)
 - [Dwarf: A Cross-Platform Debugger for Frida-Powered Reverse Engineering](informational/dwarf-a-cross-platform-debugger-for-frida-powered-reverse-engine-8a41b1.md)
 - [Elevate-System-Trusted-BOF: Cobalt Strike Windows Privilege Escalation](informational/elevate-system-trusted-bof-cobalt-strike-windows-privilege-escal-c8978b.md)
