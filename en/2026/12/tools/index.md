@@ -32,6 +32,7 @@ Tools
 - [Modo: An Open-Source AI IDE with Spec-Driven Development and Agent Automation](informational/modo-an-open-source-ai-ide-with-spec-driven-development-and-agen-61c54a.md)
 - [Mr.SIP Exposes the Operational Risks of Dual-Use SIP Security Tooling](informational/mr-sip-exposes-the-operational-risks-of-dual-use-sip-security-to-da7d14.md)
 - [NetScout: A Modular Go-Based OSINT Tool for Asset Discovery and Reconnaissance](informational/netscout-a-modular-go-based-osint-tool-for-asset-discovery-and-r-e64d97.md)
+- [Obex: A Windows DLL-Blocking PoC for Process Hardening Research](informational/obex-a-windows-dll-blocking-poc-for-process-hardening-research-d10268.md)
 - [OreNPMGuard 2.0.0 Expands Detection for Shai-Hulud npm Supply-Chain Attacks](informational/orenpmguard-2-0-0-expands-detection-for-shai-hulud-npm-supply-ch-aadd26.md)
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
 - [PowerSploit Returns to the Threat Landscape as Unsupported Offensive Tooling](informational/powersploit-returns-to-the-threat-landscape-as-unsupported-offen-0d7fb6.md)
