@@ -220,6 +220,7 @@
 - [CVE-2026-139360؛ اصلاح شکست DMA در درایور OMAP2 McSPI هسته Linux](informational/cve-2026-139360-dma-omap2-mcspi-linux-e61053.md)
 - [CVE-2026-139386: نقص اندیس می‌کسر USB در هسته لینوکس؛ تئوری‌ای که فعلاً بهره‌برداری نمی‌شود](informational/cve-2026-139386-usb-77df61.md)
 - [CVE-2026-139394: اشتباه در لغو نگاشت DMA در درایور meson-spicc هسته Linux](informational/cve-2026-139394-dma-meson-spicc-linux-31e872.md)
+- [CVE-2026-139398: اصلاح نشت منابع در درایور صدای AMD Vangogh کرنل لینوکس](informational/cve-2026-139398-amd-vangogh-b69d20.md)
 - [CVE-2026-139430؛ اشکال مدیریت خطا در بازپخش لاگ btrfs](informational/cve-2026-139430-btrfs-ba4310.md)
 - [CVE-2026-139554؛ خواندن اشتباه WPTR در صف‌های کاربری AMDGPU](informational/cve-2026-139554-wptr-amdgpu-e4cd20.md)
 - [CVE-2026-139558؛ اشکال ترتیبی در زمان‌بند Linux kernel و مسیر بارگذاری BPF](informational/cve-2026-139558-linux-kernel-bpf-f94b59.md)
