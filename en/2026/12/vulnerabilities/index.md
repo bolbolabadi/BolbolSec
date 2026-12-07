@@ -121,6 +121,7 @@ Vulnerabilities
 - [CVE-2026-144452: greptimedb-mcp-server security_gate Read-Only Mode Bypass Lets Injected SQL Execute Writes](medium/cve-2026-144452-greptimedb-mcp-server-security-gate-read-only-mo-e6d7c9.md)
 - [CVE-2026-144569: ReDoS Risk in NervJS taro-css-to-react-native](medium/cve-2026-144569-redos-risk-in-nervjs-taro-css-to-react-native-a18f3c.md)
 - [CVE-2026-144589: Argument Injection in turbo-graph Lets a Web Page Overwrite Developer Files](medium/cve-2026-144589-argument-injection-in-turbo-graph-lets-a-web-pag-6e5159.md)
+- [CVE-2026-144606: Local Credential Exposure in Arq Backup for Windows](medium/cve-2026-144606-local-credential-exposure-in-arq-backup-for-wind-e54448.md)
 - [CVE-2026-144617: Traccar JT/T 1078 Buffer Exhaustion Disrupts Tracking Services](medium/cve-2026-144617-traccar-jt-t-1078-buffer-exhaustion-disrupts-tra-dd8ca2.md)
 - [CVE-2026-144666: AsyncSSH SCP Client Permits Arbitrary File Writes from Malicious Servers](medium/cve-2026-144666-asyncssh-scp-client-permits-arbitrary-file-write-1d9a9f.md)
 - [CVE-2026-144894: Buffer Overflow in vgmstream's SEAD Metadata Parser Fixed in r2168](medium/cve-2026-144894-buffer-overflow-in-vgmstream-s-sead-metadata-par-c42f3e.md)
