@@ -13,6 +13,7 @@ Tools
 - [cookiescanner: An Open-Source Utility for Auditing Cookie Security Attributes Across Multiple Hosts](informational/cookiescanner-an-open-source-utility-for-auditing-cookie-securit-d2c111.md)
 - [Decepticon Review: Autonomous Red Team Agent with Local Orchestration](informational/decepticon-review-autonomous-red-team-agent-with-local-orchestra-d46136.md)
 - [Elevate-System-Trusted-BOF: Cobalt Strike Windows Privilege Escalation](informational/elevate-system-trusted-bof-cobalt-strike-windows-privilege-escal-c8978b.md)
+- [hardened_malloc: A Security-Focused Memory Allocator for Bionic, musl and glibc](informational/hardened-malloc-a-security-focused-memory-allocator-for-bionic-m-322809.md)
 - [HtmlSanitizer Catalog Entry: A .NET XSS Defense Reviewed, Not a Vulnerability](informational/htmlsanitizer-catalog-entry-a-net-xss-defense-reviewed-not-a-vul-06cfd8.md)
 - [iDictPy Publication Is a Credential-Testing Tool, Not a Confirmed Apple Vulnerability](informational/idictpy-publication-is-a-credential-testing-tool-not-a-confirmed-e78e7d.md)
 - [Inside ProjectDiscovery subfinder: Security Posture of a Go-Based Passive Subdomain Enumeration Tool](informational/inside-projectdiscovery-subfinder-security-posture-of-a-go-based-e6b9f9.md)
