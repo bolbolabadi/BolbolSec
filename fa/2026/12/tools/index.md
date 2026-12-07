@@ -57,6 +57,7 @@
 - [Scoring Engine: سکوی متن‌باز برای برگزاری رقابت‌های امنیتی تیم‌های قرمز، سفید و آبی](informational/scoring-engine-5f046a.md)
 - [بررسی امنیتی scrcpy v5.0.1؛ هشدار واقعی یا فقط معرفی ابزار؟](informational/scrcpy-v5-0-1-1de9ec.md)
 - [Securekit: هسته امنیتی اجرای ابزار در سامانه‌های عامل‌محور هوش مصنوعی](informational/securekit-680287.md)
+- [راهنمای کاربردی strace برای مشاهده فراخوانی‌های سیستمی در لینوکس](informational/strace-1e3e0e.md)
 - [Subfindr؛ ابزار GitHub برای کشف زیرساخت‌های زیر submeter](informational/subfindr-github-submeter-d212d3.md)
 - [subjack: اسکنر هم‌زمان تصرف DNS به زبان Go](informational/subjack-dns-go-f422ea.md)
 - [بررسی tracy برای کشف اسکریپت‌نویسی بین‌سایتی در وب‌اپلیکیشن‌ها](informational/tracy-4c8de3.md)
