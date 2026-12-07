@@ -26,6 +26,7 @@
 - [بررسی ابزار frameworks_av-r33 و اشاره CVE-2022-20413](informational/frameworks-av-r33-cve-2022-20413-73e94d.md)
 - [ابزار get_Team_Pass؛ اتوماسیون سرقت جلسهٔ TeamViewer از شبکهٔ محلی](informational/get-team-pass-teamviewer-d50b0c.md)
 - [بررسی git-scan و رکورد‌های اکسپلویت CVE-2025-4322 و CVE-2025-6058](informational/git-scan-cve-2025-4322-cve-2025-6058-d0d5c3.md)
+- [بررسی فنی hardened_malloc: تخصیص‌دهنده حافظه امن برای Android، musl و glibc](informational/hardened-malloc-android-musl-glibc-98811e.md)
 - [آشنایی با HoaxShell: ابزار آزمون نفوذ PowerShell روی Windows](informational/hoaxshell-powershell-windows-6c4df1.md)
 - [HtmlSanitizer؛ سپر دفاعی دات‌نت در برابر XSS، نه یک آسیب‌پذیری](informational/htmlsanitizer-xss-293cf0.md)
 - [iDictPy: یک ابزار آزمایش‌نشده، نه آسیب‌پذیری واقعی اپل](informational/idictpy-a2a82c.md)
