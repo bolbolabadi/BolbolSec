@@ -32,6 +32,7 @@ Write-ups
 - [icsScanner Brings Safety Controls to Active ICS/OT Vulnerability Scanning](informational/icsscanner-brings-safety-controls-to-active-ics-ot-vulnerability-02a1f1.md)
 - [identYwaf Fingerprints Web Protection Through Active Probing](informational/identywaf-fingerprints-web-protection-through-active-probing-1a6b45.md)
 - [JAFX MCP Integration: Where AI Connectivity Meets Live Trading Risk](informational/jafx-mcp-integration-where-ai-connectivity-meets-live-trading-ri-37dcb7.md)
+- [L0p4Map Is a Network Visibility Tool, Not a Confirmed Exploit](informational/l0p4map-is-a-network-visibility-tool-not-a-confirmed-exploit-287e24.md)
 - [LLM Supply Chain Attacks: How Trusted AI Components Become the Attack Path](informational/llm-supply-chain-attacks-how-trusted-ai-components-become-the-at-237d7b.md)
 - [Mitigate First Against AI Attackers: Closing the Patch-Latency Gap](informational/mitigate-first-against-ai-attackers-closing-the-patch-latency-ga-434977.md)
 - [MyBB XSS-to-RCE Proof-of-Concept Resurfaces: Anatomy of CVE-2021-27889, CVE-2021-27890, and CVE-2021-27891](informational/mybb-xss-to-rce-proof-of-concept-resurfaces-anatomy-of-cve-2021--e763af.md)
