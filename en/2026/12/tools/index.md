@@ -31,6 +31,7 @@ Tools
 - [NetScout: A Modular Go-Based OSINT Tool for Asset Discovery and Reconnaissance](informational/netscout-a-modular-go-based-osint-tool-for-asset-discovery-and-r-e64d97.md)
 - [OreNPMGuard 2.0.0 Expands Detection for Shai-Hulud npm Supply-Chain Attacks](informational/orenpmguard-2-0-0-expands-detection-for-shai-hulud-npm-supply-ch-aadd26.md)
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
+- [PowerSploit Returns to the Threat Landscape as Unsupported Offensive Tooling](informational/powersploit-returns-to-the-threat-landscape-as-unsupported-offen-0d7fb6.md)
 - [Recon-Scan Review: Passive Reconnaissance and Reporting for Web Security Teams](informational/recon-scan-review-passive-reconnaissance-and-reporting-for-web-s-0e7ebb.md)
 - [RedELK Documentation Cataloged as Exploit Code, but No Vulnerability Is Identified](informational/redelk-documentation-cataloged-as-exploit-code-but-no-vulnerabil-89fa3a.md)
 - [rtpnatscan: An Introduction to an RTP-over-NAT Scanning Tool Linked in the Sploitus Catalog](informational/rtpnatscan-an-introduction-to-an-rtp-over-nat-scanning-tool-link-95c130.md)
