@@ -2,7 +2,7 @@
 
 - [2026.12.writeups](2026/12/writeups/index.md) — 9
 - [2026.12.vulnerabilities](2026/12/vulnerabilities/index.md) — 331
-- [2026.12.tools](2026/12/tools/index.md) — 44
+- [2026.12.tools](2026/12/tools/index.md) — 45
 - [2026.12.news](2026/12/news/index.md) — 446
 - [2026.11.writeups](2026/11/writeups/index.md) — 34
 - [2026.11.vulnerabilities](2026/11/vulnerabilities/index.md) — 58
