@@ -12,6 +12,7 @@
 - [CVE-2026-141996؛ دور زدن اعتبارسنجی گواهی TLS در undici هنگام ریدایرکشن بین‌دامنه‌ای](high/cve-2026-141996-tls-undici-529934.md)
 - [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
+- [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
 - [CVE-2026-145652 — تزریق قالب URL در Obot: اتصال‌های MCP را به میزبان خودت ببر و توکن‌های مدیر را بگیر](high/cve-2026-145652-url-obot-mcp-538bf7.md)
 - [CVE-2026-145653: سوءاستفاده از توکن OAuth در Obot و خطر اجرای ابزار‌های MCP به‌جای قربانی](high/cve-2026-145653-oauth-obot-mcp-30fc06.md)
