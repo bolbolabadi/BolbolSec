@@ -193,6 +193,7 @@
 - [CVE-2026-135074: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در پرداخت Apache OFBiz](informational/cve-2026-135074-apache-ofbiz-a4f669.md)
 - [CVE-2026-136643؛ شناسه‌ای پس‌گرفته‌شده و بدون جزئیات فنی](informational/cve-2026-136643-9ee73e.md)
 - [CVE-2026-137773؛ هدایت کاربران به سایت‌های بیرونی در افزونه Quick Download Button](informational/cve-2026-137773-quick-download-button-fd4f0e.md)
+- [CVE-2026-138907؛ رقابت زمانی در راننده JPEG مدیاتک لینوکس](informational/cve-2026-138907-jpeg-b6d854.md)
 - [CVE-2026-138987؛ اشکال چرخه عمر منابع در درایور media: go7007 هسته Linux](informational/cve-2026-138987-media-go7007-linux-b58fa6.md)
 - [CVE-2026-139006؛ نشت حافظه در مسیر‌های خطای md/raid5 در Linux kernel](informational/cve-2026-139006-md-raid5-linux-kernel-235180.md)
 - [CVE-2026-139011؛ آزادسازی دوباره منابع SATA در هسته لینوکس](informational/cve-2026-139011-sata-3aa327.md)
