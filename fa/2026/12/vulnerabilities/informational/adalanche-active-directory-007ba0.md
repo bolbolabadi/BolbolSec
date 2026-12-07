@@ -95,6 +95,5 @@ Adalanche یک ابزار سمت کلاینت برای تحلیل Active Directo
 
 برگهٔ منبع یک آسیب‌پذیری نیست؛ یک ابزار ارزیابی امنیتی خوب و کاربردی است که در محیط‌هایی با **پیکربندی نادرست** سطح‌بندی دسترسی، می‌تواند به‌عنوان نقشهٔ راه سوءاستفاده از آن استفاده شود. شدت واقعی را `informational` می‌گذارم: در این زمینه نه بهره‌برداری‌ای برای تصرف وجود دارد، نه CVE‌ای، نه وصله‌ای، نه نشانه‌ای از فعالیت مهاجم‌ها روی این ابزار.
 
-[متن کامل](https://bolbolabadi.ir/fa/writeup.php?slug=adalanche-active-directory-007ba0)
 
 #Adalanche #ActiveDirectorySecurity #LDAP #PrivilegeEscalation #AccessControl #SecurityTooling
