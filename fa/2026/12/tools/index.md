@@ -27,6 +27,7 @@
 - [dnSpy: ابزار قدرتمند مهندسی معکوس دات‌نت که هم می‌تواند نجات‌بخش باشد هم خطرساز](informational/dnspy-c651cc.md)
 - [راهنمای فنی Elevate-System-Trusted-BOF برای ارتقای امتیازات در ویندوز](informational/elevate-system-trusted-bof-02ddca.md)
 - [بررسی ابزار frameworks_av-r33 و اشاره CVE-2022-20413](informational/frameworks-av-r33-cve-2022-20413-73e94d.md)
+- [Fuxi 2.1؛ معرفی، نصب و بررسی عملی یک پلتفرم مدیریت با رابط وب](informational/fuxi-2-1-f1ca1a.md)
 - [ابزار get_Team_Pass؛ اتوماسیون سرقت جلسهٔ TeamViewer از شبکهٔ محلی](informational/get-team-pass-teamviewer-d50b0c.md)
 - [بررسی git-scan و رکورد‌های اکسپلویت CVE-2025-4322 و CVE-2025-6058](informational/git-scan-cve-2025-4322-cve-2025-6058-d0d5c3.md)
 - [بررسی فنی hardened_malloc: تخصیص‌دهنده حافظه امن برای Android، musl و glibc](informational/hardened-malloc-android-musl-glibc-98811e.md)
