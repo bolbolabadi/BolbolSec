@@ -48,4 +48,5 @@ Tools
 
 ## Critical
 
+- [Craft CMS Vulnerability Cluster Exposes Unauthenticated Database Takeover Risk](critical/craft-cms-vulnerability-cluster-exposes-unauthenticated-database-29eff2.md)
 - [FreeBSD CVE-2026-7270 Privilege-Escalation Research: Reproducing the exec_args_adjust_args Out-of-Bounds memmove Proof of Concept](critical/freebsd-cve-2026-7270-privilege-escalation-research-reproducing--62f25a.md)
