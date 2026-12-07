@@ -49,6 +49,7 @@
 - [Process Inject Kit: پورت کد تزریق فرایند از Cobalt Strike به قالب BOF](informational/process-inject-kit-cobalt-strike-bof-792e9a.md)
 - [RedELK؛ ابزار پایش عملیات تیم قرمز با حساسیت بالای داده](informational/redelk-047ded.md)
 - [بررسی rtpnatscan و ابزار بهره‌برداری KIТPLOIT:TOOLS-GITHUB-KAPEJOD-RTPNATSCAN](informational/rtpnatscan-ki-ploit-tools-github-kapejod-rtpnatscan-ac451a.md)
+- [Scoring Engine: سکوی متن‌باز برای برگزاری رقابت‌های امنیتی تیم‌های قرمز، سفید و آبی](informational/scoring-engine-5f046a.md)
 - [بررسی امنیتی scrcpy v5.0.1؛ هشدار واقعی یا فقط معرفی ابزار؟](informational/scrcpy-v5-0-1-1de9ec.md)
 - [Securekit: هسته امنیتی اجرای ابزار در سامانه‌های عامل‌محور هوش مصنوعی](informational/securekit-680287.md)
 - [Subfindr؛ ابزار GitHub برای کشف زیرساخت‌های زیر submeter](informational/subfindr-github-submeter-d212d3.md)
