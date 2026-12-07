@@ -162,6 +162,7 @@ Vulnerabilities
 - [CVE-2026-145821: Path Traversal in Sim Exposes Private Azure Blob Files](medium/cve-2026-145821-path-traversal-in-sim-exposes-private-azure-blob-ea2961.md)
 - [CVE-2026-145906: Linux Kernel SCMI i.MX Firmware Response Buffer Overflow](medium/cve-2026-145906-linux-kernel-scmi-i-mx-firmware-response-buffer--087c4b.md)
 - [CVE-2026-146443: Lookyloo Exposes Private-Capture Seeds and Visibility Controls](medium/cve-2026-146443-lookyloo-exposes-private-capture-seeds-and-visib-4f0aec.md)
+- [CVE-2026-146605: Unrestricted Product Data Exposure in CRMEB 6.0.0](medium/cve-2026-146605-unrestricted-product-data-exposure-in-crmeb-6-0--eecdf6.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
 - [CVE-2026-59379: Spring WS Incomplete SSRF Safeguard in WS-Addressing Out-of-Band Replies](medium/cve-2026-59379-spring-ws-incomplete-ssrf-safeguard-in-ws-address-d551f6.md)
