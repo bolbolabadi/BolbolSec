@@ -225,6 +225,7 @@
 - [CVE-2026-139643؛ اشکال در آزادسازی منابع مشترک RDMA/mlx5](informational/cve-2026-139643-rdma-mlx5-38944d.md)
 - [CVE-2026-139655؛ اصلاح خواب در بافت اتمی در درایور ST1202 هسته لینوکس](informational/cve-2026-139655-st1202-00858f.md)
 - [CVE-2026-139722؛ خواندن خارج از محدوده در درایور mpi3mr هسته Linux](informational/cve-2026-139722-mpi3mr-linux-e41939.md)
+- [CVE-2026-139727؛ نشت مرجع در درایور mpi3mr هسته لینوکس](informational/cve-2026-139727-mpi3mr-cc7184.md)
 - [CVE-2026-139736؛ نشت منابع IRQ در درایور Wi-Fi ath12k لینوکس](informational/cve-2026-139736-irq-wi-fi-ath12k-e6e321.md)
 - [CVE-2026-139741: ایراد استفاده پس از آزادسازی در درایور at_hdmac هسته لینوکس](informational/cve-2026-139741-at-hdmac-f232a8.md)
 - [CVE-2026-139752؛ خواندن خارج از محدوده در گزارش خطای PCIe در Linux kernel](informational/cve-2026-139752-pcie-linux-kernel-5f7ceb.md)
