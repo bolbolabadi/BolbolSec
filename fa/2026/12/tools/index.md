@@ -16,6 +16,7 @@
 - [بررسی git-scan و رکورد‌های اکسپلویت CVE-2025-4322 و CVE-2025-6058](informational/git-scan-cve-2025-4322-cve-2025-6058-d0d5c3.md)
 - [آشنایی با HoaxShell: ابزار آزمون نفوذ PowerShell روی Windows](informational/hoaxshell-powershell-windows-6c4df1.md)
 - [HtmlSanitizer؛ سپر دفاعی دات‌نت در برابر XSS، نه یک آسیب‌پذیری](informational/htmlsanitizer-xss-293cf0.md)
+- [iDictPy: یک ابزار آزمایش‌نشده، نه آسیب‌پذیری واقعی اپل](informational/idictpy-a2a82c.md)
 - [افشای گذرواژه LUKS در فایل‌های نصب Ubuntu Server 20.04](informational/luks-ubuntu-server-20-04-a3dc16.md)
 - [Modo؛ محیط توسعه هوش مصنوعی مبتنی بر مشخصات](informational/modo-9296bd.md)
 - [Mr.SIP: ابزار دو‌مصرفه شناسایی و آزمون حملات SIP](informational/mr-sip-sip-774f5e.md)
