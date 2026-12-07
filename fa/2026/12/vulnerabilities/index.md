@@ -26,6 +26,7 @@
 
 - [نشت داده‌های حساس در Arraytics Booktics — آسیب‌پذیری CVE-2026-134940](medium/arraytics-booktics-cve-2026-134940-a2d6c2.md)
 - [نقص CSRF و ACL در افزونه JoomInvoice جوملا (CVE-2026-136371)](medium/csrf-acl-joominvoice-cve-2026-136371-81ca6b.md)
+- [CVE-2023-23752؛ افشای اطلاعات حساس در وب‌سرویس Joomla!](medium/cve-2023-23752-joomla-d54c38.md)
 - [CVE-2026-100057: بن‌بست قفل در مسیر ارسال ERSPAN در Linux kernel — تحلیل فنی و راهکار کاهش](medium/cve-2026-100057-erspan-linux-kernel-f8378a.md)
 - [CVE-2026-104373؛ افشای مسیر داخلی SMB در اسکریپت ساخت dce-web](medium/cve-2026-104373-smb-dce-web-1495e1.md)
 - [CVE-2026-105418: اشاره‌گر NULL در لایه SocketCAN پروژه Zephyr و ریست کرنل](medium/cve-2026-105418-null-socketcan-zephyr-eee2fe.md)
