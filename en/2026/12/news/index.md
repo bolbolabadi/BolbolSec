@@ -254,6 +254,7 @@ News
 - [Anthropic’s Theoretical Cryptography Research Sparks RSA-2048 False Alarm](informational/anthropic-s-theoretical-cryptography-research-sparks-rsa-2048-fa-2eafe7.md)
 - [ARTE Breach Exposes 576,724 Accounts, Raising Credential Reuse Concerns](informational/arte-breach-exposes-576-724-accounts-raising-credential-reuse-co-e35625.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
+- [ARTEX Takedown Did Not End Console Supply, Highlighting Enforcement Gaps in the Gray-Market Ecosystem](informational/artex-takedown-did-not-end-console-supply-highlighting-enforceme-e5b282.md)
 - [AT&T as Surveillance-as-a-Service: Inside the ICE Contract Built on Hemisphere's Shadow](informational/at-t-as-surveillance-as-a-service-inside-the-ice-contract-built--7803e4.md)
 - [Azure CSPM Platforms in 2026: Defender for Cloud and the Layered Posture Question](informational/azure-cspm-platforms-in-2026-defender-for-cloud-and-the-layered--3e6216.md)
 - [Canada Reports AI-Driven Attack on Export-Licensing System: What Is Confirmed and What Remains Unknown](informational/canada-reports-ai-driven-attack-on-export-licensing-system-what--8c9113.md)
