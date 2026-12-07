@@ -38,6 +38,7 @@ Write-ups
 - [Phishing Kits That Outmaneuver Layered Security Controls](informational/phishing-kits-that-outmaneuver-layered-security-controls-39618f.md)
 - [Post-Quantum Cryptography in 2026: A Buyer’s Guide to Migration, Not a Quick Algorithm Swap](informational/post-quantum-cryptography-in-2026-a-buyer-s-guide-to-migration-n-173c88.md)
 - [PTaaS Platforms in 2026: A Practical Guide to Faster Retesting and Better Security Workflows](informational/ptaas-platforms-in-2026-a-practical-guide-to-faster-retesting-an-e8929b.md)
+- [Sandboxed Untrusted-Code Runner: Documentation Is Not an Exploit](informational/sandboxed-untrusted-code-runner-documentation-is-not-an-exploit-d5fa8e.md)
 - [Security Control Validation: The CTEM Stage That Turns Exposure into Evidence](informational/security-control-validation-the-ctem-stage-that-turns-exposure-i-209d40.md)
 - [Tag Leakage: When Consent Banners Fail to Stop Third-Party Tracking](informational/tag-leakage-when-consent-banners-fail-to-stop-third-party-tracki-bd36ec.md)
 - [When gosu Hangs Forever: Ubuntu 26.04 AppArmor Label Stacking Silently Drops Go Runtime Signals](informational/when-gosu-hangs-forever-ubuntu-26-04-apparmor-label-stacking-sil-b81e27.md)
