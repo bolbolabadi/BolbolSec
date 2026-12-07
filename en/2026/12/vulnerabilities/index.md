@@ -198,6 +198,7 @@ Vulnerabilities
 - [CVE-2026-139386: Linux Kernel us16x08 Mixer Indexing Flaw Assessed Low Risk](informational/cve-2026-139386-linux-kernel-us16x08-mixer-indexing-flaw-assesse-6f7844.md)
 - [CVE-2026-139430: Linux Kernel btrfs Log-Replay Logic Bug Can Leave Replayed Extents Unallocated](informational/cve-2026-139430-linux-kernel-btrfs-log-replay-logic-bug-can-leav-8e7fd1.md)
 - [CVE-2026-139554: Linux Kernel AMDGPU User-Queue Reads WPTR from Wrong Buffer Offset](informational/cve-2026-139554-linux-kernel-amdgpu-user-queue-reads-wptr-from-w-83189b.md)
+- [CVE-2026-139558: Linux Kernel Scheduler Tracepoint Re-entrancy Can Trigger a Kernel Stack Overflow](informational/cve-2026-139558-linux-kernel-scheduler-tracepoint-re-entrancy-ca-2440b0.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
 - [CVE-2026-139736: Linux ath12k Driver Fixes IRQ Resource Leak During Probe Failures](informational/cve-2026-139736-linux-ath12k-driver-fixes-irq-resource-leak-duri-6a737b.md)
