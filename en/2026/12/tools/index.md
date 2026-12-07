@@ -22,3 +22,4 @@ Tools
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
 - [scrcpy v5.0.1 Lands With an Expanded Feature Set — and a Standing Warning About Where to Download It](informational/scrcpy-v5-0-1-lands-with-an-expanded-feature-set-and-a-standing--37e992.md)
 - [tracy Browser Extension for Source-to-Sink Mapping and XSS Discovery](informational/tracy-browser-extension-for-source-to-sink-mapping-and-xss-disco-795f42.md)
+- [Wifi-Dumper and Fern-Wifi-Cracker: Wireless Security Auditing Tools Compared](informational/wifi-dumper-and-fern-wifi-cracker-wireless-security-auditing-too-354ea2.md)
