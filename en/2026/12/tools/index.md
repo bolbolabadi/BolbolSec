@@ -4,6 +4,7 @@ Tools
 
 ## Informational
 
+- [adit Review: Read-Only Active Directory Reconnaissance and Audit over ADWS](informational/adit-review-read-only-active-directory-reconnaissance-and-audit--cbc4fb.md)
 - [CodeFlow Security Review: Architecture Visualization Tool Without a Confirmed Vulnerability](informational/codeflow-security-review-architecture-visualization-tool-without-374758.md)
 - [cookiescanner: An Open-Source Utility for Auditing Cookie Security Attributes Across Multiple Hosts](informational/cookiescanner-an-open-source-utility-for-auditing-cookie-securit-d2c111.md)
 - [Decepticon Review: Autonomous Red Team Agent with Local Orchestration](informational/decepticon-review-autonomous-red-team-agent-with-local-orchestra-d46136.md)
