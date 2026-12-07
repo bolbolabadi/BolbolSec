@@ -5,6 +5,7 @@ Tools
 ## Medium
 
 - [“combine” Targets Windows LSASS Memory Through Custom MiniDump Callbacks](medium/combine-targets-windows-lsass-memory-through-custom-minidump-cal-cf0e6f.md)
+- [Metasploit Modules Expose Legacy Remote Code Execution and Privilege-Escalation Paths](medium/metasploit-modules-expose-legacy-remote-code-execution-and-privi-25b535.md)
 
 ## Low
 
