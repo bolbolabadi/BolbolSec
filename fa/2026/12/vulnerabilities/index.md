@@ -226,6 +226,7 @@
 - [CVE-2026-59441؛ تطبیق پیشوندی بسته و deserialization در Kafka Binder](low/cve-2026-59441-deserialization-kafka-binder-17da07.md)
 - [CVE-2026-81134؛ آسیب‌پذیری تزریق آرگومان در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81134-dell-secure-connect-gateway-virtual-edition-9c9dca.md)
 - [CVE-2026-81222؛ ضعف اعتبارسنجی گواهی در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-fa8a6a.md)
+- [CVE-2026-81229؛ افشای اطلاعات حساس در لاگ‌های Dell Secure Connect Gateway](low/cve-2026-81229-dell-secure-connect-gateway-64fa0b.md)
 - [افشای اطلاعات احراز هویت پراکسی در undici با CVE-2026-144348](low/undici-cve-2026-144348-863088.md)
 
 ## اطلاع‌رسانی
