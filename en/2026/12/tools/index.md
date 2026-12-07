@@ -51,6 +51,7 @@ Tools
 - [rtpnatscan: An Introduction to an RTP-over-NAT Scanning Tool Linked in the Sploitus Catalog](informational/rtpnatscan-an-introduction-to-an-rtp-over-nat-scanning-tool-link-95c130.md)
 - [Scoring Engine: Open-Source Platform for Automating Red/White/Blue Team Competitions](informational/scoring-engine-open-source-platform-for-automating-red-white-blu-8fd699.md)
 - [scrcpy v5.0.1 Lands With an Expanded Feature Set — and a Standing Warning About Where to Download It](informational/scrcpy-v5-0-1-lands-with-an-expanded-feature-set-and-a-standing--37e992.md)
+- [Specula by TrustedSec: What the Available Tool Reference Confirms](informational/specula-by-trustedsec-what-the-available-tool-reference-confirms-600b77.md)
 - [Subfindr Tool Review: Repository Evidence and Security Assessment](informational/subfindr-tool-review-repository-evidence-and-security-assessment-95e8ae.md)
 - [subjack: DNS Takeover Scanner for CNAME, NS, MX, SPF and AXFR Exposures](informational/subjack-dns-takeover-scanner-for-cname-ns-mx-spf-and-axfr-exposu-9b2bca.md)
 - [tracy Browser Extension for Source-to-Sink Mapping and XSS Discovery](informational/tracy-browser-extension-for-source-to-sink-mapping-and-xss-disco-795f42.md)
