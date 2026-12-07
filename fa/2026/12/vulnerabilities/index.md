@@ -332,6 +332,7 @@
 - [CVE-2017-17733؛ اجرای کد از راه دور در Maccms 8.x](critical/cve-2017-17733-maccms-8-x-613783.md)
 - [CVE-2025-10353: بارگذاری بدون محدودیت فایل در ماژول melis-cms-slider و اجرای کد از راه دور](critical/cve-2025-10353-melis-cms-slider-b883da.md)
 - [CVE-2025-25257: آسیب‌پذیری بحرانی تزریق SQL در Fortinet FortiWeb با قابلیت ارتقا به اجرای کد از راه دور](critical/cve-2025-25257-sql-fortinet-fortiweb-3443b6.md)
+- [CVE-2025-47539: ارتقای امتیازات بدون احراز هویت در افزونه Eventin وردپرس](critical/cve-2025-47539-eventin-ec2344.md)
 - [آسیب‌پذیری CVE-2026-108122 در FreeIPA؛ وقتی NT hash صفر، در را به روی مهاجم باز می‌کند](critical/cve-2026-108122-freeipa-nt-hash-518776.md)
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
