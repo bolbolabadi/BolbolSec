@@ -162,6 +162,7 @@
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
 - [CVE-2026-143985؛ کنترل دسترسی ناقص در افزونه Booking Activities وردپرس](medium/cve-2026-143985-booking-activities-5d2033.md)
 - [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
+- [CVE-2026-144117؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Booking and Rental Manager](medium/cve-2026-144117-booking-and-rental-manager-a39969.md)
 - [آسیب‌پذیری CVE-2026-144129 در Graphina؛ XSS ذخیره‌شده در نمودار‌های Elementor](medium/cve-2026-144129-graphina-xss-elementor-7a1b08.md)
 - [CVE-2026-144147؛ اسکریپت‌نویسی بین‌سایتی در Castos Seriously Simple Podcasting](medium/cve-2026-144147-castos-seriously-simple-podcasting-a90c62.md)
 - [CVE-2026-144204؛ تزریق پیام پخشی بدون احراز هویت در bacnet-stack](medium/cve-2026-144204-bacnet-stack-d1fba2.md)
