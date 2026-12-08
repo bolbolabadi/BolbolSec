@@ -298,6 +298,7 @@ Vulnerabilities
 - [CVE-2026-142791: Linux Kernel XFS Shortform Attribute Buffer Overrun Parsing Flaw](informational/cve-2026-142791-linux-kernel-xfs-shortform-attribute-buffer-over-f07ef9.md)
 - [CVE-2026-142797: Linux s5p-mfc Driver Teardown Race Can Lead to Use-After-Free](informational/cve-2026-142797-linux-s5p-mfc-driver-teardown-race-can-lead-to-u-2e1480.md)
 - [CVE-2026-142817: Linux Kernel Fork-Path Checks Relocated for io Worker Threads](informational/cve-2026-142817-linux-kernel-fork-path-checks-relocated-for-io-w-981430.md)
+- [CVE-2026-142829: Linux AMDGPU MST Teardown Warning Flaw](informational/cve-2026-142829-linux-amdgpu-mst-teardown-warning-flaw-c7b407.md)
 - [CVE-2026-142876: Linux AMDGPU User Queue Race During GPU Reset](informational/cve-2026-142876-linux-amdgpu-user-queue-race-during-gpu-reset-535049.md)
 - [CVE-2026-143025: Linux dm-pcache can persist incorrect writeback state after flush failure](informational/cve-2026-143025-linux-dm-pcache-can-persist-incorrect-writeback--325146.md)
 - [CVE-2026-143094: Linux kernel Tegra QSPI DMA mapping leak threatens availability](informational/cve-2026-143094-linux-kernel-tegra-qspi-dma-mapping-leak-threate-a6f5d8.md)
