@@ -67,6 +67,7 @@ Vulnerabilities
 - [CVE-2026-135014: Stored XSS Flaw Patched in LA-Studio Element Kit for Elementor](medium/cve-2026-135014-stored-xss-flaw-patched-in-la-studio-element-kit-541960.md)
 - [CVE-2026-135282: Unsafe KAPT Snapshot Deserialization in JetBrains Kotlin](medium/cve-2026-135282-unsafe-kapt-snapshot-deserialization-in-jetbrain-7b5c2a.md)
 - [CVE-2026-135496: Stored XSS in VS Event List for WordPress](medium/cve-2026-135496-stored-xss-in-vs-event-list-for-wordpress-57dce5.md)
+- [CVE-2026-135836: SAP HCM HR Leave Request Authorization Flaw Allows Cross-User File Uploads](medium/cve-2026-135836-sap-hcm-hr-leave-request-authorization-flaw-allo-f34122.md)
 - [CVE-2026-135915: OAuth Scope Mismatch in the Apache Camel Undertow WebSocket Handler](medium/cve-2026-135915-oauth-scope-mismatch-in-the-apache-camel-underto-bb06dc.md)
 - [CVE-2026-135986: XSS Risk in BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-xss-risk-in-bdthemes-element-pack-elementor-addo-2940c5.md)
 - [CVE-2026-135989: Stored XSS Flaw Discovered in Premium Addons for Elementor WordPress Plugin](medium/cve-2026-135989-stored-xss-flaw-discovered-in-premium-addons-for-a6fde1.md)
