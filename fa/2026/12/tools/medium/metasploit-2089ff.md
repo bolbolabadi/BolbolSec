@@ -125,6 +125,5 @@ Red Hat CloudForms Management Engine `5.1` و ManageIQ Enterprise Virtualization
 7. پاسخ‌های DHCP، گواهی‌های نامتعارف و handshakeهای مشکوک را در شبکه پایش کنید.
 8. برای سرویس‌های قدیمی، مسیر مهاجرت یا جداسازی شبکه‌ای مشخصی تهیه کنید.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=metasploit-2089ff)
 
 #Metasploit #آسیب_پذیری #سرریزبافر #ارتقایامتیازات #تزریقSQL #امنیتشبکه
