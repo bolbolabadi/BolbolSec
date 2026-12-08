@@ -181,6 +181,7 @@ Vulnerabilities
 - [CVE-2026-59379: Spring WS Incomplete SSRF Safeguard in WS-Addressing Out-of-Band Replies](medium/cve-2026-59379-spring-ws-incomplete-ssrf-safeguard-in-ws-address-d551f6.md)
 - [CVE-2026-59394: Spring Framework UrlHandlerFilter Open Redirect Risk](medium/cve-2026-59394-spring-framework-urlhandlerfilter-open-redirect-r-5d02f2.md)
 - [CVE-2026-59434: Unsafe YAML Deserialization in Spring Cloud Kubernetes](medium/cve-2026-59434-unsafe-yaml-deserialization-in-spring-cloud-kuber-8e555e.md)
+- [CVE-2026-72635: Logstash API Credential Exposure in Elastic Cloud on Kubernetes](medium/cve-2026-72635-logstash-api-credential-exposure-in-elastic-cloud-b14f95.md)
 - [CVE-2026-77530: FacturaScripts ListAccount Flaw Enables Unauthorized Accounting Configuration Changes](medium/cve-2026-77530-facturascripts-listaccount-flaw-enables-unauthori-2cceec.md)
 - [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
 - [CVE-2026-81150: Path Traversal in Dell Secure Connect Gateway Virtual Edition](medium/cve-2026-81150-path-traversal-in-dell-secure-connect-gateway-vir-d2dbfd.md)
