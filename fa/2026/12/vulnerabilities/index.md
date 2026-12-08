@@ -212,6 +212,7 @@
 - [CVE-2026-89233 در هسته Unisoc؛ همراه با نقص خواندن خارج از محدوده در Qt](medium/cve-2026-89233-unisoc-qt-add833.md)
 - [CVE-2026-92988؛ تزریق SQL بدون احراز هویت در افزونه SendPress Newsletters وردپرس](medium/cve-2026-92988-sql-sendpress-newsletters-3aed53.md)
 - [CVE-2026-93360: تزریق دستور root در گیت‌وی Advantech WISE-6610 از مسیر تغییر PIN سیم‌کارت LTE](medium/cve-2026-93360-root-advantech-wise-6610-pin-lte-971c32.md)
+- [CVE-2026-95408: نقص پاک‌سازی اطلاعات eSE در بازنشانی کارخانه‌ای](medium/cve-2026-95408-ese-cdd9f3.md)
 - [CVE-2026-96878؛ اجرای اسکریپت ذخیره‌شده در نمایشگر Exhibit Cargo](medium/cve-2026-96878-exhibit-cargo-edcb6c.md)
 - [CVE-2026-99828؛ دور زدن محدودیت‌های append-only و immutable در FUSE](medium/cve-2026-99828-append-only-immutable-fuse-5ba827.md)
 - [CVE-2026-99831؛ نشت منابع AppArmor هنگام شکست بارگذاری سی‌است](medium/cve-2026-99831-apparmor-64a98e.md)
