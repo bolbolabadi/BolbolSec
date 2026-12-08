@@ -83,6 +83,7 @@
 - [CVE-2026-136339؛ دور زدن کنترل دسترسی در افزونه EDocman جوملا](medium/cve-2026-136339-edocman-01de2b.md)
 - [CVE-2026-136365؛ سوءاستفاده از درخواست بین‌سایتی در عملیات مدیریت JoomMedia](medium/cve-2026-136365-joommedia-60d287.md)
 - [CVE-2026-136370؛ کنترل سطح‌بندی دسترسی در افزونه JoomInvoice](medium/cve-2026-136370-joominvoice-2bec7f.md)
+- [CVE-2026-136799: دور زدن تأیید رزرو در Easy Services Booking برای Joomla](medium/cve-2026-136799-easy-services-booking-joomla-ea9c88.md)
 - [CVE-2026-137991: آسیب‌پذیری XSS ساده در افزونه SpeedyCache وردپرس و خطر تزریق کد](medium/cve-2026-137991-xss-speedycache-385a7d.md)
 - [CVE-2026-138104؛ در‌گیری‌پذیری سمت سرور در Workbench Push Interface محصول ssssssss-team magic-api](medium/cve-2026-138104-workbench-push-interface-ssssssss-team-magic-api-522b8f.md)
 - [CVE-2026-138450؛ کنترل دسترسی ناقص در Visibility Logic for Elementor](medium/cve-2026-138450-visibility-logic-for-elementor-333ee0.md)
