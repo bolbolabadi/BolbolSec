@@ -88,6 +88,5 @@
 
 بااین‌حال، کمپین `Shai-Hulud` از نظر اثر بالقوه برای سازمان‌ها سنگین است. ترکیب سرقت secret، دستکاری مخازن، آلودگی CI/CD و انتشار دوباره بسته‌های آلوده، دامنه خسارت را بزرگ می‌کند. ارزیابی شدت این گزارش، به خاطر ماهیت دفاعی محتوا و نبود exploit مستقل، در سطح informational باقی می‌ماند.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=orenpmguard-2-0-0-npm-shai-hulud-825879)
 
 #OreNPMGuard #npm #ShaiHulud #SupplyChainAttack #npmSecurity #CyberSecurity
