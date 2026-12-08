@@ -130,6 +130,5 @@ Practical hygiene that follows from the capabilities: run sessions with the leas
 
 Dwarf is not a standalone project. DwarfCore holds the JavaScript `core.js` used by the Python side of Dwarf, and the two are developed together. The `dwarf-creator` flow, `dwarf-injector` and editor autocompletion all assume the core is present and current — which is an argument for installing the core alongside Dwarf and keeping both in sync.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=dwarf-a-cross-platform-debugger-for-frida-powered-reverse-engine-8a41b1)
 
 #Dwarf_Debugger #Frida #ReverseEngineering #Mobile_Security #Security_Tools #Dynamic_Analysis
