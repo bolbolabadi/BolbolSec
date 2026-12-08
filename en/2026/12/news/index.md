@@ -397,6 +397,7 @@ News
 - [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
 - [Google Clarifies Antigravity Integration Rules for AI Agents](informational/google-clarifies-antigravity-integration-rules-for-ai-agents-9fa301.md)
 - [Google Decouples Search History From AI Training Consent: A Quiet Shift in User Privacy Controls](informational/google-decouples-search-history-from-ai-training-consent-a-quiet-464839.md)
+- [Google Expands Chrome Automatic Browsing to AI Plus Subscribers, Raising Questions About Agentic Browser Risk](informational/google-expands-chrome-automatic-browsing-to-ai-plus-subscribers--3873af.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [Google Wins NanoBanana.com Arbitration as Brand-Impersonation Risks Rise](informational/google-wins-nanobanana-com-arbitration-as-brand-impersonation-ri-e3be07.md)
 - [HttpDoom Expands the Scale of HTTP Attack-Surface Discovery](informational/httpdoom-expands-the-scale-of-http-attack-surface-discovery-8fdf2d.md)
