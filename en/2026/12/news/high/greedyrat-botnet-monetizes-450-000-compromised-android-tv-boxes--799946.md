@@ -73,6 +73,5 @@ The report contrasts GreedyRat with the separately tracked BADBOX 3.0 operation,
 - The exact persistence, lateral-movement, and self-update mechanisms of the Go MQTT implant are not described in sufficient detail in the source to draw architectural conclusions about defense evasion or factory-reset survivability.
 - No CVE identifier has been linked to this campaign.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=greedyrat-botnet-monetizes-450-000-compromised-android-tv-boxes--799946)
 
 #AndroidTV #Botnet #Proxyjacking #IoTSecurity #Malware #ThreatIntelligence
