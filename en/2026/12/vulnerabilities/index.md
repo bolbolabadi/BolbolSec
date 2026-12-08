@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## High
 
+- [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
