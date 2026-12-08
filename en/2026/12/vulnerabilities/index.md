@@ -390,6 +390,7 @@ Vulnerabilities
 - [CVE-2025-25257: Critical Unauthenticated SQL Injection in Fortinet FortiWeb](critical/cve-2025-25257-critical-unauthenticated-sql-injection-in-fortine-05e53f.md)
 - [CVE-2026-108122: FreeIPA Predictable NT Hash Lets Remote Attackers Bypass Samba Authentication on RHEL 10](critical/cve-2026-108122-freeipa-predictable-nt-hash-lets-remote-attacker-f4e56d.md)
 - [CVE-2026-111057: Unauthenticated Terminal Access in Mercury 3.0.0–3.2.3](critical/cve-2026-111057-unauthenticated-terminal-access-in-mercury-3-0-0-8b3185.md)
+- [CVE-2026-114516: Etherpad Path Traversal Enables Unauthenticated Arbitrary File Read Below Version 2.3.0](critical/cve-2026-114516-etherpad-path-traversal-enables-unauthenticated--3463d8.md)
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
