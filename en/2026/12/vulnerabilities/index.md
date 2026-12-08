@@ -56,6 +56,7 @@ Vulnerabilities
 - [CVE-2026-126783: Predictable Tokens Enable Session Hijacking in Fortra Globalscape EFT](medium/cve-2026-126783-predictable-tokens-enable-session-hijacking-in-f-d5de6a.md)
 - [CVE-2026-126926: Improper Certificate Validation in IBM AIX and VIOS NIM](medium/cve-2026-126926-improper-certificate-validation-in-ibm-aix-and-v-087df1.md)
 - [CVE-2026-129268: Authenticated Denial-of-Service Risk in IBM Db2](medium/cve-2026-129268-authenticated-denial-of-service-risk-in-ibm-db2-ca23c3.md)
+- [CVE-2026-129269: Authenticated Denial-of-Service Flaw Disclosed in IBM Db2 Query Logic](medium/cve-2026-129269-authenticated-denial-of-service-flaw-disclosed-i-20abe2.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-131646: Stored XSS in Events Manager for WordPress](medium/cve-2026-131646-stored-xss-in-events-manager-for-wordpress-2a021f.md)
 - [CVE-2026-132105: dotCMS $crypt Authorization Flaw Exposes Company-Key Secrets](medium/cve-2026-132105-dotcms-crypt-authorization-flaw-exposes-company--8f82c1.md)
