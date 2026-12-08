@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
 - [CVE-2026-125019؛ ارتقای امتیازات مدیر واگذار‌شده در Kong Gateway Enterprise](high/cve-2026-125019-kong-gateway-enterprise-16480e.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
