@@ -133,6 +133,5 @@ CVE-2017-11467 در OrientDB مستقیماً امکان اجرای کد سمت 
 
 اسکنر‌ها برای کشف اولیه مفیدند. بااین‌حال، تأیید نهایی CouchDB باید نقش واقعی کاربر را بررسی کند. تأیید OrientDB نیز باید با آزمونی کنترل‌شده و مجاز انجام شود و آثار آن با ثبت‌های سمت سرور هم‌راستا باشد.
 
-[متن کامل](http://127.0.0.1:8090/fa/writeup.php?slug=apache-couchdb-orientdb-858532)
 
 #ApacheCouchDB #CVE_2017_12635 #OrientDB #CVE_2017_11467 #RemoteCodeExecution #PrivilegeEscalation
