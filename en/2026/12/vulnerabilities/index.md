@@ -151,6 +151,7 @@ Vulnerabilities
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
+- [CVE-2026-144117: Stored XSS Identified in Booking and Rental Manager for WooCommerce](medium/cve-2026-144117-stored-xss-identified-in-booking-and-rental-mana-4a697c.md)
 - [CVE-2026-144129: Stored XSS in Iqonic Designs Graphina – Charts and Graphs For Elementor](medium/cve-2026-144129-stored-xss-in-iqonic-designs-graphina-charts-and-b20494.md)
 - [CVE-2026-144147: Script Injection Risk in Castos Seriously Simple Podcasting](medium/cve-2026-144147-script-injection-risk-in-castos-seriously-simple-c097ed.md)
 - [CVE-2026-144228: Electrum GUI Mode Exposes Credentials and Wallet Control over Cleartext RPC](medium/cve-2026-144228-electrum-gui-mode-exposes-credentials-and-wallet-0c14f5.md)
