@@ -440,6 +440,7 @@
 - [نفوذ چندسالهٔ گروه چینی‌زبان به سازمان‌های روسیه و بلاروس؛ روایت Kaspersky از عملیات CoughingDown](informational/kaspersky-coughingdown-350d64.md)
 - [حذف ۸٬۹۳۱ خط کد قدیمی از هسته Linux؛ کاهش سطح حمله با کمک عامل‌های هوش مصنوعی](informational/linux-794b88.md)
 - [کمیسیون اروپا: توزیع گسترده تبلیغات جعلی در Meta احتمالاً با DSA نقض کرده است](informational/meta-dsa-1a56e1.md)
+- [کاهش سرمایه‌گذاری Microsoft در سرویس‌های مصرفی؛ پیامد‌های مهاجرت Outlook و OneDrive](informational/microsoft-outlook-onedrive-f001f2.md)
 - [MongoDB و Liquibase Secure؛ کنترل تغییرات شِما در مسیر توسعهٔ هوش مصنوعی](informational/mongodb-liquibase-secure-3d19ed.md)
 - [دامنه‌ای که با «دو اشتباه بزرگ» به گوگل رسید؛ پرونده‌ی NanoBanana.com](informational/nanobanana-com-c5b5db.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
