@@ -96,6 +96,7 @@ Vulnerabilities
 - [CVE-2026-138947: Linux NTFS3 Integer Overflow Causes Out-of-Bounds Read](medium/cve-2026-138947-linux-ntfs3-integer-overflow-causes-out-of-bound-0adf20.md)
 - [CVE-2026-139411: Linux Comedi Parallel-Port Driver IRQ Validation Flaw](medium/cve-2026-139411-linux-comedi-parallel-port-driver-irq-validation-6333d8.md)
 - [CVE-2026-139419: Linux Kernel TPMI Driver Local Kernel Crash](medium/cve-2026-139419-linux-kernel-tpmi-driver-local-kernel-crash-363302.md)
+- [CVE-2026-139566: Out-of-Bounds Heap Access in Linux Kernel ice Driver via SR-IOV VF Queue Reconfiguration](medium/cve-2026-139566-out-of-bounds-heap-access-in-linux-kernel-ice-dr-893080.md)
 - [CVE-2026-139879: Incorrect Authorization in Kibana Fleet Discloses Integration Credentials](medium/cve-2026-139879-incorrect-authorization-in-kibana-fleet-disclose-0e9862.md)
 - [CVE-2026-139880: FontForge Out-of-Bounds Read in .pcf Import Path Under Review](medium/cve-2026-139880-fontforge-out-of-bounds-read-in-pcf-import-path--36b358.md)
 - [CVE-2026-139886: Improper Authorization in ApodexAI FrontierAgent's PermissionStore.load](medium/cve-2026-139886-improper-authorization-in-apodexai-frontieragent-c71461.md)
