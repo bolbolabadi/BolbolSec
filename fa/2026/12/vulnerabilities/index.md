@@ -32,6 +32,7 @@
 - [آسیب‌پذیری CVE-2026-146677 در JetBrains YouTrack؛ ارتقای امتیاز تا مدیر سیستم از مسیر ادغام کاربران](high/cve-2026-146677-jetbrains-youtrack-1d0454.md)
 - [CVE-2026-77417؛ تزریق job در Local CI بدون احراز هویت](high/cve-2026-77417-job-local-ci-9a3416.md)
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
+- [آسیب‌پذیری تزریق SQL در modified eCommerce Shopsoftware — CVE-2026-144611](high/sql-modified-ecommerce-shopsoftware-cve-2026-144611-0ebf08.md)
 - [دور زدن حفاظت SSRF در کتابخانه curl_cffi؛ شناسه CVE-2026-144579](high/ssrf-curl-cffi-cve-2026-144579-d02792.md)
 
 ## متوسط
