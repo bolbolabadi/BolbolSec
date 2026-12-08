@@ -217,6 +217,7 @@ Vulnerabilities
 
 - [CVE-2026-109906: Use-After-Free in SUSE-Specific grub2 Bootloader Patches](low/cve-2026-109906-use-after-free-in-suse-specific-grub2-bootloader-6a292b.md)
 - [CVE-2026-120100: dotCMS Site Search Authorization Flaw Can Disrupt Content Delivery](low/cve-2026-120100-dotcms-site-search-authorization-flaw-can-disrup-925a7f.md)
+- [CVE-2026-120973: NULL Pointer Dereference in Qt Framework NFC Module](low/cve-2026-120973-null-pointer-dereference-in-qt-framework-nfc-mod-226834.md)
 - [CVE-2026-132113: Missing Authorization in dotCMS Legacy Content Import Leaks CSV Template Schemas](low/cve-2026-132113-missing-authorization-in-dotcms-legacy-content-i-5b2c24.md)
 - [CVE-2026-133734: Phoca Commander Authorization Flaw Enables Unauthorized File Operations](low/cve-2026-133734-phoca-commander-authorization-flaw-enables-unaut-bb758d.md)
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
