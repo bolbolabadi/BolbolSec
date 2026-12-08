@@ -36,6 +36,7 @@ Vulnerabilities
 
 ## Medium
 
+- [CVE-2023-23752: Joomla! Web-Service API Exposes Configuration Secrets to Unauthenticated Clients](medium/cve-2023-23752-joomla-web-service-api-exposes-configuration-secr-1b96a0.md)
 - [CVE-2026-100057: Linux Kernel ERSPAN Transmit Path Deadlock](medium/cve-2026-100057-linux-kernel-erspan-transmit-path-deadlock-9dfb59.md)
 - [CVE-2026-103652: LDAP Injection Risk in HAVELSAN A.Ş. Liman MYS](medium/cve-2026-103652-ldap-injection-risk-in-havelsan-a-liman-mys-288c02.md)
 - [CVE-2026-104373 — Information Disclosure of Internal SSA SMB Path in Ssagov dce-web Build Script](medium/cve-2026-104373-information-disclosure-of-internal-ssa-smb-path--5cdbf5.md)
