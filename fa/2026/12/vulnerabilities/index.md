@@ -238,6 +238,7 @@
 - [تحلیل CVE-2026-109906؛ نقص use-after-free در SUSE specific grub2 patches](low/cve-2026-109906-use-after-free-suse-specific-grub2-patches-66bf9e.md)
 - [CVE-2026-115532؛ چهار بایت از حافظه کرنل illumos از مسیر SCTP لو می‌رود](low/cve-2026-115532-illumos-sctp-1dcb7f.md)
 - [آسیب‌پذیری CVE-2026-120100 در dotCMS؛ اختلال در جست‌وجوی سایت با دسترسی محدود](low/cve-2026-120100-dotcms-de7ec6.md)
+- [CVE-2026-120973: کرش محلی در ماژول NFC چارچوب Qt](low/cve-2026-120973-nfc-qt-090737.md)
 - [CVE-2026-127929؛ افشای داده در جست‌وجوی پنل مدیریت Django](low/cve-2026-127929-django-5038cf.md)
 - [آسیب‌پذیری CVE-2026-132113 در dotCMS؛ نشت ساختار Content Type از مسیر قدیمی واردسازی محتوا](low/cve-2026-132113-dotcms-content-type-a7a5bf.md)
 - [CVE-2026-133734؛ کنترل ضعیف دسترسی در Phoca Commander](low/cve-2026-133734-phoca-commander-451407.md)
