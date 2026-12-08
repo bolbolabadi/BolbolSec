@@ -455,6 +455,7 @@
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
+- [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
