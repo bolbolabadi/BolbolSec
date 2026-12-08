@@ -151,6 +151,7 @@ Vulnerabilities
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
 - [CVE-2026-144129: Stored XSS in Iqonic Designs Graphina – Charts and Graphs For Elementor](medium/cve-2026-144129-stored-xss-in-iqonic-designs-graphina-charts-and-b20494.md)
+- [CVE-2026-144147: Script Injection Risk in Castos Seriously Simple Podcasting](medium/cve-2026-144147-script-injection-risk-in-castos-seriously-simple-c097ed.md)
 - [CVE-2026-144228: Electrum GUI Mode Exposes Credentials and Wallet Control over Cleartext RPC](medium/cve-2026-144228-electrum-gui-mode-exposes-credentials-and-wallet-0c14f5.md)
 - [CVE-2026-144241: HTML Injection in RabbitMQ Management OAuth Login Warning](medium/cve-2026-144241-html-injection-in-rabbitmq-management-oauth-logi-5644b5.md)
 - [CVE-2026-144266: Missing Authorization in CookTrace Recipe Endpoint Leaks Private Ingredient Metadata](medium/cve-2026-144266-missing-authorization-in-cooktrace-recipe-endpoi-1777f6.md)
