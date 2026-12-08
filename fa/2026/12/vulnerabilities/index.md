@@ -163,6 +163,7 @@
 - [CVE-2026-143985؛ کنترل دسترسی ناقص در افزونه Booking Activities وردپرس](medium/cve-2026-143985-booking-activities-5d2033.md)
 - [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
 - [آسیب‌پذیری CVE-2026-144129 در Graphina؛ XSS ذخیره‌شده در نمودار‌های Elementor](medium/cve-2026-144129-graphina-xss-elementor-7a1b08.md)
+- [CVE-2026-144147؛ اسکریپت‌نویسی بین‌سایتی در Castos Seriously Simple Podcasting](medium/cve-2026-144147-castos-seriously-simple-podcasting-a90c62.md)
 - [CVE-2026-144204؛ تزریق پیام پخشی بدون احراز هویت در bacnet-stack](medium/cve-2026-144204-bacnet-stack-d1fba2.md)
 - [CVE-2026-144241: آسیب‌پذیری تزریق HTML در افزونه مدیریت RabbitMQ](medium/cve-2026-144241-html-rabbitmq-c2898b.md)
 - [CVE-2026-144301؛ افشای فایل‌های پولی در JoomShopping با توکن دانلود قابل‌پیش‌بینی](medium/cve-2026-144301-joomshopping-db0a98.md)
