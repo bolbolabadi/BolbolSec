@@ -84,6 +84,5 @@ Nor does the study prove that AI ownership causes higher compensation. Its assoc
 
 For recruiters, security executives, and board members, the study is best treated as compensation-market intelligence: a structured benchmark for understanding executive pay, mobility, and the growing importance of AI security responsibilities.
 
-[Full story](http://127.0.0.1:8090/en/news-article.php?slug=us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6)
 
 #CISO #CybersecurityLeadership #AISecurity #CompensationBenchmarking #InformationSecurity #TalentManagement
