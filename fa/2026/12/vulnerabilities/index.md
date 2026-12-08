@@ -281,6 +281,7 @@
 - [CVE-2026-111944؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Custom CSS and JS](informational/cve-2026-111944-custom-css-and-js-e303d3.md)
 - [CVE-2026-118968: آسیب‌پذیری انکار سرویس در رمزگشایی WAV در Qt Multimedia](informational/cve-2026-118968-wav-qt-multimedia-5aa648.md)
 - [CVE-2026-119782؛ خطر دسترسی مهمان به حافظه آزاد‌شده در Xen](informational/cve-2026-119782-xen-736c25.md)
+- [CVE-2026-129265 رد شده است؛ خطر واقعی برای محصولات هنوز مشخص نیست](informational/cve-2026-129265-103400.md)
 - [CVE-2026-129522؛ انکار سرویس با پیچیدگی درجه دو در پارسر Markdown کتابخانه leandrocp mdex](informational/cve-2026-129522-markdown-leandrocp-mdex-de70a2.md)
 - [CVE-2026-129828؛ کنترل سطح‌بندی دسترسی ضعیف در سرویس‌های بازگشت Apache OFBiz](informational/cve-2026-129828-apache-ofbiz-7a48c2.md)
 - [CVE-2026-135074: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در پرداخت Apache OFBiz](informational/cve-2026-135074-apache-ofbiz-a4f669.md)
