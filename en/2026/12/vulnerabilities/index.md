@@ -261,6 +261,7 @@ Vulnerabilities
 - [CVE-2026-119782: Xen Stale TLB Entry Can Permit Access to Reused Guest Pages](informational/cve-2026-119782-xen-stale-tlb-entry-can-permit-access-to-reused--83dea7.md)
 - [CVE-2026-120089: dotCMS User API Exposes Sensitive Account Metadata](informational/cve-2026-120089-dotcms-user-api-exposes-sensitive-account-metada-33d6bf.md)
 - [CVE-2026-124050: Privilege-Bypass Risk in Progress WhatsUp Gold Web API](informational/cve-2026-124050-privilege-bypass-risk-in-progress-whatsup-gold-w-bb8023.md)
+- [CVE-2026-129265: NVD Marks Identifier as Unused — No Documented Vulnerability Behind It](informational/cve-2026-129265-nvd-marks-identifier-as-unused-no-documented-vul-5b293b.md)
 - [CVE-2026-129522: mdex FragmentParser quadratic-time DoS affects streamed Markdown](informational/cve-2026-129522-mdex-fragmentparser-quadratic-time-dos-affects-s-4b67f1.md)
 - [CVE-2026-135074: Apache OFBiz Checkout Flaw Enables Cross-Account Payment Authorization](informational/cve-2026-135074-apache-ofbiz-checkout-flaw-enables-cross-account-09e71a.md)
 - [CVE-2026-135657 Rejected: No Actionable Vulnerability Details Available](informational/cve-2026-135657-rejected-no-actionable-vulnerability-details-ava-5210d7.md)
