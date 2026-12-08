@@ -82,6 +82,7 @@ Vulnerabilities
 - [CVE-2026-136370: Missing Authorization in JoomBoost JoomInvoice Lets Unauthenticated Actors Manipulate Quotes and Invoice Emails](medium/cve-2026-136370-missing-authorization-in-joomboost-joominvoice-l-4366f4.md)
 - [CVE-2026-136371: JoomInvoice Administrator Actions Lack ACL and CSRF Checks](medium/cve-2026-136371-joominvoice-administrator-actions-lack-acl-and-c-3c90ca.md)
 - [CVE-2026-136799: Easy Services Booking permits unauthorized booking confirmation](medium/cve-2026-136799-easy-services-booking-permits-unauthorized-booki-c97ed2.md)
+- [CVE-2026-137309: Friendica Authorization Flaw Allows Cross-Author Post Editing](medium/cve-2026-137309-friendica-authorization-flaw-allows-cross-author-43a8bd.md)
 - [CVE-2026-137991: Basic XSS Flaw in SpeedyCache WordPress Plugin Fixed in 1.4.4](medium/cve-2026-137991-basic-xss-flaw-in-speedycache-wordpress-plugin-f-fbe1c1.md)
 - [CVE-2026-138104: Server-Side Request Forgery in ssssssss-team magic-api Workbench Push Interface](medium/cve-2026-138104-server-side-request-forgery-in-ssssssss-team-mag-ef1555.md)
 - [CVE-2026-138450: Missing Authorization Reported in StaxWP Visibility Logic for Elementor Plugin](medium/cve-2026-138450-missing-authorization-reported-in-staxwp-visibil-570438.md)
