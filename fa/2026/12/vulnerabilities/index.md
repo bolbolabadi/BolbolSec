@@ -168,6 +168,7 @@
 - [CVE-2026-145070؛ بازسازی غیرمجاز فضای نام در SurrealDB](medium/cve-2026-145070-surrealdb-28787a.md)
 - [CVE-2026-145098؛ تزریق SQL از راه دور در itsourcecode Restaurant Management System 1.0](medium/cve-2026-145098-sql-itsourcecode-restaurant-management-system-1--3d21c4.md)
 - [CVE-2026-145175؛ اجرای اسکریپت در نشست کاربر OpenCATS](medium/cve-2026-145175-opencats-dc40b4.md)
+- [CVE-2026-145348؛ تزریق فرمان سیستم‌عامل در repmgr از راه رکورد‌های مخرب](medium/cve-2026-145348-repmgr-afdcf6.md)
 - [CVE-2026-145492؛ تزریق CRLF در کتابخانه‌ی form-data، نسخه‌های ≤ ۴.۰.۶ در خطر](medium/cve-2026-145492-crlf-form-data-4a2e08.md)
 - [آسیب‌پذیری CVE-2026-145552 در ProFTPD؛ دور زدن DefaultRoot با یک حساب معتبر](medium/cve-2026-145552-proftpd-defaultroot-76e146.md)
 - [CVE-2026-145566: بمب فشرده در SiYuan و خطر پر شدن فضای دیسک](medium/cve-2026-145566-siyuan-b8c34a.md)
