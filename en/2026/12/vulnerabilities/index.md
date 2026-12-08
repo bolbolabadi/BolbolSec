@@ -64,6 +64,7 @@ Vulnerabilities
 - [CVE-2026-129269: Authenticated Denial-of-Service Flaw Disclosed in IBM Db2 Query Logic](medium/cve-2026-129269-authenticated-denial-of-service-flaw-disclosed-i-20abe2.md)
 - [CVE-2026-129981: undici Cache Interceptor Rebinds Stale Body to Mismatched ETag During Background Revalidation](medium/cve-2026-129981-undici-cache-interceptor-rebinds-stale-body-to-m-22ba78.md)
 - [CVE-2026-131646: Stored XSS in Events Manager for WordPress](medium/cve-2026-131646-stored-xss-in-events-manager-for-wordpress-2a021f.md)
+- [CVE-2026-132104: Timing-Based Account Enumeration in dotCMS Forgot-Password API](medium/cve-2026-132104-timing-based-account-enumeration-in-dotcms-forgo-3bb3fd.md)
 - [CVE-2026-132105: dotCMS $crypt Authorization Flaw Exposes Company-Key Secrets](medium/cve-2026-132105-dotcms-crypt-authorization-flaw-exposes-company--8f82c1.md)
 - [CVE-2026-132114: dotCMS Workflow Schemes Users Can Read the Company Encryption Key](medium/cve-2026-132114-dotcms-workflow-schemes-users-can-read-the-compa-1086e2.md)
 - [CVE-2026-133731: Apache OFBiz MimeTypeHtmlTemplate Flaw Enables Local File Reads and Template Execution](medium/cve-2026-133731-apache-ofbiz-mimetypehtmltemplate-flaw-enables-l-f646db.md)
