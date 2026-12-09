@@ -170,6 +170,7 @@
 - [CVE-2026-144001 — افشای داده‌های حساس در افزونه Breeze وردپرس پیش از نسخه 2.6.6](medium/cve-2026-144001-breeze-2-6-6-e69354.md)
 - [CVE-2026-144023؛ افشای داده حساس در افزونه The Events Calendar وردپرس](medium/cve-2026-144023-the-events-calendar-5b5b25.md)
 - [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
+- [آسیب‌پذیری CVE-2026-144069 در افزونه The Plus Addons for Elementor Lite؛ نبود سطح‌بندی دسترسی پیش از نسخه ۶.۶.۳](medium/cve-2026-144069-the-plus-addons-for-elementor-lite-214787.md)
 - [CVE-2026-144117؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Booking and Rental Manager](medium/cve-2026-144117-booking-and-rental-manager-a39969.md)
 - [آسیب‌پذیری CVE-2026-144129 در Graphina؛ XSS ذخیره‌شده در نمودار‌های Elementor](medium/cve-2026-144129-graphina-xss-elementor-7a1b08.md)
 - [CVE-2026-144147؛ اسکریپت‌نویسی بین‌سایتی در Castos Seriously Simple Podcasting](medium/cve-2026-144147-castos-seriously-simple-podcasting-a90c62.md)
