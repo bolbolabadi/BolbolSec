@@ -167,6 +167,7 @@
 - [CVE-2026-143744؛ رقابت هم‌زمانی در درایور mlx5e هسته لینوکس](medium/cve-2026-143744-mlx5e-d58613.md)
 - [CVE-2026-143864: آسیب‌پذیری تزریق قالب سمت‌سرور در RAGFlow تا نسخهٔ ۱.۰.۰](medium/cve-2026-143864-ragflow-2d8a60.md)
 - [CVE-2026-143985؛ کنترل دسترسی ناقص در افزونه Booking Activities وردپرس](medium/cve-2026-143985-booking-activities-5d2033.md)
+- [CVE-2026-144023؛ افشای داده حساس در افزونه The Events Calendar وردپرس](medium/cve-2026-144023-the-events-calendar-5b5b25.md)
 - [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
 - [CVE-2026-144117؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Booking and Rental Manager](medium/cve-2026-144117-booking-and-rental-manager-a39969.md)
 - [آسیب‌پذیری CVE-2026-144129 در Graphina؛ XSS ذخیره‌شده در نمودار‌های Elementor](medium/cve-2026-144129-graphina-xss-elementor-7a1b08.md)
