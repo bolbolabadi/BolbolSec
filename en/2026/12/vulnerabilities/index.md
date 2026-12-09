@@ -227,6 +227,7 @@ Vulnerabilities
 - [CVE-2026-89233 and JLSEC-2026-2403: Bounded Out-of-Bounds Defects in Unisoc core_ctl and Qt QTextCodec](medium/cve-2026-89233-and-jlsec-2026-2403-bounded-out-of-bounds-defects-cacf98.md)
 - [CVE-2026-92988: Unauthenticated SQL Injection Discovered in SendPress Newsletters WordPress Plugin](medium/cve-2026-92988-unauthenticated-sql-injection-discovered-in-sendp-22500c.md)
 - [CVE-2026-95408: Factory Reset May Leave eSE Credentials Behind](medium/cve-2026-95408-factory-reset-may-leave-ese-credentials-behind-1cbe91.md)
+- [CVE-2026-96878: Stored XSS in Cargo Exhibit Field Aliases](medium/cve-2026-96878-stored-xss-in-cargo-exhibit-field-aliases-b3e668.md)
 - [CVE-2026-97405: Stored XSS in the Events Manager WordPress Plugin via 'categories_label' Shortcode Attribute](medium/cve-2026-97405-stored-xss-in-the-events-manager-wordpress-plugin-491e64.md)
 - [CVE-2026-99828: Linux FUSE Passthrough Bypasses Append-Only and Immutable Inode Protections](medium/cve-2026-99828-linux-fuse-passthrough-bypasses-append-only-and-i-bdc573.md)
 - [CVE-2026-99831: Linux AppArmor Policy-Load Failure Leaks Kernel Resources](medium/cve-2026-99831-linux-apparmor-policy-load-failure-leaks-kernel-r-362ac3.md)
