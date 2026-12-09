@@ -43,6 +43,7 @@
 - [نقض امنیتی زیرساخت انتشار HashiCorp: خطر جعل نسخه‌های Terraform و Vault](high/hashicorp-terraform-vault-f1e9f8.md)
 - [باج‌افزار در اوج: رکورد تازه در نوامبر ۲۰۲۶ و هشدار جدی برای بخش سلامت](high/item-0c4a81.md)
 - [شبکه پنهان LapDogs؛ زیرساختی چندلایه برای حملات سایبری](high/lapdogs-9230e9.md)
+- [توقف گسترده سرویس‌های Latitude.sh پس از تأیید رخداد امنیتی](high/latitude-sh-c8429f.md)
 - [بدافزار در بسته `microsoft-applicationinsights-common`: وقتی یک وابستگی کوچک، کل سیستم را آلوده می‌کند](high/microsoft-applicationinsights-common-a2de4c.md)
 - [برنامه‌های جعلی احراز هویت در Microsoft Store؛ کمپینی چندمرحل‌های برای آلودگی و خروج غیرمجاز داده](high/microsoft-store-9e1236.md)
 - [رخداد NEXCOL کانادا؛ ۱۲۵ هزار سند صادراتی در معرض دسترسی غیرمجاز](high/nexcol-3b59d6.md)
