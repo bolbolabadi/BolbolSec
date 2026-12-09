@@ -121,6 +121,7 @@ Vulnerabilities
 - [CVE-2026-140052: Information Disclosure in g-mr SmartCall smart-maxkb](medium/cve-2026-140052-information-disclosure-in-g-mr-smartcall-smart-m-d29601.md)
 - [CVE-2026-140117: Open WebUI Link Handling Can Trigger Unintended Actions](medium/cve-2026-140117-open-webui-link-handling-can-trigger-unintended--d882b3.md)
 - [CVE-2026-140121: NULL Pointer Dereference in GPAC MP4Box Disrupts MP4 Import](medium/cve-2026-140121-null-pointer-dereference-in-gpac-mp4box-disrupts-b424b8.md)
+- [CVE-2026-140157: Adobe Acrobat Reader Out-of-Bounds Read Vulnerability Disclosed](medium/cve-2026-140157-adobe-acrobat-reader-out-of-bounds-read-vulnerab-146f88.md)
 - [CVE-2026-140239: node-tar PAX Global Header linkpath Injection Lets Crafted Archives Stamp Path Values onto Plain File Entries](medium/cve-2026-140239-node-tar-pax-global-header-linkpath-injection-le-797401.md)
 - [CVE-2026-140268: SQL Injection in itsourcecode Stock Management System 1.0](medium/cve-2026-140268-sql-injection-in-itsourcecode-stock-management-s-facf31.md)
 - [CVE-2026-140271: SQL Injection in itsourcecode Stock Management System 1.0 Order Removal](medium/cve-2026-140271-sql-injection-in-itsourcecode-stock-management-s-673700.md)
