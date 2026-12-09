@@ -219,6 +219,5 @@ adit -collect -audit
 
 ریسک اصلی، وسعت داده‌های قابل خواندن و احتمال استفاده همین قابلیت‌ها با اعتبارنامه سرقت‌شده است. در سوی مقابل‌، ADWS ممکن است از دید پایش سنتی مبتنی بر LDAP پنهان بم‌اند. استقرار محدود، پایش TCP/9389 و بررسی مستقل کد، مهم‌ترین ملاحظات عملی هستند.
 
-[متن کامل](https://bolbolabadi.ir/fa/tool.php?slug=adit-active-directory-377c75)
 
 #adit #Active_Directory #ADWS #Security_Audit #Cybersecurity_Tools #Identity_Security
