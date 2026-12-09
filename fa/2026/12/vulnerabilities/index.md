@@ -318,6 +318,7 @@
 - [CVE-2026-100097: خرابی فایل quota و Deadlock در درایور f2fs لینوکس با بلوک‌های بزرگ‌تر از 4KB](informational/cve-2026-100097-quota-deadlock-f2fs-4kb-7eae18.md)
 - [CVE-2026-111944؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Custom CSS and JS](informational/cve-2026-111944-custom-css-and-js-e303d3.md)
 - [CVE-2026-116092 لغو شده است؛ آسیب‌پذیری قابل‌بهره‌برداری تأیید نشده](informational/cve-2026-116092-680ba5.md)
+- [CVE-2026-116580: آسیب‌پذیری Type Confusion در کتابخانه seroval](informational/cve-2026-116580-type-confusion-seroval-4a0ce8.md)
 - [CVE-2026-118968: آسیب‌پذیری انکار سرویس در رمزگشایی WAV در Qt Multimedia](informational/cve-2026-118968-wav-qt-multimedia-5aa648.md)
 - [CVE-2026-119782؛ خطر دسترسی مهمان به حافظه آزاد‌شده در Xen](informational/cve-2026-119782-xen-736c25.md)
 - [CVE-2026-124050؛ اجرای کد از راه دور در WhatsUp Gold](informational/cve-2026-124050-whatsup-gold-34cf11.md)
