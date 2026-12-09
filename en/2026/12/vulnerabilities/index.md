@@ -435,6 +435,7 @@ Vulnerabilities
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
 - [CVE-2026-145650: pnpm Path Traversal Can Escape the Global Virtual Store](critical/cve-2026-145650-pnpm-path-traversal-can-escape-the-global-virtua-16ed2c.md)
+- [CVE-2026-145705 (iis2bleed): HTTP.sys Out-of-Bounds Read Enables Pre-Authentication RCE on IIS](critical/cve-2026-145705-iis2bleed-http-sys-out-of-bounds-read-enables-pr-6e40c6.md)
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
 - [Two Critical Database Flaws: CouchDB Role Escalation and OrientDB Server-Side Code Execution](critical/two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897.md)
 - [Two Sibling Flaws in Bahmni Core Expose Patient Data and File System to Attack](critical/two-sibling-flaws-in-bahmni-core-expose-patient-data-and-file-sy-130128.md)
