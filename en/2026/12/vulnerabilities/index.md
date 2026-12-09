@@ -320,6 +320,7 @@ Vulnerabilities
 - [CVE-2026-139113: Linux rnbd-srv Use-After-Free Exposes Remote Session Teardown Race](informational/cve-2026-139113-linux-rnbd-srv-use-after-free-exposes-remote-ses-87c2c8.md)
 - [CVE-2026-139121: Linux kernel blk-mq teardown race can orphan hardware contexts during concurrent queue reconfiguration](informational/cve-2026-139121-linux-kernel-blk-mq-teardown-race-can-orphan-har-8b1240.md)
 - [CVE-2026-139134: Linux Kernel MCTP Reassembly Memory Leak](informational/cve-2026-139134-linux-kernel-mctp-reassembly-memory-leak-47c08e.md)
+- [CVE-2026-139140: Linux Kernel IPv6 Multipath Routing Race Condition](informational/cve-2026-139140-linux-kernel-ipv6-multipath-routing-race-conditi-3cab1a.md)
 - [CVE-2026-139200 Listed as Informational in Microsoft Vulnerability Guide](informational/cve-2026-139200-listed-as-informational-in-microsoft-vulnerabili-a1bbe4.md)
 - [CVE-2026-139255: A Microsoft CVE Without a Paper Trail](informational/cve-2026-139255-a-microsoft-cve-without-a-paper-trail-9ddde8.md)
 - [CVE-2026-139308: Microsoft Publishes Advisory With No Linked Technical Detail](informational/cve-2026-139308-microsoft-publishes-advisory-with-no-linked-tech-8a2fb9.md)
