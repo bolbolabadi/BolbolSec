@@ -474,4 +474,5 @@
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
+- [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
