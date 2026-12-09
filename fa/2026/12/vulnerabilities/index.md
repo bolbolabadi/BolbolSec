@@ -469,6 +469,7 @@
 - [CVE-2025-47539: ارتقای امتیازات بدون احراز هویت در افزونه Eventin وردپرس](critical/cve-2025-47539-eventin-ec2344.md)
 - [CVE-2026-107439؛ آسیب‌پذیری Path Traversal در Hitachi JP1/Integrated Management](critical/cve-2026-107439-path-traversal-hitachi-jp1-integrated-management-342d99.md)
 - [آسیب‌پذیری CVE-2026-108122 در FreeIPA؛ وقتی NT hash صفر، در را به روی مهاجم باز می‌کند](critical/cve-2026-108122-freeipa-nt-hash-518776.md)
+- [CVE-2026-110389 — سرریز بافر بحرانی در Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-hitachi-jp1-snmp-system-observer-bfed10.md)
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
