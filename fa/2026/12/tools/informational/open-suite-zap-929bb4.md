@@ -136,6 +136,5 @@ Open Suite یک محیط یکپارچه برای آزمون امنیتی وب ا
 
 برای استفادهٔ سازمانی، مهم‌ترین نکته روشن‌کردن محدودهٔ آزمون، کنترل ترافیک خروجی و نگهداری سوابق تست است. ابزار را فقط روی سامانه‌هایی به کار ببرید که اجازهٔ صریح آزمون آن‌ها را دارید.
 
-[متن کامل](https://bolbolabadi.ir/fa/tool.php?slug=open-suite-zap-929bb4)
 
 #OpenSuite #WebSecurityTesting #PenetrationTesting #ZAP #AppSec #OpenSourceSecurity
