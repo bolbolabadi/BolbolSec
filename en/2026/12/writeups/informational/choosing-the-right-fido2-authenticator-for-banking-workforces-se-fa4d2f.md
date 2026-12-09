@@ -83,6 +83,5 @@ To be explicit about the boundary: the researchers demonstrated a *deployment mo
 
 That interpretation is an extrapolation. The material contains no measurements, no controlled deployment results and no data on attacker behaviour against banking FIDO2 estates. It should be treated as a well-reasoned architectural view, not as validated evidence about the effectiveness of any bank's current deployment.
 
-[Full story](https://bolbolabadi.ir/en/writeup.php?slug=choosing-the-right-fido2-authenticator-for-banking-workforces-se-fa4d2f)
 
 #FIDO2 #phishing_resistant_authentication #security_keys #passkeys #NIST_AAL3 #banking_security
