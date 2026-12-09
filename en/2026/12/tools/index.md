@@ -57,6 +57,7 @@ Tools
 - [subjack: DNS Takeover Scanner for CNAME, NS, MX, SPF and AXFR Exposures](informational/subjack-dns-takeover-scanner-for-cname-ns-mx-spf-and-axfr-exposu-9b2bca.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
 - [tracy Browser Extension for Source-to-Sink Mapping and XSS Discovery](informational/tracy-browser-extension-for-source-to-sink-mapping-and-xss-disco-795f42.md)
+- [Trivy v0.77.0: A Practical Guide to Multi-Target Security Scanning](informational/trivy-v0-77-0-a-practical-guide-to-multi-target-security-scannin-53babc.md)
 - [When an 'Exploit' Listing Is Just a README: A Look at MasterParser v2.5](informational/when-an-exploit-listing-is-just-a-readme-a-look-at-masterparser--c09e57.md)
 - [Wifi-Dumper and Fern-Wifi-Cracker: Wireless Security Auditing Tools Compared](informational/wifi-dumper-and-fern-wifi-cracker-wireless-security-auditing-too-354ea2.md)
 - [wpCrack v1.0: A WordPress Password-Cracking Tool, Not a New Vulnerability](informational/wpcrack-v1-0-a-wordpress-password-cracking-tool-not-a-new-vulner-ba90b9.md)
