@@ -123,6 +123,7 @@
 - [CVE-2026-140038: پوشه موقت قابل پیش‌بینی در gprofng از binutils و خطر بازنویسی فایل از راه پیوند نمادین](medium/cve-2026-140038-gprofng-binutils-8ead0f.md)
 - [آسیب‌پذیری CVE-2026-140046 در Binalyze AIR: حذف عامل با توکن خارج از دامنه مجاز](medium/cve-2026-140046-binalyze-air-db8db5.md)
 - [CVE-2026-140117؛ اجرای ناخواسته عملیات در Open WebUI با باز‌کردن پیوند](medium/cve-2026-140117-open-webui-c5558e.md)
+- [CVE-2026-140157: آسیب‌پذیری خواند خارج از محدوده در Adobe Acrobat Reader](medium/cve-2026-140157-adobe-acrobat-reader-0fec90.md)
 - [CVE-2026-140239 — تزریق linkpath از طریق PAX Global Header در کتابخانه node-tar](medium/cve-2026-140239-linkpath-pax-global-header-node-tar-680555.md)
 - [آسیب‌پذیری CVE-2026-140260 در SGLang؛ اختلاف رفتاری قابل مشاهده در رمزگشایی گزینشی NGRAM](medium/cve-2026-140260-sglang-ngram-38b197.md)
 - [CVE-2026-140268؛ تزریق SQL در عملکرد چاپ سفارش itsourcecode Stock Management System 1.0](medium/cve-2026-140268-sql-itsourcecode-stock-management-system-1-0-935984.md)
