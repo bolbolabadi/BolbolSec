@@ -51,6 +51,7 @@ Vulnerabilities
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-115987: Reflected XSS in dotCMS Rules Include Endpoint](medium/cve-2026-115987-reflected-xss-in-dotcms-rules-include-endpoint-2f87c5.md)
 - [CVE-2026-118699: Configuration-Gated Stored XSS in WP Express Checkout](medium/cve-2026-118699-configuration-gated-stored-xss-in-wp-express-che-07113a.md)
+- [CVE-2026-119008: Improper Data Management Flaw in Huawei HarmonyOS Location Service](medium/cve-2026-119008-improper-data-management-flaw-in-huawei-harmonyo-bc41f5.md)
 - [CVE-2026-120106: Stored XSS in dotCMS Legacy Content Preview](medium/cve-2026-120106-stored-xss-in-dotcms-legacy-content-preview-f3995c.md)
 - [CVE-2026-120768: dotCMS Legacy Translation Endpoint Leaks Metadata on Restricted Contentlets](medium/cve-2026-120768-dotcms-legacy-translation-endpoint-leaks-metadat-1e6147.md)
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
