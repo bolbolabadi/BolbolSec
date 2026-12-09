@@ -96,6 +96,5 @@ For both products, upgrading to the stated fixed versions is the definitive cont
 
 Both source documents are third-party exploit packages rather than vendor advisories. Their technical claims are consistent with the publicly known characteristics of these CVEs, and the version boundaries they cite are internally coherent, but the score assigned to an individual finding should reflect what the artifact actually demonstrated. Where a step was not shown — effective `_admin` authorization in CouchDB, or privilege escalation from a non-administrator account in OrientDB — it remains unproven rather than merely unmentioned.
 
-[Full story](http://127.0.0.1:8090/cice-sync.php/en/writeup.php?slug=two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897)
 
 #Apache_CouchDB #OrientDB #CVE_2017_12635 #CVE_2017_11467 #Privilege_Escalation #Remote_Code_Execution
