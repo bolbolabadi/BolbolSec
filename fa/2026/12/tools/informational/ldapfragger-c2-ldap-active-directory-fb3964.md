@@ -178,6 +178,5 @@ LDAPFragger ابزاری برای ساخت کانال C2 با تکیه بر LDAP
 - [معرفی LDAPFragger در Sploitus](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-FOX-IT-LDAPFRAGGER&utm_source=rss&utm_medium=rss)
 - [بلاگ انتشار LDAPFragger در Fox-IT](http://blog.fox-it.com/2020/03/19/ldapfragger-command-and-control-over-ldap-attributes)
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=ldapfragger-c2-ldap-active-directory-fb3964)
 
 #LDAPFragger #ActiveDirectory #CobaltStrike #CommandAndControl #CyberSecurity
