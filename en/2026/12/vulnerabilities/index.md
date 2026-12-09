@@ -159,6 +159,7 @@ Vulnerabilities
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-144001: Sensitive Data Exposure in Cloudways Breeze WordPress Plugin Before 2.6.6](medium/cve-2026-144001-sensitive-data-exposure-in-cloudways-breeze-word-e72bf0.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
+- [CVE-2026-144069: Missing Authorization Flaw in The Plus Addons for Elementor Page Builder Lite](medium/cve-2026-144069-missing-authorization-flaw-in-the-plus-addons-fo-6f78fa.md)
 - [CVE-2026-144117: Stored XSS Identified in Booking and Rental Manager for WooCommerce](medium/cve-2026-144117-stored-xss-identified-in-booking-and-rental-mana-4a697c.md)
 - [CVE-2026-144129: Stored XSS in Iqonic Designs Graphina – Charts and Graphs For Elementor](medium/cve-2026-144129-stored-xss-in-iqonic-designs-graphina-charts-and-b20494.md)
 - [CVE-2026-144147: Script Injection Risk in Castos Seriously Simple Podcasting](medium/cve-2026-144147-script-injection-risk-in-castos-seriously-simple-c097ed.md)
