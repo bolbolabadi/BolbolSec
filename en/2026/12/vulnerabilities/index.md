@@ -208,6 +208,7 @@ Vulnerabilities
 - [CVE-2026-145906: Linux Kernel SCMI i.MX Firmware Response Buffer Overflow](medium/cve-2026-145906-linux-kernel-scmi-i-mx-firmware-response-buffer--087c4b.md)
 - [CVE-2026-146443: Lookyloo Exposes Private-Capture Seeds and Visibility Controls](medium/cve-2026-146443-lookyloo-exposes-private-capture-seeds-and-visib-4f0aec.md)
 - [CVE-2026-146605: Unrestricted Product Data Exposure in CRMEB 6.0.0](medium/cve-2026-146605-unrestricted-product-data-exposure-in-crmeb-6-0--eecdf6.md)
+- [CVE-2026-147019: Authorization Confusion in MISP Galaxy Edit Endpoints Lets Privileged Users Rewrite Out-of-Scope Records](medium/cve-2026-147019-authorization-confusion-in-misp-galaxy-edit-endp-e170be.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-47677: FacturaScripts TOTP Authentication Bypass](medium/cve-2026-47677-facturascripts-totp-authentication-bypass-d3c626.md)
