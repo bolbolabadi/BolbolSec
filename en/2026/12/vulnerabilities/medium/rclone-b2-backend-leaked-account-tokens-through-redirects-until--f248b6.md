@@ -75,6 +75,5 @@ A leaked request leaves no rclone-side artifact by default. Detection requires c
 
 The provided intelligence cites only the rclone advisory page, the upstream commit, and a VulnCheck-hosted vulnerability listing; an independent NVD/MITRE record for CVE-2026-116196 was not visible in the source context. The embedded "Risk assessment" line on the source listing scores technical=0/100 and editorial=43/100 because no vulnerability record was crawler-linked. That score reflects collection quality rather than exploitability risk; the technical content in the listing unambiguously describes a reproducible credential-leak chain against rclone versions prior to 1.75.2 whenever a custom download URL is in play.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=rclone-b2-backend-leaked-account-tokens-through-redirects-until--f248b6)
 
 #rclone #backblaze_b2 #credential_leak #CWE-522 #go_http_client #redirect_security
