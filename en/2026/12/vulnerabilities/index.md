@@ -156,6 +156,7 @@ Vulnerabilities
 - [CVE-2026-143858: PlayEdu Student Avatar Upload Allows Unrestricted File Upload](medium/cve-2026-143858-playedu-student-avatar-upload-allows-unrestricte-1c8df9.md)
 - [CVE-2026-143864: Server-Side Template Injection in InfiniFlow RAGFlow's Canvas StringTransform Handler](medium/cve-2026-143864-server-side-template-injection-in-infiniflow-rag-22a3c5.md)
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
+- [CVE-2026-144001: Sensitive Data Exposure in Cloudways Breeze WordPress Plugin Before 2.6.6](medium/cve-2026-144001-sensitive-data-exposure-in-cloudways-breeze-word-e72bf0.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
 - [CVE-2026-144117: Stored XSS Identified in Booking and Rental Manager for WooCommerce](medium/cve-2026-144117-stored-xss-identified-in-booking-and-rental-mana-4a697c.md)
 - [CVE-2026-144129: Stored XSS in Iqonic Designs Graphina – Charts and Graphs For Elementor](medium/cve-2026-144129-stored-xss-in-iqonic-designs-graphina-charts-and-b20494.md)
