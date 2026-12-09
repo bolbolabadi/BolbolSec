@@ -258,6 +258,7 @@ News
 - [AI Security Tooling Faces New Trust Boundaries: Prompt Injection, Autonomous Attackers, and MCP Testing Gaps](informational/ai-security-tooling-faces-new-trust-boundaries-prompt-injection--93b5a0.md)
 - [American Bar Association Turns Attention to AI-Driven Cyber Threats as Sector-Wide Concern Grows](informational/american-bar-association-turns-attention-to-ai-driven-cyber-thre-c6bc97.md)
 - [Anatomy of an Empty OSV Bulletin: CGA-JP76-HPQ9-73PG Offers No Vulnerability Signal](informational/anatomy-of-an-empty-osv-bulletin-cga-jp76-hpq9-73pg-offers-no-vu-a55974.md)
+- [Annual Favorites Highlight Consumer Goods, Not Security Risks](informational/annual-favorites-highlight-consumer-goods-not-security-risks-2443c2.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Anthropic’s Theoretical Cryptography Research Sparks RSA-2048 False Alarm](informational/anthropic-s-theoretical-cryptography-research-sparks-rsa-2048-fa-2eafe7.md)
 - [ARTE Breach Exposes 576,724 Accounts, Raising Credential Reuse Concerns](informational/arte-breach-exposes-576-724-accounts-raising-credential-reuse-co-e35625.md)
