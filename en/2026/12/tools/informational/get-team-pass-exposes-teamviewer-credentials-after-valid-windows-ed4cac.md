@@ -103,6 +103,5 @@ The most important question is therefore whether TeamViewer represents a second 
 
 `get_Team_Pass` reportedly extracts TeamViewer credentials from a remote Windows endpoint after valid authentication and access to TCP port 445. No TeamViewer CVE or vulnerable version is identified, so this is best viewed as a post-compromise credential-pivot tool rather than a direct product exploit. The significance is the combination of Windows remote execution and recoverable TeamViewer access credentials.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=get-team-pass-exposes-teamviewer-credentials-after-valid-windows-ed4cac)
 
 #TeamViewer #CredentialTheft #PostCompromise #RemoteAccess #WindowsSecurity #SMB
