@@ -397,6 +397,7 @@ Vulnerabilities
 - [CVE-2026-143734: Linux TUN Zerocopy Descriptor Leak Can Hang vhost-net Teardown](informational/cve-2026-143734-linux-tun-zerocopy-descriptor-leak-can-hang-vhos-2b28a9.md)
 - [CVE-2026-143765: Linux Kernel Bluetooth Advertisement Monitor Race Condition](informational/cve-2026-143765-linux-kernel-bluetooth-advertisement-monitor-rac-3536d4.md)
 - [CVE-2026-143783: Linux Kernel Bluetooth L2CAP Credit-Ident Exhaustion Can Stall LE Channels](informational/cve-2026-143783-linux-kernel-bluetooth-l2cap-credit-ident-exhaus-8d05e3.md)
+- [CVE-2026-143789: Withdrawn CVE Record Carries No Actionable Security Content](informational/cve-2026-143789-withdrawn-cve-record-carries-no-actionable-secur-270017.md)
 - [CVE-2026-143790 Withdrawn: No Public Vulnerability Details Available](informational/cve-2026-143790-withdrawn-no-public-vulnerability-details-availa-56f90b.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
 - [CVE-2026-68608: Missing Bounds Check in WLAN Component Enables Local Privilege Escalation](informational/cve-2026-68608-missing-bounds-check-in-wlan-component-enables-lo-959a5e.md)
