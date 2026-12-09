@@ -169,6 +169,7 @@
 - [CVE-2026-143985؛ کنترل دسترسی ناقص در افزونه Booking Activities وردپرس](medium/cve-2026-143985-booking-activities-5d2033.md)
 - [CVE-2026-144001 — افشای داده‌های حساس در افزونه Breeze وردپرس پیش از نسخه 2.6.6](medium/cve-2026-144001-breeze-2-6-6-e69354.md)
 - [CVE-2026-144023؛ افشای داده حساس در افزونه The Events Calendar وردپرس](medium/cve-2026-144023-the-events-calendar-5b5b25.md)
+- [CVE-2026-144047: آسیب‌پذیری XSS ذخیره‌شده در افزونه EWWW Image Optimizer وردپرس](medium/cve-2026-144047-xss-ewww-image-optimizer-03392e.md)
 - [CVE-2026-144057؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](medium/cve-2026-144057-hivepress-51df8a.md)
 - [آسیب‌پذیری CVE-2026-144069 در افزونه The Plus Addons for Elementor Lite؛ نبود سطح‌بندی دسترسی پیش از نسخه ۶.۶.۳](medium/cve-2026-144069-the-plus-addons-for-elementor-lite-214787.md)
 - [CVE-2026-144117؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Booking and Rental Manager](medium/cve-2026-144117-booking-and-rental-manager-a39969.md)
