@@ -55,6 +55,7 @@ Vulnerabilities
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
+- [CVE-2026-95465: Android Edge TPU Kernel Logic Flaw Enables Local Privilege Escalation](high/cve-2026-95465-android-edge-tpu-kernel-logic-flaw-enables-local--520c39.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
 
 ## Medium
