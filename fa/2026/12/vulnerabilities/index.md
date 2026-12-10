@@ -398,6 +398,7 @@
 - [CVE-2026-56478؛ ضعف مدیریت نشست در HCL Telco Observability](low/cve-2026-56478-hcl-telco-observability-c4e43b.md)
 - [CVE-2026-59019؛ دور زدن مجوز با الگوی confused deputy و خطر افشای اطلاعات محلی](low/cve-2026-59019-confused-deputy-82176b.md)
 - [CVE-2026-59441؛ تطبیق پیشوندی بسته و deserialization در Kafka Binder](low/cve-2026-59441-deserialization-kafka-binder-17da07.md)
+- [CVE-2026-77571 — آسیب‌پذیری شرایط رقابتی در OrangeHRM؛ دستکاری ساعت کاری با چند ثبت هم‌زمان](low/cve-2026-77571-orangehrm-23e580.md)
 - [CVE-2026-81134؛ آسیب‌پذیری تزریق آرگومان در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81134-dell-secure-connect-gateway-virtual-edition-9c9dca.md)
 - [CVE-2026-81222؛ ضعف اعتبارسنجی گواهی در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-fa8a6a.md)
 - [CVE-2026-81229؛ افشای اطلاعات حساس در لاگ‌های Dell Secure Connect Gateway](low/cve-2026-81229-dell-secure-connect-gateway-64fa0b.md)
