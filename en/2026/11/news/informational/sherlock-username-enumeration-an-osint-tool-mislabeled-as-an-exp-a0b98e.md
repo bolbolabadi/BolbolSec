@@ -51,6 +51,5 @@ For individuals and organizations that want to reduce their own discoverability,
 
 This cluster is a duplicate, mislabeled documentation entry for a known OSINT tool — not a vulnerability disclosure. Both aggregators add no technical signal beyond the upstream README, and the 'Exploit Code' heading is a metadata error that should be corrected at the aggregator level to keep exploit feeds meaningful.
 
-[Full story](http://127.0.0.1:8090/en/news-article.php?slug=sherlock-username-enumeration-an-osint-tool-mislabeled-as-an-exp-a0b98e)
 
 #SherlockProject #OSINT #UsernameEnumeration #CyberThreatIntelligence #DataPrivacy #SecurityAwareness
