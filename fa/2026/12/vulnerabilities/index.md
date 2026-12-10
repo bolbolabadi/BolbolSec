@@ -236,6 +236,7 @@
 - [CVE-2026-145908؛ رقابت زمانی در درایور w1_therm هسته Linux و خطر استفاده پس از آزادسازی حافظه](medium/cve-2026-145908-w1-therm-linux-3e9970.md)
 - [CVE-2026-146443: افشای seed دسترسی و دست‌کاری وضعیت capture در Lookyloo](medium/cve-2026-146443-seed-capture-lookyloo-9e5651.md)
 - [CVE-2026-147019: دور زدن کنترل دسترسی در ویرایش Galaxy در MISP](medium/cve-2026-147019-galaxy-misp-ce4613.md)
+- [CVE-2026-147266؛ افشای اطلاعات احراز هویت در MISP پیش از 2.5.54](medium/cve-2026-147266-misp-2-5-54-014002.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-19096؛ دسترسی به حافظه آزاد‌شده در درایور‌های Arm Mali Kbase](medium/cve-2026-19096-arm-mali-kbase-d68e0b.md)
 - [آسیب‌پذیری CVE-2026-47677 در FacturaScripts؛ دور زدن احراز هویت دومرحله‌ای با حمله جست‌وجوی فراگیر](medium/cve-2026-47677-facturascripts-f13198.md)
