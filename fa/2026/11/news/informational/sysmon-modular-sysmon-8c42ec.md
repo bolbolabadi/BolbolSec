@@ -133,6 +133,5 @@ Sysmon Modular یک ابزار دفاعی برای ساخت و نگهداری پ
 
 Sysmon Modular یک وصله امنیتی یا سازوکار خودکار جلو‌گیری از تهدید نیست. این ابزار زیرساخت مشاهده‌پذیری را بهتر می‌کند و کیفیت آن به انضباط استقرار وابسته است.
 
-[متن کامل](http://127.0.0.1:8090/fa/news-article.php?slug=sysmon-modular-sysmon-8c42ec)
 
 #Sysmon #SysmonModular #MicrosoftSysinternals #تله_متری_امنیتی #مشاهده_پذیری #incidentresponse
