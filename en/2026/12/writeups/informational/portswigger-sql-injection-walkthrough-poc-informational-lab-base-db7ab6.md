@@ -41,6 +41,5 @@ The real-world severity is **informational**. The material appears educational a
 
 A stronger assessment would require the affected lab or product, exact request and parameter, complete payload, response evidence, database engine, authentication assumptions, affected versions, and disclosure history.
 
-[Full story](http://127.0.0.1:8090/cice-sync.php/en/writeup.php?slug=portswigger-sql-injection-walkthrough-poc-informational-lab-base-db7ab6)
 
 #PortSwigger #SQL_Injection #Application_Security #Proof_of_Concept #Vulnerability_Research
