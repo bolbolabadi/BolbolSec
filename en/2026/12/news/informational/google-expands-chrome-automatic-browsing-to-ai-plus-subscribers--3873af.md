@@ -64,6 +64,5 @@ Even without a CVE, the expansion of an agentic capability to a broader subscrib
 
 For organizations, the broader availability of automatic browsing also raises questions for managed Chrome deployments, especially in environments where employees use personal Google accounts for work-adjacent tasks.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=google-expands-chrome-automatic-browsing-to-ai-plus-subscribers--3873af)
 
 #Chrome #Gemini #AgenticBrowser #AISubscription #BrowserSecurity #GoogleAI
