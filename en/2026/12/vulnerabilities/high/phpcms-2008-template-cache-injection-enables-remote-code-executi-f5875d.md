@@ -89,6 +89,5 @@ Nevertheless, the supplied context contains no authoritative vulnerability recor
 
 The overall severity assigned to this article is **high**: the attack surface is public, the consequence is code execution, and the exploit is documented. Confidence is reduced by the absence of independent validation and precise affected-build information.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d)
 
 #phpcms2008 #Remote_Code_Execution #Template_Injection #Legacy_CMS #PHP_Security
