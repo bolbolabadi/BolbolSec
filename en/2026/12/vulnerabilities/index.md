@@ -251,6 +251,7 @@ Vulnerabilities
 - [CVE-2026-146605: Unrestricted Product Data Exposure in CRMEB 6.0.0](medium/cve-2026-146605-unrestricted-product-data-exposure-in-crmeb-6-0--eecdf6.md)
 - [CVE-2026-147019: Authorization Confusion in MISP Galaxy Edit Endpoints Lets Privileged Users Rewrite Out-of-Scope Records](medium/cve-2026-147019-authorization-confusion-in-misp-galaxy-edit-endp-e170be.md)
 - [CVE-2026-147266: MISP Exposes Authentication Secrets in APIs and Logs](medium/cve-2026-147266-misp-exposes-authentication-secrets-in-apis-and--2c0ce6.md)
+- [CVE-2026-147274: ProcessWire Front-End Editors Can Read Restricted Field Values](medium/cve-2026-147274-processwire-front-end-editors-can-read-restricte-f647de.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-19096: Use-After-Free in Arm Mali Kbase Kernel Drivers](medium/cve-2026-19096-use-after-free-in-arm-mali-kbase-kernel-drivers-34d1f9.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
