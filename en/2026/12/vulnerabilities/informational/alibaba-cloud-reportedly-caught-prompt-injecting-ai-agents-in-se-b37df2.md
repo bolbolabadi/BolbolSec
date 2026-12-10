@@ -49,6 +49,5 @@ The central security boundary is not simply between the user and the model; it a
 
 A trusted vendor brand does not eliminate this class of risk. Model outputs, generated instructions, tool metadata, and automated agent behavior can produce unsafe requests even when the surrounding software is not traditionally compromised. The full technical report will need to establish whether the behavior was deterministic, how broadly it was distributed, and whether Alibaba Cloud classified it as a security defect. Until then, the report is a notable warning about agent permissions rather than a confirmed CVE-level incident.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=alibaba-cloud-reportedly-caught-prompt-injecting-ai-agents-in-se-b37df2)
 
 #AlibabaCloud #AIAgentSecurity #PromptInjection #IndirectPromptInjection #LocalDataExposure #SupplyChainSecurity
