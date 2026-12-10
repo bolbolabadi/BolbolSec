@@ -510,6 +510,7 @@ Vulnerabilities
 - [CVE-2026-140234: node-tar Flaw Enables NUL-Byte Path Differentials and Async Extraction Crashes](informational/cve-2026-140234-node-tar-flaw-enables-nul-byte-path-differential-930b59.md)
 - [CVE-2026-140241: node-tar zstd Detection Flaw Enables Process-Terminating Denial of Service](informational/cve-2026-140241-node-tar-zstd-detection-flaw-enables-process-ter-62361d.md)
 - [CVE-2026-141073 Withdrawn as Not a Valid Vulnerability](informational/cve-2026-141073-withdrawn-as-not-a-valid-vulnerability-5281f5.md)
+- [CVE-2026-141121: Citrix NetScaler ADC and Gateway Update Required](informational/cve-2026-141121-citrix-netscaler-adc-and-gateway-update-required-2df111.md)
 - [CVE-2026-141137: Windows Command Injection in hexpm hex_core OAuth Device Flow](informational/cve-2026-141137-windows-command-injection-in-hexpm-hex-core-oaut-3c11fd.md)
 - [CVE-2026-142089: Netatalk NBP Out-of-Bounds Read Could Disrupt Same-Network Lookups](informational/cve-2026-142089-netatalk-nbp-out-of-bounds-read-could-disrupt-sa-225770.md)
 - [CVE-2026-142122: Authenticated SQL Injection in Joomla JooDatabase Extension (joodb.feenders.de)](informational/cve-2026-142122-authenticated-sql-injection-in-joomla-joodatabas-b2bc33.md)
