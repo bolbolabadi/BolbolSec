@@ -81,6 +81,5 @@
 
 این رکورد اطلاعیه امنیتی نیست؛ انتشار کد یک ابزار تزریق فرایند است که قابلیت‌های موجود در Cobalt Strike را به قالب BOF و C++ منتقل می‌کند. شدت آن اطلاعاتی ارزیابی می‌شود، هیچ نسخه‌ای آسیب‌پذیر اعلام نشده و ریسک اصلی در استفاده بدون مجوز از آن است. پس ارزیابی بهره‌برداری باید روی این محور بچرخد که چه کسی این ابزار را در چه بستری اجرا می‌کند، نه اینکه کدام نسخه وصله‌ناپذیر است.
 
-[متن کامل](http://127.0.0.1:8090/cice-sync.php/fa/tool.php?slug=process-inject-kit-cobalt-strike-bof-792e9a)
 
 #CobaltStrike #ProcessInjection #BOF #PenetrationTesting #DetectionEngineering #ThreatIntelligence
