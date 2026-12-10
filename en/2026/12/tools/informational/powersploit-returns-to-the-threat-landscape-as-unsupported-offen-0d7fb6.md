@@ -90,6 +90,5 @@ The supplied excerpt is project documentation, not a working exploit against an 
 
 No affected-version range can therefore be assigned. Microsoft Windows and PowerShell are execution environments for these scripts, not vulnerable products identified by the source.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=powersploit-returns-to-the-threat-landscape-as-unsupported-offen-0d7fb6)
 
 #PowerSploit #PowerShell #OffensiveSecurity #PostExploitation #ThreatDetection #WindowsSecurity
