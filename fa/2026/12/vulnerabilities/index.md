@@ -176,6 +176,7 @@
 - [CVE-2026-143118: باگ چرخه عمر کانال L2CAP در هسته Linux و کرش زیرکنترلی Bluetooth](medium/cve-2026-143118-l2cap-linux-bluetooth-8f478e.md)
 - [CVE-2026-143180؛ خواندن خارج از محدوده در درایور صوتی USB هسته لینوکس](medium/cve-2026-143180-usb-a877ff.md)
 - [CVE-2026-143254 — نشت حسابداری حافظه در CALIPSO هسته لینوکس و ریسک انکار سرویس روی listenerهای IPv6](medium/cve-2026-143254-calipso-listener-ipv6-2c9848.md)
+- [CVE-2026-143292؛ رقابت زمان‌بندی در پاک‌سازی TIME_WAIT هسته لینوکس](medium/cve-2026-143292-time-wait-8c3865.md)
 - [CVE-2026-143313؛ رقابت زمانی RCU در زیرساخت Bluetooth هسته Linux](medium/cve-2026-143313-rcu-bluetooth-linux-b40579.md)
 - [CVE-2026-143455؛ اشاره‌گر NULL در governor حرارتی Linux kernel](medium/cve-2026-143455-null-governor-linux-kernel-39dcbd.md)
 - [آسیب‌پذیری CVE-2026-143552 در هسته لینوکس؛ رد ن‌کردن توصیفگر‌های بافر با طول صفر در RDMA/srpt](medium/cve-2026-143552-rdma-srpt-4ecb0d.md)
@@ -240,6 +241,7 @@
 - [آسیب‌پذیری CVE-2026-47677 در FacturaScripts؛ دور زدن احراز هویت دومرحله‌ای با حمله جست‌وجوی فراگیر](medium/cve-2026-47677-facturascripts-f13198.md)
 - [CVE-2026-59379؛ هدایت پاسخ‌های Spring WS به مقصد‌های داخلی](medium/cve-2026-59379-spring-ws-9b6dbd.md)
 - [آسیب‌پذیری CVE-2026-59394 در Spring Framework؛ وقتی حذف اسلش، کاربر را به دامنه مهاجم می‌برد](medium/cve-2026-59394-spring-framework-61c147.md)
+- [CVE-2026-59413: آسیب‌پذیری تازه در نقاط actuator؛ دور زدن قوانین امنیتی با تغییر شکل URL](medium/cve-2026-59413-actuator-url-6e9f21.md)
 - [CVE-2026-59434؛ خطر deserialization ناامن در Spring Cloud Kubernetes](medium/cve-2026-59434-deserialization-spring-cloud-kubernetes-7d61cc.md)
 - [CVE-2026-65892: دور زدن double opt-in در RSForm!Pro به‌خاطر هش قابل پیش‌بینی](medium/cve-2026-65892-double-opt-in-rsform-pro-0c4d21.md)
 - [CVE-2026-67202: دسترسی بدون احراز هویت به API فایل AppFlowy-Cloud و نبود وصله رسمی](medium/cve-2026-67202-api-appflowy-cloud-c1fa4e.md)
@@ -281,6 +283,7 @@
 
 ## کم
 
+- [CVE-2026-107164: دور زدن سطح‌بندی دسترسی در Apache NiFi هنگام جایگزینی flow](low/cve-2026-107164-apache-nifi-flow-27cb1d.md)
 - [تحلیل CVE-2026-109906؛ نقص use-after-free در SUSE specific grub2 patches](low/cve-2026-109906-use-after-free-suse-specific-grub2-patches-66bf9e.md)
 - [CVE-2026-115532؛ چهار بایت از حافظه کرنل illumos از مسیر SCTP لو می‌رود](low/cve-2026-115532-illumos-sctp-1dcb7f.md)
 - [آسیب‌پذیری CVE-2026-120100 در dotCMS؛ اختلال در جست‌وجوی سایت با دسترسی محدود](low/cve-2026-120100-dotcms-de7ec6.md)
@@ -308,6 +311,7 @@
 - [CVE-2026-142498: خواندن خارج از محدودهٔ heap در libheif پیش از نسخهٔ 1.23.4](low/cve-2026-142498-heap-libheif-1-23-4-e7e137.md)
 - [CVE-2026-142626: دور زدن رمزنگاری امن ایمیل‌های Markdown در Laravel به‌خاطر کش view](low/cve-2026-142626-markdown-laravel-view-cc9886.md)
 - [آسیب‌پذیری CVE-2026-142899 در هسته لینوکس؛ نقص اعتبارسنجی فولیو در زیرسیستم FUSE](low/cve-2026-142899-fuse-9506cc.md)
+- [CVE-2026-142953؛ سرریز بافر در درایور gpio-mpsse هسته لینوکس](low/cve-2026-142953-gpio-mpsse-13ca08.md)
 - [CVE-2026-143046: خواندن خارج از محدوده در کلاینت SMB لینوکس هنگام مقایسه SID مالک و گروه](low/cve-2026-143046-smb-sid-f3d604.md)
 - [CVE-2026-143113: آسیب‌پذیری حافظه در ماژول رمزنگاری CAAM هسته لینوکس](low/cve-2026-143113-caam-b5ef5d.md)
 - [CVE-2026-143427: خواندن ۴ بایت خارج از بافر در پیام اشکال‌زدایی ksmbd هسته لینوکس](low/cve-2026-143427-ksmbd-5e1f7c.md)
@@ -524,6 +528,7 @@
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
+- [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-142748: آسیب‌پذیری تزریق کد در .NET Framework مایکروسافت](critical/cve-2026-142748-net-framework-2cebaf.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
