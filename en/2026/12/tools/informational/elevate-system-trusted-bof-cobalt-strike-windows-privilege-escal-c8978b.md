@@ -81,6 +81,5 @@ The source does not establish whether its token-acquisition implementation is br
 
 The available material does not verify the complete token-capture implementation, exact Windows compatibility, x86 support, release version, detection features, or the reliability of the listed publication date. The tool should therefore be evaluated as an x64, post-exploitation BOF with documented SYSTEM and TrustedInstaller objectives rather than as a universally compatible privilege-escalation solution.
 
-[Full story](https://bolbolabadi.ir/en/tool.php?slug=elevate-system-trusted-bof-cobalt-strike-windows-privilege-escal-c8978b)
 
 #CobaltStrike #CybersecurityTools #PrivilegeEscalation #WindowsSecurity #RedTeam
