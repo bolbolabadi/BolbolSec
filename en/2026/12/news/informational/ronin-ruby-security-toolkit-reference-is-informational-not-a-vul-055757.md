@@ -54,6 +54,5 @@ No emergency patching, incident escalation, or vulnerability-driven containment 
 
 The appropriate classification is **informational**. There is no technical basis for assigning a vulnerability severity because the source describes a legitimate toolkit and its command surface without identifying an exploitable weakness. The main risk of misclassification arises from the "Exploit Code" framing, which could cause a documentation entry to be mistaken for a confirmed exploit or vulnerability alert.
 
-[Full story](http://127.0.0.1:8090/en/news-article.php?slug=ronin-ruby-security-toolkit-reference-is-informational-not-a-vul-055757)
 
 #Ronin #RubySecurity #SecurityTooling #SupplyChainSecurity #ThreatIntelligence
