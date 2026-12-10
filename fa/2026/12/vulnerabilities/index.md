@@ -279,6 +279,7 @@
 - [CVE-2026-147019: دور زدن کنترل دسترسی در ویرایش Galaxy در MISP](medium/cve-2026-147019-galaxy-misp-ce4613.md)
 - [CVE-2026-147266؛ افشای اطلاعات احراز هویت در MISP پیش از 2.5.54](medium/cve-2026-147266-misp-2-5-54-014002.md)
 - [CVE-2026-149162؛ افشای فراداده ترک‌ها در Navidrome از مسیر jukeboxControl](medium/cve-2026-149162-navidrome-jukeboxcontrol-c1f216.md)
+- [CVE-2026-149691؛ افشای فایل و تغییر یادداشت پروژه در radare2](medium/cve-2026-149691-radare2-d04421.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-19096؛ دسترسی به حافظه آزاد‌شده در درایور‌های Arm Mali Kbase](medium/cve-2026-19096-arm-mali-kbase-d68e0b.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
