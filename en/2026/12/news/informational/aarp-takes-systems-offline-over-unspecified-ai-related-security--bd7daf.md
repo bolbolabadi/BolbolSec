@@ -71,6 +71,5 @@ The outage also creates an opportunity for impersonation-based fraud. Attackers 
 
 Any future disclosure that identifies an exploited component, affected data, or confirmed attacker activity would materially change the incident's classification. Until then, it is best viewed as a precautionary outage with moderate member-service impact and elevated social-engineering risk.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=aarp-takes-systems-offline-over-unspecified-ai-related-security--bd7daf)
 
 #AARP #AISecurity #ServiceOutage #Phishing #CyberIncident
