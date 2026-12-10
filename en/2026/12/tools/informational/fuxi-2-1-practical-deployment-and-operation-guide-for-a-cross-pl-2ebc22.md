@@ -97,6 +97,5 @@ The supplied source does not compare Fuxi with other tools, so a feature-by-feat
 
 Fuxi should not be presented as a confirmed exploit or security advisory based on this source. The catalog title contains “Exploit Code,” but the excerpt contains no exploit logic, malicious request, crash trace, proof of concept, affected release range, patch, or CVE-linked advisory. Its demonstrated scope is installation and operation.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=fuxi-2-1-practical-deployment-and-operation-guide-for-a-cross-pl-2ebc22)
 
 #Fuxi #cybersecurity_tools #container_security #python_security #docker_security
