@@ -278,6 +278,7 @@ Vulnerabilities
 - [CVE-2026-147274: ProcessWire Front-End Editors Can Read Restricted Field Values](medium/cve-2026-147274-processwire-front-end-editors-can-read-restricte-f647de.md)
 - [CVE-2026-147478: Mattermost Audit Logs Leak Redis Passwords in Plaintext](medium/cve-2026-147478-mattermost-audit-logs-leak-redis-passwords-in-pl-a99558.md)
 - [CVE-2026-148821: Code Injection Risk in Extend Themes Kubio AI Page Builder](medium/cve-2026-148821-code-injection-risk-in-extend-themes-kubio-ai-pa-b7d14a.md)
+- [CVE-2026-148863: OpenEMR Track Anything Authorization Flaw Lets Any Authenticated User Reshape Shared Clinical Definitions](medium/cve-2026-148863-openemr-track-anything-authorization-flaw-lets-a-7af381.md)
 - [CVE-2026-149100: Lowcoder authorization bypass exposes cross-organization datasource schemas](medium/cve-2026-149100-lowcoder-authorization-bypass-exposes-cross-orga-f73e48.md)
 - [CVE-2026-149162: Navidrome jukeboxControl Exposes Restricted Library Metadata](medium/cve-2026-149162-navidrome-jukeboxcontrol-exposes-restricted-libr-65281a.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
