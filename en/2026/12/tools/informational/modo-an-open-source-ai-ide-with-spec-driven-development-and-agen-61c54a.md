@@ -136,6 +136,5 @@ Hooks may invoke commands, and project Markdown can influence agent instructions
 
 These are governance recommendations based on the features Modo documents; the context does not establish that any of them is currently exploitable.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=modo-an-open-source-ai-ide-with-spec-driven-development-and-agen-61c54a)
 
 #Modo #AI_IDE #Software_Development #MCP #Developer_Tools #Open_Source
