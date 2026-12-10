@@ -98,6 +98,7 @@
 - [CVE-2026-132104؛ شناسایی حساب‌های dotCMS از راه اختلاف زمان پاسخ](medium/cve-2026-132104-dotcms-e97d99.md)
 - [CVE-2026-132105؛ کنترل دسترسی ناکافی در ابزار رمزگشایی Velocity در dotCMS](medium/cve-2026-132105-velocity-dotcms-350ef5.md)
 - [CVE-2026-132114: افشای کلید رمزنگاری شرکت در dotCMS از مسیر Workflow](medium/cve-2026-132114-dotcms-workflow-24f0f9.md)
+- [CVE-2026-132187؛ قطع رابط بی‌سیم در SmartOS با درخواست‌های تکراری](medium/cve-2026-132187-smartos-6dc599.md)
 - [CVE-2026-133936؛ دور زدن سطح‌بندی دسترسی در LatePoint و خطر تصاحب حساب مشتری](medium/cve-2026-133936-latepoint-3bca9d.md)
 - [CVE-2026-134967؛ کنترل دسترسی ناکافی در LearnPress و خطر دست‌کاری سطح‌های امنیتی](medium/cve-2026-134967-learnpress-f3ddd0.md)
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
