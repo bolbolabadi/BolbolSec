@@ -175,6 +175,7 @@ Vulnerabilities
 - [CVE-2026-140991: Eclipse BaSyx Go Components ABAC bypass lets authenticated users slip past deny rules](medium/cve-2026-140991-eclipse-basyx-go-components-abac-bypass-lets-aut-5569c0.md)
 - [CVE-2026-141004: Missing Authorization Flaw in VillaTheme CURCY Woo-Multi-Currency](medium/cve-2026-141004-missing-authorization-flaw-in-villatheme-curcy-w-22df2b.md)
 - [CVE-2026-141012: Missing Authorization in CodePeople2 Sell Downloads](medium/cve-2026-141012-missing-authorization-in-codepeople2-sell-downlo-d994a4.md)
+- [CVE-2026-141024 Authentication Bypass Risk Identified in Advanced Google reCAPTCHA Before 5.43](medium/cve-2026-141024-authentication-bypass-risk-identified-in-advance-ef9864.md)
 - [CVE-2026-141045: Stored XSS Vulnerability in WP SYNTEX Polylang](medium/cve-2026-141045-stored-xss-vulnerability-in-wp-syntex-polylang-030e0a.md)
 - [CVE-2026-141069: FluentForm Basic XSS Allows Script Injection](medium/cve-2026-141069-fluentform-basic-xss-allows-script-injection-9d8fa0.md)
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
