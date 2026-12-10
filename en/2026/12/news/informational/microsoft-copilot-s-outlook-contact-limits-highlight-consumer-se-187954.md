@@ -46,6 +46,5 @@ Microsoft To Do adds a separate lifecycle lesson: a product can remain operation
 
 These reports do not amount to a security incident. The realistic risks are reduced productivity, operational disruption, and possible reliance on third-party migration tools. Any assessment of data-integrity or privacy consequences would require technical details that the source does not provide.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=microsoft-copilot-s-outlook-contact-limits-highlight-consumer-se-187954)
 
 #MicrosoftCopilot #MicrosoftOutlook #MicrosoftToDo #ProductLifecycle #DataPortability #ConsumerTechnology
