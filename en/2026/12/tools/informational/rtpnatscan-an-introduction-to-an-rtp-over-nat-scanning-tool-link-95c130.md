@@ -61,6 +61,5 @@ No comparison is established by the supplied context: there is no feature matrix
 
 The natural places to validate everything in this brief are the upstream GitHub repository, its release page, its issue tracker, and its README. Until those artifacts are inspected directly, descriptions of `rtpnatscan` should be regarded as preliminary.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=rtpnatscan-an-introduction-to-an-rtp-over-nat-scanning-tool-link-95c130)
 
 #rtpnatscan #RTP #NATTraversal #VoIPSecurity #SecurityTools #Sploitus
