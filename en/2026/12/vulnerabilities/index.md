@@ -71,6 +71,7 @@ Vulnerabilities
 - [CVE-2026-120768: dotCMS Legacy Translation Endpoint Leaks Metadata on Restricted Contentlets](medium/cve-2026-120768-dotcms-legacy-translation-endpoint-leaks-metadat-1e6147.md)
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
 - [CVE-2026-122025: Account Status Enumeration Through Timing Differences](medium/cve-2026-122025-account-status-enumeration-through-timing-differ-dca089.md)
+- [CVE-2026-122582: Use-After-Free in Windows DNS Enables Authenticated Remote Code Execution](medium/cve-2026-122582-use-after-free-in-windows-dns-enables-authentica-d507d2.md)
 - [CVE-2026-124056: Progress WhatsUp Gold Web Console Sessions Persist After Password Reset](medium/cve-2026-124056-progress-whatsup-gold-web-console-sessions-persi-5e4e5a.md)
 - [CVE-2026-124956: Improper Validation of BLE Commands on Logitech Room Devices Enables Request Forgery](medium/cve-2026-124956-improper-validation-of-ble-commands-on-logitech--4d9b0e.md)
 - [CVE-2026-125517: Race Condition in Windows Telephony Service Enables Local Privilege Elevation](medium/cve-2026-125517-race-condition-in-windows-telephony-service-enab-f61a3a.md)
