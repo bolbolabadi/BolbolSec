@@ -67,6 +67,5 @@ effective-waffle is the latest in a line of public sleep-encryption reference im
 
 - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-SUSMDT-EFFECTIVE-WAFFLE&utm_source=rss&utm_medium=rss
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=effective-waffle-a-new-threadpool-based-sleep-encryption-referen-2bcce6)
 
 #effective_waffle #sleep_encryption #EDR_evasion #Windows_threadpool #ROP #threat_intel
