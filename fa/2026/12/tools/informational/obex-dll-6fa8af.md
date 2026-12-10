@@ -152,6 +152,5 @@ Obex یک ابزار دووجهی است. همان قابلیتی که برای 
 
 این موارد را نباید بدون آزمون مستقل قطعی دانست.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=obex-dll-6fa8af)
 
 #Obex #DLLBlocking #AMSI #SecurityTesting #EDREvaluation #Cybersecurity
