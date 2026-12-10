@@ -65,6 +65,5 @@ That visibility is also why the tool should not be mistaken for a vulnerability 
 
 The source's use of command-line credentials also deserves attention. Although the documented command is a quick-start example rather than a recommendation for production use, embedding passwords in process arguments can expose secrets through process inspection, shell history, logging, or endpoint telemetry. Environment variables, protected credential inputs, or an equivalent secret-handling mechanism are safer operational choices, although those mechanisms are not detailed in the provided material.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=adalanche-turns-active-directory-acl-drift-into-a-visible-privil-42ae9c)
 
 #Adalanche #ActiveDirectory #ActiveDirectorySecurity #ACLAnalysis #PrivilegeEscalation #IdentitySecurity
