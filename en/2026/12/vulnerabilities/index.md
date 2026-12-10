@@ -510,6 +510,7 @@ Vulnerabilities
 - [CVE-2026-111057: Unauthenticated Terminal Access in Mercury 3.0.0–3.2.3](critical/cve-2026-111057-unauthenticated-terminal-access-in-mercury-3-0-0-8b3185.md)
 - [CVE-2026-114516: Etherpad Path Traversal Enables Unauthenticated Arbitrary File Read Below Version 2.3.0](critical/cve-2026-114516-etherpad-path-traversal-enables-unauthenticated--3463d8.md)
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
+- [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-142748: Critical Unauthenticated Code Injection Flaw Reported in Microsoft .NET Framework](critical/cve-2026-142748-critical-unauthenticated-code-injection-flaw-rep-cace6e.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
