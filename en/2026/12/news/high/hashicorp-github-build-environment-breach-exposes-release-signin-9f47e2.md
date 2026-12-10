@@ -88,6 +88,5 @@ The supplied source does not provide:
 - Evidence of cryptographic revocation of previously published artifacts.
 - A definitive list of attacker infrastructure or attribution.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=hashicorp-github-build-environment-breach-exposes-release-signin-9f47e2)
 
 #HashiCorp #Terraform #Vault #supply_chain #CICD_security #GitHub_Actions
