@@ -84,6 +84,5 @@ The central lesson is that vulnerability management and threat intelligence answ
 
 Its limits are equally important. The catalogue entry contains no evidence about any named weakness, so it cannot support claims about exploitability, affected versions, active exploitation, or blast radius. The feed should therefore be treated as a source of leads and hypotheses. Actionable risk emerges only after each underlying alert is validated against local inventory and telemetry. In automated workflows, preserving that distinction is essential: a repository descriptor must not inherit the severity of the alerts it may later contain.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=ncc-group-threat-intelligence-alerts-a-signal-source-not-a-stand-d6fb0b)
 
 #ThreatIntelligence #NCC_Group #VulnerabilityManagement #ThreatHunting #SecurityOperations #CyberSecurity
