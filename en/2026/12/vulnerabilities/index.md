@@ -368,6 +368,7 @@ Vulnerabilities
 - [CVE-2026-144823: Race Condition in gz-yami mall4j Order Cancellation and Stock Restoration](low/cve-2026-144823-race-condition-in-gz-yami-mall4j-order-cancellat-c1ab42.md)
 - [CVE-2026-145491: Argo CD Authorization Bypass Lets Repository Contributors Evade clusterResourceBlacklist via generateName Delete Hooks](low/cve-2026-145491-argo-cd-authorization-bypass-lets-repository-con-618465.md)
 - [CVE-2026-145577: SQLite Authorizer Bypass Allows Protected Data to Be Copied](low/cve-2026-145577-sqlite-authorizer-bypass-allows-protected-data-t-525c7d.md)
+- [CVE-2026-145802: Repowise Authorization Bypass Allows Cross-Repository Page Reads](low/cve-2026-145802-repowise-authorization-bypass-allows-cross-repos-0d806a.md)
 - [CVE-2026-145862: Reflected/Stored XSS in Edimax BR-6288ACL formFilter Handler](low/cve-2026-145862-reflected-stored-xss-in-edimax-br-6288acl-formfi-f919f3.md)
 - [CVE-2026-149214: ZipGenius X Console Extraction Weakens Windows SmartScreen Protection](low/cve-2026-149214-zipgenius-x-console-extraction-weakens-windows-s-a8d6a7.md)
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
