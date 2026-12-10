@@ -77,6 +77,5 @@ The clearest distinction is that Obfuscated SharpCollection does not claim to co
 
 That makes it more convenient for consumers who want prepared artifacts, but less transparent for reviewers who need to inspect source code and verify how each binary was produced. The obfuscation layer may also make unexpected behavior harder to identify during review. For reproducible assessment work, source-based inspection and independent compilation provide a stronger provenance model.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=obfuscated-sharpcollection-automated-builds-for-offensive-c-secu-6beb35)
 
 #ObfuscatedSharpCollection #SharpCollection #ActiveDirectory #PenetrationTesting #AzureDevOps #CybersecurityTools
