@@ -475,6 +475,7 @@ Vulnerabilities
 - [CVE-2026-143783: Linux Kernel Bluetooth L2CAP Credit-Ident Exhaustion Can Stall LE Channels](informational/cve-2026-143783-linux-kernel-bluetooth-l2cap-credit-ident-exhaus-8d05e3.md)
 - [CVE-2026-143789: Withdrawn CVE Record Carries No Actionable Security Content](informational/cve-2026-143789-withdrawn-cve-record-carries-no-actionable-secur-270017.md)
 - [CVE-2026-143790 Withdrawn: No Public Vulnerability Details Available](informational/cve-2026-143790-withdrawn-no-public-vulnerability-details-availa-56f90b.md)
+- [CVE-2026-147045: Mozilla WebRender Sandbox Escape Fixed in Firefox and Thunderbird](informational/cve-2026-147045-mozilla-webrender-sandbox-escape-fixed-in-firefo-cb945c.md)
 - [CVE-2026-147064: Sandbox Escape via XPCOM Boundary Condition Error in Firefox and Thunderbird](informational/cve-2026-147064-sandbox-escape-via-xpcom-boundary-condition-erro-0e82f0.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
 - [CVE-2026-58855: Confused-Deputy Permission Bypass in RemoteViews.java](informational/cve-2026-58855-confused-deputy-permission-bypass-in-remoteviews--1d1115.md)
