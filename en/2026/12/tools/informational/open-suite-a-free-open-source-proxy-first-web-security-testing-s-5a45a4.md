@@ -116,6 +116,5 @@ For teams that already standardize on ZAP, Open Suite offers a friendlier proxy-
 
 The repository lists standard community artifacts: `LICENSE`, `CONTRACT.md`, `CONTRIBUTING.md`, `CONTRIBUTORS.md`, `CREDITS.md`, `DEPENDENCIES.md`, `ROADMAP.md`, `SECURITY.md` and `.github/workflows`. With 779 commits at the time of capture and an explicit call for contributions ranging from one-line fixes to whole new features, the project shows active maintenance and welcomes external review.
 
-[Full story](https://bolbolabadi.ir/en/tool.php?slug=open-suite-a-free-open-source-proxy-first-web-security-testing-s-5a45a4)
 
 #open_suite #owasp_zap #intercepting_proxy #web_security #pentesting #appsec
