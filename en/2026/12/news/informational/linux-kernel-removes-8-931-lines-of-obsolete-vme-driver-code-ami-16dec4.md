@@ -74,6 +74,5 @@ That does not mean AI-assisted research lacks value. It means maintainers need s
 
 For the Linux kernel, the deeper lesson is that deletion can be a security control. Removing an unused driver eliminates both the code itself and the recurring administrative burden of disproving its relevance. Such changes should still be governed by compatibility testing, especially in industrial, laboratory, and legacy computing environments where long-lived equipment may depend on components that mainstream distributions no longer consider relevant.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=linux-kernel-removes-8-931-lines-of-obsolete-vme-driver-code-ami-16dec4)
 
 #Linux_Kernel #VME_Driver #AI_Security #Vulnerability_Management #Open_Source_Security #Code_Removal
