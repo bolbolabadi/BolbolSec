@@ -66,6 +66,5 @@
 
 ادعای دور زدن بیشتر EDR و AVها هنوز به آزمون مستقل نیاز دارد. با این حال، انتشار عمومی ابزار، احتمال استفاده آن در کمپین‌های واقعی را افزایش می‌دهد و نیازمند بازبینی فوری دفاع‌های مرتبط است.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=combine-harvester-lsass-callback-95472c)
 
 #Windows #LSASS #MiniDumpWriteDump #CredentialDumping #EDRBypass #CredentialGuard
