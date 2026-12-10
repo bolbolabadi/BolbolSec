@@ -46,6 +46,5 @@ The practical relevance is defensive: a structured configuration workflow may im
 
 Sysmon Modular's value is strongest in environments where telemetry policy already has clear ownership. Breaking configuration into modules creates opportunities for review, but it does not decide which events an organisation should collect. The harder policy questions remain: which endpoint roles need distinct treatment, which detections depend on particular fields, how long events should be retained, and what operational cost is acceptable? Teams that answer those questions explicitly are likely to gain more from modularity than those treating a generated profile as a turnkey security baseline.
 
-[Full story](http://127.0.0.1:8090/en/news-article.php?slug=sysmon-modular-turns-sysmon-configuration-into-a-managed-telemet-e566c8)
 
 #Sysmon #SysmonModular #SecurityTelemetry #WindowsSecurity #ThreatDetection #ConfigurationManagement
