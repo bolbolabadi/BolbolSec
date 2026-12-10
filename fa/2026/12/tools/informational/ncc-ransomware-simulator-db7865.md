@@ -155,6 +155,5 @@ NCC Ransomware Simulator یک ابزار دفاعی و پژوهشی برای ش�
 
 این پروژه یک هشدار آسیب‌پذیری نیست و شواهدی از CVE یا بهره‌برداری واقعی برای آن ارائه نشده است. ارزیابی امنیتی درست، تمرکز بر اجرای مجاز، ایزوله‌شدن، کمترین سطح دسترسی، پشتیبان‌گیری قابل‌اعتماد و پایش کامل فعالیت ابزار دارد.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=ncc-ransomware-simulator-db7865)
 
 #NCCRansomwareSimulator #RansomwareSimulation #IncidentResponse #CybersecurityTesting #SecurityAwareness
