@@ -151,6 +151,5 @@ Its lifecycle status is equally important. An archived utility may still functio
 - Monitor the integrity of the FWT binary, configuration, Sysmon pipeline, and reporting destinations.
 - Evaluate maintained alternatives when organizational requirements demand ongoing security support.
 
-[Full story](https://bolbolabadi.ir/en/writeup.php?slug=filewatchtower-fwt-sysmon-based-file-analysis-for-windows-securi-84598b)
 
 #FileWatchTower #FWT #Sysmon #SecurityAnalytics #SIEM #ThreatDetection
