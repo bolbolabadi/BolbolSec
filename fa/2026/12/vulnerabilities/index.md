@@ -318,6 +318,7 @@
 - [آسیب‌پذیری‌های تازه درایور psqlODBC؛ نشت داده و دستکاری فایل گزارش از مسیر محلی](medium/psqlodbc-9d96e8.md)
 - [چرخه بی‌پایان بوت ویندوز ۱۱ پس از به‌روزرسانی؛ بررسی درایور قدیمی PxHlpa64.sys](medium/pxhlpa64-sys-18104e.md)
 - [rclone و نشت توکن B2؛ وقتی یک redirect ساده، اعتبارنامه‌ات را لو می‌دهد](medium/rclone-b2-redirect-b9361d.md)
+- [افشای گذرواژه Redis در لاگ ممیزی Mattermost — بررسی CVE-2026-147478](medium/redis-mattermost-cve-2026-147478-a0e24d.md)
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
 - [آسیب‌پذیری SSRF در ModStartCMS پیش از ۱۰.۲.۰؛ شناسه CVE-2026-142698](medium/ssrf-modstartcms-cve-2026-142698-f90ca1.md)
 - [آسیب‌پذیری SSRF در pyLoad با شناسه CVE-2026-145664؛ پروب سرویس‌های داخلی از مسیر XDCC](medium/ssrf-pyload-cve-2026-145664-xdcc-dd9e6c.md)
