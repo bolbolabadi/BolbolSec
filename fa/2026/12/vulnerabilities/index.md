@@ -171,6 +171,7 @@
 - [CVE-2026-140991؛ دور زدن سطح‌بندی دسترسی در Eclipse BaSyx Go Components](medium/cve-2026-140991-eclipse-basyx-go-components-b1b72a.md)
 - [CVE-2026-141004؛ کنترل دسترسی ناقص در CURCY – WooCommerce Multi Currency](medium/cve-2026-141004-curcy-woocommerce-multi-currency-a5f34b.md)
 - [CVE-2026-141012؛ کنترل دسترسی ناقص در افزونه CodePeople2 Sell Downloads](medium/cve-2026-141012-codepeople2-sell-downloads-2431ae.md)
+- [CVE-2026-141024؛ دور زدن احراز هویت در Advanced Google reCAPTCHA](medium/cve-2026-141024-advanced-google-recaptcha-f6407e.md)
 - [CVE-2026-141045؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در WP SYNTEX Polylang polylang](medium/cve-2026-141045-wp-syntex-polylang-polylang-c99850.md)
 - [CVE-2026-141069: اسکریپت‌نویسی بین‌سایتی در WP ManageNinja LLC FluentForm fluentform](medium/cve-2026-141069-wp-manageninja-llc-fluentform-fluentform-6b734b.md)
 - [CVE-2026-141085: آسیب‌پذیری کنترل دسترسی معیوب در افزونه Mail Mint وردپرس](medium/cve-2026-141085-mail-mint-f663c8.md)
