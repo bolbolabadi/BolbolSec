@@ -93,6 +93,5 @@ A clean detection run with a `.txt` probe that is retrievable from `/media/slide
 
 The article is based on a third-party exploit publication tagged with a future-dated timestamp (`2026-12-02 18:22:14.000`) and an internal editorial risk rating of `informational` with `no vulnerability records linked`. That rating reflects limitations in the supplied intelligence feed, not a reduction in the technical severity of the behavior. The CVSS vector, the missing `int` cast, the documented public path, and the published exploit script are all consistent with a critical unauthenticated upload primitive.
 
-[Full story](http://127.0.0.1:8090/en/writeup.php?slug=critical-unauthenticated-file-upload-in-melis-platform-melis-cms-4d346d)
 
 #CVE-2025-10353 #Melis_Platform #Unrestricted_File_Upload #Remote_Code_Execution #PHP #Vulnerability_Management
