@@ -449,6 +449,7 @@ Vulnerabilities
 - [CVE-2026-143790 Withdrawn: No Public Vulnerability Details Available](informational/cve-2026-143790-withdrawn-no-public-vulnerability-details-availa-56f90b.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
 - [CVE-2026-58855: Confused-Deputy Permission Bypass in RemoteViews.java](informational/cve-2026-58855-confused-deputy-permission-bypass-in-remoteviews--1d1115.md)
+- [CVE-2026-5945: Information Disclosure Across Privilege Levels on Arm C1-Pro](informational/cve-2026-5945-information-disclosure-across-privilege-levels-on--5bb9d9.md)
 - [CVE-2026-68608: Missing Bounds Check in WLAN Component Enables Local Privilege Escalation](informational/cve-2026-68608-missing-bounds-check-in-wlan-component-enables-lo-959a5e.md)
 - [CVE-2026-79932 Reserved with No Public Vulnerability Details](informational/cve-2026-79932-reserved-with-no-public-vulnerability-details-405ea6.md)
 - [CVE-2026-79933 Reserved Without Public Technical Details](informational/cve-2026-79933-reserved-without-public-technical-details-8b2072.md)
