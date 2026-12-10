@@ -271,6 +271,7 @@ Vulnerabilities
 - [CVE-2026-147019: Authorization Confusion in MISP Galaxy Edit Endpoints Lets Privileged Users Rewrite Out-of-Scope Records](medium/cve-2026-147019-authorization-confusion-in-misp-galaxy-edit-endp-e170be.md)
 - [CVE-2026-147266: MISP Exposes Authentication Secrets in APIs and Logs](medium/cve-2026-147266-misp-exposes-authentication-secrets-in-apis-and--2c0ce6.md)
 - [CVE-2026-147274: ProcessWire Front-End Editors Can Read Restricted Field Values](medium/cve-2026-147274-processwire-front-end-editors-can-read-restricte-f647de.md)
+- [CVE-2026-147478: Mattermost Audit Logs Leak Redis Passwords in Plaintext](medium/cve-2026-147478-mattermost-audit-logs-leak-redis-passwords-in-pl-a99558.md)
 - [CVE-2026-148821: Code Injection Risk in Extend Themes Kubio AI Page Builder](medium/cve-2026-148821-code-injection-risk-in-extend-themes-kubio-ai-pa-b7d14a.md)
 - [CVE-2026-149100: Lowcoder authorization bypass exposes cross-organization datasource schemas](medium/cve-2026-149100-lowcoder-authorization-bypass-exposes-cross-orga-f73e48.md)
 - [CVE-2026-149162: Navidrome jukeboxControl Exposes Restricted Library Metadata](medium/cve-2026-149162-navidrome-jukeboxcontrol-exposes-restricted-libr-65281a.md)
