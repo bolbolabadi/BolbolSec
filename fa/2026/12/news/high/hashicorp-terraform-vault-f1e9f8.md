@@ -119,6 +119,5 @@ HashiCorp پس از آشکار شدن رخداد، به کاربران توصی�
 
 مهم‌ترین ریسک عملیاتی، دریافت خودکار نسخه‌های شناور و اعتماد بیش از حد به کانال رسمی است. تعلیق ارتقای خودکار، تثبیت نسخه‌ها، بازبینی checksum و گزارش‌های pipeline و پی‌گیری چرخش credentialها، مهم‌ترین کنترل‌های این مرحله هستند.
 
-[متن کامل](https://bolbolabadi.ir/fa/news-article.php?slug=hashicorp-terraform-vault-f1e9f8)
 
 #HashiCorp #Terraform #Vault #حمله_زنجیره_تأمین #نفوذGitHub #امنیتCI/CD
