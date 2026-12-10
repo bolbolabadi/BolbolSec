@@ -95,6 +95,5 @@ The broader tooling landscape divides into categories, and subjack sits in the m
 
 A practical pattern is to enumerate broadly, then narrow with subjack, then verify by hand. Use `subfinder` or an asset list to produce candidate hostnames, pipe them into subjack with the takeover-specific flags enabled for the asset types you care about, output JSON, and then confirm each candidate by resolving the record, checking the provider fingerprint, checking registration status through RDAP, and verifying whether the provider would actually honour a new claim. Cloud providers may impose registration, account, billing or organization-verification requirements that make a hijack impractical even when a resource looks claimable.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=subjack-dns-takeover-scanner-for-cname-ns-mx-spf-and-axfr-exposu-9b2bca)
 
 #subjack #DNSTakeover #PenetrationTesting #CybersecurityTools #CloudSecurity #DNS
