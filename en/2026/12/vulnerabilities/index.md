@@ -102,6 +102,7 @@ Vulnerabilities
 - [CVE-2026-132104: Timing-Based Account Enumeration in dotCMS Forgot-Password API](medium/cve-2026-132104-timing-based-account-enumeration-in-dotcms-forgo-3bb3fd.md)
 - [CVE-2026-132105: dotCMS $crypt Authorization Flaw Exposes Company-Key Secrets](medium/cve-2026-132105-dotcms-crypt-authorization-flaw-exposes-company--8f82c1.md)
 - [CVE-2026-132114: dotCMS Workflow Schemes Users Can Read the Company Encryption Key](medium/cve-2026-132114-dotcms-workflow-schemes-users-can-read-the-compa-1086e2.md)
+- [CVE-2026-132187: Unauthenticated Polling of /cgi-bin/wifi-quickstart-complete Knocks SmartOS Wireless Interface Offline](medium/cve-2026-132187-unauthenticated-polling-of-cgi-bin-wifi-quicksta-6b1c1b.md)
 - [CVE-2026-133731: Apache OFBiz MimeTypeHtmlTemplate Flaw Enables Local File Reads and Template Execution](medium/cve-2026-133731-apache-ofbiz-mimetypehtmltemplate-flaw-enables-l-f646db.md)
 - [CVE-2026-133936: LatePoint Authorization Bypass Enables Customer Account Takeover](medium/cve-2026-133936-latepoint-authorization-bypass-enables-customer--55d7df.md)
 - [CVE-2026-134940: Sensitive Data Exposure in Arraytics Booktics](medium/cve-2026-134940-sensitive-data-exposure-in-arraytics-booktics-82d959.md)
