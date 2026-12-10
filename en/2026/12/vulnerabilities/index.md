@@ -520,6 +520,7 @@ Vulnerabilities
 - [CVE-2026-143601: Linux Kernel GPIO Flag Update Race Can Lose Concurrent Changes](informational/cve-2026-143601-linux-kernel-gpio-flag-update-race-can-lose-conc-3f6b20.md)
 - [CVE-2026-143658: Linux Kernel drm/xe DMA-BUF Export Accounting Flaw Leaves Allocation Charges With the Importer](informational/cve-2026-143658-linux-kernel-drm-xe-dma-buf-export-accounting-fl-4e1db5.md)
 - [CVE-2026-143676: Linux Kernel TCP MSG_ZEROCOPY Append Can Drive Forward Memory Negative](informational/cve-2026-143676-linux-kernel-tcp-msg-zerocopy-append-can-drive-f-84d595.md)
+- [CVE-2026-143678: Linux Kernel sockmap Reference Leak in sk_psock_backlog()](informational/cve-2026-143678-linux-kernel-sockmap-reference-leak-in-sk-psock--42bbe8.md)
 - [CVE-2026-143684: Linux Kernel BPF Loads Read Uninitialized Network Header Data](informational/cve-2026-143684-linux-kernel-bpf-loads-read-uninitialized-networ-d2905e.md)
 - [CVE-2026-143712: Linux systemport DIM Recovery Flaw](informational/cve-2026-143712-linux-systemport-dim-recovery-flaw-7d3091.md)
 - [CVE-2026-143734: Linux TUN Zerocopy Descriptor Leak Can Hang vhost-net Teardown](informational/cve-2026-143734-linux-tun-zerocopy-descriptor-leak-can-hang-vhos-2b28a9.md)
