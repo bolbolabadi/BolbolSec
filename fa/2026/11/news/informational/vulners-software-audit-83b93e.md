@@ -87,6 +87,5 @@
 
 ارزیابی مناسب، `informational` با اطمینان بالا است. ارزش اصلی ابزار در کشف ناسازگاری نسخه‌ها و کمک به برنامه وصله امنیتی دیده می‌شود. ریسک اصلی آن نیز به مدیریت کلید API، حفاظت از داده خروجی و تفسیر محتاطانه نتایج CPE برمی‌گردد.
 
-[متن کامل](https://bolbolabadi.ir/fa/news-article.php?slug=vulners-software-audit-83b93e)
 
 #VulnersSoftwareAudit #VulnerabilityManagement #CPE #SecurityAudit #PatchManagement #ThreatIntelligence
