@@ -106,6 +106,5 @@ This is a social-engineering-led delivery operation, not a software vulnerabilit
 
 The real-world impact can nevertheless be severe because a successful payload can open a privileged, persistent access channel on the victim’s computer. Exposure then depends on the user’s account privileges, endpoint controls, credential hygiene, segmentation, persistence mechanisms, and any subsequent malware deployment.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=fake-adobe-update-emails-deploy-remote-access-trojans-at-scale-0a8410)
 
 #AdobePhishing #ScreenConnect #RemoteAccessTrojan #PhishingCampaign #RATMalware #CyberSecurity
