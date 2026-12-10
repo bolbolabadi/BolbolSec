@@ -86,6 +86,5 @@ ObfuscatedSharpCollection یک بسته خودکار از ابزار‌های ا
 
 ریشه اصلی ریسک، خود قابلیت‌های ابزار نیست. انتشار شبانه باینری‌های مبهم‌سازی‌شده، نبود بررسی چرخه‌ای و استفاده نسنجیده در محیط واقعی، احتمال اجرای ناخواسته را افزایش می‌دهد. ارزیابی `informational` تن‌ها درباره وضعیت رکورد آسیب‌پذیری منبع صدق می‌کند و شدت عملیاتی ابزار‌ها را نشان نمی‌دهد.
 
-[متن کامل](http://127.0.0.1:8090/cice-sync.php/fa/tool.php?slug=obfuscatedsharpcollection-c-active-directory-84880a)
 
 #ObfuscatedSharpCollection #ابزارهای_امنیتی #ActiveDirectory #تست_نفوذ #AzureDevOps
