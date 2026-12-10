@@ -86,6 +86,5 @@ That precision must be balanced against the moving nature of package intelligenc
 
 The broader security lesson is that dependency installation must be treated as executable activity. Lifecycle scripts run with the ambient authority of developers and automation systems, so package detection belongs alongside constrained execution environments, least-privilege credentials, restricted cloud metadata access, and controlled GitHub Actions runners.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=orenpmguard-2-0-0-expands-detection-for-shai-hulud-npm-supply-ch-aadd26)
 
 #npm #ShaiHulud #SoftwareSupplyChain #PackageScanning #npmSecurity
