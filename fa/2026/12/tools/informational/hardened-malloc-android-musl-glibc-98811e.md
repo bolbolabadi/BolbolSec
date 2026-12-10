@@ -158,6 +158,5 @@
 
 با این حال، جایگزینی allocator ممکن است سازگاری برنامه و عملکرد را تغییر دهد. پشتیبانی `64-bit`، محدودیت ادغام در `glibc` و نیاز به انتخاب وابستگی‌های پشتیبانی‌شده را باید در ارزیابی لحاظ کرد.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=hardened-malloc-android-musl-glibc-98811e)
 
 #hardened_malloc #memory_security #heap_exploitation #Android_security #malware_analysis
