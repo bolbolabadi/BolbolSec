@@ -68,6 +68,5 @@ https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-NCCGROUP-IODIDE&utm_source
 
 It should be treated as a repository pointer and project summary, not as evidence of a successful exploit.
 
-[Full story](http://127.0.0.1:8090/cice-sync.php/en/tool.php?slug=iodide-review-open-source-ios-debugging-and-disassembly-environm-21e8e1)
 
 #IODIDE #ReverseEngineering #CybersecurityTools #IOSSecurity #Disassembler #Debugging
