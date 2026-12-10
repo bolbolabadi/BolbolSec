@@ -72,6 +72,5 @@ Monitoring should focus on repeated enumeration attempts, sudden increases in SI
 
 Mr.SIP is best classified as dual-use offensive tooling with reconnaissance, account-enumeration, and denial-of-service-simulation capabilities. Based on the supplied evidence, the appropriate vulnerability severity is **informational** because no specific product defect, affected version, or verified exploitation event is identified. That classification does not imply that the tool is harmless: unauthorized scanning may disclose infrastructure and accounts, while traffic generation can create meaningful operational disruption against reachable and insufficiently protected systems.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=mr-sip-exposes-the-operational-risks-of-dual-use-sip-security-to-da7d14)
 
 #MrSIP #SIP_Security #VoIP_Security #Dual_Use_Tooling #CyberSecurity
