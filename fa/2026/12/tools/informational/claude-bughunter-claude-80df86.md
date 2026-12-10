@@ -65,6 +65,5 @@ Claude-BugHunter در حال حاضر یک برچسب برای ادعایی بر
 
 برای بررسی چنین رخدادی، باید usage logs، صورت‌حساب، کلید‌های API و زمان‌بندی مصرف حفظ و مستند شوند. حذف زودهنگام این شواهد ممکن است تشخیص فنی و پاسخ به رخداد را دشوار کند.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=claude-bughunter-claude-80df86)
 
 #ClaudeBugHunter #ClaudeOpus #APISecurity #CloudSecurity #ThreatIntelligence
