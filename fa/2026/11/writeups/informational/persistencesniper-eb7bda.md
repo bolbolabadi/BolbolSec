@@ -80,6 +80,5 @@ PersistenceSniper یک ماژول دفاعی برای پیدا کردن سازو
 
 این خوشه آسیب‌پذیری یا اکسپلویت قابل بهره‌برداری را نشان نمی‌دهد. شدت آن informational است و خطر اصلی، اجرای کد و مدیریت صحیح خروجی‌ها در فرایند امنیتی است.
 
-[متن کامل](https://bolbolabadi.ir/fa/writeup.php?slug=persistencesniper-eb7bda)
 
 #PersistenceSniper #PowerShell #WindowsSecurity #PersistenceDetection #IncidentResponse #BlueTeam
