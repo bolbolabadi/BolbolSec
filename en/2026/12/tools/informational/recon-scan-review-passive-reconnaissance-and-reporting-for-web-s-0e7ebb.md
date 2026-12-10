@@ -211,6 +211,5 @@ Recon-Scan is a practical open-source platform for passive web reconnaissance, m
 
 Its scope should be understood precisely: it gathers observable signals and organizes them for review, but does not perform active exploitation or prove that a finding can be abused. For internal exposure monitoring and reporting, it offers a convenient foundation that can be tightened with authentication, provider controls, network policy, and careful configuration review.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=recon-scan-review-passive-reconnaissance-and-reporting-for-web-s-0e7ebb)
 
 #ReconScan #Passive_Reconnaissance #Web_Security #Security_Automation #FastAPI
