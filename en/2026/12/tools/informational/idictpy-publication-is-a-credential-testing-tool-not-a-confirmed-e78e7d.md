@@ -80,6 +80,5 @@ These controls reduce the consequences of credential abuse but are not evidence-
 
 **Severity: informational.** The supplied material shows neither a confirmed product weakness nor a validated compromise path. The tool's thematic relevance to account abuse does not increase its severity without evidence of successful operation, active exploitation, broad targeting, or material victim impact.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=idictpy-publication-is-a-credential-testing-tool-not-a-confirmed-e78e7d)
 
 #Apple_ID #Credential_Abuse #Cybersecurity #Threat_Intelligence #Account_Security
