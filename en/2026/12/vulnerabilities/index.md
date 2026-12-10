@@ -296,6 +296,7 @@ Vulnerabilities
 - [CVE-2026-148863: OpenEMR Track Anything Authorization Flaw Lets Any Authenticated User Reshape Shared Clinical Definitions](medium/cve-2026-148863-openemr-track-anything-authorization-flaw-lets-a-7af381.md)
 - [CVE-2026-149100: Lowcoder authorization bypass exposes cross-organization datasource schemas](medium/cve-2026-149100-lowcoder-authorization-bypass-exposes-cross-orga-f73e48.md)
 - [CVE-2026-149162: Navidrome jukeboxControl Exposes Restricted Library Metadata](medium/cve-2026-149162-navidrome-jukeboxcontrol-exposes-restricted-libr-65281a.md)
+- [CVE-2026-149448: Authenticated Second-Order SQL Injection Disrupts NocoDB Queries](medium/cve-2026-149448-authenticated-second-order-sql-injection-disrupt-f16cb5.md)
 - [CVE-2026-149488: Admidio Profile Module Leaks Hidden Role Memberships to Authenticated Users](medium/cve-2026-149488-admidio-profile-module-leaks-hidden-role-members-4bfa8c.md)
 - [CVE-2026-149691: radare2 Project Notes Flaw Lets Crafted .zrp Archives Reach Files Outside dir.projects](medium/cve-2026-149691-radare2-project-notes-flaw-lets-crafted-zrp-arch-c07a64.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
