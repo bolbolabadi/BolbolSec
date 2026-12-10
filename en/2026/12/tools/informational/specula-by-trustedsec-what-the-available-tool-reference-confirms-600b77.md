@@ -60,6 +60,5 @@ For security teams evaluating the tool, the upstream project itself is the appro
 
 The appropriate risk classification is informational. The source describes a tool reference but contains no evidence that Specula itself has a vulnerability or that users are materially affected.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=specula-by-trustedsec-what-the-available-tool-reference-confirms-600b77)
 
 #Specula #TrustedSec #OffensiveSecurity #ExploitTools #CybersecurityTools
