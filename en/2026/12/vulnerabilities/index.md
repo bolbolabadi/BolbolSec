@@ -375,6 +375,7 @@ Vulnerabilities
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
 - [CVE-2026-59439: Spring Cloud Function Unbounded JSON Array Consumption](low/cve-2026-59439-spring-cloud-function-unbounded-json-array-consum-d818eb.md)
 - [CVE-2026-59441: Package-Prefix Trust Weakness Enables Subpackage Deserialization in Spring Cloud Stream's Kafka Binder](low/cve-2026-59441-package-prefix-trust-weakness-enables-subpackage--ff4687.md)
+- [CVE-2026-77571: OrangeHRM Race Condition Can Corrupt Attendance Records](low/cve-2026-77571-orangehrm-race-condition-can-corrupt-attendance-r-c12123.md)
 - [CVE-2026-81134: Argument Injection in Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81134-argument-injection-in-dell-secure-connect-gateway-4eb68e.md)
 - [CVE-2026-81222: Dell Secure Connect Gateway Virtual Edition Improper Certificate Validation](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-impro-da564e.md)
 - [CVE-2026-88713: SSRF in vexa.ai Vexa Exposes Deployment-Internal Hosts Below 0.12.27](low/cve-2026-88713-ssrf-in-vexa-ai-vexa-exposes-deployment-internal--a48bae.md)
