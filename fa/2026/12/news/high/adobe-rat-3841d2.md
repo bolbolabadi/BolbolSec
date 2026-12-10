@@ -132,6 +132,5 @@ ConnectWise RAT نام‌گذاری Cofense برای ScreenConnect است. ای�
 
 راهبرد اصلی دفاع، مدیریت سختگیرانه ابزار‌های دسترسی از راه دور و قطع مسیر نصب نرم‌افزار از داخل ایمیل است.
 
-[متن کامل](https://bolbolabadi.ir/fa/news-article.php?slug=adobe-rat-3841d2)
 
 #Adobe #ConnectWiseRAT #ScreenConnect #فیشینگ #بدافزار #دسترسی_از_راه_دور
