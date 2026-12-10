@@ -106,6 +106,5 @@ Useful safeguards include:
 
 The same capabilities make operational controls important. A tool that can export extensive directory metadata and expose attack paths over TCP/9389 should be governed as sensitive administrative software and deployed only within clearly authorized assessment workflows.
 
-[Full story](http://127.0.0.1:8090/cice-sync.php/en/tool.php?slug=adit-review-read-only-active-directory-reconnaissance-and-audit--cbc4fb)
 
 #adit #Active_Directory #ADWS #Cybersecurity_Tools #Security_Auditing #Identity_Security
