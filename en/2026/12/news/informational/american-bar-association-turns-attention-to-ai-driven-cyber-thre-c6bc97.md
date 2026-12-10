@@ -28,6 +28,5 @@ A re-fetch of the original source is required before any technical detail, mitig
 
 The reliability of the title — that the ABA is positioning itself around AI-driven attacks — is plausible given the regulatory and reputational attention the legal sector has received in recent reporting cycles on deepfake-enabled fraud. Whether the underlying reporting confirms a specific ABA program, policy statement, incident response, or membership advisory remains to be verified once the source is accessible.
 
-[Full story](https://bolbolabadi.ir/en/news-article.php?slug=american-bar-association-turns-attention-to-ai-driven-cyber-thre-c6bc97)
 
 #AI_threats #Legal_industry #Cyber_attacks #Phishing #Law_firm_security
