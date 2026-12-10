@@ -534,6 +534,7 @@ Vulnerabilities
 - [CVE-2026-58855: Confused-Deputy Permission Bypass in RemoteViews.java](informational/cve-2026-58855-confused-deputy-permission-bypass-in-remoteviews--1d1115.md)
 - [CVE-2026-5945: Information Disclosure Across Privilege Levels on Arm C1-Pro](informational/cve-2026-5945-information-disclosure-across-privilege-levels-on--5bb9d9.md)
 - [CVE-2026-68608: Missing Bounds Check in WLAN Component Enables Local Privilege Escalation](informational/cve-2026-68608-missing-bounds-check-in-wlan-component-enables-lo-959a5e.md)
+- [CVE-2026-77527: DevGuard Dependency-Proxy Cooldown Bypass via Configuration Validation Gap](informational/cve-2026-77527-devguard-dependency-proxy-cooldown-bypass-via-con-f2406b.md)
 - [CVE-2026-79925 Reserved as Technical Details Await Disclosure](informational/cve-2026-79925-reserved-as-technical-details-await-disclosure-650606.md)
 - [CVE-2026-79927 Remains an Informational Placeholder Pending Disclosure](informational/cve-2026-79927-remains-an-informational-placeholder-pending-disc-6e567f.md)
 - [CVE-2026-79932 Reserved with No Public Vulnerability Details](informational/cve-2026-79932-reserved-with-no-public-vulnerability-details-405ea6.md)
