@@ -92,6 +92,5 @@
 
 dex به دلیل نقشش در OpenID Connect و ارتباط با Kubernetes و AWS STS، جایگاه حساسی در زیرساخت دارد. با این حال، ارزیابی فعلی باید **informational** بم‌اند تا زمانی که جزئیات فنی، نسخه‌های آسیب‌پذیر یا شواهد بهره‌برداری ارائه شود.
 
-[متن کامل](http://127.0.0.1:8090/fa/news-article.php?slug=dex-194b6e)
 
 #dex #OpenIDConnect #OAuth2 #احرازهویت #امنیت_هویت #Kubernetes
