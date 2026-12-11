@@ -212,6 +212,7 @@
 - [CVE-2026-16012؛ دور زدن کنترل‌های امنیتی در ABB Ability™ Edgenius](high/cve-2026-16012-abb-ability-edgenius-684726.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
 - [CVE-2026-28670: بررسی دور زدن مجوز و ارتقای امتیازات محلی](high/cve-2026-28670-fc2046.md)
+- [CVE-2026-45530؛ بررسی دور زدن سطح دسترسی در ParseManifest](high/cve-2026-45530-parsemanifest-6a08ac.md)
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
 - [CVE-2026-47799؛ نوشتن فایل دلخواه در Salt از مسیر cache](high/cve-2026-47799-salt-cache-ab883a.md)
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
