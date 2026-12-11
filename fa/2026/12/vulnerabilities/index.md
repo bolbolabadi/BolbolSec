@@ -232,6 +232,7 @@
 - [CVE-2026-142198؛ خطر خرابی سرویس در NCalc پیش از نسخه 7.6.0](high/cve-2026-142198-ncalc-7-6-0-ebd1c0.md)
 - [CVE-2026-142320؛ حذف و دسترسی غیرمجاز به فایل‌ها در Palmr](high/cve-2026-142320-palmr-7263cf.md)
 - [CVE-2026-142333؛ عبور از سطح‌بندی دسترسی در Palmr و خطر حذف یا دانلود فایل‌های دیگران](high/cve-2026-142333-palmr-0f9501.md)
+- [آسیب‌پذیری CVE-2026-142351 در روتر‌های InHand Networks: تزریق دستور سیستم‌عامل از مسیر شماره سریال](high/cve-2026-142351-inhand-networks-32949a.md)
 - [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
