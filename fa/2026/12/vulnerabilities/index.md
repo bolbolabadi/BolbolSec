@@ -83,6 +83,7 @@
 - [CVE-2026-137933؛ اجرای فرمان از طریق workspace در Language Servers for AWS](high/cve-2026-137933-workspace-language-servers-for-aws-a77dc6.md)
 - [CVE-2026-138017؛ تزریق کد در Adobe Acrobat Reader و خطر اجرای کد هنگام باز کردن فایل مخرب](high/cve-2026-138017-adobe-acrobat-reader-98f8a5.md)
 - [CVE-2026-138022: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-138022-adobe-acrobat-reader-3e21d2.md)
+- [CVE-2026-138057؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Jeg Kit for Elementor](high/cve-2026-138057-jeg-kit-for-elementor-ab6072.md)
 - [CVE-2026-138111؛ کنترل سطح‌بندی دسترسی در Armur-Ai Pentest-Swarm-AI](high/cve-2026-138111-armur-ai-pentest-swarm-ai-eb8c75.md)
 - [CVE-2026-138239؛ تخصیص انبوه فیلد‌های حساس در افزونه TCA API](high/cve-2026-138239-tca-api-dad1c8.md)
 - [CVE-2026-138251: پیمایش مسیر در افزونه Media Upload افزونه‌های TYPO3 — نوشتن فایل و حذف بازگشتی](high/cve-2026-138251-media-upload-typo3-2f4431.md)
