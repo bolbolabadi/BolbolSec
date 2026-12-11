@@ -6,6 +6,7 @@
 
 - [CVE-2026-138335: آسیب‌پذیری path traversal در cshum imagor](high/cve-2026-138335-path-traversal-cshum-imagor-31650f.md)
 - [CVE-2026-139990: تزریق SQL بدون احراز هویت در GLPI و خطر افشای داده](high/cve-2026-139990-sql-glpi-2a4ba0.md)
+- [CVE-2026-81060؛ پیمایش مسیر محلی در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81060-dell-secure-connect-gateway-virtual-edition-978eee.md)
 - [فرار از محیط محدود‌شده در Ghostscript: تهدید اجرای کد از راه دور هنگام پردازش فایل‌های بارگذاری‌شده](high/ghostscript-126bfd.md)
 - [آسیب‌پذیری اجرای کد از راه دور در iTerm2 با نمایش فایل‌های ساختگی](high/iterm2-4c902c.md)
 - [تزریق SQL در WHMCS؛ خطر افشای داده مشتریان و هش رمز مدیران بدون نیاز به ورود](high/sql-whmcs-3c3780.md)
