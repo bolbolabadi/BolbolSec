@@ -99,6 +99,7 @@
 - [افشای محتوای محدود در dotCMS با CVE-2026-121987](high/dotcms-cve-2026-121987-db144c.md)
 - [آسیب‌پذیری تزریق SQL در modified eCommerce Shopsoftware — CVE-2026-144611](high/sql-modified-ecommerce-shopsoftware-cve-2026-144611-0ebf08.md)
 - [دور زدن حفاظت SSRF در کتابخانه curl_cffi؛ شناسه CVE-2026-144579](high/ssrf-curl-cffi-cve-2026-144579-d02792.md)
+- [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122706](high/windows-autopilot-cve-2026-122706-7c5208.md)
 
 ## متوسط
 
