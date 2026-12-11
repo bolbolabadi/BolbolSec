@@ -5,6 +5,7 @@
 ## بحرانی
 
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
+- [CVE-2026-102498: آسیب‌پذیری FreeIPA که به مهاجم راه دور، ارتقای امتیازات کامل می‌دهد](high/cve-2026-102498-freeipa-d0b247.md)
 - [CVE-2026-105519: آسیب‌پذیری اجرای کد از راه دور در Microsoft IIS](high/cve-2026-105519-microsoft-iis-eb7f21.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
