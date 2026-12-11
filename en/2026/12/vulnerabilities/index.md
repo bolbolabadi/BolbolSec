@@ -74,6 +74,7 @@ Vulnerabilities
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
+- [CVE-2026-141014: Stored XSS Flaw in EWWW Image Optimizer Patched in Version 8.9.3](high/cve-2026-141014-stored-xss-flaw-in-ewww-image-optimizer-patched--9ba9b4.md)
 - [CVE-2026-141087: High-Severity CSRF Flaw in WPFunnels Team Mail Mint](high/cve-2026-141087-high-severity-csrf-flaw-in-wpfunnels-team-mail-m-8e4b73.md)
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
 - [CVE-2026-141340: dRep OS Command Injection via Crafted Genome File Names in ANImf](high/cve-2026-141340-drep-os-command-injection-via-crafted-genome-fil-5e7c76.md)
