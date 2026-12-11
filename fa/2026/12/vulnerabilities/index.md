@@ -168,6 +168,7 @@
 - [CVE-2026-141311؛ نوشتن فایل خارج از مسیر مجاز در Zr.Admin.NET](high/cve-2026-141311-zr-admin-net-eea7ed.md)
 - [CVE-2026-141336: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در وب‌هوک PHP Censor و سرقت نشست مدیر](high/cve-2026-141336-php-censor-3a3ae7.md)
 - [CVE-2026-141340؛ تزریق فرمان سیستمعامل در dRep با نام فایل ژنوم](high/cve-2026-141340-drep-29caaf.md)
+- [CVE-2026-141428؛ خطر اجرای اسکریپت در افزونه Essential Real Estate وردپرس](high/cve-2026-141428-essential-real-estate-6ef83d.md)
 - [CVE-2026-141576؛ سرریز بافر در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141576-microsoft-graphics-component-43f088.md)
 - [CVE-2026-141578: سرریز بافر در مؤلفه گرافیکی مایکروسافت و اجرای کد محلی](high/cve-2026-141578-9e68c3.md)
 - [CVE-2026-141579؛ ارجاع اشاره‌گر تهی در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141579-microsoft-graphics-component-5cb7c0.md)
