@@ -69,6 +69,7 @@ Vulnerabilities
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
 - [CVE-2026-95465: Android Edge TPU Kernel Logic Flaw Enables Local Privilege Escalation](high/cve-2026-95465-android-edge-tpu-kernel-logic-flaw-enables-local--520c39.md)
+- [Path Traversal in MONAI Bundle Downloader Allows Arbitrary File Overwrites (CVE-2026-145083)](high/path-traversal-in-monai-bundle-downloader-allows-arbitrary-file--3bf924.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
 
 ## Medium
