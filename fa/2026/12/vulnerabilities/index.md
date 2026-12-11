@@ -23,6 +23,7 @@
 - [CVE-2026-119355؛ افشای اطلاعات حساس در IBM Concert بر اثر رمزنگاری ضعیف](high/cve-2026-119355-ibm-concert-9f70a2.md)
 - [CVE-2026-120601: اجرای فرمان با دسترسی Elevated در IBM Langflow OSS](high/cve-2026-120601-elevated-ibm-langflow-oss-9c8dba.md)
 - [CVE-2026-120667؛ نوشتن خارج از محدوده در OpenSSL هنگام رمزگذاری دوباره اشیای DER](high/cve-2026-120667-openssl-der-8906f3.md)
+- [CVE-2026-120972؛ سوءاستفاده از نشست SMB در Samba روی Red Hat Enterprise Linux 10](high/cve-2026-120972-smb-samba-red-hat-enterprise-linux-10-22aa32.md)
 - [CVE-2026-121807؛ کنترل مصرف حافظه در انتقال‌های Socket در phoenixframework phoenix](high/cve-2026-121807-socket-phoenixframework-phoenix-3a1bc6.md)
 - [CVE-2026-121834: تزریق فرمان در IBM AIX و VIOS با امتیاز ۷.۸](high/cve-2026-121834-ibm-aix-vios-b13dbb.md)
 - [CVE-2026-121883: جاوا‌سازی غیرقابل اعتماد در Apache Camel Netty](high/cve-2026-121883-apache-camel-netty-bc00dc.md)
