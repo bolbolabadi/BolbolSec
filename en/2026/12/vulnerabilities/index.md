@@ -179,6 +179,7 @@ Vulnerabilities
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
 - [CVE-2026-109419: Stack-Based Buffer Overflow in Advantech WISE-6610 EdgeLink WebService](medium/cve-2026-109419-stack-based-buffer-overflow-in-advantech-wise-66-d965e7.md)
 - [CVE-2026-109845: Unauthenticated Denial-of-Service Flaw in Guardian Air WPA Handshake Handling](medium/cve-2026-109845-unauthenticated-denial-of-service-flaw-in-guardi-a0a2f5.md)
+- [CVE-2026-110175: Zephyr Bluetooth transmit failure can cause deadlock and device reset](medium/cve-2026-110175-zephyr-bluetooth-transmit-failure-can-cause-dead-98841c.md)
 - [CVE-2026-110709: Stored XSS in Contact Form 7 Connector](medium/cve-2026-110709-stored-xss-in-contact-form-7-connector-34cb43.md)
 - [CVE-2026-111556: Apache Camel Elasticsearch Component Discloses Credentials on Cross-Origin Redirects](medium/cve-2026-111556-apache-camel-elasticsearch-component-discloses-c-a915e3.md)
 - [CVE-2026-115868: Edge-Case XSS in Django's truncatechars_html Filter](medium/cve-2026-115868-edge-case-xss-in-django-s-truncatechars-html-fil-7c2348.md)
