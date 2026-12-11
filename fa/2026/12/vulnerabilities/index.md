@@ -106,6 +106,7 @@
 - [CVE-2026-144016؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Simple Product Options for WooCommerce](high/cve-2026-144016-simple-product-options-for-woocommerce-9472d1.md)
 - [CVE-2026-144253: آسیب‌پذیری اجرای کد از راه دور در RabbitMQ با دسترسی policymaker](high/cve-2026-144253-rabbitmq-policymaker-1cea30.md)
 - [CVE-2026-144501 در Hermine؛ ورود JSON می‌تواند حساب superuser بسازد](high/cve-2026-144501-hermine-json-superuser-ed4fd4.md)
+- [CVE-2026-144590؛ آرشیو ZIP خراب می‌تواند سرویس Node.js را از کار بیندازد](high/cve-2026-144590-zip-node-js-fc5bee.md)
 - [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
 - [CVE-2026-145020؛ دور زدن TLS در SiYuan و سرقت کد دسترسی](high/cve-2026-145020-tls-siyuan-cab7f7.md)
 - [CVE-2026-145079؛ مصرف کنترل‌نشده منابع و انکار سرویس در pypdf](high/cve-2026-145079-pypdf-0f94ad.md)
