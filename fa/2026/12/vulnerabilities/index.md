@@ -1029,6 +1029,7 @@
 - [CVE-2026-141809؛ اجرای کد خارج از sandbox در GPU کروم با شدت بحرانی](critical/cve-2026-141809-sandbox-gpu-cd6699.md)
 - [CVE-2026-141825: آسیب‌پذیری نوشتن خارج از محدوده در موتور Tint کروم روی مک](critical/cve-2026-141825-tint-fffd92.md)
 - [CVE-2026-141830 در Google Chrome؛ اجرای کد از راه دور خارج از sandbox](critical/cve-2026-141830-google-chrome-sandbox-9e63b5.md)
+- [CVE-2026-141837: نقص حافظه‌ای در PictureInPicture کروم که باید جدی بگیرید](critical/cve-2026-141837-pictureinpicture-a0403f.md)
 - [CVE-2026-141840؛ اجرای کد خارج از sandbox در Google Chrome با شدت بحرانی](critical/cve-2026-141840-sandbox-google-chrome-1714f3.md)
 - [CVE-2026-141847: آسیب‌پذیری بحرانی Use-After-Free در Skia کروم](critical/cve-2026-141847-use-after-free-skia-0cedb6.md)
 - [CVE-2026-141857؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141857-sandbox-google-chrome-48079e.md)
