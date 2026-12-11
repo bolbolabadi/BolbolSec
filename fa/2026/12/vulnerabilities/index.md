@@ -38,6 +38,7 @@
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
 - [CVE-2026-139877؛ تزریق SQL در mysql2 هنگام استفاده از NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-mysql2-no-backslash-escapes-f42ca9.md)
+- [CVE-2026-139905: رقابت TOCTOU در Intego NetUpdate و مسیر ارتقای امتیازات در macOS](high/cve-2026-139905-toctou-intego-netupdate-macos-cb5cd8.md)
 - [CVE-2026-139915: آسیب‌پذیری سرریز عدد صحیح در Microsoft Management Infrastructure](high/cve-2026-139915-microsoft-management-infrastructure-08c8a8.md)
 - [CVE-2026-139989: آسیب‌پذیری تزریق قالب Jinja2 در کتابخانه‌ی languagemodels 1.0.0](high/cve-2026-139989-jinja2-languagemodels-1-0-0-b6696b.md)
 - [CVE-2026-140002 و CVE-2026-140015؛ خطر فرسایش حافظه در websocket-driver](high/cve-2026-140002-cve-2026-140015-websocket-driver-1c25d9.md)
