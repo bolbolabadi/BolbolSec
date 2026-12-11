@@ -79,6 +79,7 @@
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
 - [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
 - [CVE-2026-95465: خطای منطقی در درایور Edge TPU هسته اندروید و خطر ارتقای سطح دسترسی](high/cve-2026-95465-edge-tpu-fd45d1.md)
+- [افشای محتوای محدود در dotCMS با CVE-2026-121987](high/dotcms-cve-2026-121987-db144c.md)
 - [آسیب‌پذیری تزریق SQL در modified eCommerce Shopsoftware — CVE-2026-144611](high/sql-modified-ecommerce-shopsoftware-cve-2026-144611-0ebf08.md)
 - [دور زدن حفاظت SSRF در کتابخانه curl_cffi؛ شناسه CVE-2026-144579](high/ssrf-curl-cffi-cve-2026-144579-d02792.md)
 
