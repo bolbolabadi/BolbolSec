@@ -960,6 +960,7 @@
 - [آسیب‌پذیری CVE-2026-137827 در آپاچی؛ همگام‌سازی ناقص HTTP/2 می‌تواند به اجرای کد از راه دور منجر شود](critical/cve-2026-137827-http-2-75b4b4.md)
 - [CVE-2026-137834؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Zimbra Collaboration Suite](critical/cve-2026-137834-zimbra-collaboration-suite-32cebc.md)
 - [CVE-2026-137903؛ تزریق SQL در MY ERP و خطر دسترسی به پایگاه‌داده](critical/cve-2026-137903-sql-my-erp-80a53d.md)
+- [تحلیل آسیب‌پذیری CVE-2026-138540 در Gravity Wiz GP Populate Anything](critical/cve-2026-138540-gravity-wiz-gp-populate-anything-912d29.md)
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-141869: آسیب‌پذیری use after free در Ozone کروم و خطر فرار از sandbox](critical/cve-2026-141869-use-after-free-ozone-sandbox-f53f77.md)
 - [CVE-2026-141870؛ اجرای کد خارج از sandbox در قابلیت Cast مرورگر Google Chrome](critical/cve-2026-141870-sandbox-cast-google-chrome-d5e5e2.md)
