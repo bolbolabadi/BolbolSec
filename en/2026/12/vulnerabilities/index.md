@@ -99,6 +99,7 @@ Vulnerabilities
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-143726: Use-After-Free in Linux Kernel fsl_asrc ASoC Driver Threatens NXP i.MX Systems](high/cve-2026-143726-use-after-free-in-linux-kernel-fsl-asrc-asoc-dri-44ee06.md)
 - [CVE-2026-143741: Linux mlx5 DR Failure Handling Causes Kernel Heap Corruption](high/cve-2026-143741-linux-mlx5-dr-failure-handling-causes-kernel-hea-0f1a62.md)
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
