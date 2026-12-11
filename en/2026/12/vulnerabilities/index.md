@@ -837,6 +837,7 @@ Vulnerabilities
 - [CVE-2026-145650: pnpm Path Traversal Can Escape the Global Virtual Store](critical/cve-2026-145650-pnpm-path-traversal-can-escape-the-global-virtua-16ed2c.md)
 - [CVE-2026-145705 (iis2bleed): HTTP.sys Out-of-Bounds Read Enables Pre-Authentication RCE on IIS](critical/cve-2026-145705-iis2bleed-http-sys-out-of-bounds-read-enables-pr-6e40c6.md)
 - [CVE-2026-145717: Actively Exploited Critical RCE in F5 BIG-IP APM VDI Profiles](critical/cve-2026-145717-actively-exploited-critical-rce-in-f5-big-ip-apm-440c8f.md)
+- [CVE-2026-145825: Hardcoded Default Root Password in Memphis Through 1.4.4 Enables Unauthenticated Administrative Takeover](critical/cve-2026-145825-hardcoded-default-root-password-in-memphis-throu-e15b5d.md)
 - [CVE-2026-148948: Missing Authentication in C-COM iNetVu 7715 Exposes Unauthenticated Antenna and RF Control](critical/cve-2026-148948-missing-authentication-in-c-com-inetvu-7715-expo-f6b3bb.md)
 - [CVE-2026-57591: Authenticated Command Injection in HikCentral Professional ISAPI](critical/cve-2026-57591-authenticated-command-injection-in-hikcentral-pro-2bfe56.md)
 - [CVE-2026-58831: Critical Use-After-Free Flaw Raises Concern Over Remote Privilege Escalation](critical/cve-2026-58831-critical-use-after-free-flaw-raises-concern-over--162b75.md)
