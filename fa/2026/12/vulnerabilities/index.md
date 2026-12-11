@@ -889,6 +889,7 @@
 - [CVE-2026-141869: آسیب‌پذیری use after free در Ozone کروم و خطر فرار از sandbox](critical/cve-2026-141869-use-after-free-ozone-sandbox-f53f77.md)
 - [CVE-2026-141870؛ اجرای کد خارج از sandbox در قابلیت Cast مرورگر Google Chrome](critical/cve-2026-141870-sandbox-cast-google-chrome-d5e5e2.md)
 - [CVE-2026-141874: آسیب‌پذیری use after free در Views کروم روی ویندوز](critical/cve-2026-141874-use-after-free-views-0a3f41.md)
+- [CVE-2026-141878؛ اجرای کد خارج از sandbox در Google Chrome پیش از 158.0.8127.107](critical/cve-2026-141878-sandbox-google-chrome-158-0-8127-107-1215f7.md)
 - [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-141885؛ سرریز بافر بحرانی در ANGLE، مسیر تهدید جدید برای Google Chrome](critical/cve-2026-141885-angle-google-chrome-17c836.md)
 - [CVE-2026-141889؛ اجرای کد از راه دور در Google Chrome](critical/cve-2026-141889-google-chrome-3d26db.md)
