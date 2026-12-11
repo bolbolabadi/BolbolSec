@@ -75,6 +75,5 @@ The key distinction is between a catalog label and a technical finding. An “Ex
 
 For security tooling, provenance is also a functional requirement. A useful review depends on the authoritative repository, a reviewable revision, documented runtime requirements, and reproducible commands. Until those elements are available, Subfindr should be evaluated as an incompletely documented tool rather than as a confirmed exploit framework or affected product.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=subfindr-tool-review-repository-evidence-and-security-assessment-95e8ae)
 
 #Subfindr #CybersecurityTools #SecurityTooling #PythonSecurity #SoftwareSupplyChain
