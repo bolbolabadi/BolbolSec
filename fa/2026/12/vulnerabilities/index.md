@@ -32,6 +32,7 @@
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-130316؛ خواندن خارج از محدوده در Microsoft Office Word با امکان اجرای کد محلی](high/cve-2026-130316-microsoft-office-word-d16a53.md)
+- [CVE-2026-130325: آسیب‌پذیری Stored XSS در افزونه WPML ووکامرس](high/cve-2026-130325-stored-xss-wpml-1dc667.md)
 - [CVE-2026-131683: ارتقای امتیازات محلی از راه «استفاده پس از آزادسازی» در Print Spooler ویندوز](high/cve-2026-131683-print-spooler-d68a90.md)
 - [CVE-2026-132095؛ نشت توکن dotCMS می‌تواند به دسترسی خواندن و نوشتن WebDAV منجر شود](high/cve-2026-132095-dotcms-webdav-17ec6e.md)
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
