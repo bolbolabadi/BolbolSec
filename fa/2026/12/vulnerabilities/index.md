@@ -22,6 +22,7 @@
 - [CVE-2026-121807؛ کنترل مصرف حافظه در انتقال‌های Socket در phoenixframework phoenix](high/cve-2026-121807-socket-phoenixframework-phoenix-3a1bc6.md)
 - [CVE-2026-121883: جاوا‌سازی غیرقابل اعتماد در Apache Camel Netty](high/cve-2026-121883-apache-camel-netty-bc00dc.md)
 - [بررسی CVE-2026-122696؛ سرریز بافر روی heap در Windows Audio Service](high/cve-2026-122696-heap-windows-audio-service-55fb5c.md)
+- [CVE-2026-123780؛ کنترل‌نشدن حافظه در سرور‌های TLS و DTLS مبتنی بر OpenSSL](high/cve-2026-123780-tls-dtls-openssl-98e364.md)
 - [CVE-2026-124202؛ بررسی سرریز بافر در Windows Fast FAT Driver](high/cve-2026-124202-windows-fast-fat-driver-184029.md)
 - [CVE-2026-124246؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124246-sql-microsoft-sql-server-5623b5.md)
 - [CVE-2026-124827 در Django: پارامتر name در RasterField و خطر اجرای کد از راه دور](high/cve-2026-124827-django-name-rasterfield-49596f.md)
