@@ -40,6 +40,7 @@
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
 - [CVE-2026-136546؛ اجرای اسکریپت ذخیره‌شده در افزونه WP-HTML-Compression](high/cve-2026-136546-wp-html-compression-7831b0.md)
 - [CVE-2026-136959؛ اجرای کد از راه دور در Sonatype Nexus Repository 3](high/cve-2026-136959-sonatype-nexus-repository-3-06f1f8.md)
+- [CVE-2026-137047؛ اسکریپتنویسی بینسایتی ذخیره‌شده در افزونه Click to Chat – HoliThemes](high/cve-2026-137047-click-to-chat-holithemes-52f011.md)
 - [CVE-2026-137210؛ ارتقای امتیازات محلی از راه use after free در سرویس QWAVE](high/cve-2026-137210-use-after-free-qwave-491e71.md)
 - [بررسی CVE-2026-137920؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Nks Full Width Banner Slider Wp](high/cve-2026-137920-nks-full-width-banner-slider-wp-4c4952.md)
 - [CVE-2026-138017؛ تزریق کد در Adobe Acrobat Reader و خطر اجرای کد هنگام باز کردن فایل مخرب](high/cve-2026-138017-adobe-acrobat-reader-98f8a5.md)
