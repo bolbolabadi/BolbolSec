@@ -47,6 +47,7 @@
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129974؛ شکست مرز فضای نام در Apache Polaris هنگام تغییر نام جدول](high/cve-2026-129974-apache-polaris-7887d0.md)
 - [CVE-2026-130140؛ اجرای کد از راه دور در Microsoft Office با شدت بالا](high/cve-2026-130140-microsoft-office-2568af.md)
+- [CVE-2026-130215؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130215-microsoft-office-excel-497a50.md)
 - [CVE-2026-130222؛ اجرای کد از راه دور در Microsoft Office Word با خطای use after free](high/cve-2026-130222-microsoft-office-word-use-after-free-6522bd.md)
 - [آسیب‌پذیری CVE-2026-130229 در Microsoft Office Excel؛ اجرای کد از راه دور با امتیاز ۸٫۸](high/cve-2026-130229-microsoft-office-excel-0b7831.md)
 - [CVE-2026-130230؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130230-microsoft-office-excel-4ce67e.md)
