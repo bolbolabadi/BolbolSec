@@ -127,6 +127,7 @@
 - [آسیب‌پذیری CVE-2026-141865 در موتور V8 کروم؛ نوشتن خارج از محدوده پیش از نسخه 158.0.8127.107](high/cve-2026-141865-v8-158-0-8127-107-07267b.md)
 - [CVE-2026-141867: آسیب‌پذیری Type Confusion در Turbolev مرورگر Google Chrome](high/cve-2026-141867-type-confusion-turbolev-google-chrome-29b93e.md)
 - [CVE-2026-141868: آسیب‌پذیری Use after free در History کروم با اجرای کد در sandbox](high/cve-2026-141868-use-after-free-history-sandbox-ad50df.md)
+- [CVE-2026-141872: سرریز بافر در V8 کروم و مسیر به‌روزرسانی](high/cve-2026-141872-v8-4e8f3e.md)
 - [CVE-2026-141873؛ تحلیل استفاده پس از آزادسازی حافظه در Google Chrome](high/cve-2026-141873-google-chrome-428717.md)
 - [CVE-2026-141875؛ اجرای کد از راه دور در Google Chrome پیش از 158.0.8127.107](high/cve-2026-141875-google-chrome-158-0-8127-107-afaa38.md)
 - [CVE-2026-141879؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141879-sandbox-google-chrome-058c46.md)
