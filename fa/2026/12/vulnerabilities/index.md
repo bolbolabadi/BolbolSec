@@ -12,6 +12,7 @@
 - [CVE-2026-125089؛ پاسخ اشتباه از حافظه نهان در mutationهای GraphQL کونگ](high/cve-2026-125089-mutation-graphql-cc6969.md)
 - [CVE-2026-125092: دور زدن کنترل دسترسی در Kong Gateway Enterprise و Kong AI Gateway با URI fragment](high/cve-2026-125092-kong-gateway-enterprise-kong-ai-gateway-uri-frag-f8b19a.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
+- [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
