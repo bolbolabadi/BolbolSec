@@ -17,6 +17,7 @@
 - [CVE-2026-119355؛ افشای اطلاعات حساس در IBM Concert بر اثر رمزنگاری ضعیف](high/cve-2026-119355-ibm-concert-9f70a2.md)
 - [CVE-2026-120667؛ نوشتن خارج از محدوده در OpenSSL هنگام رمزگذاری دوباره اشیای DER](high/cve-2026-120667-openssl-der-8906f3.md)
 - [CVE-2026-121807؛ کنترل مصرف حافظه در انتقال‌های Socket در phoenixframework phoenix](high/cve-2026-121807-socket-phoenixframework-phoenix-3a1bc6.md)
+- [CVE-2026-121883: جاوا‌سازی غیرقابل اعتماد در Apache Camel Netty](high/cve-2026-121883-apache-camel-netty-bc00dc.md)
 - [بررسی CVE-2026-122696؛ سرریز بافر روی heap در Windows Audio Service](high/cve-2026-122696-heap-windows-audio-service-55fb5c.md)
 - [CVE-2026-124202؛ بررسی سرریز بافر در Windows Fast FAT Driver](high/cve-2026-124202-windows-fast-fat-driver-184029.md)
 - [CVE-2026-124246؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124246-sql-microsoft-sql-server-5623b5.md)
