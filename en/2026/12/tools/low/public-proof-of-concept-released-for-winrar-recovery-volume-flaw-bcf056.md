@@ -28,6 +28,5 @@ The source material does not link this PoC to any observed in-the-wild exploitat
 
 In deployments where WinRAR's auto-update is disabled, or where the archiver is bundled inside third-party products or shipped with point-of-sale or kiosk images, outdated builds can persist years past the original fix. Security teams responsible for fleets that routinely process archived content may still encounter WinRAR 6.22 or older builds on the network. The PoC's release functions as a low-cost, low-effort prompt to perform an inventory sweep and confirm that patched builds are in place.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=public-proof-of-concept-released-for-winrar-recovery-volume-flaw-bcf056)
 
 #WinRAR #CVE_2023_40477 #memory_corruption #heap_overflow #proof_of_concept #vulnerability_research
