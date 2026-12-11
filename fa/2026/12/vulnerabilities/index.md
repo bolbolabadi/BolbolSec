@@ -837,6 +837,7 @@
 - [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-141896؛ اجرای کد از راه دور در مؤلفه Fonts مرورگر Google Chrome](critical/cve-2026-141896-fonts-google-chrome-f681e5.md)
 - [آسیب‌پذیری CVE-2026-141898 در Google Chrome: اجرای کد خارج از سندباکس با یک صفحه HTML دستکاری‌شده](critical/cve-2026-141898-google-chrome-html-ed2735.md)
+- [CVE-2026-142475؛ مدیریت نادرست امتیازات در HS86Pro14 از Shenzhen Hugsun Technology](critical/cve-2026-142475-hs86pro14-shenzhen-hugsun-technology-d8bbac.md)
 - [CVE-2026-142748: آسیب‌پذیری تزریق کد در .NET Framework مایکروسافت](critical/cve-2026-142748-net-framework-2cebaf.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
