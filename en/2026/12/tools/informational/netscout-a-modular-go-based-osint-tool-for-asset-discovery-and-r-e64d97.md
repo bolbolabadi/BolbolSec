@@ -118,6 +118,5 @@ NetScout is best understood as a glue tool rather than a category replacement fo
 - A `-lock-host` flag prevents the crawler from saving assets discovered on linked third-party domains, which is useful when running reconnaissance on a client organization and you want to limit collateral reach.
 - Aggressive default threading (5) with zero default delay can produce non-trivial load; combining `--delay-ms` with a lower `-t` is a common pattern for polite, stealth-sensitive scans.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=netscout-a-modular-go-based-osint-tool-for-asset-discovery-and-r-e64d97)
 
 #NetScout #OSINT #Reconnaissance #AttackSurfaceManagement #BugBounty #Cybersecurity
