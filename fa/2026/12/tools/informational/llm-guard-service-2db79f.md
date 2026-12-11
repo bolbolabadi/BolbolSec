@@ -86,6 +86,5 @@
 
 حضور این پروژه در نتایج جست‌وجوی مرتبط با اکسپلویت، به‌تن‌هایی مبنای امتیازدهی آسیب‌پذیری نیست. ارزیابی مناسب برای این مورد `informational` است. تصمیم عملیاتی نیز باید بر پایه بازبینی کد، وابستگی‌ها، پیکربندی استقرار و آزمون مستقل انجام شود.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=llm-guard-service-2db79f)
 
 #LLMGuardService #LLM.Security #PromptInjection #AIApplicationSecurity #OpenSourceSecurity
