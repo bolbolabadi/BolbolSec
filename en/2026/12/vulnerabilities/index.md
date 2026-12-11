@@ -78,6 +78,7 @@ Vulnerabilities
 - [CVE-2026-146432: Pandora Analysis Exposes Submission Data Through Missing Authorization Checks](high/cve-2026-146432-pandora-analysis-exposes-submission-data-through-ed9fd8.md)
 - [CVE-2026-146661: chessimg2pos Insecure Deserialization Enables Arbitrary Code Execution](high/cve-2026-146661-chessimg2pos-insecure-deserialization-enables-ar-d32fd4.md)
 - [CVE-2026-146677: Privilege Escalation Flaw in JetBrains YouTrack User-Merging Feature](high/cve-2026-146677-privilege-escalation-flaw-in-jetbrains-youtrack--10b5bd.md)
+- [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
 - [CVE-2026-149676: dnsmasq 2.93 DNSSEC TCP Race Condition Enables Memory Corruption](high/cve-2026-149676-dnsmasq-2-93-dnssec-tcp-race-condition-enables-m-998097.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
