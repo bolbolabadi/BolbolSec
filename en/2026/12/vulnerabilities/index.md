@@ -178,6 +178,7 @@ Vulnerabilities
 - [CVE-2026-136799: Easy Services Booking permits unauthorized booking confirmation](medium/cve-2026-136799-easy-services-booking-permits-unauthorized-booki-c97ed2.md)
 - [CVE-2026-137209: Buffer Over-Read in Windows Server for NFS Listed as Pre-Authentication DoS Risk](medium/cve-2026-137209-buffer-over-read-in-windows-server-for-nfs-liste-ec316b.md)
 - [CVE-2026-137309: Friendica Authorization Flaw Allows Cross-Author Post Editing](medium/cve-2026-137309-friendica-authorization-flaw-allows-cross-author-43a8bd.md)
+- [CVE-2026-137612: Authorization Flaw in PiWeb Partial Payment Plugin Exposes WooCommerce Guest Order Data](medium/cve-2026-137612-authorization-flaw-in-piweb-partial-payment-plug-9bb92e.md)
 - [CVE-2026-137991: Basic XSS Flaw in SpeedyCache WordPress Plugin Fixed in 1.4.4](medium/cve-2026-137991-basic-xss-flaw-in-speedycache-wordpress-plugin-f-fbe1c1.md)
 - [CVE-2026-138104: Server-Side Request Forgery in ssssssss-team magic-api Workbench Push Interface](medium/cve-2026-138104-server-side-request-forgery-in-ssssssss-team-mag-ef1555.md)
 - [CVE-2026-138237: Broken Access Control in TYPO3 'TCA API' Extension Discloses Group-Restricted Records](medium/cve-2026-138237-broken-access-control-in-typo3-tca-api-extension-f1d1be.md)
