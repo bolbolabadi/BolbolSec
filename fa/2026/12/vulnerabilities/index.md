@@ -159,6 +159,7 @@
 - [CVE-2026-141822؛ اجرای کد از راه دور در Cache مرورگر Google Chrome](high/cve-2026-141822-cache-google-chrome-ae3cc5.md)
 - [آسیب‌پذیری CVE-2026-141828 در Google Chrome: خواندن خارج از محدوده در موتور V8](high/cve-2026-141828-google-chrome-v8-04fc08.md)
 - [CVE-2026-141829؛ اجرای کد از راه دور در Google Chrome با شدت بالا](high/cve-2026-141829-google-chrome-05b496.md)
+- [CVE-2026-141831: اشتباه نوع داده در قابلیت Accessibility کروم و فرار از sandbox](high/cve-2026-141831-accessibility-sandbox-eb13e9.md)
 - [CVE-2026-141835؛ سرریز بافر Skia در Google Chrome و مسیر فرار از sandbox](high/cve-2026-141835-skia-google-chrome-sandbox-c47014.md)
 - [CVE-2026-141836؛ اجرای کد از راه دور در Google Chrome پیش از 158.0.8127.107](high/cve-2026-141836-google-chrome-158-0-8127-107-609353.md)
 - [CVE-2026-141838؛ اجرای کد در سندباکس Chrome با صفحه HTML دستکاری‌شده](high/cve-2026-141838-chrome-html-19032a.md)
