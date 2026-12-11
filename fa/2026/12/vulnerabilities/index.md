@@ -83,6 +83,7 @@
 - [CVE-2026-138017؛ تزریق کد در Adobe Acrobat Reader و خطر اجرای کد هنگام باز کردن فایل مخرب](high/cve-2026-138017-adobe-acrobat-reader-98f8a5.md)
 - [CVE-2026-138022: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-138022-adobe-acrobat-reader-3e21d2.md)
 - [CVE-2026-138111؛ کنترل سطح‌بندی دسترسی در Armur-Ai Pentest-Swarm-AI](high/cve-2026-138111-armur-ai-pentest-swarm-ai-eb8c75.md)
+- [CVE-2026-138239؛ تخصیص انبوه فیلد‌های حساس در افزونه TCA API](high/cve-2026-138239-tca-api-dad1c8.md)
 - [CVE-2026-138251: پیمایش مسیر در افزونه Media Upload افزونه‌های TYPO3 — نوشتن فایل و حذف بازگشتی](high/cve-2026-138251-media-upload-typo3-2f4431.md)
 - [CVE-2026-138252؛ دور زدن کنترل پسوند و اجرای کد از راه دور در TYPO3 Media Upload](high/cve-2026-138252-typo3-media-upload-5f4f81.md)
 - [تحلیل CVE-2026-138325؛ اسکریپت‌نویسی بین‌سایتی در Ailo – AI Slug Translator](high/cve-2026-138325-ailo-ai-slug-translator-01d613.md)
