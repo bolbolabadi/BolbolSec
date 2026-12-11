@@ -122,6 +122,7 @@
 - [CVE-2026-141580؛ اشاره‌گر نامعتبر در Microsoft Graphics Component](high/cve-2026-141580-microsoft-graphics-component-f0c9c8.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
 - [CVE-2026-141862؛ اجرای کد از راه دور در Google Chrome به‌خاطر اشتباه نوع در V8](high/cve-2026-141862-google-chrome-v8-1a748f.md)
+- [CVE-2026-141863؛ اجرای کد از راه دور در پردازش CSS مرورگر Google Chrome](high/cve-2026-141863-css-google-chrome-646467.md)
 - [آسیب‌پذیری CVE-2026-141865 در موتور V8 کروم؛ نوشتن خارج از محدوده پیش از نسخه 158.0.8127.107](high/cve-2026-141865-v8-158-0-8127-107-07267b.md)
 - [CVE-2026-141867: آسیب‌پذیری Type Confusion در Turbolev مرورگر Google Chrome](high/cve-2026-141867-type-confusion-turbolev-google-chrome-29b93e.md)
 - [CVE-2026-141868: آسیب‌پذیری Use after free در History کروم با اجرای کد در sandbox](high/cve-2026-141868-use-after-free-history-sandbox-ad50df.md)
