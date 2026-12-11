@@ -167,6 +167,5 @@ For assessment hosts:
 
 Wifi-Dumper is a focused Windows utility for enumerating saved WLAN profiles and extracting their credentials. Fern-Wifi-Cracker is a more capable Linux framework for active wireless testing and adjacent attack workflows. Their strongest legitimate use is in authorized assessments where local credential exposure and wireless configuration weaknesses need to be evaluated. Neither tool represents a newly disclosed software vulnerability in the supplied sources.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=wifi-dumper-and-fern-wifi-cracker-wireless-security-auditing-too-354ea2)
 
 #Wifi_Dumper #Fern_Wifi_Cracker #WirelessSecurity #PenetrationTesting #RedTeam #CybersecurityTools
