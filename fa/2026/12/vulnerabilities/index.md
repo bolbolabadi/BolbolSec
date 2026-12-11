@@ -34,6 +34,7 @@
 - [CVE-2026-138707: حذف وارد‌کننده قدیمی Huru در JoomHelpdesk، تن‌ها راه بستن مسیر خالی‌سازی جداول](high/cve-2026-138707-huru-joomhelpdesk-89907d.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
+- [CVE-2026-139915: آسیب‌پذیری سرریز عدد صحیح در Microsoft Management Infrastructure](high/cve-2026-139915-microsoft-management-infrastructure-08c8a8.md)
 - [CVE-2026-139989: آسیب‌پذیری تزریق قالب Jinja2 در کتابخانه‌ی languagemodels 1.0.0](high/cve-2026-139989-jinja2-languagemodels-1-0-0-b6696b.md)
 - [CVE-2026-140002 و CVE-2026-140015؛ خطر فرسایش حافظه در websocket-driver](high/cve-2026-140002-cve-2026-140015-websocket-driver-1c25d9.md)
 - [CVE-2026-140003: یک هدر مخرب WebSocket می‌تواند سرویس شما را در چند ثانیه متوقف کند](high/cve-2026-140003-websocket-cf4b45.md)
