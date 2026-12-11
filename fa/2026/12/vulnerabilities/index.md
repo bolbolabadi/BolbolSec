@@ -42,6 +42,7 @@
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [آسیب‌پذیری CVE-2026-126924 در NIM سیستم‌های IBM AIX و VIOS](high/cve-2026-126924-nim-ibm-aix-vios-227ec4.md)
 - [CVE-2026-126931؛ شرایط رقابتی در IBM AIX و VIOS با پیامد ارتقای امتیازات و انکار سرویس](high/cve-2026-126931-ibm-aix-vios-f79648.md)
+- [CVE-2026-126983: جعل پیام SMB3 با استفاده مجدد از nonce در Samba](high/cve-2026-126983-smb3-nonce-samba-50e2e0.md)
 - [CVE-2026-127067: برخورد فضای‌نام در IBM Langflow OSS و فرار از سطح دسترسی](high/cve-2026-127067-ibm-langflow-oss-81abf6.md)
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [آسیب‌پذیری CVE-2026-127956 در Windows TCP/IP: ارتقای امتیازات محلی با امتیاز ۷.۸](high/cve-2026-127956-windows-tcp-ip-e773ef.md)
