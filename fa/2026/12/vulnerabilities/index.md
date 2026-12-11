@@ -50,6 +50,7 @@
 - [CVE-2026-130241: آسیب‌پذیری Use after free در Microsoft Office Excel و خطر اجرای کد محلی](high/cve-2026-130241-use-after-free-microsoft-office-excel-bea5ba.md)
 - [CVE-2026-130269؛ سرریز بافر در Microsoft Office Excel با پتانسیل اجرای کد از راه دور](high/cve-2026-130269-microsoft-office-excel-d1e3bb.md)
 - [CVE-2026-130272؛ سرریز بافر در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130272-microsoft-office-excel-90e6ef.md)
+- [CVE-2026-130274؛ سرریز بافر در Word که فعلاً بی‌سروصد‌است ولی نباید ساده گرفت](high/cve-2026-130274-word-b35d4c.md)
 - [CVE-2026-130288؛ سرریز بافر در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-130288-microsoft-office-49a031.md)
 - [CVE-2026-130289؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130289-heap-microsoft-office-excel-0a6950.md)
 - [CVE-2026-130298؛ بررسی use after free در Windows NAT و خطر ارتقای امتیازات](high/cve-2026-130298-use-after-free-windows-nat-4e3fc6.md)
