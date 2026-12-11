@@ -75,6 +75,7 @@
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
 - [CVE-2026-136959؛ اجرای کد از راه دور در Sonatype Nexus Repository 3](high/cve-2026-136959-sonatype-nexus-repository-3-06f1f8.md)
 - [CVE-2026-137047؛ اسکریپتنویسی بینسایتی ذخیره‌شده در افزونه Click to Chat – HoliThemes](high/cve-2026-137047-click-to-chat-holithemes-52f011.md)
+- [CVE-2026-137167؛ اجرای فرمان و نوشتن فایل در JMA Standard Receipt Software WebORCA On-Premises Edition](high/cve-2026-137167-jma-standard-receipt-software-weborca-on-premise-5683fc.md)
 - [CVE-2026-137210؛ ارتقای امتیازات محلی از راه use after free در سرویس QWAVE](high/cve-2026-137210-use-after-free-qwave-491e71.md)
 - [CVE-2026-137223: آسیب‌پذیری Race Condition در سرویس Remote Access Connection Manager ویندوز](high/cve-2026-137223-race-condition-remote-access-connection-manager-271d2e.md)
 - [CVE-2026-137227؛ اجرای کد از راه دور در NVMe over Fabrics ویندوز](high/cve-2026-137227-nvme-over-fabrics-df3393.md)
