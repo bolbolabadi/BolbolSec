@@ -7,6 +7,7 @@
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
 - [CVE-2026-105519: آسیب‌پذیری اجرای کد از راه دور در Microsoft IIS](high/cve-2026-105519-microsoft-iis-eb7f21.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
+- [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
 - [CVE-2026-124827 در Django: پارامتر name در RasterField و خطر اجرای کد از راه دور](high/cve-2026-124827-django-name-rasterfield-49596f.md)
 - [CVE-2026-125019؛ ارتقای امتیازات مدیر واگذار‌شده در Kong Gateway Enterprise](high/cve-2026-125019-kong-gateway-enterprise-16480e.md)
 - [CVE-2026-125089؛ پاسخ اشتباه از حافظه نهان در mutationهای GraphQL کونگ](high/cve-2026-125089-mutation-graphql-cc6969.md)
