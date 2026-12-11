@@ -521,6 +521,7 @@ Vulnerabilities
 - [CVE-2026-133352: EDocman Document Sharing Enables Unauthenticated Mail Relay Abuse](low/cve-2026-133352-edocman-document-sharing-enables-unauthenticated-13e541.md)
 - [CVE-2026-133734: Phoca Commander Authorization Flaw Enables Unauthorized File Operations](low/cve-2026-133734-phoca-commander-authorization-flaw-enables-unaut-bb758d.md)
 - [CVE-2026-136334: Missing Access Check in joomshaper.com Easy Store Joomla Extension Exposes Backend Workflows](low/cve-2026-136334-missing-access-check-in-joomshaper-com-easy-stor-b0d39c.md)
+- [CVE-2026-138609: Missing Authorization in openEQUELLA Exposes Internal User Directory to Any Authenticated User](low/cve-2026-138609-missing-authorization-in-openequella-exposes-int-ec75e0.md)
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
 - [CVE-2026-138993: Linux Kernel `media: ir_toy` Driver Fixes Divide-by-Zero on Invalid Transmit Carrier](low/cve-2026-138993-linux-kernel-media-ir-toy-driver-fixes-divide-by-758f43.md)
 - [CVE-2026-139403: Linux Kernel hisi_acc_vfio_pci Reset Path NULL Dereference](low/cve-2026-139403-linux-kernel-hisi-acc-vfio-pci-reset-path-null-d-c27ae7.md)
