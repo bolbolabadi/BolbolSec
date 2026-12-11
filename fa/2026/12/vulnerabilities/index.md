@@ -57,6 +57,7 @@
 - [CVE-2026-140849؛ ریست کارت‌های Nokia SR OS با بسته‌های بدشکل](high/cve-2026-140849-nokia-sr-os-cc9612.md)
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
+- [CVE-2026-141867: آسیب‌پذیری Type Confusion در Turbolev مرورگر Google Chrome](high/cve-2026-141867-type-confusion-turbolev-google-chrome-29b93e.md)
 - [CVE-2026-141868: آسیب‌پذیری Use after free در History کروم با اجرای کد در sandbox](high/cve-2026-141868-use-after-free-history-sandbox-ad50df.md)
 - [CVE-2026-141873؛ تحلیل استفاده پس از آزادسازی حافظه در Google Chrome](high/cve-2026-141873-google-chrome-428717.md)
 - [CVE-2026-141875؛ اجرای کد از راه دور در Google Chrome پیش از 158.0.8127.107](high/cve-2026-141875-google-chrome-158-0-8127-107-afaa38.md)
