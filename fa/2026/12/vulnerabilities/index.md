@@ -240,6 +240,7 @@
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
+- [CVE-2026-143463؛ اندازه‌گیری نادرست حافظه در Device Tree لینوکس روی TI K3-AM62A7-SK](high/cve-2026-143463-device-tree-ti-k3-am62a7-sk-04f6d7.md)
 - [CVE-2026-143471: آسیب‌پذیری استفاده پس از آزاد‌شدن حافظه در IPVS هسته لینوکس](high/cve-2026-143471-ipvs-b1c0a4.md)
 - [CVE-2026-143475: آسیب‌پذیری use-after-free در زیرسیستم accel/rocket هسته لینوکس](high/cve-2026-143475-use-after-free-accel-rocket-52e0ed.md)
 - [CVE-2026-143477: سرریز حافظه در هسته لینوکس هنگام پردازش فایل‌سیستم ext4 آسیب‌دیده](high/cve-2026-143477-ext4-a1f749.md)
