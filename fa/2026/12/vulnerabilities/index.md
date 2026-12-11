@@ -54,6 +54,7 @@
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
+- [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
 - [CVE-2026-145649؛ خطر تصاحب حساب در JeecgBoot با حدس کد بازنشانی پیامکی](high/cve-2026-145649-jeecgboot-f563ad.md)
 - [CVE-2026-145652 — تزریق قالب URL در Obot: اتصال‌های MCP را به میزبان خودت ببر و توکن‌های مدیر را بگیر](high/cve-2026-145652-url-obot-mcp-538bf7.md)
