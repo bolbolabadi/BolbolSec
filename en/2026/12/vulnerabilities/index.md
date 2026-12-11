@@ -105,6 +105,7 @@ Vulnerabilities
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
 - [CVE-2026-5431: Improper Path Sanitation Enables Remote Code Execution in Honeywell Experion PKS](high/cve-2026-5431-improper-path-sanitation-enables-remote-code-execu-9d4884.md)
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
+- [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
 - [CVE-2026-81143: Missing Authentication Flaw in Dell Secure Connect Gateway Virtual Edition Lets Local Users Reach Remote Execution](high/cve-2026-81143-missing-authentication-flaw-in-dell-secure-connec-2991d4.md)
