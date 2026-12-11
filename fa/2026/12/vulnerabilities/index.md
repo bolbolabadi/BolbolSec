@@ -45,6 +45,7 @@
 - [CVE-2026-135344؛ سرریز بافر مبتنی بر heap در Microsoft Office Excel](high/cve-2026-135344-heap-microsoft-office-excel-10996c.md)
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
 - [CVE-2026-136104؛ تزریق شیء در افزونه All-in-One WP Migration](high/cve-2026-136104-all-in-one-wp-migration-4effb1.md)
+- [CVE-2026-136270؛ مسیر محلی ارتقای امتیازات در GNU C Library](high/cve-2026-136270-gnu-c-library-6fb0a0.md)
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
 - [CVE-2026-136546؛ اجرای اسکریپت ذخیره‌شده در افزونه WP-HTML-Compression](high/cve-2026-136546-wp-html-compression-7831b0.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
