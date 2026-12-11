@@ -9,6 +9,7 @@
 - [CVE-2026-105519: آسیب‌پذیری اجرای کد از راه دور در Microsoft IIS](high/cve-2026-105519-microsoft-iis-eb7f21.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [CVE-2026-106481: وقتی resource proxy افزونه Wavefront به دری برای نشت داده تبدیل می‌شود](high/cve-2026-106481-resource-proxy-wavefront-9644ce.md)
+- [CVE-2026-114753؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114753-hitachi-8a0f48.md)
 - [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
 - [CVE-2026-119355؛ افشای اطلاعات حساس در IBM Concert بر اثر رمزنگاری ضعیف](high/cve-2026-119355-ibm-concert-9f70a2.md)
 - [CVE-2026-121807؛ کنترل مصرف حافظه در انتقال‌های Socket در phoenixframework phoenix](high/cve-2026-121807-socket-phoenixframework-phoenix-3a1bc6.md)
