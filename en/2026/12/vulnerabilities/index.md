@@ -61,6 +61,7 @@ Vulnerabilities
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
+- [CVE-2026-144501: Hermine JSON Import Flaw Enables Administrative Database Tampering](high/cve-2026-144501-hermine-json-import-flaw-enables-administrative--b8b76e.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
