@@ -102,6 +102,5 @@ CertVerify یک ابزار سبک و عملی برای یک هدف مشخص اس
 - مخزن رسمی: https://github.com/password123456/CertVerify
 - فهرست تغییرات نسخه `v1.0.0`: https://github.com/password123456/CertVerify/blob/main/CHANGES
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=certverify-45f6ad)
 
 #CertVerify #امضای_کد #بدافزار #پاسخ_به_رخداد #ابزار_امنیتی #ویندوز
