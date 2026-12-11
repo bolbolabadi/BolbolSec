@@ -117,6 +117,7 @@ Vulnerabilities
 - [CVE-2026-84107: Cleartext Sensitive-Data Logging in IBM Guardium Data Protection 12.2](high/cve-2026-84107-cleartext-sensitive-data-logging-in-ibm-guardium--c1f677.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
+- [CVE-2026-93359: Root-Level Command Injection in Advantech WISE-6610 OpenVPN Settings](high/cve-2026-93359-root-level-command-injection-in-advantech-wise-66-d119c9.md)
 - [CVE-2026-95465: Android Edge TPU Kernel Logic Flaw Enables Local Privilege Escalation](high/cve-2026-95465-android-edge-tpu-kernel-logic-flaw-enables-local--520c39.md)
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
