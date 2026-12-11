@@ -626,6 +626,7 @@ Vulnerabilities
 - [CVE-2026-143790 Withdrawn: No Public Vulnerability Details Available](informational/cve-2026-143790-withdrawn-no-public-vulnerability-details-availa-56f90b.md)
 - [CVE-2026-147045: Mozilla WebRender Sandbox Escape Fixed in Firefox and Thunderbird](informational/cve-2026-147045-mozilla-webrender-sandbox-escape-fixed-in-firefo-cb945c.md)
 - [CVE-2026-147064: Sandbox Escape via XPCOM Boundary Condition Error in Firefox and Thunderbird](informational/cve-2026-147064-sandbox-escape-via-xpcom-boundary-condition-erro-0e82f0.md)
+- [CVE-2026-147343: MISP anonymous endpoints allow unbounded data storage](informational/cve-2026-147343-misp-anonymous-endpoints-allow-unbounded-data-st-8e2527.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
 - [CVE-2026-58830: Local Out-of-Bounds Write Could Enable Privilege Escalation](informational/cve-2026-58830-local-out-of-bounds-write-could-enable-privilege--3f802f.md)
