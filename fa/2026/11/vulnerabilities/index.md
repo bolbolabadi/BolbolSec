@@ -125,6 +125,7 @@
 - [دور زدن احراز هویت در Bytebase DBHub با امتیاز CVSS 9.8](critical/bytebase-dbhub-cvss-9-8-72d024.md)
 - [CVE-2015-9383: چه چیزی از داده‌های موجود می‌توان گفت — و یک هشدار جداگانه درباره CVE-2015-20131](critical/cve-2015-9383-cve-2015-20131-567b78.md)
 - [CVE-2023-25915 و CVE-2023-25914: خطر جدی در Danfoss AK-SM 800A Series](critical/cve-2023-25915-cve-2023-25914-danfoss-ak-sm-800a-series-40ee9d.md)
+- [CVE-2026-120787؛ اعتبارسنجی نامناسب گواهی در Microsoft Office PowerPoint](critical/cve-2026-120787-microsoft-office-powerpoint-b291d5.md)
 - [CVE-2026-125812؛ بهره‌برداری فعال از WP Rocket و خطر اجرای کد از راه دور در وردپرس](critical/cve-2026-125812-wp-rocket-fe02f8.md)
 - [CVE-2026-129448 در Apache Roller: اجرای کد از راه دور بدون احراز هویت با بهره‌برداری فعال](critical/cve-2026-129448-apache-roller-1dc403.md)
 - [CVE-2026-129713 در کنترلر‌های سرمایشی Danfoss: خطر اجرای کد از راه دور](critical/cve-2026-129713-danfoss-83c70f.md)
