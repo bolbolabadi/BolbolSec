@@ -719,6 +719,7 @@ Vulnerabilities
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
+- [CVE-2026-137827: Critical mod_http2 Race Condition Enables Remote Heap Corruption](critical/cve-2026-137827-critical-mod-http2-race-condition-enables-remote-06ae79.md)
 - [CVE-2026-140094: OpenShift TemplateInstance Group Forging Flaw Enables Cluster-Admin Privilege Escalation](critical/cve-2026-140094-openshift-templateinstance-group-forging-flaw-en-a329c7.md)
 - [CVE-2026-141884: Use-After-Free in Chrome FedCM Enables Out-of-Sandbox Code Execution](critical/cve-2026-141884-use-after-free-in-chrome-fedcm-enables-out-of-sa-019a6e.md)
 - [CVE-2026-141896: Critical Chrome Fonts Use-After-Free Enables Sandboxed Code Execution](critical/cve-2026-141896-critical-chrome-fonts-use-after-free-enables-san-9f1f6b.md)
