@@ -229,6 +229,7 @@
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-143477: سرریز حافظه در هسته لینوکس هنگام پردازش فایل‌سیستم ext4 آسیب‌دیده](high/cve-2026-143477-ext4-a1f749.md)
 - [CVE-2026-143559: وقتی شمارنده ارجاع فولیوهای pagecache در هسته لینوکس منفی می‌شود](high/cve-2026-143559-pagecache-7950dc.md)
+- [CVE-2026-143571: نقص قفل SRCU در مسیر KVM مخصوص PowerPC Book3S HV هسته لینوکس](high/cve-2026-143571-srcu-kvm-powerpc-book3s-hv-1e8c33.md)
 - [CVE-2026-143575؛ خطر crash و نشت داده کرنل در همگام‌سازی ipvs](high/cve-2026-143575-crash-ipvs-2a0ac4.md)
 - [CVE-2026-143584؛ نقص پاک‌سازی پین در iommufd هسته Linux](high/cve-2026-143584-iommufd-linux-a50248.md)
 - [CVE-2026-143632؛ اعتبارسنجی ناقص فرمان‌های گرافیکی در drm/vmwgfx](high/cve-2026-143632-drm-vmwgfx-9a48dd.md)
