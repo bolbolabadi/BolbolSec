@@ -199,6 +199,7 @@
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
 - [CVE-2026-75938؛ افشای توکن مدیریتی IBM IAM در ورکر‌های PowerVS](high/cve-2026-75938-ibm-iam-powervs-f4b8f4.md)
+- [CVE-2026-77230 در Camunda؛ اجرای کد از راه دور با دستکاری persistent web session](high/cve-2026-77230-camunda-persistent-web-session-da0506.md)
 - [CVE-2026-77417؛ تزریق job در Local CI بدون احراز هویت](high/cve-2026-77417-job-local-ci-9a3416.md)
 - [CVE-2026-81135؛ تزریق فرمان در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81135-dell-secure-connect-gateway-virtual-edition-47792d.md)
 - [CVE-2026-81136: افشای اطلاعات در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81136-dell-secure-connect-gateway-virtual-edition-8bbcaa.md)
