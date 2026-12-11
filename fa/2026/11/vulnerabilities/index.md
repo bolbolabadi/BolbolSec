@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [CVE-2026-137026؛ درخواست کند در Enclave OS Mini می‌تواند همه برنامه‌ها را متوقف کند](high/cve-2026-137026-enclave-os-mini-1f1dc8.md)
 - [CVE-2026-138335: آسیب‌پذیری path traversal در cshum imagor](high/cve-2026-138335-path-traversal-cshum-imagor-31650f.md)
 - [CVE-2026-138345 — مجوز‌های بیش از حد گشاده در YSoft SAFEQ Cloud PC Client](high/cve-2026-138345-ysoft-safeq-cloud-pc-client-556588.md)
 - [CVE-2026-138444؛ اجرای کد هنگام بارگذاری فایل مدل در CHGNet](high/cve-2026-138444-chgnet-e04ea6.md)
