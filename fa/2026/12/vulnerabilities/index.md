@@ -79,6 +79,7 @@
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [آسیب‌پذیری CVE-2026-143861 در پلتفرم مالیاتی Deloitte Digital-T-Suite؛ احراز هویت دور زده می‌شود](high/cve-2026-143861-deloitte-digital-t-suite-4d6724.md)
+- [CVE-2026-143948؛ کلید عمومی ساختگی می‌تواند سرویس Node.js را قفل کند](high/cve-2026-143948-node-js-aad868.md)
 - [CVE-2026-144016؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Simple Product Options for WooCommerce](high/cve-2026-144016-simple-product-options-for-woocommerce-9472d1.md)
 - [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
 - [CVE-2026-145020؛ دور زدن TLS در SiYuan و سرقت کد دسترسی](high/cve-2026-145020-tls-siyuan-cab7f7.md)
