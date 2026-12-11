@@ -1012,6 +1012,7 @@
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
 - [CVE-2026-58831: آسیب‌پذیری use-after-free با امتیاز ۹.۸، شدت واقعی پایین](critical/cve-2026-58831-use-after-free-b94a08.md)
+- [CVE-2026-58896؛ خطای منطقی P-256 با امکان ارتقای امتیازات از راه دور](critical/cve-2026-58896-p-256-8b40af.md)
 - [CVE-2026-58983: آسیب‌پذیری بحرانی در EapSessionConfig با شدت CVSS ۹.۸ ولی بدون شواهد بهره‌برداری فعال](critical/cve-2026-58983-eapsessionconfig-cvss-2d9c33.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
 - [CVE-2026-83824؛ اجرای کد PHP در IXP Manager و خطر compromise محیط برنامه](critical/cve-2026-83824-php-ixp-manager-compromise-909e38.md)
