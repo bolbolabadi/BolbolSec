@@ -139,6 +139,7 @@
 - [CVE-2026-146661؛ بارگذاری checkpoint مخرب، اجرای کد در chessimg2pos](high/cve-2026-146661-checkpoint-chessimg2pos-f9158c.md)
 - [آسیب‌پذیری CVE-2026-146677 در JetBrains YouTrack؛ ارتقای امتیاز تا مدیر سیستم از مسیر ادغام کاربران](high/cve-2026-146677-jetbrains-youtrack-1d0454.md)
 - [CVE-2026-146838؛ سرریز بافر در GNU C Library هنگام تبدیل کاراکتر CP1255](high/cve-2026-146838-gnu-c-library-cp1255-055432.md)
+- [CVE-2026-147269؛ دور زدن سقف تصویر و انکار سرویس در InternLM LMDeploy](high/cve-2026-147269-internlm-lmdeploy-27030d.md)
 - [آسیب‌پذیری CVE-2026-147279 در Atom: دور زدن کنترل دسترسی در Custom Components API](high/cve-2026-147279-atom-custom-components-api-7cc4e3.md)
 - [CVE-2026-147393: ره‌گیری callback در Psono App for Android](high/cve-2026-147393-callback-psono-app-for-android-4f621a.md)
 - [CVE-2026-149508؛ اجرای کد پنهان هنگام نصب بسته‌های پایتون با Astral uv](high/cve-2026-149508-astral-uv-d04bf7.md)
