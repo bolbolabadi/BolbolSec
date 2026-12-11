@@ -180,6 +180,7 @@
 - [CVE-2026-58932 — دور زدن مجوز در WifiServiceImpl.java و ارتقای امتیازات محلی](high/cve-2026-58932-wifiserviceimpl-java-43f698.md)
 - [CVE-2026-58947؛ دور زدن مجوز و ارتقای امتیازات محلی در مدیریت دفترچه تلفن](high/cve-2026-58947-db37fc.md)
 - [CVE-2026-58948؛ دور زدن مجوز در getAdnRecordsInEf و خطر ارتقای امتیازات محلی](high/cve-2026-58948-getadnrecordsinef-4ee09a.md)
+- [CVE-2026-59036: دور زدن مجوز در `ServiceRecord.java` و خطر ارتقای امتیازات محلی](high/cve-2026-59036-servicerecord-java-0bb369.md)
 - [CVE-2026-59055؛ دور زدن جداسازی Private Compute Core در Android](high/cve-2026-59055-private-compute-core-android-a35ee4.md)
 - [سرکوب خاموش پیام‌های اضطراری در CVE-2026-59062](high/cve-2026-59062-db52a1.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
