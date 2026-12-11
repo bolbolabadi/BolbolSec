@@ -95,6 +95,7 @@
 - [CVE-2026-137856: انکار سرویس بدون احراز هویت در سرویس GraphQL زیمبرا](high/cve-2026-137856-graphql-69b247.md)
 - [بررسی CVE-2026-137920؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Nks Full Width Banner Slider Wp](high/cve-2026-137920-nks-full-width-banner-slider-wp-4c4952.md)
 - [CVE-2026-137933؛ اجرای فرمان از طریق workspace در Language Servers for AWS](high/cve-2026-137933-workspace-language-servers-for-aws-a77dc6.md)
+- [CVE-2026-137950؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Nks](high/cve-2026-137950-nks-e730aa.md)
 - [CVE-2026-138017؛ تزریق کد در Adobe Acrobat Reader و خطر اجرای کد هنگام باز کردن فایل مخرب](high/cve-2026-138017-adobe-acrobat-reader-98f8a5.md)
 - [CVE-2026-138022: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-138022-adobe-acrobat-reader-3e21d2.md)
 - [CVE-2026-138057؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Jeg Kit for Elementor](high/cve-2026-138057-jeg-kit-for-elementor-ab6072.md)
