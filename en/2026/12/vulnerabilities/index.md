@@ -7,6 +7,7 @@ Vulnerabilities
 - [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
+- [CVE-2026-106481: Wavefront Plugin Resource Proxy Exposes Arbitrary GET Requests to Configured Instance](high/cve-2026-106481-wavefront-plugin-resource-proxy-exposes-arbitrar-1aa297.md)
 - [CVE-2026-109792: Unauthenticated Denial of Service in SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-unauthenticated-denial-of-service-in-sap-netweav-d2a15f.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-115977: dotCMS dotSAML Authentication Bypass Enables Account Takeover](high/cve-2026-115977-dotcms-dotsaml-authentication-bypass-enables-acc-2ef1d6.md)
