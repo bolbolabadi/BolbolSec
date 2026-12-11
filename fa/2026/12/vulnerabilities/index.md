@@ -242,6 +242,7 @@
 - [CVE-2026-145661؛ افشای کلید خصوصی CA در BaaRai ARTEX](high/cve-2026-145661-ca-baarai-artex-36be37.md)
 - [CVE-2026-145782؛ کنترل مسیر ذخیره‌سازی در pgAdmin 4](high/cve-2026-145782-pgadmin-4-de6b2e.md)
 - [CVE-2026-145824؛ ارتقای امتیازات محلی در Red Star OS 3.0](high/cve-2026-145824-red-star-os-3-0-949f18.md)
+- [CVE-2026-145903؛ خطر نگهداری اشاره‌گر آزاد در مسیر GICv4 هسته Linux](high/cve-2026-145903-gicv4-linux-8ee79d.md)
 - [CVE-2026-146432: افشای داده‌های تحلیل Pandora از راه دور](high/cve-2026-146432-pandora-748d36.md)
 - [CVE-2026-146607؛ خطر بازنشانی گذرواژه در iFlytek SkillHub](high/cve-2026-146607-iflytek-skillhub-64817f.md)
 - [CVE-2026-146661؛ بارگذاری checkpoint مخرب، اجرای کد در chessimg2pos](high/cve-2026-146661-checkpoint-chessimg2pos-f9158c.md)
