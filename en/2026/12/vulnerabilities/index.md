@@ -60,6 +60,7 @@ Vulnerabilities
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
+- [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
 - [CVE-2026-141873: High-Severity Use-After-Free in Chrome's Blink Engine Enables Sandbox-Confined Code Execution](high/cve-2026-141873-high-severity-use-after-free-in-chrome-s-blink-e-9eb006.md)
 - [CVE-2026-141881: High-Severity Use-After-Free in Chromium Animation Enables Renderer RCE](high/cve-2026-141881-high-severity-use-after-free-in-chromium-animati-f8e5c5.md)
 - [CVE-2026-141883: Chrome Extensions Use-After-Free Enables Sandbox Escape](high/cve-2026-141883-chrome-extensions-use-after-free-enables-sandbox-57531b.md)
