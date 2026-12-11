@@ -82,6 +82,5 @@ Neither source identifies an exact HttpDoom release number, commit hash, changel
 
 The tool should therefore be understood as documented reconnaissance capability, not a newly disclosed exploit. Its risk is derived from how effectively it helps an adversary inventory and fingerprint exposed services, not from a CVE-backed compromise path.
 
-[Full story](http://127.0.0.1:8090/en/news-article.php?slug=httpdoom-expands-the-scale-of-http-attack-surface-discovery-8fdf2d)
 
 #HttpDoom #AttackSurfaceManagement #Reconnaissance #HTTPEnumeration #Cybersecurity #AssetDiscovery
