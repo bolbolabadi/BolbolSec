@@ -630,6 +630,7 @@
 - [CVE-2026-149448؛ تزریق SQL مرتبه‌دوم در NocoDB و خطر خرابی پایدار کوئری‌ها](medium/cve-2026-149448-sql-nocodb-d7a828.md)
 - [CVE-2026-149488؛ افشای عضویت‌های پنهان در Admidio پیش از 5.0.19](medium/cve-2026-149488-admidio-5-0-19-c5dfbe.md)
 - [CVE-2026-149691؛ افشای فایل و تغییر یادداشت پروژه در radare2](medium/cve-2026-149691-radare2-d04421.md)
+- [CVE-2026-150258؛ هدایت امن robots.txt در f-ck_data_brokers و خطر SSRF](medium/cve-2026-150258-robots-txt-f-ck-data-brokers-ssrf-e1b17f.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-19096؛ دسترسی به حافظه آزاد‌شده در درایور‌های Arm Mali Kbase](medium/cve-2026-19096-arm-mali-kbase-d68e0b.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
