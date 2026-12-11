@@ -38,6 +38,7 @@ Vulnerabilities
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
 - [CVE-2026-141883: Chrome Extensions Use-After-Free Enables Sandbox Escape](high/cve-2026-141883-chrome-extensions-use-after-free-enables-sandbox-57531b.md)
 - [CVE-2026-141893: High-Severity Race Condition in Chromium's Dawn Component Enables Sandbox Escape](high/cve-2026-141893-high-severity-race-condition-in-chromium-s-dawn--2745dc.md)
+- [CVE-2026-141905: Chrome V8 Race Condition in Microsoft Chromium Allows Sandbox Code Execution After Renderer Compromise](high/cve-2026-141905-chrome-v8-race-condition-in-microsoft-chromium-a-096977.md)
 - [CVE-2026-141996: undici Reuses TLS Servername Across Cross-Origin Redirects, Weakening Certificate Validation](high/cve-2026-141996-undici-reuses-tls-servername-across-cross-origin-5ae490.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
