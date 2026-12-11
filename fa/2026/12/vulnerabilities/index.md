@@ -228,6 +228,7 @@
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-143477: سرریز حافظه در هسته لینوکس هنگام پردازش فایل‌سیستم ext4 آسیب‌دیده](high/cve-2026-143477-ext4-a1f749.md)
+- [آسیب‌پذیری CVE-2026-143506 در کلاینت SMB کرنل لینوکس؛ use-after-free از یک نوشتن ساده](high/cve-2026-143506-smb-use-after-free-131ebe.md)
 - [CVE-2026-143559: وقتی شمارنده ارجاع فولیوهای pagecache در هسته لینوکس منفی می‌شود](high/cve-2026-143559-pagecache-7950dc.md)
 - [CVE-2026-143571: نقص قفل SRCU در مسیر KVM مخصوص PowerPC Book3S HV هسته لینوکس](high/cve-2026-143571-srcu-kvm-powerpc-book3s-hv-1e8c33.md)
 - [CVE-2026-143575؛ خطر crash و نشت داده کرنل در همگام‌سازی ipvs](high/cve-2026-143575-crash-ipvs-2a0ac4.md)
