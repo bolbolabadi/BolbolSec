@@ -189,6 +189,5 @@ netscout -u https://crawler-test.com -d 2 -deep -o netscout.txt
 
 این ابزار آسیب‌پذیری تأیید‌شده‌ای ندارد و در منابع، اکسپلویت مستقلی برای آن ثبت نشده است. ریسک اصلی، مصرف منابع، ترافیک، وابستگی به APIهای بیرونی و حساسیت خروجی آن است. با محدود‌کردن دامنه و نرخ درخواست‌ها، می‌توان احتمال اثر عملیاتی را کاهش داد.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=netscout-osint-endpoint-c5dd3f)
 
 #NetScout #OSINT #SecurityTesting #SubdomainDiscovery #AttackSurface
