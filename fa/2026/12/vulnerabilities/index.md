@@ -31,6 +31,7 @@
 - [CVE-2026-140248: فرار از ریشهٔ استخراج در node-tar با ترکیب دو سمبلیک لینک](high/cve-2026-140248-node-tar-e1d13b.md)
 - [CVE-2026-140250؛ دور زدن کنترل مسیر در node-tar با پیوند‌های نمادین زنجیره‌ای](high/cve-2026-140250-node-tar-8bc2d9.md)
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
+- [CVE-2026-141883: نقص حافظه در افزونه‌های Chrome با امکان اجرای کد خارج از جعبه‌ایمنی](high/cve-2026-141883-chrome-752d90.md)
 - [CVE-2026-141996؛ دور زدن اعتبارسنجی گواهی TLS در undici هنگام ریدایرکشن بین‌دامنه‌ای](high/cve-2026-141996-tls-undici-529934.md)
 - [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
