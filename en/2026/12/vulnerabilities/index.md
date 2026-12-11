@@ -36,6 +36,7 @@ Vulnerabilities
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
+- [CVE-2026-141873: High-Severity Use-After-Free in Chrome's Blink Engine Enables Sandbox-Confined Code Execution](high/cve-2026-141873-high-severity-use-after-free-in-chrome-s-blink-e-9eb006.md)
 - [CVE-2026-141883: Chrome Extensions Use-After-Free Enables Sandbox Escape](high/cve-2026-141883-chrome-extensions-use-after-free-enables-sandbox-57531b.md)
 - [CVE-2026-141893: High-Severity Race Condition in Chromium's Dawn Component Enables Sandbox Escape](high/cve-2026-141893-high-severity-race-condition-in-chromium-s-dawn--2745dc.md)
 - [CVE-2026-141905: Chrome V8 Race Condition in Microsoft Chromium Allows Sandbox Code Execution After Renderer Compromise](high/cve-2026-141905-chrome-v8-race-condition-in-microsoft-chromium-a-096977.md)
