@@ -168,6 +168,7 @@
 - [دور زدن حفاظت SSRF در کتابخانه curl_cffi؛ شناسه CVE-2026-144579](high/ssrf-curl-cffi-cve-2026-144579-d02792.md)
 - [آسیب‌پذیری SSRF در IBM Langflow OSS با شناسه CVE-2026-128877؛ خطر افشای secretها و دسترسی به سرویس‌های داخلی](high/ssrf-ibm-langflow-oss-cve-2026-128877-secret-bb7a0c.md)
 - [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122706](high/windows-autopilot-cve-2026-122706-7c5208.md)
+- [ارتقای امتیازات محلی در Windows Hyper-V با CVE-2026-125601](high/windows-hyper-v-cve-2026-125601-003cff.md)
 
 ## متوسط
 
