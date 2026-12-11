@@ -775,6 +775,7 @@
 - [CVE-2026-136666 — اطلاعات ورود ثابت در WTW-NEKO، راه ورود مدیریتی بدون اعتبارنامه اختصاصی](critical/cve-2026-136666-wtw-neko-596157.md)
 - [آسیب‌پذیری CVE-2026-137827 در آپاچی؛ همگام‌سازی ناقص HTTP/2 می‌تواند به اجرای کد از راه دور منجر شود](critical/cve-2026-137827-http-2-75b4b4.md)
 - [CVE-2026-137903؛ تزریق SQL در MY ERP و خطر دسترسی به پایگاه‌داده](critical/cve-2026-137903-sql-my-erp-80a53d.md)
+- [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-141896؛ اجرای کد از راه دور در مؤلفه Fonts مرورگر Google Chrome](critical/cve-2026-141896-fonts-google-chrome-f681e5.md)
 - [آسیب‌پذیری CVE-2026-141898 در Google Chrome: اجرای کد خارج از سندباکس با یک صفحه HTML دستکاری‌شده](critical/cve-2026-141898-google-chrome-html-ed2735.md)
