@@ -942,6 +942,7 @@
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
+- [CVE-2026-58831: آسیب‌پذیری use-after-free با امتیاز ۹.۸، شدت واقعی پایین](critical/cve-2026-58831-use-after-free-b94a08.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
 - [CVE-2026-90958؛ دور زدن قفل حساب در FreeIPA از مسیر SMB/NTLM](critical/cve-2026-90958-freeipa-smb-ntlm-0c799c.md)
