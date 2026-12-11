@@ -160,6 +160,7 @@
 - [CVE-2026-141897؛ اجرای کد از راه دور در Google Chrome با امتیاز CVSS 8.8](high/cve-2026-141897-google-chrome-cvss-8-8-f15799.md)
 - [CVE-2026-141899: سرریز بافر در Autofill کروم و فرار از جعبه‌ایمنی](high/cve-2026-141899-autofill-386231.md)
 - [آسیب‌پذیری CVE-2026-141902 در موتور V8 کروم؛ اجرای کد با یک صفحه HTML ساختگی](high/cve-2026-141902-v8-html-798b3e.md)
+- [CVE-2026-141903؛ اجرای کد در sandbox مرورگر Google Chrome از راه صفحه HTML](high/cve-2026-141903-sandbox-google-chrome-html-0f065f.md)
 - [CVE-2026-141905: آسیب‌پذیری هم‌زمانی در موتور V8 کروم و فرار از جعبه‌ شن](high/cve-2026-141905-v8-cccc35.md)
 - [CVE-2026-141996؛ دور زدن اعتبارسنجی گواهی TLS در undici هنگام ریدایرکشن بین‌دامنه‌ای](high/cve-2026-141996-tls-undici-529934.md)
 - [CVE-2026-142092؛ اجرای کد هنگام خواندن فایل‌های LabVIEW با lvm_read](high/cve-2026-142092-labview-lvm-read-98986b.md)
