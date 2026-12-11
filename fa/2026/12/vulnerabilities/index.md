@@ -71,6 +71,7 @@
 - [CVE-2026-141873؛ تحلیل استفاده پس از آزادسازی حافظه در Google Chrome](high/cve-2026-141873-google-chrome-428717.md)
 - [CVE-2026-141875؛ اجرای کد از راه دور در Google Chrome پیش از 158.0.8127.107](high/cve-2026-141875-google-chrome-158-0-8127-107-afaa38.md)
 - [CVE-2026-141879؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141879-sandbox-google-chrome-058c46.md)
+- [CVE-2026-141882؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141882-sandbox-google-chrome-393bca.md)
 - [CVE-2026-141883: نقص حافظه در افزونه‌های Chrome با امکان اجرای کد خارج از جعبه‌ایمنی](high/cve-2026-141883-chrome-752d90.md)
 - [CVE-2026-141893؛ شرایط رقابتی در Dawn و خطر اجرای کد خارج از جعبه‌شنی](high/cve-2026-141893-dawn-2fc2ca.md)
 - [CVE-2026-141897؛ اجرای کد از راه دور در Google Chrome با امتیاز CVSS 8.8](high/cve-2026-141897-google-chrome-cvss-8-8-f15799.md)
