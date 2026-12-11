@@ -64,6 +64,7 @@ Vulnerabilities
 - [CVE-2026-140011: Ruby WebSocket Compression Flaw Enables Memory Exhaustion](high/cve-2026-140011-ruby-websocket-compression-flaw-enables-memory-e-9dc205.md)
 - [CVE-2026-140095: ReDoS in python-semver Lets Crafted Version Strings Monopolize the Python Process](high/cve-2026-140095-redos-in-python-semver-lets-crafted-version-stri-b42c15.md)
 - [CVE-2026-140129: Public Exploit Targets Tenda CP3 RTSP Service](high/cve-2026-140129-public-exploit-targets-tenda-cp3-rtsp-service-5f107b.md)
+- [CVE-2026-140158: Out-of-Bounds Write in Adobe Acrobat Reader Opens Door to Arbitrary Code Execution](high/cve-2026-140158-out-of-bounds-write-in-adobe-acrobat-reader-open-4e61f6.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
