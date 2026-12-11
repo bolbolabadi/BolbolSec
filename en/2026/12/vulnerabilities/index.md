@@ -27,6 +27,7 @@ Vulnerabilities
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-134079: Heap Overflow Raises Remote Code-Execution Risk in SQL Server](high/cve-2026-134079-heap-overflow-raises-remote-code-execution-risk--bf97fc.md)
+- [CVE-2026-135344: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Network-Based Code Execution](high/cve-2026-135344-heap-based-buffer-overflow-in-microsoft-office-e-7609d0.md)
 - [CVE-2026-137167: Authenticated Command Execution and File Write in WebORCA On-Premises Edition](high/cve-2026-137167-authenticated-command-execution-and-file-write-i-b58332.md)
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
 - [CVE-2026-138057: Stored XSS in Jegtheme Jeg Kit for Elementor](high/cve-2026-138057-stored-xss-in-jegtheme-jeg-kit-for-elementor-92c8dd.md)
