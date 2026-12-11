@@ -165,6 +165,7 @@
 - [CVE-2026-141814؛ اجرای کد از راه دور در موتور V8 مرورگر Google Chrome](high/cve-2026-141814-v8-google-chrome-51541c.md)
 - [آسیب‌پذیری CVE-2026-141817 در Paint کروم؛ اجرای کد درون sandbox با یک صفحه HTML دست‌کاری‌شده](high/cve-2026-141817-paint-sandbox-html-01ec09.md)
 - [CVE-2026-141819؛ خطر اجرای کد در Chrome از راه صفحات HTML مخرب](high/cve-2026-141819-chrome-html-5b3f46.md)
+- [آسیب‌پذیری CVE-2026-141820 در Chrome: نقص حافظه WebCodecs و راهکار وصله](high/cve-2026-141820-chrome-webcodecs-0a4209.md)
 - [CVE-2026-141821؛ اجرای کد از راه دور در موتور V8 مرورگر Google Chrome](high/cve-2026-141821-v8-google-chrome-9f83ee.md)
 - [CVE-2026-141822؛ اجرای کد از راه دور در Cache مرورگر Google Chrome](high/cve-2026-141822-cache-google-chrome-ae3cc5.md)
 - [آسیب‌پذیری CVE-2026-141828 در Google Chrome: خواندن خارج از محدوده در موتور V8](high/cve-2026-141828-google-chrome-v8-04fc08.md)
