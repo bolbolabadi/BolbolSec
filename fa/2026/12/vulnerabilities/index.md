@@ -600,6 +600,7 @@
 - [CVE-2026-145491: دور زدن فهرست سیاه منابع خوشه‌ای در Argo CD با هوک‌های حذف](low/cve-2026-145491-argo-cd-4f914f.md)
 - [CVE-2026-145577: دور زدن SQLite Authorizer با انتقال داده بین جدول‌ها](low/cve-2026-145577-sqlite-authorizer-750d9f.md)
 - [CVE-2026-145862؛ اسکریپت‌نویسی بین‌سایتی در روتر Edimax BR-6288ACL](low/cve-2026-145862-edimax-br-6288acl-7a4d75.md)
+- [CVE-2026-149214: استخراج آرشیو با zg -extract در ZipGenius X Console و حذف هشدار SmartScreen](low/cve-2026-149214-zg-extract-zipgenius-x-console-smartscreen-4410c3.md)
 - [CVE-2026-2026-142009: آسیب‌پذیری XSS در OpenCart تا نسخه ۴.۱.۰.۴](low/cve-2026-2026-142009-xss-opencart-a3ffcf.md)
 - [CVE-2026-56478؛ ضعف مدیریت نشست در HCL Telco Observability](low/cve-2026-56478-hcl-telco-observability-c4e43b.md)
 - [CVE-2026-58842: آسیب‌پذیری انکار سرویس محلی در تابع parseRecursively فایل cppbor_parse.cpp](low/cve-2026-58842-parserecursively-cppbor-parse-cpp-5c57eb.md)
