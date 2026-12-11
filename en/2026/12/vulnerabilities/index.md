@@ -81,6 +81,7 @@ Vulnerabilities
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
 - [CVE-2026-141340: dRep OS Command Injection via Crafted Genome File Names in ANImf](high/cve-2026-141340-drep-os-command-injection-via-crafted-genome-fil-5e7c76.md)
 - [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
+- [CVE-2026-141798: High-Severity V8 Buffer Overflow Hits Chrome and Microsoft Edge](high/cve-2026-141798-high-severity-v8-buffer-overflow-hits-chrome-and-74d8d0.md)
 - [CVE-2026-141838: High-Severity Type Confusion in Google Chrome Sources Enables Sandbox Code Execution](high/cve-2026-141838-high-severity-type-confusion-in-google-chrome-so-bdd252.md)
 - [CVE-2026-141873: High-Severity Use-After-Free in Chrome's Blink Engine Enables Sandbox-Confined Code Execution](high/cve-2026-141873-high-severity-use-after-free-in-chrome-s-blink-e-9eb006.md)
 - [CVE-2026-141881: High-Severity Use-After-Free in Chromium Animation Enables Renderer RCE](high/cve-2026-141881-high-severity-use-after-free-in-chromium-animati-f8e5c5.md)
