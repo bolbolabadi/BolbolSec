@@ -109,6 +109,7 @@ Vulnerabilities
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
 - [CVE-2026-149467: Path Traversal in Grav CMS API Plugin Enables Permission-Protected Page Overwrites](high/cve-2026-149467-path-traversal-in-grav-cms-api-plugin-enables-pe-df5513.md)
 - [CVE-2026-149676: dnsmasq 2.93 DNSSEC TCP Race Condition Enables Memory Corruption](high/cve-2026-149676-dnsmasq-2-93-dnssec-tcp-race-condition-enables-m-998097.md)
+- [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
