@@ -55,6 +55,7 @@ Vulnerabilities
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
+- [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
 - [CVE-2026-145652: Obot MCP URL Template Injection Can Redirect Connections and Expose Sensitive Headers](high/cve-2026-145652-obot-mcp-url-template-injection-can-redirect-con-af627f.md)
 - [CVE-2026-145653: Obot OAuth Account Linking Flaw Enables Cross-User MCP Access](high/cve-2026-145653-obot-oauth-account-linking-flaw-enables-cross-us-8b31ca.md)
