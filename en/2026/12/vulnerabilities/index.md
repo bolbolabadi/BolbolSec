@@ -128,6 +128,7 @@ Vulnerabilities
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
 - [Path Traversal in MONAI Bundle Downloader Allows Arbitrary File Overwrites (CVE-2026-145083)](high/path-traversal-in-monai-bundle-downloader-allows-arbitrary-file--3bf924.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
+- [Stored XSS Patched in CyberChimps Responsive Addons for Elementor (CVE-2026-138508)](high/stored-xss-patched-in-cyberchimps-responsive-addons-for-elemento-4b8c18.md)
 
 ## Medium
 
