@@ -214,6 +214,7 @@
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-143724؛ اشغال دوبارهٔ DMA در درایور صوتی fsl_asrc_m2m](high/cve-2026-143724-dma-fsl-asrc-m2m-d3e4a8.md)
+- [CVE-2026-143725؛ اشاره به حافظه آزاد‌شده در درایور صوتی fsl_easrc لینوکس](high/cve-2026-143725-fsl-easrc-89e113.md)
 - [CVE-2026-143726؛ اشاره‌گر آزاد‌شده در درایور fsl_asrc هسته لینوکس](high/cve-2026-143726-fsl-asrc-9f5114.md)
 - [CVE-2026-143727؛ نوشتن خارج از محدوده در درایور ASoC لینوکس](high/cve-2026-143727-asoc-e8c902.md)
 - [CVE-2026-143786؛ شرایط رقابت خطرناک در درایور lpfc هسته لینوکس](high/cve-2026-143786-lpfc-d34049.md)
