@@ -101,6 +101,7 @@
 - [CVE-2026-138057؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Jeg Kit for Elementor](high/cve-2026-138057-jeg-kit-for-elementor-ab6072.md)
 - [CVE-2026-138111؛ کنترل سطح‌بندی دسترسی در Armur-Ai Pentest-Swarm-AI](high/cve-2026-138111-armur-ai-pentest-swarm-ai-eb8c75.md)
 - [CVE-2026-138123؛ تحلیل اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه MailUp](high/cve-2026-138123-mailup-d07e10.md)
+- [CVE-2026-138124؛ اسکریپت‌نویسی بین‌سایتی بازتابی در افزونه Plugin Organizer](high/cve-2026-138124-plugin-organizer-1a0646.md)
 - [CVE-2026-138239؛ تخصیص انبوه فیلد‌های حساس در افزونه TCA API](high/cve-2026-138239-tca-api-dad1c8.md)
 - [CVE-2026-138251: پیمایش مسیر در افزونه Media Upload افزونه‌های TYPO3 — نوشتن فایل و حذف بازگشتی](high/cve-2026-138251-media-upload-typo3-2f4431.md)
 - [CVE-2026-138252؛ دور زدن کنترل پسوند و اجرای کد از راه دور در TYPO3 Media Upload](high/cve-2026-138252-typo3-media-upload-5f4f81.md)
