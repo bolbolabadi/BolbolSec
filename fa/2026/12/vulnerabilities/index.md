@@ -129,6 +129,7 @@
 - [CVE-2026-141579؛ ارجاع اشاره‌گر تهی در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141579-microsoft-graphics-component-5cb7c0.md)
 - [CVE-2026-141580؛ اشاره‌گر نامعتبر در Microsoft Graphics Component](high/cve-2026-141580-microsoft-graphics-component-f0c9c8.md)
 - [CVE-2026-141582؛ اجرای کد از راه دور با باز‌کردن فایل Excel](high/cve-2026-141582-excel-96f55f.md)
+- [CVE-2026-141649؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-141649-microsoft-office-word-9cbf7d.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
 - [CVE-2026-141862؛ اجرای کد از راه دور در Google Chrome به‌خاطر اشتباه نوع در V8](high/cve-2026-141862-google-chrome-v8-1a748f.md)
 - [CVE-2026-141863؛ اجرای کد از راه دور در پردازش CSS مرورگر Google Chrome](high/cve-2026-141863-css-google-chrome-646467.md)
