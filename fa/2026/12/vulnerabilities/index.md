@@ -938,6 +938,7 @@
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
+- [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
