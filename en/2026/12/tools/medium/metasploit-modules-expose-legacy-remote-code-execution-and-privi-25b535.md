@@ -118,6 +118,5 @@ The management-platform modules may be especially damaging in multi-tenant or la
 6. Patch Bash and DHCP components and protect DHCP networks against unauthorized responders.
 7. Hunt for possible post-compromise activity, including new shell connections, unexpected child processes, modified users, changed roles, password modifications, and unauthorized files in Rails controller directories.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=metasploit-modules-expose-legacy-remote-code-execution-and-privi-25b535)
 
 #Metasploit #Remote_Code_Execution #TLS_Interception #Privilege_Escalation #Legacy_Systems #Vulnerability_Management
