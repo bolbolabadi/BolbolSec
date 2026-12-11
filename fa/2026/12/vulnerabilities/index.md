@@ -192,6 +192,7 @@
 - [تحلیل CVE-2026-58819: دور زدن مجوز در ArchivesProvider.java و ارتقای امتیازات محلی](high/cve-2026-58819-archivesprovider-java-b80f93.md)
 - [CVE-2026-58849: نقص کنترل دسترسی در سرویس Wi-Fi اندروید](high/cve-2026-58849-wi-fi-7d0da2.md)
 - [CVE-2026-58850؛ نوشتن خارج از محدوده حافظه در پردازش HEIC](high/cve-2026-58850-heic-c239f1.md)
+- [CVE-2026-58852: دور زدن مجوز محلی در سرویس Overlay بدون تعامل کاربر](high/cve-2026-58852-overlay-e2292a.md)
 - [CVE-2026-58864: دور زدن سطح‌بندی دسترسی محلی با امتیاز CVSS 7.8](high/cve-2026-58864-cvss-7-8-365587.md)
 - [CVE-2026-58887؛ خطای منطق در DataLeakPrevention و خطر ارتقای امتیازات محلی](high/cve-2026-58887-dataleakprevention-91917b.md)
 - [CVE-2026-58932 — دور زدن مجوز در WifiServiceImpl.java و ارتقای امتیازات محلی](high/cve-2026-58932-wifiserviceimpl-java-43f698.md)
