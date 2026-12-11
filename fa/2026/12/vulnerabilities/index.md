@@ -82,6 +82,7 @@
 - [تحلیل CVE-2026-138325؛ اسکریپت‌نویسی بین‌سایتی در Ailo – AI Slug Translator](high/cve-2026-138325-ailo-ai-slug-translator-01d613.md)
 - [تحلیل CVE-2026-138508؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Responsive Addons for Elementor](high/cve-2026-138508-responsive-addons-for-elementor-8164a8.md)
 - [CVE-2026-138707: حذف وارد‌کننده قدیمی Huru در JoomHelpdesk، تن‌ها راه بستن مسیر خالی‌سازی جداول](high/cve-2026-138707-huru-joomhelpdesk-89907d.md)
+- [CVE-2026-138724: مسیر ارتقای امتیازات محلی در WatchGuard Endpoint Security agent for Windows](high/cve-2026-138724-watchguard-endpoint-security-agent-for-windows-958b46.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
 - [CVE-2026-139877؛ تزریق SQL در mysql2 هنگام استفاده از NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-mysql2-no-backslash-escapes-f42ca9.md)
