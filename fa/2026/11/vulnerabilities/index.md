@@ -136,6 +136,7 @@
 - [CVE-2026-129975: کلید OpenPGP مخرب می‌تواند داده‌های برنامه‌های مبتنی بر GPGME را در معرض خطر قرار دهد](critical/cve-2026-129975-openpgp-gpgme-126954.md)
 - [CVE-2026-131914: کتابخانه Idunno.AntiCsrf در مسیر بهره‌برداری و اجرای کد از راه دور](critical/cve-2026-131914-idunno-anticsrf-702020.md)
 - [CVE-2026-134814؛ تزریق کد در binary-parser و خطر اجرای کد از راه دور](critical/cve-2026-134814-binary-parser-04616f.md)
+- [CVE-2026-137179؛ دور زدن احراز هویت WebServer در arduino-esp32](critical/cve-2026-137179-webserver-arduino-esp32-864083.md)
 - [CVE-2026-138082: تزریق دستور سیستم‌عامل از راه دور در روتر Tenda AC10U با نسخه 15.03.06.48_multi_TDE01](critical/cve-2026-138082-tenda-ac10u-15-03-06-48-multi-tde01-c8a3cc.md)
 - [آسیب‌پذیری بحرانی در افزونه‌ی Devman OpenCart؛ مهاجم بدون ورود، کد دلخواه روی فروشگاه اجرا می‌کند](critical/devman-opencart-3b3ac2.md)
 - [LM Studio زیر تیغ؛ یک شِمای MCP مخرب، کد دلخواه را اجرا می‌کند](critical/lm-studio-mcp-620a8f.md)
