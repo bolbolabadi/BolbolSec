@@ -818,6 +818,7 @@
 - [دو مسیر بحرانی در Bahmni Core: نوشتن فایل از راه دور و تزریق SQL](critical/bahmni-core-sql-3fa1c3.md)
 - [CVE-2017-17733؛ اجرای کد از راه دور در Maccms 8.x](critical/cve-2017-17733-maccms-8-x-613783.md)
 - [CVE-2025-10353: بارگذاری بدون محدودیت فایل در ماژول melis-cms-slider و اجرای کد از راه دور](critical/cve-2025-10353-melis-cms-slider-b883da.md)
+- [CVE-2025-24893: اجرای کد از راه دور بدون احراز هویت در XWiki Platform](critical/cve-2025-24893-xwiki-platform-0ad42f.md)
 - [CVE-2025-25257: آسیب‌پذیری بحرانی تزریق SQL در Fortinet FortiWeb با قابلیت ارتقا به اجرای کد از راه دور](critical/cve-2025-25257-sql-fortinet-fortiweb-3443b6.md)
 - [CVE-2025-47539: ارتقای امتیازات بدون احراز هویت در افزونه Eventin وردپرس](critical/cve-2025-47539-eventin-ec2344.md)
 - [CVE-2026-100284؛ تزریق دستور ریشه‌ای بدون احراز هویت در Western Digital My Cloud OS 3](critical/cve-2026-100284-western-digital-my-cloud-os-3-de0472.md)
