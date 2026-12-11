@@ -153,6 +153,7 @@
 - [CVE-2026-145652 — تزریق قالب URL در Obot: اتصال‌های MCP را به میزبان خودت ببر و توکن‌های مدیر را بگیر](high/cve-2026-145652-url-obot-mcp-538bf7.md)
 - [CVE-2026-145653: سوءاستفاده از توکن OAuth در Obot و خطر اجرای ابزار‌های MCP به‌جای قربانی](high/cve-2026-145653-oauth-obot-mcp-30fc06.md)
 - [CVE-2026-145661؛ افشای کلید خصوصی CA در BaaRai ARTEX](high/cve-2026-145661-ca-baarai-artex-36be37.md)
+- [CVE-2026-145782؛ کنترل مسیر ذخیره‌سازی در pgAdmin 4](high/cve-2026-145782-pgadmin-4-de6b2e.md)
 - [CVE-2026-145824؛ ارتقای امتیازات محلی در Red Star OS 3.0](high/cve-2026-145824-red-star-os-3-0-949f18.md)
 - [CVE-2026-146432: افشای داده‌های تحلیل Pandora از راه دور](high/cve-2026-146432-pandora-748d36.md)
 - [CVE-2026-146607؛ خطر بازنشانی گذرواژه در iFlytek SkillHub](high/cve-2026-146607-iflytek-skillhub-64817f.md)
