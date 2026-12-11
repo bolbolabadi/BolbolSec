@@ -821,6 +821,7 @@ Vulnerabilities
 - [CVE-2026-141877: Critical Skia Integer Overflow in Google Chrome Enables Sandbox Escape](critical/cve-2026-141877-critical-skia-integer-overflow-in-google-chrome--759a35.md)
 - [CVE-2026-141878: Chrome 'Incomplete Cleanup in Build' Flaw Allows Local Sandbox Escape](critical/cve-2026-141878-chrome-incomplete-cleanup-in-build-flaw-allows-l-54b4aa.md)
 - [CVE-2026-141884: Use-After-Free in Chrome FedCM Enables Out-of-Sandbox Code Execution](critical/cve-2026-141884-use-after-free-in-chrome-fedcm-enables-out-of-sa-019a6e.md)
+- [CVE-2026-141885: Critical ANGLE Buffer Overflow in Microsoft Chromium Allows Remote Code Execution Beyond the Sandbox](critical/cve-2026-141885-critical-angle-buffer-overflow-in-microsoft-chro-d79a6f.md)
 - [CVE-2026-141896: Critical Chrome Fonts Use-After-Free Enables Sandboxed Code Execution](critical/cve-2026-141896-critical-chrome-fonts-use-after-free-enables-san-9f1f6b.md)
 - [CVE-2026-141898: Use-After-Free in Chrome's FileSystem Component Enables Sandbox Escape](critical/cve-2026-141898-use-after-free-in-chrome-s-filesystem-component--3c586d.md)
 - [CVE-2026-142685: Critical Unauthenticated Admin Takeover in Essential Widgets for WordPress ≤ 3.2.1](critical/cve-2026-142685-critical-unauthenticated-admin-takeover-in-essen-fcc1ff.md)
