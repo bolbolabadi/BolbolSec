@@ -101,6 +101,7 @@
 - [CVE-2026-145020؛ دور زدن TLS در SiYuan و سرقت کد دسترسی](high/cve-2026-145020-tls-siyuan-cab7f7.md)
 - [CVE-2026-145079؛ مصرف کنترل‌نشده منابع و انکار سرویس در pypdf](high/cve-2026-145079-pypdf-0f94ad.md)
 - [CVE-2026-145173؛ تزریق فرمان در radare2 هنگام باز‌کردن فایل پروژه RPRJ](high/cve-2026-145173-radare2-rprj-85b71e.md)
+- [CVE-2026-145347 در repmgr؛ تزریق فرمان سیستم‌عامل هنگام کلون و عضویت مجدد](high/cve-2026-145347-repmgr-a132ce.md)
 - [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
 - [CVE-2026-145649؛ خطر تصاحب حساب در JeecgBoot با حدس کد بازنشانی پیامکی](high/cve-2026-145649-jeecgboot-f563ad.md)
