@@ -620,6 +620,7 @@
 - [CVE-2026-143783: توقف کانال BLE در لینوکس به‌خاطر مدیریت نادرست شناسه L2CAP](informational/cve-2026-143783-ble-l2cap-7ae75e.md)
 - [CVE-2026-143789؛ شناسه‌ای پس‌گرفته‌شده بدون جزئیات فنی](informational/cve-2026-143789-8002cd.md)
 - [CVE-2026-143790؛ شناسه‌ای لغو‌شده و بدون جزئیات فنی](informational/cve-2026-143790-e3f241.md)
+- [CVE-2026-147064: آسیب‌پذیری فرار از سندباکس در XPCOM فایرفاکس و تاندربرد](informational/cve-2026-147064-xpcom-ae6a8b.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-58816؛ بررسی اختلال احتمالی سرویس تلفن در Android](informational/cve-2026-58816-android-2bc270.md)
 - [CVE-2026-58855؛ دور زدن مجوز در RemoteViews و خطر افشای اطلاعات محلی](informational/cve-2026-58855-remoteviews-39080f.md)
