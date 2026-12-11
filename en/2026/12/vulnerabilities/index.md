@@ -280,6 +280,7 @@ Vulnerabilities
 - [CVE-2026-145084: Memory-Safety Flaws in the FreeRDP Client Location Channel](medium/cve-2026-145084-memory-safety-flaws-in-the-freerdp-client-locati-c54056.md)
 - [CVE-2026-145094: IDOR Flaw in WWBN AVideo AI Plugin Exposes Private Video Transcripts](medium/cve-2026-145094-idor-flaw-in-wwbn-avideo-ai-plugin-exposes-priva-c298dc.md)
 - [CVE-2026-145098: SQL Injection in itsourcecode Restaurant Management System 1.0](medium/cve-2026-145098-sql-injection-in-itsourcecode-restaurant-managem-960739.md)
+- [CVE-2026-145152: Stored DOM-Based XSS in WPForms + Drag and Drop Template Builder](medium/cve-2026-145152-stored-dom-based-xss-in-wpforms-drag-and-drop-te-2a7898.md)
 - [CVE-2026-145175: Reflected XSS in OpenCATS Questionnaire Rendering](medium/cve-2026-145175-reflected-xss-in-opencats-questionnaire-renderin-7fa322.md)
 - [CVE-2026-145257: HTML Injection in Mealie Group Invitations Enables Instance-Branded Phishing](medium/cve-2026-145257-html-injection-in-mealie-group-invitations-enabl-c69bdb.md)
 - [CVE-2026-145258: Unauthenticated Access to ag-ui-adk Session Data](medium/cve-2026-145258-unauthenticated-access-to-ag-ui-adk-session-data-9567a3.md)
