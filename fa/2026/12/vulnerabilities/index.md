@@ -110,6 +110,7 @@
 - [CVE-2026-143948؛ کلید عمومی ساختگی می‌تواند سرویس Node.js را قفل کند](high/cve-2026-143948-node-js-aad868.md)
 - [CVE-2026-144016؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Simple Product Options for WooCommerce](high/cve-2026-144016-simple-product-options-for-woocommerce-9472d1.md)
 - [CVE-2026-144253: آسیب‌پذیری اجرای کد از راه دور در RabbitMQ با دسترسی policymaker](high/cve-2026-144253-rabbitmq-policymaker-1cea30.md)
+- [CVE-2026-144450؛ اجرای کد از راه دور با بارگذاری فایل کش مخرب در galpy](high/cve-2026-144450-galpy-c9bf65.md)
 - [CVE-2026-144501 در Hermine؛ ورود JSON می‌تواند حساب superuser بسازد](high/cve-2026-144501-hermine-json-superuser-ed4fd4.md)
 - [CVE-2026-144590؛ آرشیو ZIP خراب می‌تواند سرویس Node.js را از کار بیندازد](high/cve-2026-144590-zip-node-js-fc5bee.md)
 - [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
