@@ -49,6 +49,7 @@
 - [آسیب‌پذیری CVE-2026-135621 در افزونه WP Express Checkout وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](high/cve-2026-135621-wp-express-checkout-ca559e.md)
 - [CVE-2026-136104؛ تزریق شیء در افزونه All-in-One WP Migration](high/cve-2026-136104-all-in-one-wp-migration-4effb1.md)
 - [CVE-2026-136270؛ مسیر محلی ارتقای امتیازات در GNU C Library](high/cve-2026-136270-gnu-c-library-6fb0a0.md)
+- [CVE-2026-13637: سرریز بافر در سرویس Secure SignIn محصول DSM](high/cve-2026-13637-secure-signin-dsm-95fa03.md)
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
 - [CVE-2026-136546؛ اجرای اسکریپت ذخیره‌شده در افزونه WP-HTML-Compression](high/cve-2026-136546-wp-html-compression-7831b0.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
