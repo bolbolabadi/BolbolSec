@@ -86,6 +86,7 @@
 - [CVE-2026-137047؛ اسکریپتنویسی بینسایتی ذخیره‌شده در افزونه Click to Chat – HoliThemes](high/cve-2026-137047-click-to-chat-holithemes-52f011.md)
 - [CVE-2026-137167؛ اجرای فرمان و نوشتن فایل در JMA Standard Receipt Software WebORCA On-Premises Edition](high/cve-2026-137167-jma-standard-receipt-software-weborca-on-premise-5683fc.md)
 - [CVE-2026-137210؛ ارتقای امتیازات محلی از راه use after free در سرویس QWAVE](high/cve-2026-137210-use-after-free-qwave-491e71.md)
+- [CVE-2026-137213؛ آسیب‌پذیری double free در هسته ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-137213-double-free-4fb2af.md)
 - [CVE-2026-137223: آسیب‌پذیری Race Condition در سرویس Remote Access Connection Manager ویندوز](high/cve-2026-137223-race-condition-remote-access-connection-manager-271d2e.md)
 - [CVE-2026-137227؛ اجرای کد از راه دور در NVMe over Fabrics ویندوز](high/cve-2026-137227-nvme-over-fabrics-df3393.md)
 - [CVE-2026-137305: آسیب‌پذیری تزریق کد در افزونه Grav Form پیش از نسخه 9.2.4](high/cve-2026-137305-grav-form-9-2-4-bfa40f.md)
