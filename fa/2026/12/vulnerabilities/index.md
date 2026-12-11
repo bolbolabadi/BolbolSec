@@ -99,6 +99,7 @@
 - [CVE-2026-139915: آسیب‌پذیری سرریز عدد صحیح در Microsoft Management Infrastructure](high/cve-2026-139915-microsoft-management-infrastructure-08c8a8.md)
 - [CVE-2026-139929؛ تزریق دستور سیستم‌عامل در Visual Studio Code با امکان اجرای کد محلی](high/cve-2026-139929-visual-studio-code-5f7b85.md)
 - [CVE-2026-139989: آسیب‌پذیری تزریق قالب Jinja2 در کتابخانه‌ی languagemodels 1.0.0](high/cve-2026-139989-jinja2-languagemodels-1-0-0-b6696b.md)
+- [CVE-2026-139998؛ آسیب‌پذیری انکار سرویس در React Router با ReDoS](high/cve-2026-139998-react-router-redos-d101e6.md)
 - [CVE-2026-140002 و CVE-2026-140015؛ خطر فرسایش حافظه در websocket-driver](high/cve-2026-140002-cve-2026-140015-websocket-driver-1c25d9.md)
 - [CVE-2026-140003: یک هدر مخرب WebSocket می‌تواند سرویس شما را در چند ثانیه متوقف کند](high/cve-2026-140003-websocket-cf4b45.md)
 - [CVE-2026-140009 در ws؛ انکار سرویس با انبوه‌شدن پاسخ‌های Pong](high/cve-2026-140009-ws-pong-a401b3.md)
