@@ -91,6 +91,5 @@ The source page carries an "Exploit Code" label, but the extracted material cont
 
 The upstream project is hosted on GitHub at `https://github.com/GrapheneOS/hardened_malloc`. No specific release version of the allocator could be verified from the supplied material, so this article makes no version claim.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=hardened-malloc-a-security-focused-memory-allocator-for-bionic-m-322809)
 
 #hardened_malloc #GrapheneOS #memory_allocator #heap_hardening #Android_security #musl
