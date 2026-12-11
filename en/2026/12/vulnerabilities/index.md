@@ -78,6 +78,7 @@ Vulnerabilities
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
+- [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-81143: Missing Authentication Flaw in Dell Secure Connect Gateway Virtual Edition Lets Local Users Reach Remote Execution](high/cve-2026-81143-missing-authentication-flaw-in-dell-secure-connec-2991d4.md)
 - [CVE-2026-84107: Cleartext Sensitive-Data Logging in IBM Guardium Data Protection 12.2](high/cve-2026-84107-cleartext-sensitive-data-logging-in-ibm-guardium--c1f677.md)
