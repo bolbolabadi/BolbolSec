@@ -48,6 +48,7 @@
 - [CVE-2026-133638 در Apache Struts؛ ضعف CSRF در ترکیب Execute and Wait](high/cve-2026-133638-apache-struts-csrf-execute-and-wait-eb58ad.md)
 - [CVE-2026-134079؛ سرریز بافر در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134079-sql-server-7563ce.md)
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
+- [CVE-2026-135308؛ سرریز بافر هیپ در هسته ویندوز و مسیر ارتقای امتیاز محلی](high/cve-2026-135308-844b5a.md)
 - [CVE-2026-135344؛ سرریز بافر مبتنی بر heap در Microsoft Office Excel](high/cve-2026-135344-heap-microsoft-office-excel-10996c.md)
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
 - [آسیب‌پذیری CVE-2026-135621 در افزونه WP Express Checkout وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](high/cve-2026-135621-wp-express-checkout-ca559e.md)
