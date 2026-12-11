@@ -99,6 +99,7 @@ Vulnerabilities
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-144590: adm-zip Malformed Archives Can Crash Node.js Processes](high/cve-2026-144590-adm-zip-malformed-archives-can-crash-node-js-pro-7cedfe.md)
 - [CVE-2026-145020: SiYuan TLS Enforcement Bypass Exposes Workspace Access Codes](high/cve-2026-145020-siyuan-tls-enforcement-bypass-exposes-workspace--9edff9.md)
+- [CVE-2026-145043: Missing Authorization in Stoatchat Lets Authenticated Users Bypass Server Moderation](high/cve-2026-145043-missing-authorization-in-stoatchat-lets-authenti-846965.md)
 - [CVE-2026-145153: LangChain4j Embedding Store Metadata Filter Injection Affects Five Vector Backends](high/cve-2026-145153-langchain4j-embedding-store-metadata-filter-inje-8136d0.md)
 - [CVE-2026-145173: radare2 RPRJ Files Enable OS Command Injection](high/cve-2026-145173-radare2-rprj-files-enable-os-command-injection-2f6c34.md)
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
