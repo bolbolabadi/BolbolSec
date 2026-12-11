@@ -48,6 +48,7 @@
 - [CVE-2026-132095؛ نشت توکن dotCMS می‌تواند به دسترسی خواندن و نوشتن WebDAV منجر شود](high/cve-2026-132095-dotcms-webdav-17ec6e.md)
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
+- [CVE-2026-132563؛ ارتقای امتیاز‌های محلی در Windows QoS Packet Scheduler](high/cve-2026-132563-windows-qos-packet-scheduler-9e4e50.md)
 - [CVE-2026-132565: آسیب‌پذیری شرایط رقابتی در Windows Wi-Fi Direct Services Connection Manager](high/cve-2026-132565-windows-wi-fi-direct-services-connection-manager-15e03f.md)
 - [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [CVE-2026-133347: آسیب‌پذیری بحرانی تزریق شیء PHP در هسته Joomla!](high/cve-2026-133347-php-joomla-2df0e8.md)
