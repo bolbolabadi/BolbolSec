@@ -34,6 +34,7 @@
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
 - [CVE-2026-136104؛ تزریق شیء در افزونه All-in-One WP Migration](high/cve-2026-136104-all-in-one-wp-migration-4effb1.md)
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
+- [CVE-2026-136546؛ اجرای اسکریپت ذخیره‌شده در افزونه WP-HTML-Compression](high/cve-2026-136546-wp-html-compression-7831b0.md)
 - [CVE-2026-136959؛ اجرای کد از راه دور در Sonatype Nexus Repository 3](high/cve-2026-136959-sonatype-nexus-repository-3-06f1f8.md)
 - [CVE-2026-137210؛ ارتقای امتیازات محلی از راه use after free در سرویس QWAVE](high/cve-2026-137210-use-after-free-qwave-491e71.md)
 - [بررسی CVE-2026-137920؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Nks Full Width Banner Slider Wp](high/cve-2026-137920-nks-full-width-banner-slider-wp-4c4952.md)
