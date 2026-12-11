@@ -315,6 +315,7 @@ Vulnerabilities
 - [CVE-2026-149481: Stored XSS in ServiceStack.AI.Chat Enables Same-Origin Data Theft](medium/cve-2026-149481-stored-xss-in-servicestack-ai-chat-enables-same--e36391.md)
 - [CVE-2026-149488: Admidio Profile Module Leaks Hidden Role Memberships to Authenticated Users](medium/cve-2026-149488-admidio-profile-module-leaks-hidden-role-members-4bfa8c.md)
 - [CVE-2026-149691: radare2 Project Notes Flaw Lets Crafted .zrp Archives Reach Files Outside dir.projects](medium/cve-2026-149691-radare2-project-notes-flaw-lets-crafted-zrp-arch-c07a64.md)
+- [CVE-2026-16031: Authenticated Time-Based Blind SQL Injection in Koha Item Search](medium/cve-2026-16031-authenticated-time-based-blind-sql-injection-in-k-eb1c2b.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-19096: Use-After-Free in Arm Mali Kbase Kernel Drivers](medium/cve-2026-19096-use-after-free-in-arm-mali-kbase-kernel-drivers-34d1f9.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
