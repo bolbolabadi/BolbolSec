@@ -735,6 +735,7 @@
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
+- [آسیب‌پذیری CVE-2026-137827 در آپاچی؛ همگام‌سازی ناقص HTTP/2 می‌تواند به اجرای کد از راه دور منجر شود](critical/cve-2026-137827-http-2-75b4b4.md)
 - [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-141896؛ اجرای کد از راه دور در مؤلفه Fonts مرورگر Google Chrome](critical/cve-2026-141896-fonts-google-chrome-f681e5.md)
 - [آسیب‌پذیری CVE-2026-141898 در Google Chrome: اجرای کد خارج از سندباکس با یک صفحه HTML دستکاری‌شده](critical/cve-2026-141898-google-chrome-html-ed2735.md)
