@@ -797,6 +797,7 @@ Vulnerabilities
 - [CVE-2026-114516: Etherpad Path Traversal Enables Unauthenticated Arbitrary File Read Below Version 2.3.0](critical/cve-2026-114516-etherpad-path-traversal-enables-unauthenticated--3463d8.md)
 - [CVE-2026-116692: Unauthenticated RCE in MLflow Through Third-Party Scorer Prefix Bypass](critical/cve-2026-116692-unauthenticated-rce-in-mlflow-through-third-part-3bc6c9.md)
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Administrator Account Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--323397.md)
+- [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Cross-Site Administrator Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--4e5beb.md)
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
