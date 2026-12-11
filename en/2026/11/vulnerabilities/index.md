@@ -9,6 +9,7 @@ Vulnerabilities
 - [CVE-2026-136440: Improper Permissions in pip Configuration Files Enable Local Privilege Escalation](high/cve-2026-136440-improper-permissions-in-pip-configuration-files--38b250.md)
 - [CVE-2026-136539: LiteLLM Pass-Through Endpoint Code Injection Enables Authenticated RCE](high/cve-2026-136539-litellm-pass-through-endpoint-code-injection-ena-06722a.md)
 - [CVE-2026-138335: Path Traversal in cshum imagor File Storage](high/cve-2026-138335-path-traversal-in-cshum-imagor-file-storage-162718.md)
+- [CVE-2026-138444: CHGNet Loads Untrusted Model Files with Code Execution Potential](high/cve-2026-138444-chgnet-loads-untrusted-model-files-with-code-exe-b4a5b7.md)
 - [CVE-2026-139990: Unauthenticated SQL Injection in GLPI Planning](high/cve-2026-139990-unauthenticated-sql-injection-in-glpi-planning-01ecf8.md)
 - [GNU Inetutils FTP Client Zero-Day Enables Command Injection Through Crafted Filenames](high/gnu-inetutils-ftp-client-zero-day-enables-command-injection-thro-f697a3.md)
 - [iTerm2 Crafted-File Flaw Enables Command Execution Through Terminal Output](high/iterm2-crafted-file-flaw-enables-command-execution-through-termi-9915d5.md)
