@@ -727,6 +727,7 @@ Vulnerabilities
 
 - [Critical Unauthenticated File Upload in Melis Platform melis-cms-slider: Dissecting CVE-2025-10353](critical/critical-unauthenticated-file-upload-in-melis-platform-melis-cms-4d346d.md)
 - [CVE-2017-17733: Maccms 8.x Template Injection Enables Unauthenticated Remote Code Execution](critical/cve-2017-17733-maccms-8-x-template-injection-enables-unauthentic-6c0759.md)
+- [CVE-2025-24893: Unauthenticated RCE Flaws XWiki Platform’s SolrSearch RSS Endpoint](critical/cve-2025-24893-unauthenticated-rce-flaws-xwiki-platform-s-solrse-54679c.md)
 - [CVE-2025-25257: Critical Unauthenticated SQL Injection in Fortinet FortiWeb](critical/cve-2025-25257-critical-unauthenticated-sql-injection-in-fortine-05e53f.md)
 - [CVE-2025-47539: Critical Unauthenticated Admin Creation Flaw in WordPress Eventin Plugin](critical/cve-2025-47539-critical-unauthenticated-admin-creation-flaw-in-w-e31d0b.md)
 - [CVE-2026-100284: Unauthenticated Root Command Injection in Western Digital My Cloud OS 3](critical/cve-2026-100284-unauthenticated-root-command-injection-in-wester-7e0b14.md)
