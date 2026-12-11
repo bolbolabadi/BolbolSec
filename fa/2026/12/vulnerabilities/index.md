@@ -383,6 +383,7 @@
 - [CVE-2026-120768: آسیب‌پذیری سطح‌بندی دسترسی در dotCMS که اطلاعات محتوای محدود‌شده را افشا می‌کند](medium/cve-2026-120768-dotcms-78c593.md)
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
 - [CVE-2026-122025؛ افشای وضعیت حساب‌های محلی با تفاوت زمان پاسخ](medium/cve-2026-122025-206e98.md)
+- [CVE-2026-123639؛ اشغال CPU در TLS/DTLS با زنجیره گواهی نامرتب](medium/cve-2026-123639-cpu-tls-dtls-4ab151.md)
 - [CVE-2026-124073 — اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه FIFU برای WordPress](medium/cve-2026-124073-fifu-wordpress-3a4770.md)
 - [CVE-2026-124956: اعتبارسنجی ناکافی فرمان‌های BLE در دستگاه‌های اتاق جلسه Logitech](medium/cve-2026-124956-ble-logitech-998441.md)
 - [CVE-2026-125517؛ رقابت شرطی در Windows Telephony Service با مسیر ارتقای امتیازات](medium/cve-2026-125517-windows-telephony-service-6d5b2c.md)
