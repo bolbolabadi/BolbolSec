@@ -37,6 +37,7 @@ Vulnerabilities
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-134079: Heap Overflow Raises Remote Code-Execution Risk in SQL Server](high/cve-2026-134079-heap-overflow-raises-remote-code-execution-risk--bf97fc.md)
 - [CVE-2026-135344: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Network-Based Code Execution](high/cve-2026-135344-heap-based-buffer-overflow-in-microsoft-office-e-7609d0.md)
+- [CVE-2026-136016: Stored XSS in Aman NextMove Lite](high/cve-2026-136016-stored-xss-in-aman-nextmove-lite-dbe1ed.md)
 - [CVE-2026-136110: Reflected XSS Risk in WP Directory Kit](high/cve-2026-136110-reflected-xss-risk-in-wp-directory-kit-e8bfe6.md)
 - [CVE-2026-136582: Improper Access Control in Windows Installer Enables Local Privilege Escalation](high/cve-2026-136582-improper-access-control-in-windows-installer-ena-675bea.md)
 - [CVE-2026-136612: Kiali Tracing Check Endpoint Enables SSRF and Credential Exfiltration](high/cve-2026-136612-kiali-tracing-check-endpoint-enables-ssrf-and-cr-1a6c45.md)
