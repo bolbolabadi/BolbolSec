@@ -45,6 +45,5 @@ This item is best understood as a pointer to a security-focused tool, not as new
 
 No responsible report can infer affected deployments, exploitation, or a patch from this source alone. Those conclusions would require a concrete advisory, reproducible test result, or confirmed incident report.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=llm-guard-service-defensive-llm-security-tool-not-a-disclosed-ex-809957)
 
 #LLMSecurity #PromptInjection #ApplicationSecurity #CyberSecurity #AI
