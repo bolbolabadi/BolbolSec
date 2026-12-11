@@ -50,6 +50,7 @@
 - [CVE-2026-127976؛ ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-127976-windows-kernel-34a109.md)
 - [CVE-2026-127983 — آسیب‌پذیری Use after free در هسته ویندوز با امکان ارتقای امتیازات](high/cve-2026-127983-use-after-free-e59a27.md)
 - [CVE-2026-127990 | نقص use after free در Windows Kernel و ارتقای محلی امتیازات](high/cve-2026-127990-use-after-free-windows-kernel-01e8dd.md)
+- [CVE-2026-128000 | آسیب‌پذیری race condition در هسته ویندوز برای ارتقای امتیازات محلی](high/cve-2026-128000-race-condition-73ec15.md)
 - [CVE-2026-128256؛ سرریز بافر در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-kernel-transaction-manager-92bd07.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129974؛ شکست مرز فضای نام در Apache Polaris هنگام تغییر نام جدول](high/cve-2026-129974-apache-polaris-7887d0.md)
