@@ -140,5 +140,6 @@
 - [LM Studio زیر تیغ؛ یک شِمای MCP مخرب، کد دلخواه را اجرا می‌کند](critical/lm-studio-mcp-620a8f.md)
 - [ده آسیب‌پذیری در حال بهره‌برداری در محصولات Mitel، Juniper، Danfoss و Vates](critical/mitel-juniper-danfoss-vates-fc6b62.md)
 - [آسیب‌پذیری روز صفر در PHPSandbox محصول Super Magic؛ خطر اجرای کد از راه دور](critical/phpsandbox-super-magic-6f974d.md)
+- [آسیب‌پذیری تزریق آرگومان در simple-git؛ مسیر تازه‌ای برای اجرای کد از راه دور](critical/simple-git-b6ab7d.md)
 - [سه آسیب‌پذیری بحرانی در VMware؛ CVE-2026-123903، CVE-2026-123910 و CVE-2026-123911 مسیر اجرای کد از راه دور روی میزبان ESX را باز می‌کنند](critical/vmware-cve-2026-123903-cve-2026-123910-cve-2026-123911-esx-b5fba0.md)
 - [چهار آسیب‌پذیری بهره‌برداری‌شده در VMware vCenter، SAP NetWeaver، Cisco Expressway و Apache Roller به فهرست KEV اضافه شدند](critical/vmware-vcenter-sap-netweaver-cisco-expressway-apache-roller-kev-fb8d59.md)
