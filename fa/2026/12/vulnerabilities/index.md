@@ -44,6 +44,7 @@
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
 - [CVE-2026-132565: آسیب‌پذیری شرایط رقابتی در Windows Wi-Fi Direct Services Connection Manager](high/cve-2026-132565-windows-wi-fi-direct-services-connection-manager-15e03f.md)
+- [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [CVE-2026-133347: آسیب‌پذیری بحرانی تزریق شیء PHP در هسته Joomla!](high/cve-2026-133347-php-joomla-2df0e8.md)
 - [CVE-2026-133401: آسیب‌پذیری تزریق SQL در افزونه Bit integrations وردپرس](high/cve-2026-133401-sql-bit-integrations-042363.md)
 - [CVE-2026-133638 در Apache Struts؛ ضعف CSRF در ترکیب Execute and Wait](high/cve-2026-133638-apache-struts-csrf-execute-and-wait-eb58ad.md)
