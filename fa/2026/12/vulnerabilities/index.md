@@ -137,6 +137,7 @@
 - [CVE-2026-140427؛ کنترل مالکیت lease در Durable Workflow ناقص است](high/cve-2026-140427-lease-durable-workflow-318c9a.md)
 - [CVE-2026-140849؛ ریست کارت‌های Nokia SR OS با بسته‌های بدشکل](high/cve-2026-140849-nokia-sr-os-cc9612.md)
 - [CVE-2026-140999؛ خطر Stored XSS در Wasiliy Strecker Contest Gallery](high/cve-2026-140999-stored-xss-wasiliy-strecker-contest-gallery-c64c1e.md)
+- [CVE-2026-141087؛ خطر درخواست‌های جعلی در افزونه WPFunnels Team Mail Mint](high/cve-2026-141087-wpfunnels-team-mail-mint-fea35d.md)
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
 - [CVE-2026-141311؛ نوشتن فایل خارج از مسیر مجاز در Zr.Admin.NET](high/cve-2026-141311-zr-admin-net-eea7ed.md)
 - [CVE-2026-141336: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در وب‌هوک PHP Censor و سرقت نشست مدیر](high/cve-2026-141336-php-censor-3a3ae7.md)
