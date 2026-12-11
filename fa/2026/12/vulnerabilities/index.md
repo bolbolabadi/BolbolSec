@@ -19,6 +19,7 @@
 - [CVE-2026-133638 در Apache Struts؛ ضعف CSRF در ترکیب Execute and Wait](high/cve-2026-133638-apache-struts-csrf-execute-and-wait-eb58ad.md)
 - [CVE-2026-134079؛ سرریز بافر در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134079-sql-server-7563ce.md)
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
+- [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
 - [CVE-2026-138111؛ کنترل سطح‌بندی دسترسی در Armur-Ai Pentest-Swarm-AI](high/cve-2026-138111-armur-ai-pentest-swarm-ai-eb8c75.md)
 - [CVE-2026-138251: پیمایش مسیر در افزونه Media Upload افزونه‌های TYPO3 — نوشتن فایل و حذف بازگشتی](high/cve-2026-138251-media-upload-typo3-2f4431.md)
 - [CVE-2026-138252؛ دور زدن کنترل پسوند و اجرای کد از راه دور در TYPO3 Media Upload](high/cve-2026-138252-typo3-media-upload-5f4f81.md)
