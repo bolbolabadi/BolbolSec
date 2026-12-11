@@ -325,6 +325,7 @@ Vulnerabilities
 - [CVE-2026-148767: Basic XSS in VK Filter Search Allows Script-Based Code Injection on WordPress Sites](medium/cve-2026-148767-basic-xss-in-vk-filter-search-allows-script-base-93bf91.md)
 - [CVE-2026-148821: Code Injection Risk in Extend Themes Kubio AI Page Builder](medium/cve-2026-148821-code-injection-risk-in-extend-themes-kubio-ai-pa-b7d14a.md)
 - [CVE-2026-148863: OpenEMR Track Anything Authorization Flaw Lets Any Authenticated User Reshape Shared Clinical Definitions](medium/cve-2026-148863-openemr-track-anything-authorization-flaw-lets-a-7af381.md)
+- [CVE-2026-149094: CourseLit SCORM Path Traversal Exposes Tenant and Application Secrets](medium/cve-2026-149094-courselit-scorm-path-traversal-exposes-tenant-an-55e09c.md)
 - [CVE-2026-149100: Lowcoder authorization bypass exposes cross-organization datasource schemas](medium/cve-2026-149100-lowcoder-authorization-bypass-exposes-cross-orga-f73e48.md)
 - [CVE-2026-149162: Navidrome jukeboxControl Exposes Restricted Library Metadata](medium/cve-2026-149162-navidrome-jukeboxcontrol-exposes-restricted-libr-65281a.md)
 - [CVE-2026-149395: Predictable Password Resets and Weak Salts in LibreBooking](medium/cve-2026-149395-predictable-password-resets-and-weak-salts-in-li-44dae2.md)
