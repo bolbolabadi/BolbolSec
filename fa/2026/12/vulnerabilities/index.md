@@ -45,6 +45,7 @@
 - [CVE-2026-127067: برخورد فضای‌نام در IBM Langflow OSS و فرار از سطح دسترسی](high/cve-2026-127067-ibm-langflow-oss-81abf6.md)
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [آسیب‌پذیری CVE-2026-127956 در Windows TCP/IP: ارتقای امتیازات محلی با امتیاز ۷.۸](high/cve-2026-127956-windows-tcp-ip-e773ef.md)
+- [CVE-2026-127966 | نقص Use after free در Windows Kernel؛ ارتقای امتیازات محلی](high/cve-2026-127966-use-after-free-windows-kernel-5fc404.md)
 - [CVE-2026-127976؛ ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-127976-windows-kernel-34a109.md)
 - [CVE-2026-127983 — آسیب‌پذیری Use after free در هسته ویندوز با امکان ارتقای امتیازات](high/cve-2026-127983-use-after-free-e59a27.md)
 - [CVE-2026-127990 | نقص use after free در Windows Kernel و ارتقای محلی امتیازات](high/cve-2026-127990-use-after-free-windows-kernel-01e8dd.md)
