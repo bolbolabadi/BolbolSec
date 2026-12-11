@@ -96,6 +96,7 @@
 - [CVE-2026-140250؛ دور زدن کنترل مسیر در node-tar با پیوند‌های نمادین زنجیره‌ای](high/cve-2026-140250-node-tar-8bc2d9.md)
 - [آسیب‌پذیری CVE-2026-140365 در ARTEX؛ ورود بی‌در رو به حساب مدیر](high/cve-2026-140365-artex-541ac0.md)
 - [CVE-2026-140849؛ ریست کارت‌های Nokia SR OS با بسته‌های بدشکل](high/cve-2026-140849-nokia-sr-os-cc9612.md)
+- [CVE-2026-140999؛ خطر Stored XSS در Wasiliy Strecker Contest Gallery](high/cve-2026-140999-stored-xss-wasiliy-strecker-contest-gallery-c64c1e.md)
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
 - [CVE-2026-141578: سرریز بافر در مؤلفه گرافیکی مایکروسافت و اجرای کد محلی](high/cve-2026-141578-9e68c3.md)
 - [CVE-2026-141579؛ ارجاع اشاره‌گر تهی در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141579-microsoft-graphics-component-5cb7c0.md)
