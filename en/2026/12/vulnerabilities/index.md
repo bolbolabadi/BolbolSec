@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2026-125089: Kong GraphQL Caching Flaw Can Silently Drop Mutations](high/cve-2026-125089-kong-graphql-caching-flaw-can-silently-drop-muta-1afad9.md)
 - [CVE-2026-125092: Kong Gateway route confusion can bypass path-based access controls](high/cve-2026-125092-kong-gateway-route-confusion-can-bypass-path-bas-2b6f89.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
+- [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
