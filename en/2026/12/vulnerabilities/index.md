@@ -97,6 +97,7 @@ Vulnerabilities
 - [CVE-2026-146661: chessimg2pos Insecure Deserialization Enables Arbitrary Code Execution](high/cve-2026-146661-chessimg2pos-insecure-deserialization-enables-ar-d32fd4.md)
 - [CVE-2026-146677: Privilege Escalation Flaw in JetBrains YouTrack User-Merging Feature](high/cve-2026-146677-privilege-escalation-flaw-in-jetbrains-youtrack--10b5bd.md)
 - [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
+- [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
 - [CVE-2026-149467: Path Traversal in Grav CMS API Plugin Enables Permission-Protected Page Overwrites](high/cve-2026-149467-path-traversal-in-grav-cms-api-plugin-enables-pe-df5513.md)
 - [CVE-2026-149676: dnsmasq 2.93 DNSSEC TCP Race Condition Enables Memory Corruption](high/cve-2026-149676-dnsmasq-2-93-dnssec-tcp-race-condition-enables-m-998097.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
