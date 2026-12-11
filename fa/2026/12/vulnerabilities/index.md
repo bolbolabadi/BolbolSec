@@ -828,6 +828,7 @@
 - [CVE-2026-137903؛ تزریق SQL در MY ERP و خطر دسترسی به پایگاه‌داده](critical/cve-2026-137903-sql-my-erp-80a53d.md)
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-141869: آسیب‌پذیری use after free در Ozone کروم و خطر فرار از sandbox](critical/cve-2026-141869-use-after-free-ozone-sandbox-f53f77.md)
+- [CVE-2026-141870؛ اجرای کد خارج از sandbox در قابلیت Cast مرورگر Google Chrome](critical/cve-2026-141870-sandbox-cast-google-chrome-d5e5e2.md)
 - [CVE-2026-141874: آسیب‌پذیری use after free در Views کروم روی ویندوز](critical/cve-2026-141874-use-after-free-views-0a3f41.md)
 - [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-141896؛ اجرای کد از راه دور در مؤلفه Fonts مرورگر Google Chrome](critical/cve-2026-141896-fonts-google-chrome-f681e5.md)
