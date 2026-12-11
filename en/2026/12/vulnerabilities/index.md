@@ -114,6 +114,7 @@ Vulnerabilities
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
 - [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
+- [CVE-2026-148718: DoS Vulnerability in plist npm Binary Parser via Duplicate Offset Entries](high/cve-2026-148718-dos-vulnerability-in-plist-npm-binary-parser-via-b3a29e.md)
 - [CVE-2026-149467: Path Traversal in Grav CMS API Plugin Enables Permission-Protected Page Overwrites](high/cve-2026-149467-path-traversal-in-grav-cms-api-plugin-enables-pe-df5513.md)
 - [CVE-2026-149676: dnsmasq 2.93 DNSSEC TCP Race Condition Enables Memory Corruption](high/cve-2026-149676-dnsmasq-2-93-dnssec-tcp-race-condition-enables-m-998097.md)
 - [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
