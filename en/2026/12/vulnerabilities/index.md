@@ -25,6 +25,7 @@ Vulnerabilities
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129207: Stack-Based Buffer Overflow Reported in Microsoft Office Word](high/cve-2026-129207-stack-based-buffer-overflow-reported-in-microsof-3d89dd.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
+- [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
