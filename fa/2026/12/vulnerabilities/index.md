@@ -697,6 +697,7 @@
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
+- [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-142748: آسیب‌پذیری تزریق کد در .NET Framework مایکروسافت](critical/cve-2026-142748-net-framework-2cebaf.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
