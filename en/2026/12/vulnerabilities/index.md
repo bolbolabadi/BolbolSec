@@ -103,6 +103,7 @@ Vulnerabilities
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-143471: Linux Kernel IPVS Connection-Deletion Race Enables Kernel Use-After-Free](high/cve-2026-143471-linux-kernel-ipvs-connection-deletion-race-enabl-989ce3.md)
 - [CVE-2026-143571: Missing SRCU Read Lock in Linux Kernel KVM PPC Book3S HV Exposed by Guest H_PAGE_INIT Hcall](high/cve-2026-143571-missing-srcu-read-lock-in-linux-kernel-kvm-ppc-b-d15009.md)
 - [CVE-2026-143575: Linux IPVS Sync Record Flaw Enables Remote Kernel Crashes and Data Leaks](high/cve-2026-143575-linux-ipvs-sync-record-flaw-enables-remote-kerne-e87f96.md)
 - [CVE-2026-143726: Use-After-Free in Linux Kernel fsl_asrc ASoC Driver Threatens NXP i.MX Systems](high/cve-2026-143726-use-after-free-in-linux-kernel-fsl-asrc-asoc-dri-44ee06.md)
