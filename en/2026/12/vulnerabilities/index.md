@@ -98,6 +98,7 @@ Vulnerabilities
 - [CVE-2026-126783: Predictable Tokens Enable Session Hijacking in Fortra Globalscape EFT](medium/cve-2026-126783-predictable-tokens-enable-session-hijacking-in-f-d5de6a.md)
 - [CVE-2026-126926: Improper Certificate Validation in IBM AIX and VIOS NIM](medium/cve-2026-126926-improper-certificate-validation-in-ibm-aix-and-v-087df1.md)
 - [CVE-2026-127969: Race Condition in Windows Hyper-V Enables Local Denial of Service](medium/cve-2026-127969-race-condition-in-windows-hyper-v-enables-local--099a09.md)
+- [CVE-2026-128291: Authenticated Network DoS Risk in Windows IKE Extension](medium/cve-2026-128291-authenticated-network-dos-risk-in-windows-ike-ex-4f077c.md)
 - [CVE-2026-128879: Incomplete Credential Redaction Exposes API Keys in IBM Langflow OSS Logs](medium/cve-2026-128879-incomplete-credential-redaction-exposes-api-keys-efb6be.md)
 - [CVE-2026-128982: Shared State Breaks Apache Camel WordPress Endpoint Isolation](medium/cve-2026-128982-shared-state-breaks-apache-camel-wordpress-endpo-cb951d.md)
 - [CVE-2026-129268: Authenticated Denial-of-Service Risk in IBM Db2](medium/cve-2026-129268-authenticated-denial-of-service-risk-in-ibm-db2-ca23c3.md)
