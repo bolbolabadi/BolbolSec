@@ -193,6 +193,7 @@ Vulnerabilities
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
 - [CVE-2026-122025: Account Status Enumeration Through Timing Differences](medium/cve-2026-122025-account-status-enumeration-through-timing-differ-dca089.md)
 - [CVE-2026-122582: Use-After-Free in Windows DNS Enables Authenticated Remote Code Execution](medium/cve-2026-122582-use-after-free-in-windows-dns-enables-authentica-d507d2.md)
+- [CVE-2026-122833: Out-of-Bounds Read in Windows USB Hub Driver Discloses Information via Physical Access](medium/cve-2026-122833-out-of-bounds-read-in-windows-usb-hub-driver-dis-60ee4a.md)
 - [CVE-2026-123639: Erlang/OTP ssl Quadratic Certificate-Chain Processing Enables CPU Exhaustion](medium/cve-2026-123639-erlang-otp-ssl-quadratic-certificate-chain-proce-8ce960.md)
 - [CVE-2026-124056: Progress WhatsUp Gold Web Console Sessions Persist After Password Reset](medium/cve-2026-124056-progress-whatsup-gold-web-console-sessions-persi-5e4e5a.md)
 - [CVE-2026-124073: Authenticated Stored XSS in Featured Image from URL (FIFU) for WordPress](medium/cve-2026-124073-authenticated-stored-xss-in-featured-image-from--663c31.md)
