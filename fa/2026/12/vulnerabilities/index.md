@@ -1018,6 +1018,7 @@
 - [تحلیل آسیب‌پذیری CVE-2026-138540 در Gravity Wiz GP Populate Anything](critical/cve-2026-138540-gravity-wiz-gp-populate-anything-912d29.md)
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
+- [CVE-2026-141809؛ اجرای کد خارج از sandbox در GPU کروم با شدت بحرانی](critical/cve-2026-141809-sandbox-gpu-cd6699.md)
 - [CVE-2026-141830 در Google Chrome؛ اجرای کد از راه دور خارج از sandbox](critical/cve-2026-141830-google-chrome-sandbox-9e63b5.md)
 - [CVE-2026-141857؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141857-sandbox-google-chrome-48079e.md)
 - [CVE-2026-141861؛ خطر اجرای کد خارج از سندباکس Chrome با باز‌کردن صفحه HTML](critical/cve-2026-141861-chrome-html-b44466.md)
