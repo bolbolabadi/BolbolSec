@@ -241,6 +241,7 @@
 - [CVE-2026-77417؛ تزریق job در Local CI بدون احراز هویت](high/cve-2026-77417-job-local-ci-9a3416.md)
 - [CVE-2026-81135؛ تزریق فرمان در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81135-dell-secure-connect-gateway-virtual-edition-47792d.md)
 - [CVE-2026-81136: افشای اطلاعات در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81136-dell-secure-connect-gateway-virtual-edition-8bbcaa.md)
+- [CVE-2026-81143؛ نقص احراز هویت در Dell Secure Connect Gateway Virtual Edition](high/cve-2026-81143-dell-secure-connect-gateway-virtual-edition-e8ff7c.md)
 - [CVE-2026-82687؛ پیام MMS می‌تواند موتور تحلیل ترافیک را از کار بیندازد](high/cve-2026-82687-mms-4b9b15.md)
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
 - [CVE-2026-88913؛ خطر اجرای کد از راه دور در Autodesk Fusion](high/cve-2026-88913-autodesk-fusion-f62f40.md)
