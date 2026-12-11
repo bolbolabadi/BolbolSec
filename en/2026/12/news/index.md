@@ -251,6 +251,7 @@ News
 
 - [1Password GitHub Account Compromise Highlights the Path from Private Code to Backend Access](informational/1password-github-account-compromise-highlights-the-path-from-pri-fa17e6.md)
 - [AARP Takes Systems Offline Over Unspecified AI-Related Security Concerns](informational/aarp-takes-systems-offline-over-unspecified-ai-related-security--bd7daf.md)
+- [Address-Poisoning on TRON: How Look-Alike Wallets Drained at Least 89 Million USDT](informational/address-poisoning-on-tron-how-look-alike-wallets-drained-at-leas-fa8c1b.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
 - [AI Agents Are Reshaping Cybersecurity, but Governance Still Trails Autonomy](informational/ai-agents-are-reshaping-cybersecurity-but-governance-still-trail-f04a99.md)
 - [AI-Assisted AppSec Harnesses Need a Maintenance Plan Before They Scale](informational/ai-assisted-appsec-harnesses-need-a-maintenance-plan-before-they-7a9a8f.md)
