@@ -67,6 +67,5 @@ Because no dnSpy vulnerability is documented, there is no product-specific patch
 
 The defensible conclusion is narrow and worth stating without embellishment: dnSpy lowers the effort required to inspect and modify managed binaries and to inspect running processes. Everything beyond that — a compromise, remote code execution, an affected version, or a security issue in dnSpy itself — would require evidence that is not present here. For defenders, the actionable question is not whether dnSpy is dangerous in the abstract but whether any of your systems still trusts the client to make decisions it should be making server-side.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=dnspy-under-the-microscope-a-reverse-engineering-tool-not-a-vuln-4ac7d4)
 
 #dnSpy #.NET_security #ReverseEngineering #Unity #CodeSigning #ApplicationSecurity
