@@ -94,6 +94,7 @@
 - [CVE-2026-138251: پیمایش مسیر در افزونه Media Upload افزونه‌های TYPO3 — نوشتن فایل و حذف بازگشتی](high/cve-2026-138251-media-upload-typo3-2f4431.md)
 - [CVE-2026-138252؛ دور زدن کنترل پسوند و اجرای کد از راه دور در TYPO3 Media Upload](high/cve-2026-138252-typo3-media-upload-5f4f81.md)
 - [تحلیل CVE-2026-138325؛ اسکریپت‌نویسی بین‌سایتی در Ailo – AI Slug Translator](high/cve-2026-138325-ailo-ai-slug-translator-01d613.md)
+- [CVE-2026-138427؛ افشای اطلاعات ورود ثابت در SourceCodester Real Estate Property Listing App 1.0](high/cve-2026-138427-sourcecodester-real-estate-property-listing-app--6a159e.md)
 - [تحلیل CVE-2026-138508؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Responsive Addons for Elementor](high/cve-2026-138508-responsive-addons-for-elementor-8164a8.md)
 - [CVE-2026-138707: حذف وارد‌کننده قدیمی Huru در JoomHelpdesk، تن‌ها راه بستن مسیر خالی‌سازی جداول](high/cve-2026-138707-huru-joomhelpdesk-89907d.md)
 - [CVE-2026-138724: مسیر ارتقای امتیازات محلی در WatchGuard Endpoint Security agent for Windows](high/cve-2026-138724-watchguard-endpoint-security-agent-for-windows-958b46.md)
