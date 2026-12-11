@@ -764,6 +764,7 @@ Vulnerabilities
 - [CVE-2026-141884: Use-After-Free in Chrome FedCM Enables Out-of-Sandbox Code Execution](critical/cve-2026-141884-use-after-free-in-chrome-fedcm-enables-out-of-sa-019a6e.md)
 - [CVE-2026-141896: Critical Chrome Fonts Use-After-Free Enables Sandboxed Code Execution](critical/cve-2026-141896-critical-chrome-fonts-use-after-free-enables-san-9f1f6b.md)
 - [CVE-2026-141898: Use-After-Free in Chrome's FileSystem Component Enables Sandbox Escape](critical/cve-2026-141898-use-after-free-in-chrome-s-filesystem-component--3c586d.md)
+- [CVE-2026-142685: Critical Unauthenticated Admin Takeover in Essential Widgets for WordPress ≤ 3.2.1](critical/cve-2026-142685-critical-unauthenticated-admin-takeover-in-essen-fcc1ff.md)
 - [CVE-2026-142748: Critical Unauthenticated Code Injection Flaw Reported in Microsoft .NET Framework](critical/cve-2026-142748-critical-unauthenticated-code-injection-flaw-rep-cace6e.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
