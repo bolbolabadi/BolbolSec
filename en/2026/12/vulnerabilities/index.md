@@ -339,6 +339,7 @@ Vulnerabilities
 - [CVE-2026-142430: Stored XSS Flaw Documented in Drupal Redirect Bulk Module](medium/cve-2026-142430-stored-xss-flaw-documented-in-drupal-redirect-bu-67482d.md)
 - [CVE-2026-142454: HTTP Request Smuggling via Control-Character Normalization in Netty netty-codec-http](medium/cve-2026-142454-http-request-smuggling-via-control-character-nor-ece2d0.md)
 - [CVE-2026-142457: Netty WebSocket Server Extension Handler Enables Unbounded Memory Growth and Denial of Service](medium/cve-2026-142457-netty-websocket-server-extension-handler-enables-f3ff53.md)
+- [CVE-2026-142463: Stored XSS in Extensions for Leaflet Map for WordPress](medium/cve-2026-142463-stored-xss-in-extensions-for-leaflet-map-for-wor-366923.md)
 - [CVE-2026-142497: Crafted HEIF Grid Files Can Deadlock libheif Decoding](medium/cve-2026-142497-crafted-heif-grid-files-can-deadlock-libheif-dec-82caba.md)
 - [CVE-2026-142500: libheif unci Codec Memory Exhaustion Enables File-Based Denial of Service](medium/cve-2026-142500-libheif-unci-codec-memory-exhaustion-enables-fil-cbbe93.md)
 - [CVE-2026-142505: CyberPanel Missing Authorization Flaw Exposes WordPress Backups to Cross-Tenant Exfiltration](medium/cve-2026-142505-cyberpanel-missing-authorization-flaw-exposes-wo-dda3b5.md)
