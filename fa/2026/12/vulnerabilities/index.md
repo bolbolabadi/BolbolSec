@@ -22,6 +22,7 @@
 - [CVE-2026-134079؛ سرریز بافر در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134079-sql-server-7563ce.md)
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
+- [CVE-2026-137210؛ ارتقای امتیازات محلی از راه use after free در سرویس QWAVE](high/cve-2026-137210-use-after-free-qwave-491e71.md)
 - [CVE-2026-138022: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-138022-adobe-acrobat-reader-3e21d2.md)
 - [CVE-2026-138111؛ کنترل سطح‌بندی دسترسی در Armur-Ai Pentest-Swarm-AI](high/cve-2026-138111-armur-ai-pentest-swarm-ai-eb8c75.md)
 - [CVE-2026-138251: پیمایش مسیر در افزونه Media Upload افزونه‌های TYPO3 — نوشتن فایل و حذف بازگشتی](high/cve-2026-138251-media-upload-typo3-2f4431.md)
