@@ -46,6 +46,5 @@ In July 2025, the international law-enforcement operation â€œOperation Eastwoodâ
 
 That history demonstrates that the Authority has previously attracted attention from politically motivated threat actors. However, there is no public evidence linking NoName057(16) to the latest data breach, and the current incident should not be attributed to the group based only on the earlier DDoS attack.
 
-[Full story](http://127.0.0.1:8090/en/news-article.php?slug=port-of-rotterdam-authority-confirms-employee-data-exposure-afte-cf81c9)
 
 #PortOfRotterdam #CyberAttack #DataBreach #Phishing #InformationSecurity
