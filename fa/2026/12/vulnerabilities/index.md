@@ -41,6 +41,7 @@
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
 - [CVE-2026-141873؛ تحلیل استفاده پس از آزادسازی حافظه در Google Chrome](high/cve-2026-141873-google-chrome-428717.md)
+- [CVE-2026-141879؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141879-sandbox-google-chrome-058c46.md)
 - [CVE-2026-141883: نقص حافظه در افزونه‌های Chrome با امکان اجرای کد خارج از جعبه‌ایمنی](high/cve-2026-141883-chrome-752d90.md)
 - [CVE-2026-141893؛ شرایط رقابتی در Dawn و خطر اجرای کد خارج از جعبه‌شنی](high/cve-2026-141893-dawn-2fc2ca.md)
 - [آسیب‌پذیری CVE-2026-141902 در موتور V8 کروم؛ اجرای کد با یک صفحه HTML ساختگی](high/cve-2026-141902-v8-html-798b3e.md)
