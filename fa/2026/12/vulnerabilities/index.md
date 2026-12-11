@@ -61,6 +61,7 @@
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
 - [آسیب‌پذیری CVE-2026-135621 در افزونه WP Express Checkout وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](high/cve-2026-135621-wp-express-checkout-ca559e.md)
 - [CVE-2026-136002: آسیب‌پذیری XSS بازتابی در افزونه SureCart وردپرس پیش از نسخه ۴.۱۴.۰](high/cve-2026-136002-xss-surecart-8e1c8d.md)
+- [CVE-2026-136052؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در LatePoint](high/cve-2026-136052-latepoint-53740e.md)
 - [CVE-2026-136104؛ تزریق شیء در افزونه All-in-One WP Migration](high/cve-2026-136104-all-in-one-wp-migration-4effb1.md)
 - [CVE-2026-136270؛ مسیر محلی ارتقای امتیازات در GNU C Library](high/cve-2026-136270-gnu-c-library-6fb0a0.md)
 - [CVE-2026-13637: سرریز بافر در سرویس Secure SignIn محصول DSM](high/cve-2026-13637-secure-signin-dsm-95fa03.md)
