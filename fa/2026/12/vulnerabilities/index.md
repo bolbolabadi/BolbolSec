@@ -845,6 +845,7 @@
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
 - [CVE-2026-124997؛ تصاحب حساب Administrator در افزونه frogerme WP Remote Users Sync](critical/cve-2026-124997-administrator-frogerme-wp-remote-users-sync-f5f51d.md)
+- [CVE-2026-124997؛ تصاحب حساب Administrator در WP Remote Users Sync](critical/cve-2026-124997-administrator-wp-remote-users-sync-9bb1c7.md)
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
