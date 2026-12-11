@@ -93,6 +93,7 @@
 - [CVE-2026-149508؛ اجرای کد پنهان هنگام نصب بسته‌های پایتون با Astral uv](high/cve-2026-149508-astral-uv-d04bf7.md)
 - [CVE-2026-149676: رقابت زمانی در هندلر سیگنال dnsmasq 2.93 و خطر اجرای کد از راه دور](high/cve-2026-149676-dnsmasq-2-93-f616a9.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
+- [CVE-2026-58850؛ نوشتن خارج از محدوده حافظه در پردازش HEIC](high/cve-2026-58850-heic-c239f1.md)
 - [CVE-2026-58947؛ دور زدن مجوز و ارتقای امتیازات محلی در مدیریت دفترچه تلفن](high/cve-2026-58947-db37fc.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
