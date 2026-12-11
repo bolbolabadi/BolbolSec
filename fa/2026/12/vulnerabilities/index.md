@@ -211,6 +211,7 @@
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
 - [CVE-2026-47799؛ نوشتن فایل دلخواه در Salt از مسیر cache](high/cve-2026-47799-salt-cache-ab883a.md)
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
+- [CVE-2026-55291: دور زدن مجوز محلی با الگوی «نماینده سردرگم» — چه می‌دانیم و چه باید بکنیم؟](high/cve-2026-55291-706032.md)
 - [CVE-2026-55296: ارتقای امتیازات محلی از راه دور کش در `prepare_app_cache_dir`](high/cve-2026-55296-prepare-app-cache-dir-1e83ea.md)
 - [CVE-2026-56476؛ جعل توکن JWT در HCL Telco Observability](high/cve-2026-56476-jwt-hcl-telco-observability-56ec05.md)
 - [تحلیل CVE-2026-58819: دور زدن مجوز در ArchivesProvider.java و ارتقای امتیازات محلی](high/cve-2026-58819-archivesprovider-java-b80f93.md)
