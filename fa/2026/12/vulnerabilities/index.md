@@ -104,6 +104,7 @@
 - [CVE-2026-146607؛ خطر بازنشانی گذرواژه در iFlytek SkillHub](high/cve-2026-146607-iflytek-skillhub-64817f.md)
 - [CVE-2026-146661؛ بارگذاری checkpoint مخرب، اجرای کد در chessimg2pos](high/cve-2026-146661-checkpoint-chessimg2pos-f9158c.md)
 - [آسیب‌پذیری CVE-2026-146677 در JetBrains YouTrack؛ ارتقای امتیاز تا مدیر سیستم از مسیر ادغام کاربران](high/cve-2026-146677-jetbrains-youtrack-1d0454.md)
+- [CVE-2026-147393: ره‌گیری callback در Psono App for Android](high/cve-2026-147393-callback-psono-app-for-android-4f621a.md)
 - [CVE-2026-149508؛ اجرای کد پنهان هنگام نصب بسته‌های پایتون با Astral uv](high/cve-2026-149508-astral-uv-d04bf7.md)
 - [CVE-2026-149676: رقابت زمانی در هندلر سیگنال dnsmasq 2.93 و خطر اجرای کد از راه دور](high/cve-2026-149676-dnsmasq-2-93-f616a9.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
