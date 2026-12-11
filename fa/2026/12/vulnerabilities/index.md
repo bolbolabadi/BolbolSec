@@ -133,6 +133,7 @@
 - [CVE-2026-144501 در Hermine؛ ورود JSON می‌تواند حساب superuser بسازد](high/cve-2026-144501-hermine-json-superuser-ed4fd4.md)
 - [CVE-2026-144590؛ آرشیو ZIP خراب می‌تواند سرویس Node.js را از کار بیندازد](high/cve-2026-144590-zip-node-js-fc5bee.md)
 - [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
+- [CVE-2026-144965؛ افشای فایل محلی در Docutils از مسیر image directive](high/cve-2026-144965-docutils-image-directive-a8c0ae.md)
 - [CVE-2026-145020؛ دور زدن TLS در SiYuan و سرقت کد دسترسی](high/cve-2026-145020-tls-siyuan-cab7f7.md)
 - [CVE-2026-145079؛ مصرف کنترل‌نشده منابع و انکار سرویس در pypdf](high/cve-2026-145079-pypdf-0f94ad.md)
 - [CVE-2026-145085 در pypdf؛ PDF دستکاری‌شده می‌تواند پردازش را از کنترل خارج کند](high/cve-2026-145085-pypdf-pdf-b98d90.md)
