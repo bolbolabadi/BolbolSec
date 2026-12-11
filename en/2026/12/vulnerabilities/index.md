@@ -51,6 +51,7 @@ Vulnerabilities
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
 - [CVE-2026-138022: Adobe Acrobat Reader Out-of-Bounds Write Enables User-Level Code Execution](high/cve-2026-138022-adobe-acrobat-reader-out-of-bounds-write-enables-2d91a6.md)
 - [CVE-2026-138057: Stored XSS in Jegtheme Jeg Kit for Elementor](high/cve-2026-138057-stored-xss-in-jegtheme-jeg-kit-for-elementor-92c8dd.md)
+- [CVE-2026-138123: Stored XSS Reported in MailUp WordPress Newsletter Subscription Plugin](high/cve-2026-138123-stored-xss-reported-in-mailup-wordpress-newslett-a542d5.md)
 - [CVE-2026-138251: Path Traversal in TYPO3 Media Upload Enables File Writes and Recursive Deletion](high/cve-2026-138251-path-traversal-in-typo3-media-upload-enables-fil-e131c0.md)
 - [CVE-2026-138252: TYPO3 Media Upload Extension Permits PHP Execution on Windows](high/cve-2026-138252-typo3-media-upload-extension-permits-php-executi-17bebc.md)
 - [CVE-2026-138427: Hard-Coded Credentials Surface in SourceCodester Real Estate Property Listing App 1.0](high/cve-2026-138427-hard-coded-credentials-surface-in-sourcecodester-35230d.md)
