@@ -82,6 +82,5 @@ The important shift is not a new Windows vulnerability but a change in how an es
 
 For incident responders, a suspected “combine” execution should trigger two parallel workstreams: containment of the affected endpoint and enterprise-wide hunting for credential misuse. Even if the initial dump is unsuccessful, the attempt may reveal a broader intrusion path, tooling inventory, or privilege misuse that warrants investigation.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=combine-targets-windows-lsass-memory-through-custom-minidump-cal-cf0e6f)
 
 #Windows_Security #LSASS #Credential_Dumping #EDR_Evasion #Cyber_Defense #MITRE_ATT&CK
