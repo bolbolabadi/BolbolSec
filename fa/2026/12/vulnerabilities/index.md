@@ -1023,6 +1023,7 @@
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [CVE-2026-141809؛ اجرای کد خارج از sandbox در GPU کروم با شدت بحرانی](critical/cve-2026-141809-sandbox-gpu-cd6699.md)
+- [CVE-2026-141825: آسیب‌پذیری نوشتن خارج از محدوده در موتور Tint کروم روی مک](critical/cve-2026-141825-tint-fffd92.md)
 - [CVE-2026-141830 در Google Chrome؛ اجرای کد از راه دور خارج از sandbox](critical/cve-2026-141830-google-chrome-sandbox-9e63b5.md)
 - [CVE-2026-141840؛ اجرای کد خارج از sandbox در Google Chrome با شدت بحرانی](critical/cve-2026-141840-sandbox-google-chrome-1714f3.md)
 - [CVE-2026-141847: آسیب‌پذیری بحرانی Use-After-Free در Skia کروم](critical/cve-2026-141847-use-after-free-skia-0cedb6.md)
