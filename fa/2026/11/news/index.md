@@ -257,6 +257,7 @@
 ## Critical
 
 - [CVE-2024-36401 در GeoServer؛ کلید ورود مهاجم‌ها به شبکه‌های دولتی جنوبشرق آسیا](critical/cve-2024-36401-geoserver-19927f.md)
+- [CVE-2026-84869: اجرای فایل مخرب روی رایانه تکنسین‌ها از طریق ConnectWise ScreenConnect](critical/cve-2026-84869-connectwise-screenconnect-447422.md)
 - [سوءاستفاده از CyberPower PowerPanel Business برای اجرای کد روی کنترلر دامنه](critical/cyberpower-powerpanel-business-79c785.md)
 - [نفوذ ابری با CyberStrikeAI؛ ۳٬۳۹۲ حساب و ۵۰ کلید خصوصی SSH در معرض خطر](critical/cyberstrikeai-ssh-9c3c08.md)
 - [MoldyRoost؛ تله‌ای تبلیغاتی برای سرقت داده از آیفون](critical/moldyroost-7ba89b.md)
