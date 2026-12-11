@@ -355,6 +355,7 @@
 - [CVE-2026-109101؛ سرریز بافر در بازیابی پیکربندی Zyxel GS1200-5v3](medium/cve-2026-109101-zyxel-gs1200-5v3-1585d4.md)
 - [CVE-2026-109419؛ سرریز بافر در سرویس وب Advantech WISE-6610](medium/cve-2026-109419-advantech-wise-6610-dbc3a5.md)
 - [CVE-2026-109845؛ کرش بدون احراز هویت Guardian Air با پیام EAPOL-Key](medium/cve-2026-109845-guardian-air-eapol-key-b8d7db.md)
+- [CVE-2026-110175؛ بن‌بست بلوتوث در Zephyr و توقف قابل‌بهره‌برداری دستگاه](medium/cve-2026-110175-zephyr-9d6c9a.md)
 - [CVE-2026-110709؛ اسکریپتنویسی بینسایتی ذخیره‌شده در Contact Form 7 Connector](medium/cve-2026-110709-contact-form-7-connector-723f50.md)
 - [CVE-2026-115868؛ اسکریپت‌نویسی بین‌سایتی در قطع متن HTML در Django](medium/cve-2026-115868-html-django-289f15.md)
 - [CVE-2026-115976: آسیب‌پذیری تزریق SQL ذخیره‌شده در تنظیم مرتب‌سازی container در dotCMS](medium/cve-2026-115976-sql-container-dotcms-7cc50c.md)
