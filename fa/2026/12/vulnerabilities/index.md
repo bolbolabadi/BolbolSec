@@ -155,6 +155,7 @@
 - [CVE-2026-141819؛ خطر اجرای کد در Chrome از راه صفحات HTML مخرب](high/cve-2026-141819-chrome-html-5b3f46.md)
 - [CVE-2026-141829؛ اجرای کد از راه دور در Google Chrome با شدت بالا](high/cve-2026-141829-google-chrome-05b496.md)
 - [CVE-2026-141835؛ سرریز بافر Skia در Google Chrome و مسیر فرار از sandbox](high/cve-2026-141835-skia-google-chrome-sandbox-c47014.md)
+- [CVE-2026-141860: آسیب‌پذیری «استفاده پس از آزادسازی» در DOM کروم که می‌تواند به اجرای کد منجر شود](high/cve-2026-141860-dom-cd7ed4.md)
 - [CVE-2026-141862؛ اجرای کد از راه دور در Google Chrome به‌خاطر اشتباه نوع در V8](high/cve-2026-141862-google-chrome-v8-1a748f.md)
 - [CVE-2026-141863؛ اجرای کد از راه دور در پردازش CSS مرورگر Google Chrome](high/cve-2026-141863-css-google-chrome-646467.md)
 - [آسیب‌پذیری CVE-2026-141865 در موتور V8 کروم؛ نوشتن خارج از محدوده پیش از نسخه 158.0.8127.107](high/cve-2026-141865-v8-158-0-8127-107-07267b.md)
