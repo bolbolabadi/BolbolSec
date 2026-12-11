@@ -128,6 +128,7 @@
 - [CVE-2026-58850؛ نوشتن خارج از محدوده حافظه در پردازش HEIC](high/cve-2026-58850-heic-c239f1.md)
 - [CVE-2026-58864: دور زدن سطح‌بندی دسترسی محلی با امتیاز CVSS 7.8](high/cve-2026-58864-cvss-7-8-365587.md)
 - [CVE-2026-58887؛ خطای منطق در DataLeakPrevention و خطر ارتقای امتیازات محلی](high/cve-2026-58887-dataleakprevention-91917b.md)
+- [CVE-2026-58932 — دور زدن مجوز در WifiServiceImpl.java و ارتقای امتیازات محلی](high/cve-2026-58932-wifiserviceimpl-java-43f698.md)
 - [CVE-2026-58947؛ دور زدن مجوز و ارتقای امتیازات محلی در مدیریت دفترچه تلفن](high/cve-2026-58947-db37fc.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
