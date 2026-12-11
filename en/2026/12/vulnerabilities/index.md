@@ -78,6 +78,7 @@ Vulnerabilities
 - [CVE-2026-115978: dotCMS Push Publishing Receiver Logs Exposed JWTs](medium/cve-2026-115978-dotcms-push-publishing-receiver-logs-exposed-jwt-735972.md)
 - [CVE-2026-115984: Authorization Defects in dotCMS Legacy Struts Actions Enable Cross-Portlet Abuse](medium/cve-2026-115984-authorization-defects-in-dotcms-legacy-struts-ac-efa1ce.md)
 - [CVE-2026-115987: Reflected XSS in dotCMS Rules Include Endpoint](medium/cve-2026-115987-reflected-xss-in-dotcms-rules-include-endpoint-2f87c5.md)
+- [CVE-2026-116560: Conditional Stored XSS in LuckyWP Table of Contents](medium/cve-2026-116560-conditional-stored-xss-in-luckywp-table-of-conte-e81810.md)
 - [CVE-2026-118699: Configuration-Gated Stored XSS in WP Express Checkout](medium/cve-2026-118699-configuration-gated-stored-xss-in-wp-express-che-07113a.md)
 - [CVE-2026-118856: Semtech AOS Trusts Recoverable eMudhra Intermediate CA Keys](medium/cve-2026-118856-semtech-aos-trusts-recoverable-emudhra-intermedi-7a0e4d.md)
 - [CVE-2026-119008: Improper Data Management Flaw in Huawei HarmonyOS Location Service](medium/cve-2026-119008-improper-data-management-flaw-in-huawei-harmonyo-bc41f5.md)
