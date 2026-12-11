@@ -565,6 +565,7 @@
 - [CVE-2026-146443: افشای seed دسترسی و دست‌کاری وضعیت capture در Lookyloo](medium/cve-2026-146443-seed-capture-lookyloo-9e5651.md)
 - [CVE-2026-147019: دور زدن کنترل دسترسی در ویرایش Galaxy در MISP](medium/cve-2026-147019-galaxy-misp-ce4613.md)
 - [CVE-2026-147266؛ افشای اطلاعات احراز هویت در MISP پیش از 2.5.54](medium/cve-2026-147266-misp-2-5-54-014002.md)
+- [CVE-2026-147274؛ افشای فیلد‌های محدود در ProcessWire](medium/cve-2026-147274-processwire-9fcc21.md)
 - [آسیب‌پذیری CVE-2026-148767 در VK Filter Search؛ اسکریپت‌نویسی بین‌سایتی پیش از نسخه 2.22.4](medium/cve-2026-148767-vk-filter-search-2-22-4-f4aefa.md)
 - [CVE-2026-149162؛ افشای فراداده ترک‌ها در Navidrome از مسیر jukeboxControl](medium/cve-2026-149162-navidrome-jukeboxcontrol-c1f216.md)
 - [CVE-2026-149448؛ تزریق SQL مرتبه‌دوم در NocoDB و خطر خرابی پایدار کوئری‌ها](medium/cve-2026-149448-sql-nocodb-d7a828.md)
