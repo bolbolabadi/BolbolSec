@@ -14,6 +14,7 @@
 - [CVE-2026-108556: اجرای کد با دسترسی root از راه یک ابزار setuid در Veeam Software Appliance](high/cve-2026-108556-root-setuid-veeam-software-appliance-8926cf.md)
 - [CVE-2026-109792؛ انکار سرویس بدون احراز هویت در SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-sap-netweaver-application-server-for-abap-da174c.md)
 - [CVE-2026-114753؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114753-hitachi-8a0f48.md)
+- [CVE-2026-114759؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114759-hitachi-024131.md)
 - [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
 - [CVE-2026-119355؛ افشای اطلاعات حساس در IBM Concert بر اثر رمزنگاری ضعیف](high/cve-2026-119355-ibm-concert-9f70a2.md)
 - [CVE-2026-120667؛ نوشتن خارج از محدوده در OpenSSL هنگام رمزگذاری دوباره اشیای DER](high/cve-2026-120667-openssl-der-8906f3.md)
