@@ -1028,6 +1028,7 @@
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [CVE-2026-141803؛ نوشتن خارج از محدوده در Dawn و خطر اجرای کد در Google Chrome](critical/cve-2026-141803-dawn-google-chrome-0fa0a4.md)
+- [CVE-2026-141806: نقص سطح‌بندی دسترسی در FileSystem کروم و خطر اجرای کد خارج از sandbox](critical/cve-2026-141806-filesystem-sandbox-243f57.md)
 - [CVE-2026-141809؛ اجرای کد خارج از sandbox در GPU کروم با شدت بحرانی](critical/cve-2026-141809-sandbox-gpu-cd6699.md)
 - [CVE-2026-141825: آسیب‌پذیری نوشتن خارج از محدوده در موتور Tint کروم روی مک](critical/cve-2026-141825-tint-fffd92.md)
 - [CVE-2026-141830 در Google Chrome؛ اجرای کد از راه دور خارج از sandbox](critical/cve-2026-141830-google-chrome-sandbox-9e63b5.md)
