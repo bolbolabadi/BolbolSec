@@ -104,6 +104,7 @@ Vulnerabilities
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-143409: Linux SH7785 Boot-Time Memory Corruption in the SuperH Interrupt Controller](high/cve-2026-143409-linux-sh7785-boot-time-memory-corruption-in-the--3c5750.md)
 - [CVE-2026-143471: Linux Kernel IPVS Connection-Deletion Race Enables Kernel Use-After-Free](high/cve-2026-143471-linux-kernel-ipvs-connection-deletion-race-enabl-989ce3.md)
 - [CVE-2026-143477: Linux Kernel ext4 Out-of-Bounds memmove Can Crash the Kernel](high/cve-2026-143477-linux-kernel-ext4-out-of-bounds-memmove-can-cras-f28099.md)
 - [CVE-2026-143571: Missing SRCU Read Lock in Linux Kernel KVM PPC Book3S HV Exposed by Guest H_PAGE_INIT Hcall](high/cve-2026-143571-missing-srcu-read-lock-in-linux-kernel-kvm-ppc-b-d15009.md)
