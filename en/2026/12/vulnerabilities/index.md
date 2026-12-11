@@ -689,6 +689,7 @@ Vulnerabilities
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-140094: OpenShift TemplateInstance Group Forging Flaw Enables Cluster-Admin Privilege Escalation](critical/cve-2026-140094-openshift-templateinstance-group-forging-flaw-en-a329c7.md)
 - [CVE-2026-141884: Use-After-Free in Chrome FedCM Enables Out-of-Sandbox Code Execution](critical/cve-2026-141884-use-after-free-in-chrome-fedcm-enables-out-of-sa-019a6e.md)
+- [CVE-2026-141898: Use-After-Free in Chrome's FileSystem Component Enables Sandbox Escape](critical/cve-2026-141898-use-after-free-in-chrome-s-filesystem-component--3c586d.md)
 - [CVE-2026-142748: Critical Unauthenticated Code Injection Flaw Reported in Microsoft .NET Framework](critical/cve-2026-142748-critical-unauthenticated-code-injection-flaw-rep-cace6e.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
