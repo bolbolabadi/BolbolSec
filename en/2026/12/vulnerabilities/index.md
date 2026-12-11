@@ -585,6 +585,7 @@ Vulnerabilities
 - [CVE-2025-63729: Exploit Listing Points to Syrotech SY-GPON-1110, but Technical Detail Is Absent](informational/cve-2025-63729-exploit-listing-points-to-syrotech-sy-gpon-1110-b-2e4c0d.md)
 - [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
 - [CVE-2026-100097: f2fs Inline Quota File Bug Could Corrupt or Stall Linux Kernel Mounts](informational/cve-2026-100097-f2fs-inline-quota-file-bug-could-corrupt-or-stal-62402d.md)
+- [CVE-2026-110929 Rejected as Duplicate of CVE-2026-106589](informational/cve-2026-110929-rejected-as-duplicate-of-cve-2026-106589-8d7822.md)
 - [CVE-2026-111944: Stored XSS in Custom CSS and JS WordPress Plugin](informational/cve-2026-111944-stored-xss-in-custom-css-and-js-wordpress-plugin-7ea619.md)
 - [CVE-2026-116092 Withdrawn as Unused: No Vulnerability or Affected Products Identified](informational/cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208.md)
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
