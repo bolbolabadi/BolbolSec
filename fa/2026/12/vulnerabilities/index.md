@@ -74,6 +74,7 @@
 - [CVE-2026-136016؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Aman NextMove Lite](high/cve-2026-136016-aman-nextmove-lite-9be154.md)
 - [CVE-2026-136052؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در LatePoint](high/cve-2026-136052-latepoint-53740e.md)
 - [CVE-2026-136104؛ تزریق شیء در افزونه All-in-One WP Migration](high/cve-2026-136104-all-in-one-wp-migration-4effb1.md)
+- [CVE-2026-136110؛ اسکریپت‌نویسی بین‌سایتی بازتابی در WP Directory Kit](high/cve-2026-136110-wp-directory-kit-35df85.md)
 - [CVE-2026-136270؛ مسیر محلی ارتقای امتیازات در GNU C Library](high/cve-2026-136270-gnu-c-library-6fb0a0.md)
 - [CVE-2026-13637: سرریز بافر در سرویس Secure SignIn محصول DSM](high/cve-2026-13637-secure-signin-dsm-95fa03.md)
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
