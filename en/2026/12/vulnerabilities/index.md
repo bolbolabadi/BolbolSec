@@ -88,6 +88,7 @@ Vulnerabilities
 - [CVE-2026-145653: Obot OAuth Account Linking Flaw Enables Cross-User MCP Access](high/cve-2026-145653-obot-oauth-account-linking-flaw-enables-cross-us-8b31ca.md)
 - [CVE-2026-145658: BaaRai ARTEX Task Asset Scope Bypass Enables Unauthorized Data Disclosure](high/cve-2026-145658-baarai-artex-task-asset-scope-bypass-enables-una-07f861.md)
 - [CVE-2026-145661: ARTEX Workspace API Exposes MITM CA Private Keys](high/cve-2026-145661-artex-workspace-api-exposes-mitm-ca-private-keys-136e56.md)
+- [CVE-2026-145782: pgAdmin 4 Path Traversal Lets Authenticated Users Escape Their Storage Directory](high/cve-2026-145782-pgadmin-4-path-traversal-lets-authenticated-user-72504e.md)
 - [CVE-2026-145824: Local Privilege Escalation in Red Star OS 3.0](high/cve-2026-145824-local-privilege-escalation-in-red-star-os-3-0-69eeda.md)
 - [CVE-2026-146432: Pandora Analysis Exposes Submission Data Through Missing Authorization Checks](high/cve-2026-146432-pandora-analysis-exposes-submission-data-through-ed9fd8.md)
 - [CVE-2026-146661: chessimg2pos Insecure Deserialization Enables Arbitrary Code Execution](high/cve-2026-146661-chessimg2pos-insecure-deserialization-enables-ar-d32fd4.md)
