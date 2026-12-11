@@ -1,10 +1,10 @@
 # BolbolSec — English Archive
 
 - [2026.12.writeups](2026/12/writeups/index.md) — 16
-- [2026.12.vulnerabilities](2026/12/vulnerabilities/index.md) — 717
+- [2026.12.vulnerabilities](2026/12/vulnerabilities/index.md) — 727
 - [2026.12.tools](2026/12/tools/index.md) — 57
 - [2026.12.news](2026/12/news/index.md) — 432
 - [2026.11.writeups](2026/11/writeups/index.md) — 35
-- [2026.11.vulnerabilities](2026/11/vulnerabilities/index.md) — 113
+- [2026.11.vulnerabilities](2026/11/vulnerabilities/index.md) — 116
 - [2026.11.tools](2026/11/tools/index.md) — 15
-- [2026.11.news](2026/11/news/index.md) — 243
+- [2026.11.news](2026/11/news/index.md) — 244
