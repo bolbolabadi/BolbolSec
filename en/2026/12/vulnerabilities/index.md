@@ -16,6 +16,7 @@ Vulnerabilities
 - [CVE-2026-116711: Local Code Execution Risk in Windows Hyper-V](high/cve-2026-116711-local-code-execution-risk-in-windows-hyper-v-2d5d31.md)
 - [CVE-2026-120601: High-Severity Command Execution Flaw in IBM Langflow OSS](high/cve-2026-120601-high-severity-command-execution-flaw-in-ibm-lang-91b883.md)
 - [CVE-2026-120667: OpenSSL Heap Overflow in Oversized DER Re-Encoding](high/cve-2026-120667-openssl-heap-overflow-in-oversized-der-re-encodi-172932.md)
+- [CVE-2026-120972: Samba SMB Reauthentication Binds Victim Identity to Attacker Session on Red Hat Enterprise Linux 10](high/cve-2026-120972-samba-smb-reauthentication-binds-victim-identity-3d69e6.md)
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
 - [CVE-2026-122479: Use-After-Free in Windows Push Notification Core — A Local Privilege Escalation Flaw Awaiting Vendor Confirmation](high/cve-2026-122479-use-after-free-in-windows-push-notification-core-27e721.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
