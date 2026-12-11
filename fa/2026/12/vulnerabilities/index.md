@@ -45,6 +45,7 @@
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129974؛ شکست مرز فضای نام در Apache Polaris هنگام تغییر نام جدول](high/cve-2026-129974-apache-polaris-7887d0.md)
+- [CVE-2026-130288؛ سرریز بافر در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-130288-microsoft-office-49a031.md)
 - [CVE-2026-130289؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130289-heap-microsoft-office-excel-0a6950.md)
 - [CVE-2026-130298؛ بررسی use after free در Windows NAT و خطر ارتقای امتیازات](high/cve-2026-130298-use-after-free-windows-nat-4e3fc6.md)
 - [CVE-2026-130316؛ خواندن خارج از محدوده در Microsoft Office Word با امکان اجرای کد محلی](high/cve-2026-130316-microsoft-office-word-d16a53.md)
