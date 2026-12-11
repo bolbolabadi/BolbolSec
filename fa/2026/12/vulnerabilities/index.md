@@ -82,6 +82,7 @@
 - [CVE-2026-58947؛ دور زدن مجوز و ارتقای امتیازات محلی در مدیریت دفترچه تلفن](high/cve-2026-58947-db37fc.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
+- [CVE-2026-75938؛ افشای توکن مدیریتی IBM IAM در ورکر‌های PowerVS](high/cve-2026-75938-ibm-iam-powervs-f4b8f4.md)
 - [CVE-2026-77417؛ تزریق job در Local CI بدون احراز هویت](high/cve-2026-77417-job-local-ci-9a3416.md)
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
