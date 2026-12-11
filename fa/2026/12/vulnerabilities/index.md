@@ -296,6 +296,7 @@
 - [CVE-2026-147266؛ افشای اطلاعات احراز هویت در MISP پیش از 2.5.54](medium/cve-2026-147266-misp-2-5-54-014002.md)
 - [آسیب‌پذیری CVE-2026-148767 در VK Filter Search؛ اسکریپت‌نویسی بین‌سایتی پیش از نسخه 2.22.4](medium/cve-2026-148767-vk-filter-search-2-22-4-f4aefa.md)
 - [CVE-2026-149162؛ افشای فراداده ترک‌ها در Navidrome از مسیر jukeboxControl](medium/cve-2026-149162-navidrome-jukeboxcontrol-c1f216.md)
+- [CVE-2026-149448؛ تزریق SQL مرتبه‌دوم در NocoDB و خطر خرابی پایدار کوئری‌ها](medium/cve-2026-149448-sql-nocodb-d7a828.md)
 - [CVE-2026-149488؛ افشای عضویت‌های پنهان در Admidio پیش از 5.0.19](medium/cve-2026-149488-admidio-5-0-19-c5dfbe.md)
 - [CVE-2026-149691؛ افشای فایل و تغییر یادداشت پروژه در radare2](medium/cve-2026-149691-radare2-d04421.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
