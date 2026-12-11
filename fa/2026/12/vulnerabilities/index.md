@@ -94,6 +94,7 @@
 - [CVE-2026-141882؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141882-sandbox-google-chrome-393bca.md)
 - [CVE-2026-141883: نقص حافظه در افزونه‌های Chrome با امکان اجرای کد خارج از جعبه‌ایمنی](high/cve-2026-141883-chrome-752d90.md)
 - [CVE-2026-141886؛ اجرای کد از راه دور در موتور V8 مرورگر Google Chrome](high/cve-2026-141886-v8-google-chrome-62dd9d.md)
+- [آسیب‌پذیری CVE-2026-141888 در ServiceWorker کروم؛ اجرای کد درون جعبه‌ی ایمنی با یک صفحه‌ی HTML ساختگی](high/cve-2026-141888-serviceworker-html-3121d7.md)
 - [CVE-2026-141893؛ شرایط رقابتی در Dawn و خطر اجرای کد خارج از جعبه‌شنی](high/cve-2026-141893-dawn-2fc2ca.md)
 - [CVE-2026-141897؛ اجرای کد از راه دور در Google Chrome با امتیاز CVSS 8.8](high/cve-2026-141897-google-chrome-cvss-8-8-f15799.md)
 - [CVE-2026-141899: سرریز بافر در Autofill کروم و فرار از جعبه‌ایمنی](high/cve-2026-141899-autofill-386231.md)
