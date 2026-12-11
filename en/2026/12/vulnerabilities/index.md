@@ -137,6 +137,7 @@ Vulnerabilities
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
 - [CVE-2026-5431: Improper Path Sanitation Enables Remote Code Execution in Honeywell Experion PKS](high/cve-2026-5431-improper-path-sanitation-enables-remote-code-execu-9d4884.md)
+- [CVE-2026-55260: Remote Android Telephony Crash Loop in Satellite Entitlement Handling](high/cve-2026-55260-remote-android-telephony-crash-loop-in-satellite--3d53dc.md)
 - [CVE-2026-58864: Missing Permission Checks Enable Local Privilege Escalation](high/cve-2026-58864-missing-permission-checks-enable-local-privilege--4eb4e7.md)
 - [CVE-2026-58931: Silent Confused Deputy in Android MmsProvider Lets Local Attackers Tamper with MMS Data](high/cve-2026-58931-silent-confused-deputy-in-android-mmsprovider-let-e5bcf2.md)
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
