@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2026-115990: dotCMS SAML Login Callback Enables Post-Authentication Script Injection](high/cve-2026-115990-dotcms-saml-login-callback-enables-post-authenti-70f9e1.md)
 - [CVE-2026-116711: Local Code Execution Risk in Windows Hyper-V](high/cve-2026-116711-local-code-execution-risk-in-windows-hyper-v-2d5d31.md)
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
+- [CVE-2026-122479: Use-After-Free in Windows Push Notification Core — A Local Privilege Escalation Flaw Awaiting Vendor Confirmation](high/cve-2026-122479-use-after-free-in-windows-push-notification-core-27e721.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-125019: Kong Gateway RBAC Flaw Enables Administrative Privilege Escalation](high/cve-2026-125019-kong-gateway-rbac-flaw-enables-administrative-pr-d35387.md)
 - [CVE-2026-125089: Kong GraphQL Caching Flaw Can Silently Drop Mutations](high/cve-2026-125089-kong-graphql-caching-flaw-can-silently-drop-muta-1afad9.md)
