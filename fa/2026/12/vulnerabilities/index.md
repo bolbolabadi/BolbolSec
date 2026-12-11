@@ -16,6 +16,7 @@
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
+- [CVE-2026-130316؛ خواندن خارج از محدوده در Microsoft Office Word با امکان اجرای کد محلی](high/cve-2026-130316-microsoft-office-word-d16a53.md)
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
 - [CVE-2026-133347: آسیب‌پذیری بحرانی تزریق شیء PHP در هسته Joomla!](high/cve-2026-133347-php-joomla-2df0e8.md)
