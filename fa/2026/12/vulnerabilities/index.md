@@ -92,6 +92,7 @@
 - [CVE-2026-145661؛ افشای کلید خصوصی CA در BaaRai ARTEX](high/cve-2026-145661-ca-baarai-artex-36be37.md)
 - [CVE-2026-145824؛ ارتقای امتیازات محلی در Red Star OS 3.0](high/cve-2026-145824-red-star-os-3-0-949f18.md)
 - [CVE-2026-146432: افشای داده‌های تحلیل Pandora از راه دور](high/cve-2026-146432-pandora-748d36.md)
+- [CVE-2026-146607؛ خطر بازنشانی گذرواژه در iFlytek SkillHub](high/cve-2026-146607-iflytek-skillhub-64817f.md)
 - [CVE-2026-146661؛ بارگذاری checkpoint مخرب، اجرای کد در chessimg2pos](high/cve-2026-146661-checkpoint-chessimg2pos-f9158c.md)
 - [آسیب‌پذیری CVE-2026-146677 در JetBrains YouTrack؛ ارتقای امتیاز تا مدیر سیستم از مسیر ادغام کاربران](high/cve-2026-146677-jetbrains-youtrack-1d0454.md)
 - [CVE-2026-149508؛ اجرای کد پنهان هنگام نصب بسته‌های پایتون با Astral uv](high/cve-2026-149508-astral-uv-d04bf7.md)
