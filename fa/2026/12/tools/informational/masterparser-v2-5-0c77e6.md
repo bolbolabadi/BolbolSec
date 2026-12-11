@@ -53,6 +53,5 @@ MasterParser روی گزارش‌های موجود کار می‌کند و ظا�
 
 این خوشه اطلاعاتی درباره یک ابزار DFIR است، نه یک آسیب‌پذیری. ارزیابی فنی صفر و شدت `informational` با همین نتیجه هم‌خوان است. ریسک اصلی، مدیریت درست ابزار، دسترسی به گزارش‌های حساس، منابع اجرایی و کیفیت تحلیل خودکار است؛ نه بهره‌برداری از ضعفی مشخص در MasterParser.
 
-[متن کامل](http://127.0.0.1:8090/fa/tool.php?slug=masterparser-v2-5-0c77e6)
 
 #MasterParser #DFIR #LinuxLogAnalysis #IncidentResponse #SecurityTooling #DigitalForensics
