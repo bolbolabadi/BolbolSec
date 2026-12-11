@@ -58,6 +58,5 @@ For evaluators, the repository ships directly usable assets: the HarmBench-shape
 
 This is a dual-use research tool, not a vulnerability. Its real contribution is operationalizing a well-known attack class against locally hosted open-weight models and packaging it for reproducible use. Organizations shipping open weights should reclassify weight-level refusal alignment as a soft control and invest in enforcement layers that remain effective when weights are public. The misuse case — generating suffixes that defeat alignment in a deployed product outside an authorized research scope — is a real capability the tool makes easier, and that is the risk worth managing. If this tooling is later observed being used against a specific organization's deployed open-weight service, the severity framing should be reassessed against that product and its weights distribution model.
 
-[Full story](http://127.0.0.1:8090/en/tool.php?slug=gradient-untangler-open-source-toolkit-turns-open-weight-model-r-f48454)
 
 #OpenWeightModels #AdversarialSuffixAttack #LLMSecurity #AIAlignment #GradientOptimization #RedTeamTooling
