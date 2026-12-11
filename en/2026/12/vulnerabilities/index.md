@@ -32,6 +32,7 @@ Vulnerabilities
 - [CVE-2026-129207: Stack-Based Buffer Overflow Reported in Microsoft Office Word](high/cve-2026-129207-stack-based-buffer-overflow-reported-in-microsof-3d89dd.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
 - [CVE-2026-130222: Microsoft Office Word Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-130222-microsoft-office-word-use-after-free-vulnerabili-ad3a71.md)
+- [CVE-2026-130241: Use-After-Free Memory-Safety Flaw in Microsoft Office Excel Enables Local Code Execution](high/cve-2026-130241-use-after-free-memory-safety-flaw-in-microsoft-o-be5990.md)
 - [CVE-2026-130298: Use-After-Free Flaw in Windows NAT Enables Privilege Escalation Over Adjacent Networks](high/cve-2026-130298-use-after-free-flaw-in-windows-nat-enables-privi-d8d84a.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
