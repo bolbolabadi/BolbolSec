@@ -291,6 +291,7 @@
 - [آسیب‌پذیری تزریق SQL در modified eCommerce Shopsoftware — CVE-2026-144611](high/sql-modified-ecommerce-shopsoftware-cve-2026-144611-0ebf08.md)
 - [دور زدن حفاظت SSRF در کتابخانه curl_cffi؛ شناسه CVE-2026-144579](high/ssrf-curl-cffi-cve-2026-144579-d02792.md)
 - [آسیب‌پذیری SSRF در IBM Langflow OSS با شناسه CVE-2026-128877؛ خطر افشای secretها و دسترسی به سرویس‌های داخلی](high/ssrf-ibm-langflow-oss-cve-2026-128877-secret-bb7a0c.md)
+- [باگ اجرای کد در موتور V8 کروم (CVE-2026-141846)؛ چه باید بدانید](high/v8-cve-2026-141846-2d619a.md)
 - [آسیب‌پذیری تزریق کد در Visual Studio Code با شناسه CVE-2026-139931](high/visual-studio-code-cve-2026-139931-efa3aa.md)
 - [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122706](high/windows-autopilot-cve-2026-122706-7c5208.md)
 - [ارتقای امتیازات محلی در Windows Hyper-V با CVE-2026-125601](high/windows-hyper-v-cve-2026-125601-003cff.md)
