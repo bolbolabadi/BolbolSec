@@ -223,6 +223,7 @@ Vulnerabilities
 - [CVE-2026-128982: Shared State Breaks Apache Camel WordPress Endpoint Isolation](medium/cve-2026-128982-shared-state-breaks-apache-camel-wordpress-endpo-cb951d.md)
 - [CVE-2026-129268: Authenticated Denial-of-Service Risk in IBM Db2](medium/cve-2026-129268-authenticated-denial-of-service-risk-in-ibm-db2-ca23c3.md)
 - [CVE-2026-129269: Authenticated Denial-of-Service Flaw Disclosed in IBM Db2 Query Logic](medium/cve-2026-129269-authenticated-denial-of-service-flaw-disclosed-i-20abe2.md)
+- [CVE-2026-129313: Policy Bypass in Enclave Reference Sidecar Lets Sandbox Scripts Aggregate Stored References](medium/cve-2026-129313-policy-bypass-in-enclave-reference-sidecar-lets--887a2d.md)
 - [CVE-2026-129326: Stored XSS in WP Travel Engine via User Display Names](medium/cve-2026-129326-stored-xss-in-wp-travel-engine-via-user-display--825c56.md)
 - [CVE-2026-129746: Stored XSS Identified in GVET Product Editing](medium/cve-2026-129746-stored-xss-identified-in-gvet-product-editing-be59dd.md)
 - [CVE-2026-129977: Net::PublicSuffixList Wildcard Parsing Returns Suffixes One Label Too Short](medium/cve-2026-129977-net-publicsuffixlist-wildcard-parsing-returns-su-ee0d91.md)
