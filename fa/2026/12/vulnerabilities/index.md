@@ -857,6 +857,7 @@
 - [CVE-2026-141874: آسیب‌پذیری use after free در Views کروم روی ویندوز](critical/cve-2026-141874-use-after-free-views-0a3f41.md)
 - [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-141885؛ سرریز بافر بحرانی در ANGLE، مسیر تهدید جدید برای Google Chrome](critical/cve-2026-141885-angle-google-chrome-17c836.md)
+- [CVE-2026-141889؛ اجرای کد از راه دور در Google Chrome](critical/cve-2026-141889-google-chrome-3d26db.md)
 - [CVE-2026-141896؛ اجرای کد از راه دور در مؤلفه Fonts مرورگر Google Chrome](critical/cve-2026-141896-fonts-google-chrome-f681e5.md)
 - [آسیب‌پذیری CVE-2026-141898 در Google Chrome: اجرای کد خارج از سندباکس با یک صفحه HTML دستکاری‌شده](critical/cve-2026-141898-google-chrome-html-ed2735.md)
 - [CVE-2026-142475؛ مدیریت نادرست امتیازات در HS86Pro14 از Shenzhen Hugsun Technology](critical/cve-2026-142475-hs86pro14-shenzhen-hugsun-technology-d8bbac.md)
