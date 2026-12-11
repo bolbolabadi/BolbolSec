@@ -73,6 +73,7 @@
 - [CVE-2026-140011؛ خطر خاموش فشرده‌سازی WebSocket و خستگی حافظه در Ruby](high/cve-2026-140011-websocket-ruby-a320ef.md)
 - [CVE-2026-140095؛ خطر انکار سرویس در python-semver پیش از 3.1.3](high/cve-2026-140095-python-semver-3-1-3-dfe83a.md)
 - [CVE-2026-140129؛ حمله از راه دور به RTSP در Tenda CP3 و خطر انکار سرویس](high/cve-2026-140129-rtsp-tenda-cp3-ade144.md)
+- [CVE-2026-140158؛ اجرای کد در Adobe Acrobat Reader با باز کردن فایل مخرب](high/cve-2026-140158-adobe-acrobat-reader-a8870e.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
 - [CVE-2026-140248: فرار از ریشهٔ استخراج در node-tar با ترکیب دو سمبلیک لینک](high/cve-2026-140248-node-tar-e1d13b.md)
