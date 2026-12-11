@@ -49,6 +49,7 @@
 - [CVE-2026-130140؛ اجرای کد از راه دور در Microsoft Office با شدت بالا](high/cve-2026-130140-microsoft-office-2568af.md)
 - [CVE-2026-130215؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130215-microsoft-office-excel-497a50.md)
 - [CVE-2026-130222؛ اجرای کد از راه دور در Microsoft Office Word با خطای use after free](high/cve-2026-130222-microsoft-office-word-use-after-free-6522bd.md)
+- [CVE-2026-130224؛ سرریز بافر در Microsoft Office Excel و اجرای کد محلی](high/cve-2026-130224-microsoft-office-excel-ab26cc.md)
 - [آسیب‌پذیری CVE-2026-130229 در Microsoft Office Excel؛ اجرای کد از راه دور با امتیاز ۸٫۸](high/cve-2026-130229-microsoft-office-excel-0b7831.md)
 - [CVE-2026-130230؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130230-microsoft-office-excel-4ce67e.md)
 - [CVE-2026-130241: آسیب‌پذیری Use after free در Microsoft Office Excel و خطر اجرای کد محلی](high/cve-2026-130241-use-after-free-microsoft-office-excel-bea5ba.md)
