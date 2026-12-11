@@ -21,6 +21,7 @@ Vulnerabilities
 
 - [Bitcoin Core Wallet Rebroadcasting May Link Watched Addresses to Node IPs](medium/bitcoin-core-wallet-rebroadcasting-may-link-watched-addresses-to-5c40f8.md)
 - [CVE-2020-17530: Apache Struts Forced OGNL Evaluation Enables Remote Code Execution](medium/cve-2020-17530-apache-struts-forced-ognl-evaluation-enables-remo-f74442.md)
+- [CVE-2024-1086: Linux Kernel nf_tables Use-After-Free Draws Public Exploit References](medium/cve-2024-1086-linux-kernel-nf-tables-use-after-free-draws-public-912bca.md)
 - [CVE-2026-100024: Linux Kernel bnxt_en Use-After-Free When XDP Install Fails During NIC Reopen](medium/cve-2026-100024-linux-kernel-bnxt-en-use-after-free-when-xdp-ins-4edec0.md)
 - [CVE-2026-103873: Apache Camel Spring-WS Leaks Internal Headers in SOAP Responses](medium/cve-2026-103873-apache-camel-spring-ws-leaks-internal-headers-in-6be44e.md)
 - [CVE-2026-121755: Parallels Desktop Handle-Based Rename TOCTOU Information Disclosure](medium/cve-2026-121755-parallels-desktop-handle-based-rename-toctou-inf-6e8a96.md)
