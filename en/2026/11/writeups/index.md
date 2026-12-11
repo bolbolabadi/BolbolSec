@@ -9,6 +9,7 @@ Write-ups
 ## Medium
 
 - [Cookie Banners Are Not Consent Controls: Closing the Real-Time Tracking Gap](medium/cookie-banners-are-not-consent-controls-closing-the-real-time-tr-815e6e.md)
+- [CVE-2026-0257: Palo Alto Networks PAN-OS Authentication Bypass Enables Unauthorized VPN Access](medium/cve-2026-0257-palo-alto-networks-pan-os-authentication-bypass-en-407c02.md)
 - [PerfektBlue Bluetooth Flaws Expose Volkswagen Infotainment Systems to Connected-Cabin Compromise](medium/perfektblue-bluetooth-flaws-expose-volkswagen-infotainment-syste-e38d2a.md)
 
 ## Informational
