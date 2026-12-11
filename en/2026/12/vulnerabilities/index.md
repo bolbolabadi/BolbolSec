@@ -78,6 +78,7 @@ Vulnerabilities
 - [CVE-2026-141905: Chrome V8 Race Condition in Microsoft Chromium Allows Sandbox Code Execution After Renderer Compromise](high/cve-2026-141905-chrome-v8-race-condition-in-microsoft-chromium-a-096977.md)
 - [CVE-2026-141996: undici Reuses TLS Servername Across Cross-Origin Redirects, Weakening Certificate Validation](high/cve-2026-141996-undici-reuses-tls-servername-across-cross-origin-5ae490.md)
 - [CVE-2026-142092: Unsafe Deserialization in ladisk lvm_read Lets Crafted LabVIEW Sidecar Files Execute Code](high/cve-2026-142092-unsafe-deserialization-in-ladisk-lvm-read-lets-c-82c776.md)
+- [CVE-2026-142150: CodeIgniter4 Named-Bind Substitution Flaw Enables SQL Injection](high/cve-2026-142150-codeigniter4-named-bind-substitution-flaw-enable-b49fbf.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
