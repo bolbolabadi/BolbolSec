@@ -93,6 +93,7 @@ Vulnerabilities
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
 - [CVE-2026-144237: Authorization Bypass in RabbitMQ LDAP Backend via Unescaped PCRE Interpolation](high/cve-2026-144237-authorization-bypass-in-rabbitmq-ldap-backend-vi-b6e0ed.md)
+- [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
 - [CVE-2026-144417: JimuReport SQL Injection Exploitable Through Password-Less Shares](high/cve-2026-144417-jimureport-sql-injection-exploitable-through-pas-b528a1.md)
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
 - [CVE-2026-144501: Hermine JSON Import Flaw Enables Administrative Database Tampering](high/cve-2026-144501-hermine-json-import-flaw-enables-administrative--b8b76e.md)
