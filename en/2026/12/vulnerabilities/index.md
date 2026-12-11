@@ -836,6 +836,7 @@ Vulnerabilities
 - [CVE-2026-140084: Authorization Bypass in Canonical LXD Resource-Creation Endpoints (5.21.0–5.21.9)](critical/cve-2026-140084-authorization-bypass-in-canonical-lxd-resource-c-92091a.md)
 - [CVE-2026-140094: OpenShift TemplateInstance Group Forging Flaw Enables Cluster-Admin Privilege Escalation](critical/cve-2026-140094-openshift-templateinstance-group-forging-flaw-en-a329c7.md)
 - [CVE-2026-141830: Use-After-Free in Google Chrome Payments Opens Door to Sandbox Escape](critical/cve-2026-141830-use-after-free-in-google-chrome-payments-opens-d-5faa0c.md)
+- [CVE-2026-141857: Critical Use-After-Free in Chrome Web Authentication Threatens Sandbox Escape](critical/cve-2026-141857-critical-use-after-free-in-chrome-web-authentica-a3270e.md)
 - [CVE-2026-141877: Critical Skia Integer Overflow in Google Chrome Enables Sandbox Escape](critical/cve-2026-141877-critical-skia-integer-overflow-in-google-chrome--759a35.md)
 - [CVE-2026-141878: Chrome 'Incomplete Cleanup in Build' Flaw Allows Local Sandbox Escape](critical/cve-2026-141878-chrome-incomplete-cleanup-in-build-flaw-allows-l-54b4aa.md)
 - [CVE-2026-141884: Use-After-Free in Chrome FedCM Enables Out-of-Sandbox Code Execution](critical/cve-2026-141884-use-after-free-in-chrome-fedcm-enables-out-of-sa-019a6e.md)
