@@ -125,6 +125,7 @@
 - [CVE-2026-143941؛ خرابی سرور Node.js با پاسخ‌های فایلی HTTP/2](high/cve-2026-143941-node-js-http-2-c22f77.md)
 - [CVE-2026-143948؛ کلید عمومی ساختگی می‌تواند سرویس Node.js را قفل کند](high/cve-2026-143948-node-js-aad868.md)
 - [CVE-2026-144016؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Simple Product Options for WooCommerce](high/cve-2026-144016-simple-product-options-for-woocommerce-9472d1.md)
+- [CVE-2026-144158؛ درج فایل محلی PHP در Castos Seriously Simple Podcasting](high/cve-2026-144158-php-castos-seriously-simple-podcasting-3c5186.md)
 - [CVE-2026-144253: آسیب‌پذیری اجرای کد از راه دور در RabbitMQ با دسترسی policymaker](high/cve-2026-144253-rabbitmq-policymaker-1cea30.md)
 - [CVE-2026-144450؛ اجرای کد از راه دور با بارگذاری فایل کش مخرب در galpy](high/cve-2026-144450-galpy-c9bf65.md)
 - [CVE-2026-144501 در Hermine؛ ورود JSON می‌تواند حساب superuser بسازد](high/cve-2026-144501-hermine-json-superuser-ed4fd4.md)
