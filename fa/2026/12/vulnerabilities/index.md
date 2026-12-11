@@ -161,6 +161,7 @@
 - [CVE-2026-141835؛ سرریز بافر Skia در Google Chrome و مسیر فرار از sandbox](high/cve-2026-141835-skia-google-chrome-sandbox-c47014.md)
 - [CVE-2026-141836؛ اجرای کد از راه دور در Google Chrome پیش از 158.0.8127.107](high/cve-2026-141836-google-chrome-158-0-8127-107-609353.md)
 - [CVE-2026-141838؛ اجرای کد در سندباکس Chrome با صفحه HTML دستکاری‌شده](high/cve-2026-141838-chrome-html-19032a.md)
+- [CVE-2026-141839؛ اجرای کد از راه دور در IndexedDB مرورگر Google Chrome](high/cve-2026-141839-indexeddb-google-chrome-f115b3.md)
 - [CVE-2026-141843؛ اجرای کد در سندباکس Chrome با فایل PDF دستکاری‌شده](high/cve-2026-141843-chrome-pdf-56fab6.md)
 - [آسیب‌پذیری CVE-2026-141848 در کروم؛ نقص حافظه‌ای WebXR که باید جدی بگیرید](high/cve-2026-141848-webxr-d92197.md)
 - [CVE-2026-141850؛ اجرای کد دلخواه در sandbox مرورگر Google Chrome](high/cve-2026-141850-sandbox-google-chrome-4390b5.md)
