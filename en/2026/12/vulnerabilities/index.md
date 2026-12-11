@@ -386,6 +386,7 @@ Vulnerabilities
 - [CVE-2026-144047: Stored XSS Identified in EWWW Image Optimizer](medium/cve-2026-144047-stored-xss-identified-in-ewww-image-optimizer-d7893e.md)
 - [CVE-2026-144057: Stored XSS Flaw Patched in HivePress WordPress Plugin](medium/cve-2026-144057-stored-xss-flaw-patched-in-hivepress-wordpress-p-70b39b.md)
 - [CVE-2026-144069: Missing Authorization Flaw in The Plus Addons for Elementor Page Builder Lite](medium/cve-2026-144069-missing-authorization-flaw-in-the-plus-addons-fo-6f78fa.md)
+- [CVE-2026-144092 Authentication Abuse Issue Identified in RelyWP Simple Cloudflare Turnstile](medium/cve-2026-144092-authentication-abuse-issue-identified-in-relywp--637f0a.md)
 - [CVE-2026-144117: Stored XSS Identified in Booking and Rental Manager for WooCommerce](medium/cve-2026-144117-stored-xss-identified-in-booking-and-rental-mana-4a697c.md)
 - [CVE-2026-144125: Stored XSS Flaw Documented in POSIMYTH Nexter Blocks WordPress Plugin](medium/cve-2026-144125-stored-xss-flaw-documented-in-posimyth-nexter-bl-15377f.md)
 - [CVE-2026-144129: Stored XSS in Iqonic Designs Graphina – Charts and Graphs For Elementor](medium/cve-2026-144129-stored-xss-in-iqonic-designs-graphina-charts-and-b20494.md)
