@@ -63,6 +63,7 @@
 - [CVE-2026-136959؛ اجرای کد از راه دور در Sonatype Nexus Repository 3](high/cve-2026-136959-sonatype-nexus-repository-3-06f1f8.md)
 - [CVE-2026-137047؛ اسکریپتنویسی بینسایتی ذخیره‌شده در افزونه Click to Chat – HoliThemes](high/cve-2026-137047-click-to-chat-holithemes-52f011.md)
 - [CVE-2026-137210؛ ارتقای امتیازات محلی از راه use after free در سرویس QWAVE](high/cve-2026-137210-use-after-free-qwave-491e71.md)
+- [CVE-2026-137223: آسیب‌پذیری Race Condition در سرویس Remote Access Connection Manager ویندوز](high/cve-2026-137223-race-condition-remote-access-connection-manager-271d2e.md)
 - [CVE-2026-137227؛ اجرای کد از راه دور در NVMe over Fabrics ویندوز](high/cve-2026-137227-nvme-over-fabrics-df3393.md)
 - [CVE-2026-137305: آسیب‌پذیری تزریق کد در افزونه Grav Form پیش از نسخه 9.2.4](high/cve-2026-137305-grav-form-9-2-4-bfa40f.md)
 - [بررسی CVE-2026-137920؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Nks Full Width Banner Slider Wp](high/cve-2026-137920-nks-full-width-banner-slider-wp-4c4952.md)
