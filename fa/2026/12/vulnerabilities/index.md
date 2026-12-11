@@ -195,6 +195,7 @@
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
 - [CVE-2026-47799؛ نوشتن فایل دلخواه در Salt از مسیر cache](high/cve-2026-47799-salt-cache-ab883a.md)
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
+- [CVE-2026-55296: ارتقای امتیازات محلی از راه دور کش در `prepare_app_cache_dir`](high/cve-2026-55296-prepare-app-cache-dir-1e83ea.md)
 - [CVE-2026-56476؛ جعل توکن JWT در HCL Telco Observability](high/cve-2026-56476-jwt-hcl-telco-observability-56ec05.md)
 - [تحلیل CVE-2026-58819: دور زدن مجوز در ArchivesProvider.java و ارتقای امتیازات محلی](high/cve-2026-58819-archivesprovider-java-b80f93.md)
 - [CVE-2026-58849: نقص کنترل دسترسی در سرویس Wi-Fi اندروید](high/cve-2026-58849-wi-fi-7d0da2.md)
