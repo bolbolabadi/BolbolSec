@@ -217,6 +217,7 @@
 - [CVE-2026-55291: دور زدن مجوز محلی با الگوی «نماینده سردرگم» — چه می‌دانیم و چه باید بکنیم؟](high/cve-2026-55291-706032.md)
 - [CVE-2026-55296: ارتقای امتیازات محلی از راه دور کش در `prepare_app_cache_dir`](high/cve-2026-55296-prepare-app-cache-dir-1e83ea.md)
 - [CVE-2026-56476؛ جعل توکن JWT در HCL Telco Observability](high/cve-2026-56476-jwt-hcl-telco-observability-56ec05.md)
+- [CVE-2026-58818؛ دور زدن مجوز و ارتقای محلی امتیازات در چندین نقطه](high/cve-2026-58818-5d12ad.md)
 - [تحلیل CVE-2026-58819: دور زدن مجوز در ArchivesProvider.java و ارتقای امتیازات محلی](high/cve-2026-58819-archivesprovider-java-b80f93.md)
 - [CVE-2026-58849: نقص کنترل دسترسی در سرویس Wi-Fi اندروید](high/cve-2026-58849-wi-fi-7d0da2.md)
 - [CVE-2026-58850؛ نوشتن خارج از محدوده حافظه در پردازش HEIC](high/cve-2026-58850-heic-c239f1.md)
