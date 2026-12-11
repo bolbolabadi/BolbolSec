@@ -124,6 +124,7 @@
 - [CVE-2026-140849؛ ریست کارت‌های Nokia SR OS با بسته‌های بدشکل](high/cve-2026-140849-nokia-sr-os-cc9612.md)
 - [CVE-2026-140999؛ خطر Stored XSS در Wasiliy Strecker Contest Gallery](high/cve-2026-140999-stored-xss-wasiliy-strecker-contest-gallery-c64c1e.md)
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
+- [CVE-2026-141336: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در وب‌هوک PHP Censor و سرقت نشست مدیر](high/cve-2026-141336-php-censor-3a3ae7.md)
 - [CVE-2026-141340؛ تزریق فرمان سیستمعامل در dRep با نام فایل ژنوم](high/cve-2026-141340-drep-29caaf.md)
 - [CVE-2026-141576؛ سرریز بافر در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141576-microsoft-graphics-component-43f088.md)
 - [CVE-2026-141578: سرریز بافر در مؤلفه گرافیکی مایکروسافت و اجرای کد محلی](high/cve-2026-141578-9e68c3.md)
