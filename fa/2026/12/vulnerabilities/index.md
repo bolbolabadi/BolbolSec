@@ -904,6 +904,7 @@
 - [CVE-2025-24893: اجرای کد از راه دور بدون احراز هویت در XWiki Platform](critical/cve-2025-24893-xwiki-platform-0ad42f.md)
 - [CVE-2025-25257: آسیب‌پذیری بحرانی تزریق SQL در Fortinet FortiWeb با قابلیت ارتقا به اجرای کد از راه دور](critical/cve-2025-25257-sql-fortinet-fortiweb-3443b6.md)
 - [CVE-2025-47539: ارتقای امتیازات بدون احراز هویت در افزونه Eventin وردپرس](critical/cve-2025-47539-eventin-ec2344.md)
+- [CVE-2025-47812 در Wing FTP Server: اجرای کد از راه دور بدون احراز هویت](critical/cve-2025-47812-wing-ftp-server-0049f3.md)
 - [CVE-2026-100284؛ تزریق دستور ریشه‌ای بدون احراز هویت در Western Digital My Cloud OS 3](critical/cve-2026-100284-western-digital-my-cloud-os-3-de0472.md)
 - [CVE-2026-107439؛ آسیب‌پذیری Path Traversal در Hitachi JP1/Integrated Management](critical/cve-2026-107439-path-traversal-hitachi-jp1-integrated-management-342d99.md)
 - [آسیب‌پذیری CVE-2026-108122 در FreeIPA؛ وقتی NT hash صفر، در را به روی مهاجم باز می‌کند](critical/cve-2026-108122-freeipa-nt-hash-518776.md)
