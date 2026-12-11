@@ -163,6 +163,7 @@
 - [CVE-2026-141838؛ اجرای کد در سندباکس Chrome با صفحه HTML دستکاری‌شده](high/cve-2026-141838-chrome-html-19032a.md)
 - [CVE-2026-141843؛ اجرای کد در سندباکس Chrome با فایل PDF دستکاری‌شده](high/cve-2026-141843-chrome-pdf-56fab6.md)
 - [آسیب‌پذیری CVE-2026-141848 در کروم؛ نقص حافظه‌ای WebXR که باید جدی بگیرید](high/cve-2026-141848-webxr-d92197.md)
+- [CVE-2026-141850؛ اجرای کد دلخواه در sandbox مرورگر Google Chrome](high/cve-2026-141850-sandbox-google-chrome-4390b5.md)
 - [CVE-2026-141852: آسیب‌پذیری سرریز عدد صحیح در موتور V8 کروم](high/cve-2026-141852-v8-f3728f.md)
 - [CVE-2026-141855؛ سرریز عدد صحیح در WebAudio مرورگر Google Chrome](high/cve-2026-141855-webaudio-google-chrome-9087a5.md)
 - [CVE-2026-141860: آسیب‌پذیری «استفاده پس از آزادسازی» در DOM کروم که می‌تواند به اجرای کد منجر شود](high/cve-2026-141860-dom-cd7ed4.md)
