@@ -808,6 +808,7 @@
 - [CVE-2026-137834؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Zimbra Collaboration Suite](critical/cve-2026-137834-zimbra-collaboration-suite-32cebc.md)
 - [CVE-2026-137903؛ تزریق SQL در MY ERP و خطر دسترسی به پایگاه‌داده](critical/cve-2026-137903-sql-my-erp-80a53d.md)
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
+- [CVE-2026-141869: آسیب‌پذیری use after free در Ozone کروم و خطر فرار از sandbox](critical/cve-2026-141869-use-after-free-ozone-sandbox-f53f77.md)
 - [CVE-2026-141884؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141884-sandbox-google-chrome-ed108b.md)
 - [CVE-2026-141896؛ اجرای کد از راه دور در مؤلفه Fonts مرورگر Google Chrome](critical/cve-2026-141896-fonts-google-chrome-f681e5.md)
 - [آسیب‌پذیری CVE-2026-141898 در Google Chrome: اجرای کد خارج از سندباکس با یک صفحه HTML دستکاری‌شده](critical/cve-2026-141898-google-chrome-html-ed2735.md)
