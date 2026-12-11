@@ -837,6 +837,7 @@ Vulnerabilities
 - [CVE-2026-58831: Critical Use-After-Free Flaw Raises Concern Over Remote Privilege Escalation](critical/cve-2026-58831-critical-use-after-free-flaw-raises-concern-over--162b75.md)
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
+- [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
 - [CVE-2026-90958: FreeIPA SMB/NTLM Authentication Bypasses Account Lockout](critical/cve-2026-90958-freeipa-smb-ntlm-authentication-bypasses-account--1a4936.md)
 - [Two Critical Database Flaws: CouchDB Role Escalation and OrientDB Server-Side Code Execution](critical/two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897.md)
 - [Two Sibling Flaws in Bahmni Core Expose Patient Data and File System to Attack](critical/two-sibling-flaws-in-bahmni-core-expose-patient-data-and-file-sy-130128.md)
