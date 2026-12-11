@@ -144,6 +144,7 @@
 - [CVE-2026-141875؛ اجرای کد از راه دور در Google Chrome پیش از 158.0.8127.107](high/cve-2026-141875-google-chrome-158-0-8127-107-afaa38.md)
 - [آسیب‌پذیری CVE-2026-141876 در Google Chrome؛ type confusion در V8 با اجرای کد داخل سندباکس](high/cve-2026-141876-google-chrome-type-confusion-v8-9f7a00.md)
 - [CVE-2026-141879؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141879-sandbox-google-chrome-058c46.md)
+- [CVE-2026-141881؛ اجرای کد از راه دور در انیمیشن Microsoft Chromium](high/cve-2026-141881-microsoft-chromium-afe8e7.md)
 - [CVE-2026-141882؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141882-sandbox-google-chrome-393bca.md)
 - [CVE-2026-141883: نقص حافظه در افزونه‌های Chrome با امکان اجرای کد خارج از جعبه‌ایمنی](high/cve-2026-141883-chrome-752d90.md)
 - [CVE-2026-141886؛ اجرای کد از راه دور در موتور V8 مرورگر Google Chrome](high/cve-2026-141886-v8-google-chrome-62dd9d.md)
