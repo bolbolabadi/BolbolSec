@@ -16,6 +16,7 @@
 - [CVE-2026-109792؛ انکار سرویس بدون احراز هویت در SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-sap-netweaver-application-server-for-abap-da174c.md)
 - [CVE-2026-114753؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114753-hitachi-8a0f48.md)
 - [CVE-2026-114759؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114759-hitachi-024131.md)
+- [CVE-2026-115405؛ توقف مسیریابی BACnet با پیام دست‌کاری‌شده در bacrouter](high/cve-2026-115405-bacnet-bacrouter-e6342c.md)
 - [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
 - [CVE-2026-115977؛ دور زدن احراز هویت SAML در dotCMS](high/cve-2026-115977-saml-dotcms-0ac957.md)
 - [CVE-2026-115990؛ اسکریپت‌نویسی بین‌سایتی در بازگشت ورود SAML در dotCMS](high/cve-2026-115990-saml-dotcms-8f4bec.md)
