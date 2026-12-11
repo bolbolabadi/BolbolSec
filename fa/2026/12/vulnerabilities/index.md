@@ -44,6 +44,7 @@
 - [CVE-2026-126931؛ شرایط رقابتی در IBM AIX و VIOS با پیامد ارتقای امتیازات و انکار سرویس](high/cve-2026-126931-ibm-aix-vios-f79648.md)
 - [CVE-2026-127067: برخورد فضای‌نام در IBM Langflow OSS و فرار از سطح دسترسی](high/cve-2026-127067-ibm-langflow-oss-81abf6.md)
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
+- [آسیب‌پذیری CVE-2026-127956 در Windows TCP/IP: ارتقای امتیازات محلی با امتیاز ۷.۸](high/cve-2026-127956-windows-tcp-ip-e773ef.md)
 - [CVE-2026-127976؛ ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-127976-windows-kernel-34a109.md)
 - [CVE-2026-128256؛ سرریز بافر در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-kernel-transaction-manager-92bd07.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
