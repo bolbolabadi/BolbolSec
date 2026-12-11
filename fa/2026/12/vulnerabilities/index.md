@@ -75,6 +75,7 @@
 - [آسیب‌پذیری CVE-2026-143861 در پلتفرم مالیاتی Deloitte Digital-T-Suite؛ احراز هویت دور زده می‌شود](high/cve-2026-143861-deloitte-digital-t-suite-4d6724.md)
 - [CVE-2026-144016؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Simple Product Options for WooCommerce](high/cve-2026-144016-simple-product-options-for-woocommerce-9472d1.md)
 - [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
+- [CVE-2026-145020؛ دور زدن TLS در SiYuan و سرقت کد دسترسی](high/cve-2026-145020-tls-siyuan-cab7f7.md)
 - [CVE-2026-145079؛ مصرف کنترل‌نشده منابع و انکار سرویس در pypdf](high/cve-2026-145079-pypdf-0f94ad.md)
 - [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
