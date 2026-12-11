@@ -150,6 +150,7 @@
 - [CVE-2026-144965؛ افشای فایل محلی در Docutils از مسیر image directive](high/cve-2026-144965-docutils-image-directive-a8c0ae.md)
 - [CVE-2026-145020؛ دور زدن TLS در SiYuan و سرقت کد دسترسی](high/cve-2026-145020-tls-siyuan-cab7f7.md)
 - [CVE-2026-145028؛ دور زدن محافظت ویدئو در فید عمومی WWBN AVideo](high/cve-2026-145028-wwbn-avideo-164b05.md)
+- [CVE-2026-145069؛ بلوک جعلی می‌تواند همگام‌سازی Zebra را برای همیشه متوقف کند](high/cve-2026-145069-zebra-a38ab7.md)
 - [CVE-2026-145079؛ مصرف کنترل‌نشده منابع و انکار سرویس در pypdf](high/cve-2026-145079-pypdf-0f94ad.md)
 - [CVE-2026-145085 در pypdf؛ PDF دستکاری‌شده می‌تواند پردازش را از کنترل خارج کند](high/cve-2026-145085-pypdf-pdf-b98d90.md)
 - [CVE-2026-145153؛ آسیب‌پذیری تزریق در فیلتر‌های فراداده‌ی LangChain4j](high/cve-2026-145153-langchain4j-b9345e.md)
