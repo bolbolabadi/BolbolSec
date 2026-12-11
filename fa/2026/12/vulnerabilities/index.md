@@ -46,6 +46,7 @@
 - [CVE-2026-140250؛ دور زدن کنترل مسیر در node-tar با پیوند‌های نمادین زنجیره‌ای](high/cve-2026-140250-node-tar-8bc2d9.md)
 - [CVE-2026-141281؛ تزریق مسیر REST API در Postiz برای انتشار به WordPress](high/cve-2026-141281-rest-api-postiz-wordpress-eff497.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
+- [CVE-2026-141868: آسیب‌پذیری Use after free در History کروم با اجرای کد در sandbox](high/cve-2026-141868-use-after-free-history-sandbox-ad50df.md)
 - [CVE-2026-141873؛ تحلیل استفاده پس از آزادسازی حافظه در Google Chrome](high/cve-2026-141873-google-chrome-428717.md)
 - [CVE-2026-141879؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141879-sandbox-google-chrome-058c46.md)
 - [CVE-2026-141883: نقص حافظه در افزونه‌های Chrome با امکان اجرای کد خارج از جعبه‌ایمنی](high/cve-2026-141883-chrome-752d90.md)
