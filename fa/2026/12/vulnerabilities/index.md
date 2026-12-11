@@ -919,5 +919,6 @@
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
+- [CVE-2026-90958؛ دور زدن قفل حساب در FreeIPA از مسیر SMB/NTLM](critical/cve-2026-90958-freeipa-smb-ntlm-0c799c.md)
 - [جعل هویت شبک‌های در Microsoft Teams SDK با CVE-2026-139933](critical/microsoft-teams-sdk-cve-2026-139933-8c3e3d.md)
 - [بررسی خانواده آسیب‌پذیری‌های websocket-driver در Faye؛ از تکرار پیام تا انکار سرویس](critical/websocket-driver-faye-ffbb24.md)
