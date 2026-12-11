@@ -74,6 +74,7 @@
 - [آسیب‌پذیری CVE-2026-135621 در افزونه WP Express Checkout وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](high/cve-2026-135621-wp-express-checkout-ca559e.md)
 - [CVE-2026-136002: آسیب‌پذیری XSS بازتابی در افزونه SureCart وردپرس پیش از نسخه ۴.۱۴.۰](high/cve-2026-136002-xss-surecart-8e1c8d.md)
 - [CVE-2026-136016؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Aman NextMove Lite](high/cve-2026-136016-aman-nextmove-lite-9be154.md)
+- [CVE-2026-136046: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در افزونه The Events Calendar](high/cve-2026-136046-the-events-calendar-ce34f5.md)
 - [CVE-2026-136052؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در LatePoint](high/cve-2026-136052-latepoint-53740e.md)
 - [CVE-2026-136104؛ تزریق شیء در افزونه All-in-One WP Migration](high/cve-2026-136104-all-in-one-wp-migration-4effb1.md)
 - [CVE-2026-136110؛ اسکریپت‌نویسی بین‌سایتی بازتابی در WP Directory Kit](high/cve-2026-136110-wp-directory-kit-35df85.md)
