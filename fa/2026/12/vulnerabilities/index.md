@@ -1128,6 +1128,7 @@
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-148948؛ کنترل بدون احراز هویت آنتن در iNetVu 7715](critical/cve-2026-148948-inetvu-7715-49d0f0.md)
+- [CVE-2026-150443: تزریق SQL در کتابخانه tedious از راه نام ستون‌های Bulk Load](critical/cve-2026-150443-sql-tedious-bulk-load-a223ab.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
 - [CVE-2026-58831: آسیب‌پذیری use-after-free با امتیاز ۹.۸، شدت واقعی پایین](critical/cve-2026-58831-use-after-free-b94a08.md)
