@@ -209,6 +209,7 @@
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-143726؛ اشاره‌گر آزاد‌شده در درایور fsl_asrc هسته لینوکس](high/cve-2026-143726-fsl-asrc-9f5114.md)
+- [CVE-2026-143727؛ نوشتن خارج از محدوده در درایور ASoC لینوکس](high/cve-2026-143727-asoc-e8c902.md)
 - [CVE-2026-143786؛ شرایط رقابت خطرناک در درایور lpfc هسته لینوکس](high/cve-2026-143786-lpfc-d34049.md)
 - [آسیب‌پذیری CVE-2026-143861 در پلتفرم مالیاتی Deloitte Digital-T-Suite؛ احراز هویت دور زده می‌شود](high/cve-2026-143861-deloitte-digital-t-suite-4d6724.md)
 - [CVE-2026-143941؛ خرابی سرور Node.js با پاسخ‌های فایلی HTTP/2](high/cve-2026-143941-node-js-http-2-c22f77.md)
