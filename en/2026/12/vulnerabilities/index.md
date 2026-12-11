@@ -96,6 +96,7 @@ Vulnerabilities
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
 - [CVE-2026-81143: Missing Authentication Flaw in Dell Secure Connect Gateway Virtual Edition Lets Local Users Reach Remote Execution](high/cve-2026-81143-missing-authentication-flaw-in-dell-secure-connec-2991d4.md)
+- [CVE-2026-82687: Single-Packet MMS Parsing Crash Can Blind Traffic Sensors](high/cve-2026-82687-single-packet-mms-parsing-crash-can-blind-traffic-c0057b.md)
 - [CVE-2026-84107: Cleartext Sensitive-Data Logging in IBM Guardium Data Protection 12.2](high/cve-2026-84107-cleartext-sensitive-data-logging-in-ibm-guardium--c1f677.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
