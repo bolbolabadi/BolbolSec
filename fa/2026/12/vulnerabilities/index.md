@@ -5,6 +5,7 @@
 ## بحرانی
 
 - [آسیب‌پذیری پیمایش مسیر در Armatiek XSLWeb با شناسه CVE-2026-139872](high/armatiek-xslweb-cve-2026-139872-c1ceb6.md)
+- [آسیب‌پذیری تزریق کد در CodeIgniter4 پیش از ۴٫۷٫۵ با شناسه‌ی CVE-2026-142154](high/codeigniter4-cve-2026-142154-b70b72.md)
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
 - [CVE-2026-102498: آسیب‌پذیری FreeIPA که به مهاجم راه دور، ارتقای امتیازات کامل می‌دهد](high/cve-2026-102498-freeipa-d0b247.md)
 - [CVE-2026-105519: آسیب‌پذیری اجرای کد از راه دور در Microsoft IIS](high/cve-2026-105519-microsoft-iis-eb7f21.md)
