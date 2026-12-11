@@ -741,6 +741,7 @@
 - [CVE-2026-140234؛ پاک‌سازی نام‌های ناامن در node-tar و خطر اختلال در استخراج](informational/cve-2026-140234-node-tar-63da2e.md)
 - [CVE-2026-140241؛ خاموشی فرایند Node.js در آرشیوهای zstd با node-tar](informational/cve-2026-140241-node-js-zstd-node-tar-eb0500.md)
 - [CVE-2026-141073 رد شد؛ آیا واقعاً آسیب‌پذیری معتبری وجود دارد؟](informational/cve-2026-141073-6038ff.md)
+- [CVE-2026-141121؛ بررسی آسیب‌پذیری Citrix NetScaler ADC و NetScaler Gateway](informational/cve-2026-141121-citrix-netscaler-adc-netscaler-gateway-c533b7.md)
 - [CVE-2026-141137؛ تزریق فرمان در جریان OAuth دستگاه در hex_core](informational/cve-2026-141137-oauth-hex-core-11961f.md)
 - [CVE-2026-142089؛ خواندن خارج از محدوده در Netatalk و خطر توقف سرویس](informational/cve-2026-142089-netatalk-11ef23.md)
 - [CVE-2026-142122؛ تزریق SQL در افزونه JooDatabase برای Joomla](informational/cve-2026-142122-sql-joodatabase-joomla-3826db.md)
