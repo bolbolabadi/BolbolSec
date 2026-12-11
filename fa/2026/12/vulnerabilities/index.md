@@ -47,6 +47,7 @@
 - [CVE-2026-141905: آسیب‌پذیری هم‌زمانی در موتور V8 کروم و فرار از جعبه‌ شن](high/cve-2026-141905-v8-cccc35.md)
 - [CVE-2026-141996؛ دور زدن اعتبارسنجی گواهی TLS در undici هنگام ریدایرکشن بین‌دامنه‌ای](high/cve-2026-141996-tls-undici-529934.md)
 - [CVE-2026-142184؛ خطر انکار سرویس در Formidable با پردازش هدر‌های multipart](high/cve-2026-142184-formidable-multipart-a975ae.md)
+- [CVE-2026-142333؛ عبور از سطح‌بندی دسترسی در Palmr و خطر حذف یا دانلود فایل‌های دیگران](high/cve-2026-142333-palmr-0f9501.md)
 - [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
