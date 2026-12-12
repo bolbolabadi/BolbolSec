@@ -54,6 +54,7 @@ Vulnerabilities
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-133401: Conditional SQL Injection in Bit Integrations WordPress Plugin (≤2.11.1) Tied to Specific Contact Form 7 Versions](high/cve-2026-133401-conditional-sql-injection-in-bit-integrations-wo-b5aba0.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
+- [CVE-2026-134071: SQL Injection in Microsoft SQL Server Opens Path to Privilege Escalation](high/cve-2026-134071-sql-injection-in-microsoft-sql-server-opens-path-364c7f.md)
 - [CVE-2026-134079: Heap Overflow Raises Remote Code-Execution Risk in SQL Server](high/cve-2026-134079-heap-overflow-raises-remote-code-execution-risk--bf97fc.md)
 - [CVE-2026-135344: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Network-Based Code Execution](high/cve-2026-135344-heap-based-buffer-overflow-in-microsoft-office-e-7609d0.md)
 - [CVE-2026-136016: Stored XSS in Aman NextMove Lite](high/cve-2026-136016-stored-xss-in-aman-nextmove-lite-dbe1ed.md)
