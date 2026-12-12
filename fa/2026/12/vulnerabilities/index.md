@@ -399,6 +399,7 @@
 - [CVE-2026-88913؛ خطر اجرای کد از راه دور در Autodesk Fusion](high/cve-2026-88913-autodesk-fusion-f62f40.md)
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
 - [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
+- [CVE-2026-92614؛ تصرف حساب وردپرس از راه صفحه رضایت جعلی OAuth در افزونه Events Manager](high/cve-2026-92614-oauth-events-manager-cb5bcb.md)
 - [CVE-2026-93359: تزریق فرمان root در تنظیمات OpenVPN دستگاه Advantech WISE-6610](high/cve-2026-93359-root-openvpn-advantech-wise-6610-86216d.md)
 - [CVE-2026-95465: خطای منطقی در درایور Edge TPU هسته اندروید و خطر ارتقای سطح دسترسی](high/cve-2026-95465-edge-tpu-fd45d1.md)
 - [CVE-2026-96426؛ بازپخش فرمان باز‌شدن دروازه در ارتباط BPA9](high/cve-2026-96426-bpa9-09390a.md)
