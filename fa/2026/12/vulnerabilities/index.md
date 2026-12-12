@@ -720,6 +720,7 @@
 - [CVE-2026-149488؛ افشای عضویت‌های پنهان در Admidio پیش از 5.0.19](medium/cve-2026-149488-admidio-5-0-19-c5dfbe.md)
 - [CVE-2026-149691؛ افشای فایل و تغییر یادداشت پروژه در radare2](medium/cve-2026-149691-radare2-d04421.md)
 - [CVE-2026-150258؛ هدایت امن robots.txt در f-ck_data_brokers و خطر SSRF](medium/cve-2026-150258-robots-txt-f-ck-data-brokers-ssrf-e1b17f.md)
+- [CVE-2026-150423؛ جعل درخواست سمت سرور در PDF Rendering اینورس‌ناینا](medium/cve-2026-150423-pdf-rendering-0a08c0.md)
 - [آسیب‌پذیری CVE-2026-150556 در افزونه Podlove Podcast Publisher برای وردپرس](medium/cve-2026-150556-podlove-podcast-publisher-ca81a5.md)
 - [CVE-2026-150639؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در ویجت Docker Containers محصول Glance](medium/cve-2026-150639-docker-containers-glance-f5edce.md)
 - [CVE-2026-150658؛ جعل درخواست سمت سرور در CordysCRM با کمک بازتغییر مسیر HTTP](medium/cve-2026-150658-cordyscrm-http-8d6732.md)
