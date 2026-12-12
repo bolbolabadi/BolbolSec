@@ -47,6 +47,7 @@
 - [CVE-2026-126931؛ شرایط رقابتی در IBM AIX و VIOS با پیامد ارتقای امتیازات و انکار سرویس](high/cve-2026-126931-ibm-aix-vios-f79648.md)
 - [CVE-2026-126983: جعل پیام SMB3 با استفاده مجدد از nonce در Samba](high/cve-2026-126983-smb3-nonce-samba-50e2e0.md)
 - [CVE-2026-127067: برخورد فضای‌نام در IBM Langflow OSS و فرار از سطح دسترسی](high/cve-2026-127067-ibm-langflow-oss-81abf6.md)
+- [CVE-2026-127936 | آسیب‌پذیری اشاره‌گر نامعتبر در Windows NTFS؛ ارتقای امتیازات محلی](high/cve-2026-127936-windows-ntfs-8440ee.md)
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [آسیب‌پذیری CVE-2026-127956 در Windows TCP/IP: ارتقای امتیازات محلی با امتیاز ۷.۸](high/cve-2026-127956-windows-tcp-ip-e773ef.md)
 - [CVE-2026-127962؛ افزایش امتیاز محلی در Windows Kernel با Race Condition](high/cve-2026-127962-windows-kernel-race-condition-49316b.md)
