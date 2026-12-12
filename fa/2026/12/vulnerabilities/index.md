@@ -674,6 +674,7 @@
 - [CVE-2026-145084؛ سرریز بافر سراسری و استفاده از حافظه آزاد‌شده در FreeRDP](medium/cve-2026-145084-freerdp-eddf41.md)
 - [آسیب‌پذیری CVE-2026-145094 در WWBN AVideo؛ افشای داده‌های AI ویدئوهای خصوصی](medium/cve-2026-145094-wwbn-avideo-ai-fc159c.md)
 - [CVE-2026-145098؛ تزریق SQL از راه دور در itsourcecode Restaurant Management System 1.0](medium/cve-2026-145098-sql-itsourcecode-restaurant-management-system-1--3d21c4.md)
+- [CVE-2026-145152 — اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PDF for WPForms + Drag and Drop Template Builder](medium/cve-2026-145152-pdf-for-wpforms-drag-and-drop-template-builder-7f139f.md)
 - [CVE-2026-145175؛ اجرای اسکریپت در نشست کاربر OpenCATS](medium/cve-2026-145175-opencats-dc40b4.md)
 - [CVE-2026-145257: تزریق HTML در ایمیل دعوت Mealie و خطر فیشینگ با برند نمونه شما](medium/cve-2026-145257-html-mealie-e4cfd2.md)
 - [CVE-2026-145258؛ افشای وضعیت نشست و گفت‌وگو در ag-ui-adk](medium/cve-2026-145258-ag-ui-adk-cd8ea0.md)
