@@ -42,6 +42,7 @@
 - [CVE-2026-125527؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیازات محلی](high/cve-2026-125527-heap-windows-win32k-4f0c24.md)
 - [CVE-2026-125534؛ ارتقای امتیازات محلی از راه آزادسازی دوباره حافظه در Windows NetBIOS](high/cve-2026-125534-windows-netbios-ba00ce.md)
 - [CVE-2026-125557 — آسیب‌پذیری سرریز بافر در Windows Installer و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125557-windows-installer-ca502a.md)
+- [CVE-2026-125608؛ ارتقای امتیازات محلی از راه نوشتن خارج از محدوده در Windows Graphics Kernel](high/cve-2026-125608-windows-graphics-kernel-13a4ea.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
 - [CVE-2026-126511: سرریز بافر در سرویس Workstation ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-126511-workstation-70d4d8.md)
