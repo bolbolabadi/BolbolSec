@@ -350,6 +350,7 @@
 - [CVE-2026-146838؛ سرریز بافر در GNU C Library هنگام تبدیل کاراکتر CP1255](high/cve-2026-146838-gnu-c-library-cp1255-055432.md)
 - [CVE-2026-147269؛ دور زدن سقف تصویر و انکار سرویس در InternLM LMDeploy](high/cve-2026-147269-internlm-lmdeploy-27030d.md)
 - [آسیب‌پذیری CVE-2026-147279 در Atom: دور زدن کنترل دسترسی در Custom Components API](high/cve-2026-147279-atom-custom-components-api-7cc4e3.md)
+- [CVE-2026-147388؛ جعل مبدأ در Psono Client و خطر جعل درخواست‌های passkey](high/cve-2026-147388-psono-client-passkey-d7f143.md)
 - [CVE-2026-147393: ره‌گیری callback در Psono App for Android](high/cve-2026-147393-callback-psono-app-for-android-4f621a.md)
 - [CVE-2026-147820؛ حذف غیرمجاز فایل‌ها در chibisafe به‌دلیل نبود کنترل مالکیت](high/cve-2026-147820-chibisafe-8d491d.md)
 - [CVE-2026-148718: انکار سرویس در بسته plist npm با یک فایل چند ده کیلوبایتی](high/cve-2026-148718-plist-npm-2ddebb.md)
