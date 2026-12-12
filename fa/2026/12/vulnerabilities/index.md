@@ -694,6 +694,7 @@
 - [CVE-2026-149100؛ افشای ساختار داده‌ها در Lowcoder از مسیر دور زدن سطح‌بندی دسترسی](medium/cve-2026-149100-lowcoder-a8c6a1.md)
 - [CVE-2026-149162؛ افشای فراداده ترک‌ها در Navidrome از مسیر jukeboxControl](medium/cve-2026-149162-navidrome-jukeboxcontrol-c1f216.md)
 - [CVE-2026-149448؛ تزریق SQL مرتبه‌دوم در NocoDB و خطر خرابی پایدار کوئری‌ها](medium/cve-2026-149448-sql-nocodb-d7a828.md)
+- [CVE-2026-149481؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در ServiceStack.AI.Chat](medium/cve-2026-149481-servicestack-ai-chat-103ea7.md)
 - [CVE-2026-149488؛ افشای عضویت‌های پنهان در Admidio پیش از 5.0.19](medium/cve-2026-149488-admidio-5-0-19-c5dfbe.md)
 - [CVE-2026-149691؛ افشای فایل و تغییر یادداشت پروژه در radare2](medium/cve-2026-149691-radare2-d04421.md)
 - [CVE-2026-150258؛ هدایت امن robots.txt در f-ck_data_brokers و خطر SSRF](medium/cve-2026-150258-robots-txt-f-ck-data-brokers-ssrf-e1b17f.md)
