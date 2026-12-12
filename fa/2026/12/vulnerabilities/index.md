@@ -543,6 +543,7 @@
 - [CVE-2026-142293؛ اسکریپت‌نویسی بین‌سایتی در Jackett چگونه از راه توضیحات release فعال می‌شود؟](medium/cve-2026-142293-jackett-release-04faee.md)
 - [CVE-2026-142316 در Gonic: بارگذاری آواتار با ابعاد غول‌پیکر و از کار انداختن سرویس](medium/cve-2026-142316-gonic-03a00a.md)
 - [CVE-2026-142335 — افشای شمارش تسک‌ها و بچ‌ها در Meilisearch از طریق کلید API](medium/cve-2026-142335-meilisearch-api-ff2ca6.md)
+- [CVE-2026-142391: دور زدن کنترل دسترسی در درگاه SSL VPN فرتی‌نت](medium/cve-2026-142391-ssl-vpn-e51521.md)
 - [CVE-2026-142418؛ بررسی دور زدن احراز هویت در Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-drupal-two-factor-authentication-tfa-passwordles-1da0f1.md)
 - [CVE-2026-142451: ضعف CORS Cache Poisoning در Netty به‌خاطر حذف Vary: Origin](medium/cve-2026-142451-cors-cache-poisoning-netty-vary-origin-bd6bad.md)
 - [آسیب‌پذیری CVE-2026-142454 در netty-codec-http؛ خطر پنهان HTTP Request Smuggling](medium/cve-2026-142454-netty-codec-http-http-request-smuggling-4ae727.md)
