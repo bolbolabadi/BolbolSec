@@ -843,6 +843,7 @@ Vulnerabilities
 - [CVE-2026-99937: Out-of-Bounds Read in Linux Kernel UFS SCSI BSG Request Handlers](informational/cve-2026-99937-out-of-bounds-read-in-linux-kernel-ufs-scsi-bsg-r-26f3cc.md)
 - [CVE-2026-99973: Linux Kernel Qualcomm PCIe Endpoint Driver Skips Cleanup on Remove](informational/cve-2026-99973-linux-kernel-qualcomm-pcie-endpoint-driver-skips--0d4897.md)
 - [D(HE)ater Proof-of-Concept Renews Discussion of CVE-2002-20001 Resource-Exhaustion DoS Against TLS and SSH](informational/d-he-ater-proof-of-concept-renews-discussion-of-cve-2002-20001-r-f674f5.md)
+- [DEBIAN-CVE-2026-142568: Incomplete Debian Vulnerability Record Requires Verification](informational/debian-cve-2026-142568-incomplete-debian-vulnerability-record-re-d4cf85.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [EDPB Updates Guidance on Legitimate Interest Under the GDPR](informational/edpb-updates-guidance-on-legitimate-interest-under-the-gdpr-6bca36.md)
 - [effective-waffle: A New Threadpool-Based Sleep Encryption Reference for EDR Evasion Research](informational/effective-waffle-a-new-threadpool-based-sleep-encryption-referen-2bcce6.md)
