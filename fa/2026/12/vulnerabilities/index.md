@@ -469,6 +469,7 @@
 - [CVE-2026-126926: اعتبارسنجی نادرست گواهی در NIM محصولات IBM AIX و VIOS](medium/cve-2026-126926-nim-ibm-aix-vios-e618ea.md)
 - [CVE-2026-127969: نقص رقابت زمانی در Windows Hyper-V و ریسک انکار سرویس محلی](medium/cve-2026-127969-windows-hyper-v-73b373.md)
 - [آسیب‌پذیری CVE-2026-128104 در افزونه اتصال Contact Form 7 به Google Sheets؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده با پیش‌شرط پیکربندی](medium/cve-2026-128104-contact-form-7-google-sheets-10e332.md)
+- [CVE-2026-128291: آسیب‌پذیری Use After Free در Windows IKE Extension با امکان انکار سرویس](medium/cve-2026-128291-use-after-free-windows-ike-extension-b73694.md)
 - [CVE-2026-128982؛ خطر اشتراک اعتبارنامه میان endpointهای Apache Camel WordPress](medium/cve-2026-128982-endpoint-apache-camel-wordpress-037250.md)
 - [CVE-2026-129268؛ تحلیل انکار سرویس در IBM Db2](medium/cve-2026-129268-ibm-db2-328c76.md)
 - [CVE-2026-129269؛ اختلال در دسترس‌پذیری IBM Db2 با حساب معتبر](medium/cve-2026-129269-ibm-db2-9f1bfb.md)
