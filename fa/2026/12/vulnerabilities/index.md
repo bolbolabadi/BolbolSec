@@ -471,6 +471,7 @@
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
 - [CVE-2026-122025؛ افشای وضعیت حساب‌های محلی با تفاوت زمان پاسخ](medium/cve-2026-122025-206e98.md)
 - [CVE-2026-122582 | آسیب‌پذیری Use After Free در سرویس Windows DNS مایکروسافت](medium/cve-2026-122582-use-after-free-windows-dns-8d0e57.md)
+- [CVE-2026-122833؛ افشای اطلاعات از راه حمله فیزیکی در Windows USB Hub Driver](medium/cve-2026-122833-windows-usb-hub-driver-e99c3b.md)
 - [CVE-2026-123639؛ اشغال CPU در TLS/DTLS با زنجیره گواهی نامرتب](medium/cve-2026-123639-cpu-tls-dtls-4ab151.md)
 - [CVE-2026-124073 — اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه FIFU برای WordPress](medium/cve-2026-124073-fifu-wordpress-3a4770.md)
 - [CVE-2026-124956: اعتبارسنجی ناکافی فرمان‌های BLE در دستگاه‌های اتاق جلسه Logitech](medium/cve-2026-124956-ble-logitech-998441.md)
