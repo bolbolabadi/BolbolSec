@@ -287,6 +287,7 @@ Vulnerabilities
 - [CVE-2026-136370: Missing Authorization in JoomBoost JoomInvoice Lets Unauthenticated Actors Manipulate Quotes and Invoice Emails](medium/cve-2026-136370-missing-authorization-in-joomboost-joominvoice-l-4366f4.md)
 - [CVE-2026-136371: JoomInvoice Administrator Actions Lack ACL and CSRF Checks](medium/cve-2026-136371-joominvoice-administrator-actions-lack-acl-and-c-3c90ca.md)
 - [CVE-2026-136799: Easy Services Booking permits unauthorized booking confirmation](medium/cve-2026-136799-easy-services-booking-permits-unauthorized-booki-c97ed2.md)
+- [CVE-2026-136818: Arista NG Firewall Can Silently Disable Security Controls During Licensing Disruption](medium/cve-2026-136818-arista-ng-firewall-can-silently-disable-security-074d83.md)
 - [CVE-2026-137209: Buffer Over-Read in Windows Server for NFS Listed as Pre-Authentication DoS Risk](medium/cve-2026-137209-buffer-over-read-in-windows-server-for-nfs-liste-ec316b.md)
 - [CVE-2026-137309: Friendica Authorization Flaw Allows Cross-Author Post Editing](medium/cve-2026-137309-friendica-authorization-flaw-allows-cross-author-43a8bd.md)
 - [CVE-2026-137612: Authorization Flaw in PiWeb Partial Payment Plugin Exposes WooCommerce Guest Order Data](medium/cve-2026-137612-authorization-flaw-in-piweb-partial-payment-plug-9bb92e.md)
