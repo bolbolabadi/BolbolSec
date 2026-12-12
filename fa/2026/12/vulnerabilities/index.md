@@ -196,6 +196,7 @@
 - [CVE-2026-140095؛ خطر انکار سرویس در python-semver پیش از 3.1.3](high/cve-2026-140095-python-semver-3-1-3-dfe83a.md)
 - [CVE-2026-140129؛ حمله از راه دور به RTSP در Tenda CP3 و خطر انکار سرویس](high/cve-2026-140129-rtsp-tenda-cp3-ade144.md)
 - [CVE-2026-140158؛ اجرای کد در Adobe Acrobat Reader با باز کردن فایل مخرب](high/cve-2026-140158-adobe-acrobat-reader-a8870e.md)
+- [CVE-2026-140167: آسیب‌پذیری Use-After-Free در Annotations پکت‌های Adobe Acrobat Reader DC](high/cve-2026-140167-use-after-free-annotations-adobe-acrobat-reader--50a8e6.md)
 - [CVE-2026-140185 — اشکال Use After Free در Adobe Acrobat Reader و اجرای کد دلخواه](high/cve-2026-140185-use-after-free-adobe-acrobat-reader-582ebf.md)
 - [CVE-2026-140195: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140195-adobe-acrobat-reader-935adc.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
