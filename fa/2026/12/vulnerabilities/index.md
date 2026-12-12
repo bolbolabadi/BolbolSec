@@ -39,6 +39,7 @@
 - [CVE-2026-125019؛ ارتقای امتیازات مدیر واگذار‌شده در Kong Gateway Enterprise](high/cve-2026-125019-kong-gateway-enterprise-16480e.md)
 - [CVE-2026-125089؛ پاسخ اشتباه از حافظه نهان در mutationهای GraphQL کونگ](high/cve-2026-125089-mutation-graphql-cc6969.md)
 - [CVE-2026-125092: دور زدن کنترل دسترسی در Kong Gateway Enterprise و Kong AI Gateway با URI fragment](high/cve-2026-125092-kong-gateway-enterprise-kong-ai-gateway-uri-frag-f8b19a.md)
+- [CVE-2026-125458؛ آسیب‌پذیری Use After Free در Windows NetBIOS](high/cve-2026-125458-use-after-free-windows-netbios-a29ec3.md)
 - [CVE-2026-125464؛ سرریز بافر در Windows Performance Counters و خطر اجرای کد از راه دور](high/cve-2026-125464-windows-performance-counters-c209a4.md)
 - [CVE-2026-125471: سرریز بافر Heap در Windows Management Instrumentation و خطر ارتقای امتیازات محلی](high/cve-2026-125471-heap-windows-management-instrumentation-ca74d6.md)
 - [آسیب‌پذیری CVE-2026-125478 در Microsoft Color Management؛ سرریز بافر روی Heap با اجرای کد محلی](high/cve-2026-125478-microsoft-color-management-heap-f476fd.md)
