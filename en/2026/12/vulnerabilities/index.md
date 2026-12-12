@@ -159,6 +159,7 @@ Vulnerabilities
 - [CVE-2026-149830: Uncontrolled Search Path in Kima Results Loader Enables Code Execution via Crafted Archives](high/cve-2026-149830-uncontrolled-search-path-in-kima-results-loader--111440.md)
 - [CVE-2026-149833: Prompt Injection Bypasses gptme Shell Tool Auto-Approval](high/cve-2026-149833-prompt-injection-bypasses-gptme-shell-tool-auto--562d14.md)
 - [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
+- [CVE-2026-150602: Malicious `.npmrc` Files Can Hijack nvm Operations in Untrusted Project Directories](high/cve-2026-150602-malicious-npmrc-files-can-hijack-nvm-operations--b09ccd.md)
 - [CVE-2026-150603: nvm Archive Substitution Race Allows Malicious Node.js Runtime Installation](high/cve-2026-150603-nvm-archive-substitution-race-allows-malicious-n-adecae.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
