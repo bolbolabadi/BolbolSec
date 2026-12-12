@@ -20,6 +20,7 @@
 - [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
 - [CVE-2026-115977؛ دور زدن احراز هویت SAML در dotCMS](high/cve-2026-115977-saml-dotcms-0ac957.md)
 - [CVE-2026-115990؛ اسکریپت‌نویسی بین‌سایتی در بازگشت ورود SAML در dotCMS](high/cve-2026-115990-saml-dotcms-8f4bec.md)
+- [CVE-2026-116711؛ اجرای کد محلی در Windows Hyper-V](high/cve-2026-116711-windows-hyper-v-f09d22.md)
 - [CVE-2026-119355؛ افشای اطلاعات حساس در IBM Concert بر اثر رمزنگاری ضعیف](high/cve-2026-119355-ibm-concert-9f70a2.md)
 - [CVE-2026-120601: اجرای فرمان با دسترسی Elevated در IBM Langflow OSS](high/cve-2026-120601-elevated-ibm-langflow-oss-9c8dba.md)
 - [CVE-2026-120667؛ نوشتن خارج از محدوده در OpenSSL هنگام رمزگذاری دوباره اشیای DER](high/cve-2026-120667-openssl-der-8906f3.md)
