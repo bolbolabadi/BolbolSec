@@ -1090,6 +1090,7 @@
 - [CVE-2026-147045؛ گریز از محیط ایزوله در Graphics: WebRender](informational/cve-2026-147045-graphics-webrender-0cd0e0.md)
 - [CVE-2026-147064: آسیب‌پذیری فرار از سندباکس در XPCOM فایرفاکس و تاندربرد](informational/cve-2026-147064-xpcom-ae6a8b.md)
 - [CVE-2026-147343 در MISP؛ ورودی‌های بزرگ و نادرست‌قالب در نقاط پایانی ناشناس](informational/cve-2026-147343-misp-9818ff.md)
+- [CVE-2026-149322 رد شد؛ خطر واقعی هنوز قابل‌تعیین نیست](informational/cve-2026-149322-36cd34.md)
 - [CVE-2026-28610؛ دور زدن مجوز در Clipboard و افشای اطلاعات محلی](informational/cve-2026-28610-clipboard-3b5ea2.md)
 - [CVE-2026-49929؛ سرریز نوشتن بدون احراز هویت در hostapd](informational/cve-2026-49929-hostapd-2238f4.md)
 - [CVE-2026-58816؛ بررسی اختلال احتمالی سرویس تلفن در Android](informational/cve-2026-58816-android-2bc270.md)
