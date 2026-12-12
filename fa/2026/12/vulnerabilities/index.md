@@ -743,6 +743,7 @@
 - [CVE-2026-84056: اعتبارسنجی نادرست گواهی در IBM Guardium Data Protection 12.2 مسیر ارتباط شما را باز می‌کند](medium/cve-2026-84056-ibm-guardium-data-protection-12-2-44f364.md)
 - [CVE-2026-86848: نوشتن خارج از محدوده در vhost-crypto مربوط به DPDK با سوءاستفاده از رقابت زمان بررسی/زمان استفاده](medium/cve-2026-86848-vhost-crypto-dpdk-267597.md)
 - [CVE-2026-87000؛ کپی فایل‌های نامجاز در ZotLit می‌تواند داده حساس را به vault برس‌اند](medium/cve-2026-87000-zotlit-vault-2fd19a.md)
+- [CVE-2026-87053؛ اجرای کانتینر operator-sdk-builder با دسترسی root](medium/cve-2026-87053-operator-sdk-builder-root-a19056.md)
 - [CVE-2026-89233 در هسته Unisoc؛ همراه با نقص خواندن خارج از محدوده در Qt](medium/cve-2026-89233-unisoc-qt-add833.md)
 - [CVE-2026-92988؛ تزریق SQL بدون احراز هویت در افزونه SendPress Newsletters وردپرس](medium/cve-2026-92988-sql-sendpress-newsletters-3aed53.md)
 - [CVE-2026-93028؛ افشای فایل‌های بازیابی‌شده در Veeam Backup Enterprise Manager](medium/cve-2026-93028-veeam-backup-enterprise-manager-a7e3df.md)
