@@ -732,6 +732,7 @@
 - [آسیب‌پذیری CVE-2026-59394 در Spring Framework؛ وقتی حذف اسلش، کاربر را به دامنه مهاجم می‌برد](medium/cve-2026-59394-spring-framework-61c147.md)
 - [CVE-2026-59413: آسیب‌پذیری تازه در نقاط actuator؛ دور زدن قوانین امنیتی با تغییر شکل URL](medium/cve-2026-59413-actuator-url-6e9f21.md)
 - [CVE-2026-59434؛ خطر deserialization ناامن در Spring Cloud Kubernetes](medium/cve-2026-59434-deserialization-spring-cloud-kubernetes-7d61cc.md)
+- [CVE-2026-62330؛ خواندن فراتر از بافر در تجزیه فایل HMP در WildMIDI](medium/cve-2026-62330-hmp-wildmidi-e6ef66.md)
 - [CVE-2026-63484 و CVE-2026-102689: خطر SSRF ذخیره‌شده در OpenAM](medium/cve-2026-63484-cve-2026-102689-ssrf-openam-7a048a.md)
 - [CVE-2026-65682: دور زدن سطحبندی دسترسی در تبدیل پیش‌نویس به آیتم کاری در Plane](medium/cve-2026-65682-plane-2acdf5.md)
 - [CVE-2026-65892: دور زدن double opt-in در RSForm!Pro به‌خاطر هش قابل پیش‌بینی](medium/cve-2026-65892-double-opt-in-rsform-pro-0c4d21.md)
