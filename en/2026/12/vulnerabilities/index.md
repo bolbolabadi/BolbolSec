@@ -26,6 +26,7 @@ Vulnerabilities
 - [CVE-2026-125092: Kong Gateway route confusion can bypass path-based access controls](high/cve-2026-125092-kong-gateway-route-confusion-can-bypass-path-bas-2b6f89.md)
 - [CVE-2026-125478: Heap-Based Buffer Overflow in Microsoft Color Management Enables Local Code Execution](high/cve-2026-125478-heap-based-buffer-overflow-in-microsoft-color-ma-70bbc8.md)
 - [CVE-2026-125492: Windows NetBIOS Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-125492-windows-netbios-out-of-bounds-read-enables-local-277049.md)
+- [CVE-2026-125541: Windows NetBIOS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125541-windows-netbios-use-after-free-enables-local-pri-6464b4.md)
 - [CVE-2026-125561: Out-of-Bounds Read in Windows UDFS Driver Enables Local Privilege Escalation](high/cve-2026-125561-out-of-bounds-read-in-windows-udfs-driver-enable-326b5a.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
 - [CVE-2026-127936: Untrusted Pointer Dereference in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-127936-untrusted-pointer-dereference-in-windows-ntfs-en-73b670.md)
