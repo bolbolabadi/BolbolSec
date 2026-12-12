@@ -721,6 +721,7 @@
 - [CVE-2026-149691؛ افشای فایل و تغییر یادداشت پروژه در radare2](medium/cve-2026-149691-radare2-d04421.md)
 - [CVE-2026-150258؛ هدایت امن robots.txt در f-ck_data_brokers و خطر SSRF](medium/cve-2026-150258-robots-txt-f-ck-data-brokers-ssrf-e1b17f.md)
 - [آسیب‌پذیری CVE-2026-150556 در افزونه Podlove Podcast Publisher برای وردپرس](medium/cve-2026-150556-podlove-podcast-publisher-ca81a5.md)
+- [CVE-2026-150639؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در ویجت Docker Containers محصول Glance](medium/cve-2026-150639-docker-containers-glance-f5edce.md)
 - [CVE-2026-150658؛ جعل درخواست سمت سرور در CordysCRM با کمک بازتغییر مسیر HTTP](medium/cve-2026-150658-cordyscrm-http-8d6732.md)
 - [CVE-2026-16031: آسیب‌پذیری تزریق SQL کور در جست‌وجوی اقلام Koha](medium/cve-2026-16031-sql-koha-65f891.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
