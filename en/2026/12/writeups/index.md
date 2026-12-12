@@ -4,6 +4,7 @@ Write-ups
 
 ## High
 
+- [From Defacement to Logic Tampering: TGR-STA-1128 Reshapes CyberAv3ngers ICS Attacks Against Exposed Plant Gear](high/from-defacement-to-logic-tampering-tgr-sta-1128-reshapes-cyberav-5a59c5.md)
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
 
 ## Medium
@@ -21,7 +22,10 @@ Write-ups
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [Gargoyle Research Explores Transient Memory States Across Windows Architectures](informational/gargoyle-research-explores-transient-memory-states-across-window-0d97e0.md)
+- [Iran’s State-Sponsored Cyber Capability: Strategic Context Without an Immediate Technical Alert](informational/iran-s-state-sponsored-cyber-capability-strategic-context-withou-872067.md)
 - [PortSwigger SQL Injection Walkthrough PoC: Informational Lab-Based Risk](informational/portswigger-sql-injection-walkthrough-poc-informational-lab-base-db7ab6.md)
+- [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
+- [Scopeward and the MCP Security Boundary: Orchestration Is Not the Same as Scope Enforcement](informational/scopeward-and-the-mcp-security-boundary-orchestration-is-not-the-6f9923.md)
 
 ## Critical
 
