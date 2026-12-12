@@ -488,6 +488,7 @@ Vulnerabilities
 - [CVE-2026-16031: Authenticated Time-Based Blind SQL Injection in Koha Item Search](medium/cve-2026-16031-authenticated-time-based-blind-sql-injection-in-k-eb1c2b.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-19096: Use-After-Free in Arm Mali Kbase Kernel Drivers](medium/cve-2026-19096-use-after-free-in-arm-mali-kbase-kernel-drivers-34d1f9.md)
+- [CVE-2026-21610: Broken Authentication Flaw in Confluence Data Center Lets Authenticated Users Impersonate Others](medium/cve-2026-21610-broken-authentication-flaw-in-confluence-data-cen-c3217e.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
 - [CVE-2026-47677: FacturaScripts TOTP Authentication Bypass](medium/cve-2026-47677-facturascripts-totp-authentication-bypass-d3c626.md)
