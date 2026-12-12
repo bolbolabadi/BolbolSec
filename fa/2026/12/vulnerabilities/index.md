@@ -85,6 +85,7 @@
 - [CVE-2026-128256؛ سرریز بافر در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-kernel-transaction-manager-92bd07.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129198: آسیب‌پذیری use-after-free در سرویس Connected User Experiences and Telemetry ویندوز](high/cve-2026-129198-use-after-free-connected-user-experiences-and-te-f62bad.md)
+- [CVE-2026-129207؛ سرریز بافر در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-129207-microsoft-office-word-1a5184.md)
 - [CVE-2026-129974؛ شکست مرز فضای نام در Apache Polaris هنگام تغییر نام جدول](high/cve-2026-129974-apache-polaris-7887d0.md)
 - [CVE-2026-130140؛ اجرای کد از راه دور در Microsoft Office با شدت بالا](high/cve-2026-130140-microsoft-office-2568af.md)
 - [CVE-2026-130213: سرریز بافر در Microsoft Office Excel با امکان اجرای کد از راه دور](high/cve-2026-130213-microsoft-office-excel-b33924.md)
