@@ -422,6 +422,7 @@
 - [آسیب‌پذیری تزریق کد در Visual Studio Code با شناسه CVE-2026-139931](high/visual-studio-code-cve-2026-139931-efa3aa.md)
 - [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122706](high/windows-autopilot-cve-2026-122706-7c5208.md)
 - [ارتقای امتیازات محلی در Windows Hyper-V با CVE-2026-125601](high/windows-hyper-v-cve-2026-125601-003cff.md)
+- [ارتقای امتیازات محلی در Windows Installer با CVE-2026-136582](high/windows-installer-cve-2026-136582-defaa9.md)
 - [ارتقای امتیازات محلی در Windows Kernel با CVE-2026-127997](high/windows-kernel-cve-2026-127997-aaf772.md)
 - [ارتقای امتیازات محلی در Windows Web Account Manager با CVE-2026-124189](high/windows-web-account-manager-cve-2026-124189-2c9cdb.md)
 - [افشای توکن مدیریتی Zero در Dgraph با CVE-2026-142181](high/zero-dgraph-cve-2026-142181-923aac.md)
