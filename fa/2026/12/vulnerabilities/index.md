@@ -708,6 +708,7 @@
 - [CVE-2026-148645: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Snitch وردپرس](medium/cve-2026-148645-snitch-71f418.md)
 - [آسیب‌پذیری CVE-2026-148767 در VK Filter Search؛ اسکریپت‌نویسی بین‌سایتی پیش از نسخه 2.22.4](medium/cve-2026-148767-vk-filter-search-2-22-4-f4aefa.md)
 - [CVE-2026-148821؛ تهدید اسکریپت‌نویسی بین‌سایتی در Extend Themes Kubio AI Page Builder](medium/cve-2026-148821-extend-themes-kubio-ai-page-builder-5a98f0.md)
+- [CVE-2026-149094؛ افشای فایل در CourseLit با پیمایش مسیر SCORM](medium/cve-2026-149094-courselit-scorm-1f183b.md)
 - [CVE-2026-149100؛ افشای ساختار داده‌ها در Lowcoder از مسیر دور زدن سطح‌بندی دسترسی](medium/cve-2026-149100-lowcoder-a8c6a1.md)
 - [CVE-2026-149162؛ افشای فراداده ترک‌ها در Navidrome از مسیر jukeboxControl](medium/cve-2026-149162-navidrome-jukeboxcontrol-c1f216.md)
 - [CVE-2026-149395 در LibreBooking؛ پیش‌بینی رمز موقت و ضعف نمک‌های رمزنگاری](medium/cve-2026-149395-librebooking-0e3865.md)
