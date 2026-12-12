@@ -551,6 +551,7 @@
 - [CVE-2026-139419؛ خواندن die_id می‌تواند باعث oops در هسته Linux شود](medium/cve-2026-139419-die-id-oops-linux-caa088.md)
 - [CVE-2026-139437؛ رقابت هم‌زمانی در نوشتن مستقیم روی دستگاه‌های بلوکی Linux](medium/cve-2026-139437-linux-36cff7.md)
 - [CVE-2026-139566؛ ناسازگاری آمار صف‌ها در درایور ice هسته لینوکس](medium/cve-2026-139566-ice-bfeb4d.md)
+- [CVE-2026-139831؛ دور زدن اجبار MFA در Devolutions Server](medium/cve-2026-139831-mfa-devolutions-server-22fc00.md)
 - [CVE-2026-139857؛ اسکریپت‌نویسی بین‌سایتی در کنسول وب Dromara Jpom](medium/cve-2026-139857-dromara-jpom-e95fba.md)
 - [CVE-2026-139870: آسیب‌پذیری مصرف منابع در Kibana که می‌تواند سرویس را از کار بیندازد](medium/cve-2026-139870-kibana-e90295.md)
 - [CVE-2026-139879؛ نقص سطح‌بندی دسترسی در Kibana Fleet و خطر افشای credentialها](medium/cve-2026-139879-kibana-fleet-credential-af1f06.md)
