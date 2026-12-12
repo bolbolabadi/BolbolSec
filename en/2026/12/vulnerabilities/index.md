@@ -538,6 +538,7 @@ Vulnerabilities
 - [CVE-2026-103516: CSRF Enables Price-History Deletion in HuCommerce WooCommerce Plugin](low/cve-2026-103516-csrf-enables-price-history-deletion-in-hucommerc-e54449.md)
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
 - [CVE-2026-109906: Use-After-Free in SUSE-Specific grub2 Bootloader Patches](low/cve-2026-109906-use-after-free-in-suse-specific-grub2-bootloader-6a292b.md)
+- [CVE-2026-110174: Uninitialized Kernel-Stack Disclosure via Zephyr hwinfo Syscall Verification Handlers](low/cve-2026-110174-uninitialized-kernel-stack-disclosure-via-zephyr-dbb884.md)
 - [CVE-2026-120100: dotCMS Site Search Authorization Flaw Can Disrupt Content Delivery](low/cve-2026-120100-dotcms-site-search-authorization-flaw-can-disrup-925a7f.md)
 - [CVE-2026-120973: NULL Pointer Dereference in Qt Framework NFC Module](low/cve-2026-120973-null-pointer-dereference-in-qt-framework-nfc-mod-226834.md)
 - [CVE-2026-126096: dotCMS Legacy Content API Leaks Editor Identities to Anonymous Callers](low/cve-2026-126096-dotcms-legacy-content-api-leaks-editor-identitie-03b41f.md)
