@@ -445,6 +445,7 @@ News
 - [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
+- [Zscaler Expands Zero-Trust Platform to Cover AI Agents, Models, and Audio Threats](informational/zscaler-expands-zero-trust-platform-to-cover-ai-agents-models-an-fcbf90.md)
 
 ## Critical
 
