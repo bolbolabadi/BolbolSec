@@ -46,6 +46,7 @@
 - [CVE-2026-125608؛ ارتقای امتیازات محلی از راه نوشتن خارج از محدوده در Windows Graphics Kernel](high/cve-2026-125608-windows-graphics-kernel-13a4ea.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
+- [CVE-2026-126509: آسیب‌پذیری Use After Free در Windows Update Stack و خطر ارتقای امتیاز محلی](high/cve-2026-126509-use-after-free-windows-update-stack-255952.md)
 - [CVE-2026-126511: سرریز بافر در سرویس Workstation ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-126511-workstation-70d4d8.md)
 - [آسیب‌پذیری CVE-2026-126924 در NIM سیستم‌های IBM AIX و VIOS](high/cve-2026-126924-nim-ibm-aix-vios-227ec4.md)
 - [CVE-2026-126931؛ شرایط رقابتی در IBM AIX و VIOS با پیامد ارتقای امتیازات و انکار سرویس](high/cve-2026-126931-ibm-aix-vios-f79648.md)
