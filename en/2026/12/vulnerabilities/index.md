@@ -155,6 +155,7 @@ Vulnerabilities
 - [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
 - [CVE-2026-148718: DoS Vulnerability in plist npm Binary Parser via Duplicate Offset Entries](high/cve-2026-148718-dos-vulnerability-in-plist-npm-binary-parser-via-b3a29e.md)
+- [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
 - [CVE-2026-149098: ButterBase Cross-Tenant Authorization Bypass in control-api Integration Routes](high/cve-2026-149098-butterbase-cross-tenant-authorization-bypass-in--025f3d.md)
 - [CVE-2026-149467: Path Traversal in Grav CMS API Plugin Enables Permission-Protected Page Overwrites](high/cve-2026-149467-path-traversal-in-grav-cms-api-plugin-enables-pe-df5513.md)
 - [CVE-2026-149676: dnsmasq 2.93 DNSSEC TCP Race Condition Enables Memory Corruption](high/cve-2026-149676-dnsmasq-2-93-dnssec-tcp-race-condition-enables-m-998097.md)
