@@ -711,6 +711,7 @@
 - [CVE-2026-149691؛ افشای فایل و تغییر یادداشت پروژه در radare2](medium/cve-2026-149691-radare2-d04421.md)
 - [CVE-2026-150258؛ هدایت امن robots.txt در f-ck_data_brokers و خطر SSRF](medium/cve-2026-150258-robots-txt-f-ck-data-brokers-ssrf-e1b17f.md)
 - [آسیب‌پذیری CVE-2026-150556 در افزونه Podlove Podcast Publisher برای وردپرس](medium/cve-2026-150556-podlove-podcast-publisher-ca81a5.md)
+- [CVE-2026-16031: آسیب‌پذیری تزریق SQL کور در جست‌وجوی اقلام Koha](medium/cve-2026-16031-sql-koha-65f891.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-19096؛ دسترسی به حافظه آزاد‌شده در درایور‌های Arm Mali Kbase](medium/cve-2026-19096-arm-mali-kbase-d68e0b.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
