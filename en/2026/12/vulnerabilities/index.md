@@ -164,6 +164,7 @@ Vulnerabilities
 - [CVE-2026-58864: Missing Permission Checks Enable Local Privilege Escalation](high/cve-2026-58864-missing-permission-checks-enable-local-privilege--4eb4e7.md)
 - [CVE-2026-58931: Silent Confused Deputy in Android MmsProvider Lets Local Attackers Tamper with MMS Data](high/cve-2026-58931-silent-confused-deputy-in-android-mmsprovider-let-e5bcf2.md)
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
+- [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
