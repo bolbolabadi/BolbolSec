@@ -704,6 +704,7 @@
 - [CVE-2026-147266؛ افشای اطلاعات احراز هویت در MISP پیش از 2.5.54](medium/cve-2026-147266-misp-2-5-54-014002.md)
 - [CVE-2026-147274؛ افشای فیلد‌های محدود در ProcessWire](medium/cve-2026-147274-processwire-9fcc21.md)
 - [CVE-2026-147290؛ خطر ذخیره‌سازی اسکریپت مخرب در Spina CMS](medium/cve-2026-147290-spina-cms-e9ba0d.md)
+- [CVE-2026-148645: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Snitch وردپرس](medium/cve-2026-148645-snitch-71f418.md)
 - [آسیب‌پذیری CVE-2026-148767 در VK Filter Search؛ اسکریپت‌نویسی بین‌سایتی پیش از نسخه 2.22.4](medium/cve-2026-148767-vk-filter-search-2-22-4-f4aefa.md)
 - [CVE-2026-148821؛ تهدید اسکریپت‌نویسی بین‌سایتی در Extend Themes Kubio AI Page Builder](medium/cve-2026-148821-extend-themes-kubio-ai-page-builder-5a98f0.md)
 - [CVE-2026-149100؛ افشای ساختار داده‌ها در Lowcoder از مسیر دور زدن سطح‌بندی دسترسی](medium/cve-2026-149100-lowcoder-a8c6a1.md)
