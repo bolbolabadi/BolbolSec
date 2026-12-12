@@ -418,6 +418,7 @@
 - [نقص CSRF و ACL در افزونه JoomInvoice جوملا (CVE-2026-136371)](medium/csrf-acl-joominvoice-cve-2026-136371-81ca6b.md)
 - [CVE-2023-23752؛ افشای اطلاعات حساس در وب‌سرویس Joomla!](medium/cve-2023-23752-joomla-d54c38.md)
 - [CVE-2026-100057: بن‌بست قفل در مسیر ارسال ERSPAN در Linux kernel — تحلیل فنی و راهکار کاهش](medium/cve-2026-100057-erspan-linux-kernel-f8378a.md)
+- [CVE-2026-102648؛ دور زدن محافظت مقصد داخلی در درگاه DSMLv2 اپن‌دی‌جی](medium/cve-2026-102648-dsmlv2-35ed6b.md)
 - [آسیب‌پذیری CVE-2026-103652؛ تزریق LDAP در HAVELSAN Liman MYS پیش از نسخه 2.3.5 - 1132](medium/cve-2026-103652-ldap-havelsan-liman-mys-2-3-5-1132-effcb5.md)
 - [CVE-2026-104373؛ افشای مسیر داخلی SMB در اسکریپت ساخت dce-web](medium/cve-2026-104373-smb-dce-web-1495e1.md)
 - [CVE-2026-105418: اشاره‌گر NULL در لایه SocketCAN پروژه Zephyr و ریست کرنل](medium/cve-2026-105418-null-socketcan-zephyr-eee2fe.md)
