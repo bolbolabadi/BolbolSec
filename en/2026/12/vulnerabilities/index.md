@@ -491,6 +491,7 @@ Vulnerabilities
 - [CVE-2026-149691: radare2 Project Notes Flaw Lets Crafted .zrp Archives Reach Files Outside dir.projects](medium/cve-2026-149691-radare2-project-notes-flaw-lets-crafted-zrp-arch-c07a64.md)
 - [CVE-2026-149971: Mission Control Workspace Authorization Bypass Exposes Deployment-Wide Operations](medium/cve-2026-149971-mission-control-workspace-authorization-bypass-e-17c5a4.md)
 - [CVE-2026-150258: Blind SSRF in f-ck_data_brokers via Unvalidated robots.txt Redirects](medium/cve-2026-150258-blind-ssrf-in-f-ck-data-brokers-via-unvalidated--13b81f.md)
+- [CVE-2026-150423: Publicly Exploitable SSRF Flaw in Invoice Ninja PDF Rendering](medium/cve-2026-150423-publicly-exploitable-ssrf-flaw-in-invoice-ninja--8dfd99.md)
 - [CVE-2026-16031: Authenticated Time-Based Blind SQL Injection in Koha Item Search](medium/cve-2026-16031-authenticated-time-based-blind-sql-injection-in-k-eb1c2b.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-19096: Use-After-Free in Arm Mali Kbase Kernel Drivers](medium/cve-2026-19096-use-after-free-in-arm-mali-kbase-kernel-drivers-34d1f9.md)
