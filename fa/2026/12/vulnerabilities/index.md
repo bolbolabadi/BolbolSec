@@ -29,6 +29,7 @@
 - [CVE-2026-121834: تزریق فرمان در IBM AIX و VIOS با امتیاز ۷.۸](high/cve-2026-121834-ibm-aix-vios-b13dbb.md)
 - [CVE-2026-121883: جاوا‌سازی غیرقابل اعتماد در Apache Camel Netty](high/cve-2026-121883-apache-camel-netty-bc00dc.md)
 - [آسیب‌پذیری CVE-2026-122184 در Desktop Window Manager؛ وقتی یک سرریز بافر، دسترسی محلی را بالا می‌برد](high/cve-2026-122184-desktop-window-manager-337983.md)
+- [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
 - [بررسی CVE-2026-122696؛ سرریز بافر روی heap در Windows Audio Service](high/cve-2026-122696-heap-windows-audio-service-55fb5c.md)
 - [CVE-2026-122854؛ ارتقای امتیازات محلی در Windows Autopilot](high/cve-2026-122854-windows-autopilot-8c0fea.md)
 - [آسیب‌پذیری CVE-2026-122878 در سرویس بیومتریک ویندوز؛ ارتقای امتیاز محلی از مسیر سرریز بافر هیپ](high/cve-2026-122878-f43e09.md)
