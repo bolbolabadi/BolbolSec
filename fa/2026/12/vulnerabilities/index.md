@@ -67,6 +67,7 @@
 - [CVE-2026-125608؛ ارتقای امتیازات محلی از راه نوشتن خارج از محدوده در Windows Graphics Kernel](high/cve-2026-125608-windows-graphics-kernel-13a4ea.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
+- [CVE-2026-126507؛ شرایط رقابتی در Windows Hyper-V و خطر اجرای محلی کد](high/cve-2026-126507-windows-hyper-v-d9aab4.md)
 - [CVE-2026-126509: آسیب‌پذیری Use After Free در Windows Update Stack و خطر ارتقای امتیاز محلی](high/cve-2026-126509-use-after-free-windows-update-stack-255952.md)
 - [CVE-2026-126511: سرریز بافر در سرویس Workstation ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-126511-workstation-70d4d8.md)
 - [CVE-2026-126516: سرریز بافر در مولفه گرافیکی مایکروسافت با امکان اجرای کد از راه دور](high/cve-2026-126516-527c12.md)
