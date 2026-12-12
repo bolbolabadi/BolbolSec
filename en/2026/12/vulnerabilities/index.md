@@ -505,6 +505,7 @@ Vulnerabilities
 - [CVE-2026-81230: Script Injection Vulnerability Patched in Dell Secure Connect Gateway Virtual Edition](medium/cve-2026-81230-script-injection-vulnerability-patched-in-dell-se-ac4b09.md)
 - [CVE-2026-8146: Improper Access Control in Thermaltake TT RGB PLUS Driver](medium/cve-2026-8146-improper-access-control-in-thermaltake-tt-rgb-plus-ea30c5.md)
 - [CVE-2026-84056: Improper Certificate Validation in IBM Guardium Data Protection 12.2](medium/cve-2026-84056-improper-certificate-validation-in-ibm-guardium-d-9a775f.md)
+- [CVE-2026-85064: Deeply Nested XML Can Crash AsterDrive WebDAV Service](medium/cve-2026-85064-deeply-nested-xml-can-crash-asterdrive-webdav-ser-762789.md)
 - [CVE-2026-87000: ZotLit Attachment Import Copies Files From Unapproved Local Paths](medium/cve-2026-87000-zotlit-attachment-import-copies-files-from-unappr-fddb13.md)
 - [CVE-2026-87053: Default-Root Container in operator-sdk-builder Increases Post-Compromise Blast Radius](medium/cve-2026-87053-default-root-container-in-operator-sdk-builder-in-4e0961.md)
 - [CVE-2026-89233 and JLSEC-2026-2403: Bounded Out-of-Bounds Defects in Unisoc core_ctl and Qt QTextCodec](medium/cve-2026-89233-and-jlsec-2026-2403-bounded-out-of-bounds-defects-cacf98.md)
