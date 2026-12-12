@@ -356,6 +356,7 @@
 - [سرکوب خاموش پیام‌های اضطراری در CVE-2026-59062](high/cve-2026-59062-db52a1.md)
 - [CVE-2026-59427؛ خطر افشای داده خصوصی در حافظه نهان Spring Cloud Gateway](high/cve-2026-59427-spring-cloud-gateway-f9c99a.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
+- [CVE-2026-62962؛ کنترل ناقص سطح‌بندی دسترسی در تنظیمات ماژول‌های FOSSBilling](high/cve-2026-62962-fossbilling-65b4c8.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
 - [CVE-2026-75938؛ افشای توکن مدیریتی IBM IAM در ورکر‌های PowerVS](high/cve-2026-75938-ibm-iam-powervs-f4b8f4.md)
 - [CVE-2026-77230 در Camunda؛ اجرای کد از راه دور با دستکاری persistent web session](high/cve-2026-77230-camunda-persistent-web-session-da0506.md)
