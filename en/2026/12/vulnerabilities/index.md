@@ -542,6 +542,7 @@ Vulnerabilities
 - [CVE-2026-132099: dotCMS Tag Endpoints Allowed Unauthorized Profile and Content Tag Access](low/cve-2026-132099-dotcms-tag-endpoints-allowed-unauthorized-profil-f31023.md)
 - [CVE-2026-132113: Missing Authorization in dotCMS Legacy Content Import Leaks CSV Template Schemas](low/cve-2026-132113-missing-authorization-in-dotcms-legacy-content-i-5b2c24.md)
 - [CVE-2026-133352: EDocman Document Sharing Enables Unauthenticated Mail Relay Abuse](low/cve-2026-133352-edocman-document-sharing-enables-unauthenticated-13e541.md)
+- [CVE-2026-133447: AutoGPT OAuth Refresh-Token Race Condition Breaks Single-Use Rotation](low/cve-2026-133447-autogpt-oauth-refresh-token-race-condition-break-9352b0.md)
 - [CVE-2026-133734: Phoca Commander Authorization Flaw Enables Unauthorized File Operations](low/cve-2026-133734-phoca-commander-authorization-flaw-enables-unaut-bb758d.md)
 - [CVE-2026-136334: Missing Access Check in joomshaper.com Easy Store Joomla Extension Exposes Backend Workflows](low/cve-2026-136334-missing-access-check-in-joomshaper-com-easy-stor-b0d39c.md)
 - [CVE-2026-138609: Missing Authorization in openEQUELLA Exposes Internal User Directory to Any Authenticated User](low/cve-2026-138609-missing-authorization-in-openequella-exposes-int-ec75e0.md)
