@@ -55,6 +55,7 @@
 - [آسیب‌پذیری CVE-2026-127956 در Windows TCP/IP: ارتقای امتیازات محلی با امتیاز ۷.۸](high/cve-2026-127956-windows-tcp-ip-e773ef.md)
 - [CVE-2026-127962؛ افزایش امتیاز محلی در Windows Kernel با Race Condition](high/cve-2026-127962-windows-kernel-race-condition-49316b.md)
 - [CVE-2026-127966 | نقص Use after free در Windows Kernel؛ ارتقای امتیازات محلی](high/cve-2026-127966-use-after-free-windows-kernel-5fc404.md)
+- [CVE-2026-127971؛ آسیب‌پذیری استفاده پس از آزادسازی در Windows Kernel](high/cve-2026-127971-windows-kernel-ac051f.md)
 - [CVE-2026-127976؛ ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-127976-windows-kernel-34a109.md)
 - [CVE-2026-127983 — آسیب‌پذیری Use after free در هسته ویندوز با امکان ارتقای امتیازات](high/cve-2026-127983-use-after-free-e59a27.md)
 - [CVE-2026-127990 | نقص use after free در Windows Kernel و ارتقای محلی امتیازات](high/cve-2026-127990-use-after-free-windows-kernel-01e8dd.md)
