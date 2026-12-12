@@ -42,6 +42,7 @@ Vulnerabilities
 - [CVE-2026-130241: Use-After-Free Memory-Safety Flaw in Microsoft Office Excel Enables Local Code Execution](high/cve-2026-130241-use-after-free-memory-safety-flaw-in-microsoft-o-be5990.md)
 - [CVE-2026-130245: Heap-Based Buffer Overflow in Microsoft Office Word Enables Remote Code Execution](high/cve-2026-130245-heap-based-buffer-overflow-in-microsoft-office-w-c0365d.md)
 - [CVE-2026-130248: Double-Free Flaw in Microsoft Office Excel Opens Door to Remote Code Execution](high/cve-2026-130248-double-free-flaw-in-microsoft-office-excel-opens-ae1212.md)
+- [CVE-2026-130256: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-130256-heap-based-buffer-overflow-in-microsoft-office-e-785891.md)
 - [CVE-2026-130272: Heap-Based Buffer Overflow in Microsoft Office Excel Opens Door to Remote Code Execution](high/cve-2026-130272-heap-based-buffer-overflow-in-microsoft-office-e-a765cd.md)
 - [CVE-2026-130298: Use-After-Free Flaw in Windows NAT Enables Privilege Escalation Over Adjacent Networks](high/cve-2026-130298-use-after-free-flaw-in-windows-nat-enables-privi-d8d84a.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
