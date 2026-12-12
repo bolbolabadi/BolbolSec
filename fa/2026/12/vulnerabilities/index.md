@@ -92,6 +92,7 @@
 - [CVE-2026-130275؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130275-microsoft-office-excel-f64e2a.md)
 - [CVE-2026-130277؛ خطر اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130277-microsoft-office-excel-36f7ad.md)
 - [CVE-2026-130279: آسیب‌پذیری استفاده پس از آزادسازی در Microsoft Office Word](high/cve-2026-130279-microsoft-office-word-616834.md)
+- [CVE-2026-130280؛ سرریز عدد صحیح در Microsoft Office Excel با خطر اجرای کد از راه دور](high/cve-2026-130280-microsoft-office-excel-62ccfa.md)
 - [CVE-2026-130288؛ سرریز بافر در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-130288-microsoft-office-49a031.md)
 - [CVE-2026-130289؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130289-heap-microsoft-office-excel-0a6950.md)
 - [CVE-2026-130298؛ بررسی use after free در Windows NAT و خطر ارتقای امتیازات](high/cve-2026-130298-use-after-free-windows-nat-4e3fc6.md)
