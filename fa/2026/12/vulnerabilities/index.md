@@ -451,6 +451,7 @@
 - [CVE-2026-115976: آسیب‌پذیری تزریق SQL ذخیره‌شده در تنظیم مرتب‌سازی container در dotCMS](medium/cve-2026-115976-sql-container-dotcms-7cc50c.md)
 - [CVE-2026-115984: یک پورتلت، هفت خطر؛ دور زدن کنترل دسترسی در dotCMS](medium/cve-2026-115984-dotcms-d30990.md)
 - [CVE-2026-115987؛ آسیب‌پذیری XSS بازتابی در dotCMS که session مدیر را هدف می‌گیرد](medium/cve-2026-115987-xss-dotcms-session-b2fa9e.md)
+- [CVE-2026-116560؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در LuckyWP Table of Contents](medium/cve-2026-116560-luckywp-table-of-contents-33575f.md)
 - [CVE-2026-118699: آسیب‌پذیری ذخیره‌شده XSS در افزونه WP Express Checkout وردپرس](medium/cve-2026-118699-xss-wp-express-checkout-b8e4a5.md)
 - [CVE-2026-118856؛ جعل ارتباطات TLS در روتر‌های Semtech AirLink OS](medium/cve-2026-118856-tls-semtech-airlink-os-d66e5f.md)
 - [CVE-2026-119008؛ افشای اطلاعات موقعیت مکانی در HarmonyOS](medium/cve-2026-119008-harmonyos-d1c8a0.md)
