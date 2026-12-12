@@ -181,6 +181,7 @@ Vulnerabilities
 - [CVE-2026-85710: Cache-Key Collision in middleware-if-unless Enables Authentication Bypass](high/cve-2026-85710-cache-key-collision-in-middleware-if-unless-enabl-3f717f.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
+- [CVE-2026-92614: OAuth Flaw Enables Persistent WordPress Account Takeover](high/cve-2026-92614-oauth-flaw-enables-persistent-wordpress-account-t-9cb5dc.md)
 - [CVE-2026-93359: Root-Level Command Injection in Advantech WISE-6610 OpenVPN Settings](high/cve-2026-93359-root-level-command-injection-in-advantech-wise-66-d119c9.md)
 - [CVE-2026-95465: Android Edge TPU Kernel Logic Flaw Enables Local Privilege Escalation](high/cve-2026-95465-android-edge-tpu-kernel-logic-flaw-enables-local--520c39.md)
 - [CVE-2026-96426: Replay Attack on dormakaba RS-485 Access Control Bus](high/cve-2026-96426-replay-attack-on-dormakaba-rs-485-access-control--5e1b87.md)
