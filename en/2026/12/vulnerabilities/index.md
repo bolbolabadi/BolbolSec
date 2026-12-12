@@ -48,6 +48,7 @@ Vulnerabilities
 - [CVE-2026-130272: Heap-Based Buffer Overflow in Microsoft Office Excel Opens Door to Remote Code Execution](high/cve-2026-130272-heap-based-buffer-overflow-in-microsoft-office-e-a765cd.md)
 - [CVE-2026-130298: Use-After-Free Flaw in Windows NAT Enables Privilege Escalation Over Adjacent Networks](high/cve-2026-130298-use-after-free-flaw-in-windows-nat-enables-privi-d8d84a.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
+- [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-2f892a.md)
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
