@@ -621,6 +621,7 @@
 - [CVE-2026-142451: ضعف CORS Cache Poisoning در Netty به‌خاطر حذف Vary: Origin](medium/cve-2026-142451-cors-cache-poisoning-netty-vary-origin-bd6bad.md)
 - [آسیب‌پذیری CVE-2026-142454 در netty-codec-http؛ خطر پنهان HTTP Request Smuggling](medium/cve-2026-142454-netty-codec-http-http-request-smuggling-4ae727.md)
 - [CVE-2026-142457: رشد نامحدود حافظه در Netty با چند خط HTTP معتبر](medium/cve-2026-142457-netty-http-b87df1.md)
+- [CVE-2026-142463؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Extensions for Leaflet Map](medium/cve-2026-142463-extensions-for-leaflet-map-49fd5c.md)
 - [CVE-2026-142497: بن‌بست در libheif هنگام رمزگشایی HEIF grid — خطر انکار سرویس برای پردازش تصویر](medium/cve-2026-142497-libheif-heif-grid-4805f2.md)
 - [CVE-2026-142500؛ فایل HEIF کوچک می‌تواند حافظه libheif را از کنترل خارج کند](medium/cve-2026-142500-heif-libheif-91b617.md)
 - [CVE-2026-142505؛ خطر دسترسی بین‌مستأجری در CyberPanel](medium/cve-2026-142505-cyberpanel-085b2d.md)
