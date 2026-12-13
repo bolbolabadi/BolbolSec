@@ -1101,6 +1101,7 @@
 - [CVE-2026-142122؛ تزریق SQL در افزونه JooDatabase برای Joomla](informational/cve-2026-142122-sql-joodatabase-joomla-3826db.md)
 - [CVE-2026-142163؛ کنترل ناکافی تلاش‌های ورود در Drupal E-mail OTP Login](informational/cve-2026-142163-drupal-e-mail-otp-login-fd085e.md)
 - [CVE-2026-142424؛ اختلاف زمان پاسخ در Drupal Webhook Receiver و خطر جست‌وجوی فراگیر](informational/cve-2026-142424-drupal-webhook-receiver-55f782.md)
+- [CVE-2026-142437؛ حساب read-only در Fireware OS می‌تواند عملیات مدیریتی محدودی انجام دهد](informational/cve-2026-142437-read-only-fireware-os-244a4f.md)
 - [CVE-2026-142568؛ اطلاعات فنی ناکافی و نیاز به بررسی بسته Debian](informational/cve-2026-142568-debian-548138.md)
 - [CVE-2026-142791؛ سرریز بافر در اعتبارسنجی xattr فایل‌سیستم XFS](informational/cve-2026-142791-xattr-xfs-ecf2eb.md)
 - [CVE-2026-142797؛ خطر استفاده پس از آزادسازی در درایور media: s5p-mfc هسته لینوکس](informational/cve-2026-142797-media-s5p-mfc-664070.md)
