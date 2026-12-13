@@ -827,6 +827,7 @@ Vulnerabilities
 - [CVE-2026-143350: Linux Kernel BPF LWT Transmit Path Leaks Packet and Socket Resources](informational/cve-2026-143350-linux-kernel-bpf-lwt-transmit-path-leaks-packet--9f45ab.md)
 - [CVE-2026-143352: Linux Kernel BPF Header-Adjustment Flaw Can Mislead Packet Offsets](informational/cve-2026-143352-linux-kernel-bpf-header-adjustment-flaw-can-misl-cc9a56.md)
 - [CVE-2026-143361: Linux Kernel BPF/cgroup SKB Offset Wraparound](informational/cve-2026-143361-linux-kernel-bpf-cgroup-skb-offset-wraparound-59f286.md)
+- [CVE-2026-143362: Linux Kernel eBPF cgroup Detach Authorization Flaw](informational/cve-2026-143362-linux-kernel-ebpf-cgroup-detach-authorization-fl-17a143.md)
 - [CVE-2026-143384: Linux Kernel ath12k AHB IRQ Disable Imbalance Stalls Wi-Fi on IPQ5332](informational/cve-2026-143384-linux-kernel-ath12k-ahb-irq-disable-imbalance-st-5c4fd9.md)
 - [CVE-2026-143405: Linux NPCM FIU SPI Driver Contains a Stack Buffer Overflow](informational/cve-2026-143405-linux-npcm-fiu-spi-driver-contains-a-stack-buffe-6b68a8.md)
 - [CVE-2026-143407: Linux QAT Driver Uses Destroyed vf2pf_lock During VF Restart](informational/cve-2026-143407-linux-qat-driver-uses-destroyed-vf2pf-lock-durin-d40b38.md)
