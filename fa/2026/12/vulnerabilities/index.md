@@ -240,6 +240,7 @@
 - [CVE-2026-135308؛ سرریز بافر هیپ در هسته ویندوز و مسیر ارتقای امتیاز محلی](high/cve-2026-135308-844b5a.md)
 - [CVE-2026-135315؛ خواندن خارج از محدوده حافظه در Windows Storage Port Driver](high/cve-2026-135315-windows-storage-port-driver-dd3391.md)
 - [CVE-2026-135344؛ سرریز بافر مبتنی بر heap در Microsoft Office Excel](high/cve-2026-135344-heap-microsoft-office-excel-10996c.md)
+- [CVE-2026-135347؛ اجرای کد محلی در Windows PowerShell با آسیب‌پذیری use after free](high/cve-2026-135347-windows-powershell-use-after-free-08f0c5.md)
 - [CVE-2026-135351 — آسیب‌پذیری Use After Free در سرویس UPnP با امکان اجرای کد](high/cve-2026-135351-use-after-free-upnp-cb52b5.md)
 - [CVE-2026-135354: خطای use after free در Windows Storage Spaces Controller و خطر ارتقای امتیازات از راه دور](high/cve-2026-135354-use-after-free-windows-storage-spaces-controller-9ba522.md)
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
