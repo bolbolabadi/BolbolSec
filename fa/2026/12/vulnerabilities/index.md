@@ -802,6 +802,7 @@
 - [آسیب‌پذیری ارتقای امتیازات در Dell Secure Connect Gateway - Virtual Edition (CVE-2026-81223)](medium/dell-secure-connect-gateway-virtual-edition-cve-2026-81223-5aab44.md)
 - [هر کاربر لاگین‌شده dotCMS می‌تواند سرور را به هر URL دلخواه هدایت کند (CVE-2026-126117)](medium/dotcms-url-cve-2026-126117-3df415.md)
 - [آسیب‌پذیری ذخیره‌شده اسکریپت‌نویسی بین‌سایتی در ماژول Drupal Redirect Bulk — CVE-2026-142430](medium/drupal-redirect-bulk-cve-2026-142430-af34e7.md)
+- [آسیب‌پذیری ارجاع مستقیم ناامن در EduSoho؛ افشای نتایج تکالیف دانش‌آموزان](medium/edusoho-be0d25.md)
 - [افشای اطلاعات حساس در مولفه Elasticsearchِ Apache Camel؛ CVE-2026-111556](medium/elasticsearch-apache-camel-cve-2026-111556-b83679.md)
 - [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
 - [آسیب‌پذیری کنترل دسترسی ناقص در Frontend Admin by DynamiApps](medium/frontend-admin-by-dynamiapps-bf5e5e.md)
