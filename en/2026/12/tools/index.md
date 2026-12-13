@@ -45,6 +45,7 @@ Tools
 - [Mr.SIP Exposes the Operational Risks of Dual-Use SIP Security Tooling](informational/mr-sip-exposes-the-operational-risks-of-dual-use-sip-security-to-da7d14.md)
 - [NCC Group Threat Intelligence Alerts: A Signal Source, Not a Standalone Exploit Advisory](informational/ncc-group-threat-intelligence-alerts-a-signal-source-not-a-stand-d6fb0b.md)
 - [NetScout: A Modular Go-Based OSINT Tool for Asset Discovery and Reconnaissance](informational/netscout-a-modular-go-based-osint-tool-for-asset-discovery-and-r-e64d97.md)
+- [NfSpy: Legacy NFS Identity-Spoofing Client for Security Assessments](informational/nfspy-legacy-nfs-identity-spoofing-client-for-security-assessmen-ca0279.md)
 - [Obex: A Windows DLL-Blocking PoC for Process Hardening Research](informational/obex-a-windows-dll-blocking-poc-for-process-hardening-research-d10268.md)
 - [Obfuscated SharpCollection: Automated Builds for Offensive C# Security Tools](informational/obfuscated-sharpcollection-automated-builds-for-offensive-c-secu-6beb35.md)
 - [Open Suite: A Free, Open-Source Proxy-First Web Security Testing Suite Built on ZAP](informational/open-suite-a-free-open-source-proxy-first-web-security-testing-s-5a45a4.md)
