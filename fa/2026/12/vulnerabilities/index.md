@@ -32,6 +32,7 @@
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
 - [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
 - [CVE-2026-122539؛ بررسی سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-01726d.md)
+- [CVE-2026-122590؛ خطای use after free در Winlogon و خطر ارتقای امتیازات محلی](high/cve-2026-122590-use-after-free-winlogon-0ce1c0.md)
 - [CVE-2026-122614؛ مسیر ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122614-windows-kernel-5306b0.md)
 - [CVE-2026-122645؛ ارتقای امتیازات محلی در Microsoft Graphics Component](high/cve-2026-122645-microsoft-graphics-component-530c87.md)
 - [CVE-2026-122683؛ افشای اطلاعات محلی در Windows COM+ Event System Service](high/cve-2026-122683-windows-com-event-system-service-d29cfd.md)
