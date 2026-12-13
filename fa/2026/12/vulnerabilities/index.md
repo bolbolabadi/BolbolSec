@@ -118,6 +118,7 @@
 - [CVE-2026-129198: آسیب‌پذیری use-after-free در سرویس Connected User Experiences and Telemetry ویندوز](high/cve-2026-129198-use-after-free-connected-user-experiences-and-te-f62bad.md)
 - [CVE-2026-129198؛ مسیر ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-129198-windows-connected-user-experiences-and-telemetry-5544f6.md)
 - [CVE-2026-129207؛ سرریز بافر در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-129207-microsoft-office-word-1a5184.md)
+- [CVE-2026-129210: خواندن خارج از محدوده حافظه در Excel و خطر اجرای کد از راه دور](high/cve-2026-129210-excel-9dbf38.md)
 - [CVE-2026-129214؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-129214-use-after-free-microsoft-office-excel-a6353d.md)
 - [CVE-2026-129974؛ شکست مرز فضای نام در Apache Polaris هنگام تغییر نام جدول](high/cve-2026-129974-apache-polaris-7887d0.md)
 - [CVE-2026-130102؛ خطر اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130102-microsoft-office-excel-37c574.md)
