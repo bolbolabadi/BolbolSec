@@ -355,6 +355,7 @@
 - [CVE-2026-141686؛ سرریز بافر Chromecast در Google Chrome و خطر اجرای کد خارج از sandbox](high/cve-2026-141686-chromecast-google-chrome-sandbox-45caaa.md)
 - [CVE-2026-141689؛ سرریز بافر IndexedDB و فراتر از sandbox در Google Chrome](high/cve-2026-141689-indexeddb-sandbox-google-chrome-848fa9.md)
 - [CVE-2026-141690؛ اجرای کد از راه دور در ویرایشگر Google Chrome](high/cve-2026-141690-google-chrome-223457.md)
+- [CVE-2026-141693؛ اجرای کد درون sandbox مرورگر Chrome از مسیر type confusion در V8](high/cve-2026-141693-sandbox-chrome-type-confusion-v8-060263.md)
 - [CVE-2026-141695؛ اجرای کد از راه دور در sandbox مرورگر Chrome](high/cve-2026-141695-sandbox-chrome-2be4f3.md)
 - [CVE-2026-141697؛ اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML](high/cve-2026-141697-sandbox-chrome-html-fd88fc.md)
 - [CVE-2026-141698؛ اجرای کد در sandbox مرورگر Chrome از طریق صفحه HTML دست‌کاری‌شده](high/cve-2026-141698-sandbox-chrome-html-00a9aa.md)
