@@ -713,6 +713,7 @@
 - [CVE-2026-136339؛ دور زدن کنترل دسترسی در افزونه EDocman جوملا](medium/cve-2026-136339-edocman-01de2b.md)
 - [CVE-2026-136365؛ سوءاستفاده از درخواست بین‌سایتی در عملیات مدیریت JoomMedia](medium/cve-2026-136365-joommedia-60d287.md)
 - [CVE-2026-136370؛ کنترل سطح‌بندی دسترسی در افزونه JoomInvoice](medium/cve-2026-136370-joominvoice-2bec7f.md)
+- [CVE-2026-136584؛ اجرای اسکریپت ذخیره‌شده در افزونه Greenshift وردپرس](medium/cve-2026-136584-greenshift-2649a9.md)
 - [CVE-2026-136589: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه MW WP Form وردپرس](medium/cve-2026-136589-mw-wp-form-679533.md)
 - [CVE-2026-136799: دور زدن تأیید رزرو در Easy Services Booking برای Joomla](medium/cve-2026-136799-easy-services-booking-joomla-ea9c88.md)
 - [CVE-2026-137209؛ سرریز بافر خواندنی در Windows Server for NFS](medium/cve-2026-137209-windows-server-for-nfs-0c2663.md)
