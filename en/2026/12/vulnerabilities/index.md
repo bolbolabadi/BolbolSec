@@ -680,6 +680,7 @@ Vulnerabilities
 - [CVE-2026-138869: Linux Kernel md Driver Race Exposes Half-Initialized Array Object](informational/cve-2026-138869-linux-kernel-md-driver-race-exposes-half-initial-aa24cc.md)
 - [CVE-2026-138905: Linux Kernel VICODEC NULL Pointer Dereference in Compressed-Frame Handling](informational/cve-2026-138905-linux-kernel-vicodec-null-pointer-dereference-in-fa778e.md)
 - [CVE-2026-138907: MediaTek JPEG Driver Fixes a Linux Kernel Use-After-Free Race](informational/cve-2026-138907-mediatek-jpeg-driver-fixes-a-linux-kernel-use-af-ce0179.md)
+- [CVE-2026-138957: Linux MAX11205 Driver NULL Pointer Dereference Causes Kernel Crash](informational/cve-2026-138957-linux-max11205-driver-null-pointer-dereference-c-d16abb.md)
 - [CVE-2026-138987: Linux go7007 Driver Fixes Incomplete USB Probe Cleanup](informational/cve-2026-138987-linux-go7007-driver-fixes-incomplete-usb-probe-c-b915a9.md)
 - [CVE-2026-138988: Stale OF Clock Provider in Linux Kernel Marvell MMP Camera Driver](informational/cve-2026-138988-stale-of-clock-provider-in-linux-kernel-marvell--ac3a19.md)
 - [CVE-2026-139006: Linux Kernel md/raid5 Error-Path Memory Leak Leaves extra_page Allocations Unfreed](informational/cve-2026-139006-linux-kernel-md-raid5-error-path-memory-leak-lea-5b9a64.md)
