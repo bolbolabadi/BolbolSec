@@ -752,6 +752,7 @@
 - [آسیب‌پذیری CVE-2026-150556 در افزونه Podlove Podcast Publisher برای وردپرس](medium/cve-2026-150556-podlove-podcast-publisher-ca81a5.md)
 - [CVE-2026-150639؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در ویجت Docker Containers محصول Glance](medium/cve-2026-150639-docker-containers-glance-f5edce.md)
 - [CVE-2026-150658؛ جعل درخواست سمت سرور در CordysCRM با کمک بازتغییر مسیر HTTP](medium/cve-2026-150658-cordyscrm-http-8d6732.md)
+- [CVE-2026-150689؛ اسکریپت‌نویسی بین‌سایتی مبتنی بر DOM در yet-another-react-lightbox](medium/cve-2026-150689-dom-yet-another-react-lightbox-9398bd.md)
 - [CVE-2026-16031: آسیب‌پذیری تزریق SQL کور در جست‌وجوی اقلام Koha](medium/cve-2026-16031-sql-koha-65f891.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-19096؛ دسترسی به حافظه آزاد‌شده در درایور‌های Arm Mali Kbase](medium/cve-2026-19096-arm-mali-kbase-d68e0b.md)
