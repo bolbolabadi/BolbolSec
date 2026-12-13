@@ -83,6 +83,7 @@
 - [CVE-2026-125527؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیازات محلی](high/cve-2026-125527-heap-windows-win32k-4f0c24.md)
 - [CVE-2026-125530: آسیب‌پذیری Use after free در Desktop Window Manager و خطر ارتقای امتیازات محلی](high/cve-2026-125530-use-after-free-desktop-window-manager-251db7.md)
 - [CVE-2026-125534؛ ارتقای امتیازات محلی از راه آزادسازی دوباره حافظه در Windows NetBIOS](high/cve-2026-125534-windows-netbios-ba00ce.md)
+- [CVE-2026-125539؛ ارتقای امتیازات محلی در Windows Cloud Files Mini Filter Driver](high/cve-2026-125539-windows-cloud-files-mini-filter-driver-aa56fc.md)
 - [CVE-2026-125541: آسیب‌پذیری Use After Free در Windows NetBIOS با امکان ارتقای امتیازات محلی](high/cve-2026-125541-use-after-free-windows-netbios-c8aaea.md)
 - [CVE-2026-125557 — آسیب‌پذیری سرریز بافر در Windows Installer و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125557-windows-installer-ca502a.md)
 - [CVE-2026-125561؛ ارتقای امتیازات محلی از راه درایور UDFS در ویندوز](high/cve-2026-125561-udfs-b60d1b.md)
