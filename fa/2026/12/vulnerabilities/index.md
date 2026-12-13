@@ -541,6 +541,7 @@
 - [CVE-2026-150674؛ خطر تصاحب حساب در better-auth با نشانی ایمیل اکسنت‌دار](high/cve-2026-150674-better-auth-181c23.md)
 - [CVE-2026-16012؛ دور زدن کنترل‌های امنیتی در ABB Ability™ Edgenius](high/cve-2026-16012-abb-ability-edgenius-684726.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
+- [CVE-2026-24230: آسیب‌پذیری deserialization در NVIDIA NeMo Automodel](high/cve-2026-24230-deserialization-nvidia-nemo-automodel-3ea952.md)
 - [CVE-2026-28670: بررسی دور زدن مجوز و ارتقای امتیازات محلی](high/cve-2026-28670-fc2046.md)
 - [CVE-2026-45530؛ بررسی دور زدن سطح دسترسی در ParseManifest](high/cve-2026-45530-parsemanifest-6a08ac.md)
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
