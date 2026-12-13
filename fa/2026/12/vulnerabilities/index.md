@@ -928,6 +928,7 @@
 - [CVE-2026-116580: آسیب‌پذیری Type Confusion در کتابخانه seroval](informational/cve-2026-116580-type-confusion-seroval-4a0ce8.md)
 - [CVE-2026-118968: آسیب‌پذیری انکار سرویس در رمزگشایی WAV در Qt Multimedia](informational/cve-2026-118968-wav-qt-multimedia-5aa648.md)
 - [CVE-2026-119782؛ خطر دسترسی مهمان به حافظه آزاد‌شده در Xen](informational/cve-2026-119782-xen-736c25.md)
+- [CVE-2026-122256؛ اسکریپت‌نویسی بین‌سایتی در بارگذاری لوگوی PicPeak](informational/cve-2026-122256-picpeak-c2c786.md)
 - [CVE-2026-124050؛ اجرای کد از راه دور در WhatsUp Gold](informational/cve-2026-124050-whatsup-gold-34cf11.md)
 - [CVE-2026-129265 رد شده است؛ خطر واقعی برای محصولات هنوز مشخص نیست](informational/cve-2026-129265-103400.md)
 - [CVE-2026-129522؛ انکار سرویس با پیچیدگی درجه دو در پارسر Markdown کتابخانه leandrocp mdex](informational/cve-2026-129522-markdown-leandrocp-mdex-de70a2.md)
