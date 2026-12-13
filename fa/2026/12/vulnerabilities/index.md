@@ -493,6 +493,7 @@
 - [CVE-2026-128982؛ خطر اشتراک اعتبارنامه میان endpointهای Apache Camel WordPress](medium/cve-2026-128982-endpoint-apache-camel-wordpress-037250.md)
 - [CVE-2026-129268؛ تحلیل انکار سرویس در IBM Db2](medium/cve-2026-129268-ibm-db2-328c76.md)
 - [CVE-2026-129269؛ اختلال در دسترس‌پذیری IBM Db2 با حساب معتبر](medium/cve-2026-129269-ibm-db2-9f1bfb.md)
+- [CVE-2026-129313؛ دور زدن سی‌است ترکیب reference در Enclave](medium/cve-2026-129313-reference-enclave-b5ee34.md)
 - [CVE-2026-129326 — آسیب‌پذیری XSS ذخیره‌شده در افزونه WP Travel Engine وردپرس](medium/cve-2026-129326-xss-wp-travel-engine-50278c.md)
 - [CVE-2026-129746: بررسی اسکریپت‌نویسی بین‌سایتی در GVET web application](medium/cve-2026-129746-gvet-web-application-a6f2db.md)
 - [CVE-2026-129977: اشتباه در تطبیق قواعد wildcard در Net::PublicSuffixList و خطر جداسازی ضعیف دامنه‌ها](medium/cve-2026-129977-wildcard-net-publicsuffixlist-9ed959.md)
