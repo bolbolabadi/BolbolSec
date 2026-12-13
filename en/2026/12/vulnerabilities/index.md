@@ -472,6 +472,7 @@ Vulnerabilities
 - [CVE-2026-145821: Path Traversal in Sim Exposes Private Azure Blob Files](medium/cve-2026-145821-path-traversal-in-sim-exposes-private-azure-blob-ea2961.md)
 - [CVE-2026-145877: Remote TR-069 Crash Identified in D-Link DIR-842R5](medium/cve-2026-145877-remote-tr-069-crash-identified-in-d-link-dir-842-88e1b5.md)
 - [CVE-2026-145906: Linux Kernel SCMI i.MX Firmware Response Buffer Overflow](medium/cve-2026-145906-linux-kernel-scmi-i-mx-firmware-response-buffer--087c4b.md)
+- [CVE-2026-145908: Linux W1 Thermostat bulk reads expose a use-after-free race](medium/cve-2026-145908-linux-w1-thermostat-bulk-reads-expose-a-use-afte-d0ade2.md)
 - [CVE-2026-146443: Lookyloo Exposes Private-Capture Seeds and Visibility Controls](medium/cve-2026-146443-lookyloo-exposes-private-capture-seeds-and-visib-4f0aec.md)
 - [CVE-2026-146605: Unrestricted Product Data Exposure in CRMEB 6.0.0](medium/cve-2026-146605-unrestricted-product-data-exposure-in-crmeb-6-0--eecdf6.md)
 - [CVE-2026-147019: Authorization Confusion in MISP Galaxy Edit Endpoints Lets Privileged Users Rewrite Out-of-Scope Records](medium/cve-2026-147019-authorization-confusion-in-misp-galaxy-edit-endp-e170be.md)
