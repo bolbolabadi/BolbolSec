@@ -323,6 +323,7 @@
 - [CVE-2026-141649؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-141649-microsoft-office-word-9cbf7d.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
 - [آسیب‌پذیری CVE-2026-141664 در Microsoft Office Word؛ آزادسازی مضاعف حافظه با امکان اجرای کد از راه دور](high/cve-2026-141664-microsoft-office-word-2c0943.md)
+- [CVE-2026-141738؛ اجرای کد خارج از سندباکس در Google Chrome](high/cve-2026-141738-google-chrome-e6e49a.md)
 - [CVE-2026-141754؛ نوع‌اشتباهی در V8 و خطر اجرای کد در Chrome](high/cve-2026-141754-v8-chrome-170887.md)
 - [CVE-2026-141765؛ اجرای کد از راه دور در Forms مرورگر Google Chrome](high/cve-2026-141765-forms-google-chrome-4f7063.md)
 - [CVE-2026-141772؛ اجرای کد خارج از sandbox در Google Chrome](high/cve-2026-141772-sandbox-google-chrome-d7b288.md)
