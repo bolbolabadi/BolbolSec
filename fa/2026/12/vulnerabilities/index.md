@@ -313,6 +313,7 @@
 - [CVE-2026-140185 — اشکال Use After Free در Adobe Acrobat Reader و اجرای کد دلخواه](high/cve-2026-140185-use-after-free-adobe-acrobat-reader-582ebf.md)
 - [CVE-2026-140195: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140195-adobe-acrobat-reader-935adc.md)
 - [CVE-2026-140198؛ نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140198-adobe-acrobat-reader-4fa278.md)
+- [CVE-2026-140208؛ اجرای کد از راه دور با باز‌کردن فایل مخرب در Acrobat Reader](high/cve-2026-140208-acrobat-reader-f63629.md)
 - [CVE-2026-140215؛ اجرای کد از راه دور نیست، ولی مسیر جست‌وجوی کنترل‌نشده در Acrobat Reader جدی است](high/cve-2026-140215-acrobat-reader-237c11.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
