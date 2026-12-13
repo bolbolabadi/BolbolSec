@@ -242,6 +242,7 @@
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
 - [CVE-2026-135308؛ سرریز بافر هیپ در هسته ویندوز و مسیر ارتقای امتیاز محلی](high/cve-2026-135308-844b5a.md)
 - [CVE-2026-135315؛ خواندن خارج از محدوده حافظه در Windows Storage Port Driver](high/cve-2026-135315-windows-storage-port-driver-dd3391.md)
+- [CVE-2026-135338؛ اجرای کد از راه دور در Microsoft Office PowerPoint](high/cve-2026-135338-microsoft-office-powerpoint-7edd0b.md)
 - [CVE-2026-135344؛ سرریز بافر مبتنی بر heap در Microsoft Office Excel](high/cve-2026-135344-heap-microsoft-office-excel-10996c.md)
 - [CVE-2026-135347؛ اجرای کد محلی در Windows PowerShell با آسیب‌پذیری use after free](high/cve-2026-135347-windows-powershell-use-after-free-08f0c5.md)
 - [CVE-2026-135351 — آسیب‌پذیری Use After Free در سرویس UPnP با امکان اجرای کد](high/cve-2026-135351-use-after-free-upnp-cb52b5.md)
