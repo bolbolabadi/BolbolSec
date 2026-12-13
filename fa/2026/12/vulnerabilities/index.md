@@ -843,6 +843,7 @@
 - [CVE-2026-107143؛ اعتبارسنجی ضعیف مسیر فایل در عملکرد TCP/IP snapshot](low/cve-2026-107143-tcp-ip-snapshot-cc2c07.md)
 - [CVE-2026-107164: دور زدن سطح‌بندی دسترسی در Apache NiFi هنگام جایگزینی flow](low/cve-2026-107164-apache-nifi-flow-27cb1d.md)
 - [تحلیل CVE-2026-109906؛ نقص use-after-free در SUSE specific grub2 patches](low/cve-2026-109906-use-after-free-suse-specific-grub2-patches-66bf9e.md)
+- [CVE-2026-110174؛ نشت داده پشته هسته در Zephyr از مسیر syscallهای hwinfo](low/cve-2026-110174-zephyr-syscall-hwinfo-ed4648.md)
 - [CVE-2026-115532؛ چهار بایت از حافظه کرنل illumos از مسیر SCTP لو می‌رود](low/cve-2026-115532-illumos-sctp-1dcb7f.md)
 - [آسیب‌پذیری CVE-2026-120100 در dotCMS؛ اختلال در جست‌وجوی سایت با دسترسی محدود](low/cve-2026-120100-dotcms-de7ec6.md)
 - [CVE-2026-120973: کرش محلی در ماژول NFC چارچوب Qt](low/cve-2026-120973-nfc-qt-090737.md)
