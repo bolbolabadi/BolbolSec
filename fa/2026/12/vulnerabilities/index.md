@@ -843,6 +843,7 @@
 - [آسیب‌پذیری CVE-2026-132099 در dotCMS؛ دور زدن سطحبندی دسترسی در سرویس برچسب‌ها](low/cve-2026-132099-dotcms-11cfa7.md)
 - [آسیب‌پذیری CVE-2026-132113 در dotCMS؛ نشت ساختار Content Type از مسیر قدیمی واردسازی محتوا](low/cve-2026-132113-dotcms-content-type-a7a5bf.md)
 - [CVE-2026-133352: آسیب‌پذیری رله ایمیل بدون احراز هویت در افزونه EDocman برای Joomla](low/cve-2026-133352-edocman-joomla-8b8fa0.md)
+- [CVE-2026-133447؛ شرایط رقابتی تعویض refresh token در AutoGPT](low/cve-2026-133447-refresh-token-autogpt-df5485.md)
 - [CVE-2026-133734؛ کنترل ضعیف دسترسی در Phoca Commander](low/cve-2026-133734-phoca-commander-451407.md)
 - [آسیب‌پذیری CVE-2026-136334 در افزونه Easy Store جوملا؛ دور زدن کنترل دسترسی مدیریتی](low/cve-2026-136334-easy-store-50fa29.md)
 - [CVE-2026-137897؛ تأیید نادرست یکپارچگی فایل‌ها در debsbom](low/cve-2026-137897-debsbom-71dfbf.md)
