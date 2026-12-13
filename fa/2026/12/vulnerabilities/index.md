@@ -77,6 +77,7 @@
 - [CVE-2026-125494؛ آسیب‌پذیری نوشتن خارج از محدوده در سرویس AppX ویندوز](high/cve-2026-125494-appx-9ca8ee.md)
 - [CVE-2026-125502: آسیب‌پذیری Double Free در Application Information Services](high/cve-2026-125502-double-free-application-information-services-c19646.md)
 - [CVE-2026-125513: آسیب‌پذیری Type Confusion در Windows Management Instrumentation با امکان ارتقای امتیاز محلی](high/cve-2026-125513-type-confusion-windows-management-instrumentatio-9b99af.md)
+- [CVE-2026-125516؛ سرریز بافر Windows COM و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125516-windows-com-1aa6bc.md)
 - [CVE-2026-125527؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیازات محلی](high/cve-2026-125527-heap-windows-win32k-4f0c24.md)
 - [CVE-2026-125530: آسیب‌پذیری Use after free در Desktop Window Manager و خطر ارتقای امتیازات محلی](high/cve-2026-125530-use-after-free-desktop-window-manager-251db7.md)
 - [CVE-2026-125534؛ ارتقای امتیازات محلی از راه آزادسازی دوباره حافظه در Windows NetBIOS](high/cve-2026-125534-windows-netbios-ba00ce.md)
