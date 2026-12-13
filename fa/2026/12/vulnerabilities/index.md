@@ -345,6 +345,7 @@
 - [CVE-2026-141765؛ اجرای کد از راه دور در Forms مرورگر Google Chrome](high/cve-2026-141765-forms-google-chrome-4f7063.md)
 - [CVE-2026-141768؛ اجرای کد خارج از sandbox در V8 مرورگر Chromium](high/cve-2026-141768-sandbox-v8-chromium-ab8dca.md)
 - [CVE-2026-141769؛ رقابت در FileSystem مرورگر Chromium و خطر اجرای کد خارج از sandbox](high/cve-2026-141769-filesystem-chromium-sandbox-072954.md)
+- [CVE-2026-141770؛ اجرای کد از راه صفحه HTML مخرب در Google Chrome](high/cve-2026-141770-html-google-chrome-3ab642.md)
 - [CVE-2026-141772؛ اجرای کد خارج از sandbox در Google Chrome](high/cve-2026-141772-sandbox-google-chrome-d7b288.md)
 - [CVE-2026-141773؛ نوشتن خارج از محدوده در V8 و خطر اجرای کد در Microsoft Chromium](high/cve-2026-141773-v8-microsoft-chromium-87da02.md)
 - [CVE-2026-141774؛ اجرای کد از راه دور در Safebrowsing مرورگر Google Chrome](high/cve-2026-141774-safebrowsing-google-chrome-91c619.md)
