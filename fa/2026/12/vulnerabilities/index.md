@@ -1376,6 +1376,7 @@
 - [CVE-2026-141742؛ اجرای کد خارج از sandbox در Autofill مرورگر Google Chrome](critical/cve-2026-141742-sandbox-autofill-google-chrome-a0b439.md)
 - [CVE-2026-141764؛ اجرای کد از راه دور در Blink مرورگر Google Chrome](critical/cve-2026-141764-blink-google-chrome-9b7995.md)
 - [CVE-2026-141766؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141766-sandbox-google-chrome-fd2caa.md)
+- [CVE-2026-141777؛ خطر اجرای کد خارج از sandbox در Google Chrome روی ویندوز](critical/cve-2026-141777-sandbox-google-chrome-dbad6d.md)
 - [CVE-2026-141782؛ اجرای کد خارج از sandbox در Google Chrome از مسیر Bluetooth](critical/cve-2026-141782-sandbox-google-chrome-bluetooth-49d666.md)
 - [CVE-2026-141783؛ اجرای کد خارج از sandbox در Extensions مرورگر Google Chrome](critical/cve-2026-141783-sandbox-extensions-google-chrome-ec00f5.md)
 - [CVE-2026-141803؛ نوشتن خارج از محدوده در Dawn و خطر اجرای کد در Google Chrome](critical/cve-2026-141803-dawn-google-chrome-0fa0a4.md)
