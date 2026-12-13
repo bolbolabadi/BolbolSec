@@ -593,6 +593,7 @@
 - [CVE-2026-141555؛ اجرای اسکریپت از راه HTML پاک‌سازی‌شده در lxml-html-clean](medium/cve-2026-141555-html-lxml-html-clean-fb7738.md)
 - [CVE-2026-141598؛ تحلیل ReDoS در کتابخانه wcmatch](medium/cve-2026-141598-redos-wcmatch-2714a3.md)
 - [CVE-2026-141601؛ سنجه سنگین Snarkdown و خطر انکار سرویس](medium/cve-2026-141601-snarkdown-8304d4.md)
+- [CVE-2026-141643؛ اختلال در دسترس‌پذیری MongoDB با خط لوله aggregation](medium/cve-2026-141643-mongodb-aggregation-da3713.md)
 - [CVE-2026-141947؛ کنترل ناکافی احراز هویت در Secure SignIn Service محصول DSM](medium/cve-2026-141947-secure-signin-service-dsm-97a5b5.md)
 - [CVE-2026-142048؛ دور زدن احراز هویت چندگانه در JetBrains Ktor پیش از 3.6.2](medium/cve-2026-142048-jetbrains-ktor-3-6-2-5c9535.md)
 - [CVE-2026-142049؛ افشای اطلاعات ورود proxy در JetBrains Ktor پیش از 3.6.2](medium/cve-2026-142049-proxy-jetbrains-ktor-3-6-2-05e29d.md)
