@@ -46,6 +46,7 @@
 - [CVE-2026-122916: اشاره‌گر غیرقابل اعتماد در Windows Narrator و مسیر ارتقای امتیازات محلی](high/cve-2026-122916-windows-narrator-cfa7d4.md)
 - [ارتقای امتیازات محلی در هسته ویندوز با CVE-2026-122920](high/cve-2026-122920-2aa80c.md)
 - [CVE-2026-122936؛ Type confusion در Windows COM+ Event System Service و خطر ارتقای امتیازات محلی](high/cve-2026-122936-type-confusion-windows-com-event-system-service-1b969d.md)
+- [CVE-2026-122940؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-122940-heap-microsoft-office-excel-457ffe.md)
 - [CVE-2026-122943؛ ارتقای امتیازات محلی در Windows Storage Management Provider](high/cve-2026-122943-windows-storage-management-provider-940d1f.md)
 - [CVE-2026-122951؛ آسیب‌پذیری use after free در Windows exFAT File System](high/cve-2026-122951-use-after-free-windows-exfat-file-system-60735c.md)
 - [CVE-2026-123399؛ بررسی خطر ارتقای امتیازات محلی در Windows Diagnostic Policy Service](high/cve-2026-123399-windows-diagnostic-policy-service-88f20b.md)
