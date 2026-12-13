@@ -358,6 +358,7 @@
 - [CVE-2026-141716؛ خرابی حافظه در V8 و خطر اجرای کد در Google Chrome](high/cve-2026-141716-v8-google-chrome-892a81.md)
 - [CVE-2026-141717؛ اجرای کد از راه دور در Google Chrome با صفحه HTML دست‌کاری‌شده](high/cve-2026-141717-google-chrome-html-29ba70.md)
 - [CVE-2026-141721؛ اجرای کد در sandbox مرورگر Chrome پیش از 158.0.8127.107](high/cve-2026-141721-sandbox-chrome-158-0-8127-107-dbd333.md)
+- [CVE-2026-141724؛ اجرای کد از راه دور در DOM مرورگر Google Chrome](high/cve-2026-141724-dom-google-chrome-1853a3.md)
 - [CVE-2026-141727؛ اجرای کد در sandbox مرورگر Google Chrome از مسیر صفحات HTML](high/cve-2026-141727-sandbox-google-chrome-html-49bc1c.md)
 - [CVE-2026-141728؛ اجرای کد از راه دور در Google Chrome پیش از 158.0.8127.107](high/cve-2026-141728-google-chrome-158-0-8127-107-ff0f8d.md)
 - [CVE-2026-141730: رقابت در موتور V8 مرورگر Google Chrome و اجرای کد از راه دور](high/cve-2026-141730-v8-google-chrome-d5b782.md)
