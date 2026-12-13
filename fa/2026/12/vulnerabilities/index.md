@@ -63,6 +63,7 @@
 - [CVE-2026-124186: مسیر محلی ارتقای امتیازات در Windows Performance Logs and Alerts Service](high/cve-2026-124186-windows-performance-logs-and-alerts-service-426b1d.md)
 - [CVE-2026-124202؛ بررسی سرریز بافر در Windows Fast FAT Driver](high/cve-2026-124202-windows-fast-fat-driver-184029.md)
 - [CVE-2026-124203: سرریز بافر در Windows Management Instrumentation و خطر ارتقای امتیاز محلی](high/cve-2026-124203-windows-management-instrumentation-2ea6a7.md)
+- [CVE-2026-124208: سرریز بافر مبتنی بر heap در Microsoft Office Excel و اجرای کد از راه دور](high/cve-2026-124208-heap-microsoft-office-excel-5cf96f.md)
 - [CVE-2026-124246؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124246-sql-microsoft-sql-server-5623b5.md)
 - [CVE-2026-124247؛ تزریق SQL در SQL Server و خطر افزایش سطح دسترسی](high/cve-2026-124247-sql-sql-server-d3b74a.md)
 - [CVE-2026-124827 در Django: پارامتر name در RasterField و خطر اجرای کد از راه دور](high/cve-2026-124827-django-name-rasterfield-49596f.md)
