@@ -21,6 +21,7 @@ Vulnerabilities
 - [CVE-2026-122479: Use-After-Free in Windows Push Notification Core — A Local Privilege Escalation Flaw Awaiting Vendor Confirmation](high/cve-2026-122479-use-after-free-in-windows-push-notification-core-27e721.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-122787: Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122787-local-privilege-escalation-in-windows-biometric--6f6be3.md)
+- [CVE-2026-122801: Local Privilege Escalation Through a Win32K Heap Overflow](high/cve-2026-122801-local-privilege-escalation-through-a-win32k-heap-3ef1a6.md)
 - [CVE-2026-124208: Network-Based Heap Overflow in Microsoft Office Excel](high/cve-2026-124208-network-based-heap-overflow-in-microsoft-office--cdd9f2.md)
 - [CVE-2026-124246: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-124246-sql-injection-enables-privilege-escalation-in-mi-9a754c.md)
 - [CVE-2026-124247: SQL Injection Privilege Escalation Reported in Microsoft SQL Server](high/cve-2026-124247-sql-injection-privilege-escalation-reported-in-m-45bef7.md)
