@@ -1433,6 +1433,7 @@
 - [CVE-2026-141707؛ خطر اجرای کد در Google Chrome از طریق صفحه وب](critical/cve-2026-141707-google-chrome-e202ce.md)
 - [CVE-2026-141710؛ اجرای کد خارج از سندباکس در Google Chrome روی Windows](critical/cve-2026-141710-google-chrome-windows-7344bc.md)
 - [CVE-2026-141711؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141711-sandbox-google-chrome-986d2c.md)
+- [CVE-2026-141714: آسیب‌پذیری use after free در FedCM کروم و خطر اجرای کد خارج از sandbox](critical/cve-2026-141714-use-after-free-fedcm-sandbox-acdc8b.md)
 - [CVE-2026-141719؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141719-sandbox-google-chrome-5d13d0.md)
 - [CVE-2026-141722؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141722-sandbox-google-chrome-a1b6f5.md)
 - [CVE-2026-141725: خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141725-sandbox-google-chrome-2e2855.md)
