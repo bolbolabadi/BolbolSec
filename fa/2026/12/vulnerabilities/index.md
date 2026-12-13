@@ -1004,6 +1004,7 @@
 - [CVE-2018-10933: بررسی محدودیت‌های ارزیابی یک آسیب‌پذیری با امتیاز CVSS 9.1](informational/cve-2018-10933-cvss-9-1-f642f4.md)
 - [بررسی CVE-2019-15029 در FusionPBX v4.4.8؛ ادعای اجرای کد از راه دور با شواهد محدود](informational/cve-2019-15029-fusionpbx-v4-4-8-cb9117.md)
 - [CVE-2020-15916: تغییر غیرمجاز پیکربندی LAN و ادعای اجرای فرمان از راه دور](informational/cve-2020-15916-lan-3609c5.md)
+- [CVE-2021-40438 در Apache HTTP Server: خطر تغییر مقصد درخواست‌های معکوس](informational/cve-2021-40438-apache-http-server-2e49c9.md)
 - [CVE-2021-44228 در Apache Log4j2؛ ابزار تولید payload، شرایط بهره‌برداری و مسیر کاهش ریسک](informational/cve-2021-44228-apache-log4j2-payload-086ac0.md)
 - [CVE-2023-32243؛ بررسی یک رکورد ناقص و نامشخص](informational/cve-2023-32243-cdf78f.md)
 - [CVE-2024-12224: خطر جعل نام میزبان در کتابخانه idna](informational/cve-2024-12224-idna-1143eb.md)
