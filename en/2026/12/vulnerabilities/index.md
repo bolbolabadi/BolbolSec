@@ -746,6 +746,7 @@ Vulnerabilities
 - [CVE-2026-139705: Linux kernel mxs-dcp zero-length cipher request flaw](informational/cve-2026-139705-linux-kernel-mxs-dcp-zero-length-cipher-request--842381.md)
 - [CVE-2026-139718: Linux Kernel Microtek USB Scanner Driver Leaks URBs After SCSI Commands Are Already Completed](informational/cve-2026-139718-linux-kernel-microtek-usb-scanner-driver-leaks-u-d90747.md)
 - [CVE-2026-139722: Linux Kernel `mpi3mr` Driver Contains an Out-of-Bounds Read](informational/cve-2026-139722-linux-kernel-mpi3mr-driver-contains-an-out-of-bo-951b6e.md)
+- [CVE-2026-139727: Linux mpi3mr Driver Fixes Target-Device Reference Leak](informational/cve-2026-139727-linux-mpi3mr-driver-fixes-target-device-referenc-09aa62.md)
 - [CVE-2026-139734: Out-of-Bounds Read in the Linux Kernel mpi3mr BSG Handler](informational/cve-2026-139734-out-of-bounds-read-in-the-linux-kernel-mpi3mr-bs-ffe2aa.md)
 - [CVE-2026-139736: Linux ath12k Driver Fixes IRQ Resource Leak During Probe Failures](informational/cve-2026-139736-linux-ath12k-driver-fixes-irq-resource-leak-duri-6a737b.md)
 - [CVE-2026-139741: Linux Kernel `at_hdmac` Use-After-Free in DMA Cleanup](informational/cve-2026-139741-linux-kernel-at-hdmac-use-after-free-in-dma-clea-1cd13b.md)
