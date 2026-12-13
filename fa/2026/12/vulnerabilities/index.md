@@ -825,6 +825,7 @@
 - [CVE-2026-133352: آسیب‌پذیری رله ایمیل بدون احراز هویت در افزونه EDocman برای Joomla](low/cve-2026-133352-edocman-joomla-8b8fa0.md)
 - [CVE-2026-133734؛ کنترل ضعیف دسترسی در Phoca Commander](low/cve-2026-133734-phoca-commander-451407.md)
 - [آسیب‌پذیری CVE-2026-136334 در افزونه Easy Store جوملا؛ دور زدن کنترل دسترسی مدیریتی](low/cve-2026-136334-easy-store-50fa29.md)
+- [CVE-2026-138609؛ افشای فهرست کاربران و هش‌های گذرواژه در openEQUELLA](low/cve-2026-138609-openequella-3b463c.md)
 - [CVE-2026-138946؛ بررسی خطای NULL pointer dereference در درایور cxl_acpi هسته لینوکس](low/cve-2026-138946-null-pointer-dereference-cxl-acpi-e7d1f8.md)
 - [CVE-2026-138993؛ تقسیم بر صفر در درایور media: ir_toy هسته لینوکس](low/cve-2026-138993-media-ir-toy-c22b42.md)
 - [CVE-2026-139403 | اشاره‌گر NULL در درایور hisi_acc_vfio_pci هنگام pass through کارت شبکه به ماشین‌مجاز](low/cve-2026-139403-null-hisi-acc-vfio-pci-pass-through-5d6d26.md)
