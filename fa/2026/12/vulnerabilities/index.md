@@ -1370,6 +1370,7 @@
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
+- [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
 - [CVE-2026-148948؛ کنترل بدون احراز هویت آنتن در iNetVu 7715](critical/cve-2026-148948-inetvu-7715-49d0f0.md)
 - [CVE-2026-149138؛ ضعف بازیابی رمز عبور در Fortinet FortiAuthenticator](critical/cve-2026-149138-fortinet-fortiauthenticator-b0d01c.md)
 - [CVE-2026-150443: تزریق SQL در کتابخانه tedious از راه نام ستون‌های Bulk Load](critical/cve-2026-150443-sql-tedious-bulk-load-a223ab.md)
