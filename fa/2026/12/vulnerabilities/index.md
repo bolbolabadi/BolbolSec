@@ -109,6 +109,7 @@
 - [CVE-2026-130137؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130137-microsoft-office-excel-aa1994.md)
 - [CVE-2026-130140؛ اجرای کد از راه دور در Microsoft Office با شدت بالا](high/cve-2026-130140-microsoft-office-2568af.md)
 - [CVE-2026-130143؛ اجرای کد از راه دور در Microsoft Office PowerPoint](high/cve-2026-130143-microsoft-office-powerpoint-bc652f.md)
+- [CVE-2026-130145؛ اجرای کد از راه دور در Microsoft Office Word با آسیب‌پذیری double free](high/cve-2026-130145-microsoft-office-word-double-free-1c3a80.md)
 - [CVE-2026-130181؛ سرریز بافر heap در Excel و خطر اجرای کد از راه دور](high/cve-2026-130181-heap-excel-83fe4f.md)
 - [CVE-2026-130183؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130183-microsoft-office-excel-a9568a.md)
 - [CVE-2026-130187؛ اجرای کد از راه دور در Microsoft Office Excel با خطای Double free](high/cve-2026-130187-microsoft-office-excel-double-free-773b4e.md)
