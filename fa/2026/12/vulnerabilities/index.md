@@ -41,6 +41,7 @@
 - [CVE-2026-122854؛ ارتقای امتیازات محلی در Windows Autopilot](high/cve-2026-122854-windows-autopilot-8c0fea.md)
 - [آسیب‌پذیری CVE-2026-122878 در سرویس بیومتریک ویندوز؛ ارتقای امتیاز محلی از مسیر سرریز بافر هیپ](high/cve-2026-122878-f43e09.md)
 - [CVE-2026-122908؛ مسیر ارتقای امتیازات محلی در Windows Fast FAT Driver](high/cve-2026-122908-windows-fast-fat-driver-4a94ee.md)
+- [ارتقای امتیازات محلی در هسته ویندوز با CVE-2026-122920](high/cve-2026-122920-2aa80c.md)
 - [CVE-2026-122936؛ Type confusion در Windows COM+ Event System Service و خطر ارتقای امتیازات محلی](high/cve-2026-122936-type-confusion-windows-com-event-system-service-1b969d.md)
 - [CVE-2026-122943؛ ارتقای امتیازات محلی در Windows Storage Management Provider](high/cve-2026-122943-windows-storage-management-provider-940d1f.md)
 - [CVE-2026-122951؛ آسیب‌پذیری use after free در Windows exFAT File System](high/cve-2026-122951-use-after-free-windows-exfat-file-system-60735c.md)
