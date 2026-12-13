@@ -344,6 +344,7 @@
 - [CVE-2026-141772؛ اجرای کد خارج از sandbox در Google Chrome](high/cve-2026-141772-sandbox-google-chrome-d7b288.md)
 - [CVE-2026-141773؛ نوشتن خارج از محدوده در V8 و خطر اجرای کد در Microsoft Chromium](high/cve-2026-141773-v8-microsoft-chromium-87da02.md)
 - [CVE-2026-141774؛ اجرای کد از راه دور در Safebrowsing مرورگر Google Chrome](high/cve-2026-141774-safebrowsing-google-chrome-91c619.md)
+- [CVE-2026-141775: سرریز بافر در Skia، پله‌ای برای فرار از sandbox مرورگر](high/cve-2026-141775-skia-sandbox-b2ae6f.md)
 - [CVE-2026-141781؛ اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML مخرب](high/cve-2026-141781-sandbox-chrome-html-56dbdc.md)
 - [CVE-2026-141786؛ اجرای کد خارج از sandbox در ServiceWorker کروم](high/cve-2026-141786-sandbox-serviceworker-0d4bde.md)
 - [CVE-2026-141789؛ نوشتن خارج از محدوده در V8 و اجرای کد در Google Chrome](high/cve-2026-141789-v8-google-chrome-efc5b0.md)
