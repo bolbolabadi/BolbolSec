@@ -510,6 +510,7 @@
 - [CVE-2026-129979؛ دور زدن بررسی پسوند عمومی در Net::PublicSuffixList](medium/cve-2026-129979-net-publicsuffixlist-697ef0.md)
 - [CVE-2026-129981؛ خطر اشتراک داده کهنه در cache مشترک undici](medium/cve-2026-129981-cache-undici-8da39a.md)
 - [بررسی CVE-2026-130645؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Advanced Woo Labels](medium/cve-2026-130645-advanced-woo-labels-cb32a1.md)
+- [CVE-2026-131588؛ اجرای اسکریپت ذخیره‌شده در Beaver Builder](medium/cve-2026-131588-beaver-builder-a470c6.md)
 - [آسیب‌پذیری CVE-2026-131646 در افزونه Events Manager وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده با پیش‌شرط ثبت ناشناس](medium/cve-2026-131646-events-manager-3b5464.md)
 - [CVE-2026-132104؛ شناسایی حساب‌های dotCMS از راه اختلاف زمان پاسخ](medium/cve-2026-132104-dotcms-e97d99.md)
 - [CVE-2026-132105؛ کنترل دسترسی ناکافی در ابزار رمزگشایی Velocity در dotCMS](medium/cve-2026-132105-velocity-dotcms-350ef5.md)
