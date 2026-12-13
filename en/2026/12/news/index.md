@@ -42,6 +42,7 @@ News
 - [GreedyRat Botnet Monetizes 450,000 Compromised Android TV Boxes Through Proxyjacking and Cloud-Phone Rental](high/greedyrat-botnet-monetizes-450-000-compromised-android-tv-boxes--799946.md)
 - [HashiCorp GitHub Build Environment Breach Exposes Release-Signing Credentials Across Terraform, Vault and Packer](high/hashicorp-github-build-environment-breach-exposes-release-signin-9f47e2.md)
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
+- [Latitude.sh Discloses Security Incident, Suspends Virtual Machines and Management Services](high/latitude-sh-discloses-security-incident-suspends-virtual-machine-ed1aa0.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
 - [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
 - [Ransomware Activity Hits Record November as Healthcare Exposure and Extortion Pressure Rise](high/ransomware-activity-hits-record-november-as-healthcare-exposure--a014ee.md)
