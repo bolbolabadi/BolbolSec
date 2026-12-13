@@ -336,6 +336,7 @@
 - [CVE-2026-141574؛ آسیب‌پذیری use after free در Microsoft Office و ارتقای امتیازات محلی](high/cve-2026-141574-use-after-free-microsoft-office-c838f3.md)
 - [تحلیل CVE-2026-141575: سرریز بافر مبتنی بر heap در Microsoft Graphics Component](high/cve-2026-141575-heap-microsoft-graphics-component-64669c.md)
 - [CVE-2026-141576؛ سرریز بافر در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141576-microsoft-graphics-component-43f088.md)
+- [CVE-2026-141577؛ سرریز بافر مبتنی بر heap در Microsoft Graphics Component](high/cve-2026-141577-heap-microsoft-graphics-component-8259c9.md)
 - [CVE-2026-141578: سرریز بافر در مؤلفه گرافیکی مایکروسافت و اجرای کد محلی](high/cve-2026-141578-9e68c3.md)
 - [CVE-2026-141579؛ ارجاع اشاره‌گر تهی در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141579-microsoft-graphics-component-5cb7c0.md)
 - [CVE-2026-141580؛ اشاره‌گر نامعتبر در Microsoft Graphics Component](high/cve-2026-141580-microsoft-graphics-component-f0c9c8.md)
