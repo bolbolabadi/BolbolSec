@@ -443,6 +443,7 @@ News
 - [Roblox Anti-Cheat Warnings Can Masquerade as Windows Notifications](informational/roblox-anti-cheat-warnings-can-masquerade-as-windows-notificatio-403956.md)
 - [Romacs 0.1.0 Expands the Emacs Umbrella—and the Security Boundary](informational/romacs-0-1-0-expands-the-emacs-umbrella-and-the-security-boundar-0e2908.md)
 - [Ronin Ruby Security Toolkit Reference Is Informational, Not a Vulnerability](informational/ronin-ruby-security-toolkit-reference-is-informational-not-a-vul-055757.md)
+- [Security Platform Rankings for 2027: What the Shortlists Actually Tell Security Leaders](informational/security-platform-rankings-for-2027-what-the-shortlists-actually-8cbe94.md)
 - [Signal or Noise? Reading the Techevonquer Cloud Security Engineer Program Announcement](informational/signal-or-noise-reading-the-techevonquer-cloud-security-engineer-08db78.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
