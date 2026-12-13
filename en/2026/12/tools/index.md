@@ -21,6 +21,7 @@ Tools
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
 - [Android frameworks_av: Architecture, Build Scope, and Media-Processing Security Boundaries](informational/android-frameworks-av-architecture-build-scope-and-media-process-5bb5a2.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
+- [CertVerify Review: Hunting Windows Binaries Signed with Untrusted Certificates](informational/certverify-review-hunting-windows-binaries-signed-with-untrusted-a60132.md)
 - [Claude-BugHunter: Assessing the Unverified Claude Exploit Allegation](informational/claude-bughunter-assessing-the-unverified-claude-exploit-allegat-a7afb5.md)
 - [CodeFlow Review: Browser-Based Architecture Mapping and Local Code Analysis](informational/codeflow-review-browser-based-architecture-mapping-and-local-cod-6d25ad.md)
 - [CodeFlow Security Review: Architecture Visualization Tool Without a Confirmed Vulnerability](informational/codeflow-security-review-architecture-visualization-tool-without-374758.md)
