@@ -36,6 +36,7 @@
 - [بررسی CVE-2026-122696؛ سرریز بافر روی heap در Windows Audio Service](high/cve-2026-122696-heap-windows-audio-service-55fb5c.md)
 - [CVE-2026-122709؛ ارتقای سطح دسترسی محلی در Windows Media](high/cve-2026-122709-windows-media-1ce9c2.md)
 - [CVE-2026-122819؛ مسیر اعتماد شکسته در Servicing Stack Updates و خطر ارتقای امتیازات محلی](high/cve-2026-122819-servicing-stack-updates-78fc50.md)
+- [CVE-2026-122840؛ تحلیل آسیب‌پذیری استفاده پس از آزادسازی در Windows Win32K](high/cve-2026-122840-windows-win32k-f25b88.md)
 - [CVE-2026-122854؛ ارتقای امتیازات محلی در Windows Autopilot](high/cve-2026-122854-windows-autopilot-8c0fea.md)
 - [آسیب‌پذیری CVE-2026-122878 در سرویس بیومتریک ویندوز؛ ارتقای امتیاز محلی از مسیر سرریز بافر هیپ](high/cve-2026-122878-f43e09.md)
 - [CVE-2026-122936؛ Type confusion در Windows COM+ Event System Service و خطر ارتقای امتیازات محلی](high/cve-2026-122936-type-confusion-windows-com-event-system-service-1b969d.md)
