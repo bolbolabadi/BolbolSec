@@ -374,6 +374,7 @@ Vulnerabilities
 - [CVE-2026-142391: FortiOS SSL VPN Portal JavaScript Flaw Enables Improper Access Control](medium/cve-2026-142391-fortios-ssl-vpn-portal-javascript-flaw-enables-i-7d3b57.md)
 - [CVE-2026-142418: Authentication Bypass in Drupal Two Factor Authentication - TFA / Passwordless Login](medium/cve-2026-142418-authentication-bypass-in-drupal-two-factor-authe-e208d2.md)
 - [CVE-2026-142430: Stored XSS Flaw Documented in Drupal Redirect Bulk Module](medium/cve-2026-142430-stored-xss-flaw-documented-in-drupal-redirect-bu-67482d.md)
+- [CVE-2026-142451: Netty CORS Handler Omits Vary: Origin for Null-Origin Requests, Enabling Cache Poisoning](medium/cve-2026-142451-netty-cors-handler-omits-vary-origin-for-null-or-2006de.md)
 - [CVE-2026-142454: HTTP Request Smuggling via Control-Character Normalization in Netty netty-codec-http](medium/cve-2026-142454-http-request-smuggling-via-control-character-nor-ece2d0.md)
 - [CVE-2026-142457: Netty WebSocket Server Extension Handler Enables Unbounded Memory Growth and Denial of Service](medium/cve-2026-142457-netty-websocket-server-extension-handler-enables-f3ff53.md)
 - [CVE-2026-142463: Stored XSS in Extensions for Leaflet Map for WordPress](medium/cve-2026-142463-stored-xss-in-extensions-for-leaflet-map-for-wor-366923.md)
