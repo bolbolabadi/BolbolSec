@@ -271,6 +271,7 @@
 - [نشت داده ARTE؛ خطر اصلی برای حساب‌هایی با رمز‌های تکراری](informational/arte-bfab1b.md)
 - [پس از برچیده‌شدن ARTEX، کنسول‌های تازه چه معنایی برای امنیت دارند؟](informational/artex-1eb84c.md)
 - [شبیهسازی ۱۵ مهاجم ایرانی؛ AttackIQ پوشش دفاعی سازمان‌ها را گسترش می‌دهد](informational/attackiq-3c485f.md)
+- [نشت داده در Australia Post؛ اطلاعات ۵ میلیون مشتری و ۳۳۵ هزار کارمند در معرض مهندسی اجتماعی](informational/australia-post-91ab9b.md)
 - [مدیریت وضعیت امنیتی Azure؛ مقایسه Defender for Cloud با سکوهای ثالث](informational/azure-defender-for-cloud-36e419.md)
 - [کمپین CaptiveCrunch؛ تهدیدی برای کاربران وای‌فای هتل و سالن‌های کنفرانس](informational/captivecrunch-bbaff5.md)
 - [رکورد ناقص CGA-JP76-HPQ9-73PG؛ چرا نباید آن را یک آسیب‌پذیری جدی دانست؟](informational/cga-jp76-hpq9-73pg-b018fa.md)
