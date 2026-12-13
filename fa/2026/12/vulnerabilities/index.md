@@ -343,6 +343,7 @@
 - [CVE-2026-141649؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-141649-microsoft-office-word-9cbf7d.md)
 - [CVE-2026-141651؛ ارتقای امتیازات محلی در Microsoft Office](high/cve-2026-141651-microsoft-office-b044b7.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
+- [CVE-2026-141655؛ سرریز بافر مبتنی بر heap در Microsoft Office Outlook](high/cve-2026-141655-heap-microsoft-office-outlook-dd0b94.md)
 - [CVE-2026-141656؛ اجرای کد از راه دور در Microsoft Office Outlook](high/cve-2026-141656-microsoft-office-outlook-deb435.md)
 - [آسیب‌پذیری CVE-2026-141664 در Microsoft Office Word؛ آزادسازی مضاعف حافظه با امکان اجرای کد از راه دور](high/cve-2026-141664-microsoft-office-word-2c0943.md)
 - [CVE-2026-141680؛ نقص سطح‌بندی دسترسی SiteIsolation در Google Chrome](high/cve-2026-141680-siteisolation-google-chrome-584f77.md)
