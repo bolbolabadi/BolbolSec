@@ -37,6 +37,7 @@
 - [CVE-2026-122709؛ ارتقای سطح دسترسی محلی در Windows Media](high/cve-2026-122709-windows-media-1ce9c2.md)
 - [CVE-2026-122854؛ ارتقای امتیازات محلی در Windows Autopilot](high/cve-2026-122854-windows-autopilot-8c0fea.md)
 - [آسیب‌پذیری CVE-2026-122878 در سرویس بیومتریک ویندوز؛ ارتقای امتیاز محلی از مسیر سرریز بافر هیپ](high/cve-2026-122878-f43e09.md)
+- [CVE-2026-122943؛ ارتقای امتیازات محلی در Windows Storage Management Provider](high/cve-2026-122943-windows-storage-management-provider-940d1f.md)
 - [CVE-2026-123422؛ جعل طبقه‌بندی اطلاعات در DCS for Windows](high/cve-2026-123422-dcs-for-windows-3f54e4.md)
 - [CVE-2026-123780؛ کنترل‌نشدن حافظه در سرور‌های TLS و DTLS مبتنی بر OpenSSL](high/cve-2026-123780-tls-dtls-openssl-98e364.md)
 - [CVE-2026-124169: آسیب‌پذیری ارتقای امتیازات محلی در Windows Sensor Data Service](high/cve-2026-124169-windows-sensor-data-service-ea0750.md)
