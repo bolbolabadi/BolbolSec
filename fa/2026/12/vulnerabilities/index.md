@@ -36,6 +36,7 @@
 - [CVE-2026-122683؛ افشای اطلاعات محلی در Windows COM+ Event System Service](high/cve-2026-122683-windows-com-event-system-service-d29cfd.md)
 - [بررسی CVE-2026-122696؛ سرریز بافر روی heap در Windows Audio Service](high/cve-2026-122696-heap-windows-audio-service-55fb5c.md)
 - [CVE-2026-122709؛ ارتقای سطح دسترسی محلی در Windows Media](high/cve-2026-122709-windows-media-1ce9c2.md)
+- [CVE-2026-122711؛ ارتقای امتیازات محلی در Windows Win32K](high/cve-2026-122711-windows-win32k-03eb7e.md)
 - [CVE-2026-122716؛ بررسی آسیب‌پذیری use after free در Microsoft Windows Search](high/cve-2026-122716-use-after-free-microsoft-windows-search-dd6df3.md)
 - [CVE-2026-122754: خواندن خارج از محدوده در Windows Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-122754-windows-kernel-591075.md)
 - [CVE-2026-122787؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122787-windows-biometric-service-02f185.md)
