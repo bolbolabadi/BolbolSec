@@ -344,6 +344,7 @@
 - [CVE-2026-141786؛ اجرای کد خارج از sandbox در ServiceWorker کروم](high/cve-2026-141786-sandbox-serviceworker-0d4bde.md)
 - [CVE-2026-141789؛ نوشتن خارج از محدوده در V8 و اجرای کد در Google Chrome](high/cve-2026-141789-v8-google-chrome-efc5b0.md)
 - [CVE-2026-141790؛ اجرای کد خارج از سندباکس در History مرورگر Chrome](high/cve-2026-141790-history-chrome-abafff.md)
+- [CVE-2026-141791؛ اجرای کد در sandbox مرورگر Google Chrome به‌خاطر type confusion در V8](high/cve-2026-141791-sandbox-google-chrome-type-confusion-v8-155a66.md)
 - [CVE-2026-141792؛ اجرای کد در sandbox مرورگر Chrome با یک صفحه HTML](high/cve-2026-141792-sandbox-chrome-html-8aaf58.md)
 - [CVE-2026-141793؛ اشتباه نوع در V8 و خطر اجرای کد در Chrome و Chromium](high/cve-2026-141793-v8-chrome-chromium-31a1d4.md)
 - [CVE-2026-141794؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141794-sandbox-google-chrome-6d32c3.md)
