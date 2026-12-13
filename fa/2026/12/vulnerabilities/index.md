@@ -47,6 +47,7 @@
 - [CVE-2026-122936؛ Type confusion در Windows COM+ Event System Service و خطر ارتقای امتیازات محلی](high/cve-2026-122936-type-confusion-windows-com-event-system-service-1b969d.md)
 - [CVE-2026-122943؛ ارتقای امتیازات محلی در Windows Storage Management Provider](high/cve-2026-122943-windows-storage-management-provider-940d1f.md)
 - [CVE-2026-122951؛ آسیب‌پذیری use after free در Windows exFAT File System](high/cve-2026-122951-use-after-free-windows-exfat-file-system-60735c.md)
+- [CVE-2026-123399؛ بررسی خطر ارتقای امتیازات محلی در Windows Diagnostic Policy Service](high/cve-2026-123399-windows-diagnostic-policy-service-88f20b.md)
 - [CVE-2026-123422؛ جعل طبقه‌بندی اطلاعات در DCS for Windows](high/cve-2026-123422-dcs-for-windows-3f54e4.md)
 - [CVE-2026-123780؛ کنترل‌نشدن حافظه در سرور‌های TLS و DTLS مبتنی بر OpenSSL](high/cve-2026-123780-tls-dtls-openssl-98e364.md)
 - [ارتقای امتیازات محلی در CVE-2026-124103؛ خطر Use after free در Windows Network Setup Service](high/cve-2026-124103-use-after-free-windows-network-setup-service-07b9ab.md)
