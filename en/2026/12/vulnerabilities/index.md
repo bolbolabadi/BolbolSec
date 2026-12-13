@@ -485,6 +485,7 @@ Vulnerabilities
 - [CVE-2026-149100: Lowcoder authorization bypass exposes cross-organization datasource schemas](medium/cve-2026-149100-lowcoder-authorization-bypass-exposes-cross-orga-f73e48.md)
 - [CVE-2026-149119: Prismor Skill Scanner Protection-Mechanism Failure](medium/cve-2026-149119-prismor-skill-scanner-protection-mechanism-failu-b90935.md)
 - [CVE-2026-149162: Navidrome jukeboxControl Exposes Restricted Library Metadata](medium/cve-2026-149162-navidrome-jukeboxcontrol-exposes-restricted-libr-65281a.md)
+- [CVE-2026-149245: zip4j Archive Header Parsing Can Exhaust Java Heap Memory](medium/cve-2026-149245-zip4j-archive-header-parsing-can-exhaust-java-he-235994.md)
 - [CVE-2026-149395: Predictable Password Resets and Weak Salts in LibreBooking](medium/cve-2026-149395-predictable-password-resets-and-weak-salts-in-li-44dae2.md)
 - [CVE-2026-149448: Authenticated Second-Order SQL Injection Disrupts NocoDB Queries](medium/cve-2026-149448-authenticated-second-order-sql-injection-disrupt-f16cb5.md)
 - [CVE-2026-149481: Stored XSS in ServiceStack.AI.Chat Enables Same-Origin Data Theft](medium/cve-2026-149481-stored-xss-in-servicestack-ai-chat-enables-same--e36391.md)
