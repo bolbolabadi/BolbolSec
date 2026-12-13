@@ -1342,6 +1342,7 @@
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [CVE-2026-141736؛ سرریز بافر ANGLE در Google Chrome و خطر اجرای کد خارج از سندباکس](critical/cve-2026-141736-angle-google-chrome-5d5808.md)
 - [CVE-2026-141741؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141741-sandbox-google-chrome-2b57d0.md)
+- [CVE-2026-141742؛ اجرای کد خارج از sandbox در Autofill مرورگر Google Chrome](critical/cve-2026-141742-sandbox-autofill-google-chrome-a0b439.md)
 - [CVE-2026-141766؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141766-sandbox-google-chrome-fd2caa.md)
 - [CVE-2026-141803؛ نوشتن خارج از محدوده در Dawn و خطر اجرای کد در Google Chrome](critical/cve-2026-141803-dawn-google-chrome-0fa0a4.md)
 - [CVE-2026-141806: نقص سطح‌بندی دسترسی در FileSystem کروم و خطر اجرای کد خارج از sandbox](critical/cve-2026-141806-filesystem-sandbox-243f57.md)
