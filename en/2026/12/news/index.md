@@ -411,6 +411,7 @@ News
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [Google Wins NanoBanana.com Arbitration as Brand-Impersonation Risks Rise](informational/google-wins-nanobanana-com-arbitration-as-brand-impersonation-ri-e3be07.md)
 - [Holiday Shopping Scams Reach Record Scale as Fraudulent Stores Mimic Trusted Brands](informational/holiday-shopping-scams-reach-record-scale-as-fraudulent-stores-m-6366a3.md)
+- [Home Router DNS Tampering Campaign Hijacks Legitimate Web Traffic Across Affected Networks](informational/home-router-dns-tampering-campaign-hijacks-legitimate-web-traffi-d3b8c7.md)
 - [HttpDoom Expands the Scale of HTTP Attack-Surface Discovery](informational/httpdoom-expands-the-scale-of-http-attack-surface-discovery-8fdf2d.md)
 - [Hugging Face and GitHub Reportedly Used to Seed More Than 5,000 Fake Game-Cheat Malware Lures](informational/hugging-face-and-github-reportedly-used-to-seed-more-than-5-000--063c86.md)
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
