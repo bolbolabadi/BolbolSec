@@ -575,6 +575,7 @@
 - [CVE-2026-132870؛ افشای داده و ارتقای امتیازات در Adobe Experience Manager Forms JEE](medium/cve-2026-132870-adobe-experience-manager-forms-jee-da579c.md)
 - [CVE-2026-133731: آسیب‌پذیری Apache OFBiz که با یک حساب ساده، فایل‌ها را لو می‌دهد و قالب مخرب اجرا می‌کند](medium/cve-2026-133731-apache-ofbiz-28b067.md)
 - [CVE-2026-133936؛ دور زدن سطح‌بندی دسترسی در LatePoint و خطر تصاحب حساب مشتری](medium/cve-2026-133936-latepoint-3bca9d.md)
+- [CVE-2026-134145؛ تزریق کد در PowerShellGet و خطر ارتقای امتیازات محلی](medium/cve-2026-134145-powershellget-9219ab.md)
 - [CVE-2026-134967؛ کنترل دسترسی ناکافی در LearnPress و خطر دست‌کاری سطح‌های امنیتی](medium/cve-2026-134967-learnpress-f3ddd0.md)
 - [CVE-2026-135007؛ کنترل دسترسی ناقص در LA-Studio Element Kit for Elementor](medium/cve-2026-135007-la-studio-element-kit-for-elementor-eb8476.md)
 - [CVE-2026-135014: ضعف XSS در افزونه‌ی LA-Studio Element Kit برای Elementor](medium/cve-2026-135014-xss-la-studio-element-kit-elementor-05c569.md)
