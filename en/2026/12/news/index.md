@@ -268,6 +268,7 @@ News
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
 - [ARTEX Takedown Did Not End Console Supply, Highlighting Enforcement Gaps in the Gray-Market Ecosystem](informational/artex-takedown-did-not-end-console-supply-highlighting-enforceme-e5b282.md)
 - [AT&T as Surveillance-as-a-Service: Inside the ICE Contract Built on Hemisphere's Shadow](informational/at-t-as-surveillance-as-a-service-inside-the-ice-contract-built--7803e4.md)
+- [Australia Post Breach Exposes Data on 5 Million Customers and 335,000 Staff](informational/australia-post-breach-exposes-data-on-5-million-customers-and-33-e5dcb1.md)
 - [Azure CSPM Platforms in 2026: Defender for Cloud and the Layered Posture Question](informational/azure-cspm-platforms-in-2026-defender-for-cloud-and-the-layered--3e6216.md)
 - [Canada Reports AI-Driven Attack on Export-Licensing System: What Is Confirmed and What Remains Unknown](informational/canada-reports-ai-driven-attack-on-export-licensing-system-what--8c9113.md)
 - [CaptiveCrunch Campaign Abuses Hotel and Conference Wi-Fi Portals](informational/captivecrunch-campaign-abuses-hotel-and-conference-wi-fi-portals-2ecf45.md)
