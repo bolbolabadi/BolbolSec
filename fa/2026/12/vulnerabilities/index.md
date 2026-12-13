@@ -508,6 +508,7 @@
 - [CVE-2026-132114: افشای کلید رمزنگاری شرکت در dotCMS از مسیر Workflow](medium/cve-2026-132114-dotcms-workflow-24f0f9.md)
 - [CVE-2026-132187؛ قطع رابط بی‌سیم در SmartOS با درخواست‌های تکراری](medium/cve-2026-132187-smartos-6dc599.md)
 - [CVE-2026-132780؛ جعل موفقیت در لاگ Login As سامانه dotCMS](medium/cve-2026-132780-login-as-dotcms-db31a1.md)
+- [CVE-2026-132870؛ افشای داده و ارتقای امتیازات در Adobe Experience Manager Forms JEE](medium/cve-2026-132870-adobe-experience-manager-forms-jee-da579c.md)
 - [CVE-2026-133731: آسیب‌پذیری Apache OFBiz که با یک حساب ساده، فایل‌ها را لو می‌دهد و قالب مخرب اجرا می‌کند](medium/cve-2026-133731-apache-ofbiz-28b067.md)
 - [CVE-2026-133936؛ دور زدن سطح‌بندی دسترسی در LatePoint و خطر تصاحب حساب مشتری](medium/cve-2026-133936-latepoint-3bca9d.md)
 - [CVE-2026-134967؛ کنترل دسترسی ناکافی در LearnPress و خطر دست‌کاری سطح‌های امنیتی](medium/cve-2026-134967-learnpress-f3ddd0.md)
