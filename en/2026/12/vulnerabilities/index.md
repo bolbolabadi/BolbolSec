@@ -736,6 +736,7 @@ Vulnerabilities
 - [CVE-2026-139546: Arm SMMUv3 Memory-Ordering Flaw Can Publish Incomplete IOMMU Tables](informational/cve-2026-139546-arm-smmuv3-memory-ordering-flaw-can-publish-inco-1e4c1f.md)
 - [CVE-2026-139554: Linux Kernel AMDGPU User-Queue Reads WPTR from Wrong Buffer Offset](informational/cve-2026-139554-linux-kernel-amdgpu-user-queue-reads-wptr-from-w-83189b.md)
 - [CVE-2026-139558: Linux Kernel Scheduler Tracepoint Re-entrancy Can Trigger a Kernel Stack Overflow](informational/cve-2026-139558-linux-kernel-scheduler-tracepoint-re-entrancy-ca-2440b0.md)
+- [CVE-2026-139605: Linux BPF Optimizer Flaw Can Corrupt Indirect Jump Tables](informational/cve-2026-139605-linux-bpf-optimizer-flaw-can-corrupt-indirect-ju-e19013.md)
 - [CVE-2026-139637: Linux sh-sci UART Driver Fixes Incomplete Probe Cleanup](informational/cve-2026-139637-linux-sh-sci-uart-driver-fixes-incomplete-probe--ba7a0d.md)
 - [CVE-2026-139643: Linux mlx5 RDMA Steering Anchor Use-After-Free](informational/cve-2026-139643-linux-mlx5-rdma-steering-anchor-use-after-free-dbddd3.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
