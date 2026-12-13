@@ -341,6 +341,7 @@
 - [CVE-2026-141754؛ نوع‌اشتباهی در V8 و خطر اجرای کد در Chrome](high/cve-2026-141754-v8-chrome-170887.md)
 - [CVE-2026-141757؛ اجرای کد از راه دور در Google Chrome](high/cve-2026-141757-google-chrome-8d01db.md)
 - [CVE-2026-141758؛ آسیب‌پذیری use after free در Blink و Google Chrome](high/cve-2026-141758-use-after-free-blink-google-chrome-57f762.md)
+- [CVE-2026-141759؛ سرریز بافر Skia در Google Chrome](high/cve-2026-141759-skia-google-chrome-79e1a0.md)
 - [CVE-2026-141760: نوشتن خارج از محدوده در Loader مرورگر Chrome پیش از 158.0.8127.107](high/cve-2026-141760-loader-chrome-158-0-8127-107-780246.md)
 - [CVE-2026-141761؛ سرریز بافر WebCodecs در Google Chrome](high/cve-2026-141761-webcodecs-google-chrome-4d2c38.md)
 - [CVE-2026-141765؛ اجرای کد از راه دور در Forms مرورگر Google Chrome](high/cve-2026-141765-forms-google-chrome-4f7063.md)
