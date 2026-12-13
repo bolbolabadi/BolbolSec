@@ -129,6 +129,7 @@
 - [CVE-2026-129191؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-129191-microsoft-office-word-820ff9.md)
 - [CVE-2026-129198: آسیب‌پذیری use-after-free در سرویس Connected User Experiences and Telemetry ویندوز](high/cve-2026-129198-use-after-free-connected-user-experiences-and-te-f62bad.md)
 - [CVE-2026-129198؛ مسیر ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-129198-windows-connected-user-experiences-and-telemetry-5544f6.md)
+- [CVE-2026-129205: خطای double free در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-129205-double-free-microsoft-office-word-48e0d4.md)
 - [CVE-2026-129207؛ سرریز بافر در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-129207-microsoft-office-word-1a5184.md)
 - [CVE-2026-129207؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-129207-microsoft-office-word-e95a21.md)
 - [CVE-2026-129208؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-129208-microsoft-office-excel-f6dccc.md)
