@@ -333,6 +333,7 @@
 - [CVE-2026-141746؛ اجرای کد از راه دور در DOM مرورگر Google Chrome](high/cve-2026-141746-dom-google-chrome-8bf1a7.md)
 - [CVE-2026-141748: اشتباه نوع‌گماشتی در موتور V8 مرورگر Google Chrome](high/cve-2026-141748-v8-google-chrome-11bf54.md)
 - [CVE-2026-141749؛ اجرای کد در sandbox مرورگر Chrome با اشتباه نوع داده در V8](high/cve-2026-141749-sandbox-chrome-v8-33330b.md)
+- [CVE-2026-141750؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141750-sandbox-google-chrome-13d096.md)
 - [CVE-2026-141752؛ اجرای کد در sandbox مرورگر Google Chrome از مسیر Forms](high/cve-2026-141752-sandbox-google-chrome-forms-1cf3bd.md)
 - [CVE-2026-141754؛ نوع‌اشتباهی در V8 و خطر اجرای کد در Chrome](high/cve-2026-141754-v8-chrome-170887.md)
 - [CVE-2026-141757؛ اجرای کد از راه دور در Google Chrome](high/cve-2026-141757-google-chrome-8d01db.md)
