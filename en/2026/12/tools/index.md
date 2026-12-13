@@ -26,6 +26,7 @@ Tools
 - [cookiescanner: Inspect Cookie Security Attributes Across Multiple Websites](informational/cookiescanner-inspect-cookie-security-attributes-across-multiple-aca2d1.md)
 - [CVE-2020-11932 Exposes LUKS Passphrases in Ubuntu Server Installer Artifacts](informational/cve-2020-11932-exposes-luks-passphrases-in-ubuntu-server-install-6501e7.md)
 - [Decepticon Review: Autonomous Red Team Agent with Local Orchestration](informational/decepticon-review-autonomous-red-team-agent-with-local-orchestra-d46136.md)
+- [DiagTrackEoP: Abusing SeImpersonate Through DiagTrack RPC](informational/diagtrackeop-abusing-seimpersonate-through-diagtrack-rpc-175bd9.md)
 - [dnSpy Under the Microscope: A Reverse-Engineering Tool, Not a Vulnerability — and Why That Distinction Matters](informational/dnspy-under-the-microscope-a-reverse-engineering-tool-not-a-vuln-4ac7d4.md)
 - [Dwarf: A Cross-Platform Debugger for Frida-Powered Reverse Engineering](informational/dwarf-a-cross-platform-debugger-for-frida-powered-reverse-engine-8a41b1.md)
 - [Elevate-System-Trusted-BOF: Cobalt Strike Windows Privilege Escalation](informational/elevate-system-trusted-bof-cobalt-strike-windows-privilege-escal-c8978b.md)
