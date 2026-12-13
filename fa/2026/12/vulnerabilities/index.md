@@ -348,6 +348,7 @@
 - [CVE-2026-141705؛ اجرای کد از راه دور در Chrome پیش از 158.0.8127.107](high/cve-2026-141705-chrome-158-0-8127-107-be66b8.md)
 - [CVE-2026-141709؛ اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML دست‌کاری‌شده](high/cve-2026-141709-sandbox-chrome-html-0eae66.md)
 - [CVE-2026-141712؛ آسیب‌پذیری Use after free در قابلیت Accessibility مرورگر Google Chrome](high/cve-2026-141712-use-after-free-accessibility-google-chrome-5aa8df.md)
+- [CVE-2026-141715؛ اجرای کد در sandbox مرورگر Chrome پیش از 158.0.8127.107](high/cve-2026-141715-sandbox-chrome-158-0-8127-107-eb6ad4.md)
 - [CVE-2026-141717؛ اجرای کد از راه دور در Google Chrome با صفحه HTML دست‌کاری‌شده](high/cve-2026-141717-google-chrome-html-29ba70.md)
 - [CVE-2026-141721؛ اجرای کد در sandbox مرورگر Chrome پیش از 158.0.8127.107](high/cve-2026-141721-sandbox-chrome-158-0-8127-107-dbd333.md)
 - [CVE-2026-141727؛ اجرای کد در sandbox مرورگر Google Chrome از مسیر صفحات HTML](high/cve-2026-141727-sandbox-google-chrome-html-49bc1c.md)
