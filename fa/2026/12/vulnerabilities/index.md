@@ -307,6 +307,7 @@
 - [CVE-2026-140167: آسیب‌پذیری Use-After-Free در Annotations پکت‌های Adobe Acrobat Reader DC](high/cve-2026-140167-use-after-free-annotations-adobe-acrobat-reader--50a8e6.md)
 - [CVE-2026-140185 — اشکال Use After Free در Adobe Acrobat Reader و اجرای کد دلخواه](high/cve-2026-140185-use-after-free-adobe-acrobat-reader-582ebf.md)
 - [CVE-2026-140195: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140195-adobe-acrobat-reader-935adc.md)
+- [CVE-2026-140198؛ نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140198-adobe-acrobat-reader-4fa278.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
 - [CVE-2026-140248: فرار از ریشهٔ استخراج در node-tar با ترکیب دو سمبلیک لینک](high/cve-2026-140248-node-tar-e1d13b.md)
