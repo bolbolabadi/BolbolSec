@@ -145,6 +145,7 @@ Vulnerabilities
 - [CVE-2026-144501: Hermine JSON Import Flaw Enables Administrative Database Tampering](high/cve-2026-144501-hermine-json-import-flaw-enables-administrative--b8b76e.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-144590: adm-zip Malformed Archives Can Crash Node.js Processes](high/cve-2026-144590-adm-zip-malformed-archives-can-crash-node-js-pro-7cedfe.md)
+- [CVE-2026-144886: Public Exploit Targets SQL Injection in Kinkando Dormitory-Management-System Registration](high/cve-2026-144886-public-exploit-targets-sql-injection-in-kinkando-2c9ba3.md)
 - [CVE-2026-145020: SiYuan TLS Enforcement Bypass Exposes Workspace Access Codes](high/cve-2026-145020-siyuan-tls-enforcement-bypass-exposes-workspace--9edff9.md)
 - [CVE-2026-145043: Missing Authorization in Stoatchat Lets Authenticated Users Bypass Server Moderation](high/cve-2026-145043-missing-authorization-in-stoatchat-lets-authenti-846965.md)
 - [CVE-2026-145153: LangChain4j Embedding Store Metadata Filter Injection Affects Five Vector Backends](high/cve-2026-145153-langchain4j-embedding-store-metadata-filter-inje-8136d0.md)
