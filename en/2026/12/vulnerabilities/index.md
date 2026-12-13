@@ -686,6 +686,7 @@ Vulnerabilities
 - [CVE-2026-138988: Stale OF Clock Provider in Linux Kernel Marvell MMP Camera Driver](informational/cve-2026-138988-stale-of-clock-provider-in-linux-kernel-marvell--ac3a19.md)
 - [CVE-2026-139006: Linux Kernel md/raid5 Error-Path Memory Leak Leaves extra_page Allocations Unfreed](informational/cve-2026-139006-linux-kernel-md-raid5-error-path-memory-leak-lea-5b9a64.md)
 - [CVE-2026-139011: Linux Kernel libata Flaw Can Release SATA Host Resources Twice](informational/cve-2026-139011-linux-kernel-libata-flaw-can-release-sata-host-r-5f7942.md)
+- [CVE-2026-139016: Linux dm vdo indexer out-of-bounds write via corrupted delta-list sizes](informational/cve-2026-139016-linux-dm-vdo-indexer-out-of-bounds-write-via-cor-2af3d7.md)
 - [CVE-2026-139020: Linux kernel gfs2 driver fails to reject out-of-range inode sizes](informational/cve-2026-139020-linux-kernel-gfs2-driver-fails-to-reject-out-of--21f02b.md)
 - [CVE-2026-139050: Linux Kernel ndfc Driver Mapping Leak](informational/cve-2026-139050-linux-kernel-ndfc-driver-mapping-leak-9942ec.md)
 - [CVE-2026-139063: Linux remoteproc ELF Loader Contains an Out-of-Bounds Read](informational/cve-2026-139063-linux-remoteproc-elf-loader-contains-an-out-of-b-2ae72e.md)
