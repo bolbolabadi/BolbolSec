@@ -184,6 +184,7 @@
 - [CVE-2026-137950؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Nks](high/cve-2026-137950-nks-e730aa.md)
 - [CVE-2026-138017؛ تزریق کد در Adobe Acrobat Reader و خطر اجرای کد هنگام باز کردن فایل مخرب](high/cve-2026-138017-adobe-acrobat-reader-98f8a5.md)
 - [CVE-2026-138022: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-138022-adobe-acrobat-reader-3e21d2.md)
+- [CVE-2026-138022؛ نوشتن خارج از محدوده هنگام پردازش قلم در Adobe Acrobat Reader DC](high/cve-2026-138022-adobe-acrobat-reader-dc-825b7c.md)
 - [CVE-2026-138057؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Jeg Kit for Elementor](high/cve-2026-138057-jeg-kit-for-elementor-ab6072.md)
 - [CVE-2026-138111؛ کنترل سطح‌بندی دسترسی در Armur-Ai Pentest-Swarm-AI](high/cve-2026-138111-armur-ai-pentest-swarm-ai-eb8c75.md)
 - [CVE-2026-138123؛ تحلیل اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه MailUp](high/cve-2026-138123-mailup-d07e10.md)
