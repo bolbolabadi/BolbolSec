@@ -32,6 +32,7 @@
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
 - [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
 - [CVE-2026-122539؛ بررسی سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-01726d.md)
+- [CVE-2026-122683؛ افشای اطلاعات محلی در Windows COM+ Event System Service](high/cve-2026-122683-windows-com-event-system-service-d29cfd.md)
 - [بررسی CVE-2026-122696؛ سرریز بافر روی heap در Windows Audio Service](high/cve-2026-122696-heap-windows-audio-service-55fb5c.md)
 - [CVE-2026-122709؛ ارتقای سطح دسترسی محلی در Windows Media](high/cve-2026-122709-windows-media-1ce9c2.md)
 - [CVE-2026-122854؛ ارتقای امتیازات محلی در Windows Autopilot](high/cve-2026-122854-windows-autopilot-8c0fea.md)
