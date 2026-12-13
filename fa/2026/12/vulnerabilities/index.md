@@ -72,6 +72,7 @@
 - [CVE-2026-125092: دور زدن کنترل دسترسی در Kong Gateway Enterprise و Kong AI Gateway با URI fragment](high/cve-2026-125092-kong-gateway-enterprise-kong-ai-gateway-uri-frag-f8b19a.md)
 - [CVE-2026-125141؛ رقابت زمانی TOCTOU در Windows Graphics Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-125141-toctou-windows-graphics-kernel-f1f88d.md)
 - [آسیب‌پذیری CVE-2026-125145 در Windows Media Foundation: سرریز بافر با قابلیت اجرای کد از راه دور](high/cve-2026-125145-windows-media-foundation-547e17.md)
+- [CVE-2026-125153؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-125153-microsoft-office-excel-f996c6.md)
 - [CVE-2026-125458؛ آسیب‌پذیری Use After Free در Windows NetBIOS](high/cve-2026-125458-use-after-free-windows-netbios-a29ec3.md)
 - [CVE-2026-125464؛ سرریز بافر در Windows Performance Counters و خطر اجرای کد از راه دور](high/cve-2026-125464-windows-performance-counters-c209a4.md)
 - [CVE-2026-125471: سرریز بافر Heap در Windows Management Instrumentation و خطر ارتقای امتیازات محلی](high/cve-2026-125471-heap-windows-management-instrumentation-ca74d6.md)
