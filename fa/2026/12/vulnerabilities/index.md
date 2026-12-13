@@ -331,6 +331,7 @@
 - [CVE-2026-141336: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در وب‌هوک PHP Censor و سرقت نشست مدیر](high/cve-2026-141336-php-censor-3a3ae7.md)
 - [CVE-2026-141340؛ تزریق فرمان سیستمعامل در dRep با نام فایل ژنوم](high/cve-2026-141340-drep-29caaf.md)
 - [CVE-2026-141428؛ خطر اجرای اسکریپت در افزونه Essential Real Estate وردپرس](high/cve-2026-141428-essential-real-estate-6ef83d.md)
+- [CVE-2026-141570؛ ارتقای امتیازات محلی در Microsoft Office با آسیب‌پذیری use after free](high/cve-2026-141570-microsoft-office-use-after-free-401778.md)
 - [تحلیل CVE-2026-141575: سرریز بافر مبتنی بر heap در Microsoft Graphics Component](high/cve-2026-141575-heap-microsoft-graphics-component-64669c.md)
 - [CVE-2026-141576؛ سرریز بافر در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141576-microsoft-graphics-component-43f088.md)
 - [CVE-2026-141578: سرریز بافر در مؤلفه گرافیکی مایکروسافت و اجرای کد محلی](high/cve-2026-141578-9e68c3.md)
