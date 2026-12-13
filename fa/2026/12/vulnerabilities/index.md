@@ -1369,6 +1369,7 @@
 - [CVE-2026-141764؛ اجرای کد از راه دور در Blink مرورگر Google Chrome](critical/cve-2026-141764-blink-google-chrome-9b7995.md)
 - [CVE-2026-141766؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141766-sandbox-google-chrome-fd2caa.md)
 - [CVE-2026-141782؛ اجرای کد خارج از sandbox در Google Chrome از مسیر Bluetooth](critical/cve-2026-141782-sandbox-google-chrome-bluetooth-49d666.md)
+- [CVE-2026-141783؛ اجرای کد خارج از sandbox در Extensions مرورگر Google Chrome](critical/cve-2026-141783-sandbox-extensions-google-chrome-ec00f5.md)
 - [CVE-2026-141803؛ نوشتن خارج از محدوده در Dawn و خطر اجرای کد در Google Chrome](critical/cve-2026-141803-dawn-google-chrome-0fa0a4.md)
 - [CVE-2026-141806: نقص سطح‌بندی دسترسی در FileSystem کروم و خطر اجرای کد خارج از sandbox](critical/cve-2026-141806-filesystem-sandbox-243f57.md)
 - [CVE-2026-141809؛ اجرای کد خارج از sandbox در GPU کروم با شدت بحرانی](critical/cve-2026-141809-sandbox-gpu-cd6699.md)
