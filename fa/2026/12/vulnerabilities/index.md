@@ -588,6 +588,7 @@
 - [ارتقای امتیازات محلی در Windows Hyper-V با CVE-2026-125601](high/windows-hyper-v-cve-2026-125601-003cff.md)
 - [ارتقای امتیازات محلی در Windows Installer با CVE-2026-136582](high/windows-installer-cve-2026-136582-defaa9.md)
 - [ارتقای امتیازات محلی در Windows Kernel با CVE-2026-127997](high/windows-kernel-cve-2026-127997-aaf772.md)
+- [ارتقای امتیازات محلی در Windows Print Spooler با CVE-2026-131679](high/windows-print-spooler-cve-2026-131679-03e9d2.md)
 - [ارتقای امتیازات محلی در Windows Push Notification Core با CVE-2026-122479](high/windows-push-notification-core-cve-2026-122479-458068.md)
 - [ارتقای امتیازات محلی در Windows Web Account Manager با CVE-2026-124189](high/windows-web-account-manager-cve-2026-124189-2c9cdb.md)
 - [جعل درخواست میان‌سایتی در WP Posts Carousel: CVE-2026-148761](high/wp-posts-carousel-cve-2026-148761-272c80.md)
