@@ -353,6 +353,7 @@
 - [CVE-2026-141690؛ اجرای کد از راه دور در ویرایشگر Google Chrome](high/cve-2026-141690-google-chrome-223457.md)
 - [CVE-2026-141695؛ اجرای کد از راه دور در sandbox مرورگر Chrome](high/cve-2026-141695-sandbox-chrome-2be4f3.md)
 - [CVE-2026-141697؛ اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML](high/cve-2026-141697-sandbox-chrome-html-fd88fc.md)
+- [CVE-2026-141698؛ اجرای کد در sandbox مرورگر Chrome از طریق صفحه HTML دست‌کاری‌شده](high/cve-2026-141698-sandbox-chrome-html-00a9aa.md)
 - [CVE-2026-141703؛ اجرای کد از راه دور در V8 مرورگر Google Chrome](high/cve-2026-141703-v8-google-chrome-cac272.md)
 - [CVE-2026-141705؛ اجرای کد از راه دور در Chrome پیش از 158.0.8127.107](high/cve-2026-141705-chrome-158-0-8127-107-be66b8.md)
 - [CVE-2026-141708؛ اجرای کد در Google Chrome از راه صفحه HTML مخرب](high/cve-2026-141708-google-chrome-html-ba3ea3.md)
