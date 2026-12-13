@@ -50,6 +50,7 @@
 - [CVE-2026-123422؛ جعل طبقه‌بندی اطلاعات در DCS for Windows](high/cve-2026-123422-dcs-for-windows-3f54e4.md)
 - [CVE-2026-123780؛ کنترل‌نشدن حافظه در سرور‌های TLS و DTLS مبتنی بر OpenSSL](high/cve-2026-123780-tls-dtls-openssl-98e364.md)
 - [ارتقای امتیازات محلی در CVE-2026-124103؛ خطر Use after free در Windows Network Setup Service](high/cve-2026-124103-use-after-free-windows-network-setup-service-07b9ab.md)
+- [CVE-2026-124107؛ ارتقای امتیازات محلی در Windows Camera Frame Server](high/cve-2026-124107-windows-camera-frame-server-b19971.md)
 - [CVE-2026-124119: خواندن خارج از محدوده حافظه در Windows Search و مسیر ارتقای امتیازات محلی](high/cve-2026-124119-windows-search-2f40e6.md)
 - [CVE-2026-124129؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-124129-windows-biometric-service-0fea5d.md)
 - [CVE-2026-124169: آسیب‌پذیری ارتقای امتیازات محلی در Windows Sensor Data Service](high/cve-2026-124169-windows-sensor-data-service-ea0750.md)
