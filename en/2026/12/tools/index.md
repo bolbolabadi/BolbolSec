@@ -20,6 +20,7 @@ Tools
 - [adit Review: Read-Only Active Directory Reconnaissance and Audit over ADWS](informational/adit-review-read-only-active-directory-reconnaissance-and-audit--cbc4fb.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
+- [Claude-BugHunter: Assessing the Unverified Claude Exploit Allegation](informational/claude-bughunter-assessing-the-unverified-claude-exploit-allegat-a7afb5.md)
 - [CodeFlow Review: Browser-Based Architecture Mapping and Local Code Analysis](informational/codeflow-review-browser-based-architecture-mapping-and-local-cod-6d25ad.md)
 - [CodeFlow Security Review: Architecture Visualization Tool Without a Confirmed Vulnerability](informational/codeflow-security-review-architecture-visualization-tool-without-374758.md)
 - [cookiescanner: An Open-Source Utility for Auditing Cookie Security Attributes Across Multiple Hosts](informational/cookiescanner-an-open-source-utility-for-auditing-cookie-securit-d2c111.md)
