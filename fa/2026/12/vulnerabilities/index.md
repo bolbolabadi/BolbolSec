@@ -337,6 +337,7 @@
 - [آسیب‌پذیری CVE-2026-141664 در Microsoft Office Word؛ آزادسازی مضاعف حافظه با امکان اجرای کد از راه دور](high/cve-2026-141664-microsoft-office-word-2c0943.md)
 - [CVE-2026-141680؛ نقص سطح‌بندی دسترسی SiteIsolation در Google Chrome](high/cve-2026-141680-siteisolation-google-chrome-584f77.md)
 - [CVE-2026-141689؛ سرریز بافر IndexedDB و فراتر از sandbox در Google Chrome](high/cve-2026-141689-indexeddb-sandbox-google-chrome-848fa9.md)
+- [CVE-2026-141690؛ اجرای کد از راه دور در ویرایشگر Google Chrome](high/cve-2026-141690-google-chrome-223457.md)
 - [CVE-2026-141697؛ اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML](high/cve-2026-141697-sandbox-chrome-html-fd88fc.md)
 - [CVE-2026-141705؛ اجرای کد از راه دور در Chrome پیش از 158.0.8127.107](high/cve-2026-141705-chrome-158-0-8127-107-be66b8.md)
 - [CVE-2026-141717؛ اجرای کد از راه دور در Google Chrome با صفحه HTML دست‌کاری‌شده](high/cve-2026-141717-google-chrome-html-29ba70.md)
