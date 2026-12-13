@@ -328,6 +328,7 @@
 - [آسیب‌پذیری CVE-2026-141664 در Microsoft Office Word؛ آزادسازی مضاعف حافظه با امکان اجرای کد از راه دور](high/cve-2026-141664-microsoft-office-word-2c0943.md)
 - [CVE-2026-141738؛ اجرای کد خارج از سندباکس در Google Chrome](high/cve-2026-141738-google-chrome-e6e49a.md)
 - [CVE-2026-141743؛ اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML](high/cve-2026-141743-sandbox-chrome-html-c484ba.md)
+- [CVE-2026-141746؛ اجرای کد از راه دور در DOM مرورگر Google Chrome](high/cve-2026-141746-dom-google-chrome-8bf1a7.md)
 - [CVE-2026-141748: اشتباه نوع‌گماشتی در موتور V8 مرورگر Google Chrome](high/cve-2026-141748-v8-google-chrome-11bf54.md)
 - [CVE-2026-141749؛ اجرای کد در sandbox مرورگر Chrome با اشتباه نوع داده در V8](high/cve-2026-141749-sandbox-chrome-v8-33330b.md)
 - [CVE-2026-141752؛ اجرای کد در sandbox مرورگر Google Chrome از مسیر Forms](high/cve-2026-141752-sandbox-google-chrome-forms-1cf3bd.md)
