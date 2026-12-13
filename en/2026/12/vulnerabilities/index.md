@@ -534,6 +534,7 @@ Vulnerabilities
 - [CVE-2026-99916: Linux Kernel Page-Cache Flaw Can Expose Stale File Data](medium/cve-2026-99916-linux-kernel-page-cache-flaw-can-expose-stale-fil-5054be.md)
 - [CVE-2026-99930: Linux Kernel Commit-Charge Leak on Failed MAP_FIXED mmap Lets Local Users Skew Global Accounting](medium/cve-2026-99930-linux-kernel-commit-charge-leak-on-failed-map-fix-01a231.md)
 - [DPDK vhost-crypto TOCTOU Flaw Enables Guest-Triggered Out-of-Bounds Write](medium/dpdk-vhost-crypto-toctou-flaw-enables-guest-triggered-out-of-bou-e82e7c.md)
+- [Google’s 2027 Chrome Trust Change: Sites Using P-256 Intermediate Certificates Need to Prepare](medium/google-s-2027-chrome-trust-change-sites-using-p-256-intermediate-a836f7.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
