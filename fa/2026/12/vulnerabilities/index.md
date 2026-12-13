@@ -415,6 +415,7 @@
 - [CVE-2026-81143؛ نقص احراز هویت در Dell Secure Connect Gateway Virtual Edition](high/cve-2026-81143-dell-secure-connect-gateway-virtual-edition-e8ff7c.md)
 - [CVE-2026-82687؛ پیام MMS می‌تواند موتور تحلیل ترافیک را از کار بیندازد](high/cve-2026-82687-mms-4b9b15.md)
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
+- [CVE-2026-85710؛ دور زدن کنترل دسترسی در middleware-if-unless نسخه 1.6.0](high/cve-2026-85710-middleware-if-unless-1-6-0-ffb798.md)
 - [CVE-2026-88913؛ خطر اجرای کد از راه دور در Autodesk Fusion](high/cve-2026-88913-autodesk-fusion-f62f40.md)
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
 - [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
