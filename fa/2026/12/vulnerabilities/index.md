@@ -122,6 +122,7 @@
 - [CVE-2026-129210: خواندن خارج از محدوده حافظه در Excel و خطر اجرای کد از راه دور](high/cve-2026-129210-excel-9dbf38.md)
 - [CVE-2026-129214؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-129214-use-after-free-microsoft-office-excel-a6353d.md)
 - [CVE-2026-129974؛ شکست مرز فضای نام در Apache Polaris هنگام تغییر نام جدول](high/cve-2026-129974-apache-polaris-7887d0.md)
+- [CVE-2026-130101؛ خطر اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130101-microsoft-office-word-5157c2.md)
 - [CVE-2026-130102؛ خطر اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130102-microsoft-office-excel-37c574.md)
 - [CVE-2026-130105؛ اجرای کد از راه دور با باز‌کردن سند Word](high/cve-2026-130105-word-67c68e.md)
 - [CVE-2026-130108؛ بررسی سرریز بافر در Microsoft Office Word](high/cve-2026-130108-microsoft-office-word-b8b66e.md)
