@@ -1404,6 +1404,7 @@
 - [CVE-2026-141685؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141685-sandbox-google-chrome-f13b60.md)
 - [CVE-2026-141700؛ اجرای کد خارج از sandbox در Google Chrome پیش از 158.0.8127.107](critical/cve-2026-141700-sandbox-google-chrome-158-0-8127-107-528cff.md)
 - [CVE-2026-141701 — اجرای کد از راه دور در Chrome از راه یک باگ حافظه](critical/cve-2026-141701-chrome-f355ca.md)
+- [CVE-2026-141710؛ اجرای کد خارج از سندباکس در Google Chrome روی Windows](critical/cve-2026-141710-google-chrome-windows-7344bc.md)
 - [CVE-2026-141725: خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141725-sandbox-google-chrome-2e2855.md)
 - [CVE-2026-141736؛ سرریز بافر ANGLE در Google Chrome و خطر اجرای کد خارج از سندباکس](critical/cve-2026-141736-angle-google-chrome-5d5808.md)
 - [CVE-2026-141741؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141741-sandbox-google-chrome-2b57d0.md)
