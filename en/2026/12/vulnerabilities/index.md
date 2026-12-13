@@ -36,6 +36,7 @@ Vulnerabilities
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
 - [CVE-2026-128000: Windows Kernel Race Condition Opens Door to Local Privilege Escalation](high/cve-2026-128000-windows-kernel-race-condition-opens-door-to-loca-68c282.md)
 - [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
+- [CVE-2026-128877: Authenticated SSRF in IBM Langflow OSS Can Leak Secrets](high/cve-2026-128877-authenticated-ssrf-in-ibm-langflow-oss-can-leak--b8368d.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129207: Stack-Based Buffer Overflow Reported in Microsoft Office Word](high/cve-2026-129207-stack-based-buffer-overflow-reported-in-microsof-3d89dd.md)
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
