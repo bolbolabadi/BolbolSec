@@ -484,6 +484,7 @@ Vulnerabilities
 - [CVE-2026-145664: pyLoad XDCC Downloader SSRF Enables Internal Network Probing](medium/cve-2026-145664-pyload-xdcc-downloader-ssrf-enables-internal-net-2e71be.md)
 - [CVE-2026-145665: pyLoad Decompression Bomb Can Exhaust Disk Space](medium/cve-2026-145665-pyload-decompression-bomb-can-exhaust-disk-space-ef6b92.md)
 - [CVE-2026-145666: pyLoad SafeAiaChaser SSRF Guard Bypass](medium/cve-2026-145666-pyload-safeaiachaser-ssrf-guard-bypass-829fd9.md)
+- [CVE-2026-145790: pgAdmin 4 Shared-Server Password Disclosure via SSH Tunnel](medium/cve-2026-145790-pgadmin-4-shared-server-password-disclosure-via--32fb6c.md)
 - [CVE-2026-145821: Path Traversal in Sim Exposes Private Azure Blob Files](medium/cve-2026-145821-path-traversal-in-sim-exposes-private-azure-blob-ea2961.md)
 - [CVE-2026-145877: Remote TR-069 Crash Identified in D-Link DIR-842R5](medium/cve-2026-145877-remote-tr-069-crash-identified-in-d-link-dir-842-88e1b5.md)
 - [CVE-2026-145906: Linux Kernel SCMI i.MX Firmware Response Buffer Overflow](medium/cve-2026-145906-linux-kernel-scmi-i-mx-firmware-response-buffer--087c4b.md)
