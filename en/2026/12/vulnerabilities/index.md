@@ -276,6 +276,7 @@ Vulnerabilities
 - [CVE-2026-135918: Apache Camel’s Shared Kinesis Client Blurs AWS Trust Boundaries](medium/cve-2026-135918-apache-camel-s-shared-kinesis-client-blurs-aws-t-0c2543.md)
 - [CVE-2026-135986: XSS Risk in BdThemes Element Pack Elementor Addons](medium/cve-2026-135986-xss-risk-in-bdthemes-element-pack-elementor-addo-2940c5.md)
 - [CVE-2026-135989: Stored XSS Flaw Discovered in Premium Addons for Elementor WordPress Plugin](medium/cve-2026-135989-stored-xss-flaw-discovered-in-premium-addons-for-a6fde1.md)
+- [CVE-2026-135993: Stored XSS Risk in HolmesPortfolio Forms](medium/cve-2026-135993-stored-xss-risk-in-holmesportfolio-forms-4ec9bc.md)
 - [CVE-2026-135998: Stored XSS Patched in LA-Studio Element Kit for Elementor Plugin](medium/cve-2026-135998-stored-xss-patched-in-la-studio-element-kit-for--a51e25.md)
 - [CVE-2026-136001: Stored XSS in Iqonic Designs Graphina – Charts and Graphs For Elementor](medium/cve-2026-136001-stored-xss-in-iqonic-designs-graphina-charts-and-70e445.md)
 - [CVE-2026-136009: Missing Authorization Flaw in Bold Grid weForms WordPress Plugin](medium/cve-2026-136009-missing-authorization-flaw-in-bold-grid-weforms--22d2de.md)
