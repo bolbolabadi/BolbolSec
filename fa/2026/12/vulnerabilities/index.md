@@ -357,6 +357,7 @@
 - [CVE-2026-141793؛ اشتباه نوع در V8 و خطر اجرای کد در Chrome و Chromium](high/cve-2026-141793-v8-chrome-chromium-31a1d4.md)
 - [CVE-2026-141794؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141794-sandbox-google-chrome-6d32c3.md)
 - [CVE-2026-141795؛ اشتباه نوع در V8 و اجرای کد داخل sandbox مرورگر](high/cve-2026-141795-v8-sandbox-5dff9e.md)
+- [CVE-2026-141797؛ اجرای کد از راه افزونه دست‌کاری‌شده در Google Chrome](high/cve-2026-141797-google-chrome-17837a.md)
 - [CVE-2026-141798: سرریز بافر در موتور V8 کروم پیش از نسخه ۱۵۸.۰.۸۱۲۷.۱۰۷](high/cve-2026-141798-v8-237be3.md)
 - [CVE-2026-141801؛ اجرای کد در sandbox کروم با بارگذاری HTML دست‌کاری‌شده](high/cve-2026-141801-sandbox-html-bbd991.md)
 - [CVE-2026-141808؛ اجرای کد از راه دور در WebXR مرورگر Google Chrome](high/cve-2026-141808-webxr-google-chrome-edcffc.md)
