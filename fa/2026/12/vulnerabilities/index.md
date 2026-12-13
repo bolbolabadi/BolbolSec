@@ -331,6 +331,7 @@
 - [CVE-2026-141738؛ اجرای کد خارج از سندباکس در Google Chrome](high/cve-2026-141738-google-chrome-e6e49a.md)
 - [CVE-2026-141743؛ اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML](high/cve-2026-141743-sandbox-chrome-html-c484ba.md)
 - [CVE-2026-141746؛ اجرای کد از راه دور در DOM مرورگر Google Chrome](high/cve-2026-141746-dom-google-chrome-8bf1a7.md)
+- [CVE-2026-141747: آسیب‌پذیری Use after free در مؤلفه Input مرورگر Google Chrome](high/cve-2026-141747-use-after-free-input-google-chrome-5b8a0c.md)
 - [CVE-2026-141748: اشتباه نوع‌گماشتی در موتور V8 مرورگر Google Chrome](high/cve-2026-141748-v8-google-chrome-11bf54.md)
 - [CVE-2026-141749؛ اجرای کد در sandbox مرورگر Chrome با اشتباه نوع داده در V8](high/cve-2026-141749-sandbox-chrome-v8-33330b.md)
 - [CVE-2026-141750؛ اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-141750-sandbox-google-chrome-13d096.md)
