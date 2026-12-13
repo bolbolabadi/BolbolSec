@@ -123,6 +123,7 @@
 - [CVE-2026-128185؛ آسیب‌پذیری type confusion در درایور UDFS ویندوز](high/cve-2026-128185-type-confusion-udfs-3b5545.md)
 - [CVE-2026-128256؛ سرریز بافر در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-kernel-transaction-manager-92bd07.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
+- [CVE-2026-129191؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-129191-microsoft-office-word-820ff9.md)
 - [CVE-2026-129198: آسیب‌پذیری use-after-free در سرویس Connected User Experiences and Telemetry ویندوز](high/cve-2026-129198-use-after-free-connected-user-experiences-and-te-f62bad.md)
 - [CVE-2026-129198؛ مسیر ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-129198-windows-connected-user-experiences-and-telemetry-5544f6.md)
 - [CVE-2026-129207؛ سرریز بافر در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-129207-microsoft-office-word-1a5184.md)
