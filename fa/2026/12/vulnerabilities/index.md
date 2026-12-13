@@ -596,6 +596,7 @@
 - [CVE-2026-141312؛ نشت گسترده داده‌های کاربری در Zr.Admin.NET به‌خاطر نبود صافی سطح‌بندی دسترسی](medium/cve-2026-141312-zr-admin-net-d95d86.md)
 - [CVE-2026-141319؛ کلید AES ثابت SQLBot و خطر افشای اطلاعات اتصال](medium/cve-2026-141319-aes-sqlbot-da8ab2.md)
 - [CVE-2026-141337: آسیب‌پذیری IDOR بین‌مستاجری در Vereinfacht که رسید‌ها و عکس اعضا را در دسترس باشگاه‌های دیگر می‌گذارد](medium/cve-2026-141337-idor-vereinfacht-bd9dca.md)
+- [CVE-2026-141370؛ دانلود غیرمجاز فایل‌های محدود در Dropfiles](medium/cve-2026-141370-dropfiles-d9a5e0.md)
 - [CVE-2026-141423؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Like Button Rating ♥ LikeBtn وردپرس](medium/cve-2026-141423-like-button-rating-3-likebtn-3f8f71.md)
 - [CVE-2026-141472؛ خواندن خارج از محدودهٔ حافظهٔ هیپ در TLS داخلی Mongoose](medium/cve-2026-141472-tls-mongoose-69836d.md)
 - [CVE-2026-141507: ضعف ColdFusion در خنثی‌سازی CRLF سرآیند‌های HTTP](medium/cve-2026-141507-coldfusion-crlf-http-d1d9a5.md)
