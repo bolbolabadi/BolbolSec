@@ -745,6 +745,7 @@
 - [CVE-2026-149094؛ افشای فایل در CourseLit با پیمایش مسیر SCORM](medium/cve-2026-149094-courselit-scorm-1f183b.md)
 - [CVE-2026-149100؛ افشای ساختار داده‌ها در Lowcoder از مسیر دور زدن سطح‌بندی دسترسی](medium/cve-2026-149100-lowcoder-a8c6a1.md)
 - [CVE-2026-149119: شکست سازوکار حفاظتی در Skill Scanner محصول PrismorSec Prismor](medium/cve-2026-149119-skill-scanner-prismorsec-prismor-60d0a8.md)
+- [CVE-2026-149120؛ از کار افتادن Skill Scanner در getagentseal agentseal](medium/cve-2026-149120-skill-scanner-getagentseal-agentseal-71c7b2.md)
 - [CVE-2026-149162؛ افشای فراداده ترک‌ها در Navidrome از مسیر jukeboxControl](medium/cve-2026-149162-navidrome-jukeboxcontrol-c1f216.md)
 - [CVE-2026-149395 در LibreBooking؛ پیش‌بینی رمز موقت و ضعف نمک‌های رمزنگاری](medium/cve-2026-149395-librebooking-0e3865.md)
 - [CVE-2026-149448؛ تزریق SQL مرتبه‌دوم در NocoDB و خطر خرابی پایدار کوئری‌ها](medium/cve-2026-149448-sql-nocodb-d7a828.md)
