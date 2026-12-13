@@ -226,6 +226,7 @@
 - [CVE-2026-133732؛ تزریق Expression Language در Apache OFBiz و خطر اجرای کد از راه دور](high/cve-2026-133732-expression-language-apache-ofbiz-33fd8f.md)
 - [CVE-2026-134077: سرریز بافر مبتنی بر heap در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134077-heap-microsoft-sql-server-bdac01.md)
 - [CVE-2026-134079؛ سرریز بافر در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134079-sql-server-7563ce.md)
+- [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-051e96.md)
 - [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-bee6e8.md)
 - [CVE-2026-134139؛ تزریق SQL محلی در SQL Server و خطر ارتقای امتیازات](high/cve-2026-134139-sql-sql-server-5cb164.md)
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
