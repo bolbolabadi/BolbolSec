@@ -129,6 +129,7 @@
 - [CVE-2026-130612؛ خطر تزریق در URI پویای Apache Camel Core](high/cve-2026-130612-uri-apache-camel-core-57c1aa.md)
 - [CVE-2026-130620؛ تزریق شیء در Zephyr Project Manager و خطر بهره‌برداری از راه شبکه](high/cve-2026-130620-zephyr-project-manager-a2147d.md)
 - [CVE-2026-131659؛ تحلیل خطر اجرای کد محلی در Microsoft Office Word](high/cve-2026-131659-microsoft-office-word-337ff5.md)
+- [CVE-2026-131672؛ ارتقای امتیازات محلی در Windows ReFS Deduplication Service](high/cve-2026-131672-windows-refs-deduplication-service-4e44c0.md)
 - [CVE-2026-131683: ارتقای امتیازات محلی از راه «استفاده پس از آزادسازی» در Print Spooler ویندوز](high/cve-2026-131683-print-spooler-d68a90.md)
 - [CVE-2026-132095؛ نشت توکن dotCMS می‌تواند به دسترسی خواندن و نوشتن WebDAV منجر شود](high/cve-2026-132095-dotcms-webdav-17ec6e.md)
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
