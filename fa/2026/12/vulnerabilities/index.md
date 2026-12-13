@@ -136,6 +136,7 @@
 - [CVE-2026-130096؛ سرریز بافر پشته‌ای در Microsoft Office Excel با احتمال اجرای کد از راه دور](high/cve-2026-130096-microsoft-office-excel-d2feb5.md)
 - [CVE-2026-130101؛ خطر اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130101-microsoft-office-word-5157c2.md)
 - [CVE-2026-130102؛ خطر اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130102-microsoft-office-excel-37c574.md)
+- [CVE-2026-130103؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130103-microsoft-office-word-2d3050.md)
 - [CVE-2026-130105؛ اجرای کد از راه دور با باز‌کردن سند Word](high/cve-2026-130105-word-67c68e.md)
 - [CVE-2026-130106؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130106-microsoft-office-word-01aedf.md)
 - [CVE-2026-130107؛ سرریز بافر heap در Microsoft Office Word با امکان اجرای کد از راه دور](high/cve-2026-130107-heap-microsoft-office-word-6d3df5.md)
