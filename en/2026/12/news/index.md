@@ -449,6 +449,7 @@ News
 - [The First 48 Hours After a Vulnerability Report: A SaaS Startup Playbook](informational/the-first-48-hours-after-a-vulnerability-report-a-saas-startup-p-4699fd.md)
 - [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
+- [Windows 11 Boot Failures Linked to Legacy Optical-Drive Driver](informational/windows-11-boot-failures-linked-to-legacy-optical-drive-driver-1c37c4.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
 - [Zscaler Expands Zero-Trust Platform to Cover AI Agents, Models, and Audio Threats](informational/zscaler-expands-zero-trust-platform-to-cover-ai-agents-models-an-fcbf90.md)
 
