@@ -161,6 +161,7 @@
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
 - [CVE-2026-136546؛ اجرای اسکریپت ذخیره‌شده در افزونه WP-HTML-Compression](high/cve-2026-136546-wp-html-compression-7831b0.md)
 - [CVE-2026-136573؛ ارتقای امتیازات محلی در Microsoft Visual Studio](high/cve-2026-136573-microsoft-visual-studio-0e7bd1.md)
+- [CVE-2026-136574؛ خطای double free و ارتقای امتیازات محلی در Microsoft Visual Studio](high/cve-2026-136574-double-free-microsoft-visual-studio-7bdba7.md)
 - [CVE-2026-136575؛ رقابت TOCTOU و ارتقای امتیازات محلی در Visual Studio](high/cve-2026-136575-toctou-visual-studio-2721d9.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
 - [آسیب‌پذیری CVE-2026-136612 در Kiali؛ سرقت توکن ServiceAccount فقط با یک درخواست](high/cve-2026-136612-kiali-serviceaccount-342fae.md)
