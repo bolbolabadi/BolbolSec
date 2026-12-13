@@ -60,6 +60,7 @@
 - [CVE-2026-124107؛ ارتقای امتیازات محلی در Windows Camera Frame Server](high/cve-2026-124107-windows-camera-frame-server-b19971.md)
 - [CVE-2026-124119: خواندن خارج از محدوده حافظه در Windows Search و مسیر ارتقای امتیازات محلی](high/cve-2026-124119-windows-search-2f40e6.md)
 - [CVE-2026-124129؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-124129-windows-biometric-service-0fea5d.md)
+- [CVE-2026-124139؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-124139-microsoft-office-excel-2618e8.md)
 - [CVE-2026-124169: آسیب‌پذیری ارتقای امتیازات محلی در Windows Sensor Data Service](high/cve-2026-124169-windows-sensor-data-service-ea0750.md)
 - [CVE-2026-124186: مسیر محلی ارتقای امتیازات در Windows Performance Logs and Alerts Service](high/cve-2026-124186-windows-performance-logs-and-alerts-service-426b1d.md)
 - [CVE-2026-124202؛ بررسی سرریز بافر در Windows Fast FAT Driver](high/cve-2026-124202-windows-fast-fat-driver-184029.md)
