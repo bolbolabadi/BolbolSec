@@ -257,6 +257,7 @@ News
 - [AI-Assisted AppSec Harnesses Need a Maintenance Plan Before They Scale](informational/ai-assisted-appsec-harnesses-need-a-maintenance-plan-before-they-7a9a8f.md)
 - [AI-Assisted Intrusion Campaign Breaches ISP Linux Systems and Exposes Subscriber Records](informational/ai-assisted-intrusion-campaign-breaches-isp-linux-systems-and-ex-76da76.md)
 - [AI Frontier Models Press Post-Quantum Cryptography Into the Spotlight: What the CISA–NSA Warning Actually Changes](informational/ai-frontier-models-press-post-quantum-cryptography-into-the-spot-7849c8.md)
+- [AI Security Requires Business Questions, Not Technology Assumptions](informational/ai-security-requires-business-questions-not-technology-assumptio-1625f7.md)
 - [AI Security Tooling Faces New Trust Boundaries: Prompt Injection, Autonomous Attackers, and MCP Testing Gaps](informational/ai-security-tooling-faces-new-trust-boundaries-prompt-injection--93b5a0.md)
 - [American Bar Association Turns Attention to AI-Driven Cyber Threats as Sector-Wide Concern Grows](informational/american-bar-association-turns-attention-to-ai-driven-cyber-thre-c6bc97.md)
 - [Anatomy of an Empty OSV Bulletin: CGA-JP76-HPQ9-73PG Offers No Vulnerability Signal](informational/anatomy-of-an-empty-osv-bulletin-cga-jp76-hpq9-73pg-offers-no-vu-a55974.md)
