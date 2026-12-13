@@ -42,6 +42,7 @@ Vulnerabilities
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
 - [CVE-2026-130137: High-Severity Code Execution Flaw in Microsoft Office Excel](high/cve-2026-130137-high-severity-code-execution-flaw-in-microsoft-o-2c4b2c.md)
+- [CVE-2026-130146: High-Severity Heap Overflow Enables Network-Based Code Execution in Microsoft Excel](high/cve-2026-130146-high-severity-heap-overflow-enables-network-base-a4a9d9.md)
 - [CVE-2026-130222: Microsoft Office Word Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-130222-microsoft-office-word-use-after-free-vulnerabili-ad3a71.md)
 - [CVE-2026-130241: Use-After-Free Memory-Safety Flaw in Microsoft Office Excel Enables Local Code Execution](high/cve-2026-130241-use-after-free-memory-safety-flaw-in-microsoft-o-be5990.md)
 - [CVE-2026-130245: Heap-Based Buffer Overflow in Microsoft Office Word Enables Remote Code Execution](high/cve-2026-130245-heap-based-buffer-overflow-in-microsoft-office-w-c0365d.md)
