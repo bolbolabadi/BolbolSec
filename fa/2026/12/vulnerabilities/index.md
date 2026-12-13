@@ -539,6 +539,7 @@
 - [CVE-2026-147320؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در WP Event Aggregator](high/cve-2026-147320-wp-event-aggregator-96ee7e.md)
 - [CVE-2026-147388؛ جعل مبدأ در Psono Client و خطر جعل درخواست‌های passkey](high/cve-2026-147388-psono-client-passkey-d7f143.md)
 - [CVE-2026-147393: ره‌گیری callback در Psono App for Android](high/cve-2026-147393-callback-psono-app-for-android-4f621a.md)
+- [CVE-2026-147582؛ اختلال گسترده در خوشه‌های Sharded MongoDB Server](high/cve-2026-147582-sharded-mongodb-server-5ad956.md)
 - [CVE-2026-147820؛ حذف غیرمجاز فایل‌ها در chibisafe به‌دلیل نبود کنترل مالکیت](high/cve-2026-147820-chibisafe-8d491d.md)
 - [CVE-2026-148718: انکار سرویس در بسته plist npm با یک فایل چند ده کیلوبایتی](high/cve-2026-148718-plist-npm-2ddebb.md)
 - [CVE-2026-148745؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Cozmoslabs Paid Member Subscriptions](high/cve-2026-148745-cozmoslabs-paid-member-subscriptions-e89e00.md)
