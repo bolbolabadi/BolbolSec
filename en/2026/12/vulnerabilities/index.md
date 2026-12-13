@@ -91,6 +91,7 @@ Vulnerabilities
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-139877: SQL Injection in mysql2 Under NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-injection-in-mysql2-under-no-backslash-escap-253131.md)
 - [CVE-2026-139878: Integer Overflow in Cykooz fast_image_resize Enables Out-of-Bounds Image Access](high/cve-2026-139878-integer-overflow-in-cykooz-fast-image-resize-ena-91c015.md)
+- [CVE-2026-139930: Local Authorization Bypass in Visual Studio Code](high/cve-2026-139930-local-authorization-bypass-in-visual-studio-code-ec9f7a.md)
 - [CVE-2026-139989: Jinja2 Template Injection Enables RCE in languagemodels 1.0.0](high/cve-2026-139989-jinja2-template-injection-enables-rce-in-languag-74a2f5.md)
 - [CVE-2026-139998: React Router Polynomial-Time ReDoS Enables Remote Denial of Service](high/cve-2026-139998-react-router-polynomial-time-redos-enables-remot-b67653.md)
 - [CVE-2026-140002 and CVE-2026-140015: websocket-driver Memory Exhaustion Enables Remote Denial of Service](high/cve-2026-140002-and-cve-2026-140015-websocket-driver-memory-exha-602149.md)
