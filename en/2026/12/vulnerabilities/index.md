@@ -847,6 +847,7 @@ Vulnerabilities
 - [CVE-2026-58931: Silent Confused Deputy in Android MmsProvider Lets Local Attackers Tamper with MMS Data](high/cve-2026-58931-silent-confused-deputy-in-android-mmsprovider-let-e5bcf2.md)
 - [CVE-2026-58932: Confused-Deputy Permission Bypass in WifiServiceImpl.java — A Local Privilege-Escalation Risk Worth Watching](high/cve-2026-58932-confused-deputy-permission-bypass-in-wifiservicei-a67dac.md)
 - [CVE-2026-58947: Android Telephony Permission Bypass Enables Local Privilege Escalation](high/cve-2026-58947-android-telephony-permission-bypass-enables-local-c33f28.md)
+- [CVE-2026-58948: Local Permission Bypass in getAdnRecordsInEf](high/cve-2026-58948-local-permission-bypass-in-getadnrecordsinef-c3221d.md)
 - [CVE-2026-58950: Local Privilege Escalation via Permission-Check Race Condition](high/cve-2026-58950-local-privilege-escalation-via-permission-check-r-ba1926.md)
 - [CVE-2026-59034: Heap Out-of-Bounds Read Enables Remote Information Disclosure](high/cve-2026-59034-heap-out-of-bounds-read-enables-remote-informatio-294c01.md)
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
