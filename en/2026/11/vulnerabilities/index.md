@@ -18,6 +18,7 @@ Vulnerabilities
 - [CVE-2026-138345: YSoft SAFEQ Cloud PC Client Leaves ProgramData Folder Open to All Local Users](high/cve-2026-138345-ysoft-safeq-cloud-pc-client-leaves-programdata-f-0ca5fe.md)
 - [CVE-2026-138444: CHGNet Loads Untrusted Model Files with Code Execution Potential](high/cve-2026-138444-chgnet-loads-untrusted-model-files-with-code-exe-b4a5b7.md)
 - [CVE-2026-139990: Unauthenticated SQL Injection in GLPI Planning](high/cve-2026-139990-unauthenticated-sql-injection-in-glpi-planning-01ecf8.md)
+- [CVE-2026-81060: Dell Secure Connect Gateway Path Traversal Enables Unauthorized Filesystem Access](high/cve-2026-81060-dell-secure-connect-gateway-path-traversal-enable-ab4077.md)
 - [GNU Inetutils FTP Client Zero-Day Enables Command Injection Through Crafted Filenames](high/gnu-inetutils-ftp-client-zero-day-enables-command-injection-thro-f697a3.md)
 - [iTerm2 Crafted-File Flaw Enables Command Execution Through Terminal Output](high/iterm2-crafted-file-flaw-enables-command-execution-through-termi-9915d5.md)
 - [Texas Instruments Speaker Driver Flaw Enables Local Privilege Escalation](high/texas-instruments-speaker-driver-flaw-enables-local-privilege-es-8c8b0f.md)
