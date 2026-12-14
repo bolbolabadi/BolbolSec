@@ -405,6 +405,7 @@
 - [CVE-2026-140011؛ خطر خاموش فشرده‌سازی WebSocket و خستگی حافظه در Ruby](high/cve-2026-140011-websocket-ruby-a320ef.md)
 - [CVE-2026-140061؛ خواندن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140061-adobe-acrobat-reader-af7fcf.md)
 - [CVE-2026-140095؛ خطر انکار سرویس در python-semver پیش از 3.1.3](high/cve-2026-140095-python-semver-3-1-3-dfe83a.md)
+- [CVE-2026-140119؛ افزایش مصرف حافظه هنگام استخراج ناهمگام آرشیو در isaacs node-tar](high/cve-2026-140119-isaacs-node-tar-9b7381.md)
 - [CVE-2026-140129؛ حمله از راه دور به RTSP در Tenda CP3 و خطر انکار سرویس](high/cve-2026-140129-rtsp-tenda-cp3-ade144.md)
 - [CVE-2026-140143: نوشتن خارج از محدوده حافظه در Adobe Acrobat Reader و خطر اجرای کد دلخواه](high/cve-2026-140143-adobe-acrobat-reader-6c60f2.md)
 - [CVE-2026-140158؛ اجرای کد در Adobe Acrobat Reader با باز کردن فایل مخرب](high/cve-2026-140158-adobe-acrobat-reader-a8870e.md)
