@@ -607,6 +607,7 @@
 - [CVE-2026-143632؛ اعتبارسنجی ناقص فرمان‌های گرافیکی در drm/vmwgfx](high/cve-2026-143632-drm-vmwgfx-9a48dd.md)
 - [CVE-2026-143633: نوشتن خارج از محدوده در درایور گرافیکی vmwgfx هسته لینوکس](high/cve-2026-143633-vmwgfx-325d22.md)
 - [CVE-2026-143636؛ نقص مدیریت منابع cursor در درایور vmwgfx هسته Linux](high/cve-2026-143636-cursor-vmwgfx-linux-6fbad3.md)
+- [CVE-2026-143639؛ آزادسازی نامعتبر حافظه در درایور گرافیکی VMware](high/cve-2026-143639-vmware-207b74.md)
 - [CVE-2026-143646؛ خرابی حافظه در درایور amdkfd هنگام تقسیم بازه SVM](high/cve-2026-143646-amdkfd-svm-afdcf8.md)
 - [CVE-2026-143647؛ اشکال هم‌زمانی در مهاجرت حافظه AMD KFD](high/cve-2026-143647-amd-kfd-c40113.md)
 - [CVE-2026-143650؛ نقص چرخه عمر بافر در بازیابی CRIU در درایور AMD KFD](high/cve-2026-143650-criu-amd-kfd-c32bd0.md)
