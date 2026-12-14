@@ -893,6 +893,7 @@ Vulnerabilities
 - [CVE-2026-150258: Blind SSRF in f-ck_data_brokers via Unvalidated robots.txt Redirects](medium/cve-2026-150258-blind-ssrf-in-f-ck-data-brokers-via-unvalidated--13b81f.md)
 - [CVE-2026-150423: Publicly Exploitable SSRF Flaw in Invoice Ninja PDF Rendering](medium/cve-2026-150423-publicly-exploitable-ssrf-flaw-in-invoice-ninja--8dfd99.md)
 - [CVE-2026-150556: Sensitive Data Exposure in Podlove Podcast Publisher](medium/cve-2026-150556-sensitive-data-exposure-in-podlove-podcast-publi-731798.md)
+- [CVE-2026-150616: Origin Validation Weakness in DualSafe Password Manager & Digital Vault Extension](medium/cve-2026-150616-origin-validation-weakness-in-dualsafe-password--37227a.md)
 - [CVE-2026-150658: CordysCRM Authenticated SSRF Bypass via HTTP Redirects](medium/cve-2026-150658-cordyscrm-authenticated-ssrf-bypass-via-http-red-278d68.md)
 - [CVE-2026-150689: DOM XSS in yet-another-react-lightbox Download Plugin](medium/cve-2026-150689-dom-xss-in-yet-another-react-lightbox-download-p-96f78e.md)
 - [CVE-2026-16031: Authenticated Time-Based Blind SQL Injection in Koha Item Search](medium/cve-2026-16031-authenticated-time-based-blind-sql-injection-in-k-eb1c2b.md)
