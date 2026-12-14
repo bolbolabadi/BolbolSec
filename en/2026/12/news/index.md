@@ -429,6 +429,7 @@ News
 - [Linux Kernel CVE-2026-142933: Uninitialized S1G Rate Triggers mac80211 Warning During Station Teardown](informational/linux-kernel-cve-2026-142933-uninitialized-s1g-rate-triggers-mac-c8f129.md)
 - [Linux Kernel Removes 8,931 Lines of Obsolete VME Driver Code Amid AI Report Flood](informational/linux-kernel-removes-8-931-lines-of-obsolete-vme-driver-code-ami-16dec4.md)
 - [Meta’s Scam Ads Face a Pivotal EU Compliance Test](informational/meta-s-scam-ads-face-a-pivotal-eu-compliance-test-9e4f8e.md)
+- [Microsoft Azure Storage Outage Disrupts Workloads Across Multiple Regions](informational/microsoft-azure-storage-outage-disrupts-workloads-across-multipl-fa456d.md)
 - [Microsoft Copilot’s Outlook Contact Limits Highlight Consumer-Service Continuity Concerns](informational/microsoft-copilot-s-outlook-contact-limits-highlight-consumer-se-187954.md)
 - [Misrouted Intelligence: A Song Dynasty Genealogy Essay Lands in the Vulnerability Pipeline](informational/misrouted-intelligence-a-song-dynasty-genealogy-essay-lands-in-t-29ceaf.md)
 - [MongoDB and Liquibase Secure Bring Governance to AI-Era Database Changes](informational/mongodb-and-liquibase-secure-bring-governance-to-ai-era-database-8d71b8.md)
