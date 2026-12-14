@@ -539,6 +539,7 @@ Vulnerabilities
 - [CVE-2026-141746: Chrome DOM Use-After-Free Enables Sandbox-Level Code Execution](high/cve-2026-141746-chrome-dom-use-after-free-enables-sandbox-level--2268ae.md)
 - [CVE-2026-141747: Chrome Input Use-After-Free Enables Remote Code Execution in the Sandbox](high/cve-2026-141747-chrome-input-use-after-free-enables-remote-code--106d62.md)
 - [CVE-2026-141748: High-Severity V8 Type Confusion in Google Chrome](high/cve-2026-141748-high-severity-v8-type-confusion-in-google-chrome-2c8840.md)
+- [CVE-2026-141749: Type Confusion in Google Chrome V8 Enables Remote Code Execution](high/cve-2026-141749-type-confusion-in-google-chrome-v8-enables-remot-242d7c.md)
 - [CVE-2026-141750: High-Severity Chrome Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141750-high-severity-chrome-use-after-free-enables-sand-041656.md)
 - [CVE-2026-141752: Chrome Forms Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141752-chrome-forms-use-after-free-enables-sandboxed-co-54204b.md)
 - [CVE-2026-141754: High-Severity V8 Type Confusion Exposes Chrome to Sandboxed Code Execution](high/cve-2026-141754-high-severity-v8-type-confusion-exposes-chrome-t-8e76e5.md)
