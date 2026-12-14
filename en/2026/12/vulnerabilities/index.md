@@ -124,6 +124,7 @@ Vulnerabilities
 - [CVE-2026-124080: Heap Overflow in Windows SNMP Service Enables Network Code Execution](high/cve-2026-124080-heap-overflow-in-windows-snmp-service-enables-ne-1cb347.md)
 - [CVE-2026-124083: Windows Network Connection Broker Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124083-windows-network-connection-broker-use-after-free-b0475c.md)
 - [CVE-2026-124088: Local Privilege Escalation Vulnerability in Windows TCP/IP](high/cve-2026-124088-local-privilege-escalation-vulnerability-in-wind-9c438c.md)
+- [CVE-2026-124096: Remote Code Execution Risk in Microsoft Windows Search Component](high/cve-2026-124096-remote-code-execution-risk-in-microsoft-windows--7055f0.md)
 - [CVE-2026-124103: Windows Network Setup Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124103-windows-network-setup-service-use-after-free-ena-0bcaa8.md)
 - [CVE-2026-124107: Local Privilege Escalation in Windows Camera Frame Server](high/cve-2026-124107-local-privilege-escalation-in-windows-camera-fra-35a51c.md)
 - [CVE-2026-124109: Windows LSA Stack Buffer Overflow Enables Local Privilege Escalation](high/cve-2026-124109-windows-lsa-stack-buffer-overflow-enables-local--c91e8b.md)
