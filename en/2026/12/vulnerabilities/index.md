@@ -610,6 +610,7 @@ Vulnerabilities
 - [CVE-2026-141831: Chrome Accessibility Type Confusion Enables Sandbox Escape](high/cve-2026-141831-chrome-accessibility-type-confusion-enables-sand-ff8615.md)
 - [CVE-2026-141834: Chrome Skia Buffer Overflow Enables Renderer Code Execution](high/cve-2026-141834-chrome-skia-buffer-overflow-enables-renderer-cod-4a25ad.md)
 - [CVE-2026-141835: Chrome Skia Buffer Overflow Enables Potential Sandbox Escape](high/cve-2026-141835-chrome-skia-buffer-overflow-enables-potential-sa-5f131e.md)
+- [CVE-2026-141836: Use-After-Free in Google Chrome Object Component Enables RCE via Crafted HTML](high/cve-2026-141836-use-after-free-in-google-chrome-object-component-6f3f89.md)
 - [CVE-2026-141838: High-Severity Type Confusion in Google Chrome Sources Enables Sandbox Code Execution](high/cve-2026-141838-high-severity-type-confusion-in-google-chrome-so-bdd252.md)
 - [CVE-2026-141839: Use-After-Free in Chrome's IndexedDB Enables Sandbox-Level Code Execution](high/cve-2026-141839-use-after-free-in-chrome-s-indexeddb-enables-san-1caff0.md)
 - [CVE-2026-141843: Use-After-Free in Google Chrome PDF Renderer](high/cve-2026-141843-use-after-free-in-google-chrome-pdf-renderer-759443.md)
