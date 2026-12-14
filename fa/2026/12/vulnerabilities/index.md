@@ -100,6 +100,7 @@
 - [CVE-2026-125488؛ سرریز بافر heap در Microsoft Windows Media Foundation با امکان اجرای کد از راه دور](high/cve-2026-125488-heap-microsoft-windows-media-foundation-03c8dd.md)
 - [CVE-2026-125492؛ خواندن خارج از محدوده در Windows NetBIOS و خطر ارتقای امتیازات محلی](high/cve-2026-125492-windows-netbios-96a281.md)
 - [CVE-2026-125494؛ آسیب‌پذیری نوشتن خارج از محدوده در سرویس AppX ویندوز](high/cve-2026-125494-appx-9ca8ee.md)
+- [CVE-2026-125499؛ اجرای کد محلی در Windows Imaging Component](high/cve-2026-125499-windows-imaging-component-5ecb47.md)
 - [CVE-2026-125502: آسیب‌پذیری Double Free در Application Information Services](high/cve-2026-125502-double-free-application-information-services-c19646.md)
 - [CVE-2026-125513: آسیب‌پذیری Type Confusion در Windows Management Instrumentation با امکان ارتقای امتیاز محلی](high/cve-2026-125513-type-confusion-windows-management-instrumentatio-9b99af.md)
 - [CVE-2026-125516؛ سرریز بافر Windows COM و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125516-windows-com-1aa6bc.md)
