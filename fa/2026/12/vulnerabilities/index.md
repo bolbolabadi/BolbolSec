@@ -421,6 +421,7 @@
 - [CVE-2026-140208؛ اجرای کد از راه دور با باز‌کردن فایل مخرب در Acrobat Reader](high/cve-2026-140208-acrobat-reader-f63629.md)
 - [CVE-2026-140215؛ اجرای کد از راه دور نیست، ولی مسیر جست‌وجوی کنترل‌نشده در Acrobat Reader جدی است](high/cve-2026-140215-acrobat-reader-237c11.md)
 - [CVE-2026-140231؛ مصرف بیش از حد حافظه در isaacs node-tar](high/cve-2026-140231-isaacs-node-tar-450d67.md)
+- [CVE-2026-140233؛ دور زدن فیلتر آرشیو در isaacs node-tar](high/cve-2026-140233-isaacs-node-tar-7f7c3b.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
 - [CVE-2026-140248: فرار از ریشهٔ استخراج در node-tar با ترکیب دو سمبلیک لینک](high/cve-2026-140248-node-tar-e1d13b.md)
