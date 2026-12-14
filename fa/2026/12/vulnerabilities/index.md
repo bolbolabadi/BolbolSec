@@ -560,6 +560,7 @@
 - [CVE-2026-143480؛ سرریز بافر فضای کاربر در زیرسامانه KEYS هسته Linux](high/cve-2026-143480-keys-linux-9d0f1a.md)
 - [CVE-2026-143489: رقابت زمانی خطرناک در درایور گرافیکی i915 هسته لینوکس](high/cve-2026-143489-i915-6c03c5.md)
 - [CVE-2026-143493؛ خرابی هم‌زمانی در tracing هسته Linux](high/cve-2026-143493-tracing-linux-28a972.md)
+- [CVE-2026-143499؛ اشکال use-after-free در tracing/user_events هسته Linux](high/cve-2026-143499-use-after-free-tracing-user-events-linux-dc33d7.md)
 - [آسیب‌پذیری CVE-2026-143506 در کلاینت SMB کرنل لینوکس؛ use-after-free از یک نوشتن ساده](high/cve-2026-143506-smb-use-after-free-131ebe.md)
 - [CVE-2026-143507؛ قطع مکرر نشست‌های iSCSI در هسته Linux](high/cve-2026-143507-iscsi-linux-96885e.md)
 - [CVE-2026-143510؛ افشای داده کهنه از بافر‌های nvmet در Linux kernel](high/cve-2026-143510-nvmet-linux-kernel-47fe19.md)
