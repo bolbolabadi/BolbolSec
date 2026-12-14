@@ -1422,6 +1422,7 @@
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-126260؛ جعل درخواست سمت سرور در FortiAnalyzer و FortiManager](critical/cve-2026-126260-fortianalyzer-fortimanager-eaa332.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
+- [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-135332؛ سرریز بافر هَپ در Microsoft Defender با امکان اجرای کد از راه دور](critical/cve-2026-135332-microsoft-defender-8cbdeb.md)
 - [CVE-2026-135353؛ اجرای کد از راه دور با نوشتن خارج از محدوده در Windows OLE](critical/cve-2026-135353-windows-ole-75c11f.md)
