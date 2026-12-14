@@ -228,6 +228,7 @@ Vulnerabilities
 - [CVE-2026-134114: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134114-sql-injection-enables-privilege-escalation-in-mi-690953.md)
 - [CVE-2026-134139: Local SQL Injection in Microsoft SQL Server Enables Privilege Escalation](high/cve-2026-134139-local-sql-injection-in-microsoft-sql-server-enab-3da8e1.md)
 - [CVE-2026-135308: Windows Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-135308-windows-kernel-heap-overflow-enables-local-privi-409f9d.md)
+- [CVE-2026-135336: High-Severity Excel Heap Overflow Enables Remote Code Execution](high/cve-2026-135336-high-severity-excel-heap-overflow-enables-remote-33526d.md)
 - [CVE-2026-135344: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Network-Based Code Execution](high/cve-2026-135344-heap-based-buffer-overflow-in-microsoft-office-e-7609d0.md)
 - [CVE-2026-135347: Local Code Execution Risk in Windows PowerShell](high/cve-2026-135347-local-code-execution-risk-in-windows-powershell-b01791.md)
 - [CVE-2026-135621: Stored XSS in WP Express Checkout Affects Versions Through 2.5.5](high/cve-2026-135621-stored-xss-in-wp-express-checkout-affects-versio-978ba3.md)
