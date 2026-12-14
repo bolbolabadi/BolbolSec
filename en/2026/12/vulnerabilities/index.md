@@ -650,6 +650,7 @@ Vulnerabilities
 - [CVE-2026-59379: Spring WS Incomplete SSRF Safeguard in WS-Addressing Out-of-Band Replies](medium/cve-2026-59379-spring-ws-incomplete-ssrf-safeguard-in-ws-address-d551f6.md)
 - [CVE-2026-59394: Spring Framework UrlHandlerFilter Open Redirect Risk](medium/cve-2026-59394-spring-framework-urlhandlerfilter-open-redirect-r-5d02f2.md)
 - [CVE-2026-59434: Unsafe YAML Deserialization in Spring Cloud Kubernetes](medium/cve-2026-59434-unsafe-yaml-deserialization-in-spring-cloud-kuber-8e555e.md)
+- [CVE-2026-62330: WildMIDI HMP Parser Out-of-Bounds Read](medium/cve-2026-62330-wildmidi-hmp-parser-out-of-bounds-read-f5d686.md)
 - [CVE-2026-67095: Missing Email Verification in HCL BigFix Service Management Account Registration](medium/cve-2026-67095-missing-email-verification-in-hcl-bigfix-service--8c8e25.md)
 - [CVE-2026-67202: Unauthenticated File Disclosure in AppFlowy-Cloud's Storage API](medium/cve-2026-67202-unauthenticated-file-disclosure-in-appflowy-cloud-96efe8.md)
 - [CVE-2026-69177: Stored XSS via SVG File Upload in TastyIgniter Prior to 4.3.1](medium/cve-2026-69177-stored-xss-via-svg-file-upload-in-tastyigniter-pr-23c1cb.md)
