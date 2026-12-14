@@ -499,6 +499,7 @@ Vulnerabilities
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
 - [CVE-2026-24230: Unsafe Deserialization in NVIDIA NeMo Automodel](high/cve-2026-24230-unsafe-deserialization-in-nvidia-nemo-automodel-e3fec6.md)
 - [CVE-2026-40932: Persistent Denial of Service in EVerest OCPP 2.0.1 Charging Profiles](high/cve-2026-40932-persistent-denial-of-service-in-everest-ocpp-2-0--35320f.md)
+- [CVE-2026-45530: Local Privilege Escalation via Improper Manifest Validation](high/cve-2026-45530-local-privilege-escalation-via-improper-manifest--2d6244.md)
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
 - [CVE-2026-47798: Salt master eauth token exposure enables local privilege delegation](high/cve-2026-47798-salt-master-eauth-token-exposure-enables-local-pr-467d15.md)
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
