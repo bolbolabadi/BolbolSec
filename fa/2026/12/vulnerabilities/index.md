@@ -64,6 +64,7 @@
 - [CVE-2026-122849؛ تحلیل آسیب‌پذیری استفاده پس از آزادسازی در هسته ویندوز](high/cve-2026-122849-8dcdcc.md)
 - [CVE-2026-122853؛ ارتقای امتیازات محلی در سیستم فایل exFAT ویندوز](high/cve-2026-122853-exfat-a52718.md)
 - [CVE-2026-122854؛ ارتقای امتیازات محلی در Windows Autopilot](high/cve-2026-122854-windows-autopilot-8c0fea.md)
+- [CVE-2026-122855؛ سرریز بافر مبتنی بر heap در Microsoft Bluetooth Driver](high/cve-2026-122855-heap-microsoft-bluetooth-driver-3c687e.md)
 - [آسیب‌پذیری CVE-2026-122878 در سرویس بیومتریک ویندوز؛ ارتقای امتیاز محلی از مسیر سرریز بافر هیپ](high/cve-2026-122878-f43e09.md)
 - [CVE-2026-122891؛ رقابت پنهان در Windows Update Stack و خطر ارتقای امتیازات محلی](high/cve-2026-122891-windows-update-stack-5ca70a.md)
 - [CVE-2026-122898؛ خطای off-by-one و ارتقای امتیازات محلی در Application Information Services](high/cve-2026-122898-off-by-one-application-information-services-c22138.md)
