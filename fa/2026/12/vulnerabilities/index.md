@@ -260,6 +260,7 @@
 - [CVE-2026-130250؛ تحلیل سرریز بافر مبتنی بر heap در Microsoft Office](high/cve-2026-130250-heap-microsoft-office-747258.md)
 - [CVE-2026-130251؛ تحلیل آسیب‌پذیری Double free در Microsoft Office Excel](high/cve-2026-130251-double-free-microsoft-office-excel-2951e4.md)
 - [CVE-2026-130253؛ بررسی سرریز عددی در Microsoft Office Word](high/cve-2026-130253-microsoft-office-word-aa2f69.md)
+- [CVE-2026-130254؛ خطر اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130254-microsoft-office-excel-743165.md)
 - [CVE-2026-130256: سرریز بافر در Microsoft Office Excel با امتیاز ۸.۸، اما بدون شواهد بهره‌برداری](high/cve-2026-130256-microsoft-office-excel-6c253c.md)
 - [CVE-2026-130257: سرریز بافر در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-130257-microsoft-office-word-03fc56.md)
 - [CVE-2026-130258؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130258-microsoft-office-excel-9eedf8.md)
