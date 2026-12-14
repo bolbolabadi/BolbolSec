@@ -231,6 +231,7 @@ Vulnerabilities
 - [CVE-2026-137856: GraphQL Resource Exhaustion Threatens Zimbra Mailbox Availability](high/cve-2026-137856-graphql-resource-exhaustion-threatens-zimbra-mai-bde99f.md)
 - [CVE-2026-137920: Stored XSS Flaw in Full Width Banner Slider Wp WordPress Plugin](high/cve-2026-137920-stored-xss-flaw-in-full-width-banner-slider-wp-w-14d714.md)
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
+- [CVE-2026-138022: Adobe Acrobat Reader DC Embedded-Font Out-of-Bounds Write](high/cve-2026-138022-adobe-acrobat-reader-dc-embedded-font-out-of-bou-1a4e99.md)
 - [CVE-2026-138022: Adobe Acrobat Reader Out-of-Bounds Write Enables User-Level Code Execution](high/cve-2026-138022-adobe-acrobat-reader-out-of-bounds-write-enables-2d91a6.md)
 - [CVE-2026-138057: Stored XSS in Jegtheme Jeg Kit for Elementor](high/cve-2026-138057-stored-xss-in-jegtheme-jeg-kit-for-elementor-92c8dd.md)
 - [CVE-2026-138123: Stored XSS Reported in MailUp WordPress Newsletter Subscription Plugin](high/cve-2026-138123-stored-xss-reported-in-mailup-wordpress-newslett-a542d5.md)
