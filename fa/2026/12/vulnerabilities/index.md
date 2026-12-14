@@ -834,6 +834,7 @@
 - [CVE-2026-145913؛ لغو تکراری I/O در pNFS و چرخه بازیابی RPC/RDMA](high/cve-2026-145913-i-o-pnfs-rpc-rdma-ccda09.md)
 - [CVE-2026-145918؛ رقابت SMB2 در ksmbd و خطر کرش هسته لینوکس](high/cve-2026-145918-smb2-ksmbd-38fee3.md)
 - [CVE-2026-146432: افشای داده‌های تحلیل Pandora از راه دور](high/cve-2026-146432-pandora-748d36.md)
+- [CVE-2026-146568 در Envoy؛ قطع ناگهانی سرویس با درخواست رد‌شده](high/cve-2026-146568-envoy-86b14e.md)
 - [CVE-2026-146607؛ خطر بازنشانی گذرواژه در iFlytek SkillHub](high/cve-2026-146607-iflytek-skillhub-64817f.md)
 - [CVE-2026-146661؛ بارگذاری checkpoint مخرب، اجرای کد در chessimg2pos](high/cve-2026-146661-checkpoint-chessimg2pos-f9158c.md)
 - [آسیب‌پذیری CVE-2026-146677 در JetBrains YouTrack؛ ارتقای امتیاز تا مدیر سیستم از مسیر ادغام کاربران](high/cve-2026-146677-jetbrains-youtrack-1d0454.md)
