@@ -982,6 +982,7 @@
 - [CVE-2026-16031: آسیب‌پذیری تزریق SQL کور در جست‌وجوی اقلام Koha](medium/cve-2026-16031-sql-koha-65f891.md)
 - [CVE-2026-17579؛ دسترسی غیرمجاز محلی در Broadcom Symantec IT Management Suite](medium/cve-2026-17579-broadcom-symantec-it-management-suite-62ca60.md)
 - [CVE-2026-19096؛ دسترسی به حافظه آزاد‌شده در درایور‌های Arm Mali Kbase](medium/cve-2026-19096-arm-mali-kbase-d68e0b.md)
+- [CVE-2026-21610؛ جعل هویت کاربر در Confluence Data Center](medium/cve-2026-21610-confluence-data-center-94582b.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
 - [آسیب‌پذیری CVE-2026-47677 در FacturaScripts؛ دور زدن احراز هویت دومرحله‌ای با حمله جست‌وجوی فراگیر](medium/cve-2026-47677-facturascripts-f13198.md)
