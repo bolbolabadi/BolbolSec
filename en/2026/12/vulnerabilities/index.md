@@ -760,6 +760,7 @@ Vulnerabilities
 - [CVE-2026-138869: Linux Kernel md Driver Race Exposes Half-Initialized Array Object](informational/cve-2026-138869-linux-kernel-md-driver-race-exposes-half-initial-aa24cc.md)
 - [CVE-2026-138905: Linux Kernel VICODEC NULL Pointer Dereference in Compressed-Frame Handling](informational/cve-2026-138905-linux-kernel-vicodec-null-pointer-dereference-in-fa778e.md)
 - [CVE-2026-138907: MediaTek JPEG Driver Fixes a Linux Kernel Use-After-Free Race](informational/cve-2026-138907-mediatek-jpeg-driver-fixes-a-linux-kernel-use-af-ce0179.md)
+- [CVE-2026-138919: pKVM arm64 Host vCPU Pointer Dereference Leaks Hypervisor Memory Bit and Can Panic the Hypervisor](informational/cve-2026-138919-pkvm-arm64-host-vcpu-pointer-dereference-leaks-h-225df1.md)
 - [CVE-2026-138957: Linux MAX11205 Driver NULL Pointer Dereference Causes Kernel Crash](informational/cve-2026-138957-linux-max11205-driver-null-pointer-dereference-c-d16abb.md)
 - [CVE-2026-138980: Linux Kernel AP806 and AP807 Clock Probe Initialization Error](informational/cve-2026-138980-linux-kernel-ap806-and-ap807-clock-probe-initial-b6baf2.md)
 - [CVE-2026-138987: Linux go7007 Driver Fixes Incomplete USB Probe Cleanup](informational/cve-2026-138987-linux-go7007-driver-fixes-incomplete-usb-probe-c-b915a9.md)
