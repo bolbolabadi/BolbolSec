@@ -44,6 +44,7 @@
 - [CVE-2026-122539؛ بررسی سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-01726d.md)
 - [CVE-2026-122553؛ ارتقای امتیازات محلی در Microsoft Office با منبع مقداردهی‌نشده](high/cve-2026-122553-microsoft-office-ee41f3.md)
 - [CVE-2026-122590؛ خطای use after free در Winlogon و خطر ارتقای امتیازات محلی](high/cve-2026-122590-use-after-free-winlogon-0ce1c0.md)
+- [CVE-2026-122591؛ مسیر محلی ارتقای امتیازات در Windows exFAT](high/cve-2026-122591-windows-exfat-dc6525.md)
 - [CVE-2026-122614؛ مسیر ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122614-windows-kernel-5306b0.md)
 - [CVE-2026-122642؛ ارتقای امتیازات محلی در Windows AppX Deployment Service](high/cve-2026-122642-windows-appx-deployment-service-8b6348.md)
 - [CVE-2026-122645؛ ارتقای امتیازات محلی در Microsoft Graphics Component](high/cve-2026-122645-microsoft-graphics-component-530c87.md)
