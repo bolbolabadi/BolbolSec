@@ -1828,6 +1828,7 @@
 - [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
 - [CVE-2026-148948؛ کنترل بدون احراز هویت آنتن در iNetVu 7715](critical/cve-2026-148948-inetvu-7715-49d0f0.md)
 - [CVE-2026-149138؛ ضعف بازیابی رمز عبور در Fortinet FortiAuthenticator](critical/cve-2026-149138-fortinet-fortiauthenticator-b0d01c.md)
+- [CVE-2026-149921؛ تهدید حذف و تغییر فایل در MongoDB Python Driver 4.12.0](critical/cve-2026-149921-mongodb-python-driver-4-12-0-4d6727.md)
 - [CVE-2026-150443: تزریق SQL در کتابخانه tedious از راه نام ستون‌های Bulk Load](critical/cve-2026-150443-sql-tedious-bulk-load-a223ab.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
