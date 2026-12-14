@@ -50,6 +50,7 @@ Vulnerabilities
 - [CVE-2026-122787: Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122787-local-privilege-escalation-in-windows-biometric--6f6be3.md)
 - [CVE-2026-122798: Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122798-local-privilege-escalation-in-windows-biometric--c94b81.md)
 - [CVE-2026-122801: Local Privilege Escalation Through a Win32K Heap Overflow](high/cve-2026-122801-local-privilege-escalation-through-a-win32k-heap-3ef1a6.md)
+- [CVE-2026-122821: Integer Underflow in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-122821-integer-underflow-in-windows-ntfs-enables-local--231c5b.md)
 - [CVE-2026-122839: Heap Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122839-heap-buffer-overflow-in-microsoft-graphics-compo-14a6dd.md)
 - [CVE-2026-122840: Local Privilege Escalation via Use-After-Free in Windows Win32K](high/cve-2026-122840-local-privilege-escalation-via-use-after-free-in-0337a5.md)
 - [CVE-2026-122843: Local Privilege Escalation via Windows RPC Heap Overflow](high/cve-2026-122843-local-privilege-escalation-via-windows-rpc-heap--6913d2.md)
