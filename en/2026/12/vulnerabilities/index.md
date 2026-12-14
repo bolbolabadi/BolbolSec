@@ -89,6 +89,7 @@ Vulnerabilities
 - [CVE-2026-134071: SQL Injection in Microsoft SQL Server Opens Path to Privilege Escalation](high/cve-2026-134071-sql-injection-in-microsoft-sql-server-opens-path-364c7f.md)
 - [CVE-2026-134079: Heap Overflow Raises Remote Code-Execution Risk in SQL Server](high/cve-2026-134079-heap-overflow-raises-remote-code-execution-risk--bf97fc.md)
 - [CVE-2026-134098: Local Privilege Escalation in Microsoft Office Click-To-Run](high/cve-2026-134098-local-privilege-escalation-in-microsoft-office-c-3ee043.md)
+- [CVE-2026-134109: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134109-sql-injection-enables-privilege-escalation-in-mi-1bcdca.md)
 - [CVE-2026-135344: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Network-Based Code Execution](high/cve-2026-135344-heap-based-buffer-overflow-in-microsoft-office-e-7609d0.md)
 - [CVE-2026-136016: Stored XSS in Aman NextMove Lite](high/cve-2026-136016-stored-xss-in-aman-nextmove-lite-dbe1ed.md)
 - [CVE-2026-136110: Reflected XSS Risk in WP Directory Kit](high/cve-2026-136110-reflected-xss-risk-in-wp-directory-kit-e8bfe6.md)
