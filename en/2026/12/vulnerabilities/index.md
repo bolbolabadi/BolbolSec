@@ -400,6 +400,7 @@ Vulnerabilities
 - [CVE-2026-138498: Reflected XSS Risk in Simply Schedule Appointments](high/cve-2026-138498-reflected-xss-risk-in-simply-schedule-appointmen-d104a4.md)
 - [CVE-2026-138620: grub2 Graphical Menu Rendering Flaw Enables Boot-Time Code Execution](high/cve-2026-138620-grub2-graphical-menu-rendering-flaw-enables-boot-badfeb.md)
 - [CVE-2026-138707: Missing Authorization in JoomHelpdesk Huru Importer](high/cve-2026-138707-missing-authorization-in-joomhelpdesk-huru-impor-5db7fd.md)
+- [CVE-2026-138724 Enables Local Privilege Escalation in WatchGuard Endpoint Security](high/cve-2026-138724-enables-local-privilege-escalation-in-watchguard-a46079.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-139872: Armatiek XSLWeb Path Traversal Can Enable Remote Code Execution](high/cve-2026-139872-armatiek-xslweb-path-traversal-can-enable-remote-3b4d52.md)
