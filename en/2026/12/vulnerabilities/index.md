@@ -192,6 +192,7 @@ Vulnerabilities
 - [CVE-2026-138123: Stored XSS Reported in MailUp WordPress Newsletter Subscription Plugin](high/cve-2026-138123-stored-xss-reported-in-mailup-wordpress-newslett-a542d5.md)
 - [CVE-2026-138251: Path Traversal in TYPO3 Media Upload Enables File Writes and Recursive Deletion](high/cve-2026-138251-path-traversal-in-typo3-media-upload-enables-fil-e131c0.md)
 - [CVE-2026-138252: TYPO3 Media Upload Extension Permits PHP Execution on Windows](high/cve-2026-138252-typo3-media-upload-extension-permits-php-executi-17bebc.md)
+- [CVE-2026-138325: DOM-Based XSS Identified in Ailo – AI Slug Translator](high/cve-2026-138325-dom-based-xss-identified-in-ailo-ai-slug-transla-3aa1fb.md)
 - [CVE-2026-138427: Hard-Coded Credentials Surface in SourceCodester Real Estate Property Listing App 1.0](high/cve-2026-138427-hard-coded-credentials-surface-in-sourcecodester-35230d.md)
 - [CVE-2026-138620: grub2 Graphical Menu Rendering Flaw Enables Boot-Time Code Execution](high/cve-2026-138620-grub2-graphical-menu-rendering-flaw-enables-boot-badfeb.md)
 - [CVE-2026-138707: Missing Authorization in JoomHelpdesk Huru Importer](high/cve-2026-138707-missing-authorization-in-joomhelpdesk-huru-impor-5db7fd.md)
