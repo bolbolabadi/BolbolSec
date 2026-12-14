@@ -1802,6 +1802,7 @@ Vulnerabilities
 - [CVE-2026-58831: Critical Use-After-Free Flaw Raises Concern Over Remote Privilege Escalation](critical/cve-2026-58831-critical-use-after-free-flaw-raises-concern-over--162b75.md)
 - [CVE-2026-58888: Use-After-Free in bss.c Enables Remote Privilege Escalation in Wireless Stack](critical/cve-2026-58888-use-after-free-in-bss-c-enables-remote-privilege--7448d5.md)
 - [CVE-2026-58896: Critical-Rated P-256 Logic Error Raises Unresolved Remote Privilege-Escalation Concerns](critical/cve-2026-58896-critical-rated-p-256-logic-error-raises-unresolve-3d291f.md)
+- [CVE-2026-58897: Critical Remote Privilege-Escalation Risk Identified](critical/cve-2026-58897-critical-remote-privilege-escalation-risk-identif-840f9a.md)
 - [CVE-2026-58983: Critical Permission Bypass in EAP Session Configuration](critical/cve-2026-58983-critical-permission-bypass-in-eap-session-configu-d24d18.md)
 - [CVE-2026-59411: Spring Boot Actuator Security Disabled on Cloud Foundry](critical/cve-2026-59411-spring-boot-actuator-security-disabled-on-cloud-f-054ec3.md)
 - [CVE-2026-59414: Trailing-Slash Mismatch Can Bypass Path Security Rules](critical/cve-2026-59414-trailing-slash-mismatch-can-bypass-path-security--ebf2e4.md)
