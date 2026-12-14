@@ -2,6 +2,10 @@
 
 آخرین رکوردهای آسیب‌پذیری بولبل‌سک.
 
+- [CVE-2026-150767 — آسیب‌پذیری اطلاعات ورود ثابت در C4illin ConvertX](fa/cves/2026/CVE-2026-150767.md)
+- [CVE-2026-150757 — آسیب‌پذیری SSRF در Auto Upload Images نرم‌افزار Ali Irani تا نسخه 3.4.1](fa/cves/2026/CVE-2026-150757.md)
+- [CVE-2026-150756 — خواندن خارج از محدوده در whisper_encode_internal whisper.cpp](fa/cves/2026/CVE-2026-150756.md)
+- [CVE-2026-150755 — استثنای مدیریت‌نشده از راه دور در aligungr UERANSIM](fa/cves/2026/CVE-2026-150755.md)
 - [CVE-2026-150754 — آسیب‌پذیری XSS در HumHub cfiles از طریق آرگومان Title](fa/cves/2026/CVE-2026-150754.md)
 - [CVE-2026-150753 — آسیب‌پذیری XSS در buildStyle نرم‌افزار Youseries UReport](fa/cves/2026/CVE-2026-150753.md)
 - [CVE-2026-150751 — آسیب‌پذیری CSRF در پیوند حساب OAuth اجتماعی 2017YANR02 CubeRoot](fa/cves/2026/CVE-2026-150751.md)
@@ -198,7 +202,3 @@
 - [CVE-2026-142018 — CVE-2026-142018](fa/cves/2026/CVE-2026-142018.md)
 - [CVE-2026-140329 — CVE-2026-140329](fa/cves/2026/CVE-2026-140329.md)
 - [CVE-2026-134902 — آسیب‌پذیری در پردازش HTTP/1 در mint منجر به مصرف درجه‌دوم CPU و Denial of Service می‌شود](fa/cves/2026/CVE-2026-134902.md)
-- [CVE-2026-130877 — CVE-2026-130877](fa/cves/2026/CVE-2026-130877.md)
-- [CVE-2026-150727 — افشای گذرواژهٔ کلید خصوصی ssldump در آرگومان‌های فرایند](fa/cves/2026/CVE-2026-150727.md)
-- [CVE-2026-150689 — آسیب‌پذیری XSS مبتنی بر DOM در yet-another-react-lightbox](fa/cves/2026/CVE-2026-150689.md)
-- [CVE-2026-150688 — آسیب‌پذیری XSS ذخیره‌شده در Blinko با فایل‌های HTML](fa/cves/2026/CVE-2026-150688.md)
