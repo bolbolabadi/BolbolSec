@@ -402,6 +402,7 @@
 - [CVE-2026-132564؛ اجرای کد از راه شبکه مجاور در Windows EAP-TTLS](high/cve-2026-132564-windows-eap-ttls-805e04.md)
 - [CVE-2026-132565: آسیب‌پذیری شرایط رقابتی در Windows Wi-Fi Direct Services Connection Manager](high/cve-2026-132565-windows-wi-fi-direct-services-connection-manager-15e03f.md)
 - [CVE-2026-132567؛ خطر اجرای کد محلی در GitHub Copilot](high/cve-2026-132567-github-copilot-8a54f9.md)
+- [CVE-2026-132577؛ تهدید انکار سرویس در Microsoft Exchange Server](high/cve-2026-132577-microsoft-exchange-server-3e605b.md)
 - [CVE-2026-132578؛ جعل هویت شبکه‌ای در Microsoft Exchange Server](high/cve-2026-132578-microsoft-exchange-server-956be7.md)
 - [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
