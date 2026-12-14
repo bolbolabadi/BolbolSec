@@ -198,6 +198,7 @@
 - [CVE-2026-130224؛ سرریز بافر در Microsoft Office Excel و اجرای کد محلی](high/cve-2026-130224-microsoft-office-excel-ab26cc.md)
 - [آسیب‌پذیری CVE-2026-130229 در Microsoft Office Excel؛ اجرای کد از راه دور با امتیاز ۸٫۸](high/cve-2026-130229-microsoft-office-excel-0b7831.md)
 - [CVE-2026-130230؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130230-microsoft-office-excel-4ce67e.md)
+- [CVE-2026-130237؛ خطر اجرای کد از راه دور در Microsoft Office PowerPoint](high/cve-2026-130237-microsoft-office-powerpoint-de5a33.md)
 - [CVE-2026-130240؛ بررسی سرریز بافر پشته‌ای در Microsoft Office Word](high/cve-2026-130240-microsoft-office-word-1c5ae8.md)
 - [CVE-2026-130241: آسیب‌پذیری Use after free در Microsoft Office Excel و خطر اجرای کد محلی](high/cve-2026-130241-use-after-free-microsoft-office-excel-bea5ba.md)
 - [CVE-2026-130244؛ سرریز بافر heap در Microsoft Office Word با امکان اجرای کد از راه دور](high/cve-2026-130244-heap-microsoft-office-word-ba284c.md)
