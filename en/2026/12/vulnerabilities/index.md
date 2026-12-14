@@ -1298,6 +1298,7 @@ Vulnerabilities
 - [CVE-2026-144348: Shared Headers in undici Can Leak Proxy Credentials](low/cve-2026-144348-shared-headers-in-undici-can-leak-proxy-credenti-c29799.md)
 - [CVE-2026-144352: filelock ReadWriteLock Synchronization Flaw](low/cve-2026-144352-filelock-readwritelock-synchronization-flaw-25caa7.md)
 - [CVE-2026-144392: filelock Windows oplock flaw can extend StrictSoftFileLock waits](low/cve-2026-144392-filelock-windows-oplock-flaw-can-extend-strictso-e14201.md)
+- [CVE-2026-144433: Incorrect Authorization in Devolutions Server Password-Change Sessions](low/cve-2026-144433-incorrect-authorization-in-devolutions-server-pa-2833f0.md)
 - [CVE-2026-144823: Race Condition in gz-yami mall4j Order Cancellation and Stock Restoration](low/cve-2026-144823-race-condition-in-gz-yami-mall4j-order-cancellat-c1ab42.md)
 - [CVE-2026-145491: Argo CD Authorization Bypass Lets Repository Contributors Evade clusterResourceBlacklist via generateName Delete Hooks](low/cve-2026-145491-argo-cd-authorization-bypass-lets-repository-con-618465.md)
 - [CVE-2026-145577: SQLite Authorizer Bypass Allows Protected Data to Be Copied](low/cve-2026-145577-sqlite-authorizer-bypass-allows-protected-data-t-525c7d.md)
