@@ -97,6 +97,7 @@ Vulnerabilities
 - [CVE-2026-126514: Race Condition in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-126514-race-condition-in-windows-update-stack-enables-l-d3f6ed.md)
 - [CVE-2026-126515: Remote Code Execution Risk in Windows Imaging Component](high/cve-2026-126515-remote-code-execution-risk-in-windows-imaging-co-f1eea2.md)
 - [CVE-2026-126516: Network-Triggered Heap Overflow Raises Code-Execution Risk in Microsoft Graphics Component](high/cve-2026-126516-network-triggered-heap-overflow-raises-code-exec-32a167.md)
+- [CVE-2026-126924: Improper Authorization Enables Cross-Client NIM Operations on IBM AIX and VIOS](high/cve-2026-126924-improper-authorization-enables-cross-client-nim--ba80c0.md)
 - [CVE-2026-126931: Local Race Condition in IBM AIX and VIOS](high/cve-2026-126931-local-race-condition-in-ibm-aix-and-vios-425c87.md)
 - [CVE-2026-126983: Samba SMB3 Signing Nonce Reuse Enables Session Forgery](high/cve-2026-126983-samba-smb3-signing-nonce-reuse-enables-session-f-060f0f.md)
 - [CVE-2026-127067: Authorization Flaw Exposes IBM Langflow OSS User and Flow Storage](high/cve-2026-127067-authorization-flaw-exposes-ibm-langflow-oss-user-1291bb.md)
