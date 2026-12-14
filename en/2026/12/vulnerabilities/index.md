@@ -156,6 +156,7 @@ Vulnerabilities
 - [CVE-2026-143489: Linux Kernel i915 VMA Use-After-Free Race](high/cve-2026-143489-linux-kernel-i915-vma-use-after-free-race-b79e2f.md)
 - [CVE-2026-143493: Missing Lock Creates Linux Kernel Tracing Race Condition](high/cve-2026-143493-missing-lock-creates-linux-kernel-tracing-race-c-4b0fe2.md)
 - [CVE-2026-143528: Linux kernel XArray race can cause a page-table use-after-free read](high/cve-2026-143528-linux-kernel-xarray-race-can-cause-a-page-table--71d7ac.md)
+- [CVE-2026-143532: Linux Kernel SO_REUSEPORT Bind Cache Lets Unprivileged Users Hijack TCP Ports](high/cve-2026-143532-linux-kernel-so-reuseport-bind-cache-lets-unpriv-8b6f93.md)
 - [CVE-2026-143534: Linux Kernel SCTP Race Enables Local Use-After-Free and Double-Free](high/cve-2026-143534-linux-kernel-sctp-race-enables-local-use-after-f-a919d0.md)
 - [CVE-2026-143554: Linux Kernel RDMA/SIW Use-After-Free in siw_mem_id2obj()](high/cve-2026-143554-linux-kernel-rdma-siw-use-after-free-in-siw-mem--241e61.md)
 - [CVE-2026-143558: Linux Kernel Folio Refcount Overflow Risk in Pipe Splicing](high/cve-2026-143558-linux-kernel-folio-refcount-overflow-risk-in-pip-2fa5c7.md)
