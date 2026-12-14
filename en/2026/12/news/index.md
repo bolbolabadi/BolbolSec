@@ -405,6 +405,7 @@ News
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
+- [GL.iNet Reverse Shell Report Highlights Uncertainty in Breach-Response Practices](informational/gl-inet-reverse-shell-report-highlights-uncertainty-in-breach-re-aba227.md)
 - [Gmail's January 2027 feature retirement raises migration risks for third-party email workflows](informational/gmail-s-january-2027-feature-retirement-raises-migration-risks-f-0c06b9.md)
 - [Google Clarifies Antigravity Integration Rules for AI Agents](informational/google-clarifies-antigravity-integration-rules-for-ai-agents-9fa301.md)
 - [Google Decouples Search History From AI Training Consent: A Quiet Shift in User Privacy Controls](informational/google-decouples-search-history-from-ai-training-consent-a-quiet-464839.md)
