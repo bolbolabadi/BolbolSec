@@ -829,6 +829,7 @@
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
 - [CVE-2026-62962؛ کنترل ناقص سطح‌بندی دسترسی در تنظیمات ماژول‌های FOSSBilling](high/cve-2026-62962-fossbilling-65b4c8.md)
 - [CVE-2026-68602: ارتقای امتیازات محلی از راه وضعیت رقابتی در مؤلفه wlan](high/cve-2026-68602-wlan-170602.md)
+- [CVE-2026-68612؛ نوشتن خارج از محدوده در Modem با مسیر ارتقای امتیازات از راه دور](high/cve-2026-68612-modem-a95150.md)
 - [CVE-2026-68618؛ نوشتن خارج از محدوده در Modem و خطر ارتقای سطح‌بندی دسترسی](high/cve-2026-68618-modem-24f232.md)
 - [CVE-2026-74249: آسیب‌پذیری انکار سرویس در GraphBinary دی‌سریالایزر Apache TinkerPop](high/cve-2026-74249-graphbinary-apache-tinkerpop-ee127e.md)
 - [CVE-2026-75938؛ افشای توکن مدیریتی IBM IAM در ورکر‌های PowerVS](high/cve-2026-75938-ibm-iam-powervs-f4b8f4.md)
