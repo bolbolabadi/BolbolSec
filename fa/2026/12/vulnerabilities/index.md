@@ -948,6 +948,7 @@
 - [ارتقای امتیازات محلی در Windows Graphics Kernel با CVE-2026-122714](high/windows-graphics-kernel-cve-2026-122714-ef11c8.md)
 - [ارتقای امتیازات محلی در Windows Hyper-V با CVE-2026-125601](high/windows-hyper-v-cve-2026-125601-003cff.md)
 - [ارتقای امتیازات محلی در Windows Installer با CVE-2026-136582](high/windows-installer-cve-2026-136582-defaa9.md)
+- [ارتقای امتیازات محلی در Windows Kernel با CVE-2026-122528](high/windows-kernel-cve-2026-122528-7524e1.md)
 - [ارتقای امتیازات محلی در Windows Kernel با CVE-2026-127997](high/windows-kernel-cve-2026-127997-aaf772.md)
 - [ارتقای امتیازات از راه شبکه مجاور در Windows NFC Class Extension؛ CVE-2026-127980](high/windows-nfc-class-extension-cve-2026-127980-19968d.md)
 - [ارتقای امتیازات محلی در Windows Print Spooler با CVE-2026-131679](high/windows-print-spooler-cve-2026-131679-03e9d2.md)
