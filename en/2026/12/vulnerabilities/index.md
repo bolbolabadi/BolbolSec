@@ -375,6 +375,7 @@ Vulnerabilities
 - [CVE-2026-136959: Untrusted CocoaPods Git Submodules Enable Code Execution in Nexus Repository 3](high/cve-2026-136959-untrusted-cocoapods-git-submodules-enable-code-e-c1d397.md)
 - [CVE-2026-137136: Conditional Stored DOM XSS in VenoBox Lightbox](high/cve-2026-137136-conditional-stored-dom-xss-in-venobox-lightbox-b2b88a.md)
 - [CVE-2026-137167: Authenticated Command Execution and File Write in WebORCA On-Premises Edition](high/cve-2026-137167-authenticated-command-execution-and-file-write-i-b58332.md)
+- [CVE-2026-137210: Local Privilege Escalation via Use-After-Free in Windows QWAVE](high/cve-2026-137210-local-privilege-escalation-via-use-after-free-in-32d7e1.md)
 - [CVE-2026-137211: Local Privilege Escalation in Windows Work Folder Service](high/cve-2026-137211-local-privilege-escalation-in-windows-work-folde-cb3cea.md)
 - [CVE-2026-137213: Windows Kernel Double Free Enables Local Privilege Escalation](high/cve-2026-137213-windows-kernel-double-free-enables-local-privile-90fa97.md)
 - [CVE-2026-137217: Local Privilege Escalation in Servicing Stack Updates](high/cve-2026-137217-local-privilege-escalation-in-servicing-stack-up-af35ff.md)
