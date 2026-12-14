@@ -1011,6 +1011,7 @@ Vulnerabilities
 - [CVE-2026-87000: ZotLit Attachment Import Copies Files From Unapproved Local Paths](medium/cve-2026-87000-zotlit-attachment-import-copies-files-from-unappr-fddb13.md)
 - [CVE-2026-87053: Default-Root Container in operator-sdk-builder Increases Post-Compromise Blast Radius](medium/cve-2026-87053-default-root-container-in-operator-sdk-builder-in-4e0961.md)
 - [CVE-2026-89233 and JLSEC-2026-2403: Bounded Out-of-Bounds Defects in Unisoc core_ctl and Qt QTextCodec](medium/cve-2026-89233-and-jlsec-2026-2403-bounded-out-of-bounds-defects-cacf98.md)
+- [CVE-2026-92968: WCFM Missing Authorization Enables Cross-Vendor Product Tampering](medium/cve-2026-92968-wcfm-missing-authorization-enables-cross-vendor-p-32cd59.md)
 - [CVE-2026-92988: Unauthenticated SQL Injection Discovered in SendPress Newsletters WordPress Plugin](medium/cve-2026-92988-unauthenticated-sql-injection-discovered-in-sendp-22500c.md)
 - [CVE-2026-93028: Authorization Flaw Exposes Restored Files in Veeam Backup Enterprise Manager](medium/cve-2026-93028-authorization-flaw-exposes-restored-files-in-veea-dea283.md)
 - [CVE-2026-95408: Factory Reset May Leave eSE Credentials Behind](medium/cve-2026-95408-factory-reset-may-leave-ese-credentials-behind-1cbe91.md)
