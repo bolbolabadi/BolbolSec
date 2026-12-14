@@ -881,6 +881,7 @@ Vulnerabilities
 - [CVE-2026-139976: Reflected XSS Affects WP Spell Check 12.5 and Earlier](medium/cve-2026-139976-reflected-xss-affects-wp-spell-check-12-5-and-ea-aea40c.md)
 - [CVE-2026-140035: Crafted VVC Stream Crashes Fraunhofer HHI VVdeC 3.3.0 Decoder](medium/cve-2026-140035-crafted-vvc-stream-crashes-fraunhofer-hhi-vvdec--ad621b.md)
 - [CVE-2026-140038: Insecure Temporary Directory Handling in Binutils gprofng Enables Local Symlink-Based File Clobbering](medium/cve-2026-140038-insecure-temporary-directory-handling-in-binutil-6bbdfb.md)
+- [CVE-2026-140046: Improper Token-Scope Validation in Binalyze AIR](medium/cve-2026-140046-improper-token-scope-validation-in-binalyze-air-9ea4ab.md)
 - [CVE-2026-140052: Information Disclosure in g-mr SmartCall smart-maxkb](medium/cve-2026-140052-information-disclosure-in-g-mr-smartcall-smart-m-d29601.md)
 - [CVE-2026-140117: Open WebUI Link Handling Can Trigger Unintended Actions](medium/cve-2026-140117-open-webui-link-handling-can-trigger-unintended--d882b3.md)
 - [CVE-2026-140121: NULL Pointer Dereference in GPAC MP4Box Disrupts MP4 Import](medium/cve-2026-140121-null-pointer-dereference-in-gpac-mp4box-disrupts-b424b8.md)
