@@ -364,6 +364,7 @@ Vulnerabilities
 - [CVE-2026-141790: Chrome History Use-After-Free Enables Conditional Sandbox Escape](high/cve-2026-141790-chrome-history-use-after-free-enables-conditiona-fa391b.md)
 - [CVE-2026-141791: V8 Type Confusion Enables Remote Code Execution in Google Chrome](high/cve-2026-141791-v8-type-confusion-enables-remote-code-execution--894eb6.md)
 - [CVE-2026-141793: Google Chrome V8 Type Confusion Enables Remote Code Execution Inside the Sandbox](high/cve-2026-141793-google-chrome-v8-type-confusion-enables-remote-c-dd170f.md)
+- [CVE-2026-141794: High-Severity Use-After-Free in Chrome’s DOM](high/cve-2026-141794-high-severity-use-after-free-in-chrome-s-dom-f9ca5c.md)
 - [CVE-2026-141795: Type Confusion in Google Chrome V8 Enables Sandboxed Code Execution](high/cve-2026-141795-type-confusion-in-google-chrome-v8-enables-sandb-fb56c5.md)
 - [CVE-2026-141797: Chrome Editing Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141797-chrome-editing-use-after-free-enables-sandboxed--be793e.md)
 - [CVE-2026-141798: High-Severity V8 Buffer Overflow Hits Chrome and Microsoft Edge](high/cve-2026-141798-high-severity-v8-buffer-overflow-hits-chrome-and-74d8d0.md)
