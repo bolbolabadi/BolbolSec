@@ -11,6 +11,7 @@ Vulnerabilities
 - [CVE-2026-106481: Wavefront Plugin Resource Proxy Exposes Arbitrary GET Requests to Configured Instance](high/cve-2026-106481-wavefront-plugin-resource-proxy-exposes-arbitrar-1aa297.md)
 - [CVE-2026-109792: Unauthenticated Denial of Service in SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-unauthenticated-denial-of-service-in-sap-netweav-d2a15f.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
+- [CVE-2026-115405: Remote BACnet Routing Denial of Service in bacrouter](high/cve-2026-115405-remote-bacnet-routing-denial-of-service-in-bacro-63e832.md)
 - [CVE-2026-115977: dotCMS dotSAML Authentication Bypass Enables Account Takeover](high/cve-2026-115977-dotcms-dotsaml-authentication-bypass-enables-acc-2ef1d6.md)
 - [CVE-2026-115990: dotCMS SAML Login Callback Enables Post-Authentication Script Injection](high/cve-2026-115990-dotcms-saml-login-callback-enables-post-authenti-70f9e1.md)
 - [CVE-2026-116711: Local Code Execution Risk in Windows Hyper-V](high/cve-2026-116711-local-code-execution-risk-in-windows-hyper-v-2d5d31.md)
