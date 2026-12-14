@@ -168,6 +168,7 @@ Vulnerabilities
 - [CVE-2026-143584: Linux Kernel iommufd Memfd Folio Pin Cleanup Defects Allow Reference-Count Corruption](high/cve-2026-143584-linux-kernel-iommufd-memfd-folio-pin-cleanup-def-228aac.md)
 - [CVE-2026-143598: Linux Kernel virtio GPIO Driver Fixes Slab Out-of-Bounds Read During Device Probe](high/cve-2026-143598-linux-kernel-virtio-gpio-driver-fixes-slab-out-o-4e9318.md)
 - [CVE-2026-143646: Linux Kernel amdkfd Flawed SVM Range Split Leaves DMA Arrays Inconsistent, Causing Out-of-Bounds Read](high/cve-2026-143646-linux-kernel-amdkfd-flawed-svm-range-split-leave-271ef6.md)
+- [CVE-2026-143654: Linux AMDGPU VCE Buffer Validation Flaw Patched](high/cve-2026-143654-linux-amdgpu-vce-buffer-validation-flaw-patched-950520.md)
 - [CVE-2026-143655: Linux Kernel AMDGPU DRM Fixes Broken TLB Invalidation Fence Handling](high/cve-2026-143655-linux-kernel-amdgpu-drm-fixes-broken-tlb-invalid-614ac9.md)
 - [CVE-2026-143661: Linux DRM Scheduler FIFO Race Leaves a Use-After-Free](high/cve-2026-143661-linux-drm-scheduler-fifo-race-leaves-a-use-after-a3b737.md)
 - [CVE-2026-143669: Linux Kernel BPF Task-Work Flaw Can Cause CPU Spins and Kernel Use-After-Free](high/cve-2026-143669-linux-kernel-bpf-task-work-flaw-can-cause-cpu-sp-62846a.md)
