@@ -66,6 +66,7 @@ Vulnerabilities
 - [CVE-2026-122920: Local Privilege Escalation Through a Windows Kernel Use-After-Free](high/cve-2026-122920-local-privilege-escalation-through-a-windows-ker-c808e4.md)
 - [CVE-2026-122940: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-122940-remote-code-execution-risk-in-microsoft-office-e-bad09b.md)
 - [CVE-2026-122947: Windows Biometric Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122947-windows-biometric-service-use-after-free-enables-9183f0.md)
+- [CVE-2026-122949: Heap Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122949-heap-buffer-overflow-in-windows-biometric-servic-a514b0.md)
 - [CVE-2026-123422: Forged Classification Labels Can Be Re-Signed by DCS for Windows](high/cve-2026-123422-forged-classification-labels-can-be-re-signed-by-03b935.md)
 - [CVE-2026-124080: Heap Overflow in Windows SNMP Service Enables Network Code Execution](high/cve-2026-124080-heap-overflow-in-windows-snmp-service-enables-ne-1cb347.md)
 - [CVE-2026-124103: Windows Network Setup Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124103-windows-network-setup-service-use-after-free-ena-0bcaa8.md)
