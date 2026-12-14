@@ -110,6 +110,7 @@ Vulnerabilities
 - [CVE-2026-122916: Windows Narrator Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122916-windows-narrator-untrusted-pointer-dereference-e-747dab.md)
 - [CVE-2026-122920: Local Privilege Escalation Through a Windows Kernel Use-After-Free](high/cve-2026-122920-local-privilege-escalation-through-a-windows-ker-c808e4.md)
 - [CVE-2026-122936: Windows COM+ Event System Service Type Confusion Enables Local Privilege Escalation](high/cve-2026-122936-windows-com-event-system-service-type-confusion--f3b518.md)
+- [CVE-2026-122937: Relative Path Traversal in Windows EFS Enables Local Privilege Escalation](high/cve-2026-122937-relative-path-traversal-in-windows-efs-enables-l-1e2e6e.md)
 - [CVE-2026-122940: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-122940-remote-code-execution-risk-in-microsoft-office-e-bad09b.md)
 - [CVE-2026-122941: High-Severity Use-After-Free Enables Network-Based Code Execution in Windows DNS](high/cve-2026-122941-high-severity-use-after-free-enables-network-bas-5715f7.md)
 - [CVE-2026-122943 Enables Local Privilege Escalation in Windows Storage Management Provider](high/cve-2026-122943-enables-local-privilege-escalation-in-windows-st-cb6e3f.md)
