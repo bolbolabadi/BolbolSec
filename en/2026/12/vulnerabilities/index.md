@@ -378,6 +378,7 @@ Vulnerabilities
 - [CVE-2026-141712: Chrome Accessibility Use-After-Free Enables Sandbox Escape](high/cve-2026-141712-chrome-accessibility-use-after-free-enables-sand-220f40.md)
 - [CVE-2026-141715: Chrome Bindings Type Confusion Enables Sandboxed Code Execution](high/cve-2026-141715-chrome-bindings-type-confusion-enables-sandboxed-26932b.md)
 - [CVE-2026-141716: High-Severity V8 Memory Corruption Flaw Affects Google Chrome](high/cve-2026-141716-high-severity-v8-memory-corruption-flaw-affects--34e39a.md)
+- [CVE-2026-141717: Use-After-Free in Google Chrome Forms Enables Sandboxed Code Execution](high/cve-2026-141717-use-after-free-in-google-chrome-forms-enables-sa-3476fa.md)
 - [CVE-2026-141721: Use-After-Free in Chrome Loader Enables Sandboxed Code Execution from a Crafted HTML Page](high/cve-2026-141721-use-after-free-in-chrome-loader-enables-sandboxe-1829b6.md)
 - [CVE-2026-141727: Chrome Paint Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141727-chrome-paint-use-after-free-enables-sandbox-code-9539f0.md)
 - [CVE-2026-141730: V8 Race Condition Enables Sandboxed Code Execution in Google Chrome](high/cve-2026-141730-v8-race-condition-enables-sandboxed-code-executi-e5fa6e.md)
