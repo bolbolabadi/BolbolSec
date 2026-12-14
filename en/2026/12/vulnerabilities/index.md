@@ -750,6 +750,7 @@ Vulnerabilities
 - [CVE-2026-143284: Linux nvmet-tcp Connection Churn Can Stall Kernel Operations](high/cve-2026-143284-linux-nvmet-tcp-connection-churn-can-stall-kerne-d5b78e.md)
 - [CVE-2026-143285: Remote Denial of Service in Linux nvmet-rdma Teardown](high/cve-2026-143285-remote-denial-of-service-in-linux-nvmet-rdma-tea-db4e52.md)
 - [CVE-2026-143289: Linux Kernel Multicast Routing Queues Misclassify Packets](high/cve-2026-143289-linux-kernel-multicast-routing-queues-misclassif-07de81.md)
+- [CVE-2026-143304: Linux nxpwifi 11AX_CFG TLV Parsing Weakness](high/cve-2026-143304-linux-nxpwifi-11ax-cfg-tlv-parsing-weakness-6234bb.md)
 - [CVE-2026-143409: Linux SH7785 Boot-Time Memory Corruption in the SuperH Interrupt Controller](high/cve-2026-143409-linux-sh7785-boot-time-memory-corruption-in-the--3c5750.md)
 - [CVE-2026-143414: Linux Kernel ntfs3 Out-of-Bounds Write Flaw](high/cve-2026-143414-linux-kernel-ntfs3-out-of-bounds-write-flaw-4db03a.md)
 - [CVE-2026-143417: Linux Kernel NTFS MFT Writeback Vulnerability](high/cve-2026-143417-linux-kernel-ntfs-mft-writeback-vulnerability-cc3ff6.md)
