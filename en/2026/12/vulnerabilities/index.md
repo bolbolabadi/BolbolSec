@@ -607,6 +607,7 @@ Vulnerabilities
 - [CVE-2026-143962: Stored XSS in Master Addons for Elementor MA Info Box Widget](medium/cve-2026-143962-stored-xss-in-master-addons-for-elementor-ma-inf-86f2ba.md)
 - [CVE-2026-143975: HireZoot Template Injection Exposes Internal Email Addresses](medium/cve-2026-143975-hirezoot-template-injection-exposes-internal-ema-4bbabf.md)
 - [CVE-2026-143985: Broken Access Control in Booking Activities WordPress Plugin](medium/cve-2026-143985-broken-access-control-in-booking-activities-word-ede8cc.md)
+- [CVE-2026-143990: Broken Access Control in Frontend Admin by DynamiApps](medium/cve-2026-143990-broken-access-control-in-frontend-admin-by-dynam-115230.md)
 - [CVE-2026-144001: Sensitive Data Exposure in Cloudways Breeze WordPress Plugin Before 2.6.6](medium/cve-2026-144001-sensitive-data-exposure-in-cloudways-breeze-word-e72bf0.md)
 - [CVE-2026-144023: Sensitive Data Exposure in The Events Calendar](medium/cve-2026-144023-sensitive-data-exposure-in-the-events-calendar-46b886.md)
 - [CVE-2026-144038: Sensitive Data Exposure Risk in POSIMYTH Innovations Nexter Extension](medium/cve-2026-144038-sensitive-data-exposure-risk-in-posimyth-innovat-4fda96.md)
