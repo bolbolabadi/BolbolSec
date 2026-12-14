@@ -409,6 +409,7 @@
 - [CVE-2026-132578؛ جعل هویت شبکه‌ای در Microsoft Exchange Server](high/cve-2026-132578-microsoft-exchange-server-956be7.md)
 - [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
+- [CVE-2026-133286؛ تهدید انکار سرویس در .NET با پیچیدگی الگوریتمی ناکارآمد](high/cve-2026-133286-net-d18425.md)
 - [CVE-2026-133347: آسیب‌پذیری بحرانی تزریق شیء PHP در هسته Joomla!](high/cve-2026-133347-php-joomla-2df0e8.md)
 - [CVE-2026-133373؛ آسیب‌پذیری Use After Free در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-133373-use-after-free-microsoft-office-5cd4a9.md)
 - [CVE-2026-133384؛ سرریز بافر در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-133384-microsoft-sql-server-8812e6.md)
