@@ -444,6 +444,7 @@ Vulnerabilities
 - [CVE-2026-134109: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134109-sql-injection-enables-privilege-escalation-in-mi-1bcdca.md)
 - [CVE-2026-134113: Authenticated Use-After-Free in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-134113-authenticated-use-after-free-in-microsoft-sql-se-c3a031.md)
 - [CVE-2026-134114: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134114-sql-injection-enables-privilege-escalation-in-mi-690953.md)
+- [CVE-2026-134115: Network-Based Code Execution via SQL Server Use-After-Free](high/cve-2026-134115-network-based-code-execution-via-sql-server-use--72c6d1.md)
 - [CVE-2026-134121: Heap-Based Buffer Overflow in Microsoft SQL Server Enables Network-Reachable Code Execution](high/cve-2026-134121-heap-based-buffer-overflow-in-microsoft-sql-serv-1143c1.md)
 - [CVE-2026-134137: High-Severity Type Confusion Enables Unauthenticated Remote Code Execution in Microsoft SQL Server](high/cve-2026-134137-high-severity-type-confusion-enables-unauthentic-541603.md)
 - [CVE-2026-134137: Type Confusion in SQL Server Enables Unauthenticated Remote Code Execution](high/cve-2026-134137-type-confusion-in-sql-server-enables-unauthentic-0eb1fc.md)
