@@ -336,6 +336,7 @@ Vulnerabilities
 - [CVE-2026-137223: Race Condition in Windows Remote Access Connection Manager Enables Local Privilege Escalation](high/cve-2026-137223-race-condition-in-windows-remote-access-connecti-fb8723.md)
 - [CVE-2026-137225: Local Privilege Escalation Through a Use-After-Free in Windows BITS](high/cve-2026-137225-local-privilege-escalation-through-a-use-after-f-4f884a.md)
 - [CVE-2026-137227: High-Severity Use-After-Free in Windows NVMe over Fabrics Opens Pre-Authentication Remote Code Execution Path](high/cve-2026-137227-high-severity-use-after-free-in-windows-nvme-ove-e080c3.md)
+- [CVE-2026-137305: Grav Form Plugin Code Injection via Upload Destination](high/cve-2026-137305-grav-form-plugin-code-injection-via-upload-desti-bdbb11.md)
 - [CVE-2026-137856: GraphQL Resource Exhaustion Threatens Zimbra Mailbox Availability](high/cve-2026-137856-graphql-resource-exhaustion-threatens-zimbra-mai-bde99f.md)
 - [CVE-2026-137920: Stored XSS Flaw in Full Width Banner Slider Wp WordPress Plugin](high/cve-2026-137920-stored-xss-flaw-in-full-width-banner-slider-wp-w-14d714.md)
 - [CVE-2026-137950: Stored XSS Risk in Nks WP Responsive Tabs Plugin](high/cve-2026-137950-stored-xss-risk-in-nks-wp-responsive-tabs-plugin-25cce4.md)
