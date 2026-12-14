@@ -424,6 +424,7 @@
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
 - [CVE-2026-140248: فرار از ریشهٔ استخراج در node-tar با ترکیب دو سمبلیک لینک](high/cve-2026-140248-node-tar-e1d13b.md)
 - [CVE-2026-140250؛ دور زدن کنترل مسیر در node-tar با پیوند‌های نمادین زنجیره‌ای](high/cve-2026-140250-node-tar-8bc2d9.md)
+- [CVE-2026-140251: بن‌بست مسیر در استخراج ناهمگام آرشیو با node-tar و خطر انکار سرویس](high/cve-2026-140251-node-tar-7e41be.md)
 - [آسیب‌پذیری CVE-2026-140365 در ARTEX؛ ورود بی‌در رو به حساب مدیر](high/cve-2026-140365-artex-541ac0.md)
 - [CVE-2026-140427؛ کنترل مالکیت lease در Durable Workflow ناقص است](high/cve-2026-140427-lease-durable-workflow-318c9a.md)
 - [CVE-2026-140849؛ ریست کارت‌های Nokia SR OS با بسته‌های بدشکل](high/cve-2026-140849-nokia-sr-os-cc9612.md)
