@@ -1123,6 +1123,7 @@ Vulnerabilities
 - [CVE-2026-150258: Blind SSRF in f-ck_data_brokers via Unvalidated robots.txt Redirects](medium/cve-2026-150258-blind-ssrf-in-f-ck-data-brokers-via-unvalidated--13b81f.md)
 - [CVE-2026-150423: Publicly Exploitable SSRF Flaw in Invoice Ninja PDF Rendering](medium/cve-2026-150423-publicly-exploitable-ssrf-flaw-in-invoice-ninja--8dfd99.md)
 - [CVE-2026-150556: Sensitive Data Exposure in Podlove Podcast Publisher](medium/cve-2026-150556-sensitive-data-exposure-in-podlove-podcast-publi-731798.md)
+- [CVE-2026-150615: Observable Response Discrepancy in modified eCommerce Shopsoftware Download Handler](medium/cve-2026-150615-observable-response-discrepancy-in-modified-ecom-3d019f.md)
 - [CVE-2026-150616: Origin Validation Weakness in DualSafe Password Manager & Digital Vault Extension](medium/cve-2026-150616-origin-validation-weakness-in-dualsafe-password--37227a.md)
 - [CVE-2026-150639: Stored XSS in the Glance Docker Containers Widget](medium/cve-2026-150639-stored-xss-in-the-glance-docker-containers-widge-8d4c2b.md)
 - [CVE-2026-150658: CordysCRM Authenticated SSRF Bypass via HTTP Redirects](medium/cve-2026-150658-cordyscrm-authenticated-ssrf-bypass-via-http-red-278d68.md)
