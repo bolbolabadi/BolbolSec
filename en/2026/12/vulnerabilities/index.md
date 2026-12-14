@@ -101,6 +101,7 @@ Vulnerabilities
 - [CVE-2026-130188: High-Severity Use-After-Free Threat in Microsoft 365 Apps Excel](high/cve-2026-130188-high-severity-use-after-free-threat-in-microsoft-de6466.md)
 - [CVE-2026-130198: Untrusted Pointer Dereference in Microsoft Office Excel](high/cve-2026-130198-untrusted-pointer-dereference-in-microsoft-offic-ea93c9.md)
 - [CVE-2026-130201: Authenticated XSS Enables SharePoint Content Spoofing](high/cve-2026-130201-authenticated-xss-enables-sharepoint-content-spo-73a26d.md)
+- [CVE-2026-130209: Network-Reachable Heap Overflow Poses High Risk to Microsoft Office Excel](high/cve-2026-130209-network-reachable-heap-overflow-poses-high-risk--561f1b.md)
 - [CVE-2026-130222: Microsoft Office Word Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-130222-microsoft-office-word-use-after-free-vulnerabili-ad3a71.md)
 - [CVE-2026-130227: High-Severity Heap Overflow Enables Remote Code Execution in Microsoft Office Word](high/cve-2026-130227-high-severity-heap-overflow-enables-remote-code--448cdb.md)
 - [CVE-2026-130229: High-Severity Use-After-Free in Microsoft Office Excel](high/cve-2026-130229-high-severity-use-after-free-in-microsoft-office-48aaa5.md)
