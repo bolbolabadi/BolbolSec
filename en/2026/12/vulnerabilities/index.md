@@ -147,6 +147,7 @@ Vulnerabilities
 - [CVE-2026-130316: Out-of-Bounds Read in Microsoft Office Word Enables Local Code Execution](high/cve-2026-130316-out-of-bounds-read-in-microsoft-office-word-enab-ae8479.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
 - [CVE-2026-131679: Windows Print Spooler Local Privilege Escalation](high/cve-2026-131679-windows-print-spooler-local-privilege-escalation-68707a.md)
+- [CVE-2026-131681: Local Privilege Escalation via Use-After-Free in QWAVE](high/cve-2026-131681-local-privilege-escalation-via-use-after-free-in-be3c61.md)
 - [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-2f892a.md)
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
