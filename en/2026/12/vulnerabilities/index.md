@@ -161,6 +161,7 @@ Vulnerabilities
 - [CVE-2026-136612: Kiali Tracing Check Endpoint Enables SSRF and Credential Exfiltration](high/cve-2026-136612-kiali-tracing-check-endpoint-enables-ssrf-and-cr-1a6c45.md)
 - [CVE-2026-136959: Untrusted CocoaPods Git Submodules Enable Code Execution in Nexus Repository 3](high/cve-2026-136959-untrusted-cocoapods-git-submodules-enable-code-e-c1d397.md)
 - [CVE-2026-137167: Authenticated Command Execution and File Write in WebORCA On-Premises Edition](high/cve-2026-137167-authenticated-command-execution-and-file-write-i-b58332.md)
+- [CVE-2026-137211: Local Privilege Escalation in Windows Work Folder Service](high/cve-2026-137211-local-privilege-escalation-in-windows-work-folde-cb3cea.md)
 - [CVE-2026-137223: Race Condition in Windows Remote Access Connection Manager Enables Local Privilege Escalation](high/cve-2026-137223-race-condition-in-windows-remote-access-connecti-fb8723.md)
 - [CVE-2026-137225: Local Privilege Escalation Through a Use-After-Free in Windows BITS](high/cve-2026-137225-local-privilege-escalation-through-a-use-after-f-4f884a.md)
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
