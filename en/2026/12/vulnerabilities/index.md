@@ -549,6 +549,7 @@ Vulnerabilities
 - [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
 - [CVE-2026-149960: Cross-Tenant Account Takeover via Authorizer SCIM PATCH Endpoint](high/cve-2026-149960-cross-tenant-account-takeover-via-authorizer-sci-a5030e.md)
 - [CVE-2026-150287: Public Exploit Targets RTSP Denial of Service in Imou LC-TA4D](high/cve-2026-150287-public-exploit-targets-rtsp-denial-of-service-in-c8f410.md)
+- [CVE-2026-150325: Symlink-Following File Write in Incus Recursive Pull Operations](high/cve-2026-150325-symlink-following-file-write-in-incus-recursive--b1ea86.md)
 - [CVE-2026-150505: Cockpit CMS Unrestricted File Upload Enables Authenticated Code Execution](high/cve-2026-150505-cockpit-cms-unrestricted-file-upload-enables-aut-16e78a.md)
 - [CVE-2026-150602: Malicious `.npmrc` Files Can Hijack nvm Operations in Untrusted Project Directories](high/cve-2026-150602-malicious-npmrc-files-can-hijack-nvm-operations--b09ccd.md)
 - [CVE-2026-150603: nvm Archive Substitution Race Allows Malicious Node.js Runtime Installation](high/cve-2026-150603-nvm-archive-substitution-race-allows-malicious-n-adecae.md)
