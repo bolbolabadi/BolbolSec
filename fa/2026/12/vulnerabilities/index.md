@@ -240,6 +240,7 @@
 - [CVE-2026-130279: آسیب‌پذیری استفاده پس از آزادسازی در Microsoft Office Word](high/cve-2026-130279-microsoft-office-word-616834.md)
 - [CVE-2026-130280؛ سرریز عدد صحیح در Microsoft Office Excel با خطر اجرای کد از راه دور](high/cve-2026-130280-microsoft-office-excel-62ccfa.md)
 - [CVE-2026-130286؛ سرریز بافر مبتنی بر heap در Microsoft Office Word](high/cve-2026-130286-heap-microsoft-office-word-2b6ff6.md)
+- [CVE-2026-130287؛ سرریز بافر در Microsoft Office Excel با امکان اجرای کد از راه دور](high/cve-2026-130287-microsoft-office-excel-cbbf95.md)
 - [CVE-2026-130288؛ سرریز بافر در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-130288-microsoft-office-49a031.md)
 - [CVE-2026-130289؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130289-heap-microsoft-office-excel-0a6950.md)
 - [CVE-2026-130293؛ سرریز بافر در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-130293-microsoft-office-62b62e.md)
