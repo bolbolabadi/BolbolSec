@@ -1179,6 +1179,7 @@ Vulnerabilities
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
 - [CVE-2026-90958: FreeIPA SMB/NTLM Authentication Bypasses Account Lockout](critical/cve-2026-90958-freeipa-smb-ntlm-authentication-bypasses-account--1a4936.md)
+- [CVE-2026-91728: Integer Overflow in Google Chrome V8 Enables Sandboxed Code Execution](critical/cve-2026-91728-integer-overflow-in-google-chrome-v8-enables-sand-7a9998.md)
 - [Faye websocket-driver vulnerabilities expose WebSocket servers to message duplication and crashes](critical/faye-websocket-driver-vulnerabilities-expose-websocket-servers-t-928e2a.md)
 - [Two Critical Database Flaws: CouchDB Role Escalation and OrientDB Server-Side Code Execution](critical/two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897.md)
 - [Two Sibling Flaws in Bahmni Core Expose Patient Data and File System to Attack](critical/two-sibling-flaws-in-bahmni-core-expose-patient-data-and-file-sy-130128.md)
