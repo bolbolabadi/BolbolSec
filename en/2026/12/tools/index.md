@@ -28,6 +28,7 @@ Tools
 - [cookiescanner: An Open-Source Utility for Auditing Cookie Security Attributes Across Multiple Hosts](informational/cookiescanner-an-open-source-utility-for-auditing-cookie-securit-d2c111.md)
 - [cookiescanner: Inspect Cookie Security Attributes Across Multiple Websites](informational/cookiescanner-inspect-cookie-security-attributes-across-multiple-aca2d1.md)
 - [CVE-2020-11932 Exposes LUKS Passphrases in Ubuntu Server Installer Artifacts](informational/cve-2020-11932-exposes-luks-passphrases-in-ubuntu-server-install-6501e7.md)
+- [Daybreak for Codex: Unified Vulnerability Triage and AI-Assisted Patch Review](informational/daybreak-for-codex-unified-vulnerability-triage-and-ai-assisted--cc850a.md)
 - [Decepticon Review: Autonomous Red Team Agent with Local Orchestration](informational/decepticon-review-autonomous-red-team-agent-with-local-orchestra-d46136.md)
 - [DiagTrackEoP: Abusing SeImpersonate Through DiagTrack RPC](informational/diagtrackeop-abusing-seimpersonate-through-diagtrack-rpc-175bd9.md)
 - [dnSpy Under the Microscope: A Reverse-Engineering Tool, Not a Vulnerability — and Why That Distinction Matters](informational/dnspy-under-the-microscope-a-reverse-engineering-tool-not-a-vuln-4ac7d4.md)
