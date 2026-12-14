@@ -84,6 +84,7 @@ Vulnerabilities
 - [CVE-2026-123399: Local Privilege Escalation in Windows Diagnostic Policy Service](high/cve-2026-123399-local-privilege-escalation-in-windows-diagnostic-8c11da.md)
 - [CVE-2026-123422: Forged Classification Labels Can Be Re-Signed by DCS for Windows](high/cve-2026-123422-forged-classification-labels-can-be-re-signed-by-03b935.md)
 - [CVE-2026-124080: Heap Overflow in Windows SNMP Service Enables Network Code Execution](high/cve-2026-124080-heap-overflow-in-windows-snmp-service-enables-ne-1cb347.md)
+- [CVE-2026-124088: Local Privilege Escalation Vulnerability in Windows TCP/IP](high/cve-2026-124088-local-privilege-escalation-vulnerability-in-wind-9c438c.md)
 - [CVE-2026-124103: Windows Network Setup Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124103-windows-network-setup-service-use-after-free-ena-0bcaa8.md)
 - [CVE-2026-124109: Windows LSA Stack Buffer Overflow Enables Local Privilege Escalation](high/cve-2026-124109-windows-lsa-stack-buffer-overflow-enables-local--c91e8b.md)
 - [CVE-2026-124118: Local Privilege Escalation via Double Free in Windows Diagnostic Policy Service](high/cve-2026-124118-local-privilege-escalation-via-double-free-in-wi-7dfcf1.md)
