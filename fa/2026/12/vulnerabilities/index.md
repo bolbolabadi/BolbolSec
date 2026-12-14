@@ -558,6 +558,7 @@
 - [CVE-2026-143558: سرریز شمارش مرجع folio در هسته Linux هنگام splice کردن به pipe](high/cve-2026-143558-folio-linux-splice-pipe-66467b.md)
 - [CVE-2026-143559: وقتی شمارنده ارجاع فولیوهای pagecache در هسته لینوکس منفی می‌شود](high/cve-2026-143559-pagecache-7950dc.md)
 - [CVE-2026-143561؛ سرریز جدول PTE در عملیات UFFDIO_MOVE هسته لینوکس](high/cve-2026-143561-pte-uffdio-move-7d601c.md)
+- [CVE-2026-143568؛ خرابی حافظه در fault-around هسته لینوکس](high/cve-2026-143568-fault-around-1e0e7c.md)
 - [CVE-2026-143571: نقص قفل SRCU در مسیر KVM مخصوص PowerPC Book3S HV هسته لینوکس](high/cve-2026-143571-srcu-kvm-powerpc-book3s-hv-1e8c33.md)
 - [CVE-2026-143572؛ ناهماهنگی IDR در KVM برای PowerPC](high/cve-2026-143572-idr-kvm-powerpc-13a20f.md)
 - [CVE-2026-143575؛ خطر crash و نشت داده کرنل در همگام‌سازی ipvs](high/cve-2026-143575-crash-ipvs-2a0ac4.md)
