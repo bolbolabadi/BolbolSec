@@ -570,6 +570,7 @@
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-143409؛ سرریز حافظه در کنترلر وقفه هسته لینوکس روی SH7785LCR](high/cve-2026-143409-sh7785lcr-d83c68.md)
+- [CVE-2026-143414؛ سرریز بافر در درایور ntfs3 هسته لینوکس](high/cve-2026-143414-ntfs3-5a3a67.md)
 - [CVE-2026-143417؛ بررسی ایراد writeback فایل‌سستم NTFS در هسته Linux](high/cve-2026-143417-writeback-ntfs-linux-debfcc.md)
 - [CVE-2026-143437: نقص اعتبارسنجی در درایور حرارتی Spreadtrum هسته لینوکس](high/cve-2026-143437-spreadtrum-90bd77.md)
 - [CVE-2026-143442: خطای اعتبارسنجی در درایور ste_dma40 لینوکس و خطر دسترسی خارج از محدوده آرایه](high/cve-2026-143442-ste-dma40-4e5fa3.md)
