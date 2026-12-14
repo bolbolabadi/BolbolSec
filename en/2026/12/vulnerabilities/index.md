@@ -277,6 +277,7 @@ Vulnerabilities
 - [CVE-2026-140129: Public Exploit Targets Tenda CP3 RTSP Service](high/cve-2026-140129-public-exploit-targets-tenda-cp3-rtsp-service-5f107b.md)
 - [CVE-2026-140158: Out-of-Bounds Write in Adobe Acrobat Reader Opens Door to Arbitrary Code Execution](high/cve-2026-140158-out-of-bounds-write-in-adobe-acrobat-reader-open-4e61f6.md)
 - [CVE-2026-140167: Use-After-Free in Adobe Acrobat Reader DC Annotation Handling Allows Remote Code Execution](high/cve-2026-140167-use-after-free-in-adobe-acrobat-reader-dc-annota-2baa72.md)
+- [CVE-2026-140169: Adobe Acrobat Reader Out-of-Bounds Write Vulnerability](high/cve-2026-140169-adobe-acrobat-reader-out-of-bounds-write-vulnera-ae447a.md)
 - [CVE-2026-140195: A Malicious Document Could Trigger Code Execution in Adobe Acrobat Reader](high/cve-2026-140195-a-malicious-document-could-trigger-code-executio-86c95d.md)
 - [CVE-2026-140198: Adobe Acrobat Reader Out-of-Bounds Write Could Enable User-Context Code Execution](high/cve-2026-140198-adobe-acrobat-reader-out-of-bounds-write-could-e-a8b614.md)
 - [CVE-2026-140215: Acrobat Reader Uncontrolled Search Path Element Enables Code Execution](high/cve-2026-140215-acrobat-reader-uncontrolled-search-path-element--357755.md)
