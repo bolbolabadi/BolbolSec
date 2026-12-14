@@ -730,6 +730,7 @@ Vulnerabilities
 - [CVE-2026-119008: Improper Data Management Flaw in Huawei HarmonyOS Location Service](medium/cve-2026-119008-improper-data-management-flaw-in-huawei-harmonyo-bc41f5.md)
 - [CVE-2026-119150: Authenticated Query Triggers Stack-Exhausting Recursion in Elasticsearch](medium/cve-2026-119150-authenticated-query-triggers-stack-exhausting-re-dda6f4.md)
 - [CVE-2026-120038: Credential-Binding Flaw in IBM Langflow OSS Exposes OpenAI API Keys](medium/cve-2026-120038-credential-binding-flaw-in-ibm-langflow-oss-expo-5bf3c9.md)
+- [CVE-2026-120039: Incomplete Validation in IBM Langflow OSS Security Scanner](medium/cve-2026-120039-incomplete-validation-in-ibm-langflow-oss-securi-e73453.md)
 - [CVE-2026-120106: Stored XSS in dotCMS Legacy Content Preview](medium/cve-2026-120106-stored-xss-in-dotcms-legacy-content-preview-f3995c.md)
 - [CVE-2026-120768: dotCMS Legacy Translation Endpoint Leaks Metadata on Restricted Contentlets](medium/cve-2026-120768-dotcms-legacy-translation-endpoint-leaks-metadat-1e6147.md)
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
