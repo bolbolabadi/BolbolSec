@@ -108,6 +108,7 @@
 - [CVE-2026-125534؛ ارتقای امتیازات محلی از راه آزادسازی دوباره حافظه در Windows NetBIOS](high/cve-2026-125534-windows-netbios-ba00ce.md)
 - [CVE-2026-125539؛ ارتقای امتیازات محلی در Windows Cloud Files Mini Filter Driver](high/cve-2026-125539-windows-cloud-files-mini-filter-driver-aa56fc.md)
 - [CVE-2026-125541: آسیب‌پذیری Use After Free در Windows NetBIOS با امکان ارتقای امتیازات محلی](high/cve-2026-125541-use-after-free-windows-netbios-c8aaea.md)
+- [CVE-2026-125553؛ بررسی سرریز بافر heap در Windows NTFS و ارزیابی ریسک واقعی](high/cve-2026-125553-heap-windows-ntfs-644410.md)
 - [CVE-2026-125555؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-125555-microsoft-office-excel-55e853.md)
 - [CVE-2026-125557 — آسیب‌پذیری سرریز بافر در Windows Installer و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125557-windows-installer-ca502a.md)
 - [CVE-2026-125561؛ ارتقای امتیازات محلی از راه درایور UDFS در ویندوز](high/cve-2026-125561-udfs-b60d1b.md)
