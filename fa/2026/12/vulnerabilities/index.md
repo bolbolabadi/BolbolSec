@@ -97,6 +97,7 @@
 - [آسیب‌پذیری CVE-2026-125478 در Microsoft Color Management؛ سرریز بافر روی Heap با اجرای کد محلی](high/cve-2026-125478-microsoft-color-management-heap-f476fd.md)
 - [CVE-2026-125483؛ آسیب‌پذیری type confusion در Windows Management Instrumentation](high/cve-2026-125483-type-confusion-windows-management-instrumentatio-a37c8e.md)
 - [CVE-2026-125483؛ ارتقای امتیازات محلی در Windows Management Instrumentation](high/cve-2026-125483-windows-management-instrumentation-3b8d4a.md)
+- [CVE-2026-125488؛ سرریز بافر heap در Microsoft Windows Media Foundation با امکان اجرای کد از راه دور](high/cve-2026-125488-heap-microsoft-windows-media-foundation-03c8dd.md)
 - [CVE-2026-125492؛ خواندن خارج از محدوده در Windows NetBIOS و خطر ارتقای امتیازات محلی](high/cve-2026-125492-windows-netbios-96a281.md)
 - [CVE-2026-125494؛ آسیب‌پذیری نوشتن خارج از محدوده در سرویس AppX ویندوز](high/cve-2026-125494-appx-9ca8ee.md)
 - [CVE-2026-125502: آسیب‌پذیری Double Free در Application Information Services](high/cve-2026-125502-double-free-application-information-services-c19646.md)
