@@ -43,6 +43,7 @@
 - [CVE-2026-122492: آسیب‌پذیری استفاده پس از آزادسازی حافظه در Microsoft Graphics Component](high/cve-2026-122492-microsoft-graphics-component-449863.md)
 - [CVE-2026-122505: آسیب‌پذیری Double Free در EAP-TTLS ویندوز با امکان اجرای کد از راه دور](high/cve-2026-122505-double-free-eap-ttls-84c35c.md)
 - [CVE-2026-122510؛ رقابت زمانی در Windows Graphics Kernel و خطر افزایش سطح دسترسی](high/cve-2026-122510-windows-graphics-kernel-db9c19.md)
+- [CVE-2026-122514؛ ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122514-windows-kernel-41b6bf.md)
 - [CVE-2026-122530؛ سرریز بافر heap در Storage Port Driver و خطر ارتقای امتیازات محلی](high/cve-2026-122530-heap-storage-port-driver-151b95.md)
 - [CVE-2026-122535؛ امکان ارتقای امتیازات محلی در Windows Network Setup Service](high/cve-2026-122535-windows-network-setup-service-b2867b.md)
 - [CVE-2026-122537؛ خرابی حافظه در Windows NTFS و خطر ارتقای امتیازات محلی](high/cve-2026-122537-windows-ntfs-15533f.md)
