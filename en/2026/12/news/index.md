@@ -187,6 +187,7 @@ News
 - [Exposed AI Coding Agents Used to Hijack Sessions and Harvest Credentials](medium/exposed-ai-coding-agents-used-to-hijack-sessions-and-harvest-cre-d429eb.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
+- [Meta Service Disruption Hits WhatsApp, Instagram, and Facebook on December 14, 2026](medium/meta-service-disruption-hits-whatsapp-instagram-and-facebook-on--fd7f6c.md)
 - [Origin Energy Takes 1Bill Customer Systems Offline After Confirmed Unauthorized Access](medium/origin-energy-takes-1bill-customer-systems-offline-after-confirm-6eff4b.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
 - [Perplexity Halves Automated Cloud-Credential Campaign After 48,000-Request Burst](medium/perplexity-halves-automated-cloud-credential-campaign-after-48-0-400c64.md)
