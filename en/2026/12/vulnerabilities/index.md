@@ -30,6 +30,7 @@ Vulnerabilities
 - [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
 - [CVE-2026-122642: Heap Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122642-heap-overflow-enables-local-privilege-escalation-7f73a7.md)
 - [CVE-2026-122694: Windows Kernel Race Condition Enables Local Privilege Escalation](high/cve-2026-122694-windows-kernel-race-condition-enables-local-priv-453768.md)
+- [CVE-2026-122704: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122704-windows-kernel-use-after-free-enables-local-priv-a04544.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-122709: Use-After-Free Flaw in Windows Media Allows Local Privilege Escalation](high/cve-2026-122709-use-after-free-flaw-in-windows-media-allows-loca-71b340.md)
 - [CVE-2026-122754: Windows Kernel Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-122754-windows-kernel-out-of-bounds-read-enables-local--230668.md)
