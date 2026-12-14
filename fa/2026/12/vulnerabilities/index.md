@@ -605,6 +605,7 @@
 - [CVE-2026-143584؛ نقص پاک‌سازی پین در iommufd هسته Linux](high/cve-2026-143584-iommufd-linux-a50248.md)
 - [CVE-2026-143598؛ خواندن خارج از محدوده در درایور GPIO مجازی Linux](high/cve-2026-143598-gpio-linux-4bf644.md)
 - [CVE-2026-143604: اشاره به inode آزاد‌شده در زیرسیستم FUSE هسته لینوکس](high/cve-2026-143604-inode-fuse-5b3112.md)
+- [CVE-2026-143624؛ سرریز بافر DMA در درایور صوتی Qualcomm هسته لینوکس](high/cve-2026-143624-dma-qualcomm-882add.md)
 - [CVE-2026-143632؛ اعتبارسنجی ناقص فرمان‌های گرافیکی در drm/vmwgfx](high/cve-2026-143632-drm-vmwgfx-9a48dd.md)
 - [CVE-2026-143633: نوشتن خارج از محدوده در درایور گرافیکی vmwgfx هسته لینوکس](high/cve-2026-143633-vmwgfx-325d22.md)
 - [CVE-2026-143636؛ نقص مدیریت منابع cursor در درایور vmwgfx هسته Linux](high/cve-2026-143636-cursor-vmwgfx-linux-6fbad3.md)
