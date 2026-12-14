@@ -124,6 +124,7 @@
 - [CVE-2026-126931؛ شرایط رقابتی در IBM AIX و VIOS با پیامد ارتقای امتیازات و انکار سرویس](high/cve-2026-126931-ibm-aix-vios-f79648.md)
 - [CVE-2026-126983: جعل پیام SMB3 با استفاده مجدد از nonce در Samba](high/cve-2026-126983-smb3-nonce-samba-50e2e0.md)
 - [CVE-2026-127067: برخورد فضای‌نام در IBM Langflow OSS و فرار از سطح دسترسی](high/cve-2026-127067-ibm-langflow-oss-81abf6.md)
+- [CVE-2026-127931؛ رقابت زمانی در Windows MIDI Service Module و خطر ارتقای سطح دسترسی](high/cve-2026-127931-windows-midi-service-module-c07c1a.md)
 - [CVE-2026-127936 | آسیب‌پذیری اشاره‌گر نامعتبر در Windows NTFS؛ ارتقای امتیازات محلی](high/cve-2026-127936-windows-ntfs-8440ee.md)
 - [CVE-2026-127939؛ مسیر محلی ارتقای امتیازات در Windows Kernel](high/cve-2026-127939-windows-kernel-c536cd.md)
 - [CVE-2026-127951؛ ارتقای امتیازات محلی در Windows Process State Manager](high/cve-2026-127951-windows-process-state-manager-fc5363.md)
