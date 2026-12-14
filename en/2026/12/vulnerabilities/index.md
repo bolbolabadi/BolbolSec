@@ -148,6 +148,7 @@ Vulnerabilities
 - [CVE-2026-143409: Linux SH7785 Boot-Time Memory Corruption in the SuperH Interrupt Controller](high/cve-2026-143409-linux-sh7785-boot-time-memory-corruption-in-the--3c5750.md)
 - [CVE-2026-143471: Linux Kernel IPVS Connection-Deletion Race Enables Kernel Use-After-Free](high/cve-2026-143471-linux-kernel-ipvs-connection-deletion-race-enabl-989ce3.md)
 - [CVE-2026-143477: Linux Kernel ext4 Out-of-Bounds memmove Can Crash the Kernel](high/cve-2026-143477-linux-kernel-ext4-out-of-bounds-memmove-can-cras-f28099.md)
+- [CVE-2026-143480: Linux Kernel keyctl_pkey_e_d_s() Userspace Buffer Overflow](high/cve-2026-143480-linux-kernel-keyctl-pkey-e-d-s-userspace-buffer--c2f5be.md)
 - [CVE-2026-143489: Linux Kernel i915 VMA Use-After-Free Race](high/cve-2026-143489-linux-kernel-i915-vma-use-after-free-race-b79e2f.md)
 - [CVE-2026-143493: Missing Lock Creates Linux Kernel Tracing Race Condition](high/cve-2026-143493-missing-lock-creates-linux-kernel-tracing-race-c-4b0fe2.md)
 - [CVE-2026-143558: Linux Kernel Folio Refcount Overflow Risk in Pipe Splicing](high/cve-2026-143558-linux-kernel-folio-refcount-overflow-risk-in-pip-2fa5c7.md)
