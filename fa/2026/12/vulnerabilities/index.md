@@ -54,6 +54,7 @@
 - [CVE-2026-122853؛ ارتقای امتیازات محلی در سیستم فایل exFAT ویندوز](high/cve-2026-122853-exfat-a52718.md)
 - [CVE-2026-122854؛ ارتقای امتیازات محلی در Windows Autopilot](high/cve-2026-122854-windows-autopilot-8c0fea.md)
 - [آسیب‌پذیری CVE-2026-122878 در سرویس بیومتریک ویندوز؛ ارتقای امتیاز محلی از مسیر سرریز بافر هیپ](high/cve-2026-122878-f43e09.md)
+- [CVE-2026-122906؛ خواندن خارج از محدوده حافظه در Windows EAP-TTLS](high/cve-2026-122906-windows-eap-ttls-926a7f.md)
 - [CVE-2026-122908؛ مسیر ارتقای امتیازات محلی در Windows Fast FAT Driver](high/cve-2026-122908-windows-fast-fat-driver-4a94ee.md)
 - [CVE-2026-122916: اشاره‌گر غیرقابل اعتماد در Windows Narrator و مسیر ارتقای امتیازات محلی](high/cve-2026-122916-windows-narrator-cfa7d4.md)
 - [ارتقای امتیازات محلی در هسته ویندوز با CVE-2026-122920](high/cve-2026-122920-2aa80c.md)
