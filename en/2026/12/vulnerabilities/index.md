@@ -431,6 +431,7 @@ Vulnerabilities
 - [CVE-2026-58931: Silent Confused Deputy in Android MmsProvider Lets Local Attackers Tamper with MMS Data](high/cve-2026-58931-silent-confused-deputy-in-android-mmsprovider-let-e5bcf2.md)
 - [CVE-2026-59034: Heap Out-of-Bounds Read Enables Remote Information Disclosure](high/cve-2026-59034-heap-out-of-bounds-read-enables-remote-informatio-294c01.md)
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
+- [CVE-2026-59055: Android Private Compute Core sandbox bypass enables local privilege escalation](high/cve-2026-59055-android-private-compute-core-sandbox-bypass-enabl-301a45.md)
 - [CVE-2026-59427: Spring Cloud Gateway LocalResponseCache Can Disclose Protected Responses](high/cve-2026-59427-spring-cloud-gateway-localresponsecache-can-discl-12ffbd.md)
 - [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-66128: Spoofed Powerline Management Messages Can Disrupt Network Availability](high/cve-2026-66128-spoofed-powerline-management-messages-can-disrupt-a42f03.md)
