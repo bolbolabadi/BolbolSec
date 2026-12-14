@@ -185,6 +185,7 @@ Vulnerabilities
 - [CVE-2026-141340: dRep OS Command Injection via Crafted Genome File Names in ANImf](high/cve-2026-141340-drep-os-command-injection-via-crafted-genome-fil-5e7c76.md)
 - [CVE-2026-141566: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-141566-local-privilege-escalation-via-use-after-free-in-81dedf.md)
 - [CVE-2026-141574: Use-After-Free in Microsoft Office Enables Local Privilege Escalation](high/cve-2026-141574-use-after-free-in-microsoft-office-enables-local-a46e03.md)
+- [CVE-2026-141576: Local Code Execution Risk in Microsoft Graphics Component](high/cve-2026-141576-local-code-execution-risk-in-microsoft-graphics--160132.md)
 - [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141622: MongoDB Server Diagnostic Output Can Expose Authentication Material](high/cve-2026-141622-mongodb-server-diagnostic-output-can-expose-auth-337aef.md)
