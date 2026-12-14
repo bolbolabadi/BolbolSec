@@ -124,6 +124,7 @@ Vulnerabilities
 - [CVE-2026-127997: Windows Kernel Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-127997-windows-kernel-double-free-vulnerability-enables-589fd7.md)
 - [CVE-2026-128000: Windows Kernel Race Condition Opens Door to Local Privilege Escalation](high/cve-2026-128000-windows-kernel-race-condition-opens-door-to-loca-68c282.md)
 - [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
+- [CVE-2026-128142: Potentially Severe IIS Heap Overflow Requires Independent Verification](high/cve-2026-128142-potentially-severe-iis-heap-overflow-requires-in-6f08ef.md)
 - [CVE-2026-128185: Windows UDFS Type-Confusion Vulnerability Enables Local Privilege Escalation](high/cve-2026-128185-windows-udfs-type-confusion-vulnerability-enable-f4a383.md)
 - [CVE-2026-128256: Kernel Transaction Manager Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128256-kernel-transaction-manager-heap-overflow-enables-de4063.md)
 - [CVE-2026-128256: Local Privilege Escalation via Kernel Transaction Manager Heap Overflow](high/cve-2026-128256-local-privilege-escalation-via-kernel-transactio-fe3550.md)
