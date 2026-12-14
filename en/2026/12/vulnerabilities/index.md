@@ -31,6 +31,7 @@ Vulnerabilities
 - [CVE-2026-122549: Local Privilege Escalation in Microsoft Graphics Component](high/cve-2026-122549-local-privilege-escalation-in-microsoft-graphics-ee2593.md)
 - [CVE-2026-122553: Microsoft Office Uninitialized-Resource Flaw Enables Local Privilege Escalation](high/cve-2026-122553-microsoft-office-uninitialized-resource-flaw-ena-25c0ba.md)
 - [CVE-2026-122580: Heap-Based Buffer Overflow in Windows GDI Enables Local Privilege Escalation](high/cve-2026-122580-heap-based-buffer-overflow-in-windows-gdi-enable-56b686.md)
+- [CVE-2026-122585: Local Privilege Escalation via Windows MIDI Service Module Use-After-Free](high/cve-2026-122585-local-privilege-escalation-via-windows-midi-serv-e00a35.md)
 - [CVE-2026-122590: Local Privilege Escalation via Winlogon Use-After-Free](high/cve-2026-122590-local-privilege-escalation-via-winlogon-use-afte-30425d.md)
 - [CVE-2026-122616: Heap-Based Buffer Overflow in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-122616-heap-based-buffer-overflow-in-windows-usb-driver-ac5823.md)
 - [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
