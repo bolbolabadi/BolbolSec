@@ -348,6 +348,7 @@ Vulnerabilities
 - [CVE-2026-136046: Stored XSS Flaw in The Events Calendar Fixed in 6.18.5](high/cve-2026-136046-stored-xss-flaw-in-the-events-calendar-fixed-in--eecaa2.md)
 - [CVE-2026-136052: Stored XSS Risk Identified in LatePoint Through Version 5.7.10](high/cve-2026-136052-stored-xss-risk-identified-in-latepoint-through--4ad97e.md)
 - [CVE-2026-136086: Stored XSS Risk in WpEvently Before 5.7.18](high/cve-2026-136086-stored-xss-risk-in-wpevently-before-5-7-18-2c7a41.md)
+- [CVE-2026-136104: PHP Object Injection in All-in-One WP Migration](high/cve-2026-136104-php-object-injection-in-all-in-one-wp-migration-c2a389.md)
 - [CVE-2026-136110: Reflected XSS Risk in WP Directory Kit](high/cve-2026-136110-reflected-xss-risk-in-wp-directory-kit-e8bfe6.md)
 - [CVE-2026-13637: Stack-Based Buffer Overflow in Synology DSM Secure SignIn Service](high/cve-2026-13637-stack-based-buffer-overflow-in-synology-dsm-secur-d3e8af.md)
 - [CVE-2026-136458: Stored XSS in PPOM for WooCommerce](high/cve-2026-136458-stored-xss-in-ppom-for-woocommerce-fa8fe4.md)
