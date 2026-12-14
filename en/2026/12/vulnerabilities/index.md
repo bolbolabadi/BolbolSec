@@ -459,6 +459,7 @@ Vulnerabilities
 - [CVE-2026-141819: Chrome ServiceWorker Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141819-chrome-serviceworker-use-after-free-enables-sand-ce1ca3.md)
 - [CVE-2026-141821: V8 Race Condition Enables Chrome Sandbox Code Execution](high/cve-2026-141821-v8-race-condition-enables-chrome-sandbox-code-ex-b21d5b.md)
 - [CVE-2026-141822: High-Severity Out-of-Bounds Read in Chrome Cache](high/cve-2026-141822-high-severity-out-of-bounds-read-in-chrome-cache-812739.md)
+- [CVE-2026-141828: Chrome V8 Out-of-Bounds Read Enables Sandboxed Code Execution](high/cve-2026-141828-chrome-v8-out-of-bounds-read-enables-sandboxed-c-87f7a8.md)
 - [CVE-2026-141829: Chrome Compositing Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141829-chrome-compositing-use-after-free-enables-sandbo-ec21d2.md)
 - [CVE-2026-141831: Chrome Accessibility Type Confusion Enables Sandbox Escape](high/cve-2026-141831-chrome-accessibility-type-confusion-enables-sand-ff8615.md)
 - [CVE-2026-141834: Chrome Skia Buffer Overflow Enables Renderer Code Execution](high/cve-2026-141834-chrome-skia-buffer-overflow-enables-renderer-cod-4a25ad.md)
