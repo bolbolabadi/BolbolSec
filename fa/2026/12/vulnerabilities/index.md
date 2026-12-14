@@ -36,6 +36,7 @@
 - [CVE-2026-121883: جاوا‌سازی غیرقابل اعتماد در Apache Camel Netty](high/cve-2026-121883-apache-camel-netty-bc00dc.md)
 - [CVE-2026-1220؛ اشکال هم‌زمانی در V8 و خطر نوع‌گمراهی در Google Chrome](high/cve-2026-1220-v8-google-chrome-a35625.md)
 - [آسیب‌پذیری CVE-2026-122184 در Desktop Window Manager؛ وقتی یک سرریز بافر، دسترسی محلی را بالا می‌برد](high/cve-2026-122184-desktop-window-manager-337983.md)
+- [CVE-2026-122202؛ اجرای کد از راه دور در Windows LSA](high/cve-2026-122202-windows-lsa-6cc761.md)
 - [CVE-2026-122205؛ سرریز بافر در Microsoft Windows Codecs Library با امکان اجرای کد از راه دور](high/cve-2026-122205-microsoft-windows-codecs-library-2fde21.md)
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
 - [CVE-2026-122213؛ اجرای کد از راه دور در Windows Remote Desktop با خطای Use after free](high/cve-2026-122213-windows-remote-desktop-use-after-free-9b0754.md)
