@@ -146,6 +146,7 @@
 - [CVE-2026-125458؛ آسیب‌پذیری Use After Free در Windows NetBIOS](high/cve-2026-125458-use-after-free-windows-netbios-a29ec3.md)
 - [CVE-2026-125464؛ سرریز بافر در Windows Performance Counters و خطر اجرای کد از راه دور](high/cve-2026-125464-windows-performance-counters-c209a4.md)
 - [CVE-2026-125471: سرریز بافر Heap در Windows Management Instrumentation و خطر ارتقای امتیازات محلی](high/cve-2026-125471-heap-windows-management-instrumentation-ca74d6.md)
+- [CVE-2026-125473؛ ارتقای امتیازات محلی در Microsoft Windows Search Component](high/cve-2026-125473-microsoft-windows-search-component-f97f3a.md)
 - [آسیب‌پذیری CVE-2026-125478 در Microsoft Color Management؛ سرریز بافر روی Heap با اجرای کد محلی](high/cve-2026-125478-microsoft-color-management-heap-f476fd.md)
 - [CVE-2026-125483؛ آسیب‌پذیری type confusion در Windows Management Instrumentation](high/cve-2026-125483-type-confusion-windows-management-instrumentatio-a37c8e.md)
 - [CVE-2026-125483؛ ارتقای امتیازات محلی در Windows Management Instrumentation](high/cve-2026-125483-windows-management-instrumentation-3b8d4a.md)
