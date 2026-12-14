@@ -18,6 +18,7 @@ Vulnerabilities
 - [CVE-2026-108043: OpenVPN Client Option Injection Enables User-Level Code Execution](high/cve-2026-108043-openvpn-client-option-injection-enables-user-lev-9de6f4.md)
 - [CVE-2026-108556: Local Privilege Escalation in Veeam Software Appliance](high/cve-2026-108556-local-privilege-escalation-in-veeam-software-app-4766bc.md)
 - [CVE-2026-109792: Unauthenticated Denial of Service in SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-unauthenticated-denial-of-service-in-sap-netweav-d2a15f.md)
+- [CVE-2026-110538: Samba AD LDAP Flaw Can Bypass Directory Authorization Checks](high/cve-2026-110538-samba-ad-ldap-flaw-can-bypass-directory-authoriz-af9fb0.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-114759: Local Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Hitachi Advanced Data Binder](high/cve-2026-114759-local-out-of-bounds-write-flaw-affects-hitachi-a-f3ce8b.md)
 - [CVE-2026-115405: Remote BACnet Routing Denial of Service in bacrouter](high/cve-2026-115405-remote-bacnet-routing-denial-of-service-in-bacro-63e832.md)
