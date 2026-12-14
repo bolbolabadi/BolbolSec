@@ -741,6 +741,7 @@ Vulnerabilities
 - [CVE-2026-143203: Linux Kernel TCP Use-After-Free via SO_ATTACH_REUSEPORT_[CE]BPF on a Closed Former Listener](high/cve-2026-143203-linux-kernel-tcp-use-after-free-via-so-attach-re-01b125.md)
 - [CVE-2026-143204: Linux Kernel TCP State-Transition Flaw Opens Door to Local Privilege Escalation](high/cve-2026-143204-linux-kernel-tcp-state-transition-flaw-opens-doo-eea0d8.md)
 - [CVE-2026-143210: Linux Kernel Zerocopy Send Error Leaks Accounting and Can Cause Socket Use-After-Free](high/cve-2026-143210-linux-kernel-zerocopy-send-error-leaks-accountin-fe72ef.md)
+- [CVE-2026-143234: High-Severity Linux Kernel fclone Use-After-Free in Networking Paths](high/cve-2026-143234-high-severity-linux-kernel-fclone-use-after-free-d10b09.md)
 - [CVE-2026-143262: Linux IPv6 Request-Socket Use-After-Free](high/cve-2026-143262-linux-ipv6-request-socket-use-after-free-1b62f2.md)
 - [CVE-2026-143270: Linux Kernel Bridge MRP Teardown Use-After-Free](high/cve-2026-143270-linux-kernel-bridge-mrp-teardown-use-after-free-984536.md)
 - [CVE-2026-143272: Linux Kernel IPv6 Multicast Routing Race Causes Use-After-Free](high/cve-2026-143272-linux-kernel-ipv6-multicast-routing-race-causes--4e0d4f.md)
