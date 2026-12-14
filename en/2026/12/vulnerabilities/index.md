@@ -839,6 +839,7 @@ Vulnerabilities
 - [CVE-2026-133623: AMR Codec Flaw Can Crash Wireshark During Packet Analysis](medium/cve-2026-133623-amr-codec-flaw-can-crash-wireshark-during-packet-dd156d.md)
 - [CVE-2026-133731: Apache OFBiz MimeTypeHtmlTemplate Flaw Enables Local File Reads and Template Execution](medium/cve-2026-133731-apache-ofbiz-mimetypehtmltemplate-flaw-enables-l-f646db.md)
 - [CVE-2026-133936: LatePoint Authorization Bypass Enables Customer Account Takeover](medium/cve-2026-133936-latepoint-authorization-bypass-enables-customer--55d7df.md)
+- [CVE-2026-134116: Improper Access Control in SQL Server Enables Privilege Escalation](medium/cve-2026-134116-improper-access-control-in-sql-server-enables-pr-80cdc8.md)
 - [CVE-2026-134902: Quadratic HTTP/1 Response Reparsing in Elixir mint Enables Client-Side CPU Exhaustion](medium/cve-2026-134902-quadratic-http-1-response-reparsing-in-elixir-mi-75fa8f.md)
 - [CVE-2026-134940: Sensitive Data Exposure in Arraytics Booktics](medium/cve-2026-134940-sensitive-data-exposure-in-arraytics-booktics-82d959.md)
 - [CVE-2026-134967: LearnPress Authorization Flaw Affects Versions Before 4.5.1](medium/cve-2026-134967-learnpress-authorization-flaw-affects-versions-b-3e7de1.md)
