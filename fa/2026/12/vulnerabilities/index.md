@@ -682,6 +682,7 @@
 - [CVE-2026-148718: انکار سرویس در بسته plist npm با یک فایل چند ده کیلوبایتی](high/cve-2026-148718-plist-npm-2ddebb.md)
 - [CVE-2026-148745؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Cozmoslabs Paid Member Subscriptions](high/cve-2026-148745-cozmoslabs-paid-member-subscriptions-e89e00.md)
 - [CVE-2026-148803؛ خطر درخواست‌های جعلی در افزونه Hippoo Mobile App for WooCommerce](high/cve-2026-148803-hippoo-mobile-app-for-woocommerce-7b066e.md)
+- [CVE-2026-148925؛ دور زدن کنترل دسترسی در پرتال OpenEMR](high/cve-2026-148925-openemr-0a134c.md)
 - [CVE-2026-149098: دور زدن کنترل مالکیت در مسیر‌های integration در ButterBase](high/cve-2026-149098-integration-butterbase-a527ee.md)
 - [CVE-2026-149467؛ آسیب‌پذیری پیمایش مسیر در Grav CMS با پیامد ارتقای امتیاز](high/cve-2026-149467-grav-cms-1ab679.md)
 - [CVE-2026-149508؛ اجرای کد پنهان هنگام نصب بسته‌های پایتون با Astral uv](high/cve-2026-149508-astral-uv-d04bf7.md)
