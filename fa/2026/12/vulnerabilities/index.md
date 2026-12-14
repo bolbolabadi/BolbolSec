@@ -404,6 +404,7 @@
 - [CVE-2026-136270؛ مسیر محلی ارتقای امتیازات در GNU C Library](high/cve-2026-136270-gnu-c-library-6fb0a0.md)
 - [CVE-2026-13637: سرریز بافر در سرویس Secure SignIn محصول DSM](high/cve-2026-13637-secure-signin-dsm-95fa03.md)
 - [CVE-2026-136458؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه PPOM](high/cve-2026-136458-ppom-18252f.md)
+- [CVE-2026-136524؛ اجرای کد در GRUB2 با وجود فعال بودن Secure Boot](high/cve-2026-136524-grub2-secure-boot-a3d55d.md)
 - [CVE-2026-136546؛ اجرای اسکریپت ذخیره‌شده در افزونه WP-HTML-Compression](high/cve-2026-136546-wp-html-compression-7831b0.md)
 - [CVE-2026-136557؛ بررسی سرریز بافر heap در Windows EAPHost Service](high/cve-2026-136557-heap-windows-eaphost-service-4d520a.md)
 - [CVE-2026-136565: اشکال use after free در Microsoft Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-136565-use-after-free-microsoft-visual-studio-9c2126.md)
