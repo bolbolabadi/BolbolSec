@@ -69,6 +69,7 @@
 - [ارتقای امتیازات محلی در CVE-2026-124103؛ خطر Use after free در Windows Network Setup Service](high/cve-2026-124103-use-after-free-windows-network-setup-service-07b9ab.md)
 - [CVE-2026-124107؛ ارتقای امتیازات محلی در Windows Camera Frame Server](high/cve-2026-124107-windows-camera-frame-server-b19971.md)
 - [CVE-2026-124109؛ سرریز بافر مبتنی بر پشته در Windows LSA و خطر ارتقای امتیازات محلی](high/cve-2026-124109-windows-lsa-e260cb.md)
+- [CVE-2026-124118؛ خطای double free در Windows Diagnostic Policy Service](high/cve-2026-124118-double-free-windows-diagnostic-policy-service-746b85.md)
 - [CVE-2026-124119: خواندن خارج از محدوده حافظه در Windows Search و مسیر ارتقای امتیازات محلی](high/cve-2026-124119-windows-search-2f40e6.md)
 - [CVE-2026-124120: نقص use after free در Windows Event Logging Service و مسیر ارتقای امتیازات از راه دور](high/cve-2026-124120-use-after-free-windows-event-logging-service-be2914.md)
 - [CVE-2026-124129؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-124129-windows-biometric-service-0fea5d.md)
