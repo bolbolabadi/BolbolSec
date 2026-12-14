@@ -570,6 +570,7 @@
 - [CVE-2026-143647؛ اشکال هم‌زمانی در مهاجرت حافظه AMD KFD](high/cve-2026-143647-amd-kfd-c40113.md)
 - [CVE-2026-143650؛ نقص چرخه عمر بافر در بازیابی CRIU در درایور AMD KFD](high/cve-2026-143650-criu-amd-kfd-c32bd0.md)
 - [CVE-2026-143655؛ اشکال در همگام‌سازی TLB در درایور AMDGPU هسته Linux](high/cve-2026-143655-tlb-amdgpu-linux-8debed.md)
+- [CVE-2026-143718: نقص در مرز bpf_fastcall در هسته Linux می‌تواند پشته BPF را با مقدار نامعتبر پر کند](high/cve-2026-143718-bpf-fastcall-linux-bpf-f11b45.md)
 - [CVE-2026-143724؛ اشغال دوبارهٔ DMA در درایور صوتی fsl_asrc_m2m](high/cve-2026-143724-dma-fsl-asrc-m2m-d3e4a8.md)
 - [CVE-2026-143725؛ اشاره به حافظه آزاد‌شده در درایور صوتی fsl_easrc لینوکس](high/cve-2026-143725-fsl-easrc-89e113.md)
 - [CVE-2026-143726؛ اشاره‌گر آزاد‌شده در درایور fsl_asrc هسته لینوکس](high/cve-2026-143726-fsl-asrc-9f5114.md)
