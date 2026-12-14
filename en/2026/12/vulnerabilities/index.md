@@ -77,6 +77,7 @@ Vulnerabilities
 - [CVE-2026-125555: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-125555-high-severity-use-after-free-enables-remote-code-df64cd.md)
 - [CVE-2026-125558: Remote Code Execution Risk in Windows PowerShell](high/cve-2026-125558-remote-code-execution-risk-in-windows-powershell-fe0b15.md)
 - [CVE-2026-125561: Out-of-Bounds Read in Windows UDFS Driver Enables Local Privilege Escalation](high/cve-2026-125561-out-of-bounds-read-in-windows-udfs-driver-enable-326b5a.md)
+- [CVE-2026-125562: Local Privilege Escalation in Windows Diagnostic Execution Service](high/cve-2026-125562-local-privilege-escalation-in-windows-diagnostic-70213a.md)
 - [CVE-2026-125586: Double-Free Flaw in Windows CNG Key Isolation Service Enables Local Privilege Escalation](high/cve-2026-125586-double-free-flaw-in-windows-cng-key-isolation-se-4169c2.md)
 - [CVE-2026-125601: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125601-windows-hyper-v-use-after-free-enables-local-pri-0130ba.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
