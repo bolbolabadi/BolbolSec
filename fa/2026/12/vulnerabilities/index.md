@@ -598,6 +598,7 @@
 - [CVE-2026-143646؛ خرابی حافظه در درایور amdkfd هنگام تقسیم بازه SVM](high/cve-2026-143646-amdkfd-svm-afdcf8.md)
 - [CVE-2026-143647؛ اشکال هم‌زمانی در مهاجرت حافظه AMD KFD](high/cve-2026-143647-amd-kfd-c40113.md)
 - [CVE-2026-143650؛ نقص چرخه عمر بافر در بازیابی CRIU در درایور AMD KFD](high/cve-2026-143650-criu-amd-kfd-c32bd0.md)
+- [CVE-2026-143654؛ نقص کنترل بافر VCE در درایور AMDGPU هسته Linux](high/cve-2026-143654-vce-amdgpu-linux-f8230e.md)
 - [CVE-2026-143655؛ اشکال در همگام‌سازی TLB در درایور AMDGPU هسته Linux](high/cve-2026-143655-tlb-amdgpu-linux-8debed.md)
 - [CVE-2026-143661: رقابت در زمان‌بند DRM لینوکس و خطر استفاده پس از آزادسازی نشانگر (UAF)](high/cve-2026-143661-drm-uaf-f4d3c9.md)
 - [CVE-2026-143669؛ اشکال همگام‌سازی BPF در هسته Linux](high/cve-2026-143669-bpf-linux-c27626.md)
