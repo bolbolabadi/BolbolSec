@@ -946,6 +946,7 @@ Vulnerabilities
 - [CVE-2026-150423: Publicly Exploitable SSRF Flaw in Invoice Ninja PDF Rendering](medium/cve-2026-150423-publicly-exploitable-ssrf-flaw-in-invoice-ninja--8dfd99.md)
 - [CVE-2026-150556: Sensitive Data Exposure in Podlove Podcast Publisher](medium/cve-2026-150556-sensitive-data-exposure-in-podlove-podcast-publi-731798.md)
 - [CVE-2026-150616: Origin Validation Weakness in DualSafe Password Manager & Digital Vault Extension](medium/cve-2026-150616-origin-validation-weakness-in-dualsafe-password--37227a.md)
+- [CVE-2026-150639: Stored XSS in the Glance Docker Containers Widget](medium/cve-2026-150639-stored-xss-in-the-glance-docker-containers-widge-8d4c2b.md)
 - [CVE-2026-150658: CordysCRM Authenticated SSRF Bypass via HTTP Redirects](medium/cve-2026-150658-cordyscrm-authenticated-ssrf-bypass-via-http-red-278d68.md)
 - [CVE-2026-150689: DOM XSS in yet-another-react-lightbox Download Plugin](medium/cve-2026-150689-dom-xss-in-yet-another-react-lightbox-download-p-96f78e.md)
 - [CVE-2026-150793: lelong182 FileManager Authentication Bypass Enables Unauthenticated File Downloads](medium/cve-2026-150793-lelong182-filemanager-authentication-bypass-enab-ab3c63.md)
