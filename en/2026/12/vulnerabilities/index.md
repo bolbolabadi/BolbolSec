@@ -113,6 +113,7 @@ Vulnerabilities
 - [CVE-2026-125513: Type Confusion in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125513-type-confusion-in-windows-management-instrumenta-90bff1.md)
 - [CVE-2026-125527: High-Severity Local Privilege Escalation in Windows Win32K](high/cve-2026-125527-high-severity-local-privilege-escalation-in-wind-71a10e.md)
 - [CVE-2026-125529: Heap-Based Buffer Overflow in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125529-heap-based-buffer-overflow-in-windows-management-d51c4e.md)
+- [CVE-2026-125534: Windows NetBIOS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125534-windows-netbios-use-after-free-enables-local-pri-5070ad.md)
 - [CVE-2026-125539: Windows Cloud Files Mini Filter Driver Flaw Enables Local Privilege Escalation](high/cve-2026-125539-windows-cloud-files-mini-filter-driver-flaw-enab-61b7c4.md)
 - [CVE-2026-125541: Windows NetBIOS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125541-windows-netbios-use-after-free-enables-local-pri-6464b4.md)
 - [CVE-2026-125547: High-Severity WMI Heap Overflow Enables Local Privilege Escalation](high/cve-2026-125547-high-severity-wmi-heap-overflow-enables-local-pr-5f373f.md)
