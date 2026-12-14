@@ -425,6 +425,7 @@
 - [CVE-2026-140231؛ مصرف بیش از حد حافظه در isaacs node-tar](high/cve-2026-140231-isaacs-node-tar-450d67.md)
 - [CVE-2026-140233؛ دور زدن فیلتر آرشیو در isaacs node-tar](high/cve-2026-140233-isaacs-node-tar-7f7c3b.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
+- [CVE-2026-140246؛ دور زدن کنترل مسیر در isaacs node-tar](high/cve-2026-140246-isaacs-node-tar-6161bd.md)
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
 - [CVE-2026-140248: فرار از ریشهٔ استخراج در node-tar با ترکیب دو سمبلیک لینک](high/cve-2026-140248-node-tar-e1d13b.md)
 - [CVE-2026-140249؛ خطر خواندن و نوشتن فایل در isaacs node-tar](high/cve-2026-140249-isaacs-node-tar-708b1e.md)
