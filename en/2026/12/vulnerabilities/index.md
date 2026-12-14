@@ -510,6 +510,7 @@ Vulnerabilities
 - [CVE-2026-146677: Privilege Escalation Flaw in JetBrains YouTrack User-Merging Feature](high/cve-2026-146677-privilege-escalation-flaw-in-jetbrains-youtrack--10b5bd.md)
 - [CVE-2026-146752: Unauthenticated SQL Injection Exposes Sleede Fab-manager Secrets](high/cve-2026-146752-unauthenticated-sql-injection-exposes-sleede-fab-1ae4d6.md)
 - [CVE-2026-146837: GNU C Library `catopen` Locale Traversal Opens Door to Arbitrary Code Execution](high/cve-2026-146837-gnu-c-library-catopen-locale-traversal-opens-doo-c2a4ad.md)
+- [CVE-2026-146838: GNU C Library Locale Flaw Can Undermine Conversion Buffer Sizing](high/cve-2026-146838-gnu-c-library-locale-flaw-can-undermine-conversi-70fcc6.md)
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
 - [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
 - [CVE-2026-147320: Stored XSS in Xylus Themes WP Event Aggregator](high/cve-2026-147320-stored-xss-in-xylus-themes-wp-event-aggregator-85ba32.md)
