@@ -1065,6 +1065,7 @@ Vulnerabilities
 - [CVE-2026-142946: Linux ASoC AMD ACP ES8336 Use-After-Free and Reference-Counting Flaws](medium/cve-2026-142946-linux-asoc-amd-acp-es8336-use-after-free-and-ref-904561.md)
 - [CVE-2026-142948: Linux i2c-designware flaw enables local adapter denial of service](medium/cve-2026-142948-linux-i2c-designware-flaw-enables-local-adapter--da4294.md)
 - [CVE-2026-142955: Linux Kernel FOU/GUE Tunnel Headroom Flaw](medium/cve-2026-142955-linux-kernel-fou-gue-tunnel-headroom-flaw-9c0af8.md)
+- [CVE-2026-143118: Linux Bluetooth L2CAP ERTM Flaw Can Cause a Kernel Crash](medium/cve-2026-143118-linux-bluetooth-l2cap-ertm-flaw-can-cause-a-kern-a550a6.md)
 - [CVE-2026-143144: Linux Kernel IPv6 Routing Flaw Can Cause a NULL Pointer Dereference](medium/cve-2026-143144-linux-kernel-ipv6-routing-flaw-can-cause-a-null--990e7a.md)
 - [CVE-2026-143150: Linux Kernel TCP Fast Open Request-Socket Use-After-Free](medium/cve-2026-143150-linux-kernel-tcp-fast-open-request-socket-use-af-a9d0ea.md)
 - [CVE-2026-143180: Linux ALSA USB-Audio Out-of-Bounds Read Can Trigger Kernel Crashes](medium/cve-2026-143180-linux-alsa-usb-audio-out-of-bounds-read-can-trig-f3d94c.md)
