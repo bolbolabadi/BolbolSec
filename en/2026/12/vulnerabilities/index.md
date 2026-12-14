@@ -268,6 +268,7 @@ Vulnerabilities
 - [CVE-2026-141801: Chrome Media Use-After-Free Enables Remote Code Execution](high/cve-2026-141801-chrome-media-use-after-free-enables-remote-code--e45108.md)
 - [CVE-2026-141812: V8 Use-After-Free Enables Sandboxed Code Execution in Chromium Browsers](high/cve-2026-141812-v8-use-after-free-enables-sandboxed-code-executi-d12aa5.md)
 - [CVE-2026-141813: High-Severity V8 Type Confusion Flaw in Google Chrome](high/cve-2026-141813-high-severity-v8-type-confusion-flaw-in-google-c-abee43.md)
+- [CVE-2026-141819: Chrome ServiceWorker Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141819-chrome-serviceworker-use-after-free-enables-sand-ce1ca3.md)
 - [CVE-2026-141822: High-Severity Out-of-Bounds Read in Chrome Cache](high/cve-2026-141822-high-severity-out-of-bounds-read-in-chrome-cache-812739.md)
 - [CVE-2026-141829: Chrome Compositing Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141829-chrome-compositing-use-after-free-enables-sandbo-ec21d2.md)
 - [CVE-2026-141831: Chrome Accessibility Type Confusion Enables Sandbox Escape](high/cve-2026-141831-chrome-accessibility-type-confusion-enables-sand-ff8615.md)
