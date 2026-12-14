@@ -1192,6 +1192,7 @@ Vulnerabilities
 - [CVE-2026-131664: Critical Remote Code Execution Risk in Microsoft Exchange Online](critical/cve-2026-131664-critical-remote-code-execution-risk-in-microsoft-f9cf7a.md)
 - [CVE-2026-132566: Critical Windows Kerberos Out-of-Bounds Write Enables Remote Code Execution](critical/cve-2026-132566-critical-windows-kerberos-out-of-bounds-write-en-0c0136.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
+- [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
 - [CVE-2026-136666: WTW-NEKO Hard-Coded Credentials Grant Administrative Access](critical/cve-2026-136666-wtw-neko-hard-coded-credentials-grant-administra-0aeaa3.md)
 - [CVE-2026-137331: Critical vBulletin Type-Juggling Flaw Lets Guests Permanently Delete Posts, Private Messages, and Channels](critical/cve-2026-137331-critical-vbulletin-type-juggling-flaw-lets-guest-96ddfc.md)
 - [CVE-2026-137827: Critical mod_http2 Race Condition Enables Remote Heap Corruption](critical/cve-2026-137827-critical-mod-http2-race-condition-enables-remote-06ae79.md)
