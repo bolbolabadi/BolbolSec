@@ -547,6 +547,7 @@ Vulnerabilities
 - [CVE-2026-140203: Stack-Based Buffer Overflow in Adobe Acrobat Reader](high/cve-2026-140203-stack-based-buffer-overflow-in-adobe-acrobat-rea-296fd6.md)
 - [CVE-2026-140208: Adobe Acrobat Reader Out-of-Bounds Write Enables User-Context Code Execution](high/cve-2026-140208-adobe-acrobat-reader-out-of-bounds-write-enables-fe3209.md)
 - [CVE-2026-140209: Prototype Pollution Flaw in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-140209-prototype-pollution-flaw-in-adobe-acrobat-reader-0a94e9.md)
+- [CVE-2026-140210: Incorrect Authorization Flaw in Adobe Acrobat Reader Enables Local Privilege Escalation](high/cve-2026-140210-incorrect-authorization-flaw-in-adobe-acrobat-re-eeb3f7.md)
 - [CVE-2026-140215: Acrobat Reader Uncontrolled Search Path Element Enables Code Execution](high/cve-2026-140215-acrobat-reader-uncontrolled-search-path-element--357755.md)
 - [CVE-2026-140229: node-tar decompression flaw enables memory-exhaustion denial of service](high/cve-2026-140229-node-tar-decompression-flaw-enables-memory-exhau-e3e579.md)
 - [CVE-2026-140230: Crafted tar archives can exhaust Node.js heap via node-tar](high/cve-2026-140230-crafted-tar-archives-can-exhaust-node-js-heap-vi-c238ab.md)
