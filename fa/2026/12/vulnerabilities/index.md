@@ -580,6 +580,7 @@
 - [CVE-2026-143475: آسیب‌پذیری use-after-free در زیرسیستم accel/rocket هسته لینوکس](high/cve-2026-143475-use-after-free-accel-rocket-52e0ed.md)
 - [CVE-2026-143477: سرریز حافظه در هسته لینوکس هنگام پردازش فایل‌سیستم ext4 آسیب‌دیده](high/cve-2026-143477-ext4-a1f749.md)
 - [CVE-2026-143480؛ سرریز بافر فضای کاربر در زیرسامانه KEYS هسته Linux](high/cve-2026-143480-keys-linux-9d0f1a.md)
+- [CVE-2026-143483؛ رقابت وضعیت در تایمر ALSA و خطر خرابی حافظه در هسته Linux](high/cve-2026-143483-alsa-linux-9a2570.md)
 - [CVE-2026-143489: رقابت زمانی خطرناک در درایور گرافیکی i915 هسته لینوکس](high/cve-2026-143489-i915-6c03c5.md)
 - [CVE-2026-143493؛ خرابی هم‌زمانی در tracing هسته Linux](high/cve-2026-143493-tracing-linux-28a972.md)
 - [CVE-2026-143499؛ اشکال use-after-free در tracing/user_events هسته Linux](high/cve-2026-143499-use-after-free-tracing-user-events-linux-dc33d7.md)
