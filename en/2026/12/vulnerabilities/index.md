@@ -359,6 +359,7 @@ Vulnerabilities
 - [CVE-2026-138057: Stored XSS in Jegtheme Jeg Kit for Elementor](high/cve-2026-138057-stored-xss-in-jegtheme-jeg-kit-for-elementor-92c8dd.md)
 - [CVE-2026-138111: Improper Authorization in Armur-Ai Pentest-Swarm-AI Exploit Executor](high/cve-2026-138111-improper-authorization-in-armur-ai-pentest-swarm-7ea006.md)
 - [CVE-2026-138123: Stored XSS Reported in MailUp WordPress Newsletter Subscription Plugin](high/cve-2026-138123-stored-xss-reported-in-mailup-wordpress-newslett-a542d5.md)
+- [CVE-2026-138124: Reflected XSS in Jeff Sterup Plugin Organizer](high/cve-2026-138124-reflected-xss-in-jeff-sterup-plugin-organizer-9876fc.md)
 - [CVE-2026-138239: Mass Assignment Flaw in TYPO3 'TCA API' Extension Lets Relations Overwrite Password and Authorization Columns](high/cve-2026-138239-mass-assignment-flaw-in-typo3-tca-api-extension--1a0f39.md)
 - [CVE-2026-138251: Path Traversal in TYPO3 Media Upload Enables File Writes and Recursive Deletion](high/cve-2026-138251-path-traversal-in-typo3-media-upload-enables-fil-e131c0.md)
 - [CVE-2026-138252: TYPO3 Media Upload Extension Permits PHP Execution on Windows](high/cve-2026-138252-typo3-media-upload-extension-permits-php-executi-17bebc.md)
