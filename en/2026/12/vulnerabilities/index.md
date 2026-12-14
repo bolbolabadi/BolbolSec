@@ -29,6 +29,7 @@ Vulnerabilities
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
 - [CVE-2026-122184: Local Privilege Escalation via Desktop Window Manager Heap Overflow](high/cve-2026-122184-local-privilege-escalation-via-desktop-window-ma-dfb1cf.md)
 - [CVE-2026-122212: Use-After-Free in Windows Hyper-V Opens Path to Local Code Execution](high/cve-2026-122212-use-after-free-in-windows-hyper-v-opens-path-to--03a2d1.md)
+- [CVE-2026-122215: Double-Free Flaw in Windows Cryptographic Services Enables Local Code Execution](high/cve-2026-122215-double-free-flaw-in-windows-cryptographic-servic-adad62.md)
 - [CVE-2026-122479: Use-After-Free in Windows Push Notification Core — A Local Privilege Escalation Flaw Awaiting Vendor Confirmation](high/cve-2026-122479-use-after-free-in-windows-push-notification-core-27e721.md)
 - [CVE-2026-122530: Local Privilege Escalation via Storage Port Driver Heap Overflow](high/cve-2026-122530-local-privilege-escalation-via-storage-port-driv-923c4e.md)
 - [CVE-2026-122535: Local Privilege Escalation via Use-After-Free in Windows Network Setup Service](high/cve-2026-122535-local-privilege-escalation-via-use-after-free-in-9f09b2.md)
