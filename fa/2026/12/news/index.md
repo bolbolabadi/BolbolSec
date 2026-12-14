@@ -268,6 +268,7 @@
 - [قطع موقت سرویس‌های آنلاین AARP؛ نگرانی امنیتی هنوز شفاف نشده](informational/aarp-f43b9a.md)
 - [معرفی Agentic Investigations در Doppel؛ خودکارسازی تحقیقات URL مشکوک](informational/agentic-investigations-doppel-url-4985ce.md)
 - [پیش از گسترش هارنس AppSec: هزینه‌های پنهان هوش مصنوعی و اهمیت بازبینی انسانی](informational/appsec-74f456.md)
+- [نفوذ APT41 در دست‌کم شش شبکه دولتی ایالتی آمریکا](informational/apt41-7bcc21.md)
 - [نشت داده ARTE؛ خطر اصلی برای حساب‌هایی با رمز‌های تکراری](informational/arte-bfab1b.md)
 - [پس از برچیده‌شدن ARTEX، کنسول‌های تازه چه معنایی برای امنیت دارند؟](informational/artex-1eb84c.md)
 - [شبیهسازی ۱۵ مهاجم ایرانی؛ AttackIQ پوشش دفاعی سازمان‌ها را گسترش می‌دهد](informational/attackiq-3c485f.md)
