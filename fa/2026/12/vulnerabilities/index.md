@@ -559,6 +559,7 @@
 - [CVE-2026-143540؛ خواندن خارج از محدوده در گزارش نواحی SCSI هسته Linux](high/cve-2026-143540-scsi-linux-929251.md)
 - [CVE-2026-143546؛ خطر تخصیص دوبارهٔ حافظهٔ DTB در هستهٔ Linux روی RISC-V](high/cve-2026-143546-dtb-linux-risc-v-3741af.md)
 - [CVE-2026-143554؛ رقابت زمانی خطرناک در RDMA/siw هسته لینوکس](high/cve-2026-143554-rdma-siw-ce3aca.md)
+- [CVE-2026-143556؛ اشکال مدیریت ارجاع folio در هسته Linux](high/cve-2026-143556-folio-linux-368b83.md)
 - [CVE-2026-143557؛ کنترل ناقص شمارش مرجع folio در هسته Linux](high/cve-2026-143557-folio-linux-653a46.md)
 - [CVE-2026-143558: سرریز شمارش مرجع folio در هسته Linux هنگام splice کردن به pipe](high/cve-2026-143558-folio-linux-splice-pipe-66467b.md)
 - [CVE-2026-143559: وقتی شمارنده ارجاع فولیوهای pagecache در هسته لینوکس منفی می‌شود](high/cve-2026-143559-pagecache-7950dc.md)
