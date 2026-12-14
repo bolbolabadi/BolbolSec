@@ -1403,6 +1403,7 @@ Vulnerabilities
 - [CVE-2026-142122: Authenticated SQL Injection in Joomla JooDatabase Extension (joodb.feenders.de)](informational/cve-2026-142122-authenticated-sql-injection-in-joomla-joodatabas-b2bc33.md)
 - [CVE-2026-142163: Authentication Throttling Flaw Plagues Drupal E-mail OTP Login Module](informational/cve-2026-142163-authentication-throttling-flaw-plagues-drupal-e--5fd291.md)
 - [CVE-2026-142424: Drupal Webhook Receiver Timing Side Channel Lowers the Cost of Brute-Force Attacks](informational/cve-2026-142424-drupal-webhook-receiver-timing-side-channel-lowe-bb5b20.md)
+- [CVE-2026-142437: Fireware OS CLI Lets Read-Only Sessions Run Administrative Commands](informational/cve-2026-142437-fireware-os-cli-lets-read-only-sessions-run-admi-9b7e95.md)
 - [CVE-2026-142791: Linux Kernel XFS Shortform Attribute Buffer Overrun Parsing Flaw](informational/cve-2026-142791-linux-kernel-xfs-shortform-attribute-buffer-over-f07ef9.md)
 - [CVE-2026-142797: Linux s5p-mfc Driver Teardown Race Can Lead to Use-After-Free](informational/cve-2026-142797-linux-s5p-mfc-driver-teardown-race-can-lead-to-u-2e1480.md)
 - [CVE-2026-142807: OCFS2 Filecheck Sysfs Registration Race Triggers NULL Pointer Dereference in Linux Kernel](informational/cve-2026-142807-ocfs2-filecheck-sysfs-registration-race-triggers-44377a.md)
