@@ -546,6 +546,7 @@
 - [CVE-2026-143510؛ افشای داده کهنه از بافر‌های nvmet در Linux kernel](high/cve-2026-143510-nvmet-linux-kernel-47fe19.md)
 - [CVE-2026-143534؛ آزادسازی دوباره حافظه در SCTP هسته Linux](high/cve-2026-143534-sctp-linux-856b14.md)
 - [CVE-2026-143546؛ خطر تخصیص دوبارهٔ حافظهٔ DTB در هستهٔ Linux روی RISC-V](high/cve-2026-143546-dtb-linux-risc-v-3741af.md)
+- [CVE-2026-143557؛ کنترل ناقص شمارش مرجع folio در هسته Linux](high/cve-2026-143557-folio-linux-653a46.md)
 - [CVE-2026-143558: سرریز شمارش مرجع folio در هسته Linux هنگام splice کردن به pipe](high/cve-2026-143558-folio-linux-splice-pipe-66467b.md)
 - [CVE-2026-143559: وقتی شمارنده ارجاع فولیوهای pagecache در هسته لینوکس منفی می‌شود](high/cve-2026-143559-pagecache-7950dc.md)
 - [CVE-2026-143561؛ سرریز جدول PTE در عملیات UFFDIO_MOVE هسته لینوکس](high/cve-2026-143561-pte-uffdio-move-7d601c.md)
