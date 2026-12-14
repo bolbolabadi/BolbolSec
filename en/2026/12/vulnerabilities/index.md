@@ -1348,6 +1348,7 @@ Vulnerabilities
 - [CVE-2026-77571: OrangeHRM Race Condition Can Corrupt Attendance Records](low/cve-2026-77571-orangehrm-race-condition-can-corrupt-attendance-r-c12123.md)
 - [CVE-2026-81134: Argument Injection in Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81134-argument-injection-in-dell-secure-connect-gateway-4eb68e.md)
 - [CVE-2026-81222: Dell Secure Connect Gateway Virtual Edition Improper Certificate Validation](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-impro-da564e.md)
+- [CVE-2026-81229: Sensitive Information Exposure in Dell Secure Connect Gateway Logs](low/cve-2026-81229-sensitive-information-exposure-in-dell-secure-con-59ba6d.md)
 - [CVE-2026-88713: SSRF in vexa.ai Vexa Exposes Deployment-Internal Hosts Below 0.12.27](low/cve-2026-88713-ssrf-in-vexa-ai-vexa-exposes-deployment-internal--a48bae.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [Linux Kernel CVE-2026-139409: Missing IRQ Validation in comedi dt2814 Driver Enables Kernel Use-After-Free](low/linux-kernel-cve-2026-139409-missing-irq-validation-in-comedi-dt-0a0369.md)
