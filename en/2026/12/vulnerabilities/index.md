@@ -109,6 +109,7 @@ Vulnerabilities
 - [CVE-2026-128256: Kernel Transaction Manager Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128256-kernel-transaction-manager-heap-overflow-enables-de4063.md)
 - [CVE-2026-128256: Local Privilege Escalation via Kernel Transaction Manager Heap Overflow](high/cve-2026-128256-local-privilege-escalation-via-kernel-transactio-fe3550.md)
 - [CVE-2026-128276: Local Privilege Escalation via Heap Overflow in Servicing Stack Updates](high/cve-2026-128276-local-privilege-escalation-via-heap-overflow-in--d6ef66.md)
+- [CVE-2026-128284: Local Privilege Escalation Vulnerability in Windows Resource Manager](high/cve-2026-128284-local-privilege-escalation-vulnerability-in-wind-2469e7.md)
 - [CVE-2026-128877: Authenticated SSRF in IBM Langflow OSS Can Leak Secrets](high/cve-2026-128877-authenticated-ssrf-in-ibm-langflow-oss-can-leak--b8368d.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129191: Remote Code Execution Vulnerability in Microsoft Office Word](high/cve-2026-129191-remote-code-execution-vulnerability-in-microsoft-a4df55.md)
