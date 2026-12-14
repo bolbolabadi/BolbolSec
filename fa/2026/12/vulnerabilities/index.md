@@ -553,6 +553,7 @@
 - [آسیب‌پذیری CVE-2026-143506 در کلاینت SMB کرنل لینوکس؛ use-after-free از یک نوشتن ساده](high/cve-2026-143506-smb-use-after-free-131ebe.md)
 - [CVE-2026-143507؛ قطع مکرر نشست‌های iSCSI در هسته Linux](high/cve-2026-143507-iscsi-linux-96885e.md)
 - [CVE-2026-143510؛ افشای داده کهنه از بافر‌های nvmet در Linux kernel](high/cve-2026-143510-nvmet-linux-kernel-47fe19.md)
+- [CVE-2026-143528؛ اشکال هم‌زمانی XArray در هسته Linux](high/cve-2026-143528-xarray-linux-8bf6ca.md)
 - [CVE-2026-143534؛ آزادسازی دوباره حافظه در SCTP هسته Linux](high/cve-2026-143534-sctp-linux-856b14.md)
 - [CVE-2026-143540؛ خواندن خارج از محدوده در گزارش نواحی SCSI هسته Linux](high/cve-2026-143540-scsi-linux-929251.md)
 - [CVE-2026-143546؛ خطر تخصیص دوبارهٔ حافظهٔ DTB در هستهٔ Linux روی RISC-V](high/cve-2026-143546-dtb-linux-risc-v-3741af.md)
