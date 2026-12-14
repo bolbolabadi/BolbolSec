@@ -812,6 +812,7 @@ Vulnerabilities
 - [CVE-2026-143427: Linux ksmbd DACL Out-of-Bounds Read Remains Low Risk](low/cve-2026-143427-linux-ksmbd-dacl-out-of-bounds-read-remains-low--f76f89.md)
 - [CVE-2026-143435: Linux Kernel ALSA Channel-Map Read Race](low/cve-2026-143435-linux-kernel-alsa-channel-map-read-race-bb09b1.md)
 - [CVE-2026-143445: Qualcomm Linux Driver Teardown Race Causes Use-After-Free](low/cve-2026-143445-qualcomm-linux-driver-teardown-race-causes-use-a-144b15.md)
+- [CVE-2026-143451: Linux Kernel PCI/TPH Steering Tag Out-of-Bounds Read](low/cve-2026-143451-linux-kernel-pci-tph-steering-tag-out-of-bounds--675c7d.md)
 - [CVE-2026-143459: Linux Kernel ACPI PCIe Error Logging Flaw](low/cve-2026-143459-linux-kernel-acpi-pcie-error-logging-flaw-d4f159.md)
 - [CVE-2026-144242: Predictable RabbitMQ Direct Reply-To Keys Enable RPC Reply Forgery](low/cve-2026-144242-predictable-rabbitmq-direct-reply-to-keys-enable-25fac4.md)
 - [CVE-2026-144250: RabbitMQ vhost Name Enumeration via Stream Management API](low/cve-2026-144250-rabbitmq-vhost-name-enumeration-via-stream-manag-a19b37.md)
