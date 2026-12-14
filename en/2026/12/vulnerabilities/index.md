@@ -294,6 +294,7 @@ Vulnerabilities
 - [CVE-2026-141773: V8 Out-of-Bounds Write Poses High Risk to Google Chrome](high/cve-2026-141773-v8-out-of-bounds-write-poses-high-risk-to-google-5bafdd.md)
 - [CVE-2026-141776: V8 Type Confusion Enables Chrome Sandbox Code Execution](high/cve-2026-141776-v8-type-confusion-enables-chrome-sandbox-code-ex-c7ba11.md)
 - [CVE-2026-141781: Out-of-Bounds Write in V8 Enables Sandboxed Code Execution in Google Chrome](high/cve-2026-141781-out-of-bounds-write-in-v8-enables-sandboxed-code-56203d.md)
+- [CVE-2026-141786: Use-After-Free in Chromium ServiceWorker Enables Sandbox Escape After Renderer Compromise](high/cve-2026-141786-use-after-free-in-chromium-serviceworker-enables-721a04.md)
 - [CVE-2026-141789: Google Chrome V8 Out-of-Bounds Write Enables Remote Code Execution](high/cve-2026-141789-google-chrome-v8-out-of-bounds-write-enables-rem-d5dfee.md)
 - [CVE-2026-141790: Chrome History Use-After-Free Enables Conditional Sandbox Escape](high/cve-2026-141790-chrome-history-use-after-free-enables-conditiona-fa391b.md)
 - [CVE-2026-141793: Google Chrome V8 Type Confusion Enables Remote Code Execution Inside the Sandbox](high/cve-2026-141793-google-chrome-v8-type-confusion-enables-remote-c-dd170f.md)
