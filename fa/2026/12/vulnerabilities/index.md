@@ -525,6 +525,7 @@
 - [CVE-2026-143978: آسیب‌پذیری حافظه در Pale Moon با قابلیت اجرای کد محلی](high/cve-2026-143978-pale-moon-5916d3.md)
 - [CVE-2026-144016؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Simple Product Options for WooCommerce](high/cve-2026-144016-simple-product-options-for-woocommerce-9472d1.md)
 - [CVE-2026-144158؛ درج فایل محلی PHP در Castos Seriously Simple Podcasting](high/cve-2026-144158-php-castos-seriously-simple-podcasting-3c5186.md)
+- [CVE-2026-144221؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](high/cve-2026-144221-hivepress-9ddcdc.md)
 - [CVE-2026-144237: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در RabbitMQ با backend نوع LDAP](high/cve-2026-144237-rabbitmq-backend-ldap-eaa69a.md)
 - [CVE-2026-144253: آسیب‌پذیری اجرای کد از راه دور در RabbitMQ با دسترسی policymaker](high/cve-2026-144253-rabbitmq-policymaker-1cea30.md)
 - [CVE-2026-144450؛ اجرای کد از راه دور با بارگذاری فایل کش مخرب در galpy](high/cve-2026-144450-galpy-c9bf65.md)
