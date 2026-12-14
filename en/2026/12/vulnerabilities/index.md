@@ -68,6 +68,7 @@ Vulnerabilities
 - [CVE-2026-130136: High-Severity Use-After-Free Enables Code Execution in Microsoft Office Word](high/cve-2026-130136-high-severity-use-after-free-enables-code-execut-cf4cd8.md)
 - [CVE-2026-130137: High-Severity Code Execution Flaw in Microsoft Office Excel](high/cve-2026-130137-high-severity-code-execution-flaw-in-microsoft-o-2c4b2c.md)
 - [CVE-2026-130146: High-Severity Heap Overflow Enables Network-Based Code Execution in Microsoft Excel](high/cve-2026-130146-high-severity-heap-overflow-enables-network-base-a4a9d9.md)
+- [CVE-2026-130198: Untrusted Pointer Dereference in Microsoft Office Excel](high/cve-2026-130198-untrusted-pointer-dereference-in-microsoft-offic-ea93c9.md)
 - [CVE-2026-130222: Microsoft Office Word Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-130222-microsoft-office-word-use-after-free-vulnerabili-ad3a71.md)
 - [CVE-2026-130241: Use-After-Free Memory-Safety Flaw in Microsoft Office Excel Enables Local Code Execution](high/cve-2026-130241-use-after-free-memory-safety-flaw-in-microsoft-o-be5990.md)
 - [CVE-2026-130245: Heap-Based Buffer Overflow in Microsoft Office Word Enables Remote Code Execution](high/cve-2026-130245-heap-based-buffer-overflow-in-microsoft-office-w-c0365d.md)
