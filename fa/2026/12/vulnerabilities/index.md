@@ -45,6 +45,7 @@
 - [CVE-2026-122649؛ سرریز بافر مبتنی بر heap در Windows Wired AutoConfig Service](high/cve-2026-122649-heap-windows-wired-autoconfig-service-92ebfa.md)
 - [CVE-2026-122682؛ آسیب‌پذیری آزادسازی پس از استفاده در Windows Web Platform Storage](high/cve-2026-122682-windows-web-platform-storage-ed71e7.md)
 - [CVE-2026-122683؛ افشای اطلاعات محلی در Windows COM+ Event System Service](high/cve-2026-122683-windows-com-event-system-service-d29cfd.md)
+- [CVE-2026-122694؛ مسیر ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122694-windows-kernel-7ffc4e.md)
 - [بررسی CVE-2026-122696؛ سرریز بافر روی heap در Windows Audio Service](high/cve-2026-122696-heap-windows-audio-service-55fb5c.md)
 - [CVE-2026-122705: سرریز عددی در Windows Graphics Kernel و راه فرار از حساب کاربری معمولی](high/cve-2026-122705-windows-graphics-kernel-9a6027.md)
 - [CVE-2026-122709؛ ارتقای سطح دسترسی محلی در Windows Media](high/cve-2026-122709-windows-media-1ce9c2.md)
