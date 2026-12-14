@@ -508,6 +508,7 @@ Vulnerabilities
 - [CVE-2026-141897: High-Severity Use-After-Free in Chromium 'Encrypted' Component Threatens Microsoft Edge Users](high/cve-2026-141897-high-severity-use-after-free-in-chromium-encrypt-0106d2.md)
 - [CVE-2026-141899: High-Severity Chrome Autofill Buffer Overflow Enables Sandbox Escape](high/cve-2026-141899-high-severity-chrome-autofill-buffer-overflow-en-e839fa.md)
 - [CVE-2026-141902: V8 Use-After-Free Enables Renderer Code Execution in Chrome](high/cve-2026-141902-v8-use-after-free-enables-renderer-code-executio-5c8c56.md)
+- [CVE-2026-141903: Critical Use-After-Free in Chrome Layout Engine Threatens Renderer Sandbox Security](high/cve-2026-141903-critical-use-after-free-in-chrome-layout-engine--ee0b8e.md)
 - [CVE-2026-141905: Chrome V8 Race Condition in Microsoft Chromium Allows Sandbox Code Execution After Renderer Compromise](high/cve-2026-141905-chrome-v8-race-condition-in-microsoft-chromium-a-096977.md)
 - [CVE-2026-141996: undici Reuses TLS Servername Across Cross-Origin Redirects, Weakening Certificate Validation](high/cve-2026-141996-undici-reuses-tls-servername-across-cross-origin-5ae490.md)
 - [CVE-2026-142092: Unsafe Deserialization in ladisk lvm_read Lets Crafted LabVIEW Sidecar Files Execute Code](high/cve-2026-142092-unsafe-deserialization-in-ladisk-lvm-read-lets-c-82c776.md)
