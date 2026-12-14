@@ -350,6 +350,7 @@ Vulnerabilities
 - [CVE-2026-120106: Stored XSS in dotCMS Legacy Content Preview](medium/cve-2026-120106-stored-xss-in-dotcms-legacy-content-preview-f3995c.md)
 - [CVE-2026-120768: dotCMS Legacy Translation Endpoint Leaks Metadata on Restricted Contentlets](medium/cve-2026-120768-dotcms-legacy-translation-endpoint-leaks-metadat-1e6147.md)
 - [CVE-2026-121478: sequoia-sq Output Spoofing via Unsanitized Control Characters in User IDs](medium/cve-2026-121478-sequoia-sq-output-spoofing-via-unsanitized-contr-c66c3c.md)
+- [CVE-2026-121586: Improper Vault Access Control Exposes Private Credentials in Devolutions Remote Desktop Manager](medium/cve-2026-121586-improper-vault-access-control-exposes-private-cr-69df3d.md)
 - [CVE-2026-122025: Account Status Enumeration Through Timing Differences](medium/cve-2026-122025-account-status-enumeration-through-timing-differ-dca089.md)
 - [CVE-2026-122548: Null Pointer Dereference in Windows DNS — Advisory Overview](medium/cve-2026-122548-null-pointer-dereference-in-windows-dns-advisory-9d10ea.md)
 - [CVE-2026-122582: Use-After-Free in Windows DNS Enables Authenticated Remote Code Execution](medium/cve-2026-122582-use-after-free-in-windows-dns-enables-authentica-d507d2.md)
