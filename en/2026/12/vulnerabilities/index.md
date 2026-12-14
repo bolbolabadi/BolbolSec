@@ -52,6 +52,7 @@ Vulnerabilities
 - [CVE-2026-122704: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122704-windows-kernel-use-after-free-enables-local-priv-a04544.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-122709: Use-After-Free Flaw in Windows Media Allows Local Privilege Escalation](high/cve-2026-122709-use-after-free-flaw-in-windows-media-allows-loca-71b340.md)
+- [CVE-2026-122714: Windows Graphics Kernel Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122714-windows-graphics-kernel-untrusted-pointer-derefe-03625e.md)
 - [CVE-2026-122722: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122722-heap-based-buffer-overflow-in-microsoft-graphics-aa0fbd.md)
 - [CVE-2026-122725: Use-After-Free in Windows Installer Enables Local Privilege Escalation](high/cve-2026-122725-use-after-free-in-windows-installer-enables-loca-98a9ef.md)
 - [CVE-2026-122737: Local Privilege Escalation via Race Condition in Windows User Manager Service](high/cve-2026-122737-local-privilege-escalation-via-race-condition-in-4ecb78.md)
