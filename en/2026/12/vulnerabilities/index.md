@@ -61,6 +61,7 @@ Vulnerabilities
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
 - [CVE-2026-130109: Heap-Based Buffer Overflow in Microsoft Office PowerPoint Enables Remote Code Execution](high/cve-2026-130109-heap-based-buffer-overflow-in-microsoft-office-p-7c9335.md)
 - [CVE-2026-130116: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130116-remote-code-execution-risk-in-microsoft-office-e-0131b1.md)
+- [CVE-2026-130136: High-Severity Use-After-Free Enables Code Execution in Microsoft Office Word](high/cve-2026-130136-high-severity-use-after-free-enables-code-execut-cf4cd8.md)
 - [CVE-2026-130137: High-Severity Code Execution Flaw in Microsoft Office Excel](high/cve-2026-130137-high-severity-code-execution-flaw-in-microsoft-o-2c4b2c.md)
 - [CVE-2026-130146: High-Severity Heap Overflow Enables Network-Based Code Execution in Microsoft Excel](high/cve-2026-130146-high-severity-heap-overflow-enables-network-base-a4a9d9.md)
 - [CVE-2026-130222: Microsoft Office Word Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-130222-microsoft-office-word-use-after-free-vulnerabili-ad3a71.md)
