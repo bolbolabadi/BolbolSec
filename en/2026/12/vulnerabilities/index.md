@@ -1277,6 +1277,7 @@ Vulnerabilities
 - [CVE-2026-133447: AutoGPT OAuth Refresh-Token Race Condition Breaks Single-Use Rotation](low/cve-2026-133447-autogpt-oauth-refresh-token-race-condition-break-9352b0.md)
 - [CVE-2026-133734: Phoca Commander Authorization Flaw Enables Unauthorized File Operations](low/cve-2026-133734-phoca-commander-authorization-flaw-enables-unaut-bb758d.md)
 - [CVE-2026-136334: Missing Access Check in joomshaper.com Easy Store Joomla Extension Exposes Backend Workflows](low/cve-2026-136334-missing-access-check-in-joomshaper-com-easy-stor-b0d39c.md)
+- [CVE-2026-137897: debsbom Integrity Verification Flaw Could Mislabel Modified Source Files](low/cve-2026-137897-debsbom-integrity-verification-flaw-could-mislab-4a5805.md)
 - [CVE-2026-138609: Missing Authorization in openEQUELLA Exposes Internal User Directory to Any Authenticated User](low/cve-2026-138609-missing-authorization-in-openequella-exposes-int-ec75e0.md)
 - [CVE-2026-138946: Linux Kernel cxl/acpi NULL Pointer Dereference](low/cve-2026-138946-linux-kernel-cxl-acpi-null-pointer-dereference-602860.md)
 - [CVE-2026-138993: Linux Kernel `media: ir_toy` Driver Fixes Divide-by-Zero on Invalid Transmit Carrier](low/cve-2026-138993-linux-kernel-media-ir-toy-driver-fixes-divide-by-758f43.md)
