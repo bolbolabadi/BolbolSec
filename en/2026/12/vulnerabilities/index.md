@@ -1260,6 +1260,7 @@ Vulnerabilities
 - [CVE-2026-139643: Linux mlx5 RDMA Steering Anchor Use-After-Free](informational/cve-2026-139643-linux-mlx5-rdma-steering-anchor-use-after-free-dbddd3.md)
 - [CVE-2026-139649: Linux Kernel Asymmetric Key Handling Use-After-Free](informational/cve-2026-139649-linux-kernel-asymmetric-key-handling-use-after-f-a8d655.md)
 - [CVE-2026-139655: Linux leds-st1202 Driver Contains a Sleep-in-Atomic-Context Flaw](informational/cve-2026-139655-linux-leds-st1202-driver-contains-a-sleep-in-ato-6d142a.md)
+- [CVE-2026-139664: Linux RDMA/uverbs Error Path Leaks task_struct References](informational/cve-2026-139664-linux-rdma-uverbs-error-path-leaks-task-struct-r-1a2fb3.md)
 - [CVE-2026-139665: Linux RDMA sub-device list corruption causes resource leaks](informational/cve-2026-139665-linux-rdma-sub-device-list-corruption-causes-res-3ea4df.md)
 - [CVE-2026-139705: Linux kernel mxs-dcp zero-length cipher request flaw](informational/cve-2026-139705-linux-kernel-mxs-dcp-zero-length-cipher-request--842381.md)
 - [CVE-2026-139718: Linux Kernel Microtek USB Scanner Driver Leaks URBs After SCSI Commands Are Already Completed](informational/cve-2026-139718-linux-kernel-microtek-usb-scanner-driver-leaks-u-d90747.md)
