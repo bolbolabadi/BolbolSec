@@ -303,6 +303,7 @@ Vulnerabilities
 - [CVE-2026-141727: Chrome Paint Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141727-chrome-paint-use-after-free-enables-sandbox-code-9539f0.md)
 - [CVE-2026-141733: High-Severity V8 Buffer Overflow in Google Chrome](high/cve-2026-141733-high-severity-v8-buffer-overflow-in-google-chrom-227295.md)
 - [CVE-2026-141738: Chrome ANGLE Use-After-Free Enables Sandbox Escape](high/cve-2026-141738-chrome-angle-use-after-free-enables-sandbox-esca-0f3abd.md)
+- [CVE-2026-141757: High-Severity Use-After-Free in Chrome’s Blink Rendering Engine](high/cve-2026-141757-high-severity-use-after-free-in-chrome-s-blink-r-940daf.md)
 - [CVE-2026-141758: Blink Use-After-Free Enables Sandbox-Level Code Execution in Google Chrome](high/cve-2026-141758-blink-use-after-free-enables-sandbox-level-code--116ae8.md)
 - [CVE-2026-141759: Chrome Skia Buffer Overflow Enables Sandbox-Level Code Execution After Renderer Compromise](high/cve-2026-141759-chrome-skia-buffer-overflow-enables-sandbox-leve-c6e27c.md)
 - [CVE-2026-141760: Out-of-Bounds Write Poses High-Severity Chrome Sandbox Risk](high/cve-2026-141760-out-of-bounds-write-poses-high-severity-chrome-s-bf0144.md)
