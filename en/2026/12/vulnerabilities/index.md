@@ -118,6 +118,7 @@ Vulnerabilities
 - [CVE-2026-122874: Heap-Based Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122874-heap-based-buffer-overflow-in-windows-biometric--865e5f.md)
 - [CVE-2026-122878: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122878-heap-overflow-in-windows-biometric-service-enabl-31e4b8.md)
 - [CVE-2026-122891: Windows Update Stack Race Condition Enables Local Privilege Elevation](high/cve-2026-122891-windows-update-stack-race-condition-enables-loca-804580.md)
+- [CVE-2026-122897: Local Windows Kernel Integer Overflow Enables Privilege Escalation](high/cve-2026-122897-local-windows-kernel-integer-overflow-enables-pr-17e051.md)
 - [CVE-2026-122898: Local Privilege Escalation in Application Information Services](high/cve-2026-122898-local-privilege-escalation-in-application-inform-15b2d5.md)
 - [CVE-2026-122899: Remote Code Execution Vulnerability in Microsoft Windows Search Component](high/cve-2026-122899-remote-code-execution-vulnerability-in-microsoft-7c028c.md)
 - [CVE-2026-122903: Heap Overflow Enables Local Privilege Escalation in Windows EAPHost Service](high/cve-2026-122903-heap-overflow-enables-local-privilege-escalation-c4af24.md)
