@@ -70,6 +70,7 @@ Vulnerabilities
 - [CVE-2026-125483: Type Confusion in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125483-type-confusion-in-windows-management-instrumenta-391133.md)
 - [CVE-2026-125488: Heap Buffer Overflow in Microsoft Windows Media Foundation Enables Remote Code Execution](high/cve-2026-125488-heap-buffer-overflow-in-microsoft-windows-media--a27858.md)
 - [CVE-2026-125492: Windows NetBIOS Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-125492-windows-netbios-out-of-bounds-read-enables-local-277049.md)
+- [CVE-2026-125494: Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-125494-local-privilege-escalation-in-windows-appx-deplo-7bea10.md)
 - [CVE-2026-125497: Use-After-Free in Microsoft Windows Codecs Library Enables Local Code Execution](high/cve-2026-125497-use-after-free-in-microsoft-windows-codecs-libra-26cd2c.md)
 - [CVE-2026-125499: Numeric Truncation Flaw in Windows Imaging Component Enables Local Code Execution](high/cve-2026-125499-numeric-truncation-flaw-in-windows-imaging-compo-edecaf.md)
 - [CVE-2026-125502: Double-Free in Windows Application Information Services Enables Local Privilege Escalation](high/cve-2026-125502-double-free-in-windows-application-information-s-646b9e.md)
