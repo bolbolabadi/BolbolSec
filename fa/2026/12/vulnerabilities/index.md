@@ -38,6 +38,7 @@
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
 - [CVE-2026-122215؛ اجرای کد محلی از راه double free در Windows Cryptographic Services](high/cve-2026-122215-double-free-windows-cryptographic-services-c4f855.md)
 - [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
+- [CVE-2026-122481: سرریز بافر مبتنی بر heap در Microsoft Trace Data Helper و اجرای کد از راه دور](high/cve-2026-122481-heap-microsoft-trace-data-helper-31ce88.md)
 - [CVE-2026-122505: آسیب‌پذیری Double Free در EAP-TTLS ویندوز با امکان اجرای کد از راه دور](high/cve-2026-122505-double-free-eap-ttls-84c35c.md)
 - [CVE-2026-122530؛ سرریز بافر heap در Storage Port Driver و خطر ارتقای امتیازات محلی](high/cve-2026-122530-heap-storage-port-driver-151b95.md)
 - [CVE-2026-122535؛ امکان ارتقای امتیازات محلی در Windows Network Setup Service](high/cve-2026-122535-windows-network-setup-service-b2867b.md)
