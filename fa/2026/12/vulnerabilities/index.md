@@ -907,6 +907,7 @@
 - [CVE-2026-75938؛ افشای توکن مدیریتی IBM IAM در ورکر‌های PowerVS](high/cve-2026-75938-ibm-iam-powervs-f4b8f4.md)
 - [CVE-2026-77230 در Camunda؛ اجرای کد از راه دور با دستکاری persistent web session](high/cve-2026-77230-camunda-persistent-web-session-da0506.md)
 - [CVE-2026-77417؛ تزریق job در Local CI بدون احراز هویت](high/cve-2026-77417-job-local-ci-9a3416.md)
+- [CVE-2026-79997؛ خرابی حافظه در پردازش درخواست‌های FastRPC](high/cve-2026-79997-fastrpc-9f536c.md)
 - [CVE-2026-81066؛ تزریق SQL محلی در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81066-sql-dell-secure-connect-gateway-virtual-edition-e0b303.md)
 - [CVE-2026-81135؛ تزریق فرمان در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81135-dell-secure-connect-gateway-virtual-edition-47792d.md)
 - [CVE-2026-81136: افشای اطلاعات در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81136-dell-secure-connect-gateway-virtual-edition-8bbcaa.md)
