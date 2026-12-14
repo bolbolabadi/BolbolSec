@@ -253,6 +253,7 @@ Vulnerabilities
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
+- [CVE-2026-132563: Local Privilege Escalation via Use-After-Free in Windows QoS Packet Scheduler](high/cve-2026-132563-local-privilege-escalation-via-use-after-free-in-500b94.md)
 - [CVE-2026-132564: Windows EAP-TTLS Out-of-Bounds Write Enables Adjacent-Network Code Execution](high/cve-2026-132564-windows-eap-ttls-out-of-bounds-write-enables-adj-01fd26.md)
 - [CVE-2026-132565: Race Condition Enables Local Privilege Escalation in Windows Wi-Fi Direct](high/cve-2026-132565-race-condition-enables-local-privilege-escalatio-bca18b.md)
 - [CVE-2026-132829: Apache Camel FTPS Certificate Validation Flaw Enables Server Impersonation](high/cve-2026-132829-apache-camel-ftps-certificate-validation-flaw-en-cc6c64.md)
