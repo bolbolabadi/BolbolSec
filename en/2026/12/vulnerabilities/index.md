@@ -653,6 +653,7 @@ Vulnerabilities
 - [CVE-2026-143455: Linux Thermal Governor NULL Pointer Dereference](medium/cve-2026-143455-linux-thermal-governor-null-pointer-dereference-a55e80.md)
 - [CVE-2026-143552: Linux Kernel RDMA/srpt Zero-Length Descriptor Can Trigger Kernel Crash](medium/cve-2026-143552-linux-kernel-rdma-srpt-zero-length-descriptor-ca-630ea2.md)
 - [CVE-2026-143645: AMD KFD SVM eviction race can corrupt reused memory](medium/cve-2026-143645-amd-kfd-svm-eviction-race-can-corrupt-reused-mem-e101b9.md)
+- [CVE-2026-143744: Linux mlx5e Race Condition Can Corrupt Kernel Memory](medium/cve-2026-143744-linux-mlx5e-race-condition-can-corrupt-kernel-me-a97d6a.md)
 - [CVE-2026-143822: Public Path Traversal Exposes outroll Vesta Control Panel Web API](medium/cve-2026-143822-public-path-traversal-exposes-outroll-vesta-cont-092f9d.md)
 - [CVE-2026-143831: Server-Side Request Forgery in JetLinks Protocol Management Loader](medium/cve-2026-143831-server-side-request-forgery-in-jetlinks-protocol-16a884.md)
 - [CVE-2026-143857: Cross-Site Scripting Flaw in kkFileView Online Preview](medium/cve-2026-143857-cross-site-scripting-flaw-in-kkfileview-online-p-f9cc47.md)
