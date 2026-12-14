@@ -39,6 +39,7 @@
 - [CVE-2026-122213؛ اجرای کد از راه دور در Windows Remote Desktop با خطای Use after free](high/cve-2026-122213-windows-remote-desktop-use-after-free-9b0754.md)
 - [CVE-2026-122215؛ اجرای کد محلی از راه double free در Windows Cryptographic Services](high/cve-2026-122215-double-free-windows-cryptographic-services-c4f855.md)
 - [CVE-2026-122273؛ اجرای کد از راه دور در Windows Remote Desktop](high/cve-2026-122273-windows-remote-desktop-e2e46c.md)
+- [CVE-2026-122478؛ سرریز بافر heap در Microsoft Graphics Component](high/cve-2026-122478-heap-microsoft-graphics-component-bb5787.md)
 - [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
 - [CVE-2026-122481: سرریز بافر مبتنی بر heap در Microsoft Trace Data Helper و اجرای کد از راه دور](high/cve-2026-122481-heap-microsoft-trace-data-helper-31ce88.md)
 - [CVE-2026-122492: آسیب‌پذیری استفاده پس از آزادسازی حافظه در Microsoft Graphics Component](high/cve-2026-122492-microsoft-graphics-component-449863.md)
