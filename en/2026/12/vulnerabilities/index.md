@@ -1205,6 +1205,7 @@ Vulnerabilities
 - [CVE-2026-150661: Incorrect Authorization in Grav API Batch Page Copy](medium/cve-2026-150661-incorrect-authorization-in-grav-api-batch-page-c-151058.md)
 - [CVE-2026-150689: DOM XSS in yet-another-react-lightbox Download Plugin](medium/cve-2026-150689-dom-xss-in-yet-another-react-lightbox-download-p-96f78e.md)
 - [CVE-2026-150701: Information Disclosure in SourceCodester Bill Payment Reminder 1.0](medium/cve-2026-150701-information-disclosure-in-sourcecodester-bill-pa-5c408c.md)
+- [CVE-2026-150747: Path Traversal in Pyrogram 2.0.106 download_media](medium/cve-2026-150747-path-traversal-in-pyrogram-2-0-106-download-medi-815855.md)
 - [CVE-2026-150793: lelong182 FileManager Authentication Bypass Enables Unauthenticated File Downloads](medium/cve-2026-150793-lelong182-filemanager-authentication-bypass-enab-ab3c63.md)
 - [CVE-2026-16031: Authenticated Time-Based Blind SQL Injection in Koha Item Search](medium/cve-2026-16031-authenticated-time-based-blind-sql-injection-in-k-eb1c2b.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
