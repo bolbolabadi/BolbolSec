@@ -35,6 +35,7 @@ Vulnerabilities
 - [CVE-2026-122801: Local Privilege Escalation Through a Win32K Heap Overflow](high/cve-2026-122801-local-privilege-escalation-through-a-win32k-heap-3ef1a6.md)
 - [CVE-2026-122839: Heap Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122839-heap-buffer-overflow-in-microsoft-graphics-compo-14a6dd.md)
 - [CVE-2026-122843: Local Privilege Escalation via Windows RPC Heap Overflow](high/cve-2026-122843-local-privilege-escalation-via-windows-rpc-heap--6913d2.md)
+- [CVE-2026-122845: Local Privilege Escalation via Servicing Stack Updates Race Condition](high/cve-2026-122845-local-privilege-escalation-via-servicing-stack-u-3e4d8f.md)
 - [CVE-2026-122891: Windows Update Stack Race Condition Enables Local Privilege Elevation](high/cve-2026-122891-windows-update-stack-race-condition-enables-loca-804580.md)
 - [CVE-2026-122908: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-122908-heap-overflow-in-windows-fast-fat-driver-enables-d35904.md)
 - [CVE-2026-122920: Local Privilege Escalation Through a Windows Kernel Use-After-Free](high/cve-2026-122920-local-privilege-escalation-through-a-windows-ker-c808e4.md)
