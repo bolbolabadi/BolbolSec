@@ -62,6 +62,7 @@
 - [CVE-2026-122585؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows MIDI Service Module](high/cve-2026-122585-windows-midi-service-module-9b384d.md)
 - [CVE-2026-122590؛ خطای use after free در Winlogon و خطر ارتقای امتیازات محلی](high/cve-2026-122590-use-after-free-winlogon-0ce1c0.md)
 - [CVE-2026-122591؛ مسیر محلی ارتقای امتیازات در Windows exFAT](high/cve-2026-122591-windows-exfat-dc6525.md)
+- [CVE-2026-122594؛ سرریز بافر در Windows Event Logging Service و خطر ارتقای امتیازات محلی](high/cve-2026-122594-windows-event-logging-service-cb5152.md)
 - [CVE-2026-122599؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-122599-microsoft-office-excel-ef4d9c.md)
 - [CVE-2026-122613؛ اجرای کد از راه شبکه در Microsoft Office Excel](high/cve-2026-122613-microsoft-office-excel-18e172.md)
 - [CVE-2026-122614؛ مسیر ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122614-windows-kernel-5306b0.md)
