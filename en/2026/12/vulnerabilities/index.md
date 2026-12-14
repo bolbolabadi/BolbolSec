@@ -458,6 +458,7 @@ Vulnerabilities
 - [CVE-2026-143598: Linux Kernel virtio GPIO Driver Fixes Slab Out-of-Bounds Read During Device Probe](high/cve-2026-143598-linux-kernel-virtio-gpio-driver-fixes-slab-out-o-4e9318.md)
 - [CVE-2026-143604: Linux Kernel FUSE Use-After-Free in fuse_direntplus_link()](high/cve-2026-143604-linux-kernel-fuse-use-after-free-in-fuse-direntp-81b2da.md)
 - [CVE-2026-143624: Linux q6asm Compressed-Audio Driver Allows Out-of-Bounds DMA Copy](high/cve-2026-143624-linux-q6asm-compressed-audio-driver-allows-out-o-2b6a32.md)
+- [CVE-2026-143632: Linux Kernel drm/vmwgfx Command-Body Validation Flaw Allows Adjacent-Command Corruption](high/cve-2026-143632-linux-kernel-drm-vmwgfx-command-body-validation--d5e5e9.md)
 - [CVE-2026-143633: Linux vmwgfx Out-of-Bounds Write in Backup Command Processing](high/cve-2026-143633-linux-vmwgfx-out-of-bounds-write-in-backup-comma-4f04f1.md)
 - [CVE-2026-143646: Linux Kernel amdkfd Flawed SVM Range Split Leaves DMA Arrays Inconsistent, Causing Out-of-Bounds Read](high/cve-2026-143646-linux-kernel-amdkfd-flawed-svm-range-split-leave-271ef6.md)
 - [CVE-2026-143647: Linux AMD GPU SVM Migration Race Can Trigger Kernel Crashes](high/cve-2026-143647-linux-amd-gpu-svm-migration-race-can-trigger-ker-7120b5.md)
