@@ -634,6 +634,7 @@ Vulnerabilities
 - [CVE-2026-59055: Android Private Compute Core sandbox bypass enables local privilege escalation](high/cve-2026-59055-android-private-compute-core-sandbox-bypass-enabl-301a45.md)
 - [CVE-2026-59062: Logic Flaw in Android Cell Broadcast Handling Can Silently Suppress Emergency Alerts](high/cve-2026-59062-logic-flaw-in-android-cell-broadcast-handling-can-480efb.md)
 - [CVE-2026-59427: Spring Cloud Gateway LocalResponseCache Can Disclose Protected Responses](high/cve-2026-59427-spring-cloud-gateway-localresponsecache-can-discl-12ffbd.md)
+- [CVE-2026-59433: Unauthenticated Eureka Dashboard Exposure Can Disclose Peer Credentials](high/cve-2026-59433-unauthenticated-eureka-dashboard-exposure-can-dis-e79a08.md)
 - [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-66128: Spoofed Powerline Management Messages Can Disrupt Network Availability](high/cve-2026-66128-spoofed-powerline-management-messages-can-disrupt-a42f03.md)
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
