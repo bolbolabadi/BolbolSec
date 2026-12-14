@@ -448,6 +448,7 @@
 - [CVE-2026-140129؛ حمله از راه دور به RTSP در Tenda CP3 و خطر انکار سرویس](high/cve-2026-140129-rtsp-tenda-cp3-ade144.md)
 - [CVE-2026-140143: نوشتن خارج از محدوده حافظه در Adobe Acrobat Reader و خطر اجرای کد دلخواه](high/cve-2026-140143-adobe-acrobat-reader-6c60f2.md)
 - [CVE-2026-140158؛ اجرای کد در Adobe Acrobat Reader با باز کردن فایل مخرب](high/cve-2026-140158-adobe-acrobat-reader-a8870e.md)
+- [CVE-2026-140167: آسیب‌پذیری Use After Free در Adobe Acrobat Reader و خطر اجرای کد دلخواه](high/cve-2026-140167-use-after-free-adobe-acrobat-reader-054c33.md)
 - [CVE-2026-140167: آسیب‌پذیری Use-After-Free در Annotations پکت‌های Adobe Acrobat Reader DC](high/cve-2026-140167-use-after-free-annotations-adobe-acrobat-reader--50a8e6.md)
 - [CVE-2026-140185 — اشکال Use After Free در Adobe Acrobat Reader و اجرای کد دلخواه](high/cve-2026-140185-use-after-free-adobe-acrobat-reader-582ebf.md)
 - [CVE-2026-140195: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140195-adobe-acrobat-reader-935adc.md)
