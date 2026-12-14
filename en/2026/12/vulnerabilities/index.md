@@ -351,6 +351,7 @@ Vulnerabilities
 - [CVE-2026-143598: Linux Kernel virtio GPIO Driver Fixes Slab Out-of-Bounds Read During Device Probe](high/cve-2026-143598-linux-kernel-virtio-gpio-driver-fixes-slab-out-o-4e9318.md)
 - [CVE-2026-143646: Linux Kernel amdkfd Flawed SVM Range Split Leaves DMA Arrays Inconsistent, Causing Out-of-Bounds Read](high/cve-2026-143646-linux-kernel-amdkfd-flawed-svm-range-split-leave-271ef6.md)
 - [CVE-2026-143647: Linux AMD GPU SVM Migration Race Can Trigger Kernel Crashes](high/cve-2026-143647-linux-amd-gpu-svm-migration-race-can-trigger-ker-7120b5.md)
+- [CVE-2026-143650: Linux amdkfd CRIU Queue Restore Flaw Risks Kernel Memory Corruption](high/cve-2026-143650-linux-amdkfd-criu-queue-restore-flaw-risks-kerne-fc0eb1.md)
 - [CVE-2026-143651: AMDGPU stale TLB translation can expose freed GPU memory](high/cve-2026-143651-amdgpu-stale-tlb-translation-can-expose-freed-gp-dad96d.md)
 - [CVE-2026-143654: Linux AMDGPU VCE Buffer Validation Flaw Patched](high/cve-2026-143654-linux-amdgpu-vce-buffer-validation-flaw-patched-950520.md)
 - [CVE-2026-143655: Linux Kernel AMDGPU DRM Fixes Broken TLB Invalidation Fence Handling](high/cve-2026-143655-linux-kernel-amdgpu-drm-fixes-broken-tlb-invalid-614ac9.md)
