@@ -356,6 +356,7 @@ Vulnerabilities
 - [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
 - [CVE-2026-150602: Malicious `.npmrc` Files Can Hijack nvm Operations in Untrusted Project Directories](high/cve-2026-150602-malicious-npmrc-files-can-hijack-nvm-operations--b09ccd.md)
 - [CVE-2026-150603: nvm Archive Substitution Race Allows Malicious Node.js Runtime Installation](high/cve-2026-150603-nvm-archive-substitution-race-allows-malicious-n-adecae.md)
+- [CVE-2026-150674: better-auth emailOTP Flaw Enables Password-Reset Account Takeover](high/cve-2026-150674-better-auth-emailotp-flaw-enables-password-reset-6d4a47.md)
 - [CVE-2026-150783: Publicly Exploitable SQL Injection in Laundry Management System 1.0](high/cve-2026-150783-publicly-exploitable-sql-injection-in-laundry-ma-d5ec7c.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
