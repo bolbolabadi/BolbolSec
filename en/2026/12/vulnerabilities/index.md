@@ -32,6 +32,7 @@ Vulnerabilities
 - [CVE-2026-121807: Phoenix Socket Transports Permit Unauthenticated Memory Exhaustion](high/cve-2026-121807-phoenix-socket-transports-permit-unauthenticated-0b8aca.md)
 - [CVE-2026-121834 Enables Local Command Execution in IBM AIX and VIOS](high/cve-2026-121834-enables-local-command-execution-in-ibm-aix-and-v-47d079.md)
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
+- [CVE-2026-1220: V8 Race Condition Enables Type Confusion in Google Chrome](high/cve-2026-1220-v8-race-condition-enables-type-confusion-in-google-dca79f.md)
 - [CVE-2026-122184: Local Privilege Escalation via Desktop Window Manager Heap Overflow](high/cve-2026-122184-local-privilege-escalation-via-desktop-window-ma-dfb1cf.md)
 - [CVE-2026-122212: Use-After-Free in Windows Hyper-V Opens Path to Local Code Execution](high/cve-2026-122212-use-after-free-in-windows-hyper-v-opens-path-to--03a2d1.md)
 - [CVE-2026-122215: Double-Free Flaw in Windows Cryptographic Services Enables Local Code Execution](high/cve-2026-122215-double-free-flaw-in-windows-cryptographic-servic-adad62.md)
