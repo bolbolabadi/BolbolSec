@@ -540,6 +540,7 @@
 - [CVE-2026-143546؛ خطر تخصیص دوبارهٔ حافظهٔ DTB در هستهٔ Linux روی RISC-V](high/cve-2026-143546-dtb-linux-risc-v-3741af.md)
 - [CVE-2026-143559: وقتی شمارنده ارجاع فولیوهای pagecache در هسته لینوکس منفی می‌شود](high/cve-2026-143559-pagecache-7950dc.md)
 - [CVE-2026-143571: نقص قفل SRCU در مسیر KVM مخصوص PowerPC Book3S HV هسته لینوکس](high/cve-2026-143571-srcu-kvm-powerpc-book3s-hv-1e8c33.md)
+- [CVE-2026-143572؛ ناهماهنگی IDR در KVM برای PowerPC](high/cve-2026-143572-idr-kvm-powerpc-13a20f.md)
 - [CVE-2026-143575؛ خطر crash و نشت داده کرنل در همگام‌سازی ipvs](high/cve-2026-143575-crash-ipvs-2a0ac4.md)
 - [CVE-2026-143578؛ خواندن حافظه آزاد‌شده در IPVS FTP هسته Linux](high/cve-2026-143578-ipvs-ftp-linux-19fdb6.md)
 - [CVE-2026-143584؛ نقص پاک‌سازی پین در iommufd هسته Linux](high/cve-2026-143584-iommufd-linux-a50248.md)
