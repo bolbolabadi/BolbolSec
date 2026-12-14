@@ -1215,6 +1215,7 @@ Vulnerabilities
 - [CVE-2026-116692: Unauthenticated RCE in MLflow Through Third-Party Scorer Prefix Bypass](critical/cve-2026-116692-unauthenticated-rce-in-mlflow-through-third-part-3bc6c9.md)
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Administrator Account Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--323397.md)
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Cross-Site Administrator Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--4e5beb.md)
+- [CVE-2026-125570: Critical Remote Code Execution Risk in OpenSSH for Windows](critical/cve-2026-125570-critical-remote-code-execution-risk-in-openssh-f-89c882.md)
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-126260: Critical SSRF Risk in FortiAnalyzer and FortiManager](critical/cve-2026-126260-critical-ssrf-risk-in-fortianalyzer-and-fortiman-4f5bc5.md)
 - [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
