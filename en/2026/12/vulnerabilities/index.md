@@ -491,6 +491,7 @@ Vulnerabilities
 - [CVE-2026-141814: Google Chrome V8 Buffer Overflow Enables Sandboxed Code Execution](high/cve-2026-141814-google-chrome-v8-buffer-overflow-enables-sandbox-b15178.md)
 - [CVE-2026-141817: Use-After-Free in Google Chrome Paint Enables Sandbox-Level Code Execution](high/cve-2026-141817-use-after-free-in-google-chrome-paint-enables-sa-9b87c1.md)
 - [CVE-2026-141819: Chrome ServiceWorker Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141819-chrome-serviceworker-use-after-free-enables-sand-ce1ca3.md)
+- [CVE-2026-141820: Google Chrome WebCodecs Flaw Enables Sandbox-Scoped Code Execution](high/cve-2026-141820-google-chrome-webcodecs-flaw-enables-sandbox-sco-1d93eb.md)
 - [CVE-2026-141821: V8 Race Condition Enables Chrome Sandbox Code Execution](high/cve-2026-141821-v8-race-condition-enables-chrome-sandbox-code-ex-b21d5b.md)
 - [CVE-2026-141822: High-Severity Out-of-Bounds Read in Chrome Cache](high/cve-2026-141822-high-severity-out-of-bounds-read-in-chrome-cache-812739.md)
 - [CVE-2026-141828: Chrome V8 Out-of-Bounds Read Enables Sandboxed Code Execution](high/cve-2026-141828-chrome-v8-out-of-bounds-read-enables-sandboxed-c-87f7a8.md)
