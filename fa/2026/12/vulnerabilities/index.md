@@ -51,6 +51,7 @@
 - [CVE-2026-122711؛ ارتقای امتیازات محلی در Windows Win32K](high/cve-2026-122711-windows-win32k-03eb7e.md)
 - [CVE-2026-122716؛ بررسی آسیب‌پذیری use after free در Microsoft Windows Search](high/cve-2026-122716-use-after-free-microsoft-windows-search-dd6df3.md)
 - [CVE-2026-122754: خواندن خارج از محدوده در Windows Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-122754-windows-kernel-591075.md)
+- [CVE-2026-122769؛ سرریز بافر heap در Windows Biometric Service و خطر ارتقای امتیازات محلی](high/cve-2026-122769-heap-windows-biometric-service-f2e298.md)
 - [CVE-2026-122770؛ بررسی ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-122770-windows-connected-user-experiences-and-telemetry-37d4b8.md)
 - [CVE-2026-122787؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122787-windows-biometric-service-02f185.md)
 - [CVE-2026-122801؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیاز محلی](high/cve-2026-122801-heap-windows-win32k-c3fa9e.md)
