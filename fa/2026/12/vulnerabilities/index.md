@@ -117,6 +117,7 @@
 - [CVE-2026-122874: آسیب‌پذیری محلی در سرویس بیومتریک ویندوز که امتیاز دسترسی را بالا می‌برد](high/cve-2026-122874-086b42.md)
 - [آسیب‌پذیری CVE-2026-122878 در سرویس بیومتریک ویندوز؛ ارتقای امتیاز محلی از مسیر سرریز بافر هیپ](high/cve-2026-122878-f43e09.md)
 - [CVE-2026-122891؛ رقابت پنهان در Windows Update Stack و خطر ارتقای امتیازات محلی](high/cve-2026-122891-windows-update-stack-5ca70a.md)
+- [CVE-2026-122897؛ ارتقای امتیازات محلی از راه سرریز عددی در Windows Kernel](high/cve-2026-122897-windows-kernel-11cc5b.md)
 - [CVE-2026-122898؛ خطای off-by-one و ارتقای امتیازات محلی در Application Information Services](high/cve-2026-122898-off-by-one-application-information-services-c22138.md)
 - [CVE-2026-122899؛ ارجاع به اشاره‌گر نامعتمد در Microsoft Windows Search Component](high/cve-2026-122899-microsoft-windows-search-component-5b8d34.md)
 - [CVE-2026-122903؛ ارتقای امتیازات محلی از راه سرریز heap در Windows EAPHost Service](high/cve-2026-122903-heap-windows-eaphost-service-8141fe.md)
