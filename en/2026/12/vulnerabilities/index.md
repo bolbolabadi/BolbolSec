@@ -1099,6 +1099,7 @@ Vulnerabilities
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Cross-Site Administrator Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--4e5beb.md)
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
+- [CVE-2026-131664: Critical Remote Code Execution Risk in Microsoft Exchange Online](critical/cve-2026-131664-critical-remote-code-execution-risk-in-microsoft-f9cf7a.md)
 - [CVE-2026-132566: Critical Windows Kerberos Out-of-Bounds Write Enables Remote Code Execution](critical/cve-2026-132566-critical-windows-kerberos-out-of-bounds-write-en-0c0136.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-136666: WTW-NEKO Hard-Coded Credentials Grant Administrative Access](critical/cve-2026-136666-wtw-neko-hard-coded-credentials-grant-administra-0aeaa3.md)
