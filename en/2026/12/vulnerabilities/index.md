@@ -411,6 +411,7 @@ Vulnerabilities
 - [CVE-2026-142198: Uncontrolled Recursion Can Crash NCalc Applications](high/cve-2026-142198-uncontrolled-recursion-can-crash-ncalc-applicati-100e24.md)
 - [CVE-2026-142320: Missing Authentication in Palmr s3StorageRoutes Plugin Allows Unauthenticated File Manipulation](high/cve-2026-142320-missing-authentication-in-palmr-s3storageroutes--6e94b5.md)
 - [CVE-2026-142333: Palmr Authorization Bypass Permits Cross-User File Claims](high/cve-2026-142333-palmr-authorization-bypass-permits-cross-user-fi-57cbb6.md)
+- [CVE-2026-142351: OS Command Injection in InHand IR302, IR305, and IR315 Routers](high/cve-2026-142351-os-command-injection-in-inhand-ir302-ir305-and-i-fe8435.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
