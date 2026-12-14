@@ -90,6 +90,7 @@ Vulnerabilities
 - [CVE-2026-122945: Double Free in Microsoft Office Word Enables Remote Code Execution](high/cve-2026-122945-double-free-in-microsoft-office-word-enables-rem-9c900e.md)
 - [CVE-2026-122947: Windows Biometric Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122947-windows-biometric-service-use-after-free-enables-9183f0.md)
 - [CVE-2026-122949: Heap Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122949-heap-buffer-overflow-in-windows-biometric-servic-a514b0.md)
+- [CVE-2026-122951: Windows exFAT Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122951-windows-exfat-use-after-free-enables-local-privi-1428d0.md)
 - [CVE-2026-122973: Heap Buffer Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122973-heap-buffer-overflow-enables-local-privilege-esc-9ce08c.md)
 - [CVE-2026-123399: Local Privilege Escalation in Windows Diagnostic Policy Service](high/cve-2026-123399-local-privilege-escalation-in-windows-diagnostic-8c11da.md)
 - [CVE-2026-123422: Forged Classification Labels Can Be Re-Signed by DCS for Windows](high/cve-2026-123422-forged-classification-labels-can-be-re-signed-by-03b935.md)
