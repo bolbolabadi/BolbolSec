@@ -923,6 +923,7 @@
 - [CVE-2026-87612؛ اجرای کد از راه دور در Google Chrome](high/cve-2026-87612-google-chrome-1d40d7.md)
 - [CVE-2026-87625؛ اجرای کد در sandbox مرورگر Chrome از راه افزونه مخرب](high/cve-2026-87625-sandbox-chrome-31e741.md)
 - [CVE-2026-88913؛ خطر اجرای کد از راه دور در Autodesk Fusion](high/cve-2026-88913-autodesk-fusion-f62f40.md)
+- [CVE-2026-89123؛ اختلال دسترس‌پذیری در SAP NetWeaver Application Server for ABAP](high/cve-2026-89123-sap-netweaver-application-server-for-abap-aa98ad.md)
 - [CVE-2026-91745؛ اجرای کد دلخواه در sandbox مرورگر Google Chrome](high/cve-2026-91745-sandbox-google-chrome-cfc29d.md)
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
 - [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
