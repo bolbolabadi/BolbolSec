@@ -1016,6 +1016,7 @@ Vulnerabilities
 - [CVE-2026-147266: MISP Exposes Authentication Secrets in APIs and Logs](medium/cve-2026-147266-misp-exposes-authentication-secrets-in-apis-and--2c0ce6.md)
 - [CVE-2026-147274: ProcessWire Front-End Editors Can Read Restricted Field Values](medium/cve-2026-147274-processwire-front-end-editors-can-read-restricte-f647de.md)
 - [CVE-2026-147478: Mattermost Audit Logs Leak Redis Passwords in Plaintext](medium/cve-2026-147478-mattermost-audit-logs-leak-redis-passwords-in-pl-a99558.md)
+- [CVE-2026-147818: Open-Generative-AI Electron XSS Enables Local File Theft](medium/cve-2026-147818-open-generative-ai-electron-xss-enables-local-fi-607956.md)
 - [CVE-2026-148511: ReDoS Vulnerability Discovered in bzsasson screaming-frog-mcp Up to 0.4.3](medium/cve-2026-148511-redos-vulnerability-discovered-in-bzsasson-screa-e897cd.md)
 - [CVE-2026-148710: Stored XSS in N-able N-central Web Interface](medium/cve-2026-148710-stored-xss-in-n-able-n-central-web-interface-00452a.md)
 - [CVE-2026-148767: Basic XSS in VK Filter Search Allows Script-Based Code Injection on WordPress Sites](medium/cve-2026-148767-basic-xss-in-vk-filter-search-allows-script-base-93bf91.md)
