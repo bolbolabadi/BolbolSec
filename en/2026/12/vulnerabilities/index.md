@@ -584,6 +584,7 @@ Vulnerabilities
 - [CVE-2026-87601: Race Condition in Chrome's V8 Engine Allows In-Sandbox Code Execution](high/cve-2026-87601-race-condition-in-chrome-s-v8-engine-allows-in-sa-b49518.md)
 - [CVE-2026-87612: Type Confusion in Google Chrome V8 Enables Sandbox Code Execution](high/cve-2026-87612-type-confusion-in-google-chrome-v8-enables-sandbo-033aa8.md)
 - [CVE-2026-87625: Chrome V8 Use-After-Free Enables Sandbox Code Execution via Crafted Extension](high/cve-2026-87625-chrome-v8-use-after-free-enables-sandbox-code-exe-7a7cea.md)
+- [CVE-2026-88913: Autodesk Fusion F3D Parsing Flaw Could Enable Code Execution](high/cve-2026-88913-autodesk-fusion-f3d-parsing-flaw-could-enable-cod-9be850.md)
 - [CVE-2026-91745: Use-After-Free in Google Chrome V8 Enables Sandboxed Code Execution](high/cve-2026-91745-use-after-free-in-google-chrome-v8-enables-sandbo-c4c762.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
