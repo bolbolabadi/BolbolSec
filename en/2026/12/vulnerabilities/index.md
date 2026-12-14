@@ -47,6 +47,7 @@ Vulnerabilities
 - [CVE-2026-122920: Local Privilege Escalation Through a Windows Kernel Use-After-Free](high/cve-2026-122920-local-privilege-escalation-through-a-windows-ker-c808e4.md)
 - [CVE-2026-122940: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-122940-remote-code-execution-risk-in-microsoft-office-e-bad09b.md)
 - [CVE-2026-124080: Heap Overflow in Windows SNMP Service Enables Network Code Execution](high/cve-2026-124080-heap-overflow-in-windows-snmp-service-enables-ne-1cb347.md)
+- [CVE-2026-124118: Local Privilege Escalation via Double Free in Windows Diagnostic Policy Service](high/cve-2026-124118-local-privilege-escalation-via-double-free-in-wi-7dfcf1.md)
 - [CVE-2026-124120: Use-After-Free Flaw in Windows Event Logging Service Enables Remote Privilege Elevation](high/cve-2026-124120-use-after-free-flaw-in-windows-event-logging-ser-7d424c.md)
 - [CVE-2026-124169: Race Condition in Windows Sensor Data Service Enables Local Privilege Escalation](high/cve-2026-124169-race-condition-in-windows-sensor-data-service-en-2a2bbb.md)
 - [CVE-2026-124197: Windows SSTP Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-124197-windows-sstp-double-free-vulnerability-enables-l-7b88f9.md)
