@@ -59,6 +59,7 @@ Vulnerabilities
 - [CVE-2026-122898: Local Privilege Escalation in Application Information Services](high/cve-2026-122898-local-privilege-escalation-in-application-inform-15b2d5.md)
 - [CVE-2026-122908: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-122908-heap-overflow-in-windows-fast-fat-driver-enables-d35904.md)
 - [CVE-2026-122910: Windows Biometric Service Heap Overflow Enables Local Privilege Escalation](high/cve-2026-122910-windows-biometric-service-heap-overflow-enables--aa215f.md)
+- [CVE-2026-122916: Windows Narrator Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122916-windows-narrator-untrusted-pointer-dereference-e-747dab.md)
 - [CVE-2026-122920: Local Privilege Escalation Through a Windows Kernel Use-After-Free](high/cve-2026-122920-local-privilege-escalation-through-a-windows-ker-c808e4.md)
 - [CVE-2026-122940: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-122940-remote-code-execution-risk-in-microsoft-office-e-bad09b.md)
 - [CVE-2026-122947: Windows Biometric Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122947-windows-biometric-service-use-after-free-enables-9183f0.md)
