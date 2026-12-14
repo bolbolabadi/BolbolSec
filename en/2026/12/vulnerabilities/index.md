@@ -449,6 +449,7 @@ Vulnerabilities
 - [CVE-2026-134139: Local SQL Injection in Microsoft SQL Server Enables Privilege Escalation](high/cve-2026-134139-local-sql-injection-in-microsoft-sql-server-enab-3da8e1.md)
 - [CVE-2026-134943: Stored XSS Risk in Creative-Solutions GSpeech TTS](high/cve-2026-134943-stored-xss-risk-in-creative-solutions-gspeech-tt-948510.md)
 - [CVE-2026-135303: Local Privilege Escalation Risk in Windows UPnP Device Host](high/cve-2026-135303-local-privilege-escalation-risk-in-windows-upnp--127351.md)
+- [CVE-2026-135304: Local Privilege Escalation via Windows iSCSI Heap Overflow](high/cve-2026-135304-local-privilege-escalation-via-windows-iscsi-hea-4821d0.md)
 - [CVE-2026-135308: Windows Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-135308-windows-kernel-heap-overflow-enables-local-privi-409f9d.md)
 - [CVE-2026-135315: Windows Storage Port Driver Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-135315-windows-storage-port-driver-out-of-bounds-read-e-1e77a0.md)
 - [CVE-2026-135336: High-Severity Excel Heap Overflow Enables Remote Code Execution](high/cve-2026-135336-high-severity-excel-heap-overflow-enables-remote-33526d.md)
