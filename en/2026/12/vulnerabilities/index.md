@@ -121,6 +121,7 @@ Vulnerabilities
 - [CVE-2026-140229: node-tar decompression flaw enables memory-exhaustion denial of service](high/cve-2026-140229-node-tar-decompression-flaw-enables-memory-exhau-e3e579.md)
 - [CVE-2026-140230: Crafted tar archives can exhaust Node.js heap via node-tar](high/cve-2026-140230-crafted-tar-archives-can-exhaust-node-js-heap-vi-c238ab.md)
 - [CVE-2026-140245: Silent Symlink Escape in isaacs node-tar via Trailing '/.' Entries](high/cve-2026-140245-silent-symlink-escape-in-isaacs-node-tar-via-tra-3130c3.md)
+- [CVE-2026-140247: node-tar Path Traversal Can Escape the Extraction Directory](high/cve-2026-140247-node-tar-path-traversal-can-escape-the-extractio-bc2d17.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
 - [CVE-2026-140251: node-tar Crafted Archive Deadlock Causes POSIX Extraction Denial of Service](high/cve-2026-140251-node-tar-crafted-archive-deadlock-causes-posix-e-750332.md)
