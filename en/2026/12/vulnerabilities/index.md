@@ -275,6 +275,7 @@ Vulnerabilities
 - [CVE-2026-130293: Heap-Based Buffer Overflow in Microsoft Office Enables Remote Code Execution](high/cve-2026-130293-heap-based-buffer-overflow-in-microsoft-office-e-05bce7.md)
 - [CVE-2026-130297: Local Code Execution via Heap Overflow in Windows TCP/IP](high/cve-2026-130297-local-code-execution-via-heap-overflow-in-window-ad1966.md)
 - [CVE-2026-130298: Use-After-Free Flaw in Windows NAT Enables Privilege Escalation Over Adjacent Networks](high/cve-2026-130298-use-after-free-flaw-in-windows-nat-enables-privi-d8d84a.md)
+- [CVE-2026-130314: Network-Based Code Execution Flaw Poses High Risk to Microsoft Office Excel](high/cve-2026-130314-network-based-code-execution-flaw-poses-high-ris-7896f8.md)
 - [CVE-2026-130316: Out-of-Bounds Read in Microsoft Office Word Enables Local Code Execution](high/cve-2026-130316-out-of-bounds-read-in-microsoft-office-word-enab-ae8479.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
 - [CVE-2026-130620: Object Injection Flaw Affects Zephyr Project Manager Before 3.3.300](high/cve-2026-130620-object-injection-flaw-affects-zephyr-project-man-45ea92.md)
