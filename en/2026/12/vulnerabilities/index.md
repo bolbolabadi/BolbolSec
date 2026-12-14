@@ -70,6 +70,7 @@ Vulnerabilities
 - [CVE-2026-122855: Heap Overflow in Microsoft Bluetooth Driver Enables Local Privilege Escalation](high/cve-2026-122855-heap-overflow-in-microsoft-bluetooth-driver-enab-e323ff.md)
 - [CVE-2026-122891: Windows Update Stack Race Condition Enables Local Privilege Elevation](high/cve-2026-122891-windows-update-stack-race-condition-enables-loca-804580.md)
 - [CVE-2026-122898: Local Privilege Escalation in Application Information Services](high/cve-2026-122898-local-privilege-escalation-in-application-inform-15b2d5.md)
+- [CVE-2026-122906: High-Severity Windows EAP-TTLS Out-of-Bounds Read Enables Network Privilege Elevation](high/cve-2026-122906-high-severity-windows-eap-ttls-out-of-bounds-rea-bfd044.md)
 - [CVE-2026-122908: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-122908-heap-overflow-in-windows-fast-fat-driver-enables-d35904.md)
 - [CVE-2026-122910: Windows Biometric Service Heap Overflow Enables Local Privilege Escalation](high/cve-2026-122910-windows-biometric-service-heap-overflow-enables--aa215f.md)
 - [CVE-2026-122916: Windows Narrator Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122916-windows-narrator-untrusted-pointer-dereference-e-747dab.md)
