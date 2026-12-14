@@ -503,6 +503,7 @@ Vulnerabilities
 - [CVE-2026-141748: High-Severity V8 Type Confusion in Google Chrome](high/cve-2026-141748-high-severity-v8-type-confusion-in-google-chrome-2c8840.md)
 - [CVE-2026-141750: High-Severity Chrome Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141750-high-severity-chrome-use-after-free-enables-sand-041656.md)
 - [CVE-2026-141752: Chrome Forms Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141752-chrome-forms-use-after-free-enables-sandboxed-co-54204b.md)
+- [CVE-2026-141754: High-Severity V8 Type Confusion Exposes Chrome to Sandboxed Code Execution](high/cve-2026-141754-high-severity-v8-type-confusion-exposes-chrome-t-8e76e5.md)
 - [CVE-2026-141757: High-Severity Use-After-Free in Chrome’s Blink Rendering Engine](high/cve-2026-141757-high-severity-use-after-free-in-chrome-s-blink-r-940daf.md)
 - [CVE-2026-141758: Blink Use-After-Free Enables Sandbox-Level Code Execution in Google Chrome](high/cve-2026-141758-blink-use-after-free-enables-sandbox-level-code--116ae8.md)
 - [CVE-2026-141759: Chrome Skia Buffer Overflow Enables Sandbox-Level Code Execution After Renderer Compromise](high/cve-2026-141759-chrome-skia-buffer-overflow-enables-sandbox-leve-c6e27c.md)
