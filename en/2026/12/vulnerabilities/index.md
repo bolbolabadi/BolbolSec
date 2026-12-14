@@ -1125,6 +1125,7 @@ Vulnerabilities
 - [CVE-2026-147274: ProcessWire Front-End Editors Can Read Restricted Field Values](medium/cve-2026-147274-processwire-front-end-editors-can-read-restricte-f647de.md)
 - [CVE-2026-147427: Netty's HttpPostStandardRequestDecoder Lets Disk-Spilled Fields Bounce Back into the Heap](medium/cve-2026-147427-netty-s-httppoststandardrequestdecoder-lets-disk-f9136e.md)
 - [CVE-2026-147478: Mattermost Audit Logs Leak Redis Passwords in Plaintext](medium/cve-2026-147478-mattermost-audit-logs-leak-redis-passwords-in-pl-a99558.md)
+- [CVE-2026-147697: Unauthenticated Process Crashes in fastify Handler Timeouts](medium/cve-2026-147697-unauthenticated-process-crashes-in-fastify-handl-8dc5dc.md)
 - [CVE-2026-147818: Open-Generative-AI Electron XSS Enables Local File Theft](medium/cve-2026-147818-open-generative-ai-electron-xss-enables-local-fi-607956.md)
 - [CVE-2026-148511: ReDoS Vulnerability Discovered in bzsasson screaming-frog-mcp Up to 0.4.3](medium/cve-2026-148511-redos-vulnerability-discovered-in-bzsasson-screa-e897cd.md)
 - [CVE-2026-148710: Stored XSS in N-able N-central Web Interface](medium/cve-2026-148710-stored-xss-in-n-able-n-central-web-interface-00452a.md)
