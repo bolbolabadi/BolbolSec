@@ -1675,6 +1675,7 @@ Vulnerabilities
 - [CVE-2026-141777: Out-of-Bounds Write in Chrome's Dawn Component Patched in 158.0.8127.107](critical/cve-2026-141777-out-of-bounds-write-in-chrome-s-dawn-component-p-4c0d78.md)
 - [CVE-2026-141782: Chrome Bluetooth Use-After-Free Enables Code Execution Outside the Sandbox](critical/cve-2026-141782-chrome-bluetooth-use-after-free-enables-code-exe-2f274a.md)
 - [CVE-2026-141783: Chrome Extensions Use-After-Free Enables Sandbox Escape](critical/cve-2026-141783-chrome-extensions-use-after-free-enables-sandbox-60a249.md)
+- [CVE-2026-141803: Out-of-Bounds Write in Chrome’s Dawn Component Enables Sandbox Escape](critical/cve-2026-141803-out-of-bounds-write-in-chrome-s-dawn-component-e-90885c.md)
 - [CVE-2026-141806: Chrome FileSystem Authorization Flaw Lets Crafted HTML Pages Escape the Sandbox](critical/cve-2026-141806-chrome-filesystem-authorization-flaw-lets-crafte-5fbeed.md)
 - [CVE-2026-141809: Critical Google Chrome GPU Flaw May Enable Out-of-Sandbox Code Execution](critical/cve-2026-141809-critical-google-chrome-gpu-flaw-may-enable-out-o-8050fe.md)
 - [CVE-2026-141825: Critical Out-of-Bounds Write in Chrome's Tint Shader Compiler](critical/cve-2026-141825-critical-out-of-bounds-write-in-chrome-s-tint-sh-202ed5.md)
