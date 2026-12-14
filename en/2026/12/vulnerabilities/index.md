@@ -28,6 +28,7 @@ Vulnerabilities
 - [CVE-2026-122839: Heap Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122839-heap-buffer-overflow-in-microsoft-graphics-compo-14a6dd.md)
 - [CVE-2026-122891: Windows Update Stack Race Condition Enables Local Privilege Elevation](high/cve-2026-122891-windows-update-stack-race-condition-enables-loca-804580.md)
 - [CVE-2026-122908: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-122908-heap-overflow-in-windows-fast-fat-driver-enables-d35904.md)
+- [CVE-2026-124120: Use-After-Free Flaw in Windows Event Logging Service Enables Remote Privilege Elevation](high/cve-2026-124120-use-after-free-flaw-in-windows-event-logging-ser-7d424c.md)
 - [CVE-2026-124208: Network-Based Heap Overflow in Microsoft Office Excel](high/cve-2026-124208-network-based-heap-overflow-in-microsoft-office--cdd9f2.md)
 - [CVE-2026-124246: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-124246-sql-injection-enables-privilege-escalation-in-mi-9a754c.md)
 - [CVE-2026-124247: SQL Injection Privilege Escalation Reported in Microsoft SQL Server](high/cve-2026-124247-sql-injection-privilege-escalation-reported-in-m-45bef7.md)
