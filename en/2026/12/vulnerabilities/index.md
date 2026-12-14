@@ -584,6 +584,7 @@ Vulnerabilities
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
 - [CVE-2026-143948: Node.js Crypto PEM Passphrase Prompt Enables Remote Denial of Service](high/cve-2026-143948-node-js-crypto-pem-passphrase-prompt-enables-rem-c3a999.md)
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
+- [CVE-2026-144158: Local File Inclusion Flaw in Castos Seriously Simple Podcasting](high/cve-2026-144158-local-file-inclusion-flaw-in-castos-seriously-si-e8effb.md)
 - [CVE-2026-144237: Authorization Bypass in RabbitMQ LDAP Backend via Unescaped PCRE Interpolation](high/cve-2026-144237-authorization-bypass-in-rabbitmq-ldap-backend-vi-b6e0ed.md)
 - [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
 - [CVE-2026-144410: Emby Server authentication flaw enables administrator takeover and code execution](high/cve-2026-144410-emby-server-authentication-flaw-enables-administ-2ef155.md)
