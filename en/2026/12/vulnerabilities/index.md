@@ -627,6 +627,7 @@ Vulnerabilities
 - [CVE-2026-143437: Linux Spreadtrum thermal driver allows out-of-bounds writes](high/cve-2026-143437-linux-spreadtrum-thermal-driver-allows-out-of-bo-919b27.md)
 - [CVE-2026-143442: Linux STE DMA40 Event-Group Bounds Flaw Enables Out-of-Bounds Access](high/cve-2026-143442-linux-ste-dma40-event-group-bounds-flaw-enables--11d5a9.md)
 - [CVE-2026-143443: Linux Kernel ste_dma40 Driver Contains a High-Severity Out-of-Bounds Write](high/cve-2026-143443-linux-kernel-ste-dma40-driver-contains-a-high-se-78c3ed.md)
+- [CVE-2026-143448: Linux bnxt_re RDMA SRQ Validation Flaw Exposes Fixed-Size WQE Risk](high/cve-2026-143448-linux-bnxt-re-rdma-srq-validation-flaw-exposes-f-c7ad55.md)
 - [CVE-2026-143463: Linux Kernel Device-Tree Memory Reservation Mismatch on TI AM62A7 SK Weakens R5F Firmware Isolation](high/cve-2026-143463-linux-kernel-device-tree-memory-reservation-mism-dd8b4b.md)
 - [CVE-2026-143464: Linux arm64 AM62A Device Tree Reserves Insufficient Wakeup R5F Memory](high/cve-2026-143464-linux-arm64-am62a-device-tree-reserves-insuffici-690ab4.md)
 - [CVE-2026-143465: Linux Kernel MT8188 Device Tree Leaves SCP Firmware DMA Window Unprotected](high/cve-2026-143465-linux-kernel-mt8188-device-tree-leaves-scp-firmw-851828.md)
