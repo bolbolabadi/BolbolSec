@@ -286,6 +286,7 @@ Vulnerabilities
 - [CVE-2026-137136: Conditional Stored DOM XSS in VenoBox Lightbox](high/cve-2026-137136-conditional-stored-dom-xss-in-venobox-lightbox-b2b88a.md)
 - [CVE-2026-137167: Authenticated Command Execution and File Write in WebORCA On-Premises Edition](high/cve-2026-137167-authenticated-command-execution-and-file-write-i-b58332.md)
 - [CVE-2026-137211: Local Privilege Escalation in Windows Work Folder Service](high/cve-2026-137211-local-privilege-escalation-in-windows-work-folde-cb3cea.md)
+- [CVE-2026-137213: Windows Kernel Double Free Enables Local Privilege Escalation](high/cve-2026-137213-windows-kernel-double-free-enables-local-privile-90fa97.md)
 - [CVE-2026-137217: Local Privilege Escalation in Servicing Stack Updates](high/cve-2026-137217-local-privilege-escalation-in-servicing-stack-up-af35ff.md)
 - [CVE-2026-137223: Race Condition in Windows Remote Access Connection Manager Enables Local Privilege Escalation](high/cve-2026-137223-race-condition-in-windows-remote-access-connecti-fb8723.md)
 - [CVE-2026-137225: Local Privilege Escalation Through a Use-After-Free in Windows BITS](high/cve-2026-137225-local-privilege-escalation-through-a-use-after-f-4f884a.md)
