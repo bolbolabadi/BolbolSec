@@ -1633,6 +1633,7 @@ Vulnerabilities
 - [CVE-2026-142685: Critical Unauthenticated Admin Takeover in Essential Widgets for WordPress ≤ 3.2.1](critical/cve-2026-142685-critical-unauthenticated-admin-takeover-in-essen-fcc1ff.md)
 - [CVE-2026-142748: Critical Unauthenticated Code Injection Flaw Reported in Microsoft .NET Framework](critical/cve-2026-142748-critical-unauthenticated-code-injection-flaw-rep-cace6e.md)
 - [CVE-2026-143522: Critical Linux Kernel Header-Offset Overflow in Tunnel Decapsulation](critical/cve-2026-143522-critical-linux-kernel-header-offset-overflow-in--74de47.md)
+- [CVE-2026-143551: Linux RDMA/srpt Counter Wraparound Causes Resource Leaks](critical/cve-2026-143551-linux-rdma-srpt-counter-wraparound-causes-resour-1ab36c.md)
 - [CVE-2026-143754: Linux bcm4908_enet Driver Race Can Cause Memory Corruption](critical/cve-2026-143754-linux-bcm4908-enet-driver-race-can-cause-memory--ddaa4e.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
