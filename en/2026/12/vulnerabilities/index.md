@@ -256,6 +256,7 @@ Vulnerabilities
 - [CVE-2026-130284: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130284-remote-code-execution-risk-in-microsoft-office-e-4aabad.md)
 - [CVE-2026-130286: High-Severity Heap Overflow Enables Remote Code Execution in Microsoft Office Word](high/cve-2026-130286-high-severity-heap-overflow-enables-remote-code--3e72f8.md)
 - [CVE-2026-130289: Heap-Based Buffer Overflow in Microsoft Office Excel Opens Door to Remote Code Execution](high/cve-2026-130289-heap-based-buffer-overflow-in-microsoft-office-e-b84110.md)
+- [CVE-2026-130291: Remote Code Execution Vulnerability in Microsoft Office Excel](high/cve-2026-130291-remote-code-execution-vulnerability-in-microsoft-dd3497.md)
 - [CVE-2026-130293: Heap-Based Buffer Overflow in Microsoft Office Enables Remote Code Execution](high/cve-2026-130293-heap-based-buffer-overflow-in-microsoft-office-e-05bce7.md)
 - [CVE-2026-130297: Local Code Execution via Heap Overflow in Windows TCP/IP](high/cve-2026-130297-local-code-execution-via-heap-overflow-in-window-ad1966.md)
 - [CVE-2026-130298: Use-After-Free Flaw in Windows NAT Enables Privilege Escalation Over Adjacent Networks](high/cve-2026-130298-use-after-free-flaw-in-windows-nat-enables-privi-d8d84a.md)
