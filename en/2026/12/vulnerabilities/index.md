@@ -6,6 +6,7 @@ Vulnerabilities
 
 - [Apache HTTP Server HTTP/2 Flaw Raises RCE Concerns in Reverse-DNS Deployments](high/apache-http-server-http-2-flaw-raises-rce-concerns-in-reverse-dn-d89501.md)
 - [Code Injection Flaw in CodeIgniter4 View Parser Conditional Tags (CVE-2026-142154)](high/code-injection-flaw-in-codeigniter4-view-parser-conditional-tags-c67dc6.md)
+- [CVE-2023-1531: Google Chrome ANGLE Use-After-Free Enables Heap Corruption](high/cve-2023-1531-google-chrome-angle-use-after-free-enables-heap-co-5e25d4.md)
 - [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
 - [CVE-2026-104156: Android Bluetooth Bonding Can Bypass User Consent](high/cve-2026-104156-android-bluetooth-bonding-can-bypass-user-consen-977c9a.md)
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
