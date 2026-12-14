@@ -107,6 +107,7 @@ Vulnerabilities
 - [CVE-2026-122853: Local Privilege Escalation in Windows exFAT File System](high/cve-2026-122853-local-privilege-escalation-in-windows-exfat-file-849c8f.md)
 - [CVE-2026-122854: Local Privilege Escalation via Use-After-Free in Windows Autopilot](high/cve-2026-122854-local-privilege-escalation-via-use-after-free-in-d4fea7.md)
 - [CVE-2026-122855: Heap Overflow in Microsoft Bluetooth Driver Enables Local Privilege Escalation](high/cve-2026-122855-heap-overflow-in-microsoft-bluetooth-driver-enab-e323ff.md)
+- [CVE-2026-122857: Remote Code Execution Flaw in Windows DHCP Server](high/cve-2026-122857-remote-code-execution-flaw-in-windows-dhcp-serve-751287.md)
 - [CVE-2026-122878: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122878-heap-overflow-in-windows-biometric-service-enabl-31e4b8.md)
 - [CVE-2026-122891: Windows Update Stack Race Condition Enables Local Privilege Elevation](high/cve-2026-122891-windows-update-stack-race-condition-enables-loca-804580.md)
 - [CVE-2026-122898: Local Privilege Escalation in Application Information Services](high/cve-2026-122898-local-privilege-escalation-in-application-inform-15b2d5.md)
