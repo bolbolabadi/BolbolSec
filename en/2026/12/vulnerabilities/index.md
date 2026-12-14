@@ -359,6 +359,7 @@ Vulnerabilities
 - [CVE-2026-141721: Use-After-Free in Chrome Loader Enables Sandboxed Code Execution from a Crafted HTML Page](high/cve-2026-141721-use-after-free-in-chrome-loader-enables-sandboxe-1829b6.md)
 - [CVE-2026-141727: Chrome Paint Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141727-chrome-paint-use-after-free-enables-sandbox-code-9539f0.md)
 - [CVE-2026-141733: High-Severity V8 Buffer Overflow in Google Chrome](high/cve-2026-141733-high-severity-v8-buffer-overflow-in-google-chrom-227295.md)
+- [CVE-2026-141735: Google Chrome V8 Use-After-Free Enables Sandbox-Level Code Execution](high/cve-2026-141735-google-chrome-v8-use-after-free-enables-sandbox--4e9a6f.md)
 - [CVE-2026-141738: Chrome ANGLE Use-After-Free Enables Sandbox Escape](high/cve-2026-141738-chrome-angle-use-after-free-enables-sandbox-esca-0f3abd.md)
 - [CVE-2026-141743: Chrome WebGPU Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141743-chrome-webgpu-use-after-free-enables-sandboxed-c-162665.md)
 - [CVE-2026-141746: Chrome DOM Use-After-Free Enables Sandbox-Level Code Execution](high/cve-2026-141746-chrome-dom-use-after-free-enables-sandbox-level--2268ae.md)
