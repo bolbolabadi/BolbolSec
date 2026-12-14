@@ -1679,6 +1679,7 @@ Vulnerabilities
 - [CVE-2026-141683: Chrome Canvas Use-After-Free Enables Remote Code Execution in the Sandbox](critical/cve-2026-141683-chrome-canvas-use-after-free-enables-remote-code-7e713c.md)
 - [CVE-2026-141685: Chrome Input Use-After-Free Enables Sandbox Escape](critical/cve-2026-141685-chrome-input-use-after-free-enables-sandbox-esca-335ed3.md)
 - [CVE-2026-141687: Critical Chrome SVG Use-After-Free Enables Sandbox Code Execution](critical/cve-2026-141687-critical-chrome-svg-use-after-free-enables-sandb-713433.md)
+- [CVE-2026-141692: Critical Out-of-Bounds Write in ANGLE Enables Chrome Sandbox Escape](critical/cve-2026-141692-critical-out-of-bounds-write-in-angle-enables-ch-253fb1.md)
 - [CVE-2026-141700: Linux Chrome Use-After-Free Enables Sandbox Escape](critical/cve-2026-141700-linux-chrome-use-after-free-enables-sandbox-esca-e342dd.md)
 - [CVE-2026-141701: Critical Chrome Chromoting Use-After-Free Enables Remote Sandbox Escape](critical/cve-2026-141701-critical-chrome-chromoting-use-after-free-enable-f73849.md)
 - [CVE-2026-141707: Critical Chrome Use-After-Free Enables Sandbox Escape](critical/cve-2026-141707-critical-chrome-use-after-free-enables-sandbox-e-b36be9.md)
