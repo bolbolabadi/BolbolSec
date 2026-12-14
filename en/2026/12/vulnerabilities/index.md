@@ -824,6 +824,7 @@ Vulnerabilities
 - [CVE-2026-55260: Remote Android Telephony Crash Loop in Satellite Entitlement Handling](high/cve-2026-55260-remote-android-telephony-crash-loop-in-satellite--3d53dc.md)
 - [CVE-2026-55291: Confused-Deputy Permission Bypass Enables Local Privilege Escalation](high/cve-2026-55291-confused-deputy-permission-bypass-enables-local-p-61174f.md)
 - [CVE-2026-55296: Local Privilege Escalation Possible via Application Cache Permission Bypass](high/cve-2026-55296-local-privilege-escalation-possible-via-applicati-f3e3ef.md)
+- [CVE-2026-56476: HCL Telco Observability JWT Signature Verification Flaw Enables Authentication Bypass](high/cve-2026-56476-hcl-telco-observability-jwt-signature-verificatio-c8ffb9.md)
 - [CVE-2026-58818: Confused-Deputy Permission Bypass Enables Local Privilege Escalation, Vendor Details Still Unclear](high/cve-2026-58818-confused-deputy-permission-bypass-enables-local-p-c5b788.md)
 - [CVE-2026-58819: Confused Deputy Permission Bypass in ArchivesProvider.java Enables Local Privilege Escalation](high/cve-2026-58819-confused-deputy-permission-bypass-in-archivesprov-fad51a.md)
 - [CVE-2026-58849: Missing Permission Check in Android Wi-Fi Passpoint Configuration Path](high/cve-2026-58849-missing-permission-check-in-android-wi-fi-passpoi-98875d.md)
