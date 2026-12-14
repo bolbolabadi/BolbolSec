@@ -105,6 +105,7 @@
 - [CVE-2026-124120: نقص use after free در Windows Event Logging Service و مسیر ارتقای امتیازات از راه دور](high/cve-2026-124120-use-after-free-windows-event-logging-service-be2914.md)
 - [CVE-2026-124129؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-124129-windows-biometric-service-0fea5d.md)
 - [CVE-2026-124139؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-124139-microsoft-office-excel-2618e8.md)
+- [CVE-2026-124157؛ سرریز بافر مبتنی بر heap در Windows BitLocker با امکان اجرای کد از راه دور](high/cve-2026-124157-heap-windows-bitlocker-640788.md)
 - [CVE-2026-124169: آسیب‌پذیری ارتقای امتیازات محلی در Windows Sensor Data Service](high/cve-2026-124169-windows-sensor-data-service-ea0750.md)
 - [CVE-2026-124186: مسیر محلی ارتقای امتیازات در Windows Performance Logs and Alerts Service](high/cve-2026-124186-windows-performance-logs-and-alerts-service-426b1d.md)
 - [CVE-2026-124202؛ بررسی سرریز بافر در Windows Fast FAT Driver](high/cve-2026-124202-windows-fast-fat-driver-184029.md)
