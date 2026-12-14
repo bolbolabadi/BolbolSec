@@ -92,6 +92,7 @@ Vulnerabilities
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129191: Remote Code Execution Vulnerability in Microsoft Office Word](high/cve-2026-129191-remote-code-execution-vulnerability-in-microsoft-a4df55.md)
 - [CVE-2026-129207: Stack-Based Buffer Overflow Reported in Microsoft Office Word](high/cve-2026-129207-stack-based-buffer-overflow-reported-in-microsof-3d89dd.md)
+- [CVE-2026-129209: High-Severity Use-After-Free in Microsoft Office Excel](high/cve-2026-129209-high-severity-use-after-free-in-microsoft-office-9a9dab.md)
 - [CVE-2026-129214: Excel Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-129214-excel-use-after-free-vulnerability-enables-remot-ed693c.md)
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
