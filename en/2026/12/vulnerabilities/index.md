@@ -123,6 +123,7 @@ Vulnerabilities
 - [CVE-2026-136016: Stored XSS in Aman NextMove Lite](high/cve-2026-136016-stored-xss-in-aman-nextmove-lite-dbe1ed.md)
 - [CVE-2026-136110: Reflected XSS Risk in WP Directory Kit](high/cve-2026-136110-reflected-xss-risk-in-wp-directory-kit-e8bfe6.md)
 - [CVE-2026-13637: Stack-Based Buffer Overflow in Synology DSM Secure SignIn Service](high/cve-2026-13637-stack-based-buffer-overflow-in-synology-dsm-secur-d3e8af.md)
+- [CVE-2026-136570: Unauthenticated Network Denial of Service in .NET](high/cve-2026-136570-unauthenticated-network-denial-of-service-in-net-a3f0f2.md)
 - [CVE-2026-136572: ASP.NET Core Resource Exhaustion Enables Remote Denial of Service](high/cve-2026-136572-asp-net-core-resource-exhaustion-enables-remote--f8e243.md)
 - [CVE-2026-136573: Local Privilege Escalation Risk in Microsoft Visual Studio](high/cve-2026-136573-local-privilege-escalation-risk-in-microsoft-vis-248054.md)
 - [CVE-2026-136582: Improper Access Control in Windows Installer Enables Local Privilege Escalation](high/cve-2026-136582-improper-access-control-in-windows-installer-ena-675bea.md)
