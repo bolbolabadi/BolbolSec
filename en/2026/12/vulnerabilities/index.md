@@ -1771,6 +1771,7 @@ Vulnerabilities
 - [CVE-2026-126260: Critical SSRF Risk in FortiAnalyzer and FortiManager](critical/cve-2026-126260-critical-ssrf-risk-in-fortianalyzer-and-fortiman-4f5bc5.md)
 - [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
 - [CVE-2026-131664: Critical Remote Code Execution Risk in Microsoft Exchange Online](critical/cve-2026-131664-critical-remote-code-execution-risk-in-microsoft-f9cf7a.md)
+- [CVE-2026-132092: Critical SQL Injection in Django ORM Lookups](critical/cve-2026-132092-critical-sql-injection-in-django-orm-lookups-47249e.md)
 - [CVE-2026-132566: Critical Windows Kerberos Out-of-Bounds Write Enables Remote Code Execution](critical/cve-2026-132566-critical-windows-kerberos-out-of-bounds-write-en-0c0136.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-135332: Critical Heap-Based Buffer Overflow in Microsoft Defender Enables Unauthenticated Remote Code Execution](critical/cve-2026-135332-critical-heap-based-buffer-overflow-in-microsoft-406f9f.md)
