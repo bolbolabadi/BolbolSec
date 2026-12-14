@@ -1199,6 +1199,7 @@ Vulnerabilities
 
 ## Critical
 
+- [Critical SQL Injection in tedious Node.js Driver (CVE-2026-150443) via BulkLoad.addColumn()](critical/critical-sql-injection-in-tedious-node-js-driver-cve-2026-150443-7ce4ec.md)
 - [Critical Unauthenticated File Upload in Melis Platform melis-cms-slider: Dissecting CVE-2025-10353](critical/critical-unauthenticated-file-upload-in-melis-platform-melis-cms-4d346d.md)
 - [CVE-2017-17733: Maccms 8.x Template Injection Enables Unauthenticated Remote Code Execution](critical/cve-2017-17733-maccms-8-x-template-injection-enables-unauthentic-6c0759.md)
 - [CVE-2024-4558: Critical Use-After-Free in Google Chrome ANGLE](critical/cve-2024-4558-critical-use-after-free-in-google-chrome-angle-e42954.md)
