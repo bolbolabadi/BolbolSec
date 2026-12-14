@@ -1551,6 +1551,7 @@
 - [دو مسیر قدیمی برای تسلط بر پایگاه داده: ارتقای امتیازات در Apache CouchDB و اجرای کد در OrientDB](critical/apache-couchdb-orientdb-858532.md)
 - [دو مسیر بحرانی در Bahmni Core: نوشتن فایل از راه دور و تزریق SQL](critical/bahmni-core-sql-3fa1c3.md)
 - [CVE-2017-17733؛ اجرای کد از راه دور در Maccms 8.x](critical/cve-2017-17733-maccms-8-x-613783.md)
+- [CVE-2024-4058؛ اشتباه نوع در ANGLE و خطر خرابی heap در Google Chrome](critical/cve-2024-4058-angle-heap-google-chrome-64189d.md)
 - [CVE-2024-4558؛ خرابی حافظه در ANGLE و خطر اجرای کد از راه دور در Google Chrome](critical/cve-2024-4558-angle-google-chrome-146008.md)
 - [CVE-2025-10353: بارگذاری بدون محدودیت فایل در ماژول melis-cms-slider و اجرای کد از راه دور](critical/cve-2025-10353-melis-cms-slider-b883da.md)
 - [CVE-2025-24893: اجرای کد از راه دور بدون احراز هویت در XWiki Platform](critical/cve-2025-24893-xwiki-platform-0ad42f.md)
