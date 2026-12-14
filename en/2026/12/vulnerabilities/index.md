@@ -214,6 +214,7 @@ Vulnerabilities
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
 - [CVE-2026-132564: Windows EAP-TTLS Out-of-Bounds Write Enables Adjacent-Network Code Execution](high/cve-2026-132564-windows-eap-ttls-out-of-bounds-write-enables-adj-01fd26.md)
+- [CVE-2026-132565: Race Condition Enables Local Privilege Escalation in Windows Wi-Fi Direct](high/cve-2026-132565-race-condition-enables-local-privilege-escalatio-bca18b.md)
 - [CVE-2026-133005: Unsafe Deserialization in Apache Camel Redis Aggregation Repository](high/cve-2026-133005-unsafe-deserialization-in-apache-camel-redis-agg-a80483.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-133386: Remote Code Execution Risk in Microsoft SQL Server](high/cve-2026-133386-remote-code-execution-risk-in-microsoft-sql-serv-575182.md)
