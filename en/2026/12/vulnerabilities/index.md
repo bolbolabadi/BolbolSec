@@ -723,6 +723,7 @@ Vulnerabilities
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-143203: Linux Kernel TCP Use-After-Free via SO_ATTACH_REUSEPORT_[CE]BPF on a Closed Former Listener](high/cve-2026-143203-linux-kernel-tcp-use-after-free-via-so-attach-re-01b125.md)
 - [CVE-2026-143204: Linux Kernel TCP State-Transition Flaw Opens Door to Local Privilege Escalation](high/cve-2026-143204-linux-kernel-tcp-state-transition-flaw-opens-doo-eea0d8.md)
 - [CVE-2026-143262: Linux IPv6 Request-Socket Use-After-Free](high/cve-2026-143262-linux-ipv6-request-socket-use-after-free-1b62f2.md)
 - [CVE-2026-143270: Linux Kernel Bridge MRP Teardown Use-After-Free](high/cve-2026-143270-linux-kernel-bridge-mrp-teardown-use-after-free-984536.md)
