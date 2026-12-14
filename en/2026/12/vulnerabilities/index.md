@@ -94,6 +94,7 @@ Vulnerabilities
 - [CVE-2026-126516: Network-Triggered Heap Overflow Raises Code-Execution Risk in Microsoft Graphics Component](high/cve-2026-126516-network-triggered-heap-overflow-raises-code-exec-32a167.md)
 - [CVE-2026-126931: Local Race Condition in IBM AIX and VIOS](high/cve-2026-126931-local-race-condition-in-ibm-aix-and-vios-425c87.md)
 - [CVE-2026-126983: Samba SMB3 Signing Nonce Reuse Enables Session Forgery](high/cve-2026-126983-samba-smb3-signing-nonce-reuse-enables-session-f-060f0f.md)
+- [CVE-2026-127067: Authorization Flaw Exposes IBM Langflow OSS User and Flow Storage](high/cve-2026-127067-authorization-flaw-exposes-ibm-langflow-oss-user-1291bb.md)
 - [CVE-2026-127931: Local Privilege Escalation via Race Condition in the Windows MIDI Service Module](high/cve-2026-127931-local-privilege-escalation-via-race-condition-in-dabbc3.md)
 - [CVE-2026-127936: Untrusted Pointer Dereference in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-127936-untrusted-pointer-dereference-in-windows-ntfs-en-73b670.md)
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
