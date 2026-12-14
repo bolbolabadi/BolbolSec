@@ -271,6 +271,7 @@
 - [CVE-2026-130267؛ اجرای کد از راه دور با فایل‌های Microsoft Office Excel](high/cve-2026-130267-microsoft-office-excel-9db790.md)
 - [CVE-2026-130268: آسیب‌پذیری Type Confusion در Microsoft Office Excel با قابلیت اجرای کد از راه دور](high/cve-2026-130268-type-confusion-microsoft-office-excel-27c3dc.md)
 - [CVE-2026-130269؛ سرریز بافر در Microsoft Office Excel با پتانسیل اجرای کد از راه دور](high/cve-2026-130269-microsoft-office-excel-d1e3bb.md)
+- [CVE-2026-130270؛ سرریز بافر در Microsoft Office Excel با امکان اجرای کد از راه دور](high/cve-2026-130270-microsoft-office-excel-627e57.md)
 - [CVE-2026-130271؛ خطر اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130271-microsoft-office-word-7bafe3.md)
 - [CVE-2026-130272؛ سرریز بافر در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130272-microsoft-office-excel-90e6ef.md)
 - [CVE-2026-130274؛ سرریز بافر در Word که فعلاً بی‌سروصد‌است ولی نباید ساده گرفت](high/cve-2026-130274-word-b35d4c.md)
