@@ -158,6 +158,7 @@ Vulnerabilities
 - [CVE-2026-143571: Missing SRCU Read Lock in Linux Kernel KVM PPC Book3S HV Exposed by Guest H_PAGE_INIT Hcall](high/cve-2026-143571-missing-srcu-read-lock-in-linux-kernel-kvm-ppc-b-d15009.md)
 - [CVE-2026-143575: Linux IPVS Sync Record Flaw Enables Remote Kernel Crashes and Data Leaks](high/cve-2026-143575-linux-ipvs-sync-record-flaw-enables-remote-kerne-e87f96.md)
 - [CVE-2026-143578: Linux Kernel IPVS FTP Use-After-Free](high/cve-2026-143578-linux-kernel-ipvs-ftp-use-after-free-ea2b3e.md)
+- [CVE-2026-143580: Concurrent teardown flaw enables use-after-free write in Linux kernel net/tls](high/cve-2026-143580-concurrent-teardown-flaw-enables-use-after-free--c4b896.md)
 - [CVE-2026-143584: Linux Kernel iommufd Memfd Folio Pin Cleanup Defects Allow Reference-Count Corruption](high/cve-2026-143584-linux-kernel-iommufd-memfd-folio-pin-cleanup-def-228aac.md)
 - [CVE-2026-143598: Linux Kernel virtio GPIO Driver Fixes Slab Out-of-Bounds Read During Device Probe](high/cve-2026-143598-linux-kernel-virtio-gpio-driver-fixes-slab-out-o-4e9318.md)
 - [CVE-2026-143646: Linux Kernel amdkfd Flawed SVM Range Split Leaves DMA Arrays Inconsistent, Causing Out-of-Bounds Read](high/cve-2026-143646-linux-kernel-amdkfd-flawed-svm-range-split-leave-271ef6.md)
