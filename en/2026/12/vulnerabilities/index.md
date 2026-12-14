@@ -1180,6 +1180,7 @@ Vulnerabilities
 - [CVE-2026-58855: Confused-Deputy Permission Bypass in RemoteViews.java](informational/cve-2026-58855-confused-deputy-permission-bypass-in-remoteviews--1d1115.md)
 - [CVE-2026-58890: Use-After-Free in `ptksa_cache_expire` Enables Remote Denial of Service](informational/cve-2026-58890-use-after-free-in-ptksa-cache-expire-enables-remo-3fe7e0.md)
 - [CVE-2026-5945: Information Disclosure Across Privilege Levels on Arm C1-Pro](informational/cve-2026-5945-information-disclosure-across-privilege-levels-on--5bb9d9.md)
+- [CVE-2026-62944: Stored XSS in MantisBT HTML Exports](informational/cve-2026-62944-stored-xss-in-mantisbt-html-exports-a77a8e.md)
 - [CVE-2026-68608: Missing Bounds Check in WLAN Component Enables Local Privilege Escalation](informational/cve-2026-68608-missing-bounds-check-in-wlan-component-enables-lo-959a5e.md)
 - [CVE-2026-77527: DevGuard Dependency-Proxy Cooldown Bypass via Configuration Validation Gap](informational/cve-2026-77527-devguard-dependency-proxy-cooldown-bypass-via-con-f2406b.md)
 - [CVE-2026-79925 Reserved as Technical Details Await Disclosure](informational/cve-2026-79925-reserved-as-technical-details-await-disclosure-650606.md)
