@@ -49,6 +49,7 @@
 - [CVE-2026-122539؛ بررسی سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-01726d.md)
 - [CVE-2026-122539؛ سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-2d33ba.md)
 - [CVE-2026-122541؛ آسیب‌پذیری double free در Windows Mobile Device Management](high/cve-2026-122541-double-free-windows-mobile-device-management-812fc4.md)
+- [CVE-2026-122547؛ ارتقای امتیازات محلی در Windows Management Instrumentation](high/cve-2026-122547-windows-management-instrumentation-c0ff6e.md)
 - [CVE-2026-122549؛ سرریز عددی در Microsoft Graphics Component و خطر ارتقای امتیازات محلی](high/cve-2026-122549-microsoft-graphics-component-6b9305.md)
 - [CVE-2026-122553؛ ارتقای امتیازات محلی در Microsoft Office با منبع مقداردهی‌نشده](high/cve-2026-122553-microsoft-office-ee41f3.md)
 - [CVE-2026-122555؛ اشکال null pointer dereference در Microsoft Graphics Component](high/cve-2026-122555-null-pointer-dereference-microsoft-graphics-comp-ea470a.md)
