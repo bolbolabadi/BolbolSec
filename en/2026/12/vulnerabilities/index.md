@@ -135,6 +135,7 @@ Vulnerabilities
 - [CVE-2026-133509: Out-of-Bounds Write in Adobe Acrobat for Edge Enables Arbitrary Code Execution](high/cve-2026-133509-out-of-bounds-write-in-adobe-acrobat-for-edge-en-f04db8.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-134071: SQL Injection in Microsoft SQL Server Opens Path to Privilege Escalation](high/cve-2026-134071-sql-injection-in-microsoft-sql-server-opens-path-364c7f.md)
+- [CVE-2026-134071: SQL Server SQL Injection Enables Network-Based Privilege Escalation](high/cve-2026-134071-sql-server-sql-injection-enables-network-based-p-7cfdd0.md)
 - [CVE-2026-134079: Heap Overflow Raises Remote Code-Execution Risk in SQL Server](high/cve-2026-134079-heap-overflow-raises-remote-code-execution-risk--bf97fc.md)
 - [CVE-2026-134098: Local Privilege Escalation in Microsoft Office Click-To-Run](high/cve-2026-134098-local-privilege-escalation-in-microsoft-office-c-3ee043.md)
 - [CVE-2026-134109: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134109-sql-injection-enables-privilege-escalation-in-mi-1bcdca.md)
