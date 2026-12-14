@@ -232,6 +232,7 @@ Vulnerabilities
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
 - [CVE-2026-130096: Stack-Based Buffer Overflow in Microsoft 365 Apps Raises Excel Code-Execution Risk](high/cve-2026-130096-stack-based-buffer-overflow-in-microsoft-365-app-096ca8.md)
+- [CVE-2026-130097: Stack-Based Buffer Overflow in Microsoft Office Word Enables Remote Code Execution](high/cve-2026-130097-stack-based-buffer-overflow-in-microsoft-office--b2bc52.md)
 - [CVE-2026-130100: Microsoft Office Outlook Information Exposure Enables Network Spoofing](high/cve-2026-130100-microsoft-office-outlook-information-exposure-en-887651.md)
 - [CVE-2026-130101: High-Severity Stack Overflow Enables Remote Code Execution in Microsoft Office Word](high/cve-2026-130101-high-severity-stack-overflow-enables-remote-code-ccd7ab.md)
 - [CVE-2026-130102: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-130102-heap-based-buffer-overflow-in-microsoft-office-e-209823.md)
