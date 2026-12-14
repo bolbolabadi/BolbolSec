@@ -568,6 +568,7 @@ Vulnerabilities
 - [CVE-2026-143561: Linux userfaultfd PTE Table Overrun in UFFDIO_MOVE](high/cve-2026-143561-linux-userfaultfd-pte-table-overrun-in-uffdio-mo-481dc1.md)
 - [CVE-2026-143568: Linux Kernel Fault-Around Loop Dereferences a PTE Outside the Locked Page Table](high/cve-2026-143568-linux-kernel-fault-around-loop-dereferences-a-pt-6f9a7c.md)
 - [CVE-2026-143571: Missing SRCU Read Lock in Linux Kernel KVM PPC Book3S HV Exposed by Guest H_PAGE_INIT Hcall](high/cve-2026-143571-missing-srcu-read-lock-in-linux-kernel-kvm-ppc-b-d15009.md)
+- [CVE-2026-143572: Race condition in Linux KVM Book3S HV nested IDR allocation](high/cve-2026-143572-race-condition-in-linux-kvm-book3s-hv-nested-idr-db5e48.md)
 - [CVE-2026-143575: Linux IPVS Sync Record Flaw Enables Remote Kernel Crashes and Data Leaks](high/cve-2026-143575-linux-ipvs-sync-record-flaw-enables-remote-kerne-e87f96.md)
 - [CVE-2026-143578: Linux Kernel IPVS FTP Use-After-Free](high/cve-2026-143578-linux-kernel-ipvs-ftp-use-after-free-ea2b3e.md)
 - [CVE-2026-143580: Concurrent teardown flaw enables use-after-free write in Linux kernel net/tls](high/cve-2026-143580-concurrent-teardown-flaw-enables-use-after-free--c4b896.md)
