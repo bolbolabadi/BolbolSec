@@ -302,6 +302,7 @@ Vulnerabilities
 - [CVE-2026-130314: Network-Based Code Execution Flaw Poses High Risk to Microsoft Office Excel](high/cve-2026-130314-network-based-code-execution-flaw-poses-high-ris-7896f8.md)
 - [CVE-2026-130316: Out-of-Bounds Read in Microsoft Office Word Enables Local Code Execution](high/cve-2026-130316-out-of-bounds-read-in-microsoft-office-word-enab-ae8479.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
+- [CVE-2026-130612: Apache Camel Dynamic Endpoint Flaws Can Leak Secrets and Instantiate Attacker-Selected Classes](high/cve-2026-130612-apache-camel-dynamic-endpoint-flaws-can-leak-sec-918b28.md)
 - [CVE-2026-130620: Object Injection Flaw Affects Zephyr Project Manager Before 3.3.300](high/cve-2026-130620-object-injection-flaw-affects-zephyr-project-man-45ea92.md)
 - [CVE-2026-131659: Microsoft Office Word Use-After-Free Enables Local Code Execution](high/cve-2026-131659-microsoft-office-word-use-after-free-enables-loc-43adf8.md)
 - [CVE-2026-131662: High-Severity Out-of-Bounds Read in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-131662-high-severity-out-of-bounds-read-in-microsoft-of-97d093.md)
