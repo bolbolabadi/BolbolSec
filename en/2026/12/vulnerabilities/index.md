@@ -86,6 +86,7 @@ Vulnerabilities
 - [CVE-2026-130281: Heap Overflow in Microsoft Office Excel Enables Network-Based Code Execution](high/cve-2026-130281-heap-overflow-in-microsoft-office-excel-enables--628fbe.md)
 - [CVE-2026-130286: High-Severity Heap Overflow Enables Remote Code Execution in Microsoft Office Word](high/cve-2026-130286-high-severity-heap-overflow-enables-remote-code--3e72f8.md)
 - [CVE-2026-130293: Heap-Based Buffer Overflow in Microsoft Office Enables Remote Code Execution](high/cve-2026-130293-heap-based-buffer-overflow-in-microsoft-office-e-05bce7.md)
+- [CVE-2026-130297: Local Code Execution via Heap Overflow in Windows TCP/IP](high/cve-2026-130297-local-code-execution-via-heap-overflow-in-window-ad1966.md)
 - [CVE-2026-130298: Use-After-Free Flaw in Windows NAT Enables Privilege Escalation Over Adjacent Networks](high/cve-2026-130298-use-after-free-flaw-in-windows-nat-enables-privi-d8d84a.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
 - [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-2f892a.md)
