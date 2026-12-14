@@ -39,6 +39,7 @@
 - [CVE-2026-122215؛ اجرای کد محلی از راه double free در Windows Cryptographic Services](high/cve-2026-122215-double-free-windows-cryptographic-services-c4f855.md)
 - [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
 - [CVE-2026-122535؛ امکان ارتقای امتیازات محلی در Windows Network Setup Service](high/cve-2026-122535-windows-network-setup-service-b2867b.md)
+- [CVE-2026-122537؛ خرابی حافظه در Windows NTFS و خطر ارتقای امتیازات محلی](high/cve-2026-122537-windows-ntfs-15533f.md)
 - [CVE-2026-122539؛ بررسی سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-01726d.md)
 - [CVE-2026-122553؛ ارتقای امتیازات محلی در Microsoft Office با منبع مقداردهی‌نشده](high/cve-2026-122553-microsoft-office-ee41f3.md)
 - [CVE-2026-122590؛ خطای use after free در Winlogon و خطر ارتقای امتیازات محلی](high/cve-2026-122590-use-after-free-winlogon-0ce1c0.md)
