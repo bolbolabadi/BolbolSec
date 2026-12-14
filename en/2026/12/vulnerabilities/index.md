@@ -518,6 +518,7 @@ Vulnerabilities
 - [CVE-2026-139930: Local Authorization Bypass in Visual Studio Code](high/cve-2026-139930-local-authorization-bypass-in-visual-studio-code-ec9f7a.md)
 - [CVE-2026-139931: Code Injection Flaw in Visual Studio Code Enables Remote Code Execution](high/cve-2026-139931-code-injection-flaw-in-visual-studio-code-enable-647955.md)
 - [CVE-2026-139932: Visual Studio Code Security-Bypass Vulnerability](high/cve-2026-139932-visual-studio-code-security-bypass-vulnerability-d88651.md)
+- [CVE-2026-139947: Heap Buffer Overflow in 7-Zip and p7zip qcow2 Handler via Integer Underflow](high/cve-2026-139947-heap-buffer-overflow-in-7-zip-and-p7zip-qcow2-ha-23a640.md)
 - [CVE-2026-139989: Jinja2 Template Injection Enables RCE in languagemodels 1.0.0](high/cve-2026-139989-jinja2-template-injection-enables-rce-in-languag-74a2f5.md)
 - [CVE-2026-139998: React Router Polynomial-Time ReDoS Enables Remote Denial of Service](high/cve-2026-139998-react-router-polynomial-time-redos-enables-remot-b67653.md)
 - [CVE-2026-140002 and CVE-2026-140015: websocket-driver Memory Exhaustion Enables Remote Denial of Service](high/cve-2026-140002-and-cve-2026-140015-websocket-driver-memory-exha-602149.md)
