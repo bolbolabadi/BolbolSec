@@ -204,6 +204,7 @@
 - [CVE-2026-130241: آسیب‌پذیری Use after free در Microsoft Office Excel و خطر اجرای کد محلی](high/cve-2026-130241-use-after-free-microsoft-office-excel-bea5ba.md)
 - [CVE-2026-130244؛ سرریز بافر heap در Microsoft Office Word با امکان اجرای کد از راه دور](high/cve-2026-130244-heap-microsoft-office-word-ba284c.md)
 - [CVE-2026-130245؛ سرریز بافر در Microsoft Office Word با امکان اجرای کد از راه دور](high/cve-2026-130245-microsoft-office-word-f1c4a7.md)
+- [CVE-2026-130246؛ خواندن خارج از محدوده در Microsoft Office Word با امکان اجرای کد از راه دور](high/cve-2026-130246-microsoft-office-word-e83484.md)
 - [CVE-2026-130248؛ خطای double free در Microsoft Office Excel با پتانسیل اجرای کد از راه دور](high/cve-2026-130248-double-free-microsoft-office-excel-0aa268.md)
 - [CVE-2026-130250؛ تحلیل سرریز بافر مبتنی بر heap در Microsoft Office](high/cve-2026-130250-heap-microsoft-office-747258.md)
 - [CVE-2026-130253؛ بررسی سرریز عددی در Microsoft Office Word](high/cve-2026-130253-microsoft-office-word-aa2f69.md)
