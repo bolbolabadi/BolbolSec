@@ -1384,6 +1384,7 @@ Vulnerabilities
 - [CVE-2026-139063: Linux remoteproc ELF Loader Contains an Out-of-Bounds Read](informational/cve-2026-139063-linux-remoteproc-elf-loader-contains-an-out-of-b-2ae72e.md)
 - [CVE-2026-139077: Linux Nouveau Driver Zero-Size Notifier Allocation Flaw](informational/cve-2026-139077-linux-nouveau-driver-zero-size-notifier-allocati-3a80e4.md)
 - [CVE-2026-139080: Linux Kernel OCFS2 Local Xattr Mismatch Triggers Kernel BUG_ON](informational/cve-2026-139080-linux-kernel-ocfs2-local-xattr-mismatch-triggers-891dd2.md)
+- [CVE-2026-139101: Linux bnxt Driver Loses XDP Fragment Metadata on the rx_copybreak Path](informational/cve-2026-139101-linux-bnxt-driver-loses-xdp-fragment-metadata-on-dd3ce7.md)
 - [CVE-2026-139106: Linux kernel AppArmor silently bypasses SCTP connect restrictions](informational/cve-2026-139106-linux-kernel-apparmor-silently-bypasses-sctp-con-1853cd.md)
 - [CVE-2026-139112: Linux rnbd-srv Race Condition Can Expose an Incompletely Initialized Session Object](informational/cve-2026-139112-linux-rnbd-srv-race-condition-can-expose-an-inco-0a76c0.md)
 - [CVE-2026-139113: Linux rnbd-srv Use-After-Free Exposes Remote Session Teardown Race](informational/cve-2026-139113-linux-rnbd-srv-use-after-free-exposes-remote-ses-87c2c8.md)
