@@ -103,6 +103,7 @@
 - [CVE-2026-125502: آسیب‌پذیری Double Free در Application Information Services](high/cve-2026-125502-double-free-application-information-services-c19646.md)
 - [CVE-2026-125513: آسیب‌پذیری Type Confusion در Windows Management Instrumentation با امکان ارتقای امتیاز محلی](high/cve-2026-125513-type-confusion-windows-management-instrumentatio-9b99af.md)
 - [CVE-2026-125516؛ سرریز بافر Windows COM و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125516-windows-com-1aa6bc.md)
+- [CVE-2026-125526؛ تحلیل ارتقای امتیازات محلی در Windows Shell](high/cve-2026-125526-windows-shell-8d669a.md)
 - [CVE-2026-125527؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیازات محلی](high/cve-2026-125527-heap-windows-win32k-4f0c24.md)
 - [CVE-2026-125529؛ سرریز بافر heap در Windows Management Instrumentation و خطر ارتقای امتیازات محلی](high/cve-2026-125529-heap-windows-management-instrumentation-54a16a.md)
 - [CVE-2026-125530: آسیب‌پذیری Use after free در Desktop Window Manager و خطر ارتقای امتیازات محلی](high/cve-2026-125530-use-after-free-desktop-window-manager-251db7.md)
