@@ -425,6 +425,7 @@
 - [آسیب‌پذیری CVE-2026-136612 در Kiali؛ سرقت توکن ServiceAccount فقط با یک درخواست](high/cve-2026-136612-kiali-serviceaccount-342fae.md)
 - [CVE-2026-136959؛ اجرای کد از راه دور در Sonatype Nexus Repository 3](high/cve-2026-136959-sonatype-nexus-repository-3-06f1f8.md)
 - [CVE-2026-137047؛ اسکریپتنویسی بینسایتی ذخیره‌شده در افزونه Click to Chat – HoliThemes](high/cve-2026-137047-click-to-chat-holithemes-52f011.md)
+- [CVE-2026-137111؛ دور زدن سطح‌بندی دسترسی pipeline در GitLab CE/EE](high/cve-2026-137111-pipeline-gitlab-ce-ee-6595f5.md)
 - [CVE-2026-137167؛ اجرای فرمان و نوشتن فایل در JMA Standard Receipt Software WebORCA On-Premises Edition](high/cve-2026-137167-jma-standard-receipt-software-weborca-on-premise-5683fc.md)
 - [CVE-2026-137210؛ ارتقای امتیازات محلی از راه use after free در سرویس QWAVE](high/cve-2026-137210-use-after-free-qwave-491e71.md)
 - [CVE-2026-137211؛ سرریز بافر در Windows Work Folder Service با مسیر ارتقای امتیازات محلی](high/cve-2026-137211-windows-work-folder-service-d620b2.md)
