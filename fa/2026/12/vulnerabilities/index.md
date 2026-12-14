@@ -46,6 +46,7 @@
 - [CVE-2026-122530؛ سرریز بافر heap در Storage Port Driver و خطر ارتقای امتیازات محلی](high/cve-2026-122530-heap-storage-port-driver-151b95.md)
 - [CVE-2026-122535؛ امکان ارتقای امتیازات محلی در Windows Network Setup Service](high/cve-2026-122535-windows-network-setup-service-b2867b.md)
 - [CVE-2026-122537؛ خرابی حافظه در Windows NTFS و خطر ارتقای امتیازات محلی](high/cve-2026-122537-windows-ntfs-15533f.md)
+- [CVE-2026-122538؛ آسیب‌پذیری Use after free در Windows LUAFV با امکان ارتقای امتیازات محلی](high/cve-2026-122538-use-after-free-windows-luafv-0c2170.md)
 - [CVE-2026-122539؛ بررسی سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-01726d.md)
 - [CVE-2026-122539؛ سرریز بافر heap در Console Window Host و خطر ارتقای امتیازات محلی](high/cve-2026-122539-heap-console-window-host-2d33ba.md)
 - [CVE-2026-122541؛ آسیب‌پذیری double free در Windows Mobile Device Management](high/cve-2026-122541-double-free-windows-mobile-device-management-812fc4.md)
