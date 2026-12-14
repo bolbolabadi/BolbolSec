@@ -210,6 +210,7 @@ Vulnerabilities
 - [CVE-2026-141798: High-Severity V8 Buffer Overflow Hits Chrome and Microsoft Edge](high/cve-2026-141798-high-severity-v8-buffer-overflow-hits-chrome-and-74d8d0.md)
 - [CVE-2026-141801: Chrome Media Use-After-Free Enables Remote Code Execution](high/cve-2026-141801-chrome-media-use-after-free-enables-remote-code--e45108.md)
 - [CVE-2026-141812: V8 Use-After-Free Enables Sandboxed Code Execution in Chromium Browsers](high/cve-2026-141812-v8-use-after-free-enables-sandboxed-code-executi-d12aa5.md)
+- [CVE-2026-141813: High-Severity V8 Type Confusion Flaw in Google Chrome](high/cve-2026-141813-high-severity-v8-type-confusion-flaw-in-google-c-abee43.md)
 - [CVE-2026-141838: High-Severity Type Confusion in Google Chrome Sources Enables Sandbox Code Execution](high/cve-2026-141838-high-severity-type-confusion-in-google-chrome-so-bdd252.md)
 - [CVE-2026-141839: Use-After-Free in Chrome's IndexedDB Enables Sandbox-Level Code Execution](high/cve-2026-141839-use-after-free-in-chrome-s-indexeddb-enables-san-1caff0.md)
 - [CVE-2026-141873: High-Severity Use-After-Free in Chrome's Blink Engine Enables Sandbox-Confined Code Execution](high/cve-2026-141873-high-severity-use-after-free-in-chrome-s-blink-e-9eb006.md)
