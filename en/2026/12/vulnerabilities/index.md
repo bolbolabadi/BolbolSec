@@ -926,6 +926,7 @@ Vulnerabilities
 - [CVE-2026-150616: Origin Validation Weakness in DualSafe Password Manager & Digital Vault Extension](medium/cve-2026-150616-origin-validation-weakness-in-dualsafe-password--37227a.md)
 - [CVE-2026-150658: CordysCRM Authenticated SSRF Bypass via HTTP Redirects](medium/cve-2026-150658-cordyscrm-authenticated-ssrf-bypass-via-http-red-278d68.md)
 - [CVE-2026-150689: DOM XSS in yet-another-react-lightbox Download Plugin](medium/cve-2026-150689-dom-xss-in-yet-another-react-lightbox-download-p-96f78e.md)
+- [CVE-2026-150793: lelong182 FileManager Authentication Bypass Enables Unauthenticated File Downloads](medium/cve-2026-150793-lelong182-filemanager-authentication-bypass-enab-ab3c63.md)
 - [CVE-2026-16031: Authenticated Time-Based Blind SQL Injection in Koha Item Search](medium/cve-2026-16031-authenticated-time-based-blind-sql-injection-in-k-eb1c2b.md)
 - [CVE-2026-17579: Improper Access Control in Symantec Management Agent Named Pipe](medium/cve-2026-17579-improper-access-control-in-symantec-management-ag-d2cf4e.md)
 - [CVE-2026-19096: Use-After-Free in Arm Mali Kbase Kernel Drivers](medium/cve-2026-19096-use-after-free-in-arm-mali-kbase-kernel-drivers-34d1f9.md)
