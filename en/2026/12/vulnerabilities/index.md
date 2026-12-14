@@ -38,6 +38,7 @@ Vulnerabilities
 - [CVE-2026-125561: Out-of-Bounds Read in Windows UDFS Driver Enables Local Privilege Escalation](high/cve-2026-125561-out-of-bounds-read-in-windows-udfs-driver-enable-326b5a.md)
 - [CVE-2026-125586: Double-Free Flaw in Windows CNG Key Isolation Service Enables Local Privilege Escalation](high/cve-2026-125586-double-free-flaw-in-windows-cng-key-isolation-se-4169c2.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
+- [CVE-2026-126514: Race Condition in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-126514-race-condition-in-windows-update-stack-enables-l-d3f6ed.md)
 - [CVE-2026-127936: Untrusted Pointer Dereference in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-127936-untrusted-pointer-dereference-in-windows-ntfs-en-73b670.md)
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
 - [CVE-2026-128000: Windows Kernel Race Condition Opens Door to Local Privilege Escalation](high/cve-2026-128000-windows-kernel-race-condition-opens-door-to-loca-68c282.md)
