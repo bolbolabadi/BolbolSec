@@ -345,6 +345,7 @@ Vulnerabilities
 - [CVE-2026-135347: Local Code Execution Risk in Windows PowerShell](high/cve-2026-135347-local-code-execution-risk-in-windows-powershell-b01791.md)
 - [CVE-2026-135351: Adjacent-Network Code Execution via Use After Free in upnp.dll](high/cve-2026-135351-adjacent-network-code-execution-via-use-after-fr-3956a0.md)
 - [CVE-2026-135354: Network-Based Privilege Elevation Risk in Windows Storage Spaces Controller](high/cve-2026-135354-network-based-privilege-elevation-risk-in-window-b0d992.md)
+- [CVE-2026-135621: Stored XSS in mra13 WP Express Checkout for WordPress](high/cve-2026-135621-stored-xss-in-mra13-wp-express-checkout-for-word-2bbae3.md)
 - [CVE-2026-135621: Stored XSS in WP Express Checkout Affects Versions Through 2.5.5](high/cve-2026-135621-stored-xss-in-wp-express-checkout-affects-versio-978ba3.md)
 - [CVE-2026-136002: Reflected XSS Flaw in Brainstorm Force SureCart](high/cve-2026-136002-reflected-xss-flaw-in-brainstorm-force-surecart-38473e.md)
 - [CVE-2026-136016: Stored XSS in Aman NextMove Lite](high/cve-2026-136016-stored-xss-in-aman-nextmove-lite-dbe1ed.md)
