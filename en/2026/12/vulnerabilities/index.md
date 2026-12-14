@@ -182,6 +182,7 @@ Vulnerabilities
 - [CVE-2026-145782: pgAdmin 4 Path Traversal Lets Authenticated Users Escape Their Storage Directory](high/cve-2026-145782-pgadmin-4-path-traversal-lets-authenticated-user-72504e.md)
 - [CVE-2026-145824: Local Privilege Escalation in Red Star OS 3.0](high/cve-2026-145824-local-privilege-escalation-in-red-star-os-3-0-69eeda.md)
 - [CVE-2026-145903: Linux Kernel GICv4 Use-After-Free via Stale IRQ Domain Pointers in KVM Paths](high/cve-2026-145903-linux-kernel-gicv4-use-after-free-via-stale-irq--3520dd.md)
+- [CVE-2026-145918: Remote Kernel Panic Risk in Linux ksmbd SMB2 CREATE Handling](high/cve-2026-145918-remote-kernel-panic-risk-in-linux-ksmbd-smb2-cre-704a39.md)
 - [CVE-2026-146432: Pandora Analysis Exposes Submission Data Through Missing Authorization Checks](high/cve-2026-146432-pandora-analysis-exposes-submission-data-through-ed9fd8.md)
 - [CVE-2026-146661: chessimg2pos Insecure Deserialization Enables Arbitrary Code Execution](high/cve-2026-146661-chessimg2pos-insecure-deserialization-enables-ar-d32fd4.md)
 - [CVE-2026-146677: Privilege Escalation Flaw in JetBrains YouTrack User-Merging Feature](high/cve-2026-146677-privilege-escalation-flaw-in-jetbrains-youtrack--10b5bd.md)
