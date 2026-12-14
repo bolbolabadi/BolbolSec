@@ -146,6 +146,7 @@ Vulnerabilities
 - [CVE-2026-131914: Unauthenticated RCE Exploited in Legacy Idunno AntiCsrf Library](critical/cve-2026-131914-unauthenticated-rce-exploited-in-legacy-idunno-a-6550dd.md)
 - [CVE-2026-134814: Malicious binary-parser Definitions Can Trigger JavaScript Code Injection](critical/cve-2026-134814-malicious-binary-parser-definitions-can-trigger--9cde82.md)
 - [CVE-2026-134815 Exposes Node.js simple-git to Remote Code Execution](critical/cve-2026-134815-exposes-node-js-simple-git-to-remote-code-execut-d2c4d7.md)
+- [CVE-2026-136434: Unauthenticated PHPSandbox Escape Gives Super Magic Deployments Full Code Execution](critical/cve-2026-136434-unauthenticated-phpsandbox-escape-gives-super-ma-7d00b7.md)
 - [CVE-2026-136441: Critical Authentication Bypass in Bytebase DBHub MCP](critical/cve-2026-136441-critical-authentication-bypass-in-bytebase-dbhub-824309.md)
 - [CVE-2026-137179: Critical Authentication Bypass in arduino-esp32 WebServer](critical/cve-2026-137179-critical-authentication-bypass-in-arduino-esp32--d93927.md)
 - [CVE-2026-138082: OS Command Injection in Tenda AC10U Router Web Interface](critical/cve-2026-138082-os-command-injection-in-tenda-ac10u-router-web-i-460bdd.md)
