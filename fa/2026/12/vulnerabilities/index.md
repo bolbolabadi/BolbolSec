@@ -262,6 +262,7 @@
 - [CVE-2026-130289؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130289-heap-microsoft-office-excel-0a6950.md)
 - [CVE-2026-130293؛ سرریز بافر در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-130293-microsoft-office-62b62e.md)
 - [CVE-2026-130298؛ بررسی use after free در Windows NAT و خطر ارتقای امتیازات](high/cve-2026-130298-use-after-free-windows-nat-4e3fc6.md)
+- [CVE-2026-130314؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130314-microsoft-office-excel-0e1e97.md)
 - [CVE-2026-130316؛ خواندن خارج از محدوده در Microsoft Office Word با امکان اجرای کد محلی](high/cve-2026-130316-microsoft-office-word-d16a53.md)
 - [CVE-2026-130325: آسیب‌پذیری Stored XSS در افزونه WPML ووکامرس](high/cve-2026-130325-stored-xss-wpml-1dc667.md)
 - [CVE-2026-130612؛ خطر تزریق در URI پویای Apache Camel Core](high/cve-2026-130612-uri-apache-camel-core-57c1aa.md)
