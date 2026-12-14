@@ -58,6 +58,7 @@ Vulnerabilities
 - [CVE-2026-122594: Local Privilege Escalation via Windows Event Logging Service Buffer Overflow](high/cve-2026-122594-local-privilege-escalation-via-windows-event-log-1dc6b3.md)
 - [CVE-2026-122599: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft 365 Apps](high/cve-2026-122599-high-severity-use-after-free-enables-remote-code-fe0052.md)
 - [CVE-2026-122614: Windows Kernel Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122614-windows-kernel-untrusted-pointer-dereference-ena-b367a5.md)
+- [CVE-2026-122615: Local Privilege Escalation via Use-After-Free in Windows Portable Device File System Driver](high/cve-2026-122615-local-privilege-escalation-via-use-after-free-in-f6e729.md)
 - [CVE-2026-122616: Heap-Based Buffer Overflow in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-122616-heap-based-buffer-overflow-in-windows-usb-driver-ac5823.md)
 - [CVE-2026-122622: Network-Reachable Privilege Escalation via Windows Cred SSProvider Use-After-Free](high/cve-2026-122622-network-reachable-privilege-escalation-via-windo-8fb92b.md)
 - [CVE-2026-122632: High-Severity Privilege Escalation Flaw Disclosed in Console Window Host](high/cve-2026-122632-high-severity-privilege-escalation-flaw-disclose-387292.md)
