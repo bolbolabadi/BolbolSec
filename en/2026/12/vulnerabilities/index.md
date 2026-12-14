@@ -160,6 +160,7 @@ Vulnerabilities
 - [CVE-2026-125497: Use-After-Free in Microsoft Windows Codecs Library Enables Local Code Execution](high/cve-2026-125497-use-after-free-in-microsoft-windows-codecs-libra-26cd2c.md)
 - [CVE-2026-125499: Numeric Truncation Flaw in Windows Imaging Component Enables Local Code Execution](high/cve-2026-125499-numeric-truncation-flaw-in-windows-imaging-compo-edecaf.md)
 - [CVE-2026-125502: Double-Free in Windows Application Information Services Enables Local Privilege Escalation](high/cve-2026-125502-double-free-in-windows-application-information-s-646b9e.md)
+- [CVE-2026-125505: Local Code Execution Risk in Microsoft Windows Search Component](high/cve-2026-125505-local-code-execution-risk-in-microsoft-windows-s-073d9c.md)
 - [CVE-2026-125513: Type Confusion in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125513-type-confusion-in-windows-management-instrumenta-90bff1.md)
 - [CVE-2026-125516: Heap Overflow in Windows COM Enables Local Privilege Escalation](high/cve-2026-125516-heap-overflow-in-windows-com-enables-local-privi-ba721e.md)
 - [CVE-2026-125526: Local Privilege Escalation via Unsafe Link Resolution in Windows Shell](high/cve-2026-125526-local-privilege-escalation-via-unsafe-link-resol-f96be7.md)
