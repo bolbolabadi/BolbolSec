@@ -305,6 +305,7 @@ Vulnerabilities
 - [CVE-2026-143493: Missing Lock Creates Linux Kernel Tracing Race Condition](high/cve-2026-143493-missing-lock-creates-linux-kernel-tracing-race-c-4b0fe2.md)
 - [CVE-2026-143507: Linux iSCSI Target Authentication-Ordering Flaw Enables Remote Session Disruption](high/cve-2026-143507-linux-iscsi-target-authentication-ordering-flaw--a7e774.md)
 - [CVE-2026-143510: Linux nvmet Kernel Memory Disclosure in NVMe Get Log Page Responses](high/cve-2026-143510-linux-nvmet-kernel-memory-disclosure-in-nvme-get-5ad0a7.md)
+- [CVE-2026-143527: Linux XFS extent swapping can corrupt pNFS client writes](high/cve-2026-143527-linux-xfs-extent-swapping-can-corrupt-pnfs-clien-5f2780.md)
 - [CVE-2026-143528: Linux kernel XArray race can cause a page-table use-after-free read](high/cve-2026-143528-linux-kernel-xarray-race-can-cause-a-page-table--71d7ac.md)
 - [CVE-2026-143532: Linux Kernel SO_REUSEPORT Bind Cache Lets Unprivileged Users Hijack TCP Ports](high/cve-2026-143532-linux-kernel-so-reuseport-bind-cache-lets-unpriv-8b6f93.md)
 - [CVE-2026-143534: Linux Kernel SCTP Race Enables Local Use-After-Free and Double-Free](high/cve-2026-143534-linux-kernel-sctp-race-enables-local-use-after-f-a919d0.md)
