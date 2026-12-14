@@ -147,6 +147,7 @@ Vulnerabilities
 - [CVE-2026-125547: High-Severity WMI Heap Overflow Enables Local Privilege Escalation](high/cve-2026-125547-high-severity-wmi-heap-overflow-enables-local-pr-5f373f.md)
 - [CVE-2026-125553: Local Code Execution via Windows NTFS Heap Buffer Overflow](high/cve-2026-125553-local-code-execution-via-windows-ntfs-heap-buffe-1565ab.md)
 - [CVE-2026-125555: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-125555-high-severity-use-after-free-enables-remote-code-df64cd.md)
+- [CVE-2026-125557: Heap Overflow in Windows Installer Enables Local Privilege Elevation](high/cve-2026-125557-heap-overflow-in-windows-installer-enables-local-118dce.md)
 - [CVE-2026-125558: Remote Code Execution Risk in Windows PowerShell](high/cve-2026-125558-remote-code-execution-risk-in-windows-powershell-fe0b15.md)
 - [CVE-2026-125561: Out-of-Bounds Read in Windows UDFS Driver Enables Local Privilege Escalation](high/cve-2026-125561-out-of-bounds-read-in-windows-udfs-driver-enable-326b5a.md)
 - [CVE-2026-125562: Local Privilege Escalation in Windows Diagnostic Execution Service](high/cve-2026-125562-local-privilege-escalation-in-windows-diagnostic-70213a.md)
