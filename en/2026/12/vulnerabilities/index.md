@@ -931,6 +931,7 @@ Vulnerabilities
 - [CVE-2026-149448: Authenticated Second-Order SQL Injection Disrupts NocoDB Queries](medium/cve-2026-149448-authenticated-second-order-sql-injection-disrupt-f16cb5.md)
 - [CVE-2026-149481: Stored XSS in ServiceStack.AI.Chat Enables Same-Origin Data Theft](medium/cve-2026-149481-stored-xss-in-servicestack-ai-chat-enables-same--e36391.md)
 - [CVE-2026-149488: Admidio Profile Module Leaks Hidden Role Memberships to Authenticated Users](medium/cve-2026-149488-admidio-profile-module-leaks-hidden-role-members-4bfa8c.md)
+- [CVE-2026-149513: Case-Sensitive Authorization Bypass Lets Agents Cross Department Lines in Faveo Helpdesk](medium/cve-2026-149513-case-sensitive-authorization-bypass-lets-agents--f5ecc6.md)
 - [CVE-2026-149691: radare2 Project Notes Flaw Lets Crafted .zrp Archives Reach Files Outside dir.projects](medium/cve-2026-149691-radare2-project-notes-flaw-lets-crafted-zrp-arch-c07a64.md)
 - [CVE-2026-149971: Mission Control Workspace Authorization Bypass Exposes Deployment-Wide Operations](medium/cve-2026-149971-mission-control-workspace-authorization-bypass-e-17c5a4.md)
 - [CVE-2026-150258: Blind SSRF in f-ck_data_brokers via Unvalidated robots.txt Redirects](medium/cve-2026-150258-blind-ssrf-in-f-ck-data-brokers-via-unvalidated--13b81f.md)
