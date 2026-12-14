@@ -957,6 +957,7 @@ Vulnerabilities
 - [CVE-2026-69515: Azure Portal Privilege Escalation via Improper Input Validation](medium/cve-2026-69515-azure-portal-privilege-escalation-via-improper-in-364571.md)
 - [CVE-2026-72635: Logstash API Credential Exposure in Elastic Cloud on Kubernetes](medium/cve-2026-72635-logstash-api-credential-exposure-in-elastic-cloud-b14f95.md)
 - [CVE-2026-75527: Deeply Nested HTML Can Cause Denial of Service in lettersanitizer](medium/cve-2026-75527-deeply-nested-html-can-cause-denial-of-service-in-f8a771.md)
+- [CVE-2026-76896: SSRF in ondata ckan-mcp-server via Dataset Resource Metadata](medium/cve-2026-76896-ssrf-in-ondata-ckan-mcp-server-via-dataset-resour-abe16e.md)
 - [CVE-2026-77530: FacturaScripts ListAccount Flaw Enables Unauthorized Accounting Configuration Changes](medium/cve-2026-77530-facturascripts-listaccount-flaw-enables-unauthori-2cceec.md)
 - [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
 - [CVE-2026-81150: Path Traversal in Dell Secure Connect Gateway Virtual Edition](medium/cve-2026-81150-path-traversal-in-dell-secure-connect-gateway-vir-d2dbfd.md)
