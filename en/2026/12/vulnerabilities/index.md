@@ -366,6 +366,7 @@ Vulnerabilities
 - [CVE-2026-137305: Grav Form Plugin Code Injection via Upload Destination](high/cve-2026-137305-grav-form-plugin-code-injection-via-upload-desti-bdbb11.md)
 - [CVE-2026-137856: GraphQL Resource Exhaustion Threatens Zimbra Mailbox Availability](high/cve-2026-137856-graphql-resource-exhaustion-threatens-zimbra-mai-bde99f.md)
 - [CVE-2026-137920: Stored XSS Flaw in Full Width Banner Slider Wp WordPress Plugin](high/cve-2026-137920-stored-xss-flaw-in-full-width-banner-slider-wp-w-14d714.md)
+- [CVE-2026-137933: OS Command Injection in AWS Language Servers Code Review Tool](high/cve-2026-137933-os-command-injection-in-aws-language-servers-cod-f8c434.md)
 - [CVE-2026-137950: Stored XSS Risk in Nks WP Responsive Tabs Plugin](high/cve-2026-137950-stored-xss-risk-in-nks-wp-responsive-tabs-plugin-25cce4.md)
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
 - [CVE-2026-138022: Adobe Acrobat Reader DC Embedded-Font Out-of-Bounds Write](high/cve-2026-138022-adobe-acrobat-reader-dc-embedded-font-out-of-bou-1a4e99.md)
