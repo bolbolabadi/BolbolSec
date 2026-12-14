@@ -53,6 +53,7 @@
 - [CVE-2026-122787؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122787-windows-biometric-service-02f185.md)
 - [CVE-2026-122801؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیاز محلی](high/cve-2026-122801-heap-windows-win32k-c3fa9e.md)
 - [CVE-2026-122819؛ مسیر اعتماد شکسته در Servicing Stack Updates و خطر ارتقای امتیازات محلی](high/cve-2026-122819-servicing-stack-updates-78fc50.md)
+- [CVE-2026-122839؛ سرریز بافر مبتنی بر heap در Microsoft Graphics Component](high/cve-2026-122839-heap-microsoft-graphics-component-9a27ea.md)
 - [CVE-2026-122840؛ تحلیل آسیب‌پذیری استفاده پس از آزادسازی در Windows Win32K](high/cve-2026-122840-windows-win32k-f25b88.md)
 - [CVE-2026-122846؛ مسیر محلی ارتقای امتیازات در Windows User Manager Service](high/cve-2026-122846-windows-user-manager-service-f6f934.md)
 - [CVE-2026-122849؛ تحلیل آسیب‌پذیری استفاده پس از آزادسازی در هسته ویندوز](high/cve-2026-122849-8dcdcc.md)
