@@ -994,6 +994,7 @@ Vulnerabilities
 - [CVE-2026-150616: Origin Validation Weakness in DualSafe Password Manager & Digital Vault Extension](medium/cve-2026-150616-origin-validation-weakness-in-dualsafe-password--37227a.md)
 - [CVE-2026-150639: Stored XSS in the Glance Docker Containers Widget](medium/cve-2026-150639-stored-xss-in-the-glance-docker-containers-widge-8d4c2b.md)
 - [CVE-2026-150658: CordysCRM Authenticated SSRF Bypass via HTTP Redirects](medium/cve-2026-150658-cordyscrm-authenticated-ssrf-bypass-via-http-red-278d68.md)
+- [CVE-2026-150661: Incorrect Authorization in Grav API Batch Page Copy](medium/cve-2026-150661-incorrect-authorization-in-grav-api-batch-page-c-151058.md)
 - [CVE-2026-150689: DOM XSS in yet-another-react-lightbox Download Plugin](medium/cve-2026-150689-dom-xss-in-yet-another-react-lightbox-download-p-96f78e.md)
 - [CVE-2026-150701: Information Disclosure in SourceCodester Bill Payment Reminder 1.0](medium/cve-2026-150701-information-disclosure-in-sourcecodester-bill-pa-5c408c.md)
 - [CVE-2026-150793: lelong182 FileManager Authentication Bypass Enables Unauthenticated File Downloads](medium/cve-2026-150793-lelong182-filemanager-authentication-bypass-enab-ab3c63.md)
