@@ -1550,6 +1550,7 @@
 - [CVE-2026-142475؛ مدیریت نادرست امتیازات در HS86Pro14 از Shenzhen Hugsun Technology](critical/cve-2026-142475-hs86pro14-shenzhen-hugsun-technology-d8bbac.md)
 - [CVE-2026-142685؛ تصرف حساب مدیر در افزونه Essential Widgets وردپرس](critical/cve-2026-142685-essential-widgets-1f8ed6.md)
 - [CVE-2026-142748: آسیب‌پذیری تزریق کد در .NET Framework مایکروسافت](critical/cve-2026-142748-net-framework-2cebaf.md)
+- [CVE-2026-143522؛ سرریز افست هدر در هسته Linux هنگام باز‌کردن تودرتوی کپسوله‌ها](critical/cve-2026-143522-linux-cfcc28.md)
 - [CVE-2026-143754: رقابت زمانی خطرناک در درایور شبکه bcm4908_enet هسته Linux](critical/cve-2026-143754-bcm4908-enet-linux-a03357.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
