@@ -58,6 +58,7 @@
 - [CVE-2026-122756؛ ارتقای امتیازات محلی از طریق سرریز عددی در Windows Kernel](high/cve-2026-122756-windows-kernel-907bbd.md)
 - [CVE-2026-122769؛ سرریز بافر heap در Windows Biometric Service و خطر ارتقای امتیازات محلی](high/cve-2026-122769-heap-windows-biometric-service-f2e298.md)
 - [CVE-2026-122770؛ بررسی ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-122770-windows-connected-user-experiences-and-telemetry-37d4b8.md)
+- [CVE-2026-122771؛ ارتقای امتیازات محلی در Windows DHCP Client](high/cve-2026-122771-windows-dhcp-client-2b444d.md)
 - [CVE-2026-122786: سرریز بافر مبتنی بر heap در Windows Biometric Service و خطر ارتقای امتیازات محلی](high/cve-2026-122786-heap-windows-biometric-service-e1322b.md)
 - [CVE-2026-122787؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122787-windows-biometric-service-02f185.md)
 - [CVE-2026-122798؛ ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122798-windows-biometric-service-ca3c51.md)
