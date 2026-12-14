@@ -308,6 +308,7 @@ Vulnerabilities
 - [Apache Camel CVE-2026-129893: Secrets Exposed in Logs](medium/apache-camel-cve-2026-129893-secrets-exposed-in-logs-323a5c.md)
 - [CVE-2023-23752: Joomla! Web-Service API Exposes Configuration Secrets to Unauthenticated Clients](medium/cve-2023-23752-joomla-web-service-api-exposes-configuration-secr-1b96a0.md)
 - [CVE-2026-100057: Linux Kernel ERSPAN Transmit Path Deadlock](medium/cve-2026-100057-linux-kernel-erspan-transmit-path-deadlock-9dfb59.md)
+- [CVE-2026-100167: GitLab Authorization Flaw Could Expose Cross-Group Customer Relations Contacts](medium/cve-2026-100167-gitlab-authorization-flaw-could-expose-cross-gro-8611e4.md)
 - [CVE-2026-102648: OpenDJ DSMLv2 Gateway SSRF Filter Bypass](medium/cve-2026-102648-opendj-dsmlv2-gateway-ssrf-filter-bypass-d09747.md)
 - [CVE-2026-103652: LDAP Injection Risk in HAVELSAN A.Ş. Liman MYS](medium/cve-2026-103652-ldap-injection-risk-in-havelsan-a-liman-mys-288c02.md)
 - [CVE-2026-104373 — Information Disclosure of Internal SSA SMB Path in Ssagov dce-web Build Script](medium/cve-2026-104373-information-disclosure-of-internal-ssa-smb-path--5cdbf5.md)
