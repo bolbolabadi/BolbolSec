@@ -1409,6 +1409,7 @@ Vulnerabilities
 - [CVE-2026-141683: Chrome Canvas Use-After-Free Enables Remote Code Execution in the Sandbox](critical/cve-2026-141683-chrome-canvas-use-after-free-enables-remote-code-7e713c.md)
 - [CVE-2026-141685: Chrome Input Use-After-Free Enables Sandbox Escape](critical/cve-2026-141685-chrome-input-use-after-free-enables-sandbox-esca-335ed3.md)
 - [CVE-2026-141687: Critical Chrome SVG Use-After-Free Enables Sandbox Code Execution](critical/cve-2026-141687-critical-chrome-svg-use-after-free-enables-sandb-713433.md)
+- [CVE-2026-141700: Linux Chrome Use-After-Free Enables Sandbox Escape](critical/cve-2026-141700-linux-chrome-use-after-free-enables-sandbox-esca-e342dd.md)
 - [CVE-2026-141710: Chrome SurfaceCapture Use-After-Free Enables Windows Sandbox Escape](critical/cve-2026-141710-chrome-surfacecapture-use-after-free-enables-win-5ffc3a.md)
 - [CVE-2026-141711: Critical Chrome Navigation Use-After-Free Enables Sandbox Escape](critical/cve-2026-141711-critical-chrome-navigation-use-after-free-enable-0a1093.md)
 - [CVE-2026-141714: Chrome FedCM Use-After-Free Enables Sandbox Escape](critical/cve-2026-141714-chrome-fedcm-use-after-free-enables-sandbox-esca-9009dc.md)
