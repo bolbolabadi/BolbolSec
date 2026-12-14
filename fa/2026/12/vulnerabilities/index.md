@@ -456,6 +456,7 @@
 - [CVE-2026-140158؛ اجرای کد در Adobe Acrobat Reader با باز کردن فایل مخرب](high/cve-2026-140158-adobe-acrobat-reader-a8870e.md)
 - [CVE-2026-140167: آسیب‌پذیری Use After Free در Adobe Acrobat Reader و خطر اجرای کد دلخواه](high/cve-2026-140167-use-after-free-adobe-acrobat-reader-054c33.md)
 - [CVE-2026-140167: آسیب‌پذیری Use-After-Free در Annotations پکت‌های Adobe Acrobat Reader DC](high/cve-2026-140167-use-after-free-annotations-adobe-acrobat-reader--50a8e6.md)
+- [CVE-2026-140169؛ اجرای کد از راه باز کردن فایل مخرب در Adobe Acrobat Reader](high/cve-2026-140169-adobe-acrobat-reader-18a741.md)
 - [CVE-2026-140185 — اشکال Use After Free در Adobe Acrobat Reader و اجرای کد دلخواه](high/cve-2026-140185-use-after-free-adobe-acrobat-reader-582ebf.md)
 - [CVE-2026-140195: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140195-adobe-acrobat-reader-935adc.md)
 - [CVE-2026-140198؛ نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-140198-adobe-acrobat-reader-4fa278.md)
