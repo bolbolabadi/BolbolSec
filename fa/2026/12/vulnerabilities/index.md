@@ -440,6 +440,7 @@
 - [CVE-2026-134137؛ اجرای کد از راه دور در SQL Server با Type Confusion](high/cve-2026-134137-sql-server-type-confusion-59e81d.md)
 - [CVE-2026-134139؛ تزریق SQL محلی در SQL Server و خطر ارتقای امتیازات](high/cve-2026-134139-sql-sql-server-5cb164.md)
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
+- [CVE-2026-135304: سرریز بافر مبتنی بر heap در Windows iSCSI و ارتقای امتیازات محلی](high/cve-2026-135304-heap-windows-iscsi-38e3e0.md)
 - [CVE-2026-135308؛ سرریز بافر هیپ در هسته ویندوز و مسیر ارتقای امتیاز محلی](high/cve-2026-135308-844b5a.md)
 - [CVE-2026-135315؛ خواندن خارج از محدوده حافظه در Windows Storage Port Driver](high/cve-2026-135315-windows-storage-port-driver-dd3391.md)
 - [CVE-2026-135336؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-135336-heap-microsoft-office-excel-8f5430.md)
