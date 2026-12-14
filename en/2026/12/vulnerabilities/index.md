@@ -1216,6 +1216,7 @@ Vulnerabilities
 - [CVE-2026-148511: ReDoS Vulnerability Discovered in bzsasson screaming-frog-mcp Up to 0.4.3](medium/cve-2026-148511-redos-vulnerability-discovered-in-bzsasson-screa-e897cd.md)
 - [CVE-2026-148710: Stored XSS in N-able N-central Web Interface](medium/cve-2026-148710-stored-xss-in-n-able-n-central-web-interface-00452a.md)
 - [CVE-2026-148767: Basic XSS in VK Filter Search Allows Script-Based Code Injection on WordPress Sites](medium/cve-2026-148767-basic-xss-in-vk-filter-search-allows-script-base-93bf91.md)
+- [CVE-2026-148779: Missing Authorization Flaw Identified in King Addons for Elementor](medium/cve-2026-148779-missing-authorization-flaw-identified-in-king-ad-88a26f.md)
 - [CVE-2026-148821: Code Injection Risk in Extend Themes Kubio AI Page Builder](medium/cve-2026-148821-code-injection-risk-in-extend-themes-kubio-ai-pa-b7d14a.md)
 - [CVE-2026-148863: OpenEMR Track Anything Authorization Flaw Lets Any Authenticated User Reshape Shared Clinical Definitions](medium/cve-2026-148863-openemr-track-anything-authorization-flaw-lets-a-7af381.md)
 - [CVE-2026-149094: CourseLit SCORM Path Traversal Exposes Tenant and Application Secrets](medium/cve-2026-149094-courselit-scorm-path-traversal-exposes-tenant-an-55e09c.md)
