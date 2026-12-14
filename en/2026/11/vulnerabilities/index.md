@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2026-136432: PyTorch FileSystemReader Unsafe Deserialization Enables Remote Code Execution](high/cve-2026-136432-pytorch-filesystemreader-unsafe-deserialization--6456a1.md)
 - [CVE-2026-136440: Improper Permissions in pip Configuration Files Enable Local Privilege Escalation](high/cve-2026-136440-improper-permissions-in-pip-configuration-files--38b250.md)
 - [CVE-2026-136539: LiteLLM Pass-Through Endpoint Code Injection Enables Authenticated RCE](high/cve-2026-136539-litellm-pass-through-endpoint-code-injection-ena-06722a.md)
+- [CVE-2026-137022: Enclave OS Mini Hands the Admin Role to the First FIDO2 Registrant](high/cve-2026-137022-enclave-os-mini-hands-the-admin-role-to-the-firs-4e4f91.md)
 - [CVE-2026-137026: Slow HTTPS Fetch Can Stall All Enclave OS Mini Applications](high/cve-2026-137026-slow-https-fetch-can-stall-all-enclave-os-mini-a-6cbe0d.md)
 - [CVE-2026-138335: Path Traversal in cshum imagor File Storage](high/cve-2026-138335-path-traversal-in-cshum-imagor-file-storage-162718.md)
 - [CVE-2026-138345: YSoft SAFEQ Cloud PC Client Leaves ProgramData Folder Open to All Local Users](high/cve-2026-138345-ysoft-safeq-cloud-pc-client-leaves-programdata-f-0ca5fe.md)
