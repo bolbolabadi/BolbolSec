@@ -337,6 +337,7 @@
 - [CVE-2026-131662؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-131662-microsoft-office-excel-72c116.md)
 - [CVE-2026-131670؛ سرریز بافر در Windows Graphics Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-131670-windows-graphics-kernel-473dca.md)
 - [CVE-2026-131672؛ ارتقای امتیازات محلی در Windows ReFS Deduplication Service](high/cve-2026-131672-windows-refs-deduplication-service-4e44c0.md)
+- [CVE-2026-131672؛ ارتقای امتیازات محلی در Windows ReFS Deduplication Service](high/cve-2026-131672-windows-refs-deduplication-service-df86ee.md)
 - [CVE-2026-131673؛ آسیب‌پذیری استفاده پس از آزادسازی در سرویس QWAVE و خطر ارتقای امتیازات محلی](high/cve-2026-131673-qwave-a6dc86.md)
 - [CVE-2026-131683: ارتقای امتیازات محلی از راه «استفاده پس از آزادسازی» در Print Spooler ویندوز](high/cve-2026-131683-print-spooler-d68a90.md)
 - [CVE-2026-132095؛ نشت توکن dotCMS می‌تواند به دسترسی خواندن و نوشتن WebDAV منجر شود](high/cve-2026-132095-dotcms-webdav-17ec6e.md)
