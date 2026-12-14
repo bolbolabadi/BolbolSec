@@ -1164,6 +1164,7 @@ Vulnerabilities
 - [CVE-2026-145802: Repowise Authorization Bypass Allows Cross-Repository Page Reads](low/cve-2026-145802-repowise-authorization-bypass-allows-cross-repos-0d806a.md)
 - [CVE-2026-145862: Reflected/Stored XSS in Edimax BR-6288ACL formFilter Handler](low/cve-2026-145862-reflected-stored-xss-in-edimax-br-6288acl-formfi-f919f3.md)
 - [CVE-2026-149214: ZipGenius X Console Extraction Weakens Windows SmartScreen Protection](low/cve-2026-149214-zipgenius-x-console-extraction-weakens-windows-s-a8d6a7.md)
+- [CVE-2026-56478: Stale Sessions in HCL Telco Observability Can Undermine Credential Revocation](low/cve-2026-56478-stale-sessions-in-hcl-telco-observability-can-und-469195.md)
 - [CVE-2026-58842: Improper Input Validation Enables Local Denial of Service in CppBOR](low/cve-2026-58842-improper-input-validation-enables-local-denial-of-7e7051.md)
 - [CVE-2026-59019: Confused-Deputy Permission Bypass Enables Local Information Disclosure](low/cve-2026-59019-confused-deputy-permission-bypass-enables-local-i-9f35e5.md)
 - [CVE-2026-59337: Full Prompts Exposed via WARN-Level Logs and Centralized Log Stores](low/cve-2026-59337-full-prompts-exposed-via-warn-level-logs-and-cent-4c2bbd.md)
