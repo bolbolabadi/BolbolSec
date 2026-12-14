@@ -21,6 +21,7 @@ Vulnerabilities
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
 - [CVE-2026-122479: Use-After-Free in Windows Push Notification Core — A Local Privilege Escalation Flaw Awaiting Vendor Confirmation](high/cve-2026-122479-use-after-free-in-windows-push-notification-core-27e721.md)
 - [CVE-2026-122530: Local Privilege Escalation via Storage Port Driver Heap Overflow](high/cve-2026-122530-local-privilege-escalation-via-storage-port-driv-923c4e.md)
+- [CVE-2026-122539: Heap-Based Buffer Overflow in Windows Console Window Host Enables Local Privilege Escalation](high/cve-2026-122539-heap-based-buffer-overflow-in-windows-console-wi-2fecee.md)
 - [CVE-2026-122580: Heap-Based Buffer Overflow in Windows GDI Enables Local Privilege Escalation](high/cve-2026-122580-heap-based-buffer-overflow-in-windows-gdi-enable-56b686.md)
 - [CVE-2026-122590: Local Privilege Escalation via Winlogon Use-After-Free](high/cve-2026-122590-local-privilege-escalation-via-winlogon-use-afte-30425d.md)
 - [CVE-2026-122642: Heap Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122642-heap-overflow-enables-local-privilege-escalation-7f73a7.md)
