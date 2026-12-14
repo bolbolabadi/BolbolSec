@@ -1468,6 +1468,7 @@
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
 - [CVE-2026-124997؛ تصاحب حساب Administrator در افزونه frogerme WP Remote Users Sync](critical/cve-2026-124997-administrator-frogerme-wp-remote-users-sync-f5f51d.md)
 - [CVE-2026-124997؛ تصاحب حساب Administrator در WP Remote Users Sync](critical/cve-2026-124997-administrator-wp-remote-users-sync-9bb1c7.md)
+- [CVE-2026-125570؛ خطر اجرای کد از راه دور در OpenSSH for Windows](critical/cve-2026-125570-openssh-for-windows-fa341e.md)
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-126260؛ جعل درخواست سمت سرور در FortiAnalyzer و FortiManager](critical/cve-2026-126260-fortianalyzer-fortimanager-eaa332.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
