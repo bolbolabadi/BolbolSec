@@ -196,6 +196,7 @@
 - [CVE-2026-128283: سرریز عدد صحیح در Microsoft Graphics Component و خطر اجرای کد از راه دور](high/cve-2026-128283-microsoft-graphics-component-e1f276.md)
 - [CVE-2026-128284؛ سرریز بافر در Windows Resource Manager با امکان ارتقای سطح دسترسی](high/cve-2026-128284-windows-resource-manager-d5c113.md)
 - [CVE-2026-128292: ارتقای امتیازات محلی از راه استفاده پس از آزادسازی در Kernel Transaction Manager](high/cve-2026-128292-kernel-transaction-manager-0cedf9.md)
+- [CVE-2026-128303: رقابت TOCTOU در Windows Common Log File System Driver](high/cve-2026-128303-toctou-windows-common-log-file-system-driver-1b041e.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129191؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-129191-microsoft-office-word-820ff9.md)
 - [CVE-2026-129198: آسیب‌پذیری use-after-free در سرویس Connected User Experiences and Telemetry ویندوز](high/cve-2026-129198-use-after-free-connected-user-experiences-and-te-f62bad.md)
