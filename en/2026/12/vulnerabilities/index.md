@@ -1386,6 +1386,7 @@ Vulnerabilities
 - [CVE-2026-141714: Chrome FedCM Use-After-Free Enables Sandbox Escape](critical/cve-2026-141714-chrome-fedcm-use-after-free-enables-sandbox-esca-9009dc.md)
 - [CVE-2026-141722: Critical Chrome Preload Use-After-Free Enables Sandbox Escape](critical/cve-2026-141722-critical-chrome-preload-use-after-free-enables-s-8061d1.md)
 - [CVE-2026-141725: Chrome Use-After-Free Flaw Enables Sandbox Escape](critical/cve-2026-141725-chrome-use-after-free-flaw-enables-sandbox-escap-6f7990.md)
+- [CVE-2026-141736: ANGLE Buffer Overflow Can Escape the Google Chrome Sandbox](critical/cve-2026-141736-angle-buffer-overflow-can-escape-the-google-chro-502cbd.md)
 - [CVE-2026-141741: Critical Out-of-Bounds Write in Chromium Tint Enables Sandbox Escape](critical/cve-2026-141741-critical-out-of-bounds-write-in-chromium-tint-en-98fd24.md)
 - [CVE-2026-141764: Critical Chrome Flaw Enables Sandbox Code Execution](critical/cve-2026-141764-critical-chrome-flaw-enables-sandbox-code-execut-8029b6.md)
 - [CVE-2026-141766: Use-After-Free in Google Chrome Enables Remote Code Execution](critical/cve-2026-141766-use-after-free-in-google-chrome-enables-remote-c-c13445.md)
