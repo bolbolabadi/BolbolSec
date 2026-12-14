@@ -333,6 +333,7 @@ Vulnerabilities
 - [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
 - [CVE-2026-144417: JimuReport SQL Injection Exploitable Through Password-Less Shares](high/cve-2026-144417-jimureport-sql-injection-exploitable-through-pas-b528a1.md)
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
+- [CVE-2026-144475: Malformed PROXY Headers Can Crash readsb](high/cve-2026-144475-malformed-proxy-headers-can-crash-readsb-bd5796.md)
 - [CVE-2026-144501: Hermine JSON Import Flaw Enables Administrative Database Tampering](high/cve-2026-144501-hermine-json-import-flaw-enables-administrative--b8b76e.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-144590: adm-zip Malformed Archives Can Crash Node.js Processes](high/cve-2026-144590-adm-zip-malformed-archives-can-crash-node-js-pro-7cedfe.md)
