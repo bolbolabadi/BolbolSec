@@ -1202,6 +1202,7 @@ Vulnerabilities
 - [CVE-2026-59394: Spring Framework UrlHandlerFilter Open Redirect Risk](medium/cve-2026-59394-spring-framework-urlhandlerfilter-open-redirect-r-5d02f2.md)
 - [CVE-2026-59434: Unsafe YAML Deserialization in Spring Cloud Kubernetes](medium/cve-2026-59434-unsafe-yaml-deserialization-in-spring-cloud-kuber-8e555e.md)
 - [CVE-2026-62330: WildMIDI HMP Parser Out-of-Bounds Read](medium/cve-2026-62330-wildmidi-hmp-parser-out-of-bounds-read-f5d686.md)
+- [CVE-2026-63467: OpenAM OIDC Dynamic Registration SSRF Enables Internal Network Probing](medium/cve-2026-63467-openam-oidc-dynamic-registration-ssrf-enables-int-5102dd.md)
 - [CVE-2026-63484: OpenAM Stored SSRF via Entitlement Listener Registration](medium/cve-2026-63484-openam-stored-ssrf-via-entitlement-listener-regis-6e5ab0.md)
 - [CVE-2026-67095: Missing Email Verification in HCL BigFix Service Management Account Registration](medium/cve-2026-67095-missing-email-verification-in-hcl-bigfix-service--8c8e25.md)
 - [CVE-2026-67202: Unauthenticated File Disclosure in AppFlowy-Cloud's Storage API](medium/cve-2026-67202-unauthenticated-file-disclosure-in-appflowy-cloud-96efe8.md)
