@@ -494,6 +494,7 @@ Vulnerabilities
 - [CVE-2026-144624: Quadratic-Time DoS Flaw Exposes Remarkable Markdown Parser to CPU Exhaustion](medium/cve-2026-144624-quadratic-time-dos-flaw-exposes-remarkable-markd-9b9a39.md)
 - [CVE-2026-144662: MariaDB CONNECT Engine Stack Buffer Overflow](medium/cve-2026-144662-mariadb-connect-engine-stack-buffer-overflow-b26218.md)
 - [CVE-2026-144666: AsyncSSH SCP Client Permits Arbitrary File Writes from Malicious Servers](medium/cve-2026-144666-asyncssh-scp-client-permits-arbitrary-file-write-1d9a9f.md)
+- [CVE-2026-144685: GitBucket Stored XSS Enables Session-Riding API Abuse](medium/cve-2026-144685-gitbucket-stored-xss-enables-session-riding-api--980009.md)
 - [CVE-2026-144735: Stored XSS in Interinfo S-HR Leaves HR Sessions Exposed to Malicious Attachments](medium/cve-2026-144735-stored-xss-in-interinfo-s-hr-leaves-hr-sessions--32cede.md)
 - [CVE-2026-144737: Nokia SR Linux Control-Plane Flaws Enable Resets or Code Execution](medium/cve-2026-144737-nokia-sr-linux-control-plane-flaws-enable-resets-4ff952.md)
 - [CVE-2026-144740: Public Path-Traversal Exploit Targets yinMrsir chunyu-cms Video Streaming](medium/cve-2026-144740-public-path-traversal-exploit-targets-yinmrsir-c-67fab8.md)
