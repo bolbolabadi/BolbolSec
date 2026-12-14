@@ -582,6 +582,7 @@ Vulnerabilities
 - [CVE-2026-141774: Chrome Safe Browsing Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141774-chrome-safe-browsing-use-after-free-enables-sand-8b48c6.md)
 - [CVE-2026-141775: Google Chrome Skia Buffer Overflow Enables Sandboxed Code Execution After Renderer Compromise](high/cve-2026-141775-google-chrome-skia-buffer-overflow-enables-sandb-54504e.md)
 - [CVE-2026-141776: V8 Type Confusion Enables Chrome Sandbox Code Execution](high/cve-2026-141776-v8-type-confusion-enables-chrome-sandbox-code-ex-c7ba11.md)
+- [CVE-2026-141780: Type Confusion in Chrome's V8 Engine Enables Sandbox-Level Code Execution](high/cve-2026-141780-type-confusion-in-chrome-s-v8-engine-enables-san-fa863b.md)
 - [CVE-2026-141781: Out-of-Bounds Write in V8 Enables Sandboxed Code Execution in Google Chrome](high/cve-2026-141781-out-of-bounds-write-in-v8-enables-sandboxed-code-56203d.md)
 - [CVE-2026-141786: Use-After-Free in Chromium ServiceWorker Enables Sandbox Escape After Renderer Compromise](high/cve-2026-141786-use-after-free-in-chromium-serviceworker-enables-721a04.md)
 - [CVE-2026-141789: Google Chrome V8 Out-of-Bounds Write Enables Remote Code Execution](high/cve-2026-141789-google-chrome-v8-out-of-bounds-write-enables-rem-d5dfee.md)
