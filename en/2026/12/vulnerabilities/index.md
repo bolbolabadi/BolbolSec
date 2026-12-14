@@ -69,6 +69,7 @@ Vulnerabilities
 - [CVE-2026-122737: Local Privilege Escalation via Race Condition in Windows User Manager Service](high/cve-2026-122737-local-privilege-escalation-via-race-condition-in-4ecb78.md)
 - [CVE-2026-122739: Heap Overflow in Windows Win32K Enables Local Privilege Escalation](high/cve-2026-122739-heap-overflow-in-windows-win32k-enables-local-pr-d0217d.md)
 - [CVE-2026-122754: Windows Kernel Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-122754-windows-kernel-out-of-bounds-read-enables-local--230668.md)
+- [CVE-2026-122756: Integer Underflow in the Windows Kernel Enables Local Privilege Escalation](high/cve-2026-122756-integer-underflow-in-the-windows-kernel-enables--66bd8b.md)
 - [CVE-2026-122769: Heap Buffer Overflow Enables Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122769-heap-buffer-overflow-enables-local-privilege-esc-a3d385.md)
 - [CVE-2026-122770: Local Privilege Escalation Flaw Identified in Windows Connected User Experiences and Telemetry](high/cve-2026-122770-local-privilege-escalation-flaw-identified-in-wi-3049d4.md)
 - [CVE-2026-122770: Use-After-Free Flaw in Windows Connected User Experiences and Telemetry Enables Local Privilege Escalation](high/cve-2026-122770-use-after-free-flaw-in-windows-connected-user-ex-834184.md)
