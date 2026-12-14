@@ -339,6 +339,7 @@
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
 - [CVE-2026-133347: آسیب‌پذیری بحرانی تزریق شیء PHP در هسته Joomla!](high/cve-2026-133347-php-joomla-2df0e8.md)
 - [CVE-2026-133373؛ آسیب‌پذیری Use After Free در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-133373-use-after-free-microsoft-office-5cd4a9.md)
+- [CVE-2026-133384؛ سرریز بافر در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-133384-microsoft-sql-server-8812e6.md)
 - [CVE-2026-133392؛ اجرای کد از راه دور در Microsoft SQL Server](high/cve-2026-133392-microsoft-sql-server-0ce58c.md)
 - [CVE-2026-133401: آسیب‌پذیری تزریق SQL در افزونه Bit integrations وردپرس](high/cve-2026-133401-sql-bit-integrations-042363.md)
 - [CVE-2026-133509؛ نوشتن خارج از محدوده در Acrobat for Edge و خطر اجرای کد دلخواه](high/cve-2026-133509-acrobat-for-edge-353463.md)
