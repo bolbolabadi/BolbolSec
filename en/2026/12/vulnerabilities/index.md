@@ -188,6 +188,7 @@ Vulnerabilities
 - [CVE-2026-136582: Improper Access Control in Windows Installer Enables Local Privilege Escalation](high/cve-2026-136582-improper-access-control-in-windows-installer-ena-675bea.md)
 - [CVE-2026-136612: Kiali Tracing Check Endpoint Enables SSRF and Credential Exfiltration](high/cve-2026-136612-kiali-tracing-check-endpoint-enables-ssrf-and-cr-1a6c45.md)
 - [CVE-2026-136959: Untrusted CocoaPods Git Submodules Enable Code Execution in Nexus Repository 3](high/cve-2026-136959-untrusted-cocoapods-git-submodules-enable-code-e-c1d397.md)
+- [CVE-2026-137136: Conditional Stored DOM XSS in VenoBox Lightbox](high/cve-2026-137136-conditional-stored-dom-xss-in-venobox-lightbox-b2b88a.md)
 - [CVE-2026-137167: Authenticated Command Execution and File Write in WebORCA On-Premises Edition](high/cve-2026-137167-authenticated-command-execution-and-file-write-i-b58332.md)
 - [CVE-2026-137211: Local Privilege Escalation in Windows Work Folder Service](high/cve-2026-137211-local-privilege-escalation-in-windows-work-folde-cb3cea.md)
 - [CVE-2026-137223: Race Condition in Windows Remote Access Connection Manager Enables Local Privilege Escalation](high/cve-2026-137223-race-condition-in-windows-remote-access-connecti-fb8723.md)
