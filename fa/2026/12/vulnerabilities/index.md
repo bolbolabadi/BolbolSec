@@ -112,6 +112,7 @@
 - [CVE-2026-125561؛ ارتقای امتیازات محلی از راه درایور UDFS در ویندوز](high/cve-2026-125561-udfs-b60d1b.md)
 - [CVE-2026-125586؛ آزادسازی مضاعف حافظه در Windows CNG Key Isolation Service](high/cve-2026-125586-windows-cng-key-isolation-service-7aa35a.md)
 - [CVE-2026-125587؛ بررسی آسیب‌پذیری Use after free در Windows Connected User Experiences and Telemetry](high/cve-2026-125587-use-after-free-windows-connected-user-experience-8637b1.md)
+- [CVE-2026-125597؛ ارتقای امتیازات محلی در Windows Network Connectivity Assistant Service](high/cve-2026-125597-windows-network-connectivity-assistant-service-929a36.md)
 - [CVE-2026-125608؛ ارتقای امتیازات محلی از راه نوشتن خارج از محدوده در Windows Graphics Kernel](high/cve-2026-125608-windows-graphics-kernel-13a4ea.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
