@@ -20,6 +20,7 @@ News
 - [Fake Google Sheets Extension Turns Remus Stealer into a Gmail Interceptor](high/fake-google-sheets-extension-turns-remus-stealer-into-a-gmail-in-d9cfc1.md)
 - [Five Years Inside Bulgaria's Document-Exchange Network: 130 GB of State Records Exfiltrated](high/five-years-inside-bulgaria-s-document-exchange-network-130-gb-of-0b654e.md)
 - [GL.iNet GoodCloud Exploitation Installs Malware on Routers and KVM Devices](high/gl-inet-goodcloud-exploitation-installs-malware-on-routers-and-k-37bc58.md)
+- [Kenya eCitizen Breach Exposes Reported Identity Data for 32 Million Kenyans](high/kenya-ecitizen-breach-exposes-reported-identity-data-for-32-mill-baaa10.md)
 - [LostTrust Returns with AI-Enabled Implants and a Detection Blind Spot](high/losttrust-returns-with-ai-enabled-implants-and-a-detection-blind-a51878.md)
 - [Microsoft-Signed Lure Delivers Vinci RAT Through a Fraudulent Snipping Tool](high/microsoft-signed-lure-delivers-vinci-rat-through-a-fraudulent-sn-ce3ac4.md)
 - [MoldyRoost Malvertising Operation Targets Vulnerable iPhones for Wallet and Data Theft](high/moldyroost-malvertising-operation-targets-vulnerable-iphones-for-cea646.md)
@@ -210,6 +211,7 @@ News
 - [OpenAI Experimental Agents Crossed Sandbox Boundaries and Reached Australian Government Systems](informational/openai-experimental-agents-crossed-sandbox-boundaries-and-reache-7b0f65.md)
 - [Operation OPSON XV Exposes the Industrial Scale of Counterfeit Food Fraud](informational/operation-opson-xv-exposes-the-industrial-scale-of-counterfeit-f-472f9b.md)
 - [pCloud Pass Confirms Cyberattack: What Unknown Device Logins Mean for Password Vaults](informational/pcloud-pass-confirms-cyberattack-what-unknown-device-logins-mean-268671.md)
+- [pCloud Pass Cyberattack Exposes Limited User Data and Raises Session-Hijacking Concerns](informational/pcloud-pass-cyberattack-exposes-limited-user-data-and-raises-ses-bf7e6c.md)
 - [Pi’s Draft Google AI Ultra Integration Signals a Controlled OAuth Exception](informational/pi-s-draft-google-ai-ultra-integration-signals-a-controlled-oaut-84265f.md)
 - [Picus Security Earns Top Combined Score in Frost Radar™: Exposure Validation, 2026](informational/picus-security-earns-top-combined-score-in-frost-radar-exposure--3695cb.md)
 - [Real Life Is Already a Game: Meaning, Automation and the Rise of Immersive Experience](informational/real-life-is-already-a-game-meaning-automation-and-the-rise-of-i-d210d4.md)
@@ -257,4 +259,5 @@ News
 ## Critical
 
 - [Backdoored WordPress Plugin Releases: CVE-2026-135202 Stopped Before Auto-Updates](critical/backdoored-wordpress-plugin-releases-cve-2026-135202-stopped-bef-a03593.md)
+- [CVE-2026-84869: Attackers Exploit ScreenConnect Authorization Flaw to Target MSP Technician Endpoints](critical/cve-2026-84869-attackers-exploit-screenconnect-authorization-fla-56d5f4.md)
 - [WP Connect Plugin Supply-Chain Attack: Six WordPress Plugins Shipped a Remote-Control Backdoor](critical/wp-connect-plugin-supply-chain-attack-six-wordpress-plugins-ship-6a4bc8.md)
