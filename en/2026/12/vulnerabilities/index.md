@@ -346,6 +346,7 @@ Vulnerabilities
 - [CVE-2026-146837: GNU C Library `catopen` Locale Traversal Opens Door to Arbitrary Code Execution](high/cve-2026-146837-gnu-c-library-catopen-locale-traversal-opens-doo-c2a4ad.md)
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
 - [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
+- [CVE-2026-147320: Stored XSS in Xylus Themes WP Event Aggregator](high/cve-2026-147320-stored-xss-in-xylus-themes-wp-event-aggregator-85ba32.md)
 - [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
 - [CVE-2026-147582: Unauthenticated Logical-Time Manipulation Disrupts MongoDB Sharded Clusters](high/cve-2026-147582-unauthenticated-logical-time-manipulation-disrup-ec8071.md)
