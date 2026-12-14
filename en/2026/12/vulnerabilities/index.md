@@ -336,6 +336,7 @@ Vulnerabilities
 - [CVE-2026-131670: Windows Graphics Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-131670-windows-graphics-kernel-heap-overflow-enables-lo-00da57.md)
 - [CVE-2026-131672: Local Privilege Escalation in Windows ReFS Deduplication Service](high/cve-2026-131672-local-privilege-escalation-in-windows-refs-dedup-603df5.md)
 - [CVE-2026-131672: Local Privilege Escalation in Windows ReFS Deduplication Service](high/cve-2026-131672-local-privilege-escalation-in-windows-refs-dedup-8f50c8.md)
+- [CVE-2026-131673: Local Privilege Escalation via Use-After-Free in QWAVE](high/cve-2026-131673-local-privilege-escalation-via-use-after-free-in-e1d40b.md)
 - [CVE-2026-131679: Windows Print Spooler Local Privilege Escalation](high/cve-2026-131679-windows-print-spooler-local-privilege-escalation-68707a.md)
 - [CVE-2026-131681: Local Privilege Escalation via Use-After-Free in QWAVE](high/cve-2026-131681-local-privilege-escalation-via-use-after-free-in-be3c61.md)
 - [CVE-2026-131683: Local Privilege Escalation via Use After Free in Windows Print Spooler](high/cve-2026-131683-local-privilege-escalation-via-use-after-free-in-075bfa.md)
