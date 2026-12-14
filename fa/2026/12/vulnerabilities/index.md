@@ -81,6 +81,7 @@
 - [ارتقای امتیازات محلی در هسته ویندوز با CVE-2026-122920](high/cve-2026-122920-2aa80c.md)
 - [CVE-2026-122936؛ Type confusion در Windows COM+ Event System Service و خطر ارتقای امتیازات محلی](high/cve-2026-122936-type-confusion-windows-com-event-system-service-1b969d.md)
 - [CVE-2026-122940؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-122940-heap-microsoft-office-excel-457ffe.md)
+- [CVE-2026-122941؛ خطر اجرای کد از راه دور در Windows DNS](high/cve-2026-122941-windows-dns-bbe9f7.md)
 - [CVE-2026-122943؛ ارتقای امتیازات محلی در Windows Storage Management Provider](high/cve-2026-122943-windows-storage-management-provider-940d1f.md)
 - [CVE-2026-122945؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-122945-microsoft-office-word-9931e3.md)
 - [CVE-2026-122949؛ سرریز بافر heap در Windows Biometric Service و خطر ارتقای امتیازات محلی](high/cve-2026-122949-heap-windows-biometric-service-63b8d3.md)
