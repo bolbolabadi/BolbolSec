@@ -2,6 +2,10 @@
 
 Latest vulnerability records from BolbolSec.
 
+- [CVE-2026-150767 — C4illin ConvertX Hard-Coded Credentials Vulnerability](en/cves/2026/CVE-2026-150767.md)
+- [CVE-2026-150757 — SSRF in Ali Irani Auto Upload Images 3.4.1](en/cves/2026/CVE-2026-150757.md)
+- [CVE-2026-150756 — Out-of-Bounds Read in whisper.cpp whisper_encode_internal](en/cves/2026/CVE-2026-150756.md)
+- [CVE-2026-150755 — Remote Uncaught Exception in aligungr UERANSIM](en/cves/2026/CVE-2026-150755.md)
 - [CVE-2026-150754 — HumHub cfiles XSS via Title Argument](en/cves/2026/CVE-2026-150754.md)
 - [CVE-2026-150753 — Youseries UReport buildStyle Font-Family XSS](en/cves/2026/CVE-2026-150753.md)
 - [CVE-2026-150751 — CSRF in 2017YANR02 CubeRoot Social OAuth Linking](en/cves/2026/CVE-2026-150751.md)
@@ -198,7 +202,3 @@ Latest vulnerability records from BolbolSec.
 - [CVE-2026-142018 — CVE-2026-142018](en/cves/2026/CVE-2026-142018.md)
 - [CVE-2026-140329 — CVE-2026-140329](en/cves/2026/CVE-2026-140329.md)
 - [CVE-2026-134902 — mint HTTP/1 Parsing Enables Quadratic-CPU Denial of Service](en/cves/2026/CVE-2026-134902.md)
-- [CVE-2026-130877 — CVE-2026-130877](en/cves/2026/CVE-2026-130877.md)
-- [CVE-2026-150727 — ssldump -p Exposes Private Key Passphrase in Process Arguments](en/cves/2026/CVE-2026-150727.md)
-- [CVE-2026-150689 — yet-another-react-lightbox DOM XSS via Download saveAs](en/cves/2026/CVE-2026-150689.md)
-- [CVE-2026-150688 — Blinko Stored XSS via Inline-Served HTML Uploads](en/cves/2026/CVE-2026-150688.md)
