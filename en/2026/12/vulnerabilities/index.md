@@ -1046,6 +1046,7 @@ Vulnerabilities
 
 - [Critical Unauthenticated File Upload in Melis Platform melis-cms-slider: Dissecting CVE-2025-10353](critical/critical-unauthenticated-file-upload-in-melis-platform-melis-cms-4d346d.md)
 - [CVE-2017-17733: Maccms 8.x Template Injection Enables Unauthenticated Remote Code Execution](critical/cve-2017-17733-maccms-8-x-template-injection-enables-unauthentic-6c0759.md)
+- [CVE-2024-4558: Critical Use-After-Free in Google Chrome ANGLE](critical/cve-2024-4558-critical-use-after-free-in-google-chrome-angle-e42954.md)
 - [CVE-2025-24893: Unauthenticated RCE Flaws XWiki Platform’s SolrSearch RSS Endpoint](critical/cve-2025-24893-unauthenticated-rce-flaws-xwiki-platform-s-solrse-54679c.md)
 - [CVE-2025-25257: Critical Unauthenticated SQL Injection in Fortinet FortiWeb](critical/cve-2025-25257-critical-unauthenticated-sql-injection-in-fortine-05e53f.md)
 - [CVE-2025-47539: Critical Unauthenticated Admin Creation Flaw in WordPress Eventin Plugin](critical/cve-2025-47539-critical-unauthenticated-admin-creation-flaw-in-w-e31d0b.md)
