@@ -52,6 +52,7 @@
 - [CVE-2026-122709؛ ارتقای سطح دسترسی محلی در Windows Media](high/cve-2026-122709-windows-media-1ce9c2.md)
 - [CVE-2026-122711؛ ارتقای امتیازات محلی در Windows Win32K](high/cve-2026-122711-windows-win32k-03eb7e.md)
 - [CVE-2026-122716؛ بررسی آسیب‌پذیری use after free در Microsoft Windows Search](high/cve-2026-122716-use-after-free-microsoft-windows-search-dd6df3.md)
+- [CVE-2026-122722؛ ارتقای امتیازات محلی از راه سرریز بافر در Microsoft Graphics Component](high/cve-2026-122722-microsoft-graphics-component-20a9a4.md)
 - [CVE-2026-122725: اشکال use after free در Windows Installer و خطر ارتقای امتیازات محلی](high/cve-2026-122725-use-after-free-windows-installer-bad326.md)
 - [CVE-2026-122737؛ رقابت هم‌زمان در Windows User Manager Service و خطر ارتقای امتیازات](high/cve-2026-122737-windows-user-manager-service-7b78c5.md)
 - [CVE-2026-122745؛ بررسی ارتقای امتیازات محلی در Windows Shell](high/cve-2026-122745-windows-shell-df6835.md)
