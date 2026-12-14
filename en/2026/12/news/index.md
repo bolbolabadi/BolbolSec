@@ -45,6 +45,7 @@ News
 - [Latitude.sh Discloses Security Incident, Suspends Virtual Machines and Management Services](high/latitude-sh-discloses-security-incident-suspends-virtual-machine-ed1aa0.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
 - [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
+- [Protopterus: Targeted Windows Spyware Adds Audio Capture to Civil-Society Surveillance Toolkit](high/protopterus-targeted-windows-spyware-adds-audio-capture-to-civil-af1644.md)
 - [Ransomware Activity Hits Record November as Healthcare Exposure and Extortion Pressure Rise](high/ransomware-activity-hits-record-november-as-healthcare-exposure--a014ee.md)
 - [React2Keys Campaign Scales Next.js Exploitation to Steal Cloud, AI, and CI/CD Credentials](high/react2keys-campaign-scales-next-js-exploitation-to-steal-cloud-a-451827.md)
 - [Trojanized 'Authenticator' Apps on the Microsoft Store: A Signed-Path MFA Trap](high/trojanized-authenticator-apps-on-the-microsoft-store-a-signed-pa-9b40ca.md)
