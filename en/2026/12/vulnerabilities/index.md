@@ -296,6 +296,7 @@ Vulnerabilities
 - [CVE-2026-139872: Armatiek XSLWeb Path Traversal Can Enable Remote Code Execution](high/cve-2026-139872-armatiek-xslweb-path-traversal-can-enable-remote-3b4d52.md)
 - [CVE-2026-139877: SQL Injection in mysql2 Under NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-injection-in-mysql2-under-no-backslash-escap-253131.md)
 - [CVE-2026-139878: Integer Overflow in Cykooz fast_image_resize Enables Out-of-Bounds Image Access](high/cve-2026-139878-integer-overflow-in-cykooz-fast-image-resize-ena-91c015.md)
+- [CVE-2026-139905: Intego NetUpdate Race Condition Enables Local Privilege Escalation](high/cve-2026-139905-intego-netupdate-race-condition-enables-local-pr-75264c.md)
 - [CVE-2026-139925: Network-Based Stack Buffer Overflow in Visual Studio Poses Remote Code Execution Risk](high/cve-2026-139925-network-based-stack-buffer-overflow-in-visual-st-c85630.md)
 - [CVE-2026-139929: OS Command Injection in Visual Studio Code Enables Local Code Execution](high/cve-2026-139929-os-command-injection-in-visual-studio-code-enabl-ec22af.md)
 - [CVE-2026-139930: Local Authorization Bypass in Visual Studio Code](high/cve-2026-139930-local-authorization-bypass-in-visual-studio-code-ec9f7a.md)
