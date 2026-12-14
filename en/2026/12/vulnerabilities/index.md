@@ -446,6 +446,7 @@ Vulnerabilities
 - [CVE-2026-140229: node-tar decompression flaw enables memory-exhaustion denial of service](high/cve-2026-140229-node-tar-decompression-flaw-enables-memory-exhau-e3e579.md)
 - [CVE-2026-140230: Crafted tar archives can exhaust Node.js heap via node-tar](high/cve-2026-140230-crafted-tar-archives-can-exhaust-node-js-heap-vi-c238ab.md)
 - [CVE-2026-140231: node-tar Memory Exhaustion DoS via Unbounded Archive Buffering](high/cve-2026-140231-node-tar-memory-exhaustion-dos-via-unbounded-arc-14baed.md)
+- [CVE-2026-140232: Crafted Tar Paths Can Crash Node.js Processes During Async Extraction](high/cve-2026-140232-crafted-tar-paths-can-crash-node-js-processes-du-ac0169.md)
 - [CVE-2026-140233: isaacs node-tar Archive-Filter Bypass During Repacking](high/cve-2026-140233-isaacs-node-tar-archive-filter-bypass-during-rep-94f175.md)
 - [CVE-2026-140244: node-tar Symlink Flaw Enables Arbitrary File Reads](high/cve-2026-140244-node-tar-symlink-flaw-enables-arbitrary-file-rea-814d76.md)
 - [CVE-2026-140245: Silent Symlink Escape in isaacs node-tar via Trailing '/.' Entries](high/cve-2026-140245-silent-symlink-escape-in-isaacs-node-tar-via-tra-3130c3.md)
