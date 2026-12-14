@@ -466,6 +466,7 @@ Vulnerabilities
 - [CVE-2026-143546: Linux RISC-V Early-Boot Memory Allocation Flaw](high/cve-2026-143546-linux-risc-v-early-boot-memory-allocation-flaw-00818d.md)
 - [CVE-2026-143554: Linux Kernel RDMA/SIW Use-After-Free in siw_mem_id2obj()](high/cve-2026-143554-linux-kernel-rdma-siw-use-after-free-in-siw-mem--241e61.md)
 - [CVE-2026-143556: Linux Kernel Folio Reference Accumulation Can Disrupt Memory Operations](high/cve-2026-143556-linux-kernel-folio-reference-accumulation-can-di-05711f.md)
+- [CVE-2026-143557: Linux Kernel GUP Folio Reference-Count Limit Flaw](high/cve-2026-143557-linux-kernel-gup-folio-reference-count-limit-fla-f1a531.md)
 - [CVE-2026-143558: Linux Kernel Folio Refcount Overflow Risk in Pipe Splicing](high/cve-2026-143558-linux-kernel-folio-refcount-overflow-risk-in-pip-2fa5c7.md)
 - [CVE-2026-143559: Linux Kernel Page-Cache Folio Refcount Overflow](high/cve-2026-143559-linux-kernel-page-cache-folio-refcount-overflow-b945f2.md)
 - [CVE-2026-143561: Linux userfaultfd PTE Table Overrun in UFFDIO_MOVE](high/cve-2026-143561-linux-userfaultfd-pte-table-overrun-in-uffdio-mo-481dc1.md)
