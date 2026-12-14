@@ -308,6 +308,7 @@ Vulnerabilities
 - [CVE-2026-141839: Use-After-Free in Chrome's IndexedDB Enables Sandbox-Level Code Execution](high/cve-2026-141839-use-after-free-in-chrome-s-indexeddb-enables-san-1caff0.md)
 - [CVE-2026-141846: Chrome V8 Use-After-Free Enables Renderer-Sandbox Code Execution](high/cve-2026-141846-chrome-v8-use-after-free-enables-renderer-sandbo-326d30.md)
 - [CVE-2026-141848: High-Severity WebXR Use-After-Free Vulnerability in Google Chrome](high/cve-2026-141848-high-severity-webxr-use-after-free-vulnerability-7c119b.md)
+- [CVE-2026-141855: Google Chrome WebAudio Integer Overflow Enables Sandbox Code Execution](high/cve-2026-141855-google-chrome-webaudio-integer-overflow-enables--9bac74.md)
 - [CVE-2026-141862: High-Severity V8 Type Confusion Enables Sandboxed Code Execution in Google Chrome](high/cve-2026-141862-high-severity-v8-type-confusion-enables-sandboxe-4bb295.md)
 - [CVE-2026-141872: V8 Buffer Overflow Enables Chrome Sandbox-Level Code Execution](high/cve-2026-141872-v8-buffer-overflow-enables-chrome-sandbox-level--5227ea.md)
 - [CVE-2026-141873: High-Severity Use-After-Free in Chrome's Blink Engine Enables Sandbox-Confined Code Execution](high/cve-2026-141873-high-severity-use-after-free-in-chrome-s-blink-e-9eb006.md)
