@@ -754,6 +754,7 @@ Vulnerabilities
 - [CVE-2026-110174: Uninitialized Kernel-Stack Disclosure via Zephyr hwinfo Syscall Verification Handlers](low/cve-2026-110174-uninitialized-kernel-stack-disclosure-via-zephyr-dbb884.md)
 - [CVE-2026-120100: dotCMS Site Search Authorization Flaw Can Disrupt Content Delivery](low/cve-2026-120100-dotcms-site-search-authorization-flaw-can-disrup-925a7f.md)
 - [CVE-2026-120973: NULL Pointer Dereference in Qt Framework NFC Module](low/cve-2026-120973-null-pointer-dereference-in-qt-framework-nfc-mod-226834.md)
+- [CVE-2026-122967: Integer Overflow in Windows DNS Enables Authorized Network Denial of Service](low/cve-2026-122967-integer-overflow-in-windows-dns-enables-authoriz-d5754c.md)
 - [CVE-2026-126096: dotCMS Legacy Content API Leaks Editor Identities to Anonymous Callers](low/cve-2026-126096-dotcms-legacy-content-api-leaks-editor-identitie-03b41f.md)
 - [CVE-2026-127042: Apache Camel Logs WhatsApp Routing Identifiers by Default](low/cve-2026-127042-apache-camel-logs-whatsapp-routing-identifiers-b-2feffc.md)
 - [CVE-2026-127929: Low-Severity Data Enumeration in Django Admin Changelists](low/cve-2026-127929-low-severity-data-enumeration-in-django-admin-ch-c0f6fe.md)
