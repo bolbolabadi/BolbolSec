@@ -738,6 +738,7 @@ Vulnerabilities
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-143044: Linux Kernel CIFS Client Fixes Heap Out-of-Bounds Write on Encrypted SMB3 Mounts](high/cve-2026-143044-linux-kernel-cifs-client-fixes-heap-out-of-bound-9b7469.md)
 - [CVE-2026-143093: Linux Kernel x86 LDT Installation Race Breaks Memory Ordering](high/cve-2026-143093-linux-kernel-x86-ldt-installation-race-breaks-me-042fd6.md)
 - [CVE-2026-143161: Linux RDS Use-After-Free Enables Local Kernel Memory Corruption](high/cve-2026-143161-linux-rds-use-after-free-enables-local-kernel-me-30f59a.md)
 - [CVE-2026-143165: Linux Kernel Metadata Comparison Flaw Enables Out-of-Bounds Read](high/cve-2026-143165-linux-kernel-metadata-comparison-flaw-enables-ou-e937ea.md)
