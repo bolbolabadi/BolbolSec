@@ -101,6 +101,7 @@ Vulnerabilities
 - [CVE-2026-122936: Windows COM+ Event System Service Type Confusion Enables Local Privilege Escalation](high/cve-2026-122936-windows-com-event-system-service-type-confusion--f3b518.md)
 - [CVE-2026-122940: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-122940-remote-code-execution-risk-in-microsoft-office-e-bad09b.md)
 - [CVE-2026-122941: High-Severity Use-After-Free Enables Network-Based Code Execution in Windows DNS](high/cve-2026-122941-high-severity-use-after-free-enables-network-bas-5715f7.md)
+- [CVE-2026-122943 Enables Local Privilege Escalation in Windows Storage Management Provider](high/cve-2026-122943-enables-local-privilege-escalation-in-windows-st-cb6e3f.md)
 - [CVE-2026-122945: Double Free in Microsoft Office Word Enables Remote Code Execution](high/cve-2026-122945-double-free-in-microsoft-office-word-enables-rem-9c900e.md)
 - [CVE-2026-122947: Windows Biometric Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122947-windows-biometric-service-use-after-free-enables-9183f0.md)
 - [CVE-2026-122949: Heap Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122949-heap-buffer-overflow-in-windows-biometric-servic-a514b0.md)
