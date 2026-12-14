@@ -135,6 +135,7 @@ Vulnerabilities
 - [CVE-2026-140251: node-tar Crafted Archive Deadlock Causes POSIX Extraction Denial of Service](high/cve-2026-140251-node-tar-crafted-archive-deadlock-causes-posix-e-750332.md)
 - [CVE-2026-140252: node-tar synchronous stream extraction can hang indefinitely](high/cve-2026-140252-node-tar-synchronous-stream-extraction-can-hang--971a7e.md)
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
+- [CVE-2026-140999: Stored XSS Vulnerability in Contest Gallery](high/cve-2026-140999-stored-xss-vulnerability-in-contest-gallery-6e9648.md)
 - [CVE-2026-141014: Stored XSS Flaw in EWWW Image Optimizer Patched in Version 8.9.3](high/cve-2026-141014-stored-xss-flaw-in-ewww-image-optimizer-patched--9ba9b4.md)
 - [CVE-2026-141087: High-Severity CSRF Flaw in WPFunnels Team Mail Mint](high/cve-2026-141087-high-severity-csrf-flaw-in-wpfunnels-team-mail-m-8e4b73.md)
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
