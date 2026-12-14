@@ -183,6 +183,7 @@ Vulnerabilities
 - [CVE-2026-136046: Stored XSS Flaw in The Events Calendar Fixed in 6.18.5](high/cve-2026-136046-stored-xss-flaw-in-the-events-calendar-fixed-in--eecaa2.md)
 - [CVE-2026-136110: Reflected XSS Risk in WP Directory Kit](high/cve-2026-136110-reflected-xss-risk-in-wp-directory-kit-e8bfe6.md)
 - [CVE-2026-13637: Stack-Based Buffer Overflow in Synology DSM Secure SignIn Service](high/cve-2026-13637-stack-based-buffer-overflow-in-synology-dsm-secur-d3e8af.md)
+- [CVE-2026-136458: Stored XSS in PPOM for WooCommerce](high/cve-2026-136458-stored-xss-in-ppom-for-woocommerce-fa8fe4.md)
 - [CVE-2026-136570: Unauthenticated Network Denial of Service in .NET](high/cve-2026-136570-unauthenticated-network-denial-of-service-in-net-a3f0f2.md)
 - [CVE-2026-136572: ASP.NET Core Resource Exhaustion Enables Remote Denial of Service](high/cve-2026-136572-asp-net-core-resource-exhaustion-enables-remote--f8e243.md)
 - [CVE-2026-136573: Local Privilege Escalation Risk in Microsoft Visual Studio](high/cve-2026-136573-local-privilege-escalation-risk-in-microsoft-vis-248054.md)
