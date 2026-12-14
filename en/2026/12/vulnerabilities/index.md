@@ -940,6 +940,7 @@ Vulnerabilities
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-77510: Taskosaur Workflow API Allows Cross-Tenant Access and Manipulation](high/cve-2026-77510-taskosaur-workflow-api-allows-cross-tenant-access-1689a5.md)
+- [CVE-2026-79998: High-Severity Memory Corruption in Zero-Size Pool Allocation Handling](high/cve-2026-79998-high-severity-memory-corruption-in-zero-size-pool-c580e9.md)
 - [CVE-2026-81066: SQL Injection in Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81066-sql-injection-in-dell-secure-connect-gateway-virt-9f949a.md)
 - [CVE-2026-81135: OS Command Injection in Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81135-os-command-injection-in-dell-secure-connect-gatew-ed4547.md)
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
