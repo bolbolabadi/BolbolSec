@@ -45,6 +45,7 @@ News
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
 - [Latitude.sh Discloses Security Incident, Suspends Virtual Machines and Management Services](high/latitude-sh-discloses-security-incident-suspends-virtual-machine-ed1aa0.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
+- [Microsoft Azure Storage Failure Cascades Across Cloud Services and Databases](high/microsoft-azure-storage-failure-cascades-across-cloud-services-a-54b310.md)
 - [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
 - [Protopterus: Targeted Windows Spyware Adds Audio Capture to Civil-Society Surveillance Toolkit](high/protopterus-targeted-windows-spyware-adds-audio-capture-to-civil-af1644.md)
 - [Ransomware Activity Hits Record November as Healthcare Exposure and Extortion Pressure Rise](high/ransomware-activity-hits-record-november-as-healthcare-exposure--a014ee.md)
