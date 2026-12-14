@@ -387,6 +387,7 @@
 - [CVE-2026-134071: آسیب‌پذیری تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134071-sql-microsoft-sql-server-6eccd3.md)
 - [CVE-2026-134071: آسیب‌پذیری تزریق SQL در Microsoft SQL Server](high/cve-2026-134071-sql-microsoft-sql-server-e2c6df.md)
 - [CVE-2026-134077: سرریز بافر مبتنی بر heap در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134077-heap-microsoft-sql-server-bdac01.md)
+- [CVE-2026-134077؛ سرریز بافر heap در SQL Server با خطر اجرای کد از راه دور](high/cve-2026-134077-heap-sql-server-6ca14f.md)
 - [CVE-2026-134078: تزریق SQL در Microsoft SQL Server و مسیر ارتقای امتیازات](high/cve-2026-134078-sql-microsoft-sql-server-63ed42.md)
 - [CVE-2026-134079؛ سرریز بافر در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134079-sql-server-7563ce.md)
 - [CVE-2026-134095؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134095-sql-microsoft-sql-server-366e38.md)
