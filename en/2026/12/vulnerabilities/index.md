@@ -178,6 +178,7 @@ Vulnerabilities
 - [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141622: MongoDB Server Diagnostic Output Can Expose Authentication Material](high/cve-2026-141622-mongodb-server-diagnostic-output-can-expose-auth-337aef.md)
+- [CVE-2026-141625: MongoDB Aggregation Flaw Exposes Restricted Collections](high/cve-2026-141625-mongodb-aggregation-flaw-exposes-restricted-coll-16257a.md)
 - [CVE-2026-141656: High-Severity Outlook Integer Overflow Could Enable Remote Code Execution](high/cve-2026-141656-high-severity-outlook-integer-overflow-could-ena-2551af.md)
 - [CVE-2026-141690: Chrome Editing Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141690-chrome-editing-use-after-free-enables-sandbox-co-ca08c2.md)
 - [CVE-2026-141698: Use-After-Free in Google Chrome Enables Sandbox Code Execution](high/cve-2026-141698-use-after-free-in-google-chrome-enables-sandbox--1bff77.md)
