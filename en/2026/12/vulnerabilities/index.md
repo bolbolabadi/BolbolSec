@@ -743,6 +743,7 @@ Vulnerabilities
 - [CVE-2026-143093: Linux Kernel x86 LDT Installation Race Breaks Memory Ordering](high/cve-2026-143093-linux-kernel-x86-ldt-installation-race-breaks-me-042fd6.md)
 - [CVE-2026-143161: Linux RDS Use-After-Free Enables Local Kernel Memory Corruption](high/cve-2026-143161-linux-rds-use-after-free-enables-local-kernel-me-30f59a.md)
 - [CVE-2026-143165: Linux Kernel Metadata Comparison Flaw Enables Out-of-Bounds Read](high/cve-2026-143165-linux-kernel-metadata-comparison-flaw-enables-ou-e937ea.md)
+- [CVE-2026-143201: Linux Kernel GRO Protocol Confusion Enables Kernel Memory Corruption](high/cve-2026-143201-linux-kernel-gro-protocol-confusion-enables-kern-30540b.md)
 - [CVE-2026-143203: Linux Kernel TCP Use-After-Free via SO_ATTACH_REUSEPORT_[CE]BPF on a Closed Former Listener](high/cve-2026-143203-linux-kernel-tcp-use-after-free-via-so-attach-re-01b125.md)
 - [CVE-2026-143204: Linux Kernel TCP State-Transition Flaw Opens Door to Local Privilege Escalation](high/cve-2026-143204-linux-kernel-tcp-state-transition-flaw-opens-doo-eea0d8.md)
 - [CVE-2026-143210: Linux Kernel Zerocopy Send Error Leaks Accounting and Can Cause Socket Use-After-Free](high/cve-2026-143210-linux-kernel-zerocopy-send-error-leaks-accountin-fe72ef.md)
