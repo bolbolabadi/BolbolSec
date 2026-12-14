@@ -31,6 +31,7 @@ Vulnerabilities
 - [CVE-2026-125092: Kong Gateway route confusion can bypass path-based access controls](high/cve-2026-125092-kong-gateway-route-confusion-can-bypass-path-bas-2b6f89.md)
 - [CVE-2026-125478: Heap-Based Buffer Overflow in Microsoft Color Management Enables Local Code Execution](high/cve-2026-125478-heap-based-buffer-overflow-in-microsoft-color-ma-70bbc8.md)
 - [CVE-2026-125492: Windows NetBIOS Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-125492-windows-netbios-out-of-bounds-read-enables-local-277049.md)
+- [CVE-2026-125499: Numeric Truncation Flaw in Windows Imaging Component Enables Local Code Execution](high/cve-2026-125499-numeric-truncation-flaw-in-windows-imaging-compo-edecaf.md)
 - [CVE-2026-125502: Double-Free in Windows Application Information Services Enables Local Privilege Escalation](high/cve-2026-125502-double-free-in-windows-application-information-s-646b9e.md)
 - [CVE-2026-125541: Windows NetBIOS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125541-windows-netbios-use-after-free-enables-local-pri-6464b4.md)
 - [CVE-2026-125555: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-125555-high-severity-use-after-free-enables-remote-code-df64cd.md)
