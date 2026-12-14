@@ -682,6 +682,7 @@
 - [CVE-2026-58932 — دور زدن مجوز در WifiServiceImpl.java و ارتقای امتیازات محلی](high/cve-2026-58932-wifiserviceimpl-java-43f698.md)
 - [CVE-2026-58947؛ دور زدن مجوز و ارتقای امتیازات محلی در مدیریت دفترچه تلفن](high/cve-2026-58947-db37fc.md)
 - [CVE-2026-58948؛ دور زدن مجوز در getAdnRecordsInEf و خطر ارتقای امتیازات محلی](high/cve-2026-58948-getadnrecordsinef-4ee09a.md)
+- [CVE-2026-58950؛ مسابقه برای دور زدن کنترل دسترسی و ارتقای امتیازات محلی](high/cve-2026-58950-6c5969.md)
 - [CVE-2026-59036: دور زدن مجوز در `ServiceRecord.java` و خطر ارتقای امتیازات محلی](high/cve-2026-59036-servicerecord-java-0bb369.md)
 - [CVE-2026-59054؛ خطای منطق در کنترل لمس نامطمئن و خطر ارتقای امتیازات محلی](high/cve-2026-59054-3b1a80.md)
 - [CVE-2026-59055؛ دور زدن جداسازی Private Compute Core در Android](high/cve-2026-59055-private-compute-core-android-a35ee4.md)
