@@ -1155,6 +1155,7 @@ Vulnerabilities
 - [DPDK vhost-crypto TOCTOU Flaw Enables Guest-Triggered Out-of-Bounds Write](medium/dpdk-vhost-crypto-toctou-flaw-enables-guest-triggered-out-of-bou-e82e7c.md)
 - [EUVD-2026-154656: EduSoho Homework Result IDOR Exposes Student Data](medium/euvd-2026-154656-edusoho-homework-result-idor-exposes-student-da-2ecb71.md)
 - [Google’s 2027 Chrome Trust Change: Sites Using P-256 Intermediate Certificates Need to Prepare](medium/google-s-2027-chrome-trust-change-sites-using-p-256-intermediate-a836f7.md)
+- [Jenkins Git client Plugin exposes repository credentials during Git LFS pulls — CVE-2026-148491](medium/jenkins-git-client-plugin-exposes-repository-credentials-during--b9485e.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
