@@ -251,6 +251,7 @@ Vulnerabilities
 - [CVE-2026-142150: CodeIgniter4 Named-Bind Substitution Flaw Enables SQL Injection](high/cve-2026-142150-codeigniter4-named-bind-substitution-flaw-enable-b49fbf.md)
 - [CVE-2026-142181: Dgraph Debug Handlers Expose the Zero Admin Token](high/cve-2026-142181-dgraph-debug-handlers-expose-the-zero-admin-toke-663aed.md)
 - [CVE-2026-142198: Uncontrolled Recursion Can Crash NCalc Applications](high/cve-2026-142198-uncontrolled-recursion-can-crash-ncalc-applicati-100e24.md)
+- [CVE-2026-142333: Palmr Authorization Bypass Permits Cross-User File Claims](high/cve-2026-142333-palmr-authorization-bypass-permits-cross-user-fi-57cbb6.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
