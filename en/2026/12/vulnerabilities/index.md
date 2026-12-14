@@ -157,6 +157,7 @@ Vulnerabilities
 - [CVE-2026-143726: Use-After-Free in Linux Kernel fsl_asrc ASoC Driver Threatens NXP i.MX Systems](high/cve-2026-143726-use-after-free-in-linux-kernel-fsl-asrc-asoc-dri-44ee06.md)
 - [CVE-2026-143741: Linux mlx5 DR Failure Handling Causes Kernel Heap Corruption](high/cve-2026-143741-linux-mlx5-dr-failure-handling-causes-kernel-hea-0f1a62.md)
 - [CVE-2026-143757: Linux bcm4908_enet TX-ring flaw can stall router traffic](high/cve-2026-143757-linux-bcm4908-enet-tx-ring-flaw-can-stall-router-c13578.md)
+- [CVE-2026-143777: Linux Kernel Bluetooth SMP Link-Key Race Condition](high/cve-2026-143777-linux-kernel-bluetooth-smp-link-key-race-conditi-bdc06d.md)
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
 - [CVE-2026-144237: Authorization Bypass in RabbitMQ LDAP Backend via Unescaped PCRE Interpolation](high/cve-2026-144237-authorization-bypass-in-rabbitmq-ldap-backend-vi-b6e0ed.md)
