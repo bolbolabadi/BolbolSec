@@ -34,6 +34,7 @@ Vulnerabilities
 - [CVE-2026-122704: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122704-windows-kernel-use-after-free-enables-local-priv-a04544.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-122709: Use-After-Free Flaw in Windows Media Allows Local Privilege Escalation](high/cve-2026-122709-use-after-free-flaw-in-windows-media-allows-loca-71b340.md)
+- [CVE-2026-122722: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122722-heap-based-buffer-overflow-in-microsoft-graphics-aa0fbd.md)
 - [CVE-2026-122754: Windows Kernel Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-122754-windows-kernel-out-of-bounds-read-enables-local--230668.md)
 - [CVE-2026-122770: Use-After-Free Flaw in Windows Connected User Experiences and Telemetry Enables Local Privilege Escalation](high/cve-2026-122770-use-after-free-flaw-in-windows-connected-user-ex-834184.md)
 - [CVE-2026-122771: Windows DHCP Client Local Privilege-Escalation Vulnerability](high/cve-2026-122771-windows-dhcp-client-local-privilege-escalation-v-e76955.md)
