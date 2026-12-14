@@ -564,6 +564,7 @@
 - [CVE-2026-143584؛ نقص پاک‌سازی پین در iommufd هسته Linux](high/cve-2026-143584-iommufd-linux-a50248.md)
 - [CVE-2026-143598؛ خواندن خارج از محدوده در درایور GPIO مجازی Linux](high/cve-2026-143598-gpio-linux-4bf644.md)
 - [CVE-2026-143632؛ اعتبارسنجی ناقص فرمان‌های گرافیکی در drm/vmwgfx](high/cve-2026-143632-drm-vmwgfx-9a48dd.md)
+- [CVE-2026-143646؛ خرابی حافظه در درایور amdkfd هنگام تقسیم بازه SVM](high/cve-2026-143646-amdkfd-svm-afdcf8.md)
 - [CVE-2026-143647؛ اشکال هم‌زمانی در مهاجرت حافظه AMD KFD](high/cve-2026-143647-amd-kfd-c40113.md)
 - [CVE-2026-143650؛ نقص چرخه عمر بافر در بازیابی CRIU در درایور AMD KFD](high/cve-2026-143650-criu-amd-kfd-c32bd0.md)
 - [CVE-2026-143655؛ اشکال در همگام‌سازی TLB در درایور AMDGPU هسته Linux](high/cve-2026-143655-tlb-amdgpu-linux-8debed.md)
