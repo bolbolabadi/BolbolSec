@@ -52,6 +52,7 @@ Vulnerabilities
 - [CVE-2026-122694: Windows Kernel Race Condition Enables Local Privilege Escalation](high/cve-2026-122694-windows-kernel-race-condition-enables-local-priv-453768.md)
 - [CVE-2026-122696: Heap Overflow in Windows Audio Service Enables Local Privilege Escalation](high/cve-2026-122696-heap-overflow-in-windows-audio-service-enables-l-ff6d97.md)
 - [CVE-2026-122704: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122704-windows-kernel-use-after-free-enables-local-priv-a04544.md)
+- [CVE-2026-122705: Windows Graphics Kernel Integer Overflow Enables Local Privilege Escalation](high/cve-2026-122705-windows-graphics-kernel-integer-overflow-enables-a81ea2.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-122709: Use-After-Free Flaw in Windows Media Allows Local Privilege Escalation](high/cve-2026-122709-use-after-free-flaw-in-windows-media-allows-loca-71b340.md)
 - [CVE-2026-122714: Windows Graphics Kernel Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122714-windows-graphics-kernel-untrusted-pointer-derefe-03625e.md)
