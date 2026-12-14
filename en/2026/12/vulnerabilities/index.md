@@ -39,6 +39,7 @@ Vulnerabilities
 - [CVE-2026-122590: Local Privilege Escalation via Winlogon Use-After-Free](high/cve-2026-122590-local-privilege-escalation-via-winlogon-use-afte-30425d.md)
 - [CVE-2026-122614: Windows Kernel Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122614-windows-kernel-untrusted-pointer-dereference-ena-b367a5.md)
 - [CVE-2026-122616: Heap-Based Buffer Overflow in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-122616-heap-based-buffer-overflow-in-windows-usb-driver-ac5823.md)
+- [CVE-2026-122622: Network-Reachable Privilege Escalation via Windows Cred SSProvider Use-After-Free](high/cve-2026-122622-network-reachable-privilege-escalation-via-windo-8fb92b.md)
 - [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
 - [CVE-2026-122642: Heap Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122642-heap-overflow-enables-local-privilege-escalation-7f73a7.md)
 - [CVE-2026-122682: Windows Web Platform Storage Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122682-windows-web-platform-storage-use-after-free-enab-3136d1.md)
