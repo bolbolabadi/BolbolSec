@@ -171,6 +171,7 @@
 - [CVE-2026-125497؛ اجرای کد محلی در Microsoft Windows Codecs Library](high/cve-2026-125497-microsoft-windows-codecs-library-ddd167.md)
 - [CVE-2026-125499؛ اجرای کد محلی در Windows Imaging Component](high/cve-2026-125499-windows-imaging-component-5ecb47.md)
 - [CVE-2026-125502: آسیب‌پذیری Double Free در Application Information Services](high/cve-2026-125502-double-free-application-information-services-c19646.md)
+- [CVE-2026-125505؛ اشارهگر تهی در Microsoft Windows Search Component](high/cve-2026-125505-microsoft-windows-search-component-a99811.md)
 - [CVE-2026-125513: آسیب‌پذیری Type Confusion در Windows Management Instrumentation با امکان ارتقای امتیاز محلی](high/cve-2026-125513-type-confusion-windows-management-instrumentatio-9b99af.md)
 - [CVE-2026-125516؛ سرریز بافر Windows COM و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125516-windows-com-1aa6bc.md)
 - [CVE-2026-125526؛ تحلیل ارتقای امتیازات محلی در Windows Shell](high/cve-2026-125526-windows-shell-8d669a.md)
