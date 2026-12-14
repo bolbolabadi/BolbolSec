@@ -749,6 +749,7 @@ Vulnerabilities
 - [CVE-2026-143203: Linux Kernel TCP Use-After-Free via SO_ATTACH_REUSEPORT_[CE]BPF on a Closed Former Listener](high/cve-2026-143203-linux-kernel-tcp-use-after-free-via-so-attach-re-01b125.md)
 - [CVE-2026-143204: Linux Kernel TCP State-Transition Flaw Opens Door to Local Privilege Escalation](high/cve-2026-143204-linux-kernel-tcp-state-transition-flaw-opens-doo-eea0d8.md)
 - [CVE-2026-143210: Linux Kernel Zerocopy Send Error Leaks Accounting and Can Cause Socket Use-After-Free](high/cve-2026-143210-linux-kernel-zerocopy-send-error-leaks-accountin-fe72ef.md)
+- [CVE-2026-143219: Linux Kernel Connected UDP Race Can Trigger a Use-After-Free](high/cve-2026-143219-linux-kernel-connected-udp-race-can-trigger-a-us-edeb1b.md)
 - [CVE-2026-143229: Linux Kernel AF_XDP/libeth Use-After-Free Can Truncate Transmitted Frames](high/cve-2026-143229-linux-kernel-af-xdp-libeth-use-after-free-can-tr-90df78.md)
 - [CVE-2026-143234: High-Severity Linux Kernel fclone Use-After-Free in Networking Paths](high/cve-2026-143234-high-severity-linux-kernel-fclone-use-after-free-d10b09.md)
 - [CVE-2026-143258: Linux net/mlx5e Cleanup Flaw Turns a Failed Allocation into a Double Free](high/cve-2026-143258-linux-net-mlx5e-cleanup-flaw-turns-a-failed-allo-8ec117.md)
