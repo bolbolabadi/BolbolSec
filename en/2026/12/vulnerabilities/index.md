@@ -39,6 +39,7 @@ Vulnerabilities
 - [CVE-2026-122215: Double-Free Flaw in Windows Cryptographic Services Enables Local Code Execution](high/cve-2026-122215-double-free-flaw-in-windows-cryptographic-servic-adad62.md)
 - [CVE-2026-122478: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122478-heap-based-buffer-overflow-in-microsoft-graphics-a9367c.md)
 - [CVE-2026-122479: Use-After-Free in Windows Push Notification Core — A Local Privilege Escalation Flaw Awaiting Vendor Confirmation](high/cve-2026-122479-use-after-free-in-windows-push-notification-core-27e721.md)
+- [CVE-2026-122505: Remote Code Execution Risk in Windows EAP-TTLS](high/cve-2026-122505-remote-code-execution-risk-in-windows-eap-ttls-454fe9.md)
 - [CVE-2026-122530: Local Privilege Escalation via Storage Port Driver Heap Overflow](high/cve-2026-122530-local-privilege-escalation-via-storage-port-driv-923c4e.md)
 - [CVE-2026-122535: Local Privilege Escalation via Use-After-Free in Windows Network Setup Service](high/cve-2026-122535-local-privilege-escalation-via-use-after-free-in-9f09b2.md)
 - [CVE-2026-122537: Windows NTFS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122537-windows-ntfs-use-after-free-enables-local-privil-a7decb.md)
