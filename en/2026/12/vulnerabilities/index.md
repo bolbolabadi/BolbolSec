@@ -264,6 +264,7 @@ Vulnerabilities
 - [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
 - [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
+- [CVE-2026-147582: Unauthenticated Logical-Time Manipulation Disrupts MongoDB Sharded Clusters](high/cve-2026-147582-unauthenticated-logical-time-manipulation-disrup-ec8071.md)
 - [CVE-2026-148718: DoS Vulnerability in plist npm Binary Parser via Duplicate Offset Entries](high/cve-2026-148718-dos-vulnerability-in-plist-npm-binary-parser-via-b3a29e.md)
 - [CVE-2026-148803: CSRF Risk in hippooo Hippoo Mobile App for WooCommerce](high/cve-2026-148803-csrf-risk-in-hippooo-hippoo-mobile-app-for-wooco-6c82f9.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
