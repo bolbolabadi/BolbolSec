@@ -929,6 +929,7 @@ Vulnerabilities
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
 - [CVE-2026-109906: Use-After-Free in SUSE-Specific grub2 Bootloader Patches](low/cve-2026-109906-use-after-free-in-suse-specific-grub2-bootloader-6a292b.md)
 - [CVE-2026-110174: Uninitialized Kernel-Stack Disclosure via Zephyr hwinfo Syscall Verification Handlers](low/cve-2026-110174-uninitialized-kernel-stack-disclosure-via-zephyr-dbb884.md)
+- [CVE-2026-115532: Remote Kernel Memory Leak in illumos SCTP](low/cve-2026-115532-remote-kernel-memory-leak-in-illumos-sctp-13b3ce.md)
 - [CVE-2026-120100: dotCMS Site Search Authorization Flaw Can Disrupt Content Delivery](low/cve-2026-120100-dotcms-site-search-authorization-flaw-can-disrup-925a7f.md)
 - [CVE-2026-120973: NULL Pointer Dereference in Qt Framework NFC Module](low/cve-2026-120973-null-pointer-dereference-in-qt-framework-nfc-mod-226834.md)
 - [CVE-2026-122967: Integer Overflow in Windows DNS Enables Authorized Network Denial of Service](low/cve-2026-122967-integer-overflow-in-windows-dns-enables-authoriz-d5754c.md)
