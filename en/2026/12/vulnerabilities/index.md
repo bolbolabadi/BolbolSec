@@ -25,6 +25,7 @@ Vulnerabilities
 - [CVE-2026-122539: Heap-Based Buffer Overflow in Windows Console Window Host Enables Local Privilege Escalation](high/cve-2026-122539-heap-based-buffer-overflow-in-windows-console-wi-2fecee.md)
 - [CVE-2026-122580: Heap-Based Buffer Overflow in Windows GDI Enables Local Privilege Escalation](high/cve-2026-122580-heap-based-buffer-overflow-in-windows-gdi-enable-56b686.md)
 - [CVE-2026-122590: Local Privilege Escalation via Winlogon Use-After-Free](high/cve-2026-122590-local-privilege-escalation-via-winlogon-use-afte-30425d.md)
+- [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
 - [CVE-2026-122642: Heap Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122642-heap-overflow-enables-local-privilege-escalation-7f73a7.md)
 - [CVE-2026-122694: Windows Kernel Race Condition Enables Local Privilege Escalation](high/cve-2026-122694-windows-kernel-race-condition-enables-local-priv-453768.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
