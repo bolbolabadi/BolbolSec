@@ -916,6 +916,7 @@ Vulnerabilities
 - [CVE-2026-144242: Predictable RabbitMQ Direct Reply-To Keys Enable RPC Reply Forgery](low/cve-2026-144242-predictable-rabbitmq-direct-reply-to-keys-enable-25fac4.md)
 - [CVE-2026-144250: RabbitMQ vhost Name Enumeration via Stream Management API](low/cve-2026-144250-rabbitmq-vhost-name-enumeration-via-stream-manag-a19b37.md)
 - [CVE-2026-144255: RabbitMQ Consistent-Hash Exchange Crash Creates Durable Denial of Service](low/cve-2026-144255-rabbitmq-consistent-hash-exchange-crash-creates--f3111a.md)
+- [CVE-2026-144338: Local Permission Abuse Can Stall filelock ReadWriteLock Operations](low/cve-2026-144338-local-permission-abuse-can-stall-filelock-readwr-bdf68e.md)
 - [CVE-2026-144348: Shared Headers in undici Can Leak Proxy Credentials](low/cve-2026-144348-shared-headers-in-undici-can-leak-proxy-credenti-c29799.md)
 - [CVE-2026-144352: filelock ReadWriteLock Synchronization Flaw](low/cve-2026-144352-filelock-readwritelock-synchronization-flaw-25caa7.md)
 - [CVE-2026-144392: filelock Windows oplock flaw can extend StrictSoftFileLock waits](low/cve-2026-144392-filelock-windows-oplock-flaw-can-extend-strictso-e14201.md)
