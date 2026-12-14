@@ -413,6 +413,7 @@ Vulnerabilities
 - [CVE-2026-144738: Nokia 7210 SAS OS Control-Plane Malformed-Packet Handling Flaws Enable Packet-Triggered CPM Resets](high/cve-2026-144738-nokia-7210-sas-os-control-plane-malformed-packet-fcec00.md)
 - [CVE-2026-144886: Public Exploit Targets SQL Injection in Kinkando Dormitory-Management-System Registration](high/cve-2026-144886-public-exploit-targets-sql-injection-in-kinkando-2c9ba3.md)
 - [CVE-2026-145020: SiYuan TLS Enforcement Bypass Exposes Workspace Access Codes](high/cve-2026-145020-siyuan-tls-enforcement-bypass-exposes-workspace--9edff9.md)
+- [CVE-2026-145028: Missing Authorization in WWBN AVideo Roku Feed Bypasses Video Password Protection](high/cve-2026-145028-missing-authorization-in-wwbn-avideo-roku-feed-b-1b5c25.md)
 - [CVE-2026-145043: Missing Authorization in Stoatchat Lets Authenticated Users Bypass Server Moderation](high/cve-2026-145043-missing-authorization-in-stoatchat-lets-authenti-846965.md)
 - [CVE-2026-145069: Checkpoint-Sync Flaw Enables Remote Denial of Service in Zebra](high/cve-2026-145069-checkpoint-sync-flaw-enables-remote-denial-of-se-c7743e.md)
 - [CVE-2026-145085: Crafted PDFs Can Trigger Resource Exhaustion in pypdf](high/cve-2026-145085-crafted-pdfs-can-trigger-resource-exhaustion-in--147b6f.md)
