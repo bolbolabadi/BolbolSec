@@ -545,6 +545,7 @@ Vulnerabilities
 - [CVE-2026-141855: Google Chrome WebAudio Integer Overflow Enables Sandbox Code Execution](high/cve-2026-141855-google-chrome-webaudio-integer-overflow-enables--9bac74.md)
 - [CVE-2026-141860: Use-After-Free in Google Chrome DOM Enables Sandbox-Confined Remote Code Execution](high/cve-2026-141860-use-after-free-in-google-chrome-dom-enables-sand-0e907d.md)
 - [CVE-2026-141862: High-Severity V8 Type Confusion Enables Sandboxed Code Execution in Google Chrome](high/cve-2026-141862-high-severity-v8-type-confusion-enables-sandboxe-4bb295.md)
+- [CVE-2026-141863: Improper Synchronization in Google Chrome CSS Enables Sandbox RCE](high/cve-2026-141863-improper-synchronization-in-google-chrome-css-en-5d0161.md)
 - [CVE-2026-141865: V8 Out-of-Bounds Write Adds a Powerful Chrome Renderer Exploit Primitive](high/cve-2026-141865-v8-out-of-bounds-write-adds-a-powerful-chrome-re-43dff9.md)
 - [CVE-2026-141867: Type Confusion in Chrome Turbolev Enables Sandboxed Code Execution](high/cve-2026-141867-type-confusion-in-chrome-turbolev-enables-sandbo-cccbd8.md)
 - [CVE-2026-141868: Google Chrome History Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141868-google-chrome-history-use-after-free-enables-san-e38a9b.md)
