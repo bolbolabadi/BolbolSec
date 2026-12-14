@@ -61,6 +61,7 @@ Vulnerabilities
 - [CVE-2026-129207: Stack-Based Buffer Overflow Reported in Microsoft Office Word](high/cve-2026-129207-stack-based-buffer-overflow-reported-in-microsof-3d89dd.md)
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
+- [CVE-2026-130100: Microsoft Office Outlook Information Exposure Enables Network Spoofing](high/cve-2026-130100-microsoft-office-outlook-information-exposure-en-887651.md)
 - [CVE-2026-130109: Heap-Based Buffer Overflow in Microsoft Office PowerPoint Enables Remote Code Execution](high/cve-2026-130109-heap-based-buffer-overflow-in-microsoft-office-p-7c9335.md)
 - [CVE-2026-130116: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130116-remote-code-execution-risk-in-microsoft-office-e-0131b1.md)
 - [CVE-2026-130136: High-Severity Use-After-Free Enables Code Execution in Microsoft Office Word](high/cve-2026-130136-high-severity-use-after-free-enables-code-execut-cf4cd8.md)
