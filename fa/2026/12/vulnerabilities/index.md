@@ -375,6 +375,7 @@
 - [CVE-2026-139878؛ سرریز عددی در Cykooz fast_image_resize و خطر خرابی حافظه](high/cve-2026-139878-cykooz-fast-image-resize-6fc7df.md)
 - [CVE-2026-139905: رقابت TOCTOU در Intego NetUpdate و مسیر ارتقای امتیازات در macOS](high/cve-2026-139905-toctou-intego-netupdate-macos-cb5cd8.md)
 - [CVE-2026-139915: آسیب‌پذیری سرریز عدد صحیح در Microsoft Management Infrastructure](high/cve-2026-139915-microsoft-management-infrastructure-08c8a8.md)
+- [CVE-2026-139925؛ بررسی سرریز بافر پشته در Visual Studio و پیامد اجرای کد از راه دور](high/cve-2026-139925-visual-studio-154266.md)
 - [CVE-2026-139929؛ تزریق دستور سیستم‌عامل در Visual Studio Code با امکان اجرای کد محلی](high/cve-2026-139929-visual-studio-code-5f7b85.md)
 - [CVE-2026-139930؛ دور زدن محلی ویژگی امنیتی در Visual Studio Code](high/cve-2026-139930-visual-studio-code-3b710e.md)
 - [CVE-2026-139989: آسیب‌پذیری تزریق قالب Jinja2 در کتابخانه‌ی languagemodels 1.0.0](high/cve-2026-139989-jinja2-languagemodels-1-0-0-b6696b.md)
