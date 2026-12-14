@@ -2,6 +2,11 @@
 
 تحلیل‌ها
 
+## بحرانی
+
+- [CyberAv3ngers چگونه منطق ایمنی PLCهای اینترنت‌محور را دستکاری می‌کنند؟](high/cyberav3ngers-plc-a9b9a9.md)
+- [شبکه پنهان LapDogs؛ زیرساختی چندلایه برای حملات سایبری](high/lapdogs-9230e9.md)
+
 ## متوسط
 
 - [۱۵ دقیقه تا عمق شبکه؛ پشت پرده‌ی چارچوب‌های تهاجمی خودمختار و نمونه‌ی ARTEX](medium/artex-7b5c7a.md)
@@ -10,9 +15,15 @@
 ## اطلاع‌رسانی
 
 - [پروژه دانشگاهی ABC University؛ اشتباه‌گیری Proof of Concept با اکسپلویت](informational/abc-university-proof-of-concept-9cc0b2.md)
+- [شبیهسازی ۱۵ مهاجم ایرانی؛ AttackIQ پوشش دفاعی سازمان‌ها را گسترش می‌دهد](informational/attackiq-3c485f.md)
+- [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
 - [ELI5 با مدل‌های زبانی: کدام روش توضیح ساده‌تر و دقیق‌تر می‌سازد؟](informational/eli5-6426f6.md)
 - [کلید سخت‌افزاری FIDO2 در بانک‌ها؛ انتخاب روش مقاوم در برابر فیشینگ](informational/fido2-938951.md)
 - [Gargoyle؛ وقتی یک اثبات مفهوم قدیمی دوباره به‌روز می‌شود](informational/gargoyle-b03cc7.md)
+- [شکست رمزنگاری با هوش مصنوعی؟ یافته‌ای نظری که هنوز تهدید عملی نیست](informational/item-08f976.md)
+- [هویت مستقل برای عامل‌های هوش مصنوعی: کاهش خطر قرض‌گرفتن اعتبار انسانی](informational/item-19b242.md)
+- [هوش مصنوعی حالا ضعف‌های امنیتی را سریع‌تر از گذشته پیدا می‌کند](informational/item-2190cc.md)
+- [مهاجرت به رمزنگاری پساکوانتومی: از کشف دارایی تا گذار عملی](informational/item-24dd17.md)
 - [شایعه شکستن RSA-2048 واقعیت دارد؟ پژوهش Anthropic و اهمیت چابکی رمزنگاری](informational/rsa-2048-anthropic-fe43c4.md)
 - [رکورد جدید سایت sploitus درباره تزریق SQL؛ محتوای آموزشی است، نه تهدید عملیاتی](informational/sploitus-sql-324d5a.md)
 
