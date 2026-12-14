@@ -745,6 +745,7 @@ Vulnerabilities
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
 - [CVE-2026-143044: Linux Kernel CIFS Client Fixes Heap Out-of-Bounds Write on Encrypted SMB3 Mounts](high/cve-2026-143044-linux-kernel-cifs-client-fixes-heap-out-of-bound-9b7469.md)
+- [CVE-2026-143047: Linux SMB Client NTLMSSP Flaw Triggers Kernel Out-of-Bounds Read](high/cve-2026-143047-linux-smb-client-ntlmssp-flaw-triggers-kernel-ou-42b2c2.md)
 - [CVE-2026-143072: Linux nxpwifi Driver Contains High-Severity Out-of-Bounds Read](high/cve-2026-143072-linux-nxpwifi-driver-contains-high-severity-out--e5fa76.md)
 - [CVE-2026-143077: LoongArch KVM irqchip use-after-free can crash active virtual machines](high/cve-2026-143077-loongarch-kvm-irqchip-use-after-free-can-crash-a-a95808.md)
 - [CVE-2026-143093: Linux Kernel x86 LDT Installation Race Breaks Memory Ordering](high/cve-2026-143093-linux-kernel-x86-ldt-installation-race-breaks-me-042fd6.md)
