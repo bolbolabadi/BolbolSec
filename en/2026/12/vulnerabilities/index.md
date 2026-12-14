@@ -115,6 +115,7 @@ Vulnerabilities
 - [CVE-2026-140095: ReDoS in python-semver Lets Crafted Version Strings Monopolize the Python Process](high/cve-2026-140095-redos-in-python-semver-lets-crafted-version-stri-b42c15.md)
 - [CVE-2026-140129: Public Exploit Targets Tenda CP3 RTSP Service](high/cve-2026-140129-public-exploit-targets-tenda-cp3-rtsp-service-5f107b.md)
 - [CVE-2026-140158: Out-of-Bounds Write in Adobe Acrobat Reader Opens Door to Arbitrary Code Execution](high/cve-2026-140158-out-of-bounds-write-in-adobe-acrobat-reader-open-4e61f6.md)
+- [CVE-2026-140230: Crafted tar archives can exhaust Node.js heap via node-tar](high/cve-2026-140230-crafted-tar-archives-can-exhaust-node-js-heap-vi-c238ab.md)
 - [CVE-2026-140245: Silent Symlink Escape in isaacs node-tar via Trailing '/.' Entries](high/cve-2026-140245-silent-symlink-escape-in-isaacs-node-tar-via-tra-3130c3.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
