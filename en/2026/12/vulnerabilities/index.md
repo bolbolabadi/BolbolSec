@@ -342,6 +342,7 @@ Vulnerabilities
 - [CVE-2026-132829: Apache Camel FTPS Certificate Validation Flaw Enables Server Impersonation](high/cve-2026-132829-apache-camel-ftps-certificate-validation-flaw-en-cc6c64.md)
 - [CVE-2026-133005: Unsafe Deserialization in Apache Camel Redis Aggregation Repository](high/cve-2026-133005-unsafe-deserialization-in-apache-camel-redis-agg-a80483.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
+- [CVE-2026-133373: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office](high/cve-2026-133373-high-severity-use-after-free-enables-remote-code-11a66b.md)
 - [CVE-2026-133384: Authenticated Heap Overflow Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-133384-authenticated-heap-overflow-enables-privilege-es-917821.md)
 - [CVE-2026-133386: Remote Code Execution Risk in Microsoft SQL Server](high/cve-2026-133386-remote-code-execution-risk-in-microsoft-sql-serv-575182.md)
 - [CVE-2026-133392: Integer Overflow in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-133392-integer-overflow-in-microsoft-sql-server-enables-b076bf.md)
