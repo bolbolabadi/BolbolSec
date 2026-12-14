@@ -238,6 +238,7 @@ Vulnerabilities
 - [CVE-2026-141846: Chrome V8 Use-After-Free Enables Renderer-Sandbox Code Execution](high/cve-2026-141846-chrome-v8-use-after-free-enables-renderer-sandbo-326d30.md)
 - [CVE-2026-141873: High-Severity Use-After-Free in Chrome's Blink Engine Enables Sandbox-Confined Code Execution](high/cve-2026-141873-high-severity-use-after-free-in-chrome-s-blink-e-9eb006.md)
 - [CVE-2026-141875: Google Chrome Layout Use-After-Free Enables Renderer-Sandbox Code Execution](high/cve-2026-141875-google-chrome-layout-use-after-free-enables-rend-5fc7b6.md)
+- [CVE-2026-141876: Type Confusion in Google Chrome V8 Enables Sandbox Code Execution](high/cve-2026-141876-type-confusion-in-google-chrome-v8-enables-sandb-2db9c0.md)
 - [CVE-2026-141881: High-Severity Use-After-Free in Chromium Animation Enables Renderer RCE](high/cve-2026-141881-high-severity-use-after-free-in-chromium-animati-f8e5c5.md)
 - [CVE-2026-141883: Chrome Extensions Use-After-Free Enables Sandbox Escape](high/cve-2026-141883-chrome-extensions-use-after-free-enables-sandbox-57531b.md)
 - [CVE-2026-141888: High-Severity Use-After-Free in Chrome ServiceWorker Enables In-Sandbox Code Execution](high/cve-2026-141888-high-severity-use-after-free-in-chrome-servicewo-169ec7.md)
