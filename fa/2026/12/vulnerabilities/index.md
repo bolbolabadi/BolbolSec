@@ -629,6 +629,7 @@
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-143272؛ اشکال هم‌زمانی در مسیریابی چندپخشی IPv6 لینوکس](high/cve-2026-143272-ipv6-5c3b1c.md)
+- [CVE-2026-143284؛ تحلیل آسیب‌پذیری انکار سرویس در nvmet-tcp هسته Linux](high/cve-2026-143284-nvmet-tcp-linux-d3f10c.md)
 - [CVE-2026-143285؛ قفل‌شدن پردازش iWARP در ماژول nvmet-rdma کرنل لینوکس](high/cve-2026-143285-iwarp-nvmet-rdma-b67adc.md)
 - [CVE-2026-143409؛ سرریز حافظه در کنترلر وقفه هسته لینوکس روی SH7785LCR](high/cve-2026-143409-sh7785lcr-d83c68.md)
 - [CVE-2026-143414؛ سرریز بافر در درایور ntfs3 هسته لینوکس](high/cve-2026-143414-ntfs3-5a3a67.md)
