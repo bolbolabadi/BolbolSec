@@ -89,6 +89,7 @@ Vulnerabilities
 - [CVE-2026-128000: Windows Kernel Race Condition Opens Door to Local Privilege Escalation](high/cve-2026-128000-windows-kernel-race-condition-opens-door-to-loca-68c282.md)
 - [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
 - [CVE-2026-128185: Windows UDFS Type-Confusion Vulnerability Enables Local Privilege Escalation](high/cve-2026-128185-windows-udfs-type-confusion-vulnerability-enable-f4a383.md)
+- [CVE-2026-128256: Local Privilege Escalation via Kernel Transaction Manager Heap Overflow](high/cve-2026-128256-local-privilege-escalation-via-kernel-transactio-fe3550.md)
 - [CVE-2026-128276: Local Privilege Escalation via Heap Overflow in Servicing Stack Updates](high/cve-2026-128276-local-privilege-escalation-via-heap-overflow-in--d6ef66.md)
 - [CVE-2026-128877: Authenticated SSRF in IBM Langflow OSS Can Leak Secrets](high/cve-2026-128877-authenticated-ssrf-in-ibm-langflow-oss-can-leak--b8368d.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
