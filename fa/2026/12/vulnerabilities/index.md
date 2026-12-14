@@ -634,6 +634,7 @@
 - [CVE-2026-143786؛ شرایط رقابت خطرناک در درایور lpfc هسته لینوکس](high/cve-2026-143786-lpfc-d34049.md)
 - [آسیب‌پذیری CVE-2026-143861 در پلتفرم مالیاتی Deloitte Digital-T-Suite؛ احراز هویت دور زده می‌شود](high/cve-2026-143861-deloitte-digital-t-suite-4d6724.md)
 - [CVE-2026-143941؛ خرابی سرور Node.js با پاسخ‌های فایلی HTTP/2](high/cve-2026-143941-node-js-http-2-c22f77.md)
+- [CVE-2026-143943؛ اشکال اعتبارسنجی IPv6 در Node.js و خطر جعل سرور TLS](high/cve-2026-143943-ipv6-node-js-tls-c24f1c.md)
 - [CVE-2026-143948؛ کلید عمومی ساختگی می‌تواند سرویس Node.js را قفل کند](high/cve-2026-143948-node-js-aad868.md)
 - [CVE-2026-143978: آسیب‌پذیری حافظه در Pale Moon با قابلیت اجرای کد محلی](high/cve-2026-143978-pale-moon-5916d3.md)
 - [CVE-2026-144016؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Simple Product Options for WooCommerce](high/cve-2026-144016-simple-product-options-for-woocommerce-9472d1.md)
