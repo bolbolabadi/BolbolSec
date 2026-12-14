@@ -709,6 +709,7 @@
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
+- [CVE-2026-143047؛ خواندن خارج از محدوده در پیام خطای NTLMSSP هسته Linux](high/cve-2026-143047-ntlmssp-linux-efa3f7.md)
 - [CVE-2026-143165؛ خواندن بیش از حد حافظه در هسته Linux هنگام تجمیع Geneve](high/cve-2026-143165-linux-geneve-b48f1f.md)
 - [CVE-2026-143203: احیای نادرست سوکت TCP و خطر دسترسی به حافظه آزاد‌شده در هسته Linux](high/cve-2026-143203-tcp-linux-57d6a8.md)
 - [آسیب‌پذیری CVE-2026-143204 در هسته لینوکس؛ مدیریت گذار‌های نادرست حالت TCP](high/cve-2026-143204-tcp-422e16.md)
