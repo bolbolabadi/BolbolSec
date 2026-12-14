@@ -209,6 +209,7 @@ Vulnerabilities
 - [CVE-2026-133732: Apache OFBiz Product Feature Expression Injection Could Enable Server-Side Code Execution](high/cve-2026-133732-apache-ofbiz-product-feature-expression-injectio-aae435.md)
 - [CVE-2026-134071: SQL Injection in Microsoft SQL Server Opens Path to Privilege Escalation](high/cve-2026-134071-sql-injection-in-microsoft-sql-server-opens-path-364c7f.md)
 - [CVE-2026-134071: SQL Server SQL Injection Enables Network-Based Privilege Escalation](high/cve-2026-134071-sql-server-sql-injection-enables-network-based-p-7cfdd0.md)
+- [CVE-2026-134077: Heap-Based Buffer Overflow in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-134077-heap-based-buffer-overflow-in-microsoft-sql-serv-eb3062.md)
 - [CVE-2026-134079: Heap Overflow Raises Remote Code-Execution Risk in SQL Server](high/cve-2026-134079-heap-overflow-raises-remote-code-execution-risk--bf97fc.md)
 - [CVE-2026-134098: Local Privilege Escalation in Microsoft Office Click-To-Run](high/cve-2026-134098-local-privilege-escalation-in-microsoft-office-c-3ee043.md)
 - [CVE-2026-134109: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134109-sql-injection-enables-privilege-escalation-in-mi-1bcdca.md)
