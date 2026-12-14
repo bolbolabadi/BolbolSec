@@ -350,6 +350,7 @@ Vulnerabilities
 - [CVE-2026-141996: undici Reuses TLS Servername Across Cross-Origin Redirects, Weakening Certificate Validation](high/cve-2026-141996-undici-reuses-tls-servername-across-cross-origin-5ae490.md)
 - [CVE-2026-142092: Unsafe Deserialization in ladisk lvm_read Lets Crafted LabVIEW Sidecar Files Execute Code](high/cve-2026-142092-unsafe-deserialization-in-ladisk-lvm-read-lets-c-82c776.md)
 - [CVE-2026-142150: CodeIgniter4 Named-Bind Substitution Flaw Enables SQL Injection](high/cve-2026-142150-codeigniter4-named-bind-substitution-flaw-enable-b49fbf.md)
+- [CVE-2026-142153: Code Injection Flaw Discovered in CodeIgniter4 View Rendering Layer](high/cve-2026-142153-code-injection-flaw-discovered-in-codeigniter4-v-ced398.md)
 - [CVE-2026-142181: Dgraph Debug Handlers Expose the Zero Admin Token](high/cve-2026-142181-dgraph-debug-handlers-expose-the-zero-admin-toke-663aed.md)
 - [CVE-2026-142184: ReDoS Flaw in Formidable npm Package Enables Node.js Event-Loop Denial of Service](high/cve-2026-142184-redos-flaw-in-formidable-npm-package-enables-nod-b6236f.md)
 - [CVE-2026-142198: Uncontrolled Recursion Can Crash NCalc Applications](high/cve-2026-142198-uncontrolled-recursion-can-crash-ncalc-applicati-100e24.md)
