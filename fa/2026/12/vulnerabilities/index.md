@@ -439,6 +439,7 @@
 - [CVE-2026-140231؛ مصرف بیش از حد حافظه در isaacs node-tar](high/cve-2026-140231-isaacs-node-tar-450d67.md)
 - [CVE-2026-140232 در node-tar؛ آرشیو tar می‌تواند فرایند Node.js را متوقف کند](high/cve-2026-140232-node-tar-tar-node-js-4f2ada.md)
 - [CVE-2026-140233؛ دور زدن فیلتر آرشیو در isaacs node-tar](high/cve-2026-140233-isaacs-node-tar-7f7c3b.md)
+- [CVE-2026-140244؛ خواندن فایل خارج از پوشه با آرشیو symlink در isaacs node-tar](high/cve-2026-140244-symlink-isaacs-node-tar-576a3f.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
 - [CVE-2026-140246؛ دور زدن کنترل مسیر در isaacs node-tar](high/cve-2026-140246-isaacs-node-tar-6161bd.md)
 - [CVE-2026-140247؛ فرار symlink در node-tar و خطر دسترسی خارج از پوشه استخراج](high/cve-2026-140247-symlink-node-tar-e22229.md)
