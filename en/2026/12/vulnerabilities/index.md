@@ -499,6 +499,7 @@ Vulnerabilities
 - [CVE-2026-66128: Spoofed Powerline Management Messages Can Disrupt Network Availability](high/cve-2026-66128-spoofed-powerline-management-messages-can-disrupt-a42f03.md)
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
+- [CVE-2026-81135: OS Command Injection in Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81135-os-command-injection-in-dell-secure-connect-gatew-ed4547.md)
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
 - [CVE-2026-81143: Missing Authentication Flaw in Dell Secure Connect Gateway Virtual Edition Lets Local Users Reach Remote Execution](high/cve-2026-81143-missing-authentication-flaw-in-dell-secure-connec-2991d4.md)
 - [CVE-2026-82687: Single-Packet MMS Parsing Crash Can Blind Traffic Sensors](high/cve-2026-82687-single-packet-mms-parsing-crash-can-blind-traffic-c0057b.md)
