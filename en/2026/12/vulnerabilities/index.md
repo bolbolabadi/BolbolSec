@@ -143,6 +143,7 @@ Vulnerabilities
 - [CVE-2026-127939: Invalid Pointer Release in Windows Kernel Enables Local Privilege Escalation](high/cve-2026-127939-invalid-pointer-release-in-windows-kernel-enable-833fde.md)
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
 - [CVE-2026-127961: Windows SMB Client Heap Overflow Enables Remote Privilege Escalation](high/cve-2026-127961-windows-smb-client-heap-overflow-enables-remote--b3740a.md)
+- [CVE-2026-127962: Windows Kernel Race Condition Opens a Local Privilege Escalation Path](high/cve-2026-127962-windows-kernel-race-condition-opens-a-local-priv-c65fd4.md)
 - [CVE-2026-127966: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-127966-windows-kernel-use-after-free-enables-local-priv-1ee9b1.md)
 - [CVE-2026-127976: Local Privilege Escalation via Windows Kernel Use After Free](high/cve-2026-127976-local-privilege-escalation-via-windows-kernel-us-207e2a.md)
 - [CVE-2026-127983: Use-After-Free Flaw in Windows Kernel Enables Local Privilege Escalation](high/cve-2026-127983-use-after-free-flaw-in-windows-kernel-enables-lo-f17379.md)
