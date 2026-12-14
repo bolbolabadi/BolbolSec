@@ -475,6 +475,7 @@ Vulnerabilities
 - [CVE-2026-141555: Parser/Display Mismatch in lxml-html-clean Enables Click-Free XSS via noscript Comments](medium/cve-2026-141555-parser-display-mismatch-in-lxml-html-clean-enabl-8654de.md)
 - [CVE-2026-141598: CPU exhaustion in wcmatch glob matching](medium/cve-2026-141598-cpu-exhaustion-in-wcmatch-glob-matching-e83e68.md)
 - [CVE-2026-141601: Snarkdown Quadratic Processing Causes Denial of Service](medium/cve-2026-141601-snarkdown-quadratic-processing-causes-denial-of--f10015.md)
+- [CVE-2026-141643: MongoDB aggregation pipeline use-after-free enables authenticated denial of service](medium/cve-2026-141643-mongodb-aggregation-pipeline-use-after-free-enab-68ce69.md)
 - [CVE-2026-141947: Missing Authentication Flaw in Secure SignIn Service Package for DSM Allows Limited File Writes and Denial-of-Service](medium/cve-2026-141947-missing-authentication-flaw-in-secure-signin-ser-66498b.md)
 - [CVE-2026-142048: Authentication Bypass Risk in JetBrains Ktor Before 3.6.2](medium/cve-2026-142048-authentication-bypass-risk-in-jetbrains-ktor-bef-9fe82c.md)
 - [CVE-2026-142049: JetBrains Ktor CIO Engine May Disclose Proxy Credentials](medium/cve-2026-142049-jetbrains-ktor-cio-engine-may-disclose-proxy-cre-cc7ac0.md)
