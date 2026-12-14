@@ -89,6 +89,7 @@ Vulnerabilities
 - [CVE-2026-122771: Windows DHCP Client Local Privilege-Escalation Vulnerability](high/cve-2026-122771-windows-dhcp-client-local-privilege-escalation-v-e76955.md)
 - [CVE-2026-122786: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122786-heap-overflow-in-windows-biometric-service-enabl-4b6ac6.md)
 - [CVE-2026-122787: Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122787-local-privilege-escalation-in-windows-biometric--6f6be3.md)
+- [CVE-2026-122793: Type Confusion Flaw in Windows DNS Opens Path to Remote Code Execution](high/cve-2026-122793-type-confusion-flaw-in-windows-dns-opens-path-to-b96faf.md)
 - [CVE-2026-122798: Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122798-local-privilege-escalation-in-windows-biometric--c94b81.md)
 - [CVE-2026-122801: Local Privilege Escalation Through a Win32K Heap Overflow](high/cve-2026-122801-local-privilege-escalation-through-a-win32k-heap-3ef1a6.md)
 - [CVE-2026-122819: Windows Servicing Stack Link-Following Privilege Escalation](high/cve-2026-122819-windows-servicing-stack-link-following-privilege-d9a9fd.md)
