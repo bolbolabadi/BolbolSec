@@ -46,6 +46,7 @@ Vulnerabilities
 - [CVE-2026-122537: Windows NTFS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122537-windows-ntfs-use-after-free-enables-local-privil-a7decb.md)
 - [CVE-2026-122538: Windows LUAFV Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122538-windows-luafv-use-after-free-enables-local-privi-c803bb.md)
 - [CVE-2026-122539: Heap-Based Buffer Overflow in Windows Console Window Host Enables Local Privilege Escalation](high/cve-2026-122539-heap-based-buffer-overflow-in-windows-console-wi-2fecee.md)
+- [CVE-2026-122547: Local Privilege Escalation via Use-After-Free in Windows Management Instrumentation](high/cve-2026-122547-local-privilege-escalation-via-use-after-free-in-305c02.md)
 - [CVE-2026-122549: Local Privilege Escalation in Microsoft Graphics Component](high/cve-2026-122549-local-privilege-escalation-in-microsoft-graphics-ee2593.md)
 - [CVE-2026-122553: Microsoft Office Uninitialized-Resource Flaw Enables Local Privilege Escalation](high/cve-2026-122553-microsoft-office-uninitialized-resource-flaw-ena-25c0ba.md)
 - [CVE-2026-122580: Heap-Based Buffer Overflow in Windows GDI Enables Local Privilege Escalation](high/cve-2026-122580-heap-based-buffer-overflow-in-windows-gdi-enable-56b686.md)
