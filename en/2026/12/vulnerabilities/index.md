@@ -691,6 +691,7 @@ Vulnerabilities
 - [CVE-2026-145028: Missing Authorization in WWBN AVideo Roku Feed Bypasses Video Password Protection](high/cve-2026-145028-missing-authorization-in-wwbn-avideo-roku-feed-b-1b5c25.md)
 - [CVE-2026-145043: Missing Authorization in Stoatchat Lets Authenticated Users Bypass Server Moderation](high/cve-2026-145043-missing-authorization-in-stoatchat-lets-authenti-846965.md)
 - [CVE-2026-145069: Checkpoint-Sync Flaw Enables Remote Denial of Service in Zebra](high/cve-2026-145069-checkpoint-sync-flaw-enables-remote-denial-of-se-c7743e.md)
+- [CVE-2026-145079: pypdf Memory Exhaustion via Crafted /ASCIIHexDecode Streams](high/cve-2026-145079-pypdf-memory-exhaustion-via-crafted-asciihexdeco-a539ff.md)
 - [CVE-2026-145085: Crafted PDFs Can Trigger Resource Exhaustion in pypdf](high/cve-2026-145085-crafted-pdfs-can-trigger-resource-exhaustion-in--147b6f.md)
 - [CVE-2026-145153: LangChain4j Embedding Store Metadata Filter Injection Affects Five Vector Backends](high/cve-2026-145153-langchain4j-embedding-store-metadata-filter-inje-8136d0.md)
 - [CVE-2026-145173: radare2 RPRJ Files Enable OS Command Injection](high/cve-2026-145173-radare2-rprj-files-enable-os-command-injection-2f6c34.md)
