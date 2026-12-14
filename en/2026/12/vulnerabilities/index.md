@@ -48,6 +48,7 @@ Vulnerabilities
 - [CVE-2026-122585: Local Privilege Escalation via Windows MIDI Service Module Use-After-Free](high/cve-2026-122585-local-privilege-escalation-via-windows-midi-serv-e00a35.md)
 - [CVE-2026-122590: Local Privilege Escalation via Winlogon Use-After-Free](high/cve-2026-122590-local-privilege-escalation-via-winlogon-use-afte-30425d.md)
 - [CVE-2026-122591: Windows exFAT Use-After-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-122591-windows-exfat-use-after-free-vulnerability-enabl-1859d3.md)
+- [CVE-2026-122599: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft 365 Apps](high/cve-2026-122599-high-severity-use-after-free-enables-remote-code-fe0052.md)
 - [CVE-2026-122614: Windows Kernel Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122614-windows-kernel-untrusted-pointer-dereference-ena-b367a5.md)
 - [CVE-2026-122616: Heap-Based Buffer Overflow in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-122616-heap-based-buffer-overflow-in-windows-usb-driver-ac5823.md)
 - [CVE-2026-122622: Network-Reachable Privilege Escalation via Windows Cred SSProvider Use-After-Free](high/cve-2026-122622-network-reachable-privilege-escalation-via-windo-8fb92b.md)
