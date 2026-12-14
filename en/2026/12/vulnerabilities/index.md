@@ -198,6 +198,7 @@ Vulnerabilities
 - [CVE-2026-127961: Windows SMB Client Heap Overflow Enables Remote Privilege Escalation](high/cve-2026-127961-windows-smb-client-heap-overflow-enables-remote--b3740a.md)
 - [CVE-2026-127962: Windows Kernel Race Condition Opens a Local Privilege Escalation Path](high/cve-2026-127962-windows-kernel-race-condition-opens-a-local-priv-c65fd4.md)
 - [CVE-2026-127966: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-127966-windows-kernel-use-after-free-enables-local-priv-1ee9b1.md)
+- [CVE-2026-127971: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-127971-windows-kernel-use-after-free-enables-local-priv-036338.md)
 - [CVE-2026-127972: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-127972-windows-kernel-use-after-free-enables-local-priv-38955b.md)
 - [CVE-2026-127976: Local Privilege Escalation via Windows Kernel Use After Free](high/cve-2026-127976-local-privilege-escalation-via-windows-kernel-us-207e2a.md)
 - [CVE-2026-127980: Windows NFC Class Extension Heap Overflow Enables Privilege Escalation](high/cve-2026-127980-windows-nfc-class-extension-heap-overflow-enable-1aaf3d.md)
