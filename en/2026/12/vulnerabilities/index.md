@@ -914,6 +914,7 @@ Vulnerabilities
 - [CVE-2026-58948: Local Permission Bypass in getAdnRecordsInEf](high/cve-2026-58948-local-permission-bypass-in-getadnrecordsinef-c3221d.md)
 - [CVE-2026-58950: Local Privilege Escalation via Permission-Check Race Condition](high/cve-2026-58950-local-privilege-escalation-via-permission-check-r-ba1926.md)
 - [CVE-2026-58981: Race-Condition Permission Bypass Enables Remote Privilege Escalation](high/cve-2026-58981-race-condition-permission-bypass-enables-remote-p-57020b.md)
+- [CVE-2026-59030: Race Condition in HostEmulationManager.java Enables Local Privilege Escalation](high/cve-2026-59030-race-condition-in-hostemulationmanager-java-enabl-910fcf.md)
 - [CVE-2026-59034: Heap Out-of-Bounds Read Enables Remote Information Disclosure](high/cve-2026-59034-heap-out-of-bounds-read-enables-remote-informatio-294c01.md)
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
 - [CVE-2026-59054: Android InputDispatcher Logic Flaw Enables Local Privilege Escalation](high/cve-2026-59054-android-inputdispatcher-logic-flaw-enables-local--90aa75.md)
