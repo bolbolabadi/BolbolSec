@@ -834,6 +834,7 @@ Vulnerabilities
 - [CVE-2026-129265: NVD Marks Identifier as Unused — No Documented Vulnerability Behind It](informational/cve-2026-129265-nvd-marks-identifier-as-unused-no-documented-vul-5b293b.md)
 - [CVE-2026-129522: mdex FragmentParser quadratic-time DoS affects streamed Markdown](informational/cve-2026-129522-mdex-fragmentparser-quadratic-time-dos-affects-s-4b67f1.md)
 - [CVE-2026-129745: Improper Input Sanitization Enables XSS in GVET Profile Editor](informational/cve-2026-129745-improper-input-sanitization-enables-xss-in-gvet--dd44df.md)
+- [CVE-2026-129828: Apache OFBiz Privilege Flaw Permits Unauthorized Return Adjustments](informational/cve-2026-129828-apache-ofbiz-privilege-flaw-permits-unauthorized-6fbeb1.md)
 - [CVE-2026-134842 Appears in Microsoft Security Portal with No Underlying Vulnerability Record](informational/cve-2026-134842-appears-in-microsoft-security-portal-with-no-und-5c61e1.md)
 - [CVE-2026-135074: Apache OFBiz Checkout Flaw Enables Cross-Account Payment Authorization](informational/cve-2026-135074-apache-ofbiz-checkout-flaw-enables-cross-account-09e71a.md)
 - [CVE-2026-135114 Rejected Upstream: No Samba Vulnerability Confirmed](informational/cve-2026-135114-rejected-upstream-no-samba-vulnerability-confirm-e23ea7.md)
