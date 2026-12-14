@@ -50,6 +50,7 @@ Vulnerabilities
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
 - [CVE-2026-126511: Heap Overflow in Windows Workstation Service Enables Local Privilege Escalation to SYSTEM](high/cve-2026-126511-heap-overflow-in-windows-workstation-service-ena-bb7a47.md)
 - [CVE-2026-126514: Race Condition in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-126514-race-condition-in-windows-update-stack-enables-l-d3f6ed.md)
+- [CVE-2026-127931: Local Privilege Escalation via Race Condition in the Windows MIDI Service Module](high/cve-2026-127931-local-privilege-escalation-via-race-condition-in-dabbc3.md)
 - [CVE-2026-127936: Untrusted Pointer Dereference in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-127936-untrusted-pointer-dereference-in-windows-ntfs-en-73b670.md)
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
 - [CVE-2026-127961: Windows SMB Client Heap Overflow Enables Remote Privilege Escalation](high/cve-2026-127961-windows-smb-client-heap-overflow-enables-remote--b3740a.md)
