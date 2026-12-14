@@ -553,6 +553,7 @@
 - [CVE-2026-143580؛ نوشتن پس از آزاد‌شدن حافظه در زیرسامانه TLS هسته Linux](high/cve-2026-143580-tls-linux-feaadc.md)
 - [CVE-2026-143584؛ نقص پاک‌سازی پین در iommufd هسته Linux](high/cve-2026-143584-iommufd-linux-a50248.md)
 - [CVE-2026-143632؛ اعتبارسنجی ناقص فرمان‌های گرافیکی در drm/vmwgfx](high/cve-2026-143632-drm-vmwgfx-9a48dd.md)
+- [CVE-2026-143647؛ اشکال هم‌زمانی در مهاجرت حافظه AMD KFD](high/cve-2026-143647-amd-kfd-c40113.md)
 - [CVE-2026-143650؛ نقص چرخه عمر بافر در بازیابی CRIU در درایور AMD KFD](high/cve-2026-143650-criu-amd-kfd-c32bd0.md)
 - [CVE-2026-143724؛ اشغال دوبارهٔ DMA در درایور صوتی fsl_asrc_m2m](high/cve-2026-143724-dma-fsl-asrc-m2m-d3e4a8.md)
 - [CVE-2026-143725؛ اشاره به حافظه آزاد‌شده در درایور صوتی fsl_easrc لینوکس](high/cve-2026-143725-fsl-easrc-89e113.md)
