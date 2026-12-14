@@ -7,6 +7,7 @@ Vulnerabilities
 - [AI Agents Helped Exploit a MONAI Label Zero-Day, According to Threat Report](high/ai-agents-helped-exploit-a-monai-label-zero-day-according-to-thr-a9dd57.md)
 - [CVE-2026-114938: OpenAI and Cisco introduce Shirudo for temporary Linux exploit mitigation](high/cve-2026-114938-openai-and-cisco-introduce-shirudo-for-temporary-93cdd3.md)
 - [CVE-2026-121756: Parallels Desktop CSHAShellExt Flaw Enables Guest-to-Host Privilege Escalation](high/cve-2026-121756-parallels-desktop-cshashellext-flaw-enables-gues-3d643e.md)
+- [CVE-2026-131817: ChargePoint Home Flex `wpa_passphrase` Command Injection Enables Root-Level RCE](high/cve-2026-131817-chargepoint-home-flex-wpa-passphrase-command-inj-67b41c.md)
 - [CVE-2026-136422: Soda PDF Desktop PDF Parsing Memory Corruption Could Enable Remote Code Execution](high/cve-2026-136422-soda-pdf-desktop-pdf-parsing-memory-corruption-c-ad70d8.md)
 - [CVE-2026-136440: Improper Permissions in pip Configuration Files Enable Local Privilege Escalation](high/cve-2026-136440-improper-permissions-in-pip-configuration-files--38b250.md)
 - [CVE-2026-136539: LiteLLM Pass-Through Endpoint Code Injection Enables Authenticated RCE](high/cve-2026-136539-litellm-pass-through-endpoint-code-injection-ena-06722a.md)
