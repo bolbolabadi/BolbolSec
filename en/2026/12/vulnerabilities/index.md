@@ -185,6 +185,7 @@ Vulnerabilities
 - [CVE-2026-140215: Acrobat Reader Uncontrolled Search Path Element Enables Code Execution](high/cve-2026-140215-acrobat-reader-uncontrolled-search-path-element--357755.md)
 - [CVE-2026-140229: node-tar decompression flaw enables memory-exhaustion denial of service](high/cve-2026-140229-node-tar-decompression-flaw-enables-memory-exhau-e3e579.md)
 - [CVE-2026-140230: Crafted tar archives can exhaust Node.js heap via node-tar](high/cve-2026-140230-crafted-tar-archives-can-exhaust-node-js-heap-vi-c238ab.md)
+- [CVE-2026-140233: isaacs node-tar Archive-Filter Bypass During Repacking](high/cve-2026-140233-isaacs-node-tar-archive-filter-bypass-during-rep-94f175.md)
 - [CVE-2026-140245: Silent Symlink Escape in isaacs node-tar via Trailing '/.' Entries](high/cve-2026-140245-silent-symlink-escape-in-isaacs-node-tar-via-tra-3130c3.md)
 - [CVE-2026-140247: node-tar Path Traversal Can Escape the Extraction Directory](high/cve-2026-140247-node-tar-path-traversal-can-escape-the-extractio-bc2d17.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
