@@ -346,6 +346,7 @@ Vulnerabilities
 - [CVE-2026-138947: Linux NTFS3 Integer Overflow Causes Out-of-Bounds Read](medium/cve-2026-138947-linux-ntfs3-integer-overflow-causes-out-of-bound-0adf20.md)
 - [CVE-2026-139411: Linux Comedi Parallel-Port Driver IRQ Validation Flaw](medium/cve-2026-139411-linux-comedi-parallel-port-driver-irq-validation-6333d8.md)
 - [CVE-2026-139419: Linux Kernel TPMI Driver Local Kernel Crash](medium/cve-2026-139419-linux-kernel-tpmi-driver-local-kernel-crash-363302.md)
+- [CVE-2026-139437: Linux Kernel Block-Device Direct I/O Write Fallback Races with BLKBSZSET, Crashing the Kernel](medium/cve-2026-139437-linux-kernel-block-device-direct-i-o-write-fallb-47b3d6.md)
 - [CVE-2026-139566: Out-of-Bounds Heap Access in Linux Kernel ice Driver via SR-IOV VF Queue Reconfiguration](medium/cve-2026-139566-out-of-bounds-heap-access-in-linux-kernel-ice-dr-893080.md)
 - [CVE-2026-139857: Cross-Site Scripting in Dromara Jpom Web Console With Public Exploit](medium/cve-2026-139857-cross-site-scripting-in-dromara-jpom-web-console-c9f653.md)
 - [CVE-2026-139865: Kibana Missing Authorization Can Expose Data Stream Logs](medium/cve-2026-139865-kibana-missing-authorization-can-expose-data-str-17fdd5.md)
