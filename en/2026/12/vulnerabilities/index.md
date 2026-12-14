@@ -76,6 +76,7 @@ Vulnerabilities
 - [CVE-2026-127936: Untrusted Pointer Dereference in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-127936-untrusted-pointer-dereference-in-windows-ntfs-en-73b670.md)
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
 - [CVE-2026-127961: Windows SMB Client Heap Overflow Enables Remote Privilege Escalation](high/cve-2026-127961-windows-smb-client-heap-overflow-enables-remote--b3740a.md)
+- [CVE-2026-127966: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-127966-windows-kernel-use-after-free-enables-local-priv-1ee9b1.md)
 - [CVE-2026-127984: Type Confusion in Windows Remote Desktop Services Enables Network Privilege Escalation](high/cve-2026-127984-type-confusion-in-windows-remote-desktop-service-69cff4.md)
 - [CVE-2026-127990: Local Privilege Escalation via Windows Kernel Use After Free](high/cve-2026-127990-local-privilege-escalation-via-windows-kernel-us-c215fc.md)
 - [CVE-2026-127997: Windows Kernel Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-127997-windows-kernel-double-free-vulnerability-enables-589fd7.md)
