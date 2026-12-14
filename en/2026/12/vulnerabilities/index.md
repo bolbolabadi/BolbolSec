@@ -513,6 +513,7 @@ Vulnerabilities
 - [CVE-2026-143718: Linux Kernel bpf_fastcall Rewrite Breaks Verifier Stack Assumptions](high/cve-2026-143718-linux-kernel-bpf-fastcall-rewrite-breaks-verifie-b591b9.md)
 - [CVE-2026-143725: Linux Kernel Freescale EASRC Driver Contains a Kernel Use-After-Free](high/cve-2026-143725-linux-kernel-freescale-easrc-driver-contains-a-k-646c10.md)
 - [CVE-2026-143726: Use-After-Free in Linux Kernel fsl_asrc ASoC Driver Threatens NXP i.MX Systems](high/cve-2026-143726-use-after-free-in-linux-kernel-fsl-asrc-asoc-dri-44ee06.md)
+- [CVE-2026-143727: Linux ASoC fsl_asrc_m2m Out-of-Bounds Write](high/cve-2026-143727-linux-asoc-fsl-asrc-m2m-out-of-bounds-write-10aa76.md)
 - [CVE-2026-143741: Linux mlx5 DR Failure Handling Causes Kernel Heap Corruption](high/cve-2026-143741-linux-mlx5-dr-failure-handling-causes-kernel-hea-0f1a62.md)
 - [CVE-2026-143757: Linux bcm4908_enet TX-ring flaw can stall router traffic](high/cve-2026-143757-linux-bcm4908-enet-tx-ring-flaw-can-stall-router-c13578.md)
 - [CVE-2026-143777: Linux Kernel Bluetooth SMP Link-Key Race Condition](high/cve-2026-143777-linux-kernel-bluetooth-smp-link-key-race-conditi-bdc06d.md)
