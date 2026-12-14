@@ -130,6 +130,7 @@ Vulnerabilities
 - [CVE-2026-125092: Kong Gateway route confusion can bypass path-based access controls](high/cve-2026-125092-kong-gateway-route-confusion-can-bypass-path-bas-2b6f89.md)
 - [CVE-2026-125141: TOCTOU Race Condition Enables Local Privilege Escalation in Windows Graphics Kernel](high/cve-2026-125141-toctou-race-condition-enables-local-privilege-es-0c1c43.md)
 - [CVE-2026-125145: Heap Overflow in Windows Media Foundation Creates a Network-Delivered Code Execution Risk](high/cve-2026-125145-heap-overflow-in-windows-media-foundation-create-a7172e.md)
+- [CVE-2026-125156: Network-Triggered Heap Overflow in Microsoft 365 Apps Excel](high/cve-2026-125156-network-triggered-heap-overflow-in-microsoft-365-5c27e0.md)
 - [CVE-2026-125458: Local Privilege Escalation via Windows NetBIOS Use After Free](high/cve-2026-125458-local-privilege-escalation-via-windows-netbios-u-185c8a.md)
 - [CVE-2026-125464: Unauthenticated Heap Overflow in Windows Performance Counters Opens Remote Code Execution Path](high/cve-2026-125464-unauthenticated-heap-overflow-in-windows-perform-42d367.md)
 - [CVE-2026-125471: Windows WMI Heap Overflow Enables Local Privilege Escalation](high/cve-2026-125471-windows-wmi-heap-overflow-enables-local-privileg-4feb4a.md)
