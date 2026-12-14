@@ -71,6 +71,7 @@ Vulnerabilities
 - [CVE-2026-122632: High-Severity Privilege Escalation Flaw Disclosed in Console Window Host](high/cve-2026-122632-high-severity-privilege-escalation-flaw-disclose-387292.md)
 - [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
 - [CVE-2026-122642: Heap Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122642-heap-overflow-enables-local-privilege-escalation-7f73a7.md)
+- [CVE-2026-122643: Local Privilege Escalation via Link Following in Windows Connected User Experiences and Telemetry](high/cve-2026-122643-local-privilege-escalation-via-link-following-in-a970cb.md)
 - [CVE-2026-122645: Local Privilege Escalation in Microsoft Graphics Component](high/cve-2026-122645-local-privilege-escalation-in-microsoft-graphics-be4359.md)
 - [CVE-2026-122649: Local Code Execution Risk in Windows Wired AutoConfig Service](high/cve-2026-122649-local-code-execution-risk-in-windows-wired-autoc-f987e8.md)
 - [CVE-2026-122682: Windows Web Platform Storage Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122682-windows-web-platform-storage-use-after-free-enab-3136d1.md)
