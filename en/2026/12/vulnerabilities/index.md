@@ -411,6 +411,7 @@ Vulnerabilities
 - [CVE-2026-141577: Local Code Execution via Microsoft Graphics Component Heap Overflow](high/cve-2026-141577-local-code-execution-via-microsoft-graphics-comp-d06256.md)
 - [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
 - [CVE-2026-141579: Local Code Execution Risk in Microsoft Graphics Component](high/cve-2026-141579-local-code-execution-risk-in-microsoft-graphics--6c691c.md)
+- [CVE-2026-141580: Untrusted Pointer Dereference in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141580-untrusted-pointer-dereference-in-microsoft-graph-9925be.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141586: Network-Based Double-Free Vulnerability in Microsoft Office Excel](high/cve-2026-141586-network-based-double-free-vulnerability-in-micro-982a9d.md)
 - [CVE-2026-141622: MongoDB Server Diagnostic Output Can Expose Authentication Material](high/cve-2026-141622-mongodb-server-diagnostic-output-can-expose-auth-337aef.md)
