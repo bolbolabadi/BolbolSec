@@ -221,6 +221,7 @@ Vulnerabilities
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
 - [CVE-2026-130620: Object Injection Flaw Affects Zephyr Project Manager Before 3.3.300](high/cve-2026-130620-object-injection-flaw-affects-zephyr-project-man-45ea92.md)
 - [CVE-2026-131659: Microsoft Office Word Use-After-Free Enables Local Code Execution](high/cve-2026-131659-microsoft-office-word-use-after-free-enables-loc-43adf8.md)
+- [CVE-2026-131662: High-Severity Out-of-Bounds Read in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-131662-high-severity-out-of-bounds-read-in-microsoft-of-97d093.md)
 - [CVE-2026-131670: Windows Graphics Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-131670-windows-graphics-kernel-heap-overflow-enables-lo-00da57.md)
 - [CVE-2026-131679: Windows Print Spooler Local Privilege Escalation](high/cve-2026-131679-windows-print-spooler-local-privilege-escalation-68707a.md)
 - [CVE-2026-131681: Local Privilege Escalation via Use-After-Free in QWAVE](high/cve-2026-131681-local-privilege-escalation-via-use-after-free-in-be3c61.md)
