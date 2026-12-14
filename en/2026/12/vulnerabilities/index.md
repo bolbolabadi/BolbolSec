@@ -431,6 +431,7 @@ Vulnerabilities
 - [CVE-2026-141566: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-141566-local-privilege-escalation-via-use-after-free-in-81dedf.md)
 - [CVE-2026-141571: SharePoint Deserialization Flaw Enables Authenticated Remote Code Execution](high/cve-2026-141571-sharepoint-deserialization-flaw-enables-authenti-97c3fb.md)
 - [CVE-2026-141574: Use-After-Free in Microsoft Office Enables Local Privilege Escalation](high/cve-2026-141574-use-after-free-in-microsoft-office-enables-local-a46e03.md)
+- [CVE-2026-141575: Local Code Execution Vulnerability in Microsoft Graphics Component](high/cve-2026-141575-local-code-execution-vulnerability-in-microsoft--41d8c6.md)
 - [CVE-2026-141576: Local Code Execution Risk in Microsoft Graphics Component](high/cve-2026-141576-local-code-execution-risk-in-microsoft-graphics--160132.md)
 - [CVE-2026-141577: Local Code Execution via Microsoft Graphics Component Heap Overflow](high/cve-2026-141577-local-code-execution-via-microsoft-graphics-comp-d06256.md)
 - [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
