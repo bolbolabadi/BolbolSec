@@ -451,6 +451,7 @@ Vulnerabilities
 - [CVE-2026-149830: Uncontrolled Search Path in Kima Results Loader Enables Code Execution via Crafted Archives](high/cve-2026-149830-uncontrolled-search-path-in-kima-results-loader--111440.md)
 - [CVE-2026-149833: Prompt Injection Bypasses gptme Shell Tool Auto-Approval](high/cve-2026-149833-prompt-injection-bypasses-gptme-shell-tool-auto--562d14.md)
 - [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
+- [CVE-2026-150505: Cockpit CMS Unrestricted File Upload Enables Authenticated Code Execution](high/cve-2026-150505-cockpit-cms-unrestricted-file-upload-enables-aut-16e78a.md)
 - [CVE-2026-150602: Malicious `.npmrc` Files Can Hijack nvm Operations in Untrusted Project Directories](high/cve-2026-150602-malicious-npmrc-files-can-hijack-nvm-operations--b09ccd.md)
 - [CVE-2026-150603: nvm Archive Substitution Race Allows Malicious Node.js Runtime Installation](high/cve-2026-150603-nvm-archive-substitution-race-allows-malicious-n-adecae.md)
 - [CVE-2026-150674: better-auth emailOTP Flaw Enables Password-Reset Account Takeover](high/cve-2026-150674-better-auth-emailotp-flaw-enables-password-reset-6d4a47.md)
