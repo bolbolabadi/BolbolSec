@@ -57,6 +57,7 @@
 - [CVE-2026-122819؛ مسیر اعتماد شکسته در Servicing Stack Updates و خطر ارتقای امتیازات محلی](high/cve-2026-122819-servicing-stack-updates-78fc50.md)
 - [CVE-2026-122839؛ سرریز بافر مبتنی بر heap در Microsoft Graphics Component](high/cve-2026-122839-heap-microsoft-graphics-component-9a27ea.md)
 - [CVE-2026-122840؛ تحلیل آسیب‌پذیری استفاده پس از آزادسازی در Windows Win32K](high/cve-2026-122840-windows-win32k-f25b88.md)
+- [CVE-2026-122843 — سرریز بافر مبتنی بر heap در Windows Remote Procedure Call و مسیر ارتقای امتیازات محلی](high/cve-2026-122843-heap-windows-remote-procedure-call-176a54.md)
 - [CVE-2026-122846؛ مسیر محلی ارتقای امتیازات در Windows User Manager Service](high/cve-2026-122846-windows-user-manager-service-f6f934.md)
 - [CVE-2026-122849؛ تحلیل آسیب‌پذیری استفاده پس از آزادسازی در هسته ویندوز](high/cve-2026-122849-8dcdcc.md)
 - [CVE-2026-122853؛ ارتقای امتیازات محلی در سیستم فایل exFAT ویندوز](high/cve-2026-122853-exfat-a52718.md)
