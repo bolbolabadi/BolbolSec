@@ -247,6 +247,7 @@ Vulnerabilities
 - [CVE-2026-136572: ASP.NET Core Resource Exhaustion Enables Remote Denial of Service](high/cve-2026-136572-asp-net-core-resource-exhaustion-enables-remote--f8e243.md)
 - [CVE-2026-136573: Local Privilege Escalation Risk in Microsoft Visual Studio](high/cve-2026-136573-local-privilege-escalation-risk-in-microsoft-vis-248054.md)
 - [CVE-2026-136574: Local Privilege Escalation Risk in Microsoft Visual Studio](high/cve-2026-136574-local-privilege-escalation-risk-in-microsoft-vis-aeeca8.md)
+- [CVE-2026-136575: TOCTOU Race Condition in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-136575-toctou-race-condition-in-microsoft-visual-studio-c97431.md)
 - [CVE-2026-136582: Improper Access Control in Windows Installer Enables Local Privilege Escalation](high/cve-2026-136582-improper-access-control-in-windows-installer-ena-675bea.md)
 - [CVE-2026-136612: Kiali Tracing Check Endpoint Enables SSRF and Credential Exfiltration](high/cve-2026-136612-kiali-tracing-check-endpoint-enables-ssrf-and-cr-1a6c45.md)
 - [CVE-2026-136959: Untrusted CocoaPods Git Submodules Enable Code Execution in Nexus Repository 3](high/cve-2026-136959-untrusted-cocoapods-git-submodules-enable-code-e-c1d397.md)
