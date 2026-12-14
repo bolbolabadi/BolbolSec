@@ -445,6 +445,7 @@
 - [CVE-2026-134121؛ اجرای کد از راه دور در SQL Server با امتیاز CVSS 8.8](high/cve-2026-134121-sql-server-cvss-8-8-dae437.md)
 - [CVE-2026-134137؛ اجرای کد از راه دور در SQL Server با Type Confusion](high/cve-2026-134137-sql-server-type-confusion-59e81d.md)
 - [CVE-2026-134139؛ تزریق SQL محلی در SQL Server و خطر ارتقای امتیازات](high/cve-2026-134139-sql-sql-server-5cb164.md)
+- [CVE-2026-134140؛ تزریق SQL در Microsoft SQL Server و مسیر ارتقای امتیازات](high/cve-2026-134140-sql-microsoft-sql-server-8013b5.md)
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
 - [CVE-2026-135304: سرریز بافر مبتنی بر heap در Windows iSCSI و ارتقای امتیازات محلی](high/cve-2026-135304-heap-windows-iscsi-38e3e0.md)
 - [CVE-2026-135308؛ سرریز بافر هیپ در هسته ویندوز و مسیر ارتقای امتیاز محلی](high/cve-2026-135308-844b5a.md)
