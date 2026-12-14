@@ -349,6 +349,7 @@ Vulnerabilities
 - [CVE-2026-143580: Concurrent teardown flaw enables use-after-free write in Linux kernel net/tls](high/cve-2026-143580-concurrent-teardown-flaw-enables-use-after-free--c4b896.md)
 - [CVE-2026-143584: Linux Kernel iommufd Memfd Folio Pin Cleanup Defects Allow Reference-Count Corruption](high/cve-2026-143584-linux-kernel-iommufd-memfd-folio-pin-cleanup-def-228aac.md)
 - [CVE-2026-143598: Linux Kernel virtio GPIO Driver Fixes Slab Out-of-Bounds Read During Device Probe](high/cve-2026-143598-linux-kernel-virtio-gpio-driver-fixes-slab-out-o-4e9318.md)
+- [CVE-2026-143633: Linux vmwgfx Out-of-Bounds Write in Backup Command Processing](high/cve-2026-143633-linux-vmwgfx-out-of-bounds-write-in-backup-comma-4f04f1.md)
 - [CVE-2026-143646: Linux Kernel amdkfd Flawed SVM Range Split Leaves DMA Arrays Inconsistent, Causing Out-of-Bounds Read](high/cve-2026-143646-linux-kernel-amdkfd-flawed-svm-range-split-leave-271ef6.md)
 - [CVE-2026-143647: Linux AMD GPU SVM Migration Race Can Trigger Kernel Crashes](high/cve-2026-143647-linux-amd-gpu-svm-migration-race-can-trigger-ker-7120b5.md)
 - [CVE-2026-143650: Linux amdkfd CRIU Queue Restore Flaw Risks Kernel Memory Corruption](high/cve-2026-143650-linux-amdkfd-criu-queue-restore-flaw-risks-kerne-fc0eb1.md)
