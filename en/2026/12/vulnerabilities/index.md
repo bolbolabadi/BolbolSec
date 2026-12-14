@@ -1004,6 +1004,7 @@ Vulnerabilities
 - [CVE-2026-148948: Missing Authentication in C-COM iNetVu 7715 Exposes Unauthenticated Antenna and RF Control](critical/cve-2026-148948-missing-authentication-in-c-com-inetvu-7715-expo-f6b3bb.md)
 - [CVE-2026-57591: Authenticated Command Injection in HikCentral Professional ISAPI](critical/cve-2026-57591-authenticated-command-injection-in-hikcentral-pro-2bfe56.md)
 - [CVE-2026-58831: Critical Use-After-Free Flaw Raises Concern Over Remote Privilege Escalation](critical/cve-2026-58831-critical-use-after-free-flaw-raises-concern-over--162b75.md)
+- [CVE-2026-59411: Spring Boot Actuator Security Disabled on Cloud Foundry](critical/cve-2026-59411-spring-boot-actuator-security-disabled-on-cloud-f-054ec3.md)
 - [CVE-2026-59414: Trailing-Slash Mismatch Can Bypass Path Security Rules](critical/cve-2026-59414-trailing-slash-mismatch-can-bypass-path-security--ebf2e4.md)
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
