@@ -922,6 +922,7 @@ Vulnerabilities
 - [CVE-2026-59433: Unauthenticated Eureka Dashboard Exposure Can Disclose Peer Credentials](high/cve-2026-59433-unauthenticated-eureka-dashboard-exposure-can-dis-e79a08.md)
 - [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-66128: Spoofed Powerline Management Messages Can Disrupt Network Availability](high/cve-2026-66128-spoofed-powerline-management-messages-can-disrupt-a42f03.md)
+- [CVE-2026-68602: Race Condition in WLAN Subsystem Enables Local Privilege Escalation](high/cve-2026-68602-race-condition-in-wlan-subsystem-enables-local-pr-faded5.md)
 - [CVE-2026-68609: Local Privilege Escalation via Out-of-Bounds Write in wlan](high/cve-2026-68609-local-privilege-escalation-via-out-of-bounds-writ-153c00.md)
 - [CVE-2026-68612: Out-of-Bounds Write in Modem Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68612-out-of-bounds-write-in-modem-enables-remote-privi-536e65.md)
 - [CVE-2026-68618: Modem Out-of-Bounds Write Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68618-modem-out-of-bounds-write-enables-remote-privileg-f70a06.md)
