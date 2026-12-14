@@ -708,6 +708,7 @@
 - [آسیب‌پذیری تزریق کد در Visual Studio Code با شناسه CVE-2026-139931](high/visual-studio-code-cve-2026-139931-efa3aa.md)
 - [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122706](high/windows-autopilot-cve-2026-122706-7c5208.md)
 - [ارتقای امتیازات محلی در Windows Biometric Service با CVE-2026-122910](high/windows-biometric-service-cve-2026-122910-1d37e6.md)
+- [ارتقای امتیازات محلی در Windows Biometric Service با CVE-2026-122947](high/windows-biometric-service-cve-2026-122947-c7c3dc.md)
 - [ارتقای امتیازات محلی در Windows Graphics Kernel با CVE-2026-122714](high/windows-graphics-kernel-cve-2026-122714-ef11c8.md)
 - [ارتقای امتیازات محلی در Windows Hyper-V با CVE-2026-125601](high/windows-hyper-v-cve-2026-125601-003cff.md)
 - [ارتقای امتیازات محلی در Windows Installer با CVE-2026-136582](high/windows-installer-cve-2026-136582-defaa9.md)
