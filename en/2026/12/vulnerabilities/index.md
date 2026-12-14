@@ -449,6 +449,7 @@ Vulnerabilities
 - [CVE-2026-141886: V8 Type Confusion in Chromium-Based Browsers Enables Sandbox-Level Code Execution](high/cve-2026-141886-v8-type-confusion-in-chromium-based-browsers-ena-9d1728.md)
 - [CVE-2026-141888: High-Severity Use-After-Free in Chrome ServiceWorker Enables In-Sandbox Code Execution](high/cve-2026-141888-high-severity-use-after-free-in-chrome-servicewo-169ec7.md)
 - [CVE-2026-141893: High-Severity Race Condition in Chromium's Dawn Component Enables Sandbox Escape](high/cve-2026-141893-high-severity-race-condition-in-chromium-s-dawn--2745dc.md)
+- [CVE-2026-141897: High-Severity Use-After-Free in Chromium 'Encrypted' Component Threatens Microsoft Edge Users](high/cve-2026-141897-high-severity-use-after-free-in-chromium-encrypt-0106d2.md)
 - [CVE-2026-141899: High-Severity Chrome Autofill Buffer Overflow Enables Sandbox Escape](high/cve-2026-141899-high-severity-chrome-autofill-buffer-overflow-en-e839fa.md)
 - [CVE-2026-141902: V8 Use-After-Free Enables Renderer Code Execution in Chrome](high/cve-2026-141902-v8-use-after-free-enables-renderer-code-executio-5c8c56.md)
 - [CVE-2026-141905: Chrome V8 Race Condition in Microsoft Chromium Allows Sandbox Code Execution After Renderer Compromise](high/cve-2026-141905-chrome-v8-race-condition-in-microsoft-chromium-a-096977.md)
