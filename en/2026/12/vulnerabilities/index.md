@@ -205,6 +205,7 @@ Vulnerabilities
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129191: Remote Code Execution Vulnerability in Microsoft Office Word](high/cve-2026-129191-remote-code-execution-vulnerability-in-microsoft-a4df55.md)
 - [CVE-2026-129204: Authenticated Deserialization Flaw Enables SharePoint Privilege Escalation](high/cve-2026-129204-authenticated-deserialization-flaw-enables-share-3ecb0c.md)
+- [CVE-2026-129205: Double-Free Vulnerability in Microsoft Office Word Enables Network-Based Code Execution](high/cve-2026-129205-double-free-vulnerability-in-microsoft-office-wo-cd9b3c.md)
 - [CVE-2026-129207: Stack-Based Buffer Overflow Reported in Microsoft Office Word](high/cve-2026-129207-stack-based-buffer-overflow-reported-in-microsof-3d89dd.md)
 - [CVE-2026-129208: Remote Code Execution Risk in Microsoft 365 Apps](high/cve-2026-129208-remote-code-execution-risk-in-microsoft-365-apps-a9ee02.md)
 - [CVE-2026-129209: High-Severity Use-After-Free in Microsoft Office Excel](high/cve-2026-129209-high-severity-use-after-free-in-microsoft-office-9a9dab.md)
