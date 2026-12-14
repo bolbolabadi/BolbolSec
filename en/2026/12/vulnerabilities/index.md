@@ -525,6 +525,7 @@ Vulnerabilities
 - [CVE-2026-143661: Linux DRM Scheduler FIFO Race Leaves a Use-After-Free](high/cve-2026-143661-linux-drm-scheduler-fifo-race-leaves-a-use-after-a3b737.md)
 - [CVE-2026-143669: Linux Kernel BPF Task-Work Flaw Can Cause CPU Spins and Kernel Use-After-Free](high/cve-2026-143669-linux-kernel-bpf-task-work-flaw-can-cause-cpu-sp-62846a.md)
 - [CVE-2026-143718: Linux Kernel bpf_fastcall Rewrite Breaks Verifier Stack Assumptions](high/cve-2026-143718-linux-kernel-bpf-fastcall-rewrite-breaks-verifie-b591b9.md)
+- [CVE-2026-143724: Linux Kernel ASoC fsl_asrc_m2m Double-Free and Stale DMA State](high/cve-2026-143724-linux-kernel-asoc-fsl-asrc-m2m-double-free-and-s-d04e73.md)
 - [CVE-2026-143725: Linux Kernel Freescale EASRC Driver Contains a Kernel Use-After-Free](high/cve-2026-143725-linux-kernel-freescale-easrc-driver-contains-a-k-646c10.md)
 - [CVE-2026-143726: Use-After-Free in Linux Kernel fsl_asrc ASoC Driver Threatens NXP i.MX Systems](high/cve-2026-143726-use-after-free-in-linux-kernel-fsl-asrc-asoc-dri-44ee06.md)
 - [CVE-2026-143727: Linux ASoC fsl_asrc_m2m Out-of-Bounds Write](high/cve-2026-143727-linux-asoc-fsl-asrc-m2m-out-of-bounds-write-10aa76.md)
