@@ -1070,6 +1070,7 @@ Vulnerabilities
 - [CVE-2026-140084: Authorization Bypass in Canonical LXD Resource-Creation Endpoints (5.21.0–5.21.9)](critical/cve-2026-140084-authorization-bypass-in-canonical-lxd-resource-c-92091a.md)
 - [CVE-2026-140094: OpenShift TemplateInstance Group Forging Flaw Enables Cluster-Admin Privilege Escalation](critical/cve-2026-140094-openshift-templateinstance-group-forging-flaw-en-a329c7.md)
 - [CVE-2026-141687: Critical Chrome SVG Use-After-Free Enables Sandbox Code Execution](critical/cve-2026-141687-critical-chrome-svg-use-after-free-enables-sandb-713433.md)
+- [CVE-2026-141711: Critical Chrome Navigation Use-After-Free Enables Sandbox Escape](critical/cve-2026-141711-critical-chrome-navigation-use-after-free-enable-0a1093.md)
 - [CVE-2026-141722: Critical Chrome Preload Use-After-Free Enables Sandbox Escape](critical/cve-2026-141722-critical-chrome-preload-use-after-free-enables-s-8061d1.md)
 - [CVE-2026-141741: Critical Out-of-Bounds Write in Chromium Tint Enables Sandbox Escape](critical/cve-2026-141741-critical-out-of-bounds-write-in-chromium-tint-en-98fd24.md)
 - [CVE-2026-141766: Use-After-Free in Google Chrome Enables Remote Code Execution](critical/cve-2026-141766-use-after-free-in-google-chrome-enables-remote-c-c13445.md)
