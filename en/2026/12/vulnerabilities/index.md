@@ -120,6 +120,7 @@ Vulnerabilities
 - [CVE-2026-127268: Kendo UI for jQuery XSS Remains Unfixed in TabStrip, Menu, and PanelBar](high/cve-2026-127268-kendo-ui-for-jquery-xss-remains-unfixed-in-tabst-5d2355.md)
 - [CVE-2026-127931: Local Privilege Escalation via Race Condition in the Windows MIDI Service Module](high/cve-2026-127931-local-privilege-escalation-via-race-condition-in-dabbc3.md)
 - [CVE-2026-127936: Untrusted Pointer Dereference in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-127936-untrusted-pointer-dereference-in-windows-ntfs-en-73b670.md)
+- [CVE-2026-127939: Invalid Pointer Release in Windows Kernel Enables Local Privilege Escalation](high/cve-2026-127939-invalid-pointer-release-in-windows-kernel-enable-833fde.md)
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
 - [CVE-2026-127961: Windows SMB Client Heap Overflow Enables Remote Privilege Escalation](high/cve-2026-127961-windows-smb-client-heap-overflow-enables-remote--b3740a.md)
 - [CVE-2026-127966: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-127966-windows-kernel-use-after-free-enables-local-priv-1ee9b1.md)
