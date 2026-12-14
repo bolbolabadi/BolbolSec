@@ -95,6 +95,7 @@
 - [CVE-2026-122771؛ ارتقای امتیازات محلی در Windows DHCP Client](high/cve-2026-122771-windows-dhcp-client-2b444d.md)
 - [CVE-2026-122786: سرریز بافر مبتنی بر heap در Windows Biometric Service و خطر ارتقای امتیازات محلی](high/cve-2026-122786-heap-windows-biometric-service-e1322b.md)
 - [CVE-2026-122787؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122787-windows-biometric-service-02f185.md)
+- [CVE-2026-122793؛ type confusion در Windows DNS با امکان اجرای کد از راه دور](high/cve-2026-122793-type-confusion-windows-dns-3c2937.md)
 - [CVE-2026-122798؛ ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122798-windows-biometric-service-ca3c51.md)
 - [CVE-2026-122801؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیاز محلی](high/cve-2026-122801-heap-windows-win32k-c3fa9e.md)
 - [CVE-2026-122819؛ مسیر اعتماد شکسته در Servicing Stack Updates و خطر ارتقای امتیازات محلی](high/cve-2026-122819-servicing-stack-updates-78fc50.md)
