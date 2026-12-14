@@ -156,6 +156,7 @@ Vulnerabilities
 - [CVE-2026-130298: Use-After-Free Flaw in Windows NAT Enables Privilege Escalation Over Adjacent Networks](high/cve-2026-130298-use-after-free-flaw-in-windows-nat-enables-privi-d8d84a.md)
 - [CVE-2026-130316: Out-of-Bounds Read in Microsoft Office Word Enables Local Code Execution](high/cve-2026-130316-out-of-bounds-read-in-microsoft-office-word-enab-ae8479.md)
 - [CVE-2026-130325: Stored XSS Flaw in WPML Multilingual & Multicurrency for WooCommerce Plugin](high/cve-2026-130325-stored-xss-flaw-in-wpml-multilingual-multicurren-0e122b.md)
+- [CVE-2026-131670: Windows Graphics Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-131670-windows-graphics-kernel-heap-overflow-enables-lo-00da57.md)
 - [CVE-2026-131679: Windows Print Spooler Local Privilege Escalation](high/cve-2026-131679-windows-print-spooler-local-privilege-escalation-68707a.md)
 - [CVE-2026-131681: Local Privilege Escalation via Use-After-Free in QWAVE](high/cve-2026-131681-local-privilege-escalation-via-use-after-free-in-be3c61.md)
 - [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-2f892a.md)
