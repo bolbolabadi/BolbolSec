@@ -269,6 +269,7 @@ Vulnerabilities
 - [CVE-2026-141733: High-Severity V8 Buffer Overflow in Google Chrome](high/cve-2026-141733-high-severity-v8-buffer-overflow-in-google-chrom-227295.md)
 - [CVE-2026-141738: Chrome ANGLE Use-After-Free Enables Sandbox Escape](high/cve-2026-141738-chrome-angle-use-after-free-enables-sandbox-esca-0f3abd.md)
 - [CVE-2026-141758: Blink Use-After-Free Enables Sandbox-Level Code Execution in Google Chrome](high/cve-2026-141758-blink-use-after-free-enables-sandbox-level-code--116ae8.md)
+- [CVE-2026-141759: Chrome Skia Buffer Overflow Enables Sandbox-Level Code Execution After Renderer Compromise](high/cve-2026-141759-chrome-skia-buffer-overflow-enables-sandbox-leve-c6e27c.md)
 - [CVE-2026-141760: Out-of-Bounds Write Poses High-Severity Chrome Sandbox Risk](high/cve-2026-141760-out-of-bounds-write-poses-high-severity-chrome-s-bf0144.md)
 - [CVE-2026-141761: Chrome WebCodecs Buffer Overflow Enables Sandboxed Code Execution](high/cve-2026-141761-chrome-webcodecs-buffer-overflow-enables-sandbox-1ede6d.md)
 - [CVE-2026-141765: Chrome Forms Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141765-chrome-forms-use-after-free-enables-sandboxed-co-250928.md)
