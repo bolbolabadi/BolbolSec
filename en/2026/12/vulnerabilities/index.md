@@ -259,6 +259,7 @@ Vulnerabilities
 - [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
 - [CVE-2026-128142: Potentially Severe IIS Heap Overflow Requires Independent Verification](high/cve-2026-128142-potentially-severe-iis-heap-overflow-requires-in-6f08ef.md)
 - [CVE-2026-128185: Windows UDFS Type-Confusion Vulnerability Enables Local Privilege Escalation](high/cve-2026-128185-windows-udfs-type-confusion-vulnerability-enable-f4a383.md)
+- [CVE-2026-128248: Local Privilege Escalation Vulnerability in Windows Storage Management Provider](high/cve-2026-128248-local-privilege-escalation-vulnerability-in-wind-d264f1.md)
 - [CVE-2026-128256: Kernel Transaction Manager Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128256-kernel-transaction-manager-heap-overflow-enables-de4063.md)
 - [CVE-2026-128256: Local Privilege Escalation via Kernel Transaction Manager Heap Overflow](high/cve-2026-128256-local-privilege-escalation-via-kernel-transactio-fe3550.md)
 - [CVE-2026-128276: Local Privilege Escalation via Heap Overflow in Servicing Stack Updates](high/cve-2026-128276-local-privilege-escalation-via-heap-overflow-in--d6ef66.md)
