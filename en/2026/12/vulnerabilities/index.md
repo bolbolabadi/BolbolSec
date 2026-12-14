@@ -551,6 +551,7 @@ Vulnerabilities
 - [CVE-2026-132114: dotCMS Workflow Schemes Users Can Read the Company Encryption Key](medium/cve-2026-132114-dotcms-workflow-schemes-users-can-read-the-compa-1086e2.md)
 - [CVE-2026-132187: Unauthenticated Polling of /cgi-bin/wifi-quickstart-complete Knocks SmartOS Wireless Interface Offline](medium/cve-2026-132187-unauthenticated-polling-of-cgi-bin-wifi-quicksta-6b1c1b.md)
 - [CVE-2026-132780: dotCMS Login As Flaw Corrupts Audit Trails](medium/cve-2026-132780-dotcms-login-as-flaw-corrupts-audit-trails-c931d1.md)
+- [CVE-2026-132870: Cryptographic Weakness in Adobe Experience Manager Forms JEE](medium/cve-2026-132870-cryptographic-weakness-in-adobe-experience-manag-a376e9.md)
 - [CVE-2026-133623: AMR Codec Flaw Can Crash Wireshark During Packet Analysis](medium/cve-2026-133623-amr-codec-flaw-can-crash-wireshark-during-packet-dd156d.md)
 - [CVE-2026-133731: Apache OFBiz MimeTypeHtmlTemplate Flaw Enables Local File Reads and Template Execution](medium/cve-2026-133731-apache-ofbiz-mimetypehtmltemplate-flaw-enables-l-f646db.md)
 - [CVE-2026-133936: LatePoint Authorization Bypass Enables Customer Account Takeover](medium/cve-2026-133936-latepoint-authorization-bypass-enables-customer--55d7df.md)
