@@ -161,6 +161,7 @@ Vulnerabilities
 - [CVE-2026-143655: Linux Kernel AMDGPU DRM Fixes Broken TLB Invalidation Fence Handling](high/cve-2026-143655-linux-kernel-amdgpu-drm-fixes-broken-tlb-invalid-614ac9.md)
 - [CVE-2026-143661: Linux DRM Scheduler FIFO Race Leaves a Use-After-Free](high/cve-2026-143661-linux-drm-scheduler-fifo-race-leaves-a-use-after-a3b737.md)
 - [CVE-2026-143669: Linux Kernel BPF Task-Work Flaw Can Cause CPU Spins and Kernel Use-After-Free](high/cve-2026-143669-linux-kernel-bpf-task-work-flaw-can-cause-cpu-sp-62846a.md)
+- [CVE-2026-143718: Linux Kernel bpf_fastcall Rewrite Breaks Verifier Stack Assumptions](high/cve-2026-143718-linux-kernel-bpf-fastcall-rewrite-breaks-verifie-b591b9.md)
 - [CVE-2026-143726: Use-After-Free in Linux Kernel fsl_asrc ASoC Driver Threatens NXP i.MX Systems](high/cve-2026-143726-use-after-free-in-linux-kernel-fsl-asrc-asoc-dri-44ee06.md)
 - [CVE-2026-143741: Linux mlx5 DR Failure Handling Causes Kernel Heap Corruption](high/cve-2026-143741-linux-mlx5-dr-failure-handling-causes-kernel-hea-0f1a62.md)
 - [CVE-2026-143757: Linux bcm4908_enet TX-ring flaw can stall router traffic](high/cve-2026-143757-linux-bcm4908-enet-tx-ring-flaw-can-stall-router-c13578.md)
