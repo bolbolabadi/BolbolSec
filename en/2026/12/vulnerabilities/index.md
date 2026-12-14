@@ -700,6 +700,7 @@ Vulnerabilities
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
 - [CVE-2026-143204: Linux Kernel TCP State-Transition Flaw Opens Door to Local Privilege Escalation](high/cve-2026-143204-linux-kernel-tcp-state-transition-flaw-opens-doo-eea0d8.md)
 - [CVE-2026-143262: Linux IPv6 Request-Socket Use-After-Free](high/cve-2026-143262-linux-ipv6-request-socket-use-after-free-1b62f2.md)
+- [CVE-2026-143270: Linux Kernel Bridge MRP Teardown Use-After-Free](high/cve-2026-143270-linux-kernel-bridge-mrp-teardown-use-after-free-984536.md)
 - [CVE-2026-143272: Linux Kernel IPv6 Multicast Routing Race Causes Use-After-Free](high/cve-2026-143272-linux-kernel-ipv6-multicast-routing-race-causes--4e0d4f.md)
 - [CVE-2026-143284: Linux nvmet-tcp Connection Churn Can Stall Kernel Operations](high/cve-2026-143284-linux-nvmet-tcp-connection-churn-can-stall-kerne-d5b78e.md)
 - [CVE-2026-143285: Remote Denial of Service in Linux nvmet-rdma Teardown](high/cve-2026-143285-remote-denial-of-service-in-linux-nvmet-rdma-tea-db4e52.md)
