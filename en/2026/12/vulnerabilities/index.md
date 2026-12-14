@@ -159,6 +159,7 @@ Vulnerabilities
 - [CVE-2026-143598: Linux Kernel virtio GPIO Driver Fixes Slab Out-of-Bounds Read During Device Probe](high/cve-2026-143598-linux-kernel-virtio-gpio-driver-fixes-slab-out-o-4e9318.md)
 - [CVE-2026-143646: Linux Kernel amdkfd Flawed SVM Range Split Leaves DMA Arrays Inconsistent, Causing Out-of-Bounds Read](high/cve-2026-143646-linux-kernel-amdkfd-flawed-svm-range-split-leave-271ef6.md)
 - [CVE-2026-143661: Linux DRM Scheduler FIFO Race Leaves a Use-After-Free](high/cve-2026-143661-linux-drm-scheduler-fifo-race-leaves-a-use-after-a3b737.md)
+- [CVE-2026-143669: Linux Kernel BPF Task-Work Flaw Can Cause CPU Spins and Kernel Use-After-Free](high/cve-2026-143669-linux-kernel-bpf-task-work-flaw-can-cause-cpu-sp-62846a.md)
 - [CVE-2026-143726: Use-After-Free in Linux Kernel fsl_asrc ASoC Driver Threatens NXP i.MX Systems](high/cve-2026-143726-use-after-free-in-linux-kernel-fsl-asrc-asoc-dri-44ee06.md)
 - [CVE-2026-143741: Linux mlx5 DR Failure Handling Causes Kernel Heap Corruption](high/cve-2026-143741-linux-mlx5-dr-failure-handling-causes-kernel-hea-0f1a62.md)
 - [CVE-2026-143757: Linux bcm4908_enet TX-ring flaw can stall router traffic](high/cve-2026-143757-linux-bcm4908-enet-tx-ring-flaw-can-stall-router-c13578.md)
