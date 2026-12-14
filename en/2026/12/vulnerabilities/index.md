@@ -430,6 +430,7 @@ Vulnerabilities
 - [CVE-2026-138252: TYPO3 Media Upload Extension Permits PHP Execution on Windows](high/cve-2026-138252-typo3-media-upload-extension-permits-php-executi-17bebc.md)
 - [CVE-2026-138325: DOM-Based XSS Identified in Ailo – AI Slug Translator](high/cve-2026-138325-dom-based-xss-identified-in-ailo-ai-slug-transla-3aa1fb.md)
 - [CVE-2026-138427: Hard-Coded Credentials Surface in SourceCodester Real Estate Property Listing App 1.0](high/cve-2026-138427-hard-coded-credentials-surface-in-sourcecodester-35230d.md)
+- [CVE-2026-138448: CSRF Flaw in VillaTheme Email Template Customizer for WooCommerce](high/cve-2026-138448-csrf-flaw-in-villatheme-email-template-customize-470af3.md)
 - [CVE-2026-138451: DOM-Based XSS Identified in g5theme Essential Real Estate](high/cve-2026-138451-dom-based-xss-identified-in-g5theme-essential-re-5ef1fe.md)
 - [CVE-2026-138498: Reflected XSS Risk in Simply Schedule Appointments](high/cve-2026-138498-reflected-xss-risk-in-simply-schedule-appointmen-d104a4.md)
 - [CVE-2026-138620: grub2 Graphical Menu Rendering Flaw Enables Boot-Time Code Execution](high/cve-2026-138620-grub2-graphical-menu-rendering-flaw-enables-boot-badfeb.md)
