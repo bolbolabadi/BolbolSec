@@ -150,6 +150,7 @@ Vulnerabilities
 - [CVE-2026-125502: Double-Free in Windows Application Information Services Enables Local Privilege Escalation](high/cve-2026-125502-double-free-in-windows-application-information-s-646b9e.md)
 - [CVE-2026-125513: Type Confusion in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125513-type-confusion-in-windows-management-instrumenta-90bff1.md)
 - [CVE-2026-125516: Heap Overflow in Windows COM Enables Local Privilege Escalation](high/cve-2026-125516-heap-overflow-in-windows-com-enables-local-privi-ba721e.md)
+- [CVE-2026-125526: Local Privilege Escalation via Unsafe Link Resolution in Windows Shell](high/cve-2026-125526-local-privilege-escalation-via-unsafe-link-resol-f96be7.md)
 - [CVE-2026-125527: High-Severity Local Privilege Escalation in Windows Win32K](high/cve-2026-125527-high-severity-local-privilege-escalation-in-wind-71a10e.md)
 - [CVE-2026-125529: Heap-Based Buffer Overflow in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125529-heap-based-buffer-overflow-in-windows-management-d51c4e.md)
 - [CVE-2026-125534: Windows NetBIOS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125534-windows-netbios-use-after-free-enables-local-pri-5070ad.md)
