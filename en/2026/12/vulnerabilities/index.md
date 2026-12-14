@@ -41,6 +41,7 @@ Vulnerabilities
 - [CVE-2026-126514: Race Condition in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-126514-race-condition-in-windows-update-stack-enables-l-d3f6ed.md)
 - [CVE-2026-127936: Untrusted Pointer Dereference in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-127936-untrusted-pointer-dereference-in-windows-ntfs-en-73b670.md)
 - [CVE-2026-127954: Unverified Windows NTFS Untrusted Pointer Dereference Listed with CVSS 7.8](high/cve-2026-127954-unverified-windows-ntfs-untrusted-pointer-derefe-3856c3.md)
+- [CVE-2026-127961: Windows SMB Client Heap Overflow Enables Remote Privilege Escalation](high/cve-2026-127961-windows-smb-client-heap-overflow-enables-remote--b3740a.md)
 - [CVE-2026-128000: Windows Kernel Race Condition Opens Door to Local Privilege Escalation](high/cve-2026-128000-windows-kernel-race-condition-opens-door-to-loca-68c282.md)
 - [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
 - [CVE-2026-128185: Windows UDFS Type-Confusion Vulnerability Enables Local Privilege Escalation](high/cve-2026-128185-windows-udfs-type-confusion-vulnerability-enable-f4a383.md)
