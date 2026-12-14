@@ -314,6 +314,7 @@ Vulnerabilities
 - [CVE-2026-123639: Erlang/OTP ssl Quadratic Certificate-Chain Processing Enables CPU Exhaustion](medium/cve-2026-123639-erlang-otp-ssl-quadratic-certificate-chain-proce-8ce960.md)
 - [CVE-2026-124056: Progress WhatsUp Gold Web Console Sessions Persist After Password Reset](medium/cve-2026-124056-progress-whatsup-gold-web-console-sessions-persi-5e4e5a.md)
 - [CVE-2026-124073: Authenticated Stored XSS in Featured Image from URL (FIFU) for WordPress](medium/cve-2026-124073-authenticated-stored-xss-in-featured-image-from--663c31.md)
+- [CVE-2026-124098: Out-of-Bounds Read Exposes Windows Connect Now Service Data](medium/cve-2026-124098-out-of-bounds-read-exposes-windows-connect-now-s-985ff9.md)
 - [CVE-2026-124956: Improper Validation of BLE Commands on Logitech Room Devices Enables Request Forgery](medium/cve-2026-124956-improper-validation-of-ble-commands-on-logitech--4d9b0e.md)
 - [CVE-2026-125517: Race Condition in Windows Telephony Service Enables Local Privilege Elevation](medium/cve-2026-125517-race-condition-in-windows-telephony-service-enab-f61a3a.md)
 - [CVE-2026-126116: dotCMS /api/js Module Loader Reads Cross-Site JavaScript Modules with System Privileges](medium/cve-2026-126116-dotcms-api-js-module-loader-reads-cross-site-jav-679917.md)
