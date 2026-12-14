@@ -47,6 +47,7 @@
 - [CVE-2026-122590؛ خطای use after free در Winlogon و خطر ارتقای امتیازات محلی](high/cve-2026-122590-use-after-free-winlogon-0ce1c0.md)
 - [CVE-2026-122591؛ مسیر محلی ارتقای امتیازات در Windows exFAT](high/cve-2026-122591-windows-exfat-dc6525.md)
 - [CVE-2026-122614؛ مسیر ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122614-windows-kernel-5306b0.md)
+- [CVE-2026-122638؛ افزایش امتیازات محلی در Windows PushToInstall Service](high/cve-2026-122638-windows-pushtoinstall-service-1e86cc.md)
 - [CVE-2026-122642؛ ارتقای امتیازات محلی در Windows AppX Deployment Service](high/cve-2026-122642-windows-appx-deployment-service-8b6348.md)
 - [CVE-2026-122645؛ ارتقای امتیازات محلی در Microsoft Graphics Component](high/cve-2026-122645-microsoft-graphics-component-530c87.md)
 - [CVE-2026-122649؛ سرریز بافر مبتنی بر heap در Windows Wired AutoConfig Service](high/cve-2026-122649-heap-windows-wired-autoconfig-service-92ebfa.md)
