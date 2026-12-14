@@ -543,6 +543,7 @@
 - [CVE-2026-143572؛ ناهماهنگی IDR در KVM برای PowerPC](high/cve-2026-143572-idr-kvm-powerpc-13a20f.md)
 - [CVE-2026-143575؛ خطر crash و نشت داده کرنل در همگام‌سازی ipvs](high/cve-2026-143575-crash-ipvs-2a0ac4.md)
 - [CVE-2026-143578؛ خواندن حافظه آزاد‌شده در IPVS FTP هسته Linux](high/cve-2026-143578-ipvs-ftp-linux-19fdb6.md)
+- [CVE-2026-143580؛ نوشتن پس از آزاد‌شدن حافظه در زیرسامانه TLS هسته Linux](high/cve-2026-143580-tls-linux-feaadc.md)
 - [CVE-2026-143584؛ نقص پاک‌سازی پین در iommufd هسته Linux](high/cve-2026-143584-iommufd-linux-a50248.md)
 - [CVE-2026-143632؛ اعتبارسنجی ناقص فرمان‌های گرافیکی در drm/vmwgfx](high/cve-2026-143632-drm-vmwgfx-9a48dd.md)
 - [CVE-2026-143650؛ نقص چرخه عمر بافر در بازیابی CRIU در درایور AMD KFD](high/cve-2026-143650-criu-amd-kfd-c32bd0.md)
