@@ -380,6 +380,7 @@ Vulnerabilities
 - [CVE-2026-133373: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office](high/cve-2026-133373-high-severity-use-after-free-enables-remote-code-11a66b.md)
 - [CVE-2026-133384: Authenticated Heap Overflow Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-133384-authenticated-heap-overflow-enables-privilege-es-917821.md)
 - [CVE-2026-133386: Remote Code Execution Risk in Microsoft SQL Server](high/cve-2026-133386-remote-code-execution-risk-in-microsoft-sql-serv-575182.md)
+- [CVE-2026-133387: SQL Server Integer Overflow Enables Remote Code Execution](high/cve-2026-133387-sql-server-integer-overflow-enables-remote-code--1077c0.md)
 - [CVE-2026-133392: Integer Overflow in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-133392-integer-overflow-in-microsoft-sql-server-enables-b076bf.md)
 - [CVE-2026-133401: Conditional SQL Injection in Bit Integrations WordPress Plugin (≤2.11.1) Tied to Specific Contact Form 7 Versions](high/cve-2026-133401-conditional-sql-injection-in-bit-integrations-wo-b5aba0.md)
 - [CVE-2026-133509: Out-of-Bounds Write in Adobe Acrobat for Edge Enables Arbitrary Code Execution](high/cve-2026-133509-out-of-bounds-write-in-adobe-acrobat-for-edge-en-f04db8.md)
