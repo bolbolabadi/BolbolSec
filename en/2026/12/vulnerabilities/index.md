@@ -970,6 +970,7 @@ Vulnerabilities
 - [CVE-2026-79932 Reserved with No Public Vulnerability Details](informational/cve-2026-79932-reserved-with-no-public-vulnerability-details-405ea6.md)
 - [CVE-2026-79933 Reserved Without Public Technical Details](informational/cve-2026-79933-reserved-without-public-technical-details-8b2072.md)
 - [CVE-2026-79935: A Reserved Identifier With No Disclosed Impact Yet](informational/cve-2026-79935-a-reserved-identifier-with-no-disclosed-impact-ye-c5217b.md)
+- [CVE-2026-81157: Robo Gallery Authorization Bypass Exposes Private Content](informational/cve-2026-81157-robo-gallery-authorization-bypass-exposes-private-a99b4b.md)
 - [CVE-2026-81170: A Reserved Identifier Without Technical Disclosure](informational/cve-2026-81170-a-reserved-identifier-without-technical-disclosur-7902e1.md)
 - [CVE-2026-90852: What the Microsoft Security Record Does — and Does Not — Tell Us](informational/cve-2026-90852-what-the-microsoft-security-record-does-and-does--2c5b9d.md)
 - [CVE-2026-99823: Linux Kernel Closes AMD Zen5 TSA and TSA_FILL Mitigation Gap in x86/bugs](informational/cve-2026-99823-linux-kernel-closes-amd-zen5-tsa-and-tsa-fill-mit-627343.md)
