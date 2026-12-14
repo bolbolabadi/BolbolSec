@@ -238,6 +238,7 @@ Vulnerabilities
 - [CVE-2026-141781: Out-of-Bounds Write in V8 Enables Sandboxed Code Execution in Google Chrome](high/cve-2026-141781-out-of-bounds-write-in-v8-enables-sandboxed-code-56203d.md)
 - [CVE-2026-141789: Google Chrome V8 Out-of-Bounds Write Enables Remote Code Execution](high/cve-2026-141789-google-chrome-v8-out-of-bounds-write-enables-rem-d5dfee.md)
 - [CVE-2026-141793: Google Chrome V8 Type Confusion Enables Remote Code Execution Inside the Sandbox](high/cve-2026-141793-google-chrome-v8-type-confusion-enables-remote-c-dd170f.md)
+- [CVE-2026-141797: Chrome Editing Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141797-chrome-editing-use-after-free-enables-sandboxed--be793e.md)
 - [CVE-2026-141798: High-Severity V8 Buffer Overflow Hits Chrome and Microsoft Edge](high/cve-2026-141798-high-severity-v8-buffer-overflow-hits-chrome-and-74d8d0.md)
 - [CVE-2026-141801: Chrome Media Use-After-Free Enables Remote Code Execution](high/cve-2026-141801-chrome-media-use-after-free-enables-remote-code--e45108.md)
 - [CVE-2026-141812: V8 Use-After-Free Enables Sandboxed Code Execution in Chromium Browsers](high/cve-2026-141812-v8-use-after-free-enables-sandboxed-code-executi-d12aa5.md)
