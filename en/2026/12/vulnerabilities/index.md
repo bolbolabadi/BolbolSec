@@ -149,6 +149,7 @@ Vulnerabilities
 - [CVE-2026-143471: Linux Kernel IPVS Connection-Deletion Race Enables Kernel Use-After-Free](high/cve-2026-143471-linux-kernel-ipvs-connection-deletion-race-enabl-989ce3.md)
 - [CVE-2026-143477: Linux Kernel ext4 Out-of-Bounds memmove Can Crash the Kernel](high/cve-2026-143477-linux-kernel-ext4-out-of-bounds-memmove-can-cras-f28099.md)
 - [CVE-2026-143489: Linux Kernel i915 VMA Use-After-Free Race](high/cve-2026-143489-linux-kernel-i915-vma-use-after-free-race-b79e2f.md)
+- [CVE-2026-143558: Linux Kernel Folio Refcount Overflow Risk in Pipe Splicing](high/cve-2026-143558-linux-kernel-folio-refcount-overflow-risk-in-pip-2fa5c7.md)
 - [CVE-2026-143571: Missing SRCU Read Lock in Linux Kernel KVM PPC Book3S HV Exposed by Guest H_PAGE_INIT Hcall](high/cve-2026-143571-missing-srcu-read-lock-in-linux-kernel-kvm-ppc-b-d15009.md)
 - [CVE-2026-143575: Linux IPVS Sync Record Flaw Enables Remote Kernel Crashes and Data Leaks](high/cve-2026-143575-linux-ipvs-sync-record-flaw-enables-remote-kerne-e87f96.md)
 - [CVE-2026-143578: Linux Kernel IPVS FTP Use-After-Free](high/cve-2026-143578-linux-kernel-ipvs-ftp-use-after-free-ea2b3e.md)
