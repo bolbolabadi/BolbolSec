@@ -37,6 +37,7 @@
 - [آسیب‌پذیری CVE-2026-122184 در Desktop Window Manager؛ وقتی یک سرریز بافر، دسترسی محلی را بالا می‌برد](high/cve-2026-122184-desktop-window-manager-337983.md)
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
 - [CVE-2026-122215؛ اجرای کد محلی از راه double free در Windows Cryptographic Services](high/cve-2026-122215-double-free-windows-cryptographic-services-c4f855.md)
+- [CVE-2026-122273؛ اجرای کد از راه دور در Windows Remote Desktop](high/cve-2026-122273-windows-remote-desktop-e2e46c.md)
 - [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
 - [CVE-2026-122481: سرریز بافر مبتنی بر heap در Microsoft Trace Data Helper و اجرای کد از راه دور](high/cve-2026-122481-heap-microsoft-trace-data-helper-31ce88.md)
 - [CVE-2026-122492: آسیب‌پذیری استفاده پس از آزادسازی حافظه در Microsoft Graphics Component](high/cve-2026-122492-microsoft-graphics-component-449863.md)
