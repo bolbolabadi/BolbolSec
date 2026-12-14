@@ -293,6 +293,7 @@ Vulnerabilities
 - [CVE-2026-141761: Chrome WebCodecs Buffer Overflow Enables Sandboxed Code Execution](high/cve-2026-141761-chrome-webcodecs-buffer-overflow-enables-sandbox-1ede6d.md)
 - [CVE-2026-141765: Chrome Forms Use-After-Free Enables Sandboxed Code Execution](high/cve-2026-141765-chrome-forms-use-after-free-enables-sandboxed-co-250928.md)
 - [CVE-2026-141768: V8 Use-After-Free Enables Chrome Sandbox Escape](high/cve-2026-141768-v8-use-after-free-enables-chrome-sandbox-escape-1f5ec6.md)
+- [CVE-2026-141769: Chrome FileSystem Race Condition Enables Sandbox Escape](high/cve-2026-141769-chrome-filesystem-race-condition-enables-sandbox-62bb4a.md)
 - [CVE-2026-141770: V8 Race Condition Enables Sandbox-Level Code Execution in Google Chrome](high/cve-2026-141770-v8-race-condition-enables-sandbox-level-code-exe-d8f801.md)
 - [CVE-2026-141773: V8 Out-of-Bounds Write Poses High Risk to Google Chrome](high/cve-2026-141773-v8-out-of-bounds-write-poses-high-risk-to-google-5bafdd.md)
 - [CVE-2026-141776: V8 Type Confusion Enables Chrome Sandbox Code Execution](high/cve-2026-141776-v8-type-confusion-enables-chrome-sandbox-code-ex-c7ba11.md)
