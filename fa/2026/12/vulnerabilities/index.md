@@ -657,6 +657,7 @@
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
+- [آسیب‌پذیری CVE-2026-143204 در هسته لینوکس؛ مدیریت گذار‌های نادرست حالت TCP](high/cve-2026-143204-tcp-422e16.md)
 - [CVE-2026-143270: رقابت زمانی در حذف درگاه MRP و خطر دسترسی به حافظه آزاد‌شده در پل لینوکس](high/cve-2026-143270-mrp-0acdfc.md)
 - [CVE-2026-143272؛ اشکال هم‌زمانی در مسیریابی چندپخشی IPv6 لینوکس](high/cve-2026-143272-ipv6-5c3b1c.md)
 - [CVE-2026-143284؛ تحلیل آسیب‌پذیری انکار سرویس در nvmet-tcp هسته Linux](high/cve-2026-143284-nvmet-tcp-linux-d3f10c.md)
