@@ -203,6 +203,7 @@ Vulnerabilities
 - [CVE-2026-125558: Remote Code Execution Risk in Windows PowerShell](high/cve-2026-125558-remote-code-execution-risk-in-windows-powershell-fe0b15.md)
 - [CVE-2026-125561: Out-of-Bounds Read in Windows UDFS Driver Enables Local Privilege Escalation](high/cve-2026-125561-out-of-bounds-read-in-windows-udfs-driver-enable-326b5a.md)
 - [CVE-2026-125562: Local Privilege Escalation in Windows Diagnostic Execution Service](high/cve-2026-125562-local-privilege-escalation-in-windows-diagnostic-70213a.md)
+- [CVE-2026-125581: Local Privilege Escalation via Windows Fast FAT Driver Use-After-Free](high/cve-2026-125581-local-privilege-escalation-via-windows-fast-fat--1da0c8.md)
 - [CVE-2026-125586: Double-Free Flaw in Windows CNG Key Isolation Service Enables Local Privilege Escalation](high/cve-2026-125586-double-free-flaw-in-windows-cng-key-isolation-se-4169c2.md)
 - [CVE-2026-125587: Local Privilege Escalation via Use-After-Free in Windows Telemetry](high/cve-2026-125587-local-privilege-escalation-via-use-after-free-in-dd85c5.md)
 - [CVE-2026-125595: Heap Overflow Enables Local Privilege Escalation in Windows Shell](high/cve-2026-125595-heap-overflow-enables-local-privilege-escalation-7bbdd0.md)
