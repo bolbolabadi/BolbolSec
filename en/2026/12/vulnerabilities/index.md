@@ -180,6 +180,7 @@ Vulnerabilities
 - [CVE-2026-143471: Linux Kernel IPVS Connection-Deletion Race Enables Kernel Use-After-Free](high/cve-2026-143471-linux-kernel-ipvs-connection-deletion-race-enabl-989ce3.md)
 - [CVE-2026-143477: Linux Kernel ext4 Out-of-Bounds memmove Can Crash the Kernel](high/cve-2026-143477-linux-kernel-ext4-out-of-bounds-memmove-can-cras-f28099.md)
 - [CVE-2026-143480: Linux Kernel keyctl_pkey_e_d_s() Userspace Buffer Overflow](high/cve-2026-143480-linux-kernel-keyctl-pkey-e-d-s-userspace-buffer--c2f5be.md)
+- [CVE-2026-143483: Linux ALSA Timer Race Can Trigger Use-After-Free and Denial of Service](high/cve-2026-143483-linux-alsa-timer-race-can-trigger-use-after-free-754b35.md)
 - [CVE-2026-143489: Linux Kernel i915 VMA Use-After-Free Race](high/cve-2026-143489-linux-kernel-i915-vma-use-after-free-race-b79e2f.md)
 - [CVE-2026-143493: Missing Lock Creates Linux Kernel Tracing Race Condition](high/cve-2026-143493-missing-lock-creates-linux-kernel-tracing-race-c-4b0fe2.md)
 - [CVE-2026-143528: Linux kernel XArray race can cause a page-table use-after-free read](high/cve-2026-143528-linux-kernel-xarray-race-can-cause-a-page-table--71d7ac.md)
