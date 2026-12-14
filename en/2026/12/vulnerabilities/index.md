@@ -160,6 +160,7 @@ Vulnerabilities
 - [CVE-2026-125458: Local Privilege Escalation via Windows NetBIOS Use After Free](high/cve-2026-125458-local-privilege-escalation-via-windows-netbios-u-185c8a.md)
 - [CVE-2026-125464: Unauthenticated Heap Overflow in Windows Performance Counters Opens Remote Code Execution Path](high/cve-2026-125464-unauthenticated-heap-overflow-in-windows-perform-42d367.md)
 - [CVE-2026-125471: Windows WMI Heap Overflow Enables Local Privilege Escalation](high/cve-2026-125471-windows-wmi-heap-overflow-enables-local-privileg-4feb4a.md)
+- [CVE-2026-125473: Local Privilege Escalation in Microsoft Windows Search Component](high/cve-2026-125473-local-privilege-escalation-in-microsoft-windows--8815cf.md)
 - [CVE-2026-125478: Heap-Based Buffer Overflow in Microsoft Color Management Enables Local Code Execution](high/cve-2026-125478-heap-based-buffer-overflow-in-microsoft-color-ma-70bbc8.md)
 - [CVE-2026-125483: Type Confusion in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125483-type-confusion-in-windows-management-instrumenta-391133.md)
 - [CVE-2026-125488: Heap Buffer Overflow in Microsoft Windows Media Foundation Enables Remote Code Execution](high/cve-2026-125488-heap-buffer-overflow-in-microsoft-windows-media--a27858.md)
