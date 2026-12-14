@@ -146,6 +146,7 @@ Vulnerabilities
 - [CVE-2026-125601: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125601-windows-hyper-v-use-after-free-enables-local-pri-0130ba.md)
 - [CVE-2026-125608 Enables Local Privilege Escalation Through Windows Graphics Kernel](high/cve-2026-125608-enables-local-privilege-escalation-through-windo-8aed13.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
+- [CVE-2026-12603: Deeply Nested XML Can Crash JAXB Processing Threads](high/cve-2026-12603-deeply-nested-xml-can-crash-jaxb-processing-threa-eeeb9c.md)
 - [CVE-2026-126507: Race Condition in Windows Hyper-V Enables Local Code Execution](high/cve-2026-126507-race-condition-in-windows-hyper-v-enables-local--8e7458.md)
 - [CVE-2026-126511: Heap Overflow in Windows Workstation Service Enables Local Privilege Escalation to SYSTEM](high/cve-2026-126511-heap-overflow-in-windows-workstation-service-ena-bb7a47.md)
 - [CVE-2026-126514: Race Condition in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-126514-race-condition-in-windows-update-stack-enables-l-d3f6ed.md)
