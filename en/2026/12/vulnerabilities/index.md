@@ -442,6 +442,7 @@ Vulnerabilities
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
 - [CVE-2026-143409: Linux SH7785 Boot-Time Memory Corruption in the SuperH Interrupt Controller](high/cve-2026-143409-linux-sh7785-boot-time-memory-corruption-in-the--3c5750.md)
+- [CVE-2026-143417: Linux Kernel NTFS MFT Writeback Vulnerability](high/cve-2026-143417-linux-kernel-ntfs-mft-writeback-vulnerability-cc3ff6.md)
 - [CVE-2026-143437: Linux Spreadtrum thermal driver allows out-of-bounds writes](high/cve-2026-143437-linux-spreadtrum-thermal-driver-allows-out-of-bo-919b27.md)
 - [CVE-2026-143442: Linux STE DMA40 Event-Group Bounds Flaw Enables Out-of-Bounds Access](high/cve-2026-143442-linux-ste-dma40-event-group-bounds-flaw-enables--11d5a9.md)
 - [CVE-2026-143463: Linux Kernel Device-Tree Memory Reservation Mismatch on TI AM62A7 SK Weakens R5F Firmware Isolation](high/cve-2026-143463-linux-kernel-device-tree-memory-reservation-mism-dd8b4b.md)
