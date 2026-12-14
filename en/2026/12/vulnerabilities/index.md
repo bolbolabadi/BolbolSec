@@ -422,6 +422,7 @@ Vulnerabilities
 - [CVE-2026-24230: Unsafe Deserialization in NVIDIA NeMo Automodel](high/cve-2026-24230-unsafe-deserialization-in-nvidia-nemo-automodel-e3fec6.md)
 - [CVE-2026-40932: Persistent Denial of Service in EVerest OCPP 2.0.1 Charging Profiles](high/cve-2026-40932-persistent-denial-of-service-in-everest-ocpp-2-0--35320f.md)
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
+- [CVE-2026-47798: Salt master eauth token exposure enables local privilege delegation](high/cve-2026-47798-salt-master-eauth-token-exposure-enables-local-pr-467d15.md)
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
 - [CVE-2026-5431: Improper Path Sanitation Enables Remote Code Execution in Honeywell Experion PKS](high/cve-2026-5431-improper-path-sanitation-enables-remote-code-execu-9d4884.md)
 - [CVE-2026-55260: Remote Android Telephony Crash Loop in Satellite Entitlement Handling](high/cve-2026-55260-remote-android-telephony-crash-loop-in-satellite--3d53dc.md)
