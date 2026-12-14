@@ -829,6 +829,7 @@ Vulnerabilities
 - [CVE-2026-140121: NULL Pointer Dereference in GPAC MP4Box Disrupts MP4 Import](medium/cve-2026-140121-null-pointer-dereference-in-gpac-mp4box-disrupts-b424b8.md)
 - [CVE-2026-140132: Path Traversal Risk in engigu baihu-panel Backup Restoration](medium/cve-2026-140132-path-traversal-risk-in-engigu-baihu-panel-backup-c87b8e.md)
 - [CVE-2026-140157: Adobe Acrobat Reader Out-of-Bounds Read Vulnerability Disclosed](medium/cve-2026-140157-adobe-acrobat-reader-out-of-bounds-read-vulnerab-146f88.md)
+- [CVE-2026-140214: Heap-Based Buffer Overflow Enables Acrobat Reader Denial of Service](medium/cve-2026-140214-heap-based-buffer-overflow-enables-acrobat-reade-8462f2.md)
 - [CVE-2026-140239: node-tar PAX Global Header linkpath Injection Lets Crafted Archives Stamp Path Values onto Plain File Entries](medium/cve-2026-140239-node-tar-pax-global-header-linkpath-injection-le-797401.md)
 - [CVE-2026-140268: SQL Injection in itsourcecode Stock Management System 1.0](medium/cve-2026-140268-sql-injection-in-itsourcecode-stock-management-s-facf31.md)
 - [CVE-2026-140271: SQL Injection in itsourcecode Stock Management System 1.0 Order Removal](medium/cve-2026-140271-sql-injection-in-itsourcecode-stock-management-s-673700.md)
