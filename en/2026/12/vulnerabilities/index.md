@@ -156,6 +156,7 @@ Vulnerabilities
 - [CVE-2026-125539: Windows Cloud Files Mini Filter Driver Flaw Enables Local Privilege Escalation](high/cve-2026-125539-windows-cloud-files-mini-filter-driver-flaw-enab-61b7c4.md)
 - [CVE-2026-125541: Windows NetBIOS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125541-windows-netbios-use-after-free-enables-local-pri-6464b4.md)
 - [CVE-2026-125547: High-Severity WMI Heap Overflow Enables Local Privilege Escalation](high/cve-2026-125547-high-severity-wmi-heap-overflow-enables-local-pr-5f373f.md)
+- [CVE-2026-125550: Use-After-Free in Windows NetBIOS Enables Local Privilege Escalation](high/cve-2026-125550-use-after-free-in-windows-netbios-enables-local--0403fc.md)
 - [CVE-2026-125553: Local Code Execution via Windows NTFS Heap Buffer Overflow](high/cve-2026-125553-local-code-execution-via-windows-ntfs-heap-buffe-1565ab.md)
 - [CVE-2026-125555: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-125555-high-severity-use-after-free-enables-remote-code-df64cd.md)
 - [CVE-2026-125557: Heap Overflow in Windows Installer Enables Local Privilege Elevation](high/cve-2026-125557-heap-overflow-in-windows-installer-enables-local-118dce.md)
