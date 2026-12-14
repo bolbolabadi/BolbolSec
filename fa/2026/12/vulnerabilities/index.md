@@ -622,6 +622,7 @@
 - [CVE-2026-145824؛ ارتقای امتیازات محلی در Red Star OS 3.0](high/cve-2026-145824-red-star-os-3-0-949f18.md)
 - [CVE-2026-145903؛ خطر نگهداری اشاره‌گر آزاد در مسیر GICv4 هسته Linux](high/cve-2026-145903-gicv4-linux-8ee79d.md)
 - [CVE-2026-145907؛ خواندن خارج از بافر در درایور arm_scmi imx هسته لینوکس](high/cve-2026-145907-arm-scmi-imx-ae3db8.md)
+- [CVE-2026-145913؛ لغو تکراری I/O در pNFS و چرخه بازیابی RPC/RDMA](high/cve-2026-145913-i-o-pnfs-rpc-rdma-ccda09.md)
 - [CVE-2026-145918؛ رقابت SMB2 در ksmbd و خطر کرش هسته لینوکس](high/cve-2026-145918-smb2-ksmbd-38fee3.md)
 - [CVE-2026-146432: افشای داده‌های تحلیل Pandora از راه دور](high/cve-2026-146432-pandora-748d36.md)
 - [CVE-2026-146607؛ خطر بازنشانی گذرواژه در iFlytek SkillHub](high/cve-2026-146607-iflytek-skillhub-64817f.md)
