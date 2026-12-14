@@ -1483,6 +1483,7 @@ Vulnerabilities
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
+- [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
 - [CVE-2026-90958: FreeIPA SMB/NTLM Authentication Bypasses Account Lockout](critical/cve-2026-90958-freeipa-smb-ntlm-authentication-bypasses-account--1a4936.md)
 - [CVE-2026-91728: Integer Overflow in Google Chrome V8 Enables Sandboxed Code Execution](critical/cve-2026-91728-integer-overflow-in-google-chrome-v8-enables-sand-7a9998.md)
