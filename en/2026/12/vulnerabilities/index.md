@@ -202,6 +202,7 @@ Vulnerabilities
 - [CVE-2026-148803: CSRF Risk in hippooo Hippoo Mobile App for WooCommerce](high/cve-2026-148803-csrf-risk-in-hippooo-hippoo-mobile-app-for-wooco-6c82f9.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
 - [CVE-2026-149098: ButterBase Cross-Tenant Authorization Bypass in control-api Integration Routes](high/cve-2026-149098-butterbase-cross-tenant-authorization-bypass-in--025f3d.md)
+- [CVE-2026-149463: NocoDB Nested Link Endpoints Can Expose Restricted Data](high/cve-2026-149463-nocodb-nested-link-endpoints-can-expose-restrict-a80c75.md)
 - [CVE-2026-149467: Path Traversal in Grav CMS API Plugin Enables Permission-Protected Page Overwrites](high/cve-2026-149467-path-traversal-in-grav-cms-api-plugin-enables-pe-df5513.md)
 - [CVE-2026-149676: dnsmasq 2.93 DNSSEC TCP Race Condition Enables Memory Corruption](high/cve-2026-149676-dnsmasq-2-93-dnssec-tcp-race-condition-enables-m-998097.md)
 - [CVE-2026-149830: Uncontrolled Search Path in Kima Results Loader Enables Code Execution via Crafted Archives](high/cve-2026-149830-uncontrolled-search-path-in-kima-results-loader--111440.md)
