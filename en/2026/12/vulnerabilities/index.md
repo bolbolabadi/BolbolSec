@@ -444,6 +444,7 @@ Vulnerabilities
 - [CVE-2026-141085: Missing Authorization Flaw in WPFunnels Mail Mint Plugin Before 1.32.2](medium/cve-2026-141085-missing-authorization-flaw-in-wpfunnels-mail-min-6ff869.md)
 - [CVE-2026-141312: Missing Authorization Exposes Back-Office User and Role Data in Zr.Admin.NET](medium/cve-2026-141312-missing-authorization-exposes-back-office-user-a-40057a.md)
 - [CVE-2026-141319: Hard-Coded AES Key in SQLBot Exposes Stored Datasource Credentials](medium/cve-2026-141319-hard-coded-aes-key-in-sqlbot-exposes-stored-data-b72992.md)
+- [CVE-2026-141370: Missing Authorization in Joomla Dropfiles Extension Exposes Restricted Files to Unauthenticated Users](medium/cve-2026-141370-missing-authorization-in-joomla-dropfiles-extens-b19355.md)
 - [CVE-2026-141423: Stored XSS in Like Button Rating ♥ LikeBtn WordPress Plugin Affects All Versions Through 2.6.66](medium/cve-2026-141423-stored-xss-in-like-button-rating-3-likebtn-wordp-15955a.md)
 - [CVE-2026-141472: Heap Out-of-Bounds Read in Mongoose TLS Server Enables Remote Denial-of-Service](medium/cve-2026-141472-heap-out-of-bounds-read-in-mongoose-tls-server-e-bd03a0.md)
 - [CVE-2026-141539: Addressable Host-Validation Bypass via Encoded NUL Bytes](medium/cve-2026-141539-addressable-host-validation-bypass-via-encoded-n-0a464e.md)
