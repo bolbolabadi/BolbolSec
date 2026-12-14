@@ -497,6 +497,7 @@ Vulnerabilities
 - [CVE-2026-145653: Obot OAuth Account Linking Flaw Enables Cross-User MCP Access](high/cve-2026-145653-obot-oauth-account-linking-flaw-enables-cross-us-8b31ca.md)
 - [CVE-2026-145658: BaaRai ARTEX Task Asset Scope Bypass Enables Unauthorized Data Disclosure](high/cve-2026-145658-baarai-artex-task-asset-scope-bypass-enables-una-07f861.md)
 - [CVE-2026-145661: ARTEX Workspace API Exposes MITM CA Private Keys](high/cve-2026-145661-artex-workspace-api-exposes-mitm-ca-private-keys-136e56.md)
+- [CVE-2026-145737: Remote Stack Overflow in Solace Event Broker Message Engine](high/cve-2026-145737-remote-stack-overflow-in-solace-event-broker-mes-63adb7.md)
 - [CVE-2026-145782: pgAdmin 4 Path Traversal Lets Authenticated Users Escape Their Storage Directory](high/cve-2026-145782-pgadmin-4-path-traversal-lets-authenticated-user-72504e.md)
 - [CVE-2026-145824: Local Privilege Escalation in Red Star OS 3.0](high/cve-2026-145824-local-privilege-escalation-in-red-star-os-3-0-69eeda.md)
 - [CVE-2026-145903: Linux Kernel GICv4 Use-After-Free via Stale IRQ Domain Pointers in KVM Paths](high/cve-2026-145903-linux-kernel-gicv4-use-after-free-via-stale-irq--3520dd.md)
