@@ -38,6 +38,7 @@ Vulnerabilities
 - [CVE-2026-122709: Use-After-Free Flaw in Windows Media Allows Local Privilege Escalation](high/cve-2026-122709-use-after-free-flaw-in-windows-media-allows-loca-71b340.md)
 - [CVE-2026-122722: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122722-heap-based-buffer-overflow-in-microsoft-graphics-aa0fbd.md)
 - [CVE-2026-122725: Use-After-Free in Windows Installer Enables Local Privilege Escalation](high/cve-2026-122725-use-after-free-in-windows-installer-enables-loca-98a9ef.md)
+- [CVE-2026-122739: Heap Overflow in Windows Win32K Enables Local Privilege Escalation](high/cve-2026-122739-heap-overflow-in-windows-win32k-enables-local-pr-d0217d.md)
 - [CVE-2026-122754: Windows Kernel Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-122754-windows-kernel-out-of-bounds-read-enables-local--230668.md)
 - [CVE-2026-122770: Local Privilege Escalation Flaw Identified in Windows Connected User Experiences and Telemetry](high/cve-2026-122770-local-privilege-escalation-flaw-identified-in-wi-3049d4.md)
 - [CVE-2026-122770: Use-After-Free Flaw in Windows Connected User Experiences and Telemetry Enables Local Privilege Escalation](high/cve-2026-122770-use-after-free-flaw-in-windows-connected-user-ex-834184.md)
