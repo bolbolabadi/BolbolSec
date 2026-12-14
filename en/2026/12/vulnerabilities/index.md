@@ -228,6 +228,7 @@ Vulnerabilities
 - [CVE-2026-141087: High-Severity CSRF Flaw in WPFunnels Team Mail Mint](high/cve-2026-141087-high-severity-csrf-flaw-in-wpfunnels-team-mail-m-8e4b73.md)
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
 - [CVE-2026-141340: dRep OS Command Injection via Crafted Genome File Names in ANImf](high/cve-2026-141340-drep-os-command-injection-via-crafted-genome-fil-5e7c76.md)
+- [CVE-2026-141428: Stored DOM-Based XSS in Essential Real Estate WordPress Plugin via property_map_address Parameter](high/cve-2026-141428-stored-dom-based-xss-in-essential-real-estate-wo-695257.md)
 - [CVE-2026-141566: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-141566-local-privilege-escalation-via-use-after-free-in-81dedf.md)
 - [CVE-2026-141574: Use-After-Free in Microsoft Office Enables Local Privilege Escalation](high/cve-2026-141574-use-after-free-in-microsoft-office-enables-local-a46e03.md)
 - [CVE-2026-141576: Local Code Execution Risk in Microsoft Graphics Component](high/cve-2026-141576-local-code-execution-risk-in-microsoft-graphics--160132.md)
