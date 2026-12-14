@@ -584,6 +584,7 @@
 - [آسیب‌پذیری CVE-2026-143506 در کلاینت SMB کرنل لینوکس؛ use-after-free از یک نوشتن ساده](high/cve-2026-143506-smb-use-after-free-131ebe.md)
 - [CVE-2026-143507؛ قطع مکرر نشست‌های iSCSI در هسته Linux](high/cve-2026-143507-iscsi-linux-96885e.md)
 - [CVE-2026-143510؛ افشای داده کهنه از بافر‌های nvmet در Linux kernel](high/cve-2026-143510-nvmet-linux-kernel-47fe19.md)
+- [CVE-2026-143517 | آسیب‌پذیری هم‌زمانی در زیرساخت NVMe هسته Linux](high/cve-2026-143517-nvme-linux-ac4212.md)
 - [CVE-2026-143527: نشت نوشتن میان کلاینت و سرور pNFS در فایل‌سیستم XFS هسته لینوکس](high/cve-2026-143527-pnfs-xfs-c42d49.md)
 - [CVE-2026-143528؛ اشکال هم‌زمانی XArray در هسته Linux](high/cve-2026-143528-xarray-linux-8bf6ca.md)
 - [CVE-2026-143532 — کش bind مربوط به SO_REUSEPORT در هسته Linux، سوکت ناسازگار را مجاز می‌کند](high/cve-2026-143532-bind-so-reuseport-linux-7d8b47.md)
