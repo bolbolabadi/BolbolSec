@@ -11,6 +11,7 @@ Vulnerabilities
 - [CVE-2026-131817: ChargePoint Home Flex `wpa_passphrase` Command Injection Enables Root-Level RCE](high/cve-2026-131817-chargepoint-home-flex-wpa-passphrase-command-inj-67b41c.md)
 - [CVE-2026-131827: RustDesk Windows Client IPC Flaw Enables Local Privilege Escalation to SYSTEM](high/cve-2026-131827-rustdesk-windows-client-ipc-flaw-enables-local-p-e6b458.md)
 - [CVE-2026-136422: Soda PDF Desktop PDF Parsing Memory Corruption Could Enable Remote Code Execution](high/cve-2026-136422-soda-pdf-desktop-pdf-parsing-memory-corruption-c-ad70d8.md)
+- [CVE-2026-136426: PyTorch PT2 Parsing Enables Arbitrary Code Execution](high/cve-2026-136426-pytorch-pt2-parsing-enables-arbitrary-code-execu-d5b3a9.md)
 - [CVE-2026-136432: PyTorch FileSystemReader Unsafe Deserialization Enables Remote Code Execution](high/cve-2026-136432-pytorch-filesystemreader-unsafe-deserialization--6456a1.md)
 - [CVE-2026-136440: Improper Permissions in pip Configuration Files Enable Local Privilege Escalation](high/cve-2026-136440-improper-permissions-in-pip-configuration-files--38b250.md)
 - [CVE-2026-136539: LiteLLM Pass-Through Endpoint Code Injection Enables Authenticated RCE](high/cve-2026-136539-litellm-pass-through-endpoint-code-injection-ena-06722a.md)
