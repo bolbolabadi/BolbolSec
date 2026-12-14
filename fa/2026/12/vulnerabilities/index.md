@@ -133,6 +133,7 @@
 - [CVE-2026-127951؛ ارتقای امتیازات محلی در Windows Process State Manager](high/cve-2026-127951-windows-process-state-manager-fc5363.md)
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
 - [آسیب‌پذیری CVE-2026-127956 در Windows TCP/IP: ارتقای امتیازات محلی با امتیاز ۷.۸](high/cve-2026-127956-windows-tcp-ip-e773ef.md)
+- [CVE-2026-127961؛ سرریز بافر heap در Windows SMB Client و خطر ارتقای سطح دسترسی](high/cve-2026-127961-heap-windows-smb-client-9d846b.md)
 - [CVE-2026-127962؛ افزایش امتیاز محلی در Windows Kernel با Race Condition](high/cve-2026-127962-windows-kernel-race-condition-49316b.md)
 - [CVE-2026-127966 | نقص Use after free در Windows Kernel؛ ارتقای امتیازات محلی](high/cve-2026-127966-use-after-free-windows-kernel-5fc404.md)
 - [CVE-2026-127971؛ آسیب‌پذیری استفاده پس از آزادسازی در Windows Kernel](high/cve-2026-127971-windows-kernel-ac051f.md)
