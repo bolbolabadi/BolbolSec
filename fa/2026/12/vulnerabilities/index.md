@@ -31,6 +31,7 @@
 - [CVE-2026-121807؛ کنترل مصرف حافظه در انتقال‌های Socket در phoenixframework phoenix](high/cve-2026-121807-socket-phoenixframework-phoenix-3a1bc6.md)
 - [CVE-2026-121834: تزریق فرمان در IBM AIX و VIOS با امتیاز ۷.۸](high/cve-2026-121834-ibm-aix-vios-b13dbb.md)
 - [CVE-2026-121883: جاوا‌سازی غیرقابل اعتماد در Apache Camel Netty](high/cve-2026-121883-apache-camel-netty-bc00dc.md)
+- [CVE-2026-1220؛ اشکال هم‌زمانی در V8 و خطر نوع‌گمراهی در Google Chrome](high/cve-2026-1220-v8-google-chrome-a35625.md)
 - [آسیب‌پذیری CVE-2026-122184 در Desktop Window Manager؛ وقتی یک سرریز بافر، دسترسی محلی را بالا می‌برد](high/cve-2026-122184-desktop-window-manager-337983.md)
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
 - [CVE-2026-122479؛ افزایش سطح دسترسی محلی در Windows Push Notification Core](high/cve-2026-122479-windows-push-notification-core-c7e78e.md)
