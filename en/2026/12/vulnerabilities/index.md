@@ -65,6 +65,7 @@ Vulnerabilities
 - [CVE-2026-124118: Local Privilege Escalation via Double Free in Windows Diagnostic Policy Service](high/cve-2026-124118-local-privilege-escalation-via-double-free-in-wi-7dfcf1.md)
 - [CVE-2026-124119: Local Privilege Escalation in Microsoft Windows Search Component](high/cve-2026-124119-local-privilege-escalation-in-microsoft-windows--6e0ef5.md)
 - [CVE-2026-124120: Use-After-Free Flaw in Windows Event Logging Service Enables Remote Privilege Elevation](high/cve-2026-124120-use-after-free-flaw-in-windows-event-logging-ser-7d424c.md)
+- [CVE-2026-124157: Network-Exploitable Heap Overflow Raises Risk for Windows BitLocker](high/cve-2026-124157-network-exploitable-heap-overflow-raises-risk-fo-e21802.md)
 - [CVE-2026-124169: Race Condition in Windows Sensor Data Service Enables Local Privilege Escalation](high/cve-2026-124169-race-condition-in-windows-sensor-data-service-en-2a2bbb.md)
 - [CVE-2026-124197: Windows SSTP Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-124197-windows-sstp-double-free-vulnerability-enables-l-7b88f9.md)
 - [CVE-2026-124203: Local Privilege Escalation via Windows Management Instrumentation](high/cve-2026-124203-local-privilege-escalation-via-windows-managemen-8a722e.md)
