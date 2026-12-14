@@ -795,6 +795,7 @@ Vulnerabilities
 - [CVE-2026-151185: Vim PowerShell Help Plugin Enables OS Command Injection](high/cve-2026-151185-vim-powershell-help-plugin-enables-os-command-in-b23374.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
+- [CVE-2026-16795: Unauthenticated SQL Injection in Quiz Maker WordPress Plugins](high/cve-2026-16795-unauthenticated-sql-injection-in-quiz-maker-wordp-2b1de3.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
 - [CVE-2026-24230: Unsafe Deserialization in NVIDIA NeMo Automodel](high/cve-2026-24230-unsafe-deserialization-in-nvidia-nemo-automodel-e3fec6.md)
 - [CVE-2026-28670 — Local Privilege Escalation via Repeated Confused-Deputy Permission Bypass](high/cve-2026-28670-local-privilege-escalation-via-repeated-confused--29e2d5.md)
