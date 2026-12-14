@@ -47,6 +47,7 @@ Vulnerabilities
 - [CVE-2026-122682: Windows Web Platform Storage Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122682-windows-web-platform-storage-use-after-free-enab-3136d1.md)
 - [CVE-2026-122683: Local Information Disclosure in Windows COM+ Event System Service](high/cve-2026-122683-local-information-disclosure-in-windows-com-even-15e6e3.md)
 - [CVE-2026-122694: Windows Kernel Race Condition Enables Local Privilege Escalation](high/cve-2026-122694-windows-kernel-race-condition-enables-local-priv-453768.md)
+- [CVE-2026-122696: Heap Overflow in Windows Audio Service Enables Local Privilege Escalation](high/cve-2026-122696-heap-overflow-in-windows-audio-service-enables-l-ff6d97.md)
 - [CVE-2026-122704: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122704-windows-kernel-use-after-free-enables-local-priv-a04544.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-122709: Use-After-Free Flaw in Windows Media Allows Local Privilege Escalation](high/cve-2026-122709-use-after-free-flaw-in-windows-media-allows-loca-71b340.md)
