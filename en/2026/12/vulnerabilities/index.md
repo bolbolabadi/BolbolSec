@@ -71,6 +71,7 @@ Vulnerabilities
 - [CVE-2026-122725: Use-After-Free in Windows Installer Enables Local Privilege Escalation](high/cve-2026-122725-use-after-free-in-windows-installer-enables-loca-98a9ef.md)
 - [CVE-2026-122737: Local Privilege Escalation via Race Condition in Windows User Manager Service](high/cve-2026-122737-local-privilege-escalation-via-race-condition-in-4ecb78.md)
 - [CVE-2026-122739: Heap Overflow in Windows Win32K Enables Local Privilege Escalation](high/cve-2026-122739-heap-overflow-in-windows-win32k-enables-local-pr-d0217d.md)
+- [CVE-2026-122744: Network-Reachable Access-Control Flaw in Windows AppX Deployment Service](high/cve-2026-122744-network-reachable-access-control-flaw-in-windows-7a8a08.md)
 - [CVE-2026-122745: Improper Input Validation in Windows Shell Enables Local Privilege Escalation](high/cve-2026-122745-improper-input-validation-in-windows-shell-enabl-78e42c.md)
 - [CVE-2026-122754: Windows Kernel Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-122754-windows-kernel-out-of-bounds-read-enables-local--230668.md)
 - [CVE-2026-122756: Integer Underflow in the Windows Kernel Enables Local Privilege Escalation](high/cve-2026-122756-integer-underflow-in-the-windows-kernel-enables--66bd8b.md)
