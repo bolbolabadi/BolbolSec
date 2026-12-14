@@ -181,6 +181,7 @@ Vulnerabilities
 - [CVE-2026-128276: Local Privilege Escalation via Heap Overflow in Servicing Stack Updates](high/cve-2026-128276-local-privilege-escalation-via-heap-overflow-in--d6ef66.md)
 - [CVE-2026-128283: Remote Code Execution Risk in Microsoft Graphics Component](high/cve-2026-128283-remote-code-execution-risk-in-microsoft-graphics-6de4fe.md)
 - [CVE-2026-128284: Local Privilege Escalation Vulnerability in Windows Resource Manager](high/cve-2026-128284-local-privilege-escalation-vulnerability-in-wind-2469e7.md)
+- [CVE-2026-128292: Local Privilege Escalation via Windows Kernel Transaction Manager Use-After-Free](high/cve-2026-128292-local-privilege-escalation-via-windows-kernel-tr-1f2a88.md)
 - [CVE-2026-128877: Authenticated SSRF in IBM Langflow OSS Can Leak Secrets](high/cve-2026-128877-authenticated-ssrf-in-ibm-langflow-oss-can-leak--b8368d.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129191: Remote Code Execution Vulnerability in Microsoft Office Word](high/cve-2026-129191-remote-code-execution-vulnerability-in-microsoft-a4df55.md)
