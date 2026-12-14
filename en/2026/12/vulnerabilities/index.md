@@ -259,6 +259,7 @@ Vulnerabilities
 - [CVE-2026-84107: Cleartext Sensitive-Data Logging in IBM Guardium Data Protection 12.2](high/cve-2026-84107-cleartext-sensitive-data-logging-in-ibm-guardium--c1f677.md)
 - [CVE-2026-85273: Braintrust Library Leaked Inline API Keys Into Tracing Telemetry](high/cve-2026-85273-braintrust-library-leaked-inline-api-keys-into-tr-b97209.md)
 - [CVE-2026-85710: Cache-Key Collision in middleware-if-unless Enables Authentication Bypass](high/cve-2026-85710-cache-key-collision-in-middleware-if-unless-enabl-3f717f.md)
+- [CVE-2026-87587: High-Severity V8 Use-After-Free Flaw Exploitable Through Crafted HTML in Google Chrome](high/cve-2026-87587-high-severity-v8-use-after-free-flaw-exploitable--e6be68.md)
 - [CVE-2026-87601: Race Condition in Chrome's V8 Engine Allows In-Sandbox Code Execution](high/cve-2026-87601-race-condition-in-chrome-s-v8-engine-allows-in-sa-b49518.md)
 - [CVE-2026-87612: Type Confusion in Google Chrome V8 Enables Sandbox Code Execution](high/cve-2026-87612-type-confusion-in-google-chrome-v8-enables-sandbo-033aa8.md)
 - [CVE-2026-87625: Chrome V8 Use-After-Free Enables Sandbox Code Execution via Crafted Extension](high/cve-2026-87625-chrome-v8-use-after-free-enables-sandbox-code-exe-7a7cea.md)
