@@ -201,6 +201,7 @@ Vulnerabilities
 - [CVE-2026-130225: Heap Buffer Overflow in Microsoft Office Word Poses High Risk](high/cve-2026-130225-heap-buffer-overflow-in-microsoft-office-word-po-6b5b30.md)
 - [CVE-2026-130227: High-Severity Heap Overflow Enables Remote Code Execution in Microsoft Office Word](high/cve-2026-130227-high-severity-heap-overflow-enables-remote-code--448cdb.md)
 - [CVE-2026-130228: Heap-Based Buffer Overflow in Microsoft Office PowerPoint Enables Remote Code Execution](high/cve-2026-130228-heap-based-buffer-overflow-in-microsoft-office-p-50a492.md)
+- [CVE-2026-130229: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-130229-high-severity-use-after-free-enables-remote-code-687698.md)
 - [CVE-2026-130229: High-Severity Use-After-Free in Microsoft Office Excel](high/cve-2026-130229-high-severity-use-after-free-in-microsoft-office-48aaa5.md)
 - [CVE-2026-130238: High-Severity Heap Overflow Poses Remote Code Execution Risk in Microsoft Office Word](high/cve-2026-130238-high-severity-heap-overflow-poses-remote-code-ex-49b6b9.md)
 - [CVE-2026-130239: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-130239-high-severity-use-after-free-enables-remote-code-048d50.md)
