@@ -44,6 +44,7 @@ Vulnerabilities
 - [CVE-2026-122492: Use-After-Free in Microsoft Graphics Component Enables Remote Code Execution](high/cve-2026-122492-use-after-free-in-microsoft-graphics-component-e-f891d6.md)
 - [CVE-2026-122505: Remote Code Execution Risk in Windows EAP-TTLS](high/cve-2026-122505-remote-code-execution-risk-in-windows-eap-ttls-454fe9.md)
 - [CVE-2026-122510: Windows Graphics Kernel Race Condition Enables Local Privilege Escalation](high/cve-2026-122510-windows-graphics-kernel-race-condition-enables-l-2d7a70.md)
+- [CVE-2026-122517: Local Privilege Escalation via Microsoft Graphics Component Out-of-Bounds Read](high/cve-2026-122517-local-privilege-escalation-via-microsoft-graphic-be1c7f.md)
 - [CVE-2026-122530: Local Privilege Escalation via Storage Port Driver Heap Overflow](high/cve-2026-122530-local-privilege-escalation-via-storage-port-driv-923c4e.md)
 - [CVE-2026-122535: Local Privilege Escalation via Use-After-Free in Windows Network Setup Service](high/cve-2026-122535-local-privilege-escalation-via-use-after-free-in-9f09b2.md)
 - [CVE-2026-122537: Windows NTFS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122537-windows-ntfs-use-after-free-enables-local-privil-a7decb.md)
