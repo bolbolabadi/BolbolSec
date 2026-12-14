@@ -425,6 +425,7 @@
 - [CVE-2026-140215؛ اجرای کد از راه دور نیست، ولی مسیر جست‌وجوی کنترل‌نشده در Acrobat Reader جدی است](high/cve-2026-140215-acrobat-reader-237c11.md)
 - [CVE-2026-140229؛ خستگی حافظه در isaacs node-tar پیش از ارتقا به 8.0.0](high/cve-2026-140229-isaacs-node-tar-8-0-0-c79586.md)
 - [CVE-2026-140231؛ مصرف بیش از حد حافظه در isaacs node-tar](high/cve-2026-140231-isaacs-node-tar-450d67.md)
+- [CVE-2026-140232 در node-tar؛ آرشیو tar می‌تواند فرایند Node.js را متوقف کند](high/cve-2026-140232-node-tar-tar-node-js-4f2ada.md)
 - [CVE-2026-140233؛ دور زدن فیلتر آرشیو در isaacs node-tar](high/cve-2026-140233-isaacs-node-tar-7f7c3b.md)
 - [CVE-2026-140245؛ دور زدن کنترل مسیر در node-tar و خطر نوشتن خارج از پوشه استخراج](high/cve-2026-140245-node-tar-930c3a.md)
 - [CVE-2026-140246؛ دور زدن کنترل مسیر در isaacs node-tar](high/cve-2026-140246-isaacs-node-tar-6161bd.md)
