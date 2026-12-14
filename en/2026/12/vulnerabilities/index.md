@@ -288,6 +288,7 @@ Vulnerabilities
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
+- [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
 - [CVE-2026-143409: Linux SH7785 Boot-Time Memory Corruption in the SuperH Interrupt Controller](high/cve-2026-143409-linux-sh7785-boot-time-memory-corruption-in-the--3c5750.md)
 - [CVE-2026-143464: Linux arm64 AM62A Device Tree Reserves Insufficient Wakeup R5F Memory](high/cve-2026-143464-linux-arm64-am62a-device-tree-reserves-insuffici-690ab4.md)
