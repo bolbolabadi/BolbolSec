@@ -129,6 +129,7 @@ Vulnerabilities
 - [CVE-2026-135621: Stored XSS in WP Express Checkout Affects Versions Through 2.5.5](high/cve-2026-135621-stored-xss-in-wp-express-checkout-affects-versio-978ba3.md)
 - [CVE-2026-136002: Reflected XSS Flaw in Brainstorm Force SureCart](high/cve-2026-136002-reflected-xss-flaw-in-brainstorm-force-surecart-38473e.md)
 - [CVE-2026-136016: Stored XSS in Aman NextMove Lite](high/cve-2026-136016-stored-xss-in-aman-nextmove-lite-dbe1ed.md)
+- [CVE-2026-136046: Stored XSS Flaw in The Events Calendar Fixed in 6.18.5](high/cve-2026-136046-stored-xss-flaw-in-the-events-calendar-fixed-in--eecaa2.md)
 - [CVE-2026-136110: Reflected XSS Risk in WP Directory Kit](high/cve-2026-136110-reflected-xss-risk-in-wp-directory-kit-e8bfe6.md)
 - [CVE-2026-13637: Stack-Based Buffer Overflow in Synology DSM Secure SignIn Service](high/cve-2026-13637-stack-based-buffer-overflow-in-synology-dsm-secur-d3e8af.md)
 - [CVE-2026-136570: Unauthenticated Network Denial of Service in .NET](high/cve-2026-136570-unauthenticated-network-denial-of-service-in-net-a3f0f2.md)
