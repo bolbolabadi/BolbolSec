@@ -86,6 +86,7 @@ Vulnerabilities
 - [CVE-2026-124157: Network-Exploitable Heap Overflow Raises Risk for Windows BitLocker](high/cve-2026-124157-network-exploitable-heap-overflow-raises-risk-fo-e21802.md)
 - [CVE-2026-124169: Race Condition in Windows Sensor Data Service Enables Local Privilege Escalation](high/cve-2026-124169-race-condition-in-windows-sensor-data-service-en-2a2bbb.md)
 - [CVE-2026-124197: Windows SSTP Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-124197-windows-sstp-double-free-vulnerability-enables-l-7b88f9.md)
+- [CVE-2026-124202: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-124202-heap-overflow-in-windows-fast-fat-driver-enables-dd9f86.md)
 - [CVE-2026-124203: Local Privilege Escalation via Windows Management Instrumentation](high/cve-2026-124203-local-privilege-escalation-via-windows-managemen-8a722e.md)
 - [CVE-2026-124208: Network-Based Heap Overflow in Microsoft Office Excel](high/cve-2026-124208-network-based-heap-overflow-in-microsoft-office--cdd9f2.md)
 - [CVE-2026-124246: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-124246-sql-injection-enables-privilege-escalation-in-mi-9a754c.md)
