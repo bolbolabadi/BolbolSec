@@ -231,6 +231,7 @@ Vulnerabilities
 - [CVE-2026-141574: Use-After-Free in Microsoft Office Enables Local Privilege Escalation](high/cve-2026-141574-use-after-free-in-microsoft-office-enables-local-a46e03.md)
 - [CVE-2026-141576: Local Code Execution Risk in Microsoft Graphics Component](high/cve-2026-141576-local-code-execution-risk-in-microsoft-graphics--160132.md)
 - [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
+- [CVE-2026-141579: Local Code Execution Risk in Microsoft Graphics Component](high/cve-2026-141579-local-code-execution-risk-in-microsoft-graphics--6c691c.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141622: MongoDB Server Diagnostic Output Can Expose Authentication Material](high/cve-2026-141622-mongodb-server-diagnostic-output-can-expose-auth-337aef.md)
 - [CVE-2026-141625: MongoDB Aggregation Flaw Exposes Restricted Collections](high/cve-2026-141625-mongodb-aggregation-flaw-exposes-restricted-coll-16257a.md)
