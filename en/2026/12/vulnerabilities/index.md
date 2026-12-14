@@ -419,6 +419,7 @@ Vulnerabilities
 - [CVE-2026-143463: Linux Kernel Device-Tree Memory Reservation Mismatch on TI AM62A7 SK Weakens R5F Firmware Isolation](high/cve-2026-143463-linux-kernel-device-tree-memory-reservation-mism-dd8b4b.md)
 - [CVE-2026-143464: Linux arm64 AM62A Device Tree Reserves Insufficient Wakeup R5F Memory](high/cve-2026-143464-linux-arm64-am62a-device-tree-reserves-insuffici-690ab4.md)
 - [CVE-2026-143465: Linux Kernel MT8188 Device Tree Leaves SCP Firmware DMA Window Unprotected](high/cve-2026-143465-linux-kernel-mt8188-device-tree-leaves-scp-firmw-851828.md)
+- [CVE-2026-143466: Linux Kernel Removes Legacy IPv6 Socket Option IPV6_ADDRFORM](high/cve-2026-143466-linux-kernel-removes-legacy-ipv6-socket-option-i-646a4b.md)
 - [CVE-2026-143471: Linux Kernel IPVS Connection-Deletion Race Enables Kernel Use-After-Free](high/cve-2026-143471-linux-kernel-ipvs-connection-deletion-race-enabl-989ce3.md)
 - [CVE-2026-143477: Linux Kernel ext4 Out-of-Bounds memmove Can Crash the Kernel](high/cve-2026-143477-linux-kernel-ext4-out-of-bounds-memmove-can-cras-f28099.md)
 - [CVE-2026-143480: Linux Kernel keyctl_pkey_e_d_s() Userspace Buffer Overflow](high/cve-2026-143480-linux-kernel-keyctl-pkey-e-d-s-userspace-buffer--c2f5be.md)
