@@ -269,6 +269,7 @@ Vulnerabilities
 - [CVE-2026-141812: V8 Use-After-Free Enables Sandboxed Code Execution in Chromium Browsers](high/cve-2026-141812-v8-use-after-free-enables-sandboxed-code-executi-d12aa5.md)
 - [CVE-2026-141813: High-Severity V8 Type Confusion Flaw in Google Chrome](high/cve-2026-141813-high-severity-v8-type-confusion-flaw-in-google-c-abee43.md)
 - [CVE-2026-141822: High-Severity Out-of-Bounds Read in Chrome Cache](high/cve-2026-141822-high-severity-out-of-bounds-read-in-chrome-cache-812739.md)
+- [CVE-2026-141829: Chrome Compositing Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141829-chrome-compositing-use-after-free-enables-sandbo-ec21d2.md)
 - [CVE-2026-141831: Chrome Accessibility Type Confusion Enables Sandbox Escape](high/cve-2026-141831-chrome-accessibility-type-confusion-enables-sand-ff8615.md)
 - [CVE-2026-141834: Chrome Skia Buffer Overflow Enables Renderer Code Execution](high/cve-2026-141834-chrome-skia-buffer-overflow-enables-renderer-cod-4a25ad.md)
 - [CVE-2026-141838: High-Severity Type Confusion in Google Chrome Sources Enables Sandbox Code Execution](high/cve-2026-141838-high-severity-type-confusion-in-google-chrome-so-bdd252.md)
