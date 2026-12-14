@@ -117,6 +117,7 @@
 - [CVE-2026-125557 — آسیب‌پذیری سرریز بافر در Windows Installer و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125557-windows-installer-ca502a.md)
 - [CVE-2026-125558؛ سرریز بافر در Windows PowerShell با پیامد اجرای کد از راه دور](high/cve-2026-125558-windows-powershell-68b2d6.md)
 - [CVE-2026-125561؛ ارتقای امتیازات محلی از راه درایور UDFS در ویندوز](high/cve-2026-125561-udfs-b60d1b.md)
+- [CVE-2026-125562؛ ضعف احراز هویت و ارتقای امتیازات محلی در Windows Diagnostic Execution Service](high/cve-2026-125562-windows-diagnostic-execution-service-2a79c1.md)
 - [CVE-2026-125586؛ آزادسازی مضاعف حافظه در Windows CNG Key Isolation Service](high/cve-2026-125586-windows-cng-key-isolation-service-7aa35a.md)
 - [CVE-2026-125587؛ بررسی آسیب‌پذیری Use after free در Windows Connected User Experiences and Telemetry](high/cve-2026-125587-use-after-free-windows-connected-user-experience-8637b1.md)
 - [CVE-2026-125597؛ ارتقای امتیازات محلی در Windows Network Connectivity Assistant Service](high/cve-2026-125597-windows-network-connectivity-assistant-service-929a36.md)
