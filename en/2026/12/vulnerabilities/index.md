@@ -491,6 +491,7 @@ Vulnerabilities
 - [CVE-2026-125517: Race Condition in Windows Telephony Service Enables Local Privilege Elevation](medium/cve-2026-125517-race-condition-in-windows-telephony-service-enab-f61a3a.md)
 - [CVE-2026-126116: dotCMS /api/js Module Loader Reads Cross-Site JavaScript Modules with System Privileges](medium/cve-2026-126116-dotcms-api-js-module-loader-reads-cross-site-jav-679917.md)
 - [CVE-2026-126117: dotCMS Edit Mode Anywhere Proxy SSRF Exposes Internal Requests and Page Data](medium/cve-2026-126117-dotcms-edit-mode-anywhere-proxy-ssrf-exposes-int-3ffcd8.md)
+- [CVE-2026-126513: Out-of-Bounds Read in Microsoft Office Excel Allows Network-Based Information Disclosure](medium/cve-2026-126513-out-of-bounds-read-in-microsoft-office-excel-all-60488b.md)
 - [CVE-2026-126783: Predictable Tokens Enable Session Hijacking in Fortra Globalscape EFT](medium/cve-2026-126783-predictable-tokens-enable-session-hijacking-in-f-d5de6a.md)
 - [CVE-2026-126926: Improper Certificate Validation in IBM AIX and VIOS NIM](medium/cve-2026-126926-improper-certificate-validation-in-ibm-aix-and-v-087df1.md)
 - [CVE-2026-127969: Race Condition in Windows Hyper-V Enables Local Denial of Service](medium/cve-2026-127969-race-condition-in-windows-hyper-v-enables-local--099a09.md)
