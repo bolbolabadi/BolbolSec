@@ -754,6 +754,7 @@ Vulnerabilities
 - [CVE-2026-68618: Modem Out-of-Bounds Write Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68618-modem-out-of-bounds-write-enables-remote-privileg-f70a06.md)
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
+- [CVE-2026-81066: SQL Injection in Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81066-sql-injection-in-dell-secure-connect-gateway-virt-9f949a.md)
 - [CVE-2026-81135: OS Command Injection in Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81135-os-command-injection-in-dell-secure-connect-gatew-ed4547.md)
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
 - [CVE-2026-81143: Missing Authentication Flaw in Dell Secure Connect Gateway Virtual Edition Lets Local Users Reach Remote Execution](high/cve-2026-81143-missing-authentication-flaw-in-dell-secure-connec-2991d4.md)
