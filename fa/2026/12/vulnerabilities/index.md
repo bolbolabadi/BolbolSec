@@ -339,6 +339,7 @@
 - [CVE-2026-131672؛ ارتقای امتیازات محلی در Windows ReFS Deduplication Service](high/cve-2026-131672-windows-refs-deduplication-service-4e44c0.md)
 - [CVE-2026-131672؛ ارتقای امتیازات محلی در Windows ReFS Deduplication Service](high/cve-2026-131672-windows-refs-deduplication-service-df86ee.md)
 - [CVE-2026-131673؛ آسیب‌پذیری استفاده پس از آزادسازی در سرویس QWAVE و خطر ارتقای امتیازات محلی](high/cve-2026-131673-qwave-a6dc86.md)
+- [CVE-2026-131681؛ نقص Use after free در سرویس QWAVE ویندوز](high/cve-2026-131681-use-after-free-qwave-570a0b.md)
 - [CVE-2026-131683: ارتقای امتیازات محلی از راه «استفاده پس از آزادسازی» در Print Spooler ویندوز](high/cve-2026-131683-print-spooler-d68a90.md)
 - [CVE-2026-132095؛ نشت توکن dotCMS می‌تواند به دسترسی خواندن و نوشتن WebDAV منجر شود](high/cve-2026-132095-dotcms-webdav-17ec6e.md)
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
