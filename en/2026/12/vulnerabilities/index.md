@@ -574,6 +574,7 @@ Vulnerabilities
 - [CVE-2026-147582: Unauthenticated Logical-Time Manipulation Disrupts MongoDB Sharded Clusters](high/cve-2026-147582-unauthenticated-logical-time-manipulation-disrup-ec8071.md)
 - [CVE-2026-148718: DoS Vulnerability in plist npm Binary Parser via Duplicate Offset Entries](high/cve-2026-148718-dos-vulnerability-in-plist-npm-binary-parser-via-b3a29e.md)
 - [CVE-2026-148745: Stored XSS Risk in Cozmoslabs Paid Member Subscriptions](high/cve-2026-148745-stored-xss-risk-in-cozmoslabs-paid-member-subscr-c392fd.md)
+- [CVE-2026-148756: Stored XSS Affects WCFM Membership Before 2.12.1](high/cve-2026-148756-stored-xss-affects-wcfm-membership-before-2-12-1-fd1fbf.md)
 - [CVE-2026-148761: CSRF Risk in WP Posts Carousel Prior to 2.3.1](high/cve-2026-148761-csrf-risk-in-wp-posts-carousel-prior-to-2-3-1-964064.md)
 - [CVE-2026-148803: CSRF Risk in hippooo Hippoo Mobile App for WooCommerce](high/cve-2026-148803-csrf-risk-in-hippooo-hippoo-mobile-app-for-wooco-6c82f9.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
