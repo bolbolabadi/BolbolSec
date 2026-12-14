@@ -175,6 +175,7 @@ Vulnerabilities
 - [CVE-2026-137211: Local Privilege Escalation in Windows Work Folder Service](high/cve-2026-137211-local-privilege-escalation-in-windows-work-folde-cb3cea.md)
 - [CVE-2026-137223: Race Condition in Windows Remote Access Connection Manager Enables Local Privilege Escalation](high/cve-2026-137223-race-condition-in-windows-remote-access-connecti-fb8723.md)
 - [CVE-2026-137225: Local Privilege Escalation Through a Use-After-Free in Windows BITS](high/cve-2026-137225-local-privilege-escalation-through-a-use-after-f-4f884a.md)
+- [CVE-2026-137227: High-Severity Use-After-Free in Windows NVMe over Fabrics Opens Pre-Authentication Remote Code Execution Path](high/cve-2026-137227-high-severity-use-after-free-in-windows-nvme-ove-e080c3.md)
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
 - [CVE-2026-138022: Adobe Acrobat Reader Out-of-Bounds Write Enables User-Level Code Execution](high/cve-2026-138022-adobe-acrobat-reader-out-of-bounds-write-enables-2d91a6.md)
 - [CVE-2026-138057: Stored XSS in Jegtheme Jeg Kit for Elementor](high/cve-2026-138057-stored-xss-in-jegtheme-jeg-kit-for-elementor-92c8dd.md)
