@@ -716,6 +716,7 @@ Vulnerabilities
 - [CVE-2026-77530: FacturaScripts ListAccount Flaw Enables Unauthorized Accounting Configuration Changes](medium/cve-2026-77530-facturascripts-listaccount-flaw-enables-unauthori-2cceec.md)
 - [CVE-2026-81132: OS Command Injection Flaw Patched in Dell Secure Connect Gateway - Virtual Edition](medium/cve-2026-81132-os-command-injection-flaw-patched-in-dell-secure--c1d5e0.md)
 - [CVE-2026-81150: Path Traversal in Dell Secure Connect Gateway Virtual Edition](medium/cve-2026-81150-path-traversal-in-dell-secure-connect-gateway-vir-d2dbfd.md)
+- [CVE-2026-81223: Dell Secure Connect Gateway - Virtual Edition Local Privilege Escalation](medium/cve-2026-81223-dell-secure-connect-gateway-virtual-edition-local-ad218d.md)
 - [CVE-2026-81230: Script Injection Vulnerability Patched in Dell Secure Connect Gateway Virtual Edition](medium/cve-2026-81230-script-injection-vulnerability-patched-in-dell-se-ac4b09.md)
 - [CVE-2026-8146: Improper Access Control in Thermaltake TT RGB PLUS Driver](medium/cve-2026-8146-improper-access-control-in-thermaltake-tt-rgb-plus-ea30c5.md)
 - [CVE-2026-84056: Improper Certificate Validation in IBM Guardium Data Protection 12.2](medium/cve-2026-84056-improper-certificate-validation-in-ibm-guardium-d-9a775f.md)
