@@ -366,6 +366,7 @@ Vulnerabilities
 - [CVE-2026-140246: node-tar Symlink Containment Bypass Exposes Non-Windows Extraction Paths](high/cve-2026-140246-node-tar-symlink-containment-bypass-exposes-non--29a9df.md)
 - [CVE-2026-140247: node-tar Path Traversal Can Escape the Extraction Directory](high/cve-2026-140247-node-tar-path-traversal-can-escape-the-extractio-bc2d17.md)
 - [CVE-2026-140248: node-tar Nested Symlink Target Escapes Extraction Root](high/cve-2026-140248-node-tar-nested-symlink-target-escapes-extractio-d0e076.md)
+- [CVE-2026-140249: node-tar Symlink Chain Enables Arbitrary File Read and Write](high/cve-2026-140249-node-tar-symlink-chain-enables-arbitrary-file-re-34bd29.md)
 - [CVE-2026-140250: node-tar Chained-Symlink Containment Bypass Enables Path Traversal](high/cve-2026-140250-node-tar-chained-symlink-containment-bypass-enab-dd8e49.md)
 - [CVE-2026-140251: node-tar Crafted Archive Deadlock Causes POSIX Extraction Denial of Service](high/cve-2026-140251-node-tar-crafted-archive-deadlock-causes-posix-e-750332.md)
 - [CVE-2026-140252: node-tar synchronous stream extraction can hang indefinitely](high/cve-2026-140252-node-tar-synchronous-stream-extraction-can-hang--971a7e.md)
