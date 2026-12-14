@@ -9,6 +9,7 @@
 - [CVE-2025-10502؛ سرریز بافر هیپ در ANGLE و خطر بهره‌برداری از راه دور در Google Chrome](high/cve-2025-10502-angle-google-chrome-9f8994.md)
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
 - [CVE-2026-102498: آسیب‌پذیری FreeIPA که به مهاجم راه دور، ارتقای امتیازات کامل می‌دهد](high/cve-2026-102498-freeipa-d0b247.md)
+- [CVE-2026-104156؛ امکان ایجاد پیوند Bluetooth بدون رضایت کاربر در Android](high/cve-2026-104156-bluetooth-android-81795f.md)
 - [CVE-2026-105519: آسیب‌پذیری اجرای کد از راه دور در Microsoft IIS](high/cve-2026-105519-microsoft-iis-eb7f21.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [CVE-2026-106481: وقتی resource proxy افزونه Wavefront به دری برای نشت داده تبدیل می‌شود](high/cve-2026-106481-resource-proxy-wavefront-9644ce.md)
