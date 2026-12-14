@@ -224,6 +224,7 @@ Vulnerabilities
 - [CVE-2026-141656: High-Severity Outlook Integer Overflow Could Enable Remote Code Execution](high/cve-2026-141656-high-severity-outlook-integer-overflow-could-ena-2551af.md)
 - [CVE-2026-141690: Chrome Editing Use-After-Free Enables Sandbox Code Execution](high/cve-2026-141690-chrome-editing-use-after-free-enables-sandbox-co-ca08c2.md)
 - [CVE-2026-141693: V8 Type Confusion Enables Chrome Sandbox Code Execution](high/cve-2026-141693-v8-type-confusion-enables-chrome-sandbox-code-ex-ccfc14.md)
+- [CVE-2026-141695: High-Severity V8 Out-of-Bounds Read Enables Chrome Sandbox Code Execution](high/cve-2026-141695-high-severity-v8-out-of-bounds-read-enables-chro-4ee626.md)
 - [CVE-2026-141698: Use-After-Free in Google Chrome Enables Sandbox Code Execution](high/cve-2026-141698-use-after-free-in-google-chrome-enables-sandbox--1bff77.md)
 - [CVE-2026-141705: Use-After-Free in Google Chrome Selection Component Allows Sandbox-Level Code Execution](high/cve-2026-141705-use-after-free-in-google-chrome-selection-compon-ea08d6.md)
 - [CVE-2026-141716: High-Severity V8 Memory Corruption Flaw Affects Google Chrome](high/cve-2026-141716-high-severity-v8-memory-corruption-flaw-affects--34e39a.md)
