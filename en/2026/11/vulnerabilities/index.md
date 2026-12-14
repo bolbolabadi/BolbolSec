@@ -129,6 +129,7 @@ Vulnerabilities
 - [Critical Chrome Flaw CVE-2026-134401 Enables Code Execution Outside the Browser Sandbox](critical/critical-chrome-flaw-cve-2026-134401-enables-code-execution-outs-89795c.md)
 - [CVE-2015-9383: Insufficient Data Limits a Defensible Vulnerability Assessment](critical/cve-2015-9383-insufficient-data-limits-a-defensible-vulnerabilit-385dd6.md)
 - [CVE-2023-48230: Limited Microsoft Advisory Data Leaves Impact and Exploitability Unresolved](critical/cve-2023-48230-limited-microsoft-advisory-data-leaves-impact-and-1f4547.md)
+- [CVE-2026-123910 and CVE-2026-123911: Network-Reachable ESX Flaws Enable Code Execution on the Hypervisor in VMSA-2026-0011](critical/cve-2026-123910-and-cve-2026-123911-network-reachable-esx-flaws--c1ffc2.md)
 - [CVE-2026-125812: WP Rocket Path Traversal RCE Exploited in the Wild](critical/cve-2026-125812-wp-rocket-path-traversal-rce-exploited-in-the-wi-829dcd.md)
 - [CVE-2026-126961: Unauthenticated RCE Flaw Found in Devman OpenCart Google Marketing Tools](critical/cve-2026-126961-unauthenticated-rce-flaw-found-in-devman-opencar-19f471.md)
 - [CVE-2026-129448: Critical Apache Roller Deserialization Flaw Under Active Exploitation](critical/cve-2026-129448-critical-apache-roller-deserialization-flaw-unde-d51129.md)
