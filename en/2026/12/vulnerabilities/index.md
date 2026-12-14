@@ -1426,6 +1426,7 @@ Vulnerabilities
 - [CVE-2026-139387: Residual Kernel Memory Exposed Through Linux ALSA line6](informational/cve-2026-139387-residual-kernel-memory-exposed-through-linux-als-1ab261.md)
 - [CVE-2026-139394: Linux Meson SPI Driver Fixes Invalid DMA Unmap on Mapping Failure](informational/cve-2026-139394-linux-meson-spi-driver-fixes-invalid-dma-unmap-o-09af92.md)
 - [CVE-2026-139397: Linux axi-spi-engine driver can report SPI transfers complete prematurely](informational/cve-2026-139397-linux-axi-spi-engine-driver-can-report-spi-trans-91a6f0.md)
+- [CVE-2026-139398: Linux AMD Vangogh Audio Driver Cleanup Flaw](informational/cve-2026-139398-linux-amd-vangogh-audio-driver-cleanup-flaw-172f52.md)
 - [CVE-2026-139399: Linux Kernel AMD ASoC Rollback Cleanup Flaw](informational/cve-2026-139399-linux-kernel-amd-asoc-rollback-cleanup-flaw-cd1023.md)
 - [CVE-2026-139402: Linux Kernel hisi_acc_vfio_pci Exposes Migration Registers Across the VFIO Guest Boundary](informational/cve-2026-139402-linux-kernel-hisi-acc-vfio-pci-exposes-migration-8c47cf.md)
 - [CVE-2026-139407: Linux Comedi pcmmio IRQ validation gap](informational/cve-2026-139407-linux-comedi-pcmmio-irq-validation-gap-ffc986.md)
