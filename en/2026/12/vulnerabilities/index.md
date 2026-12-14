@@ -62,6 +62,7 @@ Vulnerabilities
 - [CVE-2026-122705: Windows Graphics Kernel Integer Overflow Enables Local Privilege Escalation](high/cve-2026-122705-windows-graphics-kernel-integer-overflow-enables-a81ea2.md)
 - [CVE-2026-122706: Heap Overflow in Windows Autopilot Enables Local Privilege Escalation](high/cve-2026-122706-heap-overflow-in-windows-autopilot-enables-local-28410c.md)
 - [CVE-2026-122709: Use-After-Free Flaw in Windows Media Allows Local Privilege Escalation](high/cve-2026-122709-use-after-free-flaw-in-windows-media-allows-loca-71b340.md)
+- [CVE-2026-122711: Heap Overflow in Windows Win32K Enables Local Privilege Escalation](high/cve-2026-122711-heap-overflow-in-windows-win32k-enables-local-pr-69eebd.md)
 - [CVE-2026-122714: Windows Graphics Kernel Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122714-windows-graphics-kernel-untrusted-pointer-derefe-03625e.md)
 - [CVE-2026-122716: Local Privilege Escalation via Use-After-Free in Microsoft Windows Search](high/cve-2026-122716-local-privilege-escalation-via-use-after-free-in-6c0da5.md)
 - [CVE-2026-122716: Use-After-Free Local Privilege Escalation in Microsoft Windows Search Component](high/cve-2026-122716-use-after-free-local-privilege-escalation-in-mic-51229f.md)
