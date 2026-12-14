@@ -1317,6 +1317,7 @@ Vulnerabilities
 - [CVE-2026-116092 Withdrawn as Unused: No Vulnerability or Affected Products Identified](informational/cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208.md)
 - [CVE-2026-118968: Denial-of-Service Risk in Qt Multimedia WAV Decoding](informational/cve-2026-118968-denial-of-service-risk-in-qt-multimedia-wav-deco-e9aae1.md)
 - [CVE-2026-119782: Xen Stale TLB Entry Can Permit Access to Reused Guest Pages](informational/cve-2026-119782-xen-stale-tlb-entry-can-permit-access-to-reused--83dea7.md)
+- [CVE-2026-119814: PicPeak Cross-Owner Metadata Disclosure](informational/cve-2026-119814-picpeak-cross-owner-metadata-disclosure-1fd6b0.md)
 - [CVE-2026-120089: dotCMS User API Exposes Sensitive Account Metadata](informational/cve-2026-120089-dotcms-user-api-exposes-sensitive-account-metada-33d6bf.md)
 - [CVE-2026-122256: PicPeak Stored XSS in Administrative Logo Uploads](informational/cve-2026-122256-picpeak-stored-xss-in-administrative-logo-upload-22d858.md)
 - [CVE-2026-124050: Privilege-Bypass Risk in Progress WhatsUp Gold Web API](informational/cve-2026-124050-privilege-bypass-risk-in-progress-whatsup-gold-w-bb8023.md)
