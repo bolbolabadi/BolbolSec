@@ -357,6 +357,7 @@ Vulnerabilities
 - [CVE-2026-140230: Crafted tar archives can exhaust Node.js heap via node-tar](high/cve-2026-140230-crafted-tar-archives-can-exhaust-node-js-heap-vi-c238ab.md)
 - [CVE-2026-140231: node-tar Memory Exhaustion DoS via Unbounded Archive Buffering](high/cve-2026-140231-node-tar-memory-exhaustion-dos-via-unbounded-arc-14baed.md)
 - [CVE-2026-140233: isaacs node-tar Archive-Filter Bypass During Repacking](high/cve-2026-140233-isaacs-node-tar-archive-filter-bypass-during-rep-94f175.md)
+- [CVE-2026-140244: node-tar Symlink Flaw Enables Arbitrary File Reads](high/cve-2026-140244-node-tar-symlink-flaw-enables-arbitrary-file-rea-814d76.md)
 - [CVE-2026-140245: Silent Symlink Escape in isaacs node-tar via Trailing '/.' Entries](high/cve-2026-140245-silent-symlink-escape-in-isaacs-node-tar-via-tra-3130c3.md)
 - [CVE-2026-140246: node-tar Symlink Containment Bypass Exposes Non-Windows Extraction Paths](high/cve-2026-140246-node-tar-symlink-containment-bypass-exposes-non--29a9df.md)
 - [CVE-2026-140247: node-tar Path Traversal Can Escape the Extraction Directory](high/cve-2026-140247-node-tar-path-traversal-can-escape-the-extractio-bc2d17.md)
