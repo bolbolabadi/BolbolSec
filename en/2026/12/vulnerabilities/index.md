@@ -1429,6 +1429,7 @@ Vulnerabilities
 - [CVE-2026-141809: Critical Google Chrome GPU Flaw May Enable Out-of-Sandbox Code Execution](critical/cve-2026-141809-critical-google-chrome-gpu-flaw-may-enable-out-o-8050fe.md)
 - [CVE-2026-141825: Critical Out-of-Bounds Write in Chrome's Tint Shader Compiler](critical/cve-2026-141825-critical-out-of-bounds-write-in-chrome-s-tint-sh-202ed5.md)
 - [CVE-2026-141830: Use-After-Free in Google Chrome Payments Opens Door to Sandbox Escape](critical/cve-2026-141830-use-after-free-in-google-chrome-payments-opens-d-5faa0c.md)
+- [CVE-2026-141840: Use-After-Free in Chrome's Auth Component Enables Sandbox Escape](critical/cve-2026-141840-use-after-free-in-chrome-s-auth-component-enable-a633cc.md)
 - [CVE-2026-141847: Critical Chrome Use-After-Free Enables Potential Sandbox Escape](critical/cve-2026-141847-critical-chrome-use-after-free-enables-potential-45cbfe.md)
 - [CVE-2026-141857: Critical Use-After-Free in Chrome Web Authentication Threatens Sandbox Escape](critical/cve-2026-141857-critical-use-after-free-in-chrome-web-authentica-a3270e.md)
 - [CVE-2026-141859: Google Chrome FedCM Use-After-Free Enables Arbitrary Code Execution Outside the Sandbox](critical/cve-2026-141859-google-chrome-fedcm-use-after-free-enables-arbit-47b626.md)
