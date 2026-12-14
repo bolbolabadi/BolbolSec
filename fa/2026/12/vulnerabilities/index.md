@@ -200,6 +200,7 @@
 - [CVE-2026-126509: آسیب‌پذیری Use After Free در Windows Update Stack و خطر ارتقای امتیاز محلی](high/cve-2026-126509-use-after-free-windows-update-stack-255952.md)
 - [CVE-2026-126511: سرریز بافر در سرویس Workstation ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-126511-workstation-70d4d8.md)
 - [CVE-2026-126514؛ رقابت زمانی در Windows Update Stack و خطر ارتقای امتیازات محلی](high/cve-2026-126514-windows-update-stack-9e8e5f.md)
+- [CVE-2026-126515؛ خطر اجرای کد از راه دور در Windows Imaging Component](high/cve-2026-126515-windows-imaging-component-249a51.md)
 - [CVE-2026-126516: سرریز بافر در مولفه گرافیکی مایکروسافت با امکان اجرای کد از راه دور](high/cve-2026-126516-527c12.md)
 - [CVE-2026-126532: اشاره‌گر تهی در Windows Overlay Filter و خطر ارتقای امتیازات محلی](high/cve-2026-126532-windows-overlay-filter-e195d6.md)
 - [آسیب‌پذیری CVE-2026-126924 در NIM سیستم‌های IBM AIX و VIOS](high/cve-2026-126924-nim-ibm-aix-vios-227ec4.md)
