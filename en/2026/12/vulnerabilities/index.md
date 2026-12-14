@@ -205,6 +205,7 @@ Vulnerabilities
 - [CVE-2026-140095: ReDoS in python-semver Lets Crafted Version Strings Monopolize the Python Process](high/cve-2026-140095-redos-in-python-semver-lets-crafted-version-stri-b42c15.md)
 - [CVE-2026-140129: Public Exploit Targets Tenda CP3 RTSP Service](high/cve-2026-140129-public-exploit-targets-tenda-cp3-rtsp-service-5f107b.md)
 - [CVE-2026-140158: Out-of-Bounds Write in Adobe Acrobat Reader Opens Door to Arbitrary Code Execution](high/cve-2026-140158-out-of-bounds-write-in-adobe-acrobat-reader-open-4e61f6.md)
+- [CVE-2026-140167: Use-After-Free in Adobe Acrobat Reader DC Annotation Handling Allows Remote Code Execution](high/cve-2026-140167-use-after-free-in-adobe-acrobat-reader-dc-annota-2baa72.md)
 - [CVE-2026-140195: A Malicious Document Could Trigger Code Execution in Adobe Acrobat Reader](high/cve-2026-140195-a-malicious-document-could-trigger-code-executio-86c95d.md)
 - [CVE-2026-140215: Acrobat Reader Uncontrolled Search Path Element Enables Code Execution](high/cve-2026-140215-acrobat-reader-uncontrolled-search-path-element--357755.md)
 - [CVE-2026-140229: node-tar decompression flaw enables memory-exhaustion denial of service](high/cve-2026-140229-node-tar-decompression-flaw-enables-memory-exhau-e3e579.md)
