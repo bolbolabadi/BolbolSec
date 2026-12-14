@@ -127,6 +127,7 @@ Vulnerabilities
 - [CVE-2026-122908: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-122908-heap-overflow-in-windows-fast-fat-driver-enables-d35904.md)
 - [CVE-2026-122910: Windows Biometric Service Heap Overflow Enables Local Privilege Escalation](high/cve-2026-122910-windows-biometric-service-heap-overflow-enables--aa215f.md)
 - [CVE-2026-122916: Windows Narrator Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122916-windows-narrator-untrusted-pointer-dereference-e-747dab.md)
+- [CVE-2026-122917: Use-After-Free RCE Flaw in Windows DHCP Server](high/cve-2026-122917-use-after-free-rce-flaw-in-windows-dhcp-server-7da049.md)
 - [CVE-2026-122920: Local Privilege Escalation Through a Windows Kernel Use-After-Free](high/cve-2026-122920-local-privilege-escalation-through-a-windows-ker-c808e4.md)
 - [CVE-2026-122936: Windows COM+ Event System Service Type Confusion Enables Local Privilege Escalation](high/cve-2026-122936-windows-com-event-system-service-type-confusion--f3b518.md)
 - [CVE-2026-122937: Relative Path Traversal in Windows EFS Enables Local Privilege Escalation](high/cve-2026-122937-relative-path-traversal-in-windows-efs-enables-l-1e2e6e.md)
