@@ -877,6 +877,7 @@ Vulnerabilities
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
 - [CVE-2026-147581: Unauthenticated MongoDB Server Diagnostic Command Can Cause Persistent Denial of Service](high/cve-2026-147581-unauthenticated-mongodb-server-diagnostic-comman-0c80bb.md)
 - [CVE-2026-147582: Unauthenticated Logical-Time Manipulation Disrupts MongoDB Sharded Clusters](high/cve-2026-147582-unauthenticated-logical-time-manipulation-disrup-ec8071.md)
+- [CVE-2026-147583: Unauthenticated NULL Pointer Dereference Crashes MongoDB Server Nodes](high/cve-2026-147583-unauthenticated-null-pointer-dereference-crashes-9240e5.md)
 - [CVE-2026-147820: Authenticated Cross-User File Deletion in chibisafe](high/cve-2026-147820-authenticated-cross-user-file-deletion-in-chibis-866650.md)
 - [CVE-2026-148718: DoS Vulnerability in plist npm Binary Parser via Duplicate Offset Entries](high/cve-2026-148718-dos-vulnerability-in-plist-npm-binary-parser-via-b3a29e.md)
 - [CVE-2026-148745: Stored XSS Risk in Cozmoslabs Paid Member Subscriptions](high/cve-2026-148745-stored-xss-risk-in-cozmoslabs-paid-member-subscr-c392fd.md)
