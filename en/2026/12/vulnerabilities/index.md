@@ -797,6 +797,7 @@ Vulnerabilities
 - [CVE-2026-55291: Confused-Deputy Permission Bypass Enables Local Privilege Escalation](high/cve-2026-55291-confused-deputy-permission-bypass-enables-local-p-61174f.md)
 - [CVE-2026-55296: Local Privilege Escalation Possible via Application Cache Permission Bypass](high/cve-2026-55296-local-privilege-escalation-possible-via-applicati-f3e3ef.md)
 - [CVE-2026-58818: Confused-Deputy Permission Bypass Enables Local Privilege Escalation, Vendor Details Still Unclear](high/cve-2026-58818-confused-deputy-permission-bypass-enables-local-p-c5b788.md)
+- [CVE-2026-58819: Confused Deputy Permission Bypass in ArchivesProvider.java Enables Local Privilege Escalation](high/cve-2026-58819-confused-deputy-permission-bypass-in-archivesprov-fad51a.md)
 - [CVE-2026-58849: Missing Permission Check in Android Wi-Fi Passpoint Configuration Path](high/cve-2026-58849-missing-permission-check-in-android-wi-fi-passpoi-98875d.md)
 - [CVE-2026-58850: Missing Bounds Check Enables Local Privilege Escalation in HEIC Processing](high/cve-2026-58850-missing-bounds-check-enables-local-privilege-esca-cf8fbc.md)
 - [CVE-2026-58852: Missing Permission Check in Android DreamOverlayService Opens Local Privilege Escalation Path](high/cve-2026-58852-missing-permission-check-in-android-dreamoverlays-3280c0.md)
