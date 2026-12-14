@@ -467,6 +467,7 @@ Vulnerabilities
 - [CVE-2026-141655: Network-Triggered Heap Overflow in Microsoft Office Outlook](high/cve-2026-141655-network-triggered-heap-overflow-in-microsoft-off-04638d.md)
 - [CVE-2026-141656: High-Severity Outlook Integer Overflow Could Enable Remote Code Execution](high/cve-2026-141656-high-severity-outlook-integer-overflow-could-ena-2551af.md)
 - [CVE-2026-141659: Heap Overflow in Microsoft Office PowerPoint Enables Remote Code Execution](high/cve-2026-141659-heap-overflow-in-microsoft-office-powerpoint-ena-386a3f.md)
+- [CVE-2026-141660: Heap-Based Buffer Overflow Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-141660-heap-based-buffer-overflow-enables-remote-code-e-d9d46c.md)
 - [CVE-2026-141664: High-Severity Double-Free Vulnerability in Microsoft Office Word](high/cve-2026-141664-high-severity-double-free-vulnerability-in-micro-d8e655.md)
 - [CVE-2026-141680: Chrome SiteIsolation Flaw Enables Sandbox Escape After Renderer Compromise](high/cve-2026-141680-chrome-siteisolation-flaw-enables-sandbox-escape-1d160d.md)
 - [CVE-2026-141689: IndexedDB Buffer Overflow Enables Chrome Renderer Sandbox Escape](high/cve-2026-141689-indexeddb-buffer-overflow-enables-chrome-rendere-259677.md)
