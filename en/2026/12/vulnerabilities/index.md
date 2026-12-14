@@ -186,6 +186,7 @@ Vulnerabilities
 - [CVE-2026-132564: Windows EAP-TTLS Out-of-Bounds Write Enables Adjacent-Network Code Execution](high/cve-2026-132564-windows-eap-ttls-out-of-bounds-write-enables-adj-01fd26.md)
 - [CVE-2026-133005: Unsafe Deserialization in Apache Camel Redis Aggregation Repository](high/cve-2026-133005-unsafe-deserialization-in-apache-camel-redis-agg-a80483.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
+- [CVE-2026-133386: Remote Code Execution Risk in Microsoft SQL Server](high/cve-2026-133386-remote-code-execution-risk-in-microsoft-sql-serv-575182.md)
 - [CVE-2026-133401: Conditional SQL Injection in Bit Integrations WordPress Plugin (≤2.11.1) Tied to Specific Contact Form 7 Versions](high/cve-2026-133401-conditional-sql-injection-in-bit-integrations-wo-b5aba0.md)
 - [CVE-2026-133509: Out-of-Bounds Write in Adobe Acrobat for Edge Enables Arbitrary Code Execution](high/cve-2026-133509-out-of-bounds-write-in-adobe-acrobat-for-edge-en-f04db8.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
