@@ -562,6 +562,7 @@ Vulnerabilities
 - [CVE-2026-95465: Android Edge TPU Kernel Logic Flaw Enables Local Privilege Escalation](high/cve-2026-95465-android-edge-tpu-kernel-logic-flaw-enables-local--520c39.md)
 - [CVE-2026-96426: Replay Attack on dormakaba RS-485 Access Control Bus](high/cve-2026-96426-replay-attack-on-dormakaba-rs-485-access-control--5e1b87.md)
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
+- [EUVD-2026-153678: Teleport Proxy Service Memory Exhaustion Through Unbounded TDP Messages](high/euvd-2026-153678-teleport-proxy-service-memory-exhaustion-throug-fda7f5.md)
 - [EUVD-2026-154717: Publicly Exploitable Stack Overflow Reported in BlackVue K970X Plus 1.003](high/euvd-2026-154717-publicly-exploitable-stack-overflow-reported-in-d1a18b.md)
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
 - [Linux Kernel SMB Client Use-After-Free (CVE-2026-143506): Server-Controlled Response Length Corrupts Write Collector State](high/linux-kernel-smb-client-use-after-free-cve-2026-143506-server-co-0ebff4.md)
