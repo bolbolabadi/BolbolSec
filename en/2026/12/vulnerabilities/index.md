@@ -161,6 +161,7 @@ Vulnerabilities
 - [CVE-2026-124202: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-124202-heap-overflow-in-windows-fast-fat-driver-enables-dd9f86.md)
 - [CVE-2026-124203: Local Privilege Escalation via Windows Management Instrumentation](high/cve-2026-124203-local-privilege-escalation-via-windows-managemen-8a722e.md)
 - [CVE-2026-124208: Network-Based Heap Overflow in Microsoft Office Excel](high/cve-2026-124208-network-based-heap-overflow-in-microsoft-office--cdd9f2.md)
+- [CVE-2026-124234: Heap-Based Buffer Overflow in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-124234-heap-based-buffer-overflow-in-microsoft-sql-serv-d34d18.md)
 - [CVE-2026-124246: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-124246-sql-injection-enables-privilege-escalation-in-mi-9a754c.md)
 - [CVE-2026-124247: SQL Injection Privilege Escalation Reported in Microsoft SQL Server](high/cve-2026-124247-sql-injection-privilege-escalation-reported-in-m-45bef7.md)
 - [CVE-2026-125019: Kong Gateway RBAC Flaw Enables Administrative Privilege Escalation](high/cve-2026-125019-kong-gateway-rbac-flaw-enables-administrative-pr-d35387.md)
