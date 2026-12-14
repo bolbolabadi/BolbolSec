@@ -261,6 +261,7 @@ Vulnerabilities
 - [CVE-2026-146752: Unauthenticated SQL Injection Exposes Sleede Fab-manager Secrets](high/cve-2026-146752-unauthenticated-sql-injection-exposes-sleede-fab-1ae4d6.md)
 - [CVE-2026-146837: GNU C Library `catopen` Locale Traversal Opens Door to Arbitrary Code Execution](high/cve-2026-146837-gnu-c-library-catopen-locale-traversal-opens-doo-c2a4ad.md)
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
+- [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
 - [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
 - [CVE-2026-148718: DoS Vulnerability in plist npm Binary Parser via Duplicate Offset Entries](high/cve-2026-148718-dos-vulnerability-in-plist-npm-binary-parser-via-b3a29e.md)
