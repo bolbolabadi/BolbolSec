@@ -69,6 +69,7 @@ Vulnerabilities
 - [CVE-2026-122840: Local Privilege Escalation via Use-After-Free in Windows Win32K](high/cve-2026-122840-local-privilege-escalation-via-use-after-free-in-0337a5.md)
 - [CVE-2026-122843: Local Privilege Escalation via Windows RPC Heap Overflow](high/cve-2026-122843-local-privilege-escalation-via-windows-rpc-heap--6913d2.md)
 - [CVE-2026-122845: Local Privilege Escalation via Servicing Stack Updates Race Condition](high/cve-2026-122845-local-privilege-escalation-via-servicing-stack-u-3e4d8f.md)
+- [CVE-2026-122849: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122849-windows-kernel-use-after-free-enables-local-priv-6f3a89.md)
 - [CVE-2026-122853: Local Privilege Escalation in Windows exFAT File System](high/cve-2026-122853-local-privilege-escalation-in-windows-exfat-file-849c8f.md)
 - [CVE-2026-122854: Local Privilege Escalation via Use-After-Free in Windows Autopilot](high/cve-2026-122854-local-privilege-escalation-via-use-after-free-in-d4fea7.md)
 - [CVE-2026-122855: Heap Overflow in Microsoft Bluetooth Driver Enables Local Privilege Escalation](high/cve-2026-122855-heap-overflow-in-microsoft-bluetooth-driver-enab-e323ff.md)
