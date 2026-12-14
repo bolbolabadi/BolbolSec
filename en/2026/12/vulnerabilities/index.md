@@ -871,6 +871,7 @@ Vulnerabilities
 - [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-66128: Spoofed Powerline Management Messages Can Disrupt Network Availability](high/cve-2026-66128-spoofed-powerline-management-messages-can-disrupt-a42f03.md)
 - [CVE-2026-68618: Modem Out-of-Bounds Write Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68618-modem-out-of-bounds-write-enables-remote-privileg-f70a06.md)
+- [CVE-2026-68619: Out-of-Bounds Write in Modem Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68619-out-of-bounds-write-in-modem-enables-remote-privi-bf5289.md)
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-77510: Taskosaur Workflow API Allows Cross-Tenant Access and Manipulation](high/cve-2026-77510-taskosaur-workflow-api-allows-cross-tenant-access-1689a5.md)
