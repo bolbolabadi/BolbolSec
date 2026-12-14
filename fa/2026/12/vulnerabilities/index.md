@@ -408,6 +408,7 @@
 - [CVE-2026-138427؛ افشای اطلاعات ورود ثابت در SourceCodester Real Estate Property Listing App 1.0](high/cve-2026-138427-sourcecodester-real-estate-property-listing-app--6a159e.md)
 - [CVE-2026-138448: آسیب‌پذیری CSRF در Email Template Customizer for WooCommerce](high/cve-2026-138448-csrf-email-template-customizer-for-woocommerce-1f1c85.md)
 - [تحلیل CVE-2026-138508؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Responsive Addons for Elementor](high/cve-2026-138508-responsive-addons-for-elementor-8164a8.md)
+- [CVE-2026-138620 در grub2؛ خطر نوشتن خارج از framebuffer هنگام بوت](high/cve-2026-138620-grub2-framebuffer-29287d.md)
 - [CVE-2026-138707: حذف وارد‌کننده قدیمی Huru در JoomHelpdesk، تن‌ها راه بستن مسیر خالی‌سازی جداول](high/cve-2026-138707-huru-joomhelpdesk-89907d.md)
 - [CVE-2026-138724: مسیر ارتقای امتیازات محلی در WatchGuard Endpoint Security agent for Windows](high/cve-2026-138724-watchguard-endpoint-security-agent-for-windows-958b46.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
