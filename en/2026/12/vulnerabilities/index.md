@@ -170,6 +170,7 @@ Vulnerabilities
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
 - [CVE-2026-130096: Stack-Based Buffer Overflow in Microsoft 365 Apps Raises Excel Code-Execution Risk](high/cve-2026-130096-stack-based-buffer-overflow-in-microsoft-365-app-096ca8.md)
 - [CVE-2026-130100: Microsoft Office Outlook Information Exposure Enables Network Spoofing](high/cve-2026-130100-microsoft-office-outlook-information-exposure-en-887651.md)
+- [CVE-2026-130103: Microsoft Office Word Heap Overflow Enables Remote Code Execution](high/cve-2026-130103-microsoft-office-word-heap-overflow-enables-remo-418676.md)
 - [CVE-2026-130104: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office OneNote](high/cve-2026-130104-high-severity-use-after-free-enables-remote-code-0ae4c8.md)
 - [CVE-2026-130105: Remote Code Execution Risk in Microsoft Office Word](high/cve-2026-130105-remote-code-execution-risk-in-microsoft-office-w-25b95a.md)
 - [CVE-2026-130106: High-Severity Heap Buffer Overflow in Microsoft Office Word](high/cve-2026-130106-high-severity-heap-buffer-overflow-in-microsoft--1163c5.md)
