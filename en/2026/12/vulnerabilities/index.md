@@ -1665,6 +1665,7 @@ Vulnerabilities
 - [CVE-2026-141710: Chrome SurfaceCapture Use-After-Free Enables Windows Sandbox Escape](critical/cve-2026-141710-chrome-surfacecapture-use-after-free-enables-win-5ffc3a.md)
 - [CVE-2026-141711: Critical Chrome Navigation Use-After-Free Enables Sandbox Escape](critical/cve-2026-141711-critical-chrome-navigation-use-after-free-enable-0a1093.md)
 - [CVE-2026-141714: Chrome FedCM Use-After-Free Enables Sandbox Escape](critical/cve-2026-141714-chrome-fedcm-use-after-free-enables-sandbox-esca-9009dc.md)
+- [CVE-2026-141719: Google Chrome Use-After-Free Enables Sandbox Escape](critical/cve-2026-141719-google-chrome-use-after-free-enables-sandbox-esc-9e1ab8.md)
 - [CVE-2026-141722: Critical Chrome Preload Use-After-Free Enables Sandbox Escape](critical/cve-2026-141722-critical-chrome-preload-use-after-free-enables-s-8061d1.md)
 - [CVE-2026-141725: Chrome Use-After-Free Flaw Enables Sandbox Escape](critical/cve-2026-141725-chrome-use-after-free-flaw-enables-sandbox-escap-6f7990.md)
 - [CVE-2026-141736: ANGLE Buffer Overflow Can Escape the Google Chrome Sandbox](critical/cve-2026-141736-angle-buffer-overflow-can-escape-the-google-chro-502cbd.md)
