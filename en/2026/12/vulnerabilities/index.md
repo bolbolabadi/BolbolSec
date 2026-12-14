@@ -143,6 +143,7 @@ Vulnerabilities
 - [CVE-2026-130096: Stack-Based Buffer Overflow in Microsoft 365 Apps Raises Excel Code-Execution Risk](high/cve-2026-130096-stack-based-buffer-overflow-in-microsoft-365-app-096ca8.md)
 - [CVE-2026-130100: Microsoft Office Outlook Information Exposure Enables Network Spoofing](high/cve-2026-130100-microsoft-office-outlook-information-exposure-en-887651.md)
 - [CVE-2026-130104: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office OneNote](high/cve-2026-130104-high-severity-use-after-free-enables-remote-code-0ae4c8.md)
+- [CVE-2026-130106: High-Severity Heap Buffer Overflow in Microsoft Office Word](high/cve-2026-130106-high-severity-heap-buffer-overflow-in-microsoft--1163c5.md)
 - [CVE-2026-130107: Heap Buffer Overflow in Microsoft Office Word Enables Network-Based Code Execution](high/cve-2026-130107-heap-buffer-overflow-in-microsoft-office-word-en-efb18c.md)
 - [CVE-2026-130109: Heap-Based Buffer Overflow in Microsoft Office PowerPoint Enables Remote Code Execution](high/cve-2026-130109-heap-based-buffer-overflow-in-microsoft-office-p-7c9335.md)
 - [CVE-2026-130116: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130116-remote-code-execution-risk-in-microsoft-office-e-0131b1.md)
