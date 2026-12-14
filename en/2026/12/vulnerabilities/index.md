@@ -1046,6 +1046,7 @@ Vulnerabilities
 - [CVE-2026-147064: Sandbox Escape via XPCOM Boundary Condition Error in Firefox and Thunderbird](informational/cve-2026-147064-sandbox-escape-via-xpcom-boundary-condition-erro-0e82f0.md)
 - [CVE-2026-147098: WebGPU Sandbox Escape Flaw Addressed in Firefox 162 and Thunderbird 162](informational/cve-2026-147098-webgpu-sandbox-escape-flaw-addressed-in-firefox--8519b2.md)
 - [CVE-2026-147343: MISP anonymous endpoints allow unbounded data storage](informational/cve-2026-147343-misp-anonymous-endpoints-allow-unbounded-data-st-8e2527.md)
+- [CVE-2026-148977: Stored XSS Vulnerability in Drupal Webform](informational/cve-2026-148977-stored-xss-vulnerability-in-drupal-webform-19e5b9.md)
 - [CVE-2026-149322: A Withdrawn CVE ID With No Underlying Vulnerability](informational/cve-2026-149322-a-withdrawn-cve-id-with-no-underlying-vulnerabil-c41bb8.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
