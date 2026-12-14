@@ -111,6 +111,7 @@
 - [CVE-2026-125553؛ بررسی سرریز بافر heap در Windows NTFS و ارزیابی ریسک واقعی](high/cve-2026-125553-heap-windows-ntfs-644410.md)
 - [CVE-2026-125555؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-125555-microsoft-office-excel-55e853.md)
 - [CVE-2026-125557 — آسیب‌پذیری سرریز بافر در Windows Installer و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125557-windows-installer-ca502a.md)
+- [CVE-2026-125558؛ سرریز بافر در Windows PowerShell با پیامد اجرای کد از راه دور](high/cve-2026-125558-windows-powershell-68b2d6.md)
 - [CVE-2026-125561؛ ارتقای امتیازات محلی از راه درایور UDFS در ویندوز](high/cve-2026-125561-udfs-b60d1b.md)
 - [CVE-2026-125586؛ آزادسازی مضاعف حافظه در Windows CNG Key Isolation Service](high/cve-2026-125586-windows-cng-key-isolation-service-7aa35a.md)
 - [CVE-2026-125587؛ بررسی آسیب‌پذیری Use after free در Windows Connected User Experiences and Telemetry](high/cve-2026-125587-use-after-free-windows-connected-user-experience-8637b1.md)
