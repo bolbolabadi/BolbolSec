@@ -1217,6 +1217,7 @@ Vulnerabilities
 - [CVE-2026-141847: Critical Chrome Use-After-Free Enables Potential Sandbox Escape](critical/cve-2026-141847-critical-chrome-use-after-free-enables-potential-45cbfe.md)
 - [CVE-2026-141857: Critical Use-After-Free in Chrome Web Authentication Threatens Sandbox Escape](critical/cve-2026-141857-critical-use-after-free-in-chrome-web-authentica-a3270e.md)
 - [CVE-2026-141859: Google Chrome FedCM Use-After-Free Enables Arbitrary Code Execution Outside the Sandbox](critical/cve-2026-141859-google-chrome-fedcm-use-after-free-enables-arbit-47b626.md)
+- [CVE-2026-141869: Google Chrome Ozone Use-After-Free Enables Sandbox Escape](critical/cve-2026-141869-google-chrome-ozone-use-after-free-enables-sandb-e7065f.md)
 - [CVE-2026-141877: Critical Skia Integer Overflow in Google Chrome Enables Sandbox Escape](critical/cve-2026-141877-critical-skia-integer-overflow-in-google-chrome--759a35.md)
 - [CVE-2026-141878: Chrome 'Incomplete Cleanup in Build' Flaw Allows Local Sandbox Escape](critical/cve-2026-141878-chrome-incomplete-cleanup-in-build-flaw-allows-l-54b4aa.md)
 - [CVE-2026-141884: Use-After-Free in Chrome FedCM Enables Out-of-Sandbox Code Execution](critical/cve-2026-141884-use-after-free-in-chrome-fedcm-enables-out-of-sa-019a6e.md)
