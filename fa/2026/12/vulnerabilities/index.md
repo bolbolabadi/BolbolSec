@@ -531,6 +531,7 @@
 - [CVE-2026-143463؛ اندازه‌گیری نادرست حافظه در Device Tree لینوکس روی TI K3-AM62A7-SK](high/cve-2026-143463-device-tree-ti-k3-am62a7-sk-04f6d7.md)
 - [CVE-2026-143464: پیکربندی نادرست Device Tree در هسته لینوکس](high/cve-2026-143464-device-tree-c7bbca.md)
 - [CVE-2026-143465؛ تداخل حافظه در پلتفرم MediaTek MT8188](high/cve-2026-143465-mediatek-mt8188-60d9e0.md)
+- [CVE-2026-143466؛ حذف گزینه قدیمی IPV6_ADDRFORM در هسته Linux](high/cve-2026-143466-ipv6-addrform-linux-1086b6.md)
 - [CVE-2026-143471: آسیب‌پذیری استفاده پس از آزاد‌شدن حافظه در IPVS هسته لینوکس](high/cve-2026-143471-ipvs-b1c0a4.md)
 - [CVE-2026-143475: آسیب‌پذیری use-after-free در زیرسیستم accel/rocket هسته لینوکس](high/cve-2026-143475-use-after-free-accel-rocket-52e0ed.md)
 - [CVE-2026-143477: سرریز حافظه در هسته لینوکس هنگام پردازش فایل‌سیستم ext4 آسیب‌دیده](high/cve-2026-143477-ext4-a1f749.md)
