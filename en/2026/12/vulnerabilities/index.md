@@ -689,6 +689,7 @@ Vulnerabilities
 - [CVE-2026-143786: Race Condition in Linux lpfc ELS Retry Handling Enables Use-After-Free](high/cve-2026-143786-race-condition-in-linux-lpfc-els-retry-handling--0a925c.md)
 - [CVE-2026-143861: Missing Authentication Exposes Deloitte Digital-T-Suite Utility Endpoint](high/cve-2026-143861-missing-authentication-exposes-deloitte-digital--864467.md)
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
+- [CVE-2026-143943: Node.js TLS Flaw Can Misverify Bracketed IPv6 Endpoints](high/cve-2026-143943-node-js-tls-flaw-can-misverify-bracketed-ipv6-en-f2717b.md)
 - [CVE-2026-143948: Node.js Crypto PEM Passphrase Prompt Enables Remote Denial of Service](high/cve-2026-143948-node-js-crypto-pem-passphrase-prompt-enables-rem-c3a999.md)
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
 - [CVE-2026-144158: Local File Inclusion Flaw in Castos Seriously Simple Podcasting](high/cve-2026-144158-local-file-inclusion-flaw-in-castos-seriously-si-e8effb.md)
