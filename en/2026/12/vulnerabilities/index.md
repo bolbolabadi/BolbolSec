@@ -316,6 +316,7 @@ Vulnerabilities
 - [CVE-2026-141014: Stored XSS Flaw in EWWW Image Optimizer Patched in Version 8.9.3](high/cve-2026-141014-stored-xss-flaw-in-ewww-image-optimizer-patched--9ba9b4.md)
 - [CVE-2026-141087: High-Severity CSRF Flaw in WPFunnels Team Mail Mint](high/cve-2026-141087-high-severity-csrf-flaw-in-wpfunnels-team-mail-m-8e4b73.md)
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
+- [CVE-2026-141336: Stored XSS in PHP Censor Webhook Endpoint Threatens Administrator Sessions](high/cve-2026-141336-stored-xss-in-php-censor-webhook-endpoint-threat-5e28d6.md)
 - [CVE-2026-141340: dRep OS Command Injection via Crafted Genome File Names in ANImf](high/cve-2026-141340-drep-os-command-injection-via-crafted-genome-fil-5e7c76.md)
 - [CVE-2026-141428: Stored DOM-Based XSS in Essential Real Estate WordPress Plugin via property_map_address Parameter](high/cve-2026-141428-stored-dom-based-xss-in-essential-real-estate-wo-695257.md)
 - [CVE-2026-141566: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-141566-local-privilege-escalation-via-use-after-free-in-81dedf.md)
