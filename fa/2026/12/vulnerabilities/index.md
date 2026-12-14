@@ -730,6 +730,7 @@
 - [CVE-2026-143262؛ آسیب‌پذیری use-after-free در مسیر TCP/IPv6 هسته Linux](high/cve-2026-143262-use-after-free-tcp-ipv6-linux-8a3ccc.md)
 - [CVE-2026-143270: رقابت زمانی در حذف درگاه MRP و خطر دسترسی به حافظه آزاد‌شده در پل لینوکس](high/cve-2026-143270-mrp-0acdfc.md)
 - [CVE-2026-143272؛ اشکال هم‌زمانی در مسیریابی چندپخشی IPv6 لینوکس](high/cve-2026-143272-ipv6-5c3b1c.md)
+- [CVE-2026-143273؛ رقابت در درایور 8139cp و خطر طوفان وقفه در هسته Linux](high/cve-2026-143273-8139cp-linux-8af4f0.md)
 - [CVE-2026-143284؛ تحلیل آسیب‌پذیری انکار سرویس در nvmet-tcp هسته Linux](high/cve-2026-143284-nvmet-tcp-linux-d3f10c.md)
 - [CVE-2026-143285؛ قفل‌شدن پردازش iWARP در ماژول nvmet-rdma کرنل لینوکس](high/cve-2026-143285-iwarp-nvmet-rdma-b67adc.md)
 - [آسیب‌پذیری CVE-2026-143304 در درایور nxpwifi کرنل لینوکس؛ نقص اعتبارسنجی طول TLV](high/cve-2026-143304-nxpwifi-tlv-1afc63.md)
