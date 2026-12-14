@@ -543,6 +543,7 @@
 - [CVE-2026-143493؛ خرابی هم‌زمانی در tracing هسته Linux](high/cve-2026-143493-tracing-linux-28a972.md)
 - [آسیب‌پذیری CVE-2026-143506 در کلاینت SMB کرنل لینوکس؛ use-after-free از یک نوشتن ساده](high/cve-2026-143506-smb-use-after-free-131ebe.md)
 - [CVE-2026-143507؛ قطع مکرر نشست‌های iSCSI در هسته Linux](high/cve-2026-143507-iscsi-linux-96885e.md)
+- [CVE-2026-143510؛ افشای داده کهنه از بافر‌های nvmet در Linux kernel](high/cve-2026-143510-nvmet-linux-kernel-47fe19.md)
 - [CVE-2026-143534؛ آزادسازی دوباره حافظه در SCTP هسته Linux](high/cve-2026-143534-sctp-linux-856b14.md)
 - [CVE-2026-143546؛ خطر تخصیص دوبارهٔ حافظهٔ DTB در هستهٔ Linux روی RISC-V](high/cve-2026-143546-dtb-linux-risc-v-3741af.md)
 - [CVE-2026-143558: سرریز شمارش مرجع folio در هسته Linux هنگام splice کردن به pipe](high/cve-2026-143558-folio-linux-splice-pipe-66467b.md)
