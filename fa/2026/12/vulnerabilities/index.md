@@ -170,6 +170,7 @@
 - [CVE-2026-128114؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Media Cloud وردپرس](high/cve-2026-128114-media-cloud-9ec6ae.md)
 - [CVE-2026-128142؛ سرریز بافر heap در IIS و خطر اجرای کد از راه دور](high/cve-2026-128142-heap-iis-39d0d9.md)
 - [CVE-2026-128185؛ آسیب‌پذیری type confusion در درایور UDFS ویندوز](high/cve-2026-128185-type-confusion-udfs-3b5545.md)
+- [CVE-2026-128256؛ سرریز بافر heap در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-heap-kernel-transaction-manager-4014cb.md)
 - [CVE-2026-128256؛ سرریز بافر در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-kernel-transaction-manager-92bd07.md)
 - [CVE-2026-128276؛ سرریز بافر heap در Servicing Stack Updates و خطر ارتقای امتیازات محلی](high/cve-2026-128276-heap-servicing-stack-updates-66550f.md)
 - [CVE-2026-128283: سرریز عدد صحیح در Microsoft Graphics Component و خطر اجرای کد از راه دور](high/cve-2026-128283-microsoft-graphics-component-e1f276.md)
