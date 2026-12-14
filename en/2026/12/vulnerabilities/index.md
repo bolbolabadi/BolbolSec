@@ -36,6 +36,7 @@ Vulnerabilities
 - [CVE-2026-122616: Heap-Based Buffer Overflow in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-122616-heap-based-buffer-overflow-in-windows-usb-driver-ac5823.md)
 - [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
 - [CVE-2026-122642: Heap Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122642-heap-overflow-enables-local-privilege-escalation-7f73a7.md)
+- [CVE-2026-122682: Windows Web Platform Storage Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122682-windows-web-platform-storage-use-after-free-enab-3136d1.md)
 - [CVE-2026-122683: Local Information Disclosure in Windows COM+ Event System Service](high/cve-2026-122683-local-information-disclosure-in-windows-com-even-15e6e3.md)
 - [CVE-2026-122694: Windows Kernel Race Condition Enables Local Privilege Escalation](high/cve-2026-122694-windows-kernel-race-condition-enables-local-priv-453768.md)
 - [CVE-2026-122704: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122704-windows-kernel-use-after-free-enables-local-priv-a04544.md)
