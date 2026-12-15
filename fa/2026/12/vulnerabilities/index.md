@@ -267,6 +267,7 @@
 - [CVE-2026-128248: ارتقای امتیازات محلی با اشکال Use after free در Windows Storage Management Provider](high/cve-2026-128248-use-after-free-windows-storage-management-provid-f17d2f.md)
 - [CVE-2026-128256؛ سرریز بافر heap در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-heap-kernel-transaction-manager-4014cb.md)
 - [CVE-2026-128256؛ سرریز بافر در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-kernel-transaction-manager-92bd07.md)
+- [CVE-2026-128268: مسیر ارتقای امتیازات محلی در Windows DFS](high/cve-2026-128268-windows-dfs-b92d34.md)
 - [CVE-2026-128276؛ سرریز بافر heap در Servicing Stack Updates و خطر ارتقای امتیازات محلی](high/cve-2026-128276-heap-servicing-stack-updates-66550f.md)
 - [CVE-2026-128283: سرریز عدد صحیح در Microsoft Graphics Component و خطر اجرای کد از راه دور](high/cve-2026-128283-microsoft-graphics-component-e1f276.md)
 - [CVE-2026-128284؛ سرریز بافر در Windows Resource Manager با امکان ارتقای سطح دسترسی](high/cve-2026-128284-windows-resource-manager-d5c113.md)
