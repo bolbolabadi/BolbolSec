@@ -854,6 +854,7 @@
 - [CVE-2026-143047؛ خواندن خارج از محدوده در پیام خطای NTLMSSP هسته Linux](high/cve-2026-143047-ntlmssp-linux-efa3f7.md)
 - [CVE-2026-143048: نقص OverlayFS در Linux و خطر خواندن داده از مسیر اشتباه](high/cve-2026-143048-overlayfs-linux-abe27d.md)
 - [CVE-2026-143050؛ نگاشت اشتباه شناسه‌ها در OverlayFS هسته لینوکس](high/cve-2026-143050-overlayfs-2d4f1a.md)
+- [CVE-2026-143060؛ ارزیابی خطر کنترل دسترسی SMB در ksmbd](high/cve-2026-143060-smb-ksmbd-73853b.md)
 - [CVE-2026-143063؛ استفاده پس از آزاد‌شدن حافظه در Wi-Fi هسته لینوکس](high/cve-2026-143063-wi-fi-afc4ad.md)
 - [CVE-2026-143069؛ استفاده پس از آزادسازی در مسیر MLO هسته لینوکس](high/cve-2026-143069-mlo-a3e44f.md)
 - [CVE-2026-143072؛ خواندن خارج از محدوده در درایور وای‌فای nxpwifi هسته Linux](high/cve-2026-143072-nxpwifi-linux-545c6f.md)
