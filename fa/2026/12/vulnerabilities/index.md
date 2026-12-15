@@ -1939,6 +1939,7 @@
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
 - [CVE-2026-132092؛ تزریق SQL در Lookupهای range و in جنگو](critical/cve-2026-132092-sql-lookup-range-in-35ed92.md)
 - [CVE-2026-132566؛ خطر اجرای کد از راه دور در Windows Kerberos](critical/cve-2026-132566-windows-kerberos-767ca1.md)
+- [CVE-2026-132573؛ اسکریپت‌نویسی بین‌سایتی در Microsoft Exchange Server با امکان جعل محتوای وب](critical/cve-2026-132573-microsoft-exchange-server-6e886c.md)
 - [CVE-2026-132575؛ اجرای کد از راه دور در Microsoft Exchange Server با آسیب‌پذیری Use after free](critical/cve-2026-132575-microsoft-exchange-server-use-after-free-237cea.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-135332؛ سرریز بافر هَپ در Microsoft Defender با امکان اجرای کد از راه دور](critical/cve-2026-135332-microsoft-defender-8cbdeb.md)
