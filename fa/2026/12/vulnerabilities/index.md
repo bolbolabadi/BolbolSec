@@ -1013,6 +1013,7 @@
 - [CVE-2026-148925؛ دور زدن کنترل دسترسی در پرتال OpenEMR](high/cve-2026-148925-openemr-0a134c.md)
 - [CVE-2026-149098: دور زدن کنترل مالکیت در مسیر‌های integration در ButterBase](high/cve-2026-149098-integration-butterbase-a527ee.md)
 - [CVE-2026-149133: آسیب‌پذیری نشت حافظه در Fortinet FortiOS و خطر انکار سرویس از راه دور](high/cve-2026-149133-fortinet-fortios-91074b.md)
+- [CVE-2026-149135؛ خطر انکار سرویس در FortiAnalyzer و FortiManager](high/cve-2026-149135-fortianalyzer-fortimanager-f2c188.md)
 - [CVE-2026-149467؛ آسیب‌پذیری پیمایش مسیر در Grav CMS با پیامد ارتقای امتیاز](high/cve-2026-149467-grav-cms-1ab679.md)
 - [CVE-2026-149508؛ اجرای کد پنهان هنگام نصب بسته‌های پایتون با Astral uv](high/cve-2026-149508-astral-uv-d04bf7.md)
 - [CVE-2026-149676: رقابت زمانی در هندلر سیگنال dnsmasq 2.93 و خطر اجرای کد از راه دور](high/cve-2026-149676-dnsmasq-2-93-f616a9.md)
