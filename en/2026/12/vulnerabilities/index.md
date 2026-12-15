@@ -948,6 +948,7 @@ Vulnerabilities
 - [CVE-2026-144158: Local File Inclusion Flaw in Castos Seriously Simple Podcasting](high/cve-2026-144158-local-file-inclusion-flaw-in-castos-seriously-si-e8effb.md)
 - [CVE-2026-144237: Authorization Bypass in RabbitMQ LDAP Backend via Unescaped PCRE Interpolation](high/cve-2026-144237-authorization-bypass-in-rabbitmq-ldap-backend-vi-b6e0ed.md)
 - [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
+- [CVE-2026-144408: Stored XSS via Incomplete HTML Attributes in Vue I18n's sanitizeTranslatedHtml()](high/cve-2026-144408-stored-xss-via-incomplete-html-attributes-in-vue-17cb45.md)
 - [CVE-2026-144410: Emby Server authentication flaw enables administrator takeover and code execution](high/cve-2026-144410-emby-server-authentication-flaw-enables-administ-2ef155.md)
 - [CVE-2026-144417: JimuReport SQL Injection Exploitable Through Password-Less Shares](high/cve-2026-144417-jimureport-sql-injection-exploitable-through-pas-b528a1.md)
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
