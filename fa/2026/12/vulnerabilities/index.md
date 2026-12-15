@@ -165,6 +165,7 @@
 - [CVE-2026-124083؛ بررسی ارتقای امتیازات محلی در Windows Network Connection Broker](high/cve-2026-124083-windows-network-connection-broker-87f3b2.md)
 - [CVE-2026-124088: بررسی آسیب‌پذیری Use after free در Windows TCP/IP](high/cve-2026-124088-use-after-free-windows-tcp-ip-19d5d0.md)
 - [CVE-2026-124096؛ سرریز بافر heap در Microsoft Windows Search Component](high/cve-2026-124096-heap-microsoft-windows-search-component-8db772.md)
+- [CVE-2026-124101؛ خطر اجرای کد از راه دور در Microsoft Office SharePoint](high/cve-2026-124101-microsoft-office-sharepoint-dce8b3.md)
 - [ارتقای امتیازات محلی در CVE-2026-124103؛ خطر Use after free در Windows Network Setup Service](high/cve-2026-124103-use-after-free-windows-network-setup-service-07b9ab.md)
 - [CVE-2026-124107؛ ارتقای امتیازات محلی در Windows Camera Frame Server](high/cve-2026-124107-windows-camera-frame-server-b19971.md)
 - [CVE-2026-124109؛ سرریز بافر مبتنی بر پشته در Windows LSA و خطر ارتقای امتیازات محلی](high/cve-2026-124109-windows-lsa-e260cb.md)
