@@ -228,6 +228,7 @@ Vulnerabilities
 - [CVE-2026-125587: Local Privilege Escalation via Use-After-Free in Windows Telemetry](high/cve-2026-125587-local-privilege-escalation-via-use-after-free-in-dd85c5.md)
 - [CVE-2026-125593: Remote Code Execution Risk in Windows Management Instrumentation](high/cve-2026-125593-remote-code-execution-risk-in-windows-management-e5d2d5.md)
 - [CVE-2026-125595: Heap Overflow Enables Local Privilege Escalation in Windows Shell](high/cve-2026-125595-heap-overflow-enables-local-privilege-escalation-7bbdd0.md)
+- [CVE-2026-125596: Use-After-Free in the Windows Wi-Fi Driver Enables Local Privilege Escalation](high/cve-2026-125596-use-after-free-in-the-windows-wi-fi-driver-enabl-ec1103.md)
 - [CVE-2026-125597: Windows Network Connectivity Assistant Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125597-windows-network-connectivity-assistant-service-u-0e5405.md)
 - [CVE-2026-125600: Windows TCP/IP Race Condition Enables Network-Based Privilege Escalation](high/cve-2026-125600-windows-tcp-ip-race-condition-enables-network-ba-494823.md)
 - [CVE-2026-125601: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125601-windows-hyper-v-use-after-free-enables-local-pri-0130ba.md)
