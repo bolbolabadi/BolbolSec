@@ -1046,6 +1046,7 @@
 - [CVE-2026-96433: دور زدن بررسی انتقال فایل در افزونه Snowflake گرافانا با کمک SQL macro](high/cve-2026-96433-snowflake-sql-macro-bfcf4e.md)
 - [افشای محتوای محدود در dotCMS با CVE-2026-121987](high/dotcms-cve-2026-121987-db144c.md)
 - [افشای توکن‌های eauth در Salt master با شناسه CVE-2026-47798](high/eauth-salt-master-cve-2026-47798-e39246.md)
+- [آسیب‌پذیری آزادسازی مضاعف در EFS ویندوز با شناسه CVE-2026-122294](high/efs-cve-2026-122294-51c53a.md)
 - [ارتقای امتیازات در Emby Server با CVE-2026-144410؛ از حساب عادی تا اجرای کد روی سرور](high/emby-server-cve-2026-144410-e2f6db.md)
 - [EUVD-2026-153678؛ خطر انکار سرویس Teleport با پیام‌های بیش‌ازحد بزرگ](high/euvd-2026-153678-teleport-7941a3.md)
 - [بررسی EUVD-2026-154717: سرریز بافر مبتنی بر پشته در BlackVue K970X Plus 1.003](high/euvd-2026-154717-blackvue-k970x-plus-1-003-e69189.md)
