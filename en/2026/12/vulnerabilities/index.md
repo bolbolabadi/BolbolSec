@@ -2017,6 +2017,7 @@ Vulnerabilities
 - [CVE-2026-135332: Critical Heap-Based Buffer Overflow in Microsoft Defender Enables Unauthenticated Remote Code Execution](critical/cve-2026-135332-critical-heap-based-buffer-overflow-in-microsoft-406f9f.md)
 - [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
 - [CVE-2026-136558: Critical Authorization Flaw Enables Privilege Escalation in Microsoft Azure Kubernetes Service](critical/cve-2026-136558-critical-authorization-flaw-enables-privilege-es-d2f778.md)
+- [CVE-2026-136562: Critical Pre-Authentication Heap Overflow Enables Remote Code Execution in Microsoft Office SharePoint](critical/cve-2026-136562-critical-pre-authentication-heap-overflow-enable-c073bc.md)
 - [CVE-2026-136666: WTW-NEKO Hard-Coded Credentials Grant Administrative Access](critical/cve-2026-136666-wtw-neko-hard-coded-credentials-grant-administra-0aeaa3.md)
 - [CVE-2026-137294: Hard-Coded Credentials in HPE Networking Central On-Premises Enable Unauthenticated Remote Access](critical/cve-2026-137294-hard-coded-credentials-in-hpe-networking-central-5e40cb.md)
 - [CVE-2026-137331: Critical vBulletin Type-Juggling Flaw Lets Guests Permanently Delete Posts, Private Messages, and Channels](critical/cve-2026-137331-critical-vbulletin-type-juggling-flaw-lets-guest-96ddfc.md)
