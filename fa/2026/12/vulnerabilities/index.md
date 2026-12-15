@@ -672,6 +672,7 @@
 - [CVE-2026-141621؛ خطرناک‌ترین چیز، اختلاف داده در replica set است](high/cve-2026-141621-replica-set-599fc4.md)
 - [CVE-2026-141622: افشای اطلاعات احراز هویت در MongoDB Server از مسیر خروجی فرمان‌های تشخیصی](high/cve-2026-141622-mongodb-server-c5775e.md)
 - [CVE-2026-141625؛ افشای داده از مسیر ناهماهنگی کنترل دسترسی در پرس‌وجوهای پایگاه داده](high/cve-2026-141625-925529.md)
+- [CVE-2026-141645؛ سرریز بافر هیپ در MongoDB Server و خطر قطع سرویس](high/cve-2026-141645-mongodb-server-6b946c.md)
 - [CVE-2026-141649؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-141649-microsoft-office-word-9cbf7d.md)
 - [CVE-2026-141651؛ ارتقای امتیازات محلی در Microsoft Office](high/cve-2026-141651-microsoft-office-b044b7.md)
 - [CVE-2026-141652؛ سرریز بافر heap در Microsoft Office Outlook با خطر اجرای کد از راه دور](high/cve-2026-141652-heap-microsoft-office-outlook-fd3108.md)
