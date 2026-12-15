@@ -220,6 +220,7 @@
 - [CVE-2026-125562؛ ضعف احراز هویت و ارتقای امتیازات محلی در Windows Diagnostic Execution Service](high/cve-2026-125562-windows-diagnostic-execution-service-2a79c1.md)
 - [CVE-2026-125567؛ سرریز بافر مبتنی بر heap در Microsoft Windows PowerShell](high/cve-2026-125567-heap-microsoft-windows-powershell-727eb7.md)
 - [CVE-2026-125581: ارتقای امتیازات محلی از راه «استفاده پس از آزادسازی» در Windows Fast FAT Driver](high/cve-2026-125581-windows-fast-fat-driver-453291.md)
+- [تحلیل CVE-2026-125583: آسیب‌پذیری ارتقای امتیازات محلی در Windows Management Instrumentation](high/cve-2026-125583-windows-management-instrumentation-bc8a4d.md)
 - [CVE-2026-125586؛ آزادسازی مضاعف حافظه در Windows CNG Key Isolation Service](high/cve-2026-125586-windows-cng-key-isolation-service-7aa35a.md)
 - [CVE-2026-125587؛ بررسی آسیب‌پذیری Use after free در Windows Connected User Experiences and Telemetry](high/cve-2026-125587-use-after-free-windows-connected-user-experience-8637b1.md)
 - [CVE-2026-125593؛ اجرای کد از راه دور در Windows Management Instrumentation](high/cve-2026-125593-windows-management-instrumentation-243da1.md)
