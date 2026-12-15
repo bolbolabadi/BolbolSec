@@ -187,6 +187,7 @@ Vulnerabilities
 - [CVE-2026-122953: Application Virtualization Flaw Enables Local Privilege Escalation](high/cve-2026-122953-application-virtualization-flaw-enables-local-pr-25ba50.md)
 - [CVE-2026-122970: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122970-heap-overflow-in-windows-biometric-service-enabl-225b5d.md)
 - [CVE-2026-122973: Heap Buffer Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122973-heap-buffer-overflow-enables-local-privilege-esc-9ce08c.md)
+- [CVE-2026-122978: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122978-windows-hyper-v-use-after-free-enables-local-pri-2d9ca1.md)
 - [CVE-2026-122981: SharePoint Deserialization Flaw Enables Authenticated Remote Code Execution](high/cve-2026-122981-sharepoint-deserialization-flaw-enables-authenti-03a942.md)
 - [CVE-2026-123399: Local Privilege Escalation in Windows Diagnostic Policy Service](high/cve-2026-123399-local-privilege-escalation-in-windows-diagnostic-8c11da.md)
 - [CVE-2026-123422: Forged Classification Labels Can Be Re-Signed by DCS for Windows](high/cve-2026-123422-forged-classification-labels-can-be-re-signed-by-03b935.md)
