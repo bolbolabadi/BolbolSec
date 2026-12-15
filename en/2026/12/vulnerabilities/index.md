@@ -287,6 +287,7 @@ Vulnerabilities
 - [CVE-2026-129209: High-Severity Use-After-Free in Microsoft Office Excel](high/cve-2026-129209-high-severity-use-after-free-in-microsoft-office-9a9dab.md)
 - [CVE-2026-129210: Network-Delivered Out-of-Bounds Read in Microsoft Office Excel](high/cve-2026-129210-network-delivered-out-of-bounds-read-in-microsof-d45ca2.md)
 - [CVE-2026-129212: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Excel](high/cve-2026-129212-high-severity-use-after-free-enables-remote-code-92fd97.md)
+- [CVE-2026-129213: High-Severity Out-of-Bounds Read Poses Remote Code Execution Risk in Microsoft Office Visio](high/cve-2026-129213-high-severity-out-of-bounds-read-poses-remote-co-41bd04.md)
 - [CVE-2026-129214: Excel Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-129214-excel-use-after-free-vulnerability-enables-remot-ed693c.md)
 - [CVE-2026-129216: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-129216-remote-code-execution-risk-in-microsoft-office-e-672a0b.md)
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
