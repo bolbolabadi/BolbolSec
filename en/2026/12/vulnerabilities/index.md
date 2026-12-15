@@ -803,6 +803,7 @@ Vulnerabilities
 - [CVE-2026-142333: Palmr Authorization Bypass Permits Cross-User File Claims](high/cve-2026-142333-palmr-authorization-bypass-permits-cross-user-fi-57cbb6.md)
 - [CVE-2026-142351: OS Command Injection in InHand IR302, IR305, and IR315 Routers](high/cve-2026-142351-os-command-injection-in-inhand-ir302-ir305-and-i-fe8435.md)
 - [CVE-2026-142441: netty-handler IP Filter Flaw Enables Remote Access-Control Bypass](high/cve-2026-142441-netty-handler-ip-filter-flaw-enables-remote-acce-c10b94.md)
+- [CVE-2026-142596: Mongoose sanitizeProjection bypass exposes fields marked select: false](high/cve-2026-142596-mongoose-sanitizeprojection-bypass-exposes-field-83aee7.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
