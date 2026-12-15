@@ -1049,6 +1049,7 @@ Vulnerabilities
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
 - [CVE-2026-16795: Unauthenticated SQL Injection in Quiz Maker WordPress Plugins](high/cve-2026-16795-unauthenticated-sql-injection-in-quiz-maker-wordp-2b1de3.md)
+- [CVE-2026-19690: Synology DSM Authorization Flaw Enables File Read and Limited File Write](high/cve-2026-19690-synology-dsm-authorization-flaw-enables-file-read-4b703f.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
 - [CVE-2026-21377: Memory Corruption in Trusted-App Video Decryption](high/cve-2026-21377-memory-corruption-in-trusted-app-video-decryption-134d67.md)
 - [CVE-2026-24230: Unsafe Deserialization in NVIDIA NeMo Automodel](high/cve-2026-24230-unsafe-deserialization-in-nvidia-nemo-automodel-e3fec6.md)
