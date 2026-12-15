@@ -96,6 +96,7 @@
 - [CVE-2026-122677: یک use after free در Windows Hyper-V منتشر شد](high/cve-2026-122677-use-after-free-windows-hyper-v-ad593e.md)
 - [CVE-2026-122682؛ آسیب‌پذیری آزادسازی پس از استفاده در Windows Web Platform Storage](high/cve-2026-122682-windows-web-platform-storage-ed71e7.md)
 - [CVE-2026-122683؛ افشای اطلاعات محلی در Windows COM+ Event System Service](high/cve-2026-122683-windows-com-event-system-service-d29cfd.md)
+- [CVE-2026-122687؛ رقابت زمانی در Windows PowerShell و خطر ارتقای امتیازات](high/cve-2026-122687-windows-powershell-4eeb8b.md)
 - [CVE-2026-122688؛ سرریز بافر در Windows NTFS و مسیر ارتقای امتیازات محلی](high/cve-2026-122688-windows-ntfs-72d9c2.md)
 - [CVE-2026-122690؛ سرریز بافر heap در Windows PKU2U و خطر ارتقای امتیازات محلی](high/cve-2026-122690-heap-windows-pku2u-8e45d9.md)
 - [CVE-2026-122694؛ مسیر ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122694-windows-kernel-7ffc4e.md)
