@@ -843,6 +843,7 @@
 - [CVE-2026-143023؛ خطای writeback در dm persistent data هسته لینوکس](high/cve-2026-143023-writeback-dm-persistent-data-94142d.md)
 - [CVE-2026-143034: وقتی هسته لینوکس ادعای موفقیت در نوشتن می‌کند ولی داده‌ها رفته‌اند](high/cve-2026-143034-a0b85d.md)
 - [CVE-2026-143041؛ اشکال چرخه عمر inode در کلاینت SMB لینوکس](high/cve-2026-143041-inode-smb-1e3ff6.md)
+- [CVE-2026-143042؛ اشکال use-after-free در کلاینت SMB3 هستهٔ لینوکس](high/cve-2026-143042-use-after-free-smb3-63c22b.md)
 - [CVE-2026-143044؛ نوشتن خارج از محدوده در کلاینت SMB/CIFS لینوکس](high/cve-2026-143044-smb-cifs-7212c3.md)
 - [CVE-2026-143047؛ خواندن خارج از محدوده در پیام خطای NTLMSSP هسته Linux](high/cve-2026-143047-ntlmssp-linux-efa3f7.md)
 - [CVE-2026-143048: نقص OverlayFS در Linux و خطر خواندن داده از مسیر اشتباه](high/cve-2026-143048-overlayfs-linux-abe27d.md)
