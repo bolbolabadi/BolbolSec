@@ -1980,6 +1980,7 @@ Vulnerabilities
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
 - [CVE-2026-145650: pnpm Path Traversal Can Escape the Global Virtual Store](critical/cve-2026-145650-pnpm-path-traversal-can-escape-the-global-virtua-16ed2c.md)
+- [CVE-2026-145693: Critical Cross-Site Scripting Vulnerability Disclosed in Microsoft Exchange Server 2016 and 2019](critical/cve-2026-145693-critical-cross-site-scripting-vulnerability-disc-cfecb5.md)
 - [CVE-2026-145705 (iis2bleed): HTTP.sys Out-of-Bounds Read Enables Pre-Authentication RCE on IIS](critical/cve-2026-145705-iis2bleed-http-sys-out-of-bounds-read-enables-pr-6e40c6.md)
 - [CVE-2026-145717: Actively Exploited Critical RCE in F5 BIG-IP APM VDI Profiles](critical/cve-2026-145717-actively-exploited-critical-rce-in-f5-big-ip-apm-440c8f.md)
 - [CVE-2026-145825: Hardcoded Default Root Password in Memphis Through 1.4.4 Enables Unauthenticated Administrative Takeover](critical/cve-2026-145825-hardcoded-default-root-password-in-memphis-throu-e15b5d.md)
