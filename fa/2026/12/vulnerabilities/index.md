@@ -305,6 +305,7 @@
 - [CVE-2026-130108؛ بررسی سرریز بافر در Microsoft Office Word](high/cve-2026-130108-microsoft-office-word-b8b66e.md)
 - [CVE-2026-130109؛ سرریز بافر مبتنی بر heap در Microsoft Office PowerPoint](high/cve-2026-130109-heap-microsoft-office-powerpoint-ba9ca9.md)
 - [CVE-2026-130110؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130110-microsoft-office-word-a35be4.md)
+- [CVE-2026-130112: آسیب‌پذیری تبدیل نوع عددی در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-130112-microsoft-office-781ce3.md)
 - [CVE-2026-130113؛ سرریز بافر در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-130113-microsoft-office-word-5a02c3.md)
 - [CVE-2026-130116؛ سرریز بافر در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130116-microsoft-office-excel-91868d.md)
 - [CVE-2026-130117؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130117-microsoft-office-word-e37912.md)
