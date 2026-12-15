@@ -179,6 +179,7 @@ Vulnerabilities
 - [CVE-2026-122947: Windows Biometric Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122947-windows-biometric-service-use-after-free-enables-9183f0.md)
 - [CVE-2026-122949: Heap Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122949-heap-buffer-overflow-in-windows-biometric-servic-a514b0.md)
 - [CVE-2026-122951: Windows exFAT Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122951-windows-exfat-use-after-free-enables-local-privi-1428d0.md)
+- [CVE-2026-122953: Application Virtualization Flaw Enables Local Privilege Escalation](high/cve-2026-122953-application-virtualization-flaw-enables-local-pr-25ba50.md)
 - [CVE-2026-122970: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122970-heap-overflow-in-windows-biometric-service-enabl-225b5d.md)
 - [CVE-2026-122973: Heap Buffer Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122973-heap-buffer-overflow-enables-local-privilege-esc-9ce08c.md)
 - [CVE-2026-123399: Local Privilege Escalation in Windows Diagnostic Policy Service](high/cve-2026-123399-local-privilege-escalation-in-windows-diagnostic-8c11da.md)
