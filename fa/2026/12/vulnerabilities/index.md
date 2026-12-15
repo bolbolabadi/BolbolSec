@@ -492,6 +492,7 @@
 - [CVE-2026-134079؛ سرریز بافر در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-134079-sql-server-7563ce.md)
 - [CVE-2026-134081؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134081-sql-microsoft-sql-server-1e4067.md)
 - [CVE-2026-134083؛ اجرای کد از راه دور در Microsoft SQL Server باRace condition](high/cve-2026-134083-microsoft-sql-server-race-condition-d169a5.md)
+- [CVE-2026-134091: ضعف فایل موقت در SQL Server و خطر ارتقای امتیازات محلی](high/cve-2026-134091-sql-server-1a838c.md)
 - [CVE-2026-134093؛ تزریق SQL در Microsoft SQL Server با امکان ارتقای امتیازات](high/cve-2026-134093-sql-microsoft-sql-server-f36f5a.md)
 - [CVE-2026-134095؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134095-sql-microsoft-sql-server-366e38.md)
 - [CVE-2026-134096: سرریز بافر در SQL Server و افزایش سطح دسترسی از راه شبکه](high/cve-2026-134096-sql-server-ec5328.md)
