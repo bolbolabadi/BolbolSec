@@ -88,6 +88,7 @@ Vulnerabilities
 - [CVE-2026-122622: Network-Reachable Privilege Escalation via Windows Cred SSProvider Use-After-Free](high/cve-2026-122622-network-reachable-privilege-escalation-via-windo-8fb92b.md)
 - [CVE-2026-122626: Use-After-Free in Windows Wireless Networking Opens Local Privilege Escalation Path](high/cve-2026-122626-use-after-free-in-windows-wireless-networking-op-375fe2.md)
 - [CVE-2026-122632: High-Severity Privilege Escalation Flaw Disclosed in Console Window Host](high/cve-2026-122632-high-severity-privilege-escalation-flaw-disclose-387292.md)
+- [CVE-2026-122636: Windows DWM Core Library Local Privilege Escalation Vulnerability](high/cve-2026-122636-windows-dwm-core-library-local-privilege-escalat-d0ff26.md)
 - [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
 - [CVE-2026-122642: Heap Overflow Enables Local Privilege Escalation in Windows AppX Deployment Service](high/cve-2026-122642-heap-overflow-enables-local-privilege-escalation-7f73a7.md)
 - [CVE-2026-122643: Local Privilege Escalation via Link Following in Windows Connected User Experiences and Telemetry](high/cve-2026-122643-local-privilege-escalation-via-link-following-in-a970cb.md)
