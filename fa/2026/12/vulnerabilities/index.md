@@ -84,6 +84,7 @@
 - [CVE-2026-122615؛ اشکال use after free در Windows Portable Device File System Driver](high/cve-2026-122615-use-after-free-windows-portable-device-file-syst-b223b9.md)
 - [CVE-2026-122616؛ سرریز بافر در Windows USB Driver و خطر ارتقای محلی امتیازات](high/cve-2026-122616-windows-usb-driver-2f8346.md)
 - [CVE-2026-122622؛ آسیب‌پذیری آزادسازی پس از استفاده در Windows Cred SSProvider Protocol](high/cve-2026-122622-windows-cred-ssprovider-protocol-cfe8f0.md)
+- [CVE-2026-122626: استفاده پس از آزادسازی حافظه در Windows Wireless Networking و مسیر محلی ارتقای امتیازات](high/cve-2026-122626-windows-wireless-networking-f183c9.md)
 - [CVE-2026-122632؛ ارتقای امتیازات محلی در Console Window Host](high/cve-2026-122632-console-window-host-9723d8.md)
 - [CVE-2026-122638؛ افزایش امتیازات محلی در Windows PushToInstall Service](high/cve-2026-122638-windows-pushtoinstall-service-1e86cc.md)
 - [CVE-2026-122642؛ ارتقای امتیازات محلی در Windows AppX Deployment Service](high/cve-2026-122642-windows-appx-deployment-service-8b6348.md)
