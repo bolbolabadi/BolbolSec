@@ -435,6 +435,7 @@ Vulnerabilities
 - [CVE-2026-132829: Apache Camel FTPS Certificate Validation Flaw Enables Server Impersonation](high/cve-2026-132829-apache-camel-ftps-certificate-validation-flaw-en-cc6c64.md)
 - [CVE-2026-133005: Unsafe Deserialization in Apache Camel Redis Aggregation Repository](high/cve-2026-133005-unsafe-deserialization-in-apache-camel-redis-agg-a80483.md)
 - [CVE-2026-133286: .NET Algorithmic Complexity Flaw Enables Remote Denial of Service](high/cve-2026-133286-net-algorithmic-complexity-flaw-enables-remote-d-87418a.md)
+- [CVE-2026-133289: ASP.NET Core Remote DoS Risk Rooted in Algorithmic Complexity](high/cve-2026-133289-asp-net-core-remote-dos-risk-rooted-in-algorithm-6c7ccd.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-133373: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office](high/cve-2026-133373-high-severity-use-after-free-enables-remote-code-11a66b.md)
 - [CVE-2026-133382: Network-Reachable Code Execution Risk in Microsoft SQL Server](high/cve-2026-133382-network-reachable-code-execution-risk-in-microso-d54307.md)
