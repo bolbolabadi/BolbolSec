@@ -413,6 +413,7 @@ Vulnerabilities
 - [CVE-2026-130612: Apache Camel Dynamic Endpoint Flaws Can Leak Secrets and Instantiate Attacker-Selected Classes](high/cve-2026-130612-apache-camel-dynamic-endpoint-flaws-can-leak-sec-918b28.md)
 - [CVE-2026-130620: Object Injection Flaw Affects Zephyr Project Manager Before 3.3.300](high/cve-2026-130620-object-injection-flaw-affects-zephyr-project-man-45ea92.md)
 - [CVE-2026-131659: Microsoft Office Word Use-After-Free Enables Local Code Execution](high/cve-2026-131659-microsoft-office-word-use-after-free-enables-loc-43adf8.md)
+- [CVE-2026-131661: Microsoft Office Excel Integer Underflow Raises Network Code-Execution Risk](high/cve-2026-131661-microsoft-office-excel-integer-underflow-raises--1b38ff.md)
 - [CVE-2026-131662: High-Severity Out-of-Bounds Read in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-131662-high-severity-out-of-bounds-read-in-microsoft-of-97d093.md)
 - [CVE-2026-131670: Windows Graphics Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-131670-windows-graphics-kernel-heap-overflow-enables-lo-00da57.md)
 - [CVE-2026-131672: Local Privilege Escalation in Windows ReFS Deduplication Service](high/cve-2026-131672-local-privilege-escalation-in-windows-refs-dedup-603df5.md)
