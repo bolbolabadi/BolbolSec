@@ -432,6 +432,7 @@ Vulnerabilities
 - [CVE-2026-133286: .NET Algorithmic Complexity Flaw Enables Remote Denial of Service](high/cve-2026-133286-net-algorithmic-complexity-flaw-enables-remote-d-87418a.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-133373: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office](high/cve-2026-133373-high-severity-use-after-free-enables-remote-code-11a66b.md)
+- [CVE-2026-133382: Network-Reachable Code Execution Risk in Microsoft SQL Server](high/cve-2026-133382-network-reachable-code-execution-risk-in-microso-d54307.md)
 - [CVE-2026-133384: Authenticated Heap Overflow Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-133384-authenticated-heap-overflow-enables-privilege-es-917821.md)
 - [CVE-2026-133386: Remote Code Execution Risk in Microsoft SQL Server](high/cve-2026-133386-remote-code-execution-risk-in-microsoft-sql-serv-575182.md)
 - [CVE-2026-133387: SQL Server Integer Overflow Enables Remote Code Execution](high/cve-2026-133387-sql-server-integer-overflow-enables-remote-code--1077c0.md)
