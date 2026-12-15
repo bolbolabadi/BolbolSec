@@ -619,6 +619,7 @@ Vulnerabilities
 - [CVE-2026-141582: Heap-Based Buffer Overflow Enables Code Execution Through Microsoft Office Excel](high/cve-2026-141582-heap-based-buffer-overflow-enables-code-executio-88f347.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141586: Network-Based Double-Free Vulnerability in Microsoft Office Excel](high/cve-2026-141586-network-based-double-free-vulnerability-in-micro-982a9d.md)
+- [CVE-2026-141618: MongoDB Server Certificate-Based Authorization Bypass](high/cve-2026-141618-mongodb-server-certificate-based-authorization-b-d911bb.md)
 - [CVE-2026-141618: MongoDB Server Certificate Roles Can Bypass Connection-Source Restrictions](high/cve-2026-141618-mongodb-server-certificate-roles-can-bypass-conn-b09ffc.md)
 - [CVE-2026-141621: Duplicate Top-Level Fields Can Cause Replica Divergence and Write Outages](high/cve-2026-141621-duplicate-top-level-fields-can-cause-replica-div-2c3d0a.md)
 - [CVE-2026-141622: MongoDB Server Diagnostic Output Can Expose Authentication Material](high/cve-2026-141622-mongodb-server-diagnostic-output-can-expose-auth-337aef.md)
