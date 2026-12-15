@@ -231,6 +231,7 @@
 - [CVE-2026-125610؛ آسیب‌پذیری Use after free در Windows Hyper-V و مسیر ارتقای امتیازات محلی](high/cve-2026-125610-use-after-free-windows-hyper-v-1e9657.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
+- [CVE-2026-126507؛ رقابت زمانی در Windows Hyper-V و اجرای کد محلی](high/cve-2026-126507-windows-hyper-v-248167.md)
 - [CVE-2026-126507؛ شرایط رقابتی در Windows Hyper-V و خطر اجرای محلی کد](high/cve-2026-126507-windows-hyper-v-d9aab4.md)
 - [CVE-2026-126509: آسیب‌پذیری Use After Free در Windows Update Stack و خطر ارتقای امتیاز محلی](high/cve-2026-126509-use-after-free-windows-update-stack-255952.md)
 - [CVE-2026-126511: سرریز بافر در سرویس Workstation ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-126511-workstation-70d4d8.md)
