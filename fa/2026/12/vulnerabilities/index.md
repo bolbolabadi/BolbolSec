@@ -783,6 +783,7 @@
 - [CVE-2026-142320؛ حذف و دسترسی غیرمجاز به فایل‌ها در Palmr](high/cve-2026-142320-palmr-7263cf.md)
 - [CVE-2026-142333؛ عبور از سطح‌بندی دسترسی در Palmr و خطر حذف یا دانلود فایل‌های دیگران](high/cve-2026-142333-palmr-0f9501.md)
 - [آسیب‌پذیری CVE-2026-142351 در روتر‌های InHand Networks: تزریق دستور سیستم‌عامل از مسیر شماره سریال](high/cve-2026-142351-inhand-networks-32949a.md)
+- [CVE-2026-142440؛ خطر انکار سرویس در netty-codec-dns با پیام‌های DNS دست‌کاری‌شده](high/cve-2026-142440-netty-codec-dns-dns-eec6f5.md)
 - [CVE-2026-142441؛ دور زدن کنترل دسترسی IP در netty-handler](high/cve-2026-142441-ip-netty-handler-77f98a.md)
 - [آسیب‌پذیری CVE-2026-142450 در Netty؛ انکار سرویس از راه دور با بمباران فریم‌های HTTP/2](high/cve-2026-142450-netty-http-2-eb8aaa.md)
 - [CVE-2026-142596؛ دور زدن sanitizeProjection و افشای فیلد‌های حساس در Mongoose](high/cve-2026-142596-sanitizeprojection-mongoose-932bc1.md)
