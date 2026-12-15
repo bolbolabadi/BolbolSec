@@ -971,6 +971,7 @@ Vulnerabilities
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
 - [CVE-2026-145360: bb-browser Hub Mode Exposes Unauthenticated Browser Control](high/cve-2026-145360-bb-browser-hub-mode-exposes-unauthenticated-brow-b72b7f.md)
 - [CVE-2026-145367: Istio Ambient Mode Waypoint Configuration Can Trigger istiod Crash Looping](high/cve-2026-145367-istio-ambient-mode-waypoint-configuration-can-tr-fe8a01.md)
+- [CVE-2026-145372: Namespace-Scoped Triggers Can Crash Istio istiod](high/cve-2026-145372-namespace-scoped-triggers-can-crash-istio-istiod-d92180.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
 - [CVE-2026-145649: JeecgBoot Password Reset Brute Force Enables Account Takeover](high/cve-2026-145649-jeecgboot-password-reset-brute-force-enables-acc-61b3fc.md)
 - [CVE-2026-145652: Obot MCP URL Template Injection Can Redirect Connections and Expose Sensitive Headers](high/cve-2026-145652-obot-mcp-url-template-injection-can-redirect-con-af627f.md)
