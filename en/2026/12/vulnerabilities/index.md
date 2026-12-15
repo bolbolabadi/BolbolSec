@@ -144,6 +144,7 @@ Vulnerabilities
 - [CVE-2026-122857: Remote Code Execution Flaw in Windows DHCP Server](high/cve-2026-122857-remote-code-execution-flaw-in-windows-dhcp-serve-751287.md)
 - [CVE-2026-122874: Heap-Based Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122874-heap-based-buffer-overflow-in-windows-biometric--865e5f.md)
 - [CVE-2026-122878: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122878-heap-overflow-in-windows-biometric-service-enabl-31e4b8.md)
+- [CVE-2026-122883: High-Severity Out-of-Bounds Read Exposes Windows DNS to Network-Based Information Disclosure](high/cve-2026-122883-high-severity-out-of-bounds-read-exposes-windows-5101a9.md)
 - [CVE-2026-122891: Windows Update Stack Race Condition Enables Local Privilege Elevation](high/cve-2026-122891-windows-update-stack-race-condition-enables-loca-804580.md)
 - [CVE-2026-122897: Local Windows Kernel Integer Overflow Enables Privilege Escalation](high/cve-2026-122897-local-windows-kernel-integer-overflow-enables-pr-17e051.md)
 - [CVE-2026-122898: Local Privilege Escalation in Application Information Services](high/cve-2026-122898-local-privilege-escalation-in-application-inform-15b2d5.md)
