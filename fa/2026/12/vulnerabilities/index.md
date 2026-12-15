@@ -825,6 +825,7 @@
 - [CVE-2026-142924: آسیب‌پذیری استفاده پس از آزادسازی در هسته لینوکس و زیرسیستم RDMA/siw](high/cve-2026-142924-rdma-siw-ff029a.md)
 - [CVE-2026-142938؛ سرریز قطعه در virtio-net هسته Linux](high/cve-2026-142938-virtio-net-linux-1a8b7d.md)
 - [CVE-2026-142957؛ اشتراک callback در درایور hid-sensor-temperature هسته Linux و خطر crash هسته](high/cve-2026-142957-callback-hid-sensor-temperature-linux-crash-f1ba60.md)
+- [CVE-2026-142967؛ اشکال use-after-free در درایور USB سریال io_edgeport کرنل لینوکس](high/cve-2026-142967-use-after-free-usb-io-edgeport-0c4865.md)
 - [CVE-2026-142992؛ نقص چرخه عمر در درایور USB سریال oti6858 هسته لینوکس](high/cve-2026-142992-usb-oti6858-15b34a.md)
 - [CVE-2026-143009؛ نوشتن خارج از محدوده در flip buffer کنسول مجازی Linux kernel](high/cve-2026-143009-flip-buffer-linux-kernel-321093.md)
 - [CVE-2026-143013: دور زدن یکپارچگی داده در dm-integrity کرنل Linux با راه‌اندازی دوباره بازمحاسبه](high/cve-2026-143013-dm-integrity-linux-2d125f.md)
