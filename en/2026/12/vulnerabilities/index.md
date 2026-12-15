@@ -148,6 +148,7 @@ Vulnerabilities
 - [CVE-2026-122854: Local Privilege Escalation via Use-After-Free in Windows Autopilot](high/cve-2026-122854-local-privilege-escalation-via-use-after-free-in-d4fea7.md)
 - [CVE-2026-122855: Heap Overflow in Microsoft Bluetooth Driver Enables Local Privilege Escalation](high/cve-2026-122855-heap-overflow-in-microsoft-bluetooth-driver-enab-e323ff.md)
 - [CVE-2026-122857: Remote Code Execution Flaw in Windows DHCP Server](high/cve-2026-122857-remote-code-execution-flaw-in-windows-dhcp-serve-751287.md)
+- [CVE-2026-122858: Windows Biometric Service Stack Overflow Enables Local Privilege Escalation](high/cve-2026-122858-windows-biometric-service-stack-overflow-enables-23c5d6.md)
 - [CVE-2026-122874: Heap-Based Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122874-heap-based-buffer-overflow-in-windows-biometric--865e5f.md)
 - [CVE-2026-122878: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122878-heap-overflow-in-windows-biometric-service-enabl-31e4b8.md)
 - [CVE-2026-122883: High-Severity Out-of-Bounds Read Exposes Windows DNS to Network-Based Information Disclosure](high/cve-2026-122883-high-severity-out-of-bounds-read-exposes-windows-5101a9.md)
