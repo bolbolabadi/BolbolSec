@@ -857,6 +857,7 @@ Vulnerabilities
 - [CVE-2026-143044: Linux Kernel CIFS Client Fixes Heap Out-of-Bounds Write on Encrypted SMB3 Mounts](high/cve-2026-143044-linux-kernel-cifs-client-fixes-heap-out-of-bound-9b7469.md)
 - [CVE-2026-143047: Linux SMB Client NTLMSSP Flaw Triggers Kernel Out-of-Bounds Read](high/cve-2026-143047-linux-smb-client-ntlmssp-flaw-triggers-kernel-ou-42b2c2.md)
 - [CVE-2026-143048: Linux OverlayFS Misresolves NFS-Exported File Data](high/cve-2026-143048-linux-overlayfs-misresolves-nfs-exported-file-da-73c7e5.md)
+- [CVE-2026-143050: Overlayfs File-Handle Confusion Can Misapply ID Mappings](high/cve-2026-143050-overlayfs-file-handle-confusion-can-misapply-id--74df84.md)
 - [CVE-2026-143060: Linux ksmbd DACL Evaluation Flaw Permits Unauthorized File Access](high/cve-2026-143060-linux-ksmbd-dacl-evaluation-flaw-permits-unautho-705a90.md)
 - [CVE-2026-143063: Linux kernel mac80211 TTLM Use-After-Free Flaw](high/cve-2026-143063-linux-kernel-mac80211-ttlm-use-after-free-flaw-e29b44.md)
 - [CVE-2026-143069: Linux mac80211 MLO Rollback Use-After-Free](high/cve-2026-143069-linux-mac80211-mlo-rollback-use-after-free-b66d1c.md)
