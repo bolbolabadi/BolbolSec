@@ -332,6 +332,7 @@
 - [CVE-2026-130195: آسیب‌پذیری ارتقای امتیازات در Microsoft Office SharePoint](high/cve-2026-130195-microsoft-office-sharepoint-010252.md)
 - [CVE-2026-130198؛ خطر اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130198-microsoft-office-excel-341525.md)
 - [CVE-2026-130198؛ اجرای کد از راه شبکه در Microsoft Office Excel](high/cve-2026-130198-microsoft-office-excel-b64ead.md)
+- [CVE-2026-130199: آسیب‌پذیری ارتقای دسترسی در Microsoft Office SharePoint](high/cve-2026-130199-microsoft-office-sharepoint-450fd8.md)
 - [CVE-2026-130201؛ تحلیل اسکریپت‌نویسی بین‌سایتی در Microsoft Office SharePoint](high/cve-2026-130201-microsoft-office-sharepoint-9345af.md)
 - [CVE-2026-130202؛ خطر اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130202-microsoft-office-word-540df8.md)
 - [CVE-2026-130204؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130204-microsoft-office-excel-d1039b.md)
