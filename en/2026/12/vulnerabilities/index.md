@@ -268,6 +268,7 @@ Vulnerabilities
 - [CVE-2026-125608 Enables Local Privilege Escalation Through Windows Graphics Kernel](high/cve-2026-125608-enables-local-privilege-escalation-through-windo-8aed13.md)
 - [CVE-2026-125610: Local Privilege Escalation in Windows Hyper-V](high/cve-2026-125610-local-privilege-escalation-in-windows-hyper-v-74f6c6.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
+- [CVE-2026-125686: TeamViewer Audio Kernel Driver Flaw Enables Local Privilege Escalation](high/cve-2026-125686-teamviewer-audio-kernel-driver-flaw-enables-loca-897670.md)
 - [CVE-2026-12603: Deeply Nested XML Can Crash JAXB Processing Threads](high/cve-2026-12603-deeply-nested-xml-can-crash-jaxb-processing-threa-eeeb9c.md)
 - [CVE-2026-126507: Race Condition in Windows Hyper-V Enables Local Code Execution](high/cve-2026-126507-race-condition-in-windows-hyper-v-enables-local--8e7458.md)
 - [CVE-2026-126509: Local Privilege Escalation via Use-After-Free in Windows Update Stack](high/cve-2026-126509-local-privilege-escalation-via-use-after-free-in-deccc7.md)
