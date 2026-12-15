@@ -862,6 +862,7 @@ Vulnerabilities
 - [CVE-2026-142830: Linux Kernel NTFS $MFT Extension Flaw Causes Use-After-Free](high/cve-2026-142830-linux-kernel-ntfs-mft-extension-flaw-causes-use--62bdeb.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
 - [CVE-2026-142861: Linux Broadcom STB DPFE Driver Out-of-Bounds Access](high/cve-2026-142861-linux-broadcom-stb-dpfe-driver-out-of-bounds-acc-5fe75e.md)
+- [CVE-2026-142872: Linux Kernel __release_sock() Flaw Can Trigger Scheduler Starvation](high/cve-2026-142872-linux-kernel-release-sock-flaw-can-trigger-sched-de6e29.md)
 - [CVE-2026-142924: Linux Kernel RDMA/siw Queue Pair Use-After-Free](high/cve-2026-142924-linux-kernel-rdma-siw-queue-pair-use-after-free-8d395e.md)
 - [CVE-2026-142938: virtio-net receive path fragment overflow in Linux kernel big-packets mode](high/cve-2026-142938-virtio-net-receive-path-fragment-overflow-in-lin-2dac75.md)
 - [CVE-2026-142957: Linux Kernel HID Sensor Temperature Driver Race Causes Kernel NULL Pointer Dereference](high/cve-2026-142957-linux-kernel-hid-sensor-temperature-driver-race--93fa7a.md)
