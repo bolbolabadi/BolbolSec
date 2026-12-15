@@ -2003,6 +2003,7 @@ Vulnerabilities
 - [CVE-2026-141898: Use-After-Free in Chrome's FileSystem Component Enables Sandbox Escape](critical/cve-2026-141898-use-after-free-in-chrome-s-filesystem-component--3c586d.md)
 - [CVE-2026-142685: Critical Unauthenticated Admin Takeover in Essential Widgets for WordPress ≤ 3.2.1](critical/cve-2026-142685-critical-unauthenticated-admin-takeover-in-essen-fcc1ff.md)
 - [CVE-2026-142748: Critical Unauthenticated Code Injection Flaw Reported in Microsoft .NET Framework](critical/cve-2026-142748-critical-unauthenticated-code-injection-flaw-rep-cace6e.md)
+- [CVE-2026-143152: Critical Linux Kernel TCP Use-After-Free in kTLS Receive Path](critical/cve-2026-143152-critical-linux-kernel-tcp-use-after-free-in-ktls-337b32.md)
 - [CVE-2026-143156: Linux xprtrdma Race Can Hang NFS/RDMA Workers](critical/cve-2026-143156-linux-xprtrdma-race-can-hang-nfs-rdma-workers-c5374d.md)
 - [CVE-2026-143522: Critical Linux Kernel Header-Offset Overflow in Tunnel Decapsulation](critical/cve-2026-143522-critical-linux-kernel-header-offset-overflow-in--74de47.md)
 - [CVE-2026-143551: Linux RDMA/srpt Counter Wraparound Causes Resource Leaks](critical/cve-2026-143551-linux-rdma-srpt-counter-wraparound-causes-resour-1ab36c.md)
