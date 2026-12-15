@@ -508,6 +508,7 @@
 - [CVE-2026-136573؛ ارتقای امتیازات محلی در Microsoft Visual Studio](high/cve-2026-136573-microsoft-visual-studio-0e7bd1.md)
 - [CVE-2026-136573: نقص Use-After-Free در Visual Studio که می‌تواند به افزایش سطح دسترسی محلی منجر شود](high/cve-2026-136573-use-after-free-visual-studio-531303.md)
 - [CVE-2026-136574؛ خطای double free و ارتقای امتیازات محلی در Microsoft Visual Studio](high/cve-2026-136574-double-free-microsoft-visual-studio-7bdba7.md)
+- [CVE-2026-136574؛ ارتقای امتیازات محلی در Microsoft Visual Studio با خطای Double free](high/cve-2026-136574-microsoft-visual-studio-double-free-afada5.md)
 - [CVE-2026-136575؛ شرایط رقابتی TOCTOU در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-136575-toctou-microsoft-visual-studio-854df7.md)
 - [CVE-2026-136575؛ رقابت TOCTOU و ارتقای امتیازات محلی در Visual Studio](high/cve-2026-136575-toctou-visual-studio-2721d9.md)
 - [CVE-2026-136578: آسیب‌پذیری Use-After-Free در Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-136578-use-after-free-visual-studio-be3886.md)
