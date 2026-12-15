@@ -665,6 +665,7 @@ Vulnerabilities
 - [CVE-2026-141428: Stored DOM-Based XSS in Essential Real Estate WordPress Plugin via property_map_address Parameter](high/cve-2026-141428-stored-dom-based-xss-in-essential-real-estate-wo-695257.md)
 - [CVE-2026-141565: Double-Free Flaw in Visual Studio Opens a Local Privilege Escalation Path](high/cve-2026-141565-double-free-flaw-in-visual-studio-opens-a-local--0ab63f.md)
 - [CVE-2026-141566: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-141566-local-privilege-escalation-via-use-after-free-in-81dedf.md)
+- [CVE-2026-141567: Use-After-Free in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-141567-use-after-free-in-microsoft-visual-studio-enable-0beb50.md)
 - [CVE-2026-141568: Local Privilege Escalation via Use-After-Free in Visual Studio](high/cve-2026-141568-local-privilege-escalation-via-use-after-free-in-80a865.md)
 - [CVE-2026-141570: Microsoft Office Use-After-Free Enables Local Privilege Elevation](high/cve-2026-141570-microsoft-office-use-after-free-enables-local-pr-d3290d.md)
 - [CVE-2026-141571: SharePoint Deserialization Flaw Enables Authenticated Remote Code Execution](high/cve-2026-141571-sharepoint-deserialization-flaw-enables-authenti-97c3fb.md)
