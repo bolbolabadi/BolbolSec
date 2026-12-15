@@ -804,6 +804,7 @@ Vulnerabilities
 - [CVE-2026-143034: Linux Kernel SMB Client Drops Buffered Writes After a Single Replayable Error](high/cve-2026-143034-linux-kernel-smb-client-drops-buffered-writes-af-4118f9.md)
 - [CVE-2026-143044: Linux Kernel CIFS Client Fixes Heap Out-of-Bounds Write on Encrypted SMB3 Mounts](high/cve-2026-143044-linux-kernel-cifs-client-fixes-heap-out-of-bound-9b7469.md)
 - [CVE-2026-143047: Linux SMB Client NTLMSSP Flaw Triggers Kernel Out-of-Bounds Read](high/cve-2026-143047-linux-smb-client-ntlmssp-flaw-triggers-kernel-ou-42b2c2.md)
+- [CVE-2026-143048: Linux OverlayFS Misresolves NFS-Exported File Data](high/cve-2026-143048-linux-overlayfs-misresolves-nfs-exported-file-da-73c7e5.md)
 - [CVE-2026-143069: Linux mac80211 MLO Rollback Use-After-Free](high/cve-2026-143069-linux-mac80211-mlo-rollback-use-after-free-b66d1c.md)
 - [CVE-2026-143072: Linux nxpwifi Driver Contains High-Severity Out-of-Bounds Read](high/cve-2026-143072-linux-nxpwifi-driver-contains-high-severity-out--e5fa76.md)
 - [CVE-2026-143077: LoongArch KVM irqchip use-after-free can crash active virtual machines](high/cve-2026-143077-loongarch-kvm-irqchip-use-after-free-can-crash-a-a95808.md)
