@@ -2102,6 +2102,7 @@ Vulnerabilities
 - [CVE-2026-145825: Hardcoded Default Root Password in Memphis Through 1.4.4 Enables Unauthenticated Administrative Takeover](critical/cve-2026-145825-hardcoded-default-root-password-in-memphis-throu-e15b5d.md)
 - [CVE-2026-146629: Critical Unauthenticated Privilege Escalation in Nav Menu Manager for WordPress](critical/cve-2026-146629-critical-unauthenticated-privilege-escalation-in-324572.md)
 - [CVE-2026-148948: Missing Authentication in C-COM iNetVu 7715 Exposes Unauthenticated Antenna and RF Control](critical/cve-2026-148948-missing-authentication-in-c-com-inetvu-7715-expo-f6b3bb.md)
+- [CVE-2026-149137: Critical Path Traversal Enables Unauthenticated Command Execution in FortiAnalyzer and FortiManager](critical/cve-2026-149137-critical-path-traversal-enables-unauthenticated--59db8e.md)
 - [CVE-2026-149138: Weak Password Recovery in Fortinet FortiAuthenticator Enables Unauthenticated Account Takeover](critical/cve-2026-149138-weak-password-recovery-in-fortinet-fortiauthenti-2a8d67.md)
 - [CVE-2026-149921: MongoDB Python Driver GridFS query-injection flaw can enable unintended file deletion](critical/cve-2026-149921-mongodb-python-driver-gridfs-query-injection-fla-5c43c1.md)
 - [CVE-2026-57591: Authenticated Command Injection in HikCentral Professional ISAPI](critical/cve-2026-57591-authenticated-command-injection-in-hikcentral-pro-2bfe56.md)
