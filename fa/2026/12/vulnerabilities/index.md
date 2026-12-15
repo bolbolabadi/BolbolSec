@@ -257,6 +257,7 @@
 - [CVE-2026-127984؛ آشفتگی نوع در Windows Remote Desktop Services و خطر ارتقای امتیازات](high/cve-2026-127984-windows-remote-desktop-services-4e2959.md)
 - [CVE-2026-127990 | نقص use after free در Windows Kernel و ارتقای محلی امتیازات](high/cve-2026-127990-use-after-free-windows-kernel-01e8dd.md)
 - [CVE-2026-128000 | آسیب‌پذیری race condition در هسته ویندوز برای ارتقای امتیازات محلی](high/cve-2026-128000-race-condition-73ec15.md)
+- [CVE-2026-128008؛ اجرای کد از راه دور در Windows Internet Information Services](high/cve-2026-128008-windows-internet-information-services-467598.md)
 - [CVE-2026-128114؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Media Cloud وردپرس](high/cve-2026-128114-media-cloud-9ec6ae.md)
 - [CVE-2026-128142؛ سرریز بافر heap در IIS و خطر اجرای کد از راه دور](high/cve-2026-128142-heap-iis-39d0d9.md)
 - [CVE-2026-128171؛ تحلیل آسیب‌پذیری use after free در Windows Cloud Files Mini Filter Driver](high/cve-2026-128171-use-after-free-windows-cloud-files-mini-filter-d-8435e6.md)
