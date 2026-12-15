@@ -40,6 +40,7 @@ Vulnerabilities
 - [CVE-2026-120652: Lenovo Authentication Flaw Could Enable Elevated Code Execution](high/cve-2026-120652-lenovo-authentication-flaw-could-enable-elevated-0d8587.md)
 - [CVE-2026-120667: OpenSSL Heap Overflow in Oversized DER Re-Encoding](high/cve-2026-120667-openssl-heap-overflow-in-oversized-der-re-encodi-172932.md)
 - [CVE-2026-120972: Samba SMB Reauthentication Binds Victim Identity to Attacker Session on Red Hat Enterprise Linux 10](high/cve-2026-120972-samba-smb-reauthentication-binds-victim-identity-3d69e6.md)
+- [CVE-2026-121315: Heap Buffer Overflow in Adobe Illustrator Could Enable Code Execution](high/cve-2026-121315-heap-buffer-overflow-in-adobe-illustrator-could--273c45.md)
 - [CVE-2026-121807: Phoenix Socket Transports Permit Unauthenticated Memory Exhaustion](high/cve-2026-121807-phoenix-socket-transports-permit-unauthenticated-0b8aca.md)
 - [CVE-2026-121834 Enables Local Command Execution in IBM AIX and VIOS](high/cve-2026-121834-enables-local-command-execution-in-ibm-aix-and-v-47d079.md)
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
