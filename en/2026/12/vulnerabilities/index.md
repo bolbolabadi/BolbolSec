@@ -1098,6 +1098,7 @@ Vulnerabilities
 - [CVE-2026-59433: Unauthenticated Eureka Dashboard Exposure Can Disclose Peer Credentials](high/cve-2026-59433-unauthenticated-eureka-dashboard-exposure-can-dis-e79a08.md)
 - [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-65152: Authorization Flaw in NVIDIA GPU Display Driver for Linux Kernel-Mode Component Allows Local Privilege Escalation](high/cve-2026-65152-authorization-flaw-in-nvidia-gpu-display-driver-f-634fea.md)
+- [CVE-2026-66126: Out-of-Bounds Read in DSP Attribute Retrieval for DMA Buffer Handles](high/cve-2026-66126-out-of-bounds-read-in-dsp-attribute-retrieval-for-2fec2c.md)
 - [CVE-2026-66128: Spoofed Powerline Management Messages Can Disrupt Network Availability](high/cve-2026-66128-spoofed-powerline-management-messages-can-disrupt-a42f03.md)
 - [CVE-2026-66131: Use-After-Free in DNS-Resolved Address Handling During Socket Connect](high/cve-2026-66131-use-after-free-in-dns-resolved-address-handling-d-8079bb.md)
 - [CVE-2026-66136: PMIC driver block-read IOCTL flaw permits out-of-bounds memory reads](high/cve-2026-66136-pmic-driver-block-read-ioctl-flaw-permits-out-of--1fbe25.md)
