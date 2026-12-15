@@ -1119,6 +1119,7 @@
 - [CVE-2026-120768: آسیب‌پذیری سطح‌بندی دسترسی در dotCMS که اطلاعات محتوای محدود‌شده را افشا می‌کند](medium/cve-2026-120768-dotcms-78c593.md)
 - [CVE-2026-121478؛ جعل نتیجه بررسی امضا در خروجی ترمینال sequoia-sq](medium/cve-2026-121478-sequoia-sq-4d6f46.md)
 - [CVE-2026-121586؛ افشای رمز‌های خصوصی در Devolutions Remote Desktop Manager](medium/cve-2026-121586-devolutions-remote-desktop-manager-d39af8.md)
+- [CVE-2026-122008؛ جعل درخواست سمت سرور در Oqtane Framework](medium/cve-2026-122008-oqtane-framework-ad1071.md)
 - [CVE-2026-122025؛ افشای وضعیت حساب‌های محلی با تفاوت زمان پاسخ](medium/cve-2026-122025-206e98.md)
 - [CVE-2026-122548؛ ارجاع اشاره‌گر null در Windows DNS و اجرای کد از راه دور](medium/cve-2026-122548-null-windows-dns-e5275a.md)
 - [CVE-2026-122582 | آسیب‌پذیری Use After Free در سرویس Windows DNS مایکروسافت](medium/cve-2026-122582-use-after-free-windows-dns-8d0e57.md)
