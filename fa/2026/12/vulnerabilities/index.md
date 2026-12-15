@@ -648,6 +648,7 @@
 - [CVE-2026-141311؛ نوشتن فایل خارج از مسیر مجاز در Zr.Admin.NET](high/cve-2026-141311-zr-admin-net-eea7ed.md)
 - [CVE-2026-141336: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در وب‌هوک PHP Censor و سرقت نشست مدیر](high/cve-2026-141336-php-censor-3a3ae7.md)
 - [CVE-2026-141340؛ تزریق فرمان سیستمعامل در dRep با نام فایل ژنوم](high/cve-2026-141340-drep-29caaf.md)
+- [CVE-2026-141382؛ نوشتن خارج از محدوده در Exim پیش از نسخه 4.100.3](high/cve-2026-141382-exim-4-100-3-b03b7d.md)
 - [CVE-2026-141428؛ خطر اجرای اسکریپت در افزونه Essential Real Estate وردپرس](high/cve-2026-141428-essential-real-estate-6ef83d.md)
 - [آسیب‌پذیری CVE-2026-141565 در Visual Studio؛ افزایش محلی سطح دسترسی از مسیر double free](high/cve-2026-141565-visual-studio-double-free-f83ea1.md)
 - [CVE-2026-141566؛ ارتقای دسترسی محلی در Microsoft Visual Studio با استفاده از حافظه آزاد‌شده](high/cve-2026-141566-microsoft-visual-studio-9c3a38.md)
