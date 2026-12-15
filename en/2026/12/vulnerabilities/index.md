@@ -172,6 +172,7 @@ Vulnerabilities
 - [CVE-2026-123780: OpenSSL ClientHello Memory Exhaustion Enables TLS and DTLS Denial of Service](high/cve-2026-123780-openssl-clienthello-memory-exhaustion-enables-tl-22365a.md)
 - [CVE-2026-124080: Heap Overflow in Windows SNMP Service Enables Network Code Execution](high/cve-2026-124080-heap-overflow-in-windows-snmp-service-enables-ne-1cb347.md)
 - [CVE-2026-124083: Windows Network Connection Broker Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124083-windows-network-connection-broker-use-after-free-b0475c.md)
+- [CVE-2026-124086: Local Privilege Escalation via Windows Cloud Files Mini Filter Driver](high/cve-2026-124086-local-privilege-escalation-via-windows-cloud-fil-cc09f9.md)
 - [CVE-2026-124088: Local Privilege Escalation Vulnerability in Windows TCP/IP](high/cve-2026-124088-local-privilege-escalation-vulnerability-in-wind-9c438c.md)
 - [CVE-2026-124096: Remote Code Execution Risk in Microsoft Windows Search Component](high/cve-2026-124096-remote-code-execution-risk-in-microsoft-windows--7055f0.md)
 - [CVE-2026-124103: Windows Network Setup Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124103-windows-network-setup-service-use-after-free-ena-0bcaa8.md)
