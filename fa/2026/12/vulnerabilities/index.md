@@ -1059,6 +1059,7 @@
 - [CVE-2026-59383؛ دور زدن allow-list و خطر deserialization ناامن در JdbcMessageStore](high/cve-2026-59383-allow-list-deserialization-jdbcmessagestore-48fc25.md)
 - [CVE-2026-59427؛ خطر افشای داده خصوصی در حافظه نهان Spring Cloud Gateway](high/cve-2026-59427-spring-cloud-gateway-f9c99a.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
+- [CVE-2026-59435: نشت گذرواژه‌ی مخزن Git/SVN در نام منبع ویژگی Spring Cloud Config Server](high/cve-2026-59435-git-svn-spring-cloud-config-server-4222d3.md)
 - [CVE-2026-62962؛ کنترل ناقص سطح‌بندی دسترسی در تنظیمات ماژول‌های FOSSBilling](high/cve-2026-62962-fossbilling-65b4c8.md)
 - [CVE-2026-65152: نقص سطح‌بندی دسترسی در درایور NVIDIA GPU برای لینوکس](high/cve-2026-65152-nvidia-gpu-c03a0c.md)
 - [CVE-2026-66126؛ خواندن خارج از محدوده هنگام بازیابی ویژگی‌های DSP](high/cve-2026-66126-dsp-0f549d.md)
