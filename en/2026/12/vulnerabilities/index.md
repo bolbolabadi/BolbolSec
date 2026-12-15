@@ -1031,6 +1031,7 @@ Vulnerabilities
 - [CVE-2026-59054: Android InputDispatcher Logic Flaw Enables Local Privilege Escalation](high/cve-2026-59054-android-inputdispatcher-logic-flaw-enables-local--90aa75.md)
 - [CVE-2026-59055: Android Private Compute Core sandbox bypass enables local privilege escalation](high/cve-2026-59055-android-private-compute-core-sandbox-bypass-enabl-301a45.md)
 - [CVE-2026-59062: Logic Flaw in Android Cell Broadcast Handling Can Silently Suppress Emergency Alerts](high/cve-2026-59062-logic-flaw-in-android-cell-broadcast-handling-can-480efb.md)
+- [CVE-2026-59374: Spring Framework DataBinder Restriction Bypass Targets Indexed Properties](high/cve-2026-59374-spring-framework-databinder-restriction-bypass-ta-fea90b.md)
 - [CVE-2026-59378: Spring Boot Authentication Bypass via Actuator–Jersey Path Overlap](high/cve-2026-59378-spring-boot-authentication-bypass-via-actuator-je-05252a.md)
 - [CVE-2026-59383: Spring JdbcMessageStore allow-list regression enables unrestricted Java deserialization](high/cve-2026-59383-spring-jdbcmessagestore-allow-list-regression-ena-687173.md)
 - [CVE-2026-59427: Spring Cloud Gateway LocalResponseCache Can Disclose Protected Responses](high/cve-2026-59427-spring-cloud-gateway-localresponsecache-can-discl-12ffbd.md)
