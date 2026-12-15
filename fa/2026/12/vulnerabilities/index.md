@@ -793,6 +793,7 @@
 - [CVE-2026-143210؛ حساب‌داری معیوب حافظه در مسیر TCP zerocopy هسته لینوکس](high/cve-2026-143210-tcp-zerocopy-f79da8.md)
 - [CVE-2026-143219؛ رقابت زمانی در مسیر مقصد شبکه Linux kernel](high/cve-2026-143219-linux-kernel-9ba0ab.md)
 - [CVE-2026-143229؛ آزادسازی زودهنگام بافر در مسیر libeth: xsk هسته لینوکس](high/cve-2026-143229-libeth-xsk-c07bbf.md)
+- [CVE-2026-143231؛ نشت بافر در مسیر zero-copy درایور ice](high/cve-2026-143231-zero-copy-ice-9acffc.md)
 - [CVE-2026-143234؛ اشکال use-after-free در مدیریت بسته‌های fclone در هسته Linux](high/cve-2026-143234-use-after-free-fclone-linux-955bda.md)
 - [CVE-2026-143258؛ آزادسازی دوباره در کنترل ترافیک درایور mlx5e هسته Linux](high/cve-2026-143258-mlx5e-linux-79baa2.md)
 - [CVE-2026-143262؛ آسیب‌پذیری use-after-free در مسیر TCP/IPv6 هسته Linux](high/cve-2026-143262-use-after-free-tcp-ipv6-linux-8a3ccc.md)
