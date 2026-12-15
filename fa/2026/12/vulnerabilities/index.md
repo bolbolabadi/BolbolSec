@@ -470,6 +470,7 @@
 - [CVE-2026-134083؛ اجرای کد از راه دور در Microsoft SQL Server باRace condition](high/cve-2026-134083-microsoft-sql-server-race-condition-d169a5.md)
 - [CVE-2026-134093؛ تزریق SQL در Microsoft SQL Server با امکان ارتقای امتیازات](high/cve-2026-134093-sql-microsoft-sql-server-f36f5a.md)
 - [CVE-2026-134095؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134095-sql-microsoft-sql-server-366e38.md)
+- [CVE-2026-134096: سرریز بافر در SQL Server و افزایش سطح دسترسی از راه شبکه](high/cve-2026-134096-sql-server-ec5328.md)
 - [CVE-2026-134098؛ تحلیل آسیب‌پذیری Use after free در Microsoft Office Click-To-Run](high/cve-2026-134098-use-after-free-microsoft-office-click-to-run-246662.md)
 - [CVE-2026-134103؛ اجرای کد از راه دور در Microsoft SQL Server با دسترسی احراز هویت‌شده](high/cve-2026-134103-microsoft-sql-server-44887b.md)
 - [بررسی CVE-2026-134105: ارتقای امتیازات محلی از راه سریالسازی داده‌های نامعتبر در SQL Server](high/cve-2026-134105-sql-server-e027fc.md)
