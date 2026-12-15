@@ -842,6 +842,7 @@ Vulnerabilities
 - [CVE-2026-143114: Linux Kernel cgroup Race Condition Enables Kernel Use-After-Free](high/cve-2026-143114-linux-kernel-cgroup-race-condition-enables-kerne-4186e7.md)
 - [CVE-2026-143136: Linux Kernel GRO Flaw Creates Stale Packet-Header Access Risk](high/cve-2026-143136-linux-kernel-gro-flaw-creates-stale-packet-heade-8c967b.md)
 - [CVE-2026-143138: Linux Kernel GRO Header Parsing Flaw Enables Out-of-Bounds Access](high/cve-2026-143138-linux-kernel-gro-header-parsing-flaw-enables-out-261907.md)
+- [CVE-2026-143159: Linux SMC-R Handshake Abort Flaw Risks Deadlocks and Teardown Corruption](high/cve-2026-143159-linux-smc-r-handshake-abort-flaw-risks-deadlocks-677da3.md)
 - [CVE-2026-143161: Linux RDS Use-After-Free Enables Local Kernel Memory Corruption](high/cve-2026-143161-linux-rds-use-after-free-enables-local-kernel-me-30f59a.md)
 - [CVE-2026-143165: Linux Kernel Metadata Comparison Flaw Enables Out-of-Bounds Read](high/cve-2026-143165-linux-kernel-metadata-comparison-flaw-enables-ou-e937ea.md)
 - [CVE-2026-143201: Linux Kernel GRO Protocol Confusion Enables Kernel Memory Corruption](high/cve-2026-143201-linux-kernel-gro-protocol-confusion-enables-kern-30540b.md)
