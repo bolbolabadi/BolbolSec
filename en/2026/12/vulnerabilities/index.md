@@ -444,6 +444,7 @@ Vulnerabilities
 - [CVE-2026-132564: Windows EAP-TTLS Out-of-Bounds Write Enables Adjacent-Network Code Execution](high/cve-2026-132564-windows-eap-ttls-out-of-bounds-write-enables-adj-01fd26.md)
 - [CVE-2026-132565: Race Condition Enables Local Privilege Escalation in Windows Wi-Fi Direct](high/cve-2026-132565-race-condition-enables-local-privilege-escalatio-bca18b.md)
 - [CVE-2026-132567: Unsafe Search Path in Github Copilot Enables Local Code Execution](high/cve-2026-132567-unsafe-search-path-in-github-copilot-enables-loc-e78f60.md)
+- [CVE-2026-132569: Unauthenticated Remote Code Execution Flaw Hits Microsoft Exchange Server](high/cve-2026-132569-unauthenticated-remote-code-execution-flaw-hits--da1bbc.md)
 - [CVE-2026-132577: Unauthenticated Denial-of-Service Risk in Microsoft Exchange Server](high/cve-2026-132577-unauthenticated-denial-of-service-risk-in-micros-586496.md)
 - [CVE-2026-132578: Improper Certificate Validation Enables Network Spoofing in Microsoft Exchange Server](high/cve-2026-132578-improper-certificate-validation-enables-network--9db594.md)
 - [CVE-2026-132829: Apache Camel FTPS Certificate Validation Flaw Enables Server Impersonation](high/cve-2026-132829-apache-camel-ftps-certificate-validation-flaw-en-cc6c64.md)
