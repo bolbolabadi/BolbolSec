@@ -952,6 +952,7 @@
 - [CVE-2026-145347 در repmgr؛ تزریق فرمان سیستم‌عامل هنگام کلون و عضویت مجدد](high/cve-2026-145347-repmgr-a132ce.md)
 - [CVE-2026-145360؛ وقتی حالت Hub در bb-browser محافظت نمی‌شود](high/cve-2026-145360-hub-bb-browser-529380.md)
 - [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
+- [CVE-2026-145372؛ اختلال سراسری در کنترلر Istio با دسترسی محدود Kubernetes](high/cve-2026-145372-istio-kubernetes-70219b.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
 - [CVE-2026-145649؛ خطر تصاحب حساب در JeecgBoot با حدس کد بازنشانی پیامکی](high/cve-2026-145649-jeecgboot-f563ad.md)
 - [CVE-2026-145652 — تزریق قالب URL در Obot: اتصال‌های MCP را به میزبان خودت ببر و توکن‌های مدیر را بگیر](high/cve-2026-145652-url-obot-mcp-538bf7.md)
