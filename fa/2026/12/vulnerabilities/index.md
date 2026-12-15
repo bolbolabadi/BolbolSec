@@ -819,6 +819,7 @@
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
+- [CVE-2026-142872؛ اختلال زمانبندی هسته لینوکس در مسیر TCPv6](high/cve-2026-142872-tcpv6-fa4af8.md)
 - [CVE-2026-142910؛ تحلیل رقابت هم‌زمانی و استفاده پس از آزادسازی در ALSA PCM](high/cve-2026-142910-alsa-pcm-579a8f.md)
 - [CVE-2026-142924: آسیب‌پذیری استفاده پس از آزادسازی در هسته لینوکس و زیرسیستم RDMA/siw](high/cve-2026-142924-rdma-siw-ff029a.md)
 - [CVE-2026-142957؛ اشتراک callback در درایور hid-sensor-temperature هسته Linux و خطر crash هسته](high/cve-2026-142957-callback-hid-sensor-temperature-linux-crash-f1ba60.md)
