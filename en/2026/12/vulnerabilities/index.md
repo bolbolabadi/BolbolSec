@@ -827,6 +827,7 @@ Vulnerabilities
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-142924: Linux Kernel RDMA/siw Queue Pair Use-After-Free](high/cve-2026-142924-linux-kernel-rdma-siw-queue-pair-use-after-free-8d395e.md)
 - [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
 - [CVE-2026-143034: Linux Kernel SMB Client Drops Buffered Writes After a Single Replayable Error](high/cve-2026-143034-linux-kernel-smb-client-drops-buffered-writes-af-4118f9.md)
 - [CVE-2026-143041: Linux Kernel SMB Client Use-After-Free During Oplock Breaks](high/cve-2026-143041-linux-kernel-smb-client-use-after-free-during-op-2d33c5.md)
