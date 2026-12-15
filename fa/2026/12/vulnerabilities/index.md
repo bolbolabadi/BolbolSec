@@ -182,6 +182,7 @@
 - [CVE-2026-124139؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-124139-microsoft-office-excel-2618e8.md)
 - [CVE-2026-124154؛ افزایش سطح دسترسی محلی در Windows Device Query Broker](high/cve-2026-124154-windows-device-query-broker-425cda.md)
 - [CVE-2026-124157؛ سرریز بافر مبتنی بر heap در Windows BitLocker با امکان اجرای کد از راه دور](high/cve-2026-124157-heap-windows-bitlocker-640788.md)
+- [CVE-2026-124162؛ تحلیل جعل درخواست/پاسخ HTTP در Windows HTTP Protocol Stack](high/cve-2026-124162-http-windows-http-protocol-stack-8b9a09.md)
 - [CVE-2026-124169: آسیب‌پذیری ارتقای امتیازات محلی در Windows Sensor Data Service](high/cve-2026-124169-windows-sensor-data-service-ea0750.md)
 - [CVE-2026-124186: مسیر محلی ارتقای امتیازات در Windows Performance Logs and Alerts Service](high/cve-2026-124186-windows-performance-logs-and-alerts-service-426b1d.md)
 - [CVE-2026-124197؛ آزادسازی دوباره حافظه در SSTP و خطر ارتقای امتیازات محلی](high/cve-2026-124197-sstp-5d0f97.md)
