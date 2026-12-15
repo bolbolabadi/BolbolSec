@@ -839,6 +839,7 @@ Vulnerabilities
 - [CVE-2026-142957: Linux Kernel HID Sensor Temperature Driver Race Causes Kernel NULL Pointer Dereference](high/cve-2026-142957-linux-kernel-hid-sensor-temperature-driver-race--93fa7a.md)
 - [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
 - [CVE-2026-143013: Linux dm-integrity Resume Path Enables Silent HMAC Recalculation Bypass](high/cve-2026-143013-linux-dm-integrity-resume-path-enables-silent-hm-391354.md)
+- [CVE-2026-143023: Linux device-mapper persistent-data commits can mask writeback failures](high/cve-2026-143023-linux-device-mapper-persistent-data-commits-can--1bb949.md)
 - [CVE-2026-143034: Linux Kernel SMB Client Drops Buffered Writes After a Single Replayable Error](high/cve-2026-143034-linux-kernel-smb-client-drops-buffered-writes-af-4118f9.md)
 - [CVE-2026-143041: Linux Kernel SMB Client Use-After-Free During Oplock Breaks](high/cve-2026-143041-linux-kernel-smb-client-use-after-free-during-op-2d33c5.md)
 - [CVE-2026-143044: Linux Kernel CIFS Client Fixes Heap Out-of-Bounds Write on Encrypted SMB3 Mounts](high/cve-2026-143044-linux-kernel-cifs-client-fixes-heap-out-of-bound-9b7469.md)
