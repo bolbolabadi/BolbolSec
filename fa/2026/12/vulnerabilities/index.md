@@ -192,6 +192,7 @@
 - [CVE-2026-124234؛ سرریز بافر روی heap در Microsoft SQL Server با امکان اجرای کد از راه دور](high/cve-2026-124234-heap-microsoft-sql-server-d8c9da.md)
 - [CVE-2026-124238؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124238-sql-microsoft-sql-server-07d6f1.md)
 - [CVE-2026-124241؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124241-sql-microsoft-sql-server-599201.md)
+- [CVE-2026-124242؛ ارتقای امتیازات شبکه‌ای در Microsoft SQL Server](high/cve-2026-124242-microsoft-sql-server-3fa08a.md)
 - [CVE-2026-124243؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124243-sql-microsoft-sql-server-9666ca.md)
 - [CVE-2026-124246؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124246-sql-microsoft-sql-server-5623b5.md)
 - [CVE-2026-124247؛ تزریق SQL در SQL Server و خطر افزایش سطح دسترسی](high/cve-2026-124247-sql-sql-server-d3b74a.md)
