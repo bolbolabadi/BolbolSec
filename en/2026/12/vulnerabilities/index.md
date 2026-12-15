@@ -852,6 +852,7 @@ Vulnerabilities
 - [CVE-2026-142861: Linux Broadcom STB DPFE Driver Out-of-Bounds Access](high/cve-2026-142861-linux-broadcom-stb-dpfe-driver-out-of-bounds-acc-5fe75e.md)
 - [CVE-2026-142924: Linux Kernel RDMA/siw Queue Pair Use-After-Free](high/cve-2026-142924-linux-kernel-rdma-siw-queue-pair-use-after-free-8d395e.md)
 - [CVE-2026-142957: Linux Kernel HID Sensor Temperature Driver Race Causes Kernel NULL Pointer Dereference](high/cve-2026-142957-linux-kernel-hid-sensor-temperature-driver-race--93fa7a.md)
+- [CVE-2026-142967: Linux io_edgeport USB Serial Driver Close() Use-After-Free](high/cve-2026-142967-linux-io-edgeport-usb-serial-driver-close-use-af-b67768.md)
 - [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
 - [CVE-2026-143013: Linux dm-integrity Resume Path Enables Silent HMAC Recalculation Bypass](high/cve-2026-143013-linux-dm-integrity-resume-path-enables-silent-hm-391354.md)
 - [CVE-2026-143023: Linux device-mapper persistent-data commits can mask writeback failures](high/cve-2026-143023-linux-device-mapper-persistent-data-commits-can--1bb949.md)
