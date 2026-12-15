@@ -266,6 +266,7 @@ Vulnerabilities
 - [CVE-2026-127990: Local Privilege Escalation via Windows Kernel Use After Free](high/cve-2026-127990-local-privilege-escalation-via-windows-kernel-us-c215fc.md)
 - [CVE-2026-127997: Windows Kernel Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-127997-windows-kernel-double-free-vulnerability-enables-589fd7.md)
 - [CVE-2026-128000: Windows Kernel Race Condition Opens Door to Local Privilege Escalation](high/cve-2026-128000-windows-kernel-race-condition-opens-door-to-loca-68c282.md)
+- [CVE-2026-128008: High-Severity IIS Flaw Enables Network-Based Code Execution](high/cve-2026-128008-high-severity-iis-flaw-enables-network-based-cod-6ef4ca.md)
 - [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
 - [CVE-2026-128142: Potentially Severe IIS Heap Overflow Requires Independent Verification](high/cve-2026-128142-potentially-severe-iis-heap-overflow-requires-in-6f08ef.md)
 - [CVE-2026-128170: Remote Code Execution Risk in Windows Internet Information Services](high/cve-2026-128170-remote-code-execution-risk-in-windows-internet-i-efe405.md)
