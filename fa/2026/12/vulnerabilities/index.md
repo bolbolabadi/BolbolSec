@@ -840,6 +840,7 @@
 - [CVE-2026-143077؛ اشاره‌گر معلق در LoongArch KVM هسته Linux](high/cve-2026-143077-loongarch-kvm-linux-eebc83.md)
 - [CVE-2026-143083؛ خرابی use-after-free در صف خروجی SCTP هسته لینوکس](high/cve-2026-143083-use-after-free-sctp-c0f7a0.md)
 - [CVE-2026-143085؛ اشکال هم‌زمانی در انتخاب وظایف sched_ext در هسته Linux](high/cve-2026-143085-sched-ext-linux-f74582.md)
+- [CVE-2026-143089؛ نشت منابع در درایور xen/pvcalls هسته Linux](high/cve-2026-143089-xen-pvcalls-linux-0b997c.md)
 - [CVE-2026-143090؛ قفل‌شدگی PVCalls و اختلال در هسته لینوکس](high/cve-2026-143090-pvcalls-afd7c8.md)
 - [CVE-2026-143093؛ ناهماهنگی حافظه هنگام نصب LDT در کرنل Linux](high/cve-2026-143093-ldt-linux-267fd9.md)
 - [CVE-2026-143108؛ سرریز بافر پشته در پارسر ADFS هسته لینوکس](high/cve-2026-143108-adfs-b548ed.md)
