@@ -289,6 +289,7 @@ News
 - [Cisco’s Action-Control Strategy Targets the Growing Security Gap Around AI Agents](informational/cisco-s-action-control-strategy-targets-the-growing-security-gap-ea48ca.md)
 - [Cloudflare Pulls Its Post-Quantum Migration Forward to 2027, Expands Scope Beyond TLS Encryption](informational/cloudflare-pulls-its-post-quantum-migration-forward-to-2027-expa-e6cffd.md)
 - [CMMC Phase II Pause Does Not Suspend Defense-Contractor Cybersecurity Duties](informational/cmmc-phase-ii-pause-does-not-suspend-defense-contractor-cybersec-4ed714.md)
+- [CodeRabbit Uses Codex to Turn Product Design into Shipped Code](informational/coderabbit-uses-codex-to-turn-product-design-into-shipped-code-3308ab.md)
 - [Compliance Snapshots Are Not Security: A Governance Playbook for CISOs Who Want Ground Truth](informational/compliance-snapshots-are-not-security-a-governance-playbook-for--61b538.md)
 - [Compromised Optimizely Scripts Extend Attack Reach Across Third-Party Web Ecosystems](informational/compromised-optimizely-scripts-extend-attack-reach-across-third--26e936.md)
 - [CoughingDown Linked to Multi-Year Espionage Campaign Against Russia and Belarus](informational/coughingdown-linked-to-multi-year-espionage-campaign-against-rus-f12dd9.md)
