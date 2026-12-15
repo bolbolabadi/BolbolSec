@@ -974,6 +974,7 @@
 - [EUVD-2026-153678؛ خطر انکار سرویس Teleport با پیام‌های بیش‌ازحد بزرگ](high/euvd-2026-153678-teleport-7941a3.md)
 - [بررسی EUVD-2026-154717: سرریز بافر مبتنی بر پشته در BlackVue K970X Plus 1.003](high/euvd-2026-154717-blackvue-k970x-plus-1-003-e69189.md)
 - [سرریز بافر heap در Microsoft Office Excel: بررسی CVE-2026-129216](high/heap-microsoft-office-excel-cve-2026-129216-fdb181.md)
+- [سرریز بافر مبتنی بر heap در Microsoft Office Excel؛ تحلیل CVE-2026-130220](high/heap-microsoft-office-excel-cve-2026-130220-c10201.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Excel با شناسه CVE-2026-130124: بررسی فنی و راهکار‌های کاهش](high/microsoft-office-excel-cve-2026-130124-6d3a59.md)
 - [سرریز بافر در Microsoft Office Excel؛ CVE-2026-130205 با امتیاز CVSS 8.8](high/microsoft-office-excel-cve-2026-130205-cvss-8-8-60e4fa.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Word: تحلیل CVE-2026-130097](high/microsoft-office-word-cve-2026-130097-ae5d21.md)
