@@ -616,6 +616,7 @@
 - [CVE-2026-139915: آسیب‌پذیری سرریز عدد صحیح در Microsoft Management Infrastructure](high/cve-2026-139915-microsoft-management-infrastructure-08c8a8.md)
 - [CVE-2026-139917؛ اعتبارسنجی نادرست گواهی در Microsoft Exchange Server](high/cve-2026-139917-microsoft-exchange-server-a6ef91.md)
 - [CVE-2026-139922: آسیب‌پذیری Use After Free در Microsoft QUIC با پیامد اجرای کد از راه دور](high/cve-2026-139922-use-after-free-microsoft-quic-a5ef40.md)
+- [CVE-2026-139924؛ سرریز بافر هیپ در Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-139924-visual-studio-8aa3c8.md)
 - [CVE-2026-139925؛ بررسی سرریز بافر پشته در Visual Studio و پیامد اجرای کد از راه دور](high/cve-2026-139925-visual-studio-154266.md)
 - [CVE-2026-139927؛ ارتقای سطح دسترسی محلی در Visual Studio](high/cve-2026-139927-visual-studio-42f344.md)
 - [CVE-2026-139929؛ تزریق دستور سیستم‌عامل در Visual Studio Code با امکان اجرای کد محلی](high/cve-2026-139929-visual-studio-code-5f7b85.md)
