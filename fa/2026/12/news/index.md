@@ -482,4 +482,5 @@
 - [CVE-2026-124997؛ تصاحب حساب Administrator در افزونه frogerme WP Remote Users Sync](critical/cve-2026-124997-administrator-frogerme-wp-remote-users-sync-f5f51d.md)
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [نفوذ خودکار به ۸۱ سرور دولتی آمریکا با بهره‌برداری از NemesIIS](critical/nemesiis-a58b08.md)
+- [نفوذ به ۸۱ سرور دولتی آمریکا در کمتر از ۱۳ ساعت؛ بهره‌برداری از آسیب‌پذیری NemesIIS با کمک هوش مصنوعی](critical/nemesiis-d9f27b.md)
 - [بررسی خانواده آسیب‌پذیری‌های websocket-driver در Faye؛ از تکرار پیام تا انکار سرویس](critical/websocket-driver-faye-ffbb24.md)
