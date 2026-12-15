@@ -810,6 +810,7 @@ Vulnerabilities
 - [CVE-2026-143210: Linux Kernel Zerocopy Send Error Leaks Accounting and Can Cause Socket Use-After-Free](high/cve-2026-143210-linux-kernel-zerocopy-send-error-leaks-accountin-fe72ef.md)
 - [CVE-2026-143219: Linux Kernel Connected UDP Race Can Trigger a Use-After-Free](high/cve-2026-143219-linux-kernel-connected-udp-race-can-trigger-a-us-edeb1b.md)
 - [CVE-2026-143229: Linux Kernel AF_XDP/libeth Use-After-Free Can Truncate Transmitted Frames](high/cve-2026-143229-linux-kernel-af-xdp-libeth-use-after-free-can-tr-90df78.md)
+- [CVE-2026-143231: Linux Kernel ice Driver Leaks RX Buffers in AF_XDP Zero-Copy Multi-Buffer Path](high/cve-2026-143231-linux-kernel-ice-driver-leaks-rx-buffers-in-af-x-455cf8.md)
 - [CVE-2026-143234: High-Severity Linux Kernel fclone Use-After-Free in Networking Paths](high/cve-2026-143234-high-severity-linux-kernel-fclone-use-after-free-d10b09.md)
 - [CVE-2026-143258: Linux net/mlx5e Cleanup Flaw Turns a Failed Allocation into a Double Free](high/cve-2026-143258-linux-net-mlx5e-cleanup-flaw-turns-a-failed-allo-8ec117.md)
 - [CVE-2026-143262: Linux IPv6 Request-Socket Use-After-Free](high/cve-2026-143262-linux-ipv6-request-socket-use-after-free-1b62f2.md)
