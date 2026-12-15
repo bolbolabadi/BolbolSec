@@ -45,6 +45,7 @@ Vulnerabilities
 - [CVE-2026-122215: Double-Free Flaw in Windows Cryptographic Services Enables Local Code Execution](high/cve-2026-122215-double-free-flaw-in-windows-cryptographic-servic-adad62.md)
 - [CVE-2026-122216: Race Condition Enables Local Privilege Escalation in Windows Hyper-V](high/cve-2026-122216-race-condition-enables-local-privilege-escalatio-e40d03.md)
 - [CVE-2026-122273: Remote Code Execution Risk in Windows Remote Desktop](high/cve-2026-122273-remote-code-execution-risk-in-windows-remote-des-fb4827.md)
+- [CVE-2026-122294: Double-Free Flaw in Windows EFS Enables Local Privilege Escalation](high/cve-2026-122294-double-free-flaw-in-windows-efs-enables-local-pr-7345b3.md)
 - [CVE-2026-122478: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122478-heap-based-buffer-overflow-in-microsoft-graphics-a9367c.md)
 - [CVE-2026-122479: Use-After-Free in Windows Push Notification Core — A Local Privilege Escalation Flaw Awaiting Vendor Confirmation](high/cve-2026-122479-use-after-free-in-windows-push-notification-core-27e721.md)
 - [CVE-2026-122481: Heap-Based Buffer Overflow in Microsoft Trace Data Helper Enables Remote Code Execution](high/cve-2026-122481-heap-based-buffer-overflow-in-microsoft-trace-da-e03c7b.md)
