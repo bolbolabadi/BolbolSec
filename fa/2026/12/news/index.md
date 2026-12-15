@@ -474,6 +474,7 @@
 - [وقتی امنیت با هوش مصنوعی علیه خودش بازی می‌کند؛ تهدید scannerها و MCP Serverها](informational/scanner-mcp-server-ac6246.md)
 - [نقض خواندن یک‌باره secret در OTS با رقابت هم‌زمان Redis](informational/secret-ots-redis-2ed224.md)
 - [Semgrep Guardian؛ کنترل هوشمند کد تولید‌شده توسط عامل‌های کدنویسی](informational/semgrep-guardian-099c28.md)
+- [بازگشت Shai-Hulud؛ کرم زنجیرهٔ تأمین این‌بار سراغ عامل‌های کدنویسی هوش مصنوعی رفت](informational/shai-hulud-add03d.md)
 - [راهنمای انتخاب ابزار خودکارسازی SOC برای پاسخ سریع‌تر به رخداد](informational/soc-ca454e.md)
 - [دوره آموزشی امنیت ابری Techonquer: خبر شروع ثبت‌نام، نه یک آسیب‌پذیری](informational/techonquer-b1ee42.md)
 - [امنیت در عصر عامل‌های هوش مصنوعی: Zscaler کنترل‌ها را به هویت‌های AI می‌برد](informational/zscaler-ai-eabcc4.md)
