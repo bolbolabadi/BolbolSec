@@ -279,6 +279,7 @@ Vulnerabilities
 - [CVE-2026-125686: TeamViewer Audio Kernel Driver Flaw Enables Local Privilege Escalation](high/cve-2026-125686-teamviewer-audio-kernel-driver-flaw-enables-loca-897670.md)
 - [CVE-2026-125687: Local Privilege Escalation in TeamViewer Full Client and Host](high/cve-2026-125687-local-privilege-escalation-in-teamviewer-full-cl-4f8e35.md)
 - [CVE-2026-125688: TeamViewer Linux Heap Corruption Flaw Could Enable Code Execution](high/cve-2026-125688-teamviewer-linux-heap-corruption-flaw-could-enab-b92058.md)
+- [CVE-2026-125689: High-Severity Out-of-Bounds Write in TeamViewer Full Client](high/cve-2026-125689-high-severity-out-of-bounds-write-in-teamviewer--a9cc96.md)
 - [CVE-2026-12603: Deeply Nested XML Can Crash JAXB Processing Threads](high/cve-2026-12603-deeply-nested-xml-can-crash-jaxb-processing-threa-eeeb9c.md)
 - [CVE-2026-126507: Race Condition in Windows Hyper-V Enables Local Code Execution](high/cve-2026-126507-race-condition-in-windows-hyper-v-enables-local--8e7458.md)
 - [CVE-2026-126509: Local Privilege Escalation via Use-After-Free in Windows Update Stack](high/cve-2026-126509-local-privilege-escalation-via-use-after-free-in-deccc7.md)
