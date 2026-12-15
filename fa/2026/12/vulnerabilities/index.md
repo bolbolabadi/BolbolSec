@@ -1112,6 +1112,7 @@
 - [سرریز بافر مبتنی بر heap در Microsoft Office Excel؛ تحلیل CVE-2026-130220](high/heap-microsoft-office-excel-cve-2026-130220-c10201.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Excel با شناسه CVE-2026-130124: بررسی فنی و راهکار‌های کاهش](high/microsoft-office-excel-cve-2026-130124-6d3a59.md)
 - [سرریز بافر در Microsoft Office Excel؛ CVE-2026-130205 با امتیاز CVSS 8.8](high/microsoft-office-excel-cve-2026-130205-cvss-8-8-60e4fa.md)
+- [ارتقای امتیازات در Microsoft Office SharePoint با CVE-2026-122905](high/microsoft-office-sharepoint-cve-2026-122905-23fc7e.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Word: تحلیل CVE-2026-130097](high/microsoft-office-word-cve-2026-130097-ae5d21.md)
 - [سرریز بافر در Microsoft Office Word: CVE-2026-130142 با CVSS 8.8 و اجرای کد از راه دور](high/microsoft-office-word-cve-2026-130142-cvss-8-8-51dd92.md)
 - [جعل فرستنده در Outlook: تحلیل CVE-2026-130100](high/outlook-cve-2026-130100-507ca1.md)
