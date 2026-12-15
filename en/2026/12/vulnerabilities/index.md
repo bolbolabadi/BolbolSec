@@ -85,6 +85,7 @@ Vulnerabilities
 - [CVE-2026-122643: Local Privilege Escalation via Link Following in Windows Connected User Experiences and Telemetry](high/cve-2026-122643-local-privilege-escalation-via-link-following-in-a970cb.md)
 - [CVE-2026-122645: Local Privilege Escalation in Microsoft Graphics Component](high/cve-2026-122645-local-privilege-escalation-in-microsoft-graphics-be4359.md)
 - [CVE-2026-122649: Local Code Execution Risk in Windows Wired AutoConfig Service](high/cve-2026-122649-local-code-execution-risk-in-windows-wired-autoc-f987e8.md)
+- [CVE-2026-122677: Use-After-Free in Windows Hyper-V Opens Local Privilege Escalation Path](high/cve-2026-122677-use-after-free-in-windows-hyper-v-opens-local-pr-a20453.md)
 - [CVE-2026-122682: Windows Web Platform Storage Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122682-windows-web-platform-storage-use-after-free-enab-3136d1.md)
 - [CVE-2026-122683: Local Information Disclosure in Windows COM+ Event System Service](high/cve-2026-122683-local-information-disclosure-in-windows-com-even-15e6e3.md)
 - [CVE-2026-122687: TOCTOU Race Condition in Windows PowerShell Enables Network-Based Privilege Escalation](high/cve-2026-122687-toctou-race-condition-in-windows-powershell-enab-099502.md)
