@@ -789,6 +789,7 @@ Vulnerabilities
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
 - [CVE-2026-143044: Linux Kernel CIFS Client Fixes Heap Out-of-Bounds Write on Encrypted SMB3 Mounts](high/cve-2026-143044-linux-kernel-cifs-client-fixes-heap-out-of-bound-9b7469.md)
 - [CVE-2026-143047: Linux SMB Client NTLMSSP Flaw Triggers Kernel Out-of-Bounds Read](high/cve-2026-143047-linux-smb-client-ntlmssp-flaw-triggers-kernel-ou-42b2c2.md)
 - [CVE-2026-143069: Linux mac80211 MLO Rollback Use-After-Free](high/cve-2026-143069-linux-mac80211-mlo-rollback-use-after-free-b66d1c.md)
