@@ -43,6 +43,7 @@ Vulnerabilities
 - [CVE-2026-121834 Enables Local Command Execution in IBM AIX and VIOS](high/cve-2026-121834-enables-local-command-execution-in-ibm-aix-and-v-47d079.md)
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
 - [CVE-2026-1220: V8 Race Condition Enables Type Confusion in Google Chrome](high/cve-2026-1220-v8-race-condition-enables-type-confusion-in-google-dca79f.md)
+- [CVE-2026-122029: Apache Camel Hazelcast Deserialization Flaw Bypasses Exchange Transfer Safeguard](high/cve-2026-122029-apache-camel-hazelcast-deserialization-flaw-bypa-4c8c23.md)
 - [CVE-2026-122184: Local Privilege Escalation via Desktop Window Manager Heap Overflow](high/cve-2026-122184-local-privilege-escalation-via-desktop-window-ma-dfb1cf.md)
 - [CVE-2026-122202: High-Severity Windows LSA Use-After-Free Enables Authorized Remote Code Execution](high/cve-2026-122202-high-severity-windows-lsa-use-after-free-enables-78b743.md)
 - [CVE-2026-122205: Network-Based Heap Buffer Overflow in Microsoft Windows Codecs Library](high/cve-2026-122205-network-based-heap-buffer-overflow-in-microsoft--dc5cfc.md)
