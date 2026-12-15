@@ -561,6 +561,7 @@
 - [CVE-2026-138239؛ تخصیص انبوه فیلد‌های حساس در افزونه TCA API](high/cve-2026-138239-tca-api-dad1c8.md)
 - [CVE-2026-138251: پیمایش مسیر در افزونه Media Upload افزونه‌های TYPO3 — نوشتن فایل و حذف بازگشتی](high/cve-2026-138251-media-upload-typo3-2f4431.md)
 - [CVE-2026-138252؛ دور زدن کنترل پسوند و اجرای کد از راه دور در TYPO3 Media Upload](high/cve-2026-138252-typo3-media-upload-5f4f81.md)
+- [آسیب‌پذیری CVE-2026-138296 در ۷-Zip و p7zip؛ سرریز بافر هیپ هنگام پردازش آرشیو SquashFS](high/cve-2026-138296-zip-p7zip-squashfs-68291b.md)
 - [تحلیل CVE-2026-138325؛ اسکریپت‌نویسی بین‌سایتی در Ailo – AI Slug Translator](high/cve-2026-138325-ailo-ai-slug-translator-01d613.md)
 - [CVE-2026-138427؛ افشای اطلاعات ورود ثابت در SourceCodester Real Estate Property Listing App 1.0](high/cve-2026-138427-sourcecodester-real-estate-property-listing-app--6a159e.md)
 - [CVE-2026-138448: آسیب‌پذیری CSRF در Email Template Customizer for WooCommerce](high/cve-2026-138448-csrf-email-template-customizer-for-woocommerce-1f1c85.md)
