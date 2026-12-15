@@ -341,6 +341,7 @@ Vulnerabilities
 - [CVE-2026-130195: Incorrect Authorization Enables Privilege Escalation in Microsoft Office SharePoint](high/cve-2026-130195-incorrect-authorization-enables-privilege-escala-7217df.md)
 - [CVE-2026-130198: Remote Code Execution Vulnerability in Microsoft Office Excel](high/cve-2026-130198-remote-code-execution-vulnerability-in-microsoft-2c98ce.md)
 - [CVE-2026-130198: Untrusted Pointer Dereference in Microsoft Office Excel](high/cve-2026-130198-untrusted-pointer-dereference-in-microsoft-offic-ea93c9.md)
+- [CVE-2026-130199: Improper Access Control in Microsoft Office SharePoint Enables Post-Auth Privilege Escalation](high/cve-2026-130199-improper-access-control-in-microsoft-office-shar-0ba7ad.md)
 - [CVE-2026-130201: Authenticated XSS Enables SharePoint Content Spoofing](high/cve-2026-130201-authenticated-xss-enables-sharepoint-content-spo-73a26d.md)
 - [CVE-2026-130202: Heap-Based Buffer Overflow in Microsoft Office Word Enables Remote Code Execution](high/cve-2026-130202-heap-based-buffer-overflow-in-microsoft-office-w-b1a638.md)
 - [CVE-2026-130204: Network-Based Code Execution Risk Identified in Microsoft Office Excel](high/cve-2026-130204-network-based-code-execution-risk-identified-in--c3adf6.md)
