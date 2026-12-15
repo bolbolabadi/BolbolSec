@@ -47,6 +47,7 @@ Vulnerabilities
 - [CVE-2026-122213: Unauthenticated Remote Code Execution Risk in Windows Remote Desktop](high/cve-2026-122213-unauthenticated-remote-code-execution-risk-in-wi-0e5222.md)
 - [CVE-2026-122215: Double-Free Flaw in Windows Cryptographic Services Enables Local Code Execution](high/cve-2026-122215-double-free-flaw-in-windows-cryptographic-servic-adad62.md)
 - [CVE-2026-122216: Race Condition Enables Local Privilege Escalation in Windows Hyper-V](high/cve-2026-122216-race-condition-enables-local-privilege-escalatio-e40d03.md)
+- [CVE-2026-122219: Windows GDI+ Heap Overflow Enables Unauthenticated Remote Code Execution](high/cve-2026-122219-windows-gdi-heap-overflow-enables-unauthenticate-0b0fec.md)
 - [CVE-2026-122273: Remote Code Execution Risk in Windows Remote Desktop](high/cve-2026-122273-remote-code-execution-risk-in-windows-remote-des-fb4827.md)
 - [CVE-2026-122280: Windows EFS Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-122280-windows-efs-double-free-vulnerability-enables-lo-85ff5b.md)
 - [CVE-2026-122284: Heap-Based Buffer Overflow in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-122284-heap-based-buffer-overflow-in-windows-update-sta-c71b5a.md)
