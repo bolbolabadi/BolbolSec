@@ -291,6 +291,7 @@
 - [CVE-2026-128142؛ سرریز بافر heap در IIS و خطر اجرای کد از راه دور](high/cve-2026-128142-heap-iis-39d0d9.md)
 - [CVE-2026-128170؛ اجرای کد از راه دور در Windows Internet Information Services](high/cve-2026-128170-windows-internet-information-services-9f1831.md)
 - [CVE-2026-128171؛ تحلیل آسیب‌پذیری use after free در Windows Cloud Files Mini Filter Driver](high/cve-2026-128171-use-after-free-windows-cloud-files-mini-filter-d-8435e6.md)
+- [CVE-2026-128183؛ دست‌کاری از راه دور در Windows IIS با حساب معتبر](high/cve-2026-128183-windows-iis-a4bcce.md)
 - [CVE-2026-128185؛ آسیب‌پذیری type confusion در درایور UDFS ویندوز](high/cve-2026-128185-type-confusion-udfs-3b5545.md)
 - [CVE-2026-128248: ارتقای امتیازات محلی با اشکال Use after free در Windows Storage Management Provider](high/cve-2026-128248-use-after-free-windows-storage-management-provid-f17d2f.md)
 - [CVE-2026-128256؛ سرریز بافر heap در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-heap-kernel-transaction-manager-4014cb.md)
