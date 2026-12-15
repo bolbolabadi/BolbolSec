@@ -833,6 +833,7 @@
 - [CVE-2026-143093؛ ناهماهنگی حافظه هنگام نصب LDT در کرنل Linux](high/cve-2026-143093-ldt-linux-267fd9.md)
 - [CVE-2026-143108؛ سرریز بافر پشته در پارسر ADFS هسته لینوکس](high/cve-2026-143108-adfs-b548ed.md)
 - [CVE-2026-143114؛ شرایط رقابت در تایمر cgroup هسته لینوکس](high/cve-2026-143114-cgroup-19ef90.md)
+- [CVE-2026-143126؛ خواندن خارج از محدوده حافظه در درایور NTFS هسته لینوکس](high/cve-2026-143126-ntfs-9ecc89.md)
 - [CVE-2026-143136: آسیب‌پذیری use-after-free در زیرسیستم GRO هسته لینوکس](high/cve-2026-143136-use-after-free-gro-c08a5b.md)
 - [CVE-2026-143138؛ ناهماهنگی سرآیند در GRO هسته Linux](high/cve-2026-143138-gro-linux-2923b3.md)
 - [CVE-2026-143142: نقص use-after-free خاموش در زیرسیستم IPVS هسته لینوکس](high/cve-2026-143142-use-after-free-ipvs-b99a6e.md)
