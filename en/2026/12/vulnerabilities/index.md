@@ -22,6 +22,7 @@ Vulnerabilities
 - [CVE-2026-109458: Local Privilege Elevation Flaw in Windows Parental Controls](high/cve-2026-109458-local-privilege-elevation-flaw-in-windows-parent-63d50d.md)
 - [CVE-2026-109792: Unauthenticated Denial of Service in SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-unauthenticated-denial-of-service-in-sap-netweav-d2a15f.md)
 - [CVE-2026-110538: Samba AD LDAP Flaw Can Bypass Directory Authorization Checks](high/cve-2026-110538-samba-ad-ldap-flaw-can-bypass-directory-authoriz-af9fb0.md)
+- [CVE-2026-112253: Apache Camel XSLT Saxon XXE Vulnerability](high/cve-2026-112253-apache-camel-xslt-saxon-xxe-vulnerability-ba736c.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-114759: Local Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Hitachi Advanced Data Binder](high/cve-2026-114759-local-out-of-bounds-write-flaw-affects-hitachi-a-f3ce8b.md)
 - [CVE-2026-115405: Remote BACnet Routing Denial of Service in bacrouter](high/cve-2026-115405-remote-bacnet-routing-denial-of-service-in-bacro-63e832.md)
