@@ -897,6 +897,7 @@ Vulnerabilities
 - [CVE-2026-143090: Linux Kernel Xen pvcalls Error-Path Cleanup Bug Allows Local Denial of Service](high/cve-2026-143090-linux-kernel-xen-pvcalls-error-path-cleanup-bug--105195.md)
 - [CVE-2026-143091: Double Free and Use-After-Free in the Linux Kernel's Xen privcmd irqfd Teardown](high/cve-2026-143091-double-free-and-use-after-free-in-the-linux-kern-80e2b9.md)
 - [CVE-2026-143093: Linux Kernel x86 LDT Installation Race Breaks Memory Ordering](high/cve-2026-143093-linux-kernel-x86-ldt-installation-race-breaks-me-042fd6.md)
+- [CVE-2026-143096: Linux AXI SPI Engine Driver Out-of-Bounds Write](high/cve-2026-143096-linux-axi-spi-engine-driver-out-of-bounds-write-400138.md)
 - [CVE-2026-143108: Linux Kernel ADFS Big-Directory Parser Stack Buffer Overflow](high/cve-2026-143108-linux-kernel-adfs-big-directory-parser-stack-buf-1079c4.md)
 - [CVE-2026-143114: Linux Kernel cgroup Race Condition Enables Kernel Use-After-Free](high/cve-2026-143114-linux-kernel-cgroup-race-condition-enables-kerne-4186e7.md)
 - [CVE-2026-143126: Linux Kernel NTFS Index Parsing Flaw Enables Out-of-Bounds Read](high/cve-2026-143126-linux-kernel-ntfs-index-parsing-flaw-enables-out-6dbf3a.md)
