@@ -857,6 +857,7 @@ Vulnerabilities
 - [CVE-2026-143151: Linux Kernel TCP Authentication Bypass Exposes Per-Segment Authentication](high/cve-2026-143151-linux-kernel-tcp-authentication-bypass-exposes-p-167649.md)
 - [CVE-2026-143158: Linux Kernel Bridge Headroom Mismatch in ND Reply Path](high/cve-2026-143158-linux-kernel-bridge-headroom-mismatch-in-nd-repl-d95e33.md)
 - [CVE-2026-143159: Linux SMC-R Handshake Abort Flaw Risks Deadlocks and Teardown Corruption](high/cve-2026-143159-linux-smc-r-handshake-abort-flaw-risks-deadlocks-677da3.md)
+- [CVE-2026-143160: Linux SMC Diagnostics Race Enables Kernel Use-After-Free](high/cve-2026-143160-linux-smc-diagnostics-race-enables-kernel-use-af-562b6b.md)
 - [CVE-2026-143161: Linux RDS Use-After-Free Enables Local Kernel Memory Corruption](high/cve-2026-143161-linux-rds-use-after-free-enables-local-kernel-me-30f59a.md)
 - [CVE-2026-143165: Linux Kernel Metadata Comparison Flaw Enables Out-of-Bounds Read](high/cve-2026-143165-linux-kernel-metadata-comparison-flaw-enables-ou-e937ea.md)
 - [CVE-2026-143173: Linux Kernel AIO exit_aio() Race Enables Local Kernel Use-After-Free](high/cve-2026-143173-linux-kernel-aio-exit-aio-race-enables-local-ker-f6fefc.md)
