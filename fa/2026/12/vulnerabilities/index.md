@@ -30,6 +30,7 @@
 - [CVE-2026-114759؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114759-hitachi-024131.md)
 - [CVE-2026-115405؛ توقف مسیریابی BACnet با پیام دست‌کاری‌شده در bacrouter](high/cve-2026-115405-bacnet-bacrouter-e6342c.md)
 - [CVE-2026-115488؛ افشای حافظه هنگام مذاکره مجدد TLS 1.2](high/cve-2026-115488-tls-1-2-967253.md)
+- [CVE-2026-115489؛ خطر افشای داده حافظه در mbedtls_x509_dn_gets()](high/cve-2026-115489-mbedtls-x509-dn-gets-49bf9b.md)
 - [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
 - [CVE-2026-115977؛ دور زدن احراز هویت SAML در dotCMS](high/cve-2026-115977-saml-dotcms-0ac957.md)
 - [CVE-2026-115990؛ اسکریپت‌نویسی بین‌سایتی در بازگشت ورود SAML در dotCMS](high/cve-2026-115990-saml-dotcms-8f4bec.md)
