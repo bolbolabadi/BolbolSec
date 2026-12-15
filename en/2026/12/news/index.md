@@ -288,6 +288,7 @@ News
 - [CISA Flags AI-Accelerated Intrusions Against U.S. Government and Critical Infrastructure](informational/cisa-flags-ai-accelerated-intrusions-against-u-s-government-and--5a39cf.md)
 - [Cloudflare Pulls Its Post-Quantum Migration Forward to 2027, Expands Scope Beyond TLS Encryption](informational/cloudflare-pulls-its-post-quantum-migration-forward-to-2027-expa-e6cffd.md)
 - [CMMC Phase II Pause Does Not Suspend Defense-Contractor Cybersecurity Duties](informational/cmmc-phase-ii-pause-does-not-suspend-defense-contractor-cybersec-4ed714.md)
+- [Compliance Snapshots Are Not Security: A Governance Playbook for CISOs Who Want Ground Truth](informational/compliance-snapshots-are-not-security-a-governance-playbook-for--61b538.md)
 - [Compromised Optimizely Scripts Extend Attack Reach Across Third-Party Web Ecosystems](informational/compromised-optimizely-scripts-extend-attack-reach-across-third--26e936.md)
 - [CoughingDown Linked to Multi-Year Espionage Campaign Against Russia and Belarus](informational/coughingdown-linked-to-multi-year-espionage-campaign-against-rus-f12dd9.md)
 - [CVE-2026-116092 Withdrawn as Unused: No Vulnerability or Affected Products Identified](informational/cve-2026-116092-withdrawn-as-unused-no-vulnerability-or-affected-420208.md)
