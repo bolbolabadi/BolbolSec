@@ -446,6 +446,7 @@
 - [CVE-2026-132578؛ جعل هویت شبکه‌ای در Microsoft Exchange Server](high/cve-2026-132578-microsoft-exchange-server-956be7.md)
 - [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
+- [CVE-2026-133285؛ ناسازگاری پارامتر طول در .NET و خطر انکار سرویس](high/cve-2026-133285-net-b93ad3.md)
 - [CVE-2026-133286؛ تهدید انکار سرویس در .NET با پیچیدگی الگوریتمی ناکارآمد](high/cve-2026-133286-net-d18425.md)
 - [CVE-2026-133289؛ پیچیدگی الگوریتمی در ASP.NET Core و خطر انکار سرویس](high/cve-2026-133289-asp-net-core-ddab16.md)
 - [CVE-2026-133290؛ دور زدن احراز هویت و ارتقای امتیازات در ASP.NET Core](high/cve-2026-133290-asp-net-core-da3f71.md)
