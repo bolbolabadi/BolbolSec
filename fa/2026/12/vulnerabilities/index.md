@@ -982,6 +982,7 @@
 - [CVE-2026-151185؛ تزریق فرمان در Vim هنگام باز‌کردن راهنمای PowerShell](high/cve-2026-151185-vim-powershell-6e6977.md)
 - [CVE-2026-16012؛ دور زدن کنترل‌های امنیتی در ABB Ability™ Edgenius](high/cve-2026-16012-abb-ability-edgenius-684726.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
+- [CVE-2026-19690؛ خواندن فایل‌های دلخواه و نوشتن محدود در DSM](high/cve-2026-19690-dsm-e62c4b.md)
 - [CVE-2026-24230: آسیب‌پذیری deserialization در NVIDIA NeMo Automodel](high/cve-2026-24230-deserialization-nvidia-nemo-automodel-3ea952.md)
 - [CVE-2026-28592؛ دور زدن مجوز در `UriGrantsManagerService.java` و خطر ارتقای امتیازات محلی](high/cve-2026-28592-urigrantsmanagerservice-java-4a2c2a.md)
 - [CVE-2026-28670: بررسی دور زدن مجوز و ارتقای امتیازات محلی](high/cve-2026-28670-fc2046.md)
