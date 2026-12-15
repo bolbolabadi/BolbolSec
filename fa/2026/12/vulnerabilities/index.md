@@ -8,6 +8,7 @@
 - [آسیب‌پذیری تزریق کد در CodeIgniter4 پیش از ۴٫۷٫۵ با شناسه‌ی CVE-2026-142154](high/codeigniter4-cve-2026-142154-b70b72.md)
 - [CVE-2023-1531؛ خرابی حافظه در ANGLE مرورگر Google Chrome](high/cve-2023-1531-angle-google-chrome-4ee465.md)
 - [CVE-2024-38517؛ سرریز منفی در RapidJSON که با یک فایل JSON فعال می‌شود](high/cve-2024-38517-rapidjson-json-52a5cd.md)
+- [CVE-2024-39684؛ سرریز عدد صحیح در Tencent RapidJSON و مسیر ارتقای امتیازات](high/cve-2024-39684-tencent-rapidjson-f3142b.md)
 - [CVE-2024-7532؛ آسیب‌پذیری حافظه در ANGLE و خطر برای Google Chrome](high/cve-2024-7532-angle-google-chrome-e308aa.md)
 - [CVE-2025-10502؛ سرریز بافر هیپ در ANGLE و خطر بهره‌برداری از راه دور در Google Chrome](high/cve-2025-10502-angle-google-chrome-9f8994.md)
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
