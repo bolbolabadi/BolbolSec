@@ -206,6 +206,7 @@
 - [آسیب‌پذیری SSRF در ModStartCMS پیش از ۱۰.۲.۰؛ شناسه CVE-2026-142698](medium/ssrf-modstartcms-cve-2026-142698-f90ca1.md)
 - [دور زدن کنترل دسترسی در افزونه TCA API تایپو۳ (CVE-2026-138237)](medium/tca-api-cve-2026-138237-ccf9a0.md)
 - [نشت اطلاعات دانشجویان در پی حمله سایبری Turnitin؛ آنچه مشخص و نامشخص است](medium/turnitin-e9c0ed.md)
+- [اختلال هم‌زمان WhatsApp، Instagram و Facebook؛ ارتباطات مختل شد](medium/whatsapp-instagram-facebook-fa08c5.md)
 
 ## کم
 
