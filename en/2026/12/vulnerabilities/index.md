@@ -184,6 +184,7 @@ Vulnerabilities
 - [CVE-2026-124083: Windows Network Connection Broker Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124083-windows-network-connection-broker-use-after-free-b0475c.md)
 - [CVE-2026-124086: Local Privilege Escalation via Windows Cloud Files Mini Filter Driver](high/cve-2026-124086-local-privilege-escalation-via-windows-cloud-fil-cc09f9.md)
 - [CVE-2026-124088: Local Privilege Escalation Vulnerability in Windows TCP/IP](high/cve-2026-124088-local-privilege-escalation-vulnerability-in-wind-9c438c.md)
+- [CVE-2026-124095: High-Severity Windows DNS Spoofing Vulnerability](high/cve-2026-124095-high-severity-windows-dns-spoofing-vulnerability-e1371d.md)
 - [CVE-2026-124096: Remote Code Execution Risk in Microsoft Windows Search Component](high/cve-2026-124096-remote-code-execution-risk-in-microsoft-windows--7055f0.md)
 - [CVE-2026-124101: SharePoint Deserialization Flaw Enables Remote Code Execution](high/cve-2026-124101-sharepoint-deserialization-flaw-enables-remote-c-8d8663.md)
 - [CVE-2026-124103: Windows Network Setup Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124103-windows-network-setup-service-use-after-free-ena-0bcaa8.md)
