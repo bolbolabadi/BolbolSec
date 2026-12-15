@@ -766,6 +766,7 @@
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
+- [CVE-2026-142992؛ نقص چرخه عمر در درایور USB سریال oti6858 هسته لینوکس](high/cve-2026-142992-usb-oti6858-15b34a.md)
 - [CVE-2026-143044؛ نوشتن خارج از محدوده در کلاینت SMB/CIFS لینوکس](high/cve-2026-143044-smb-cifs-7212c3.md)
 - [CVE-2026-143047؛ خواندن خارج از محدوده در پیام خطای NTLMSSP هسته Linux](high/cve-2026-143047-ntlmssp-linux-efa3f7.md)
 - [CVE-2026-143069؛ استفاده پس از آزادسازی در مسیر MLO هسته لینوکس](high/cve-2026-143069-mlo-a3e44f.md)
