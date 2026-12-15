@@ -687,6 +687,7 @@
 - [CVE-2026-141567؛ مسیر ارتقای امتیازات محلی در Visual Studio](high/cve-2026-141567-visual-studio-d7d1cf.md)
 - [CVE-2026-141570؛ ارتقای امتیازات محلی در Microsoft Office با آسیب‌پذیری use after free](high/cve-2026-141570-microsoft-office-use-after-free-401778.md)
 - [CVE-2026-141571؛ اجرای کد از راه دور در Microsoft Office SharePoint](high/cve-2026-141571-microsoft-office-sharepoint-a453aa.md)
+- [CVE-2026-141572؛ دور زدن احراز هویت و ارتقای امتیازات در Microsoft Office SharePoint](high/cve-2026-141572-microsoft-office-sharepoint-5f5399.md)
 - [CVE-2026-141574؛ آسیب‌پذیری use after free در Microsoft Office و ارتقای امتیازات محلی](high/cve-2026-141574-use-after-free-microsoft-office-c838f3.md)
 - [تحلیل CVE-2026-141575: سرریز بافر مبتنی بر heap در Microsoft Graphics Component](high/cve-2026-141575-heap-microsoft-graphics-component-64669c.md)
 - [CVE-2026-141576؛ سرریز بافر در Microsoft Graphics Component با اجرای محلی کد](high/cve-2026-141576-microsoft-graphics-component-43f088.md)
