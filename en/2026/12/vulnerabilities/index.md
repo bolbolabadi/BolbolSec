@@ -490,6 +490,7 @@ Vulnerabilities
 - [CVE-2026-133379: Authorized Privilege Escalation in Microsoft SQL Server](high/cve-2026-133379-authorized-privilege-escalation-in-microsoft-sql-895490.md)
 - [CVE-2026-133380: Privilege Escalation Risk in Microsoft SQL Server](high/cve-2026-133380-privilege-escalation-risk-in-microsoft-sql-serve-ac5942.md)
 - [CVE-2026-133382: Network-Reachable Code Execution Risk in Microsoft SQL Server](high/cve-2026-133382-network-reachable-code-execution-risk-in-microso-d54307.md)
+- [CVE-2026-133383: Network-Based Code Execution Risk in Microsoft SQL Server](high/cve-2026-133383-network-based-code-execution-risk-in-microsoft-s-59d002.md)
 - [CVE-2026-133384: Authenticated Heap Overflow Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-133384-authenticated-heap-overflow-enables-privilege-es-917821.md)
 - [CVE-2026-133386: Remote Code Execution Risk in Microsoft SQL Server](high/cve-2026-133386-remote-code-execution-risk-in-microsoft-sql-serv-575182.md)
 - [CVE-2026-133387: SQL Server Integer Overflow Enables Remote Code Execution](high/cve-2026-133387-sql-server-integer-overflow-enables-remote-code--1077c0.md)
