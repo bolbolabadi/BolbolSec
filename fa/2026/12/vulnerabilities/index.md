@@ -1980,6 +1980,7 @@
 - [CVE-2026-142748: آسیب‌پذیری تزریق کد در .NET Framework مایکروسافت](critical/cve-2026-142748-net-framework-2cebaf.md)
 - [CVE-2026-143152؛ ناهماهنگی TCP در هسته لینوکس و خطر use-after-free در kTLS](critical/cve-2026-143152-tcp-use-after-free-ktls-76a451.md)
 - [CVE-2026-143156: رقابت در xprtrdma و هنگ‌شدن کار‌های هسته لینوکس](critical/cve-2026-143156-xprtrdma-24b089.md)
+- [CVE-2026-143211؛ نشت صفحه clock_pair در محیط‌های مهمان محرمانه KVM](critical/cve-2026-143211-clock-pair-kvm-ff877a.md)
 - [CVE-2026-143522؛ سرریز افست هدر در هسته Linux هنگام باز‌کردن تودرتوی کپسوله‌ها](critical/cve-2026-143522-linux-cfcc28.md)
 - [CVE-2026-143551؛ سرریز شمارنده در RDMA/srpt و خطر نشت منابع هسته Linux](critical/cve-2026-143551-rdma-srpt-linux-b4ae14.md)
 - [CVE-2026-143754: رقابت زمانی خطرناک در درایور شبکه bcm4908_enet هسته Linux](critical/cve-2026-143754-bcm4908-enet-linux-a03357.md)
