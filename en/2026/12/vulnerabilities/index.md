@@ -804,6 +804,7 @@ Vulnerabilities
 - [CVE-2026-142320: Missing Authentication in Palmr s3StorageRoutes Plugin Allows Unauthenticated File Manipulation](high/cve-2026-142320-missing-authentication-in-palmr-s3storageroutes--6e94b5.md)
 - [CVE-2026-142333: Palmr Authorization Bypass Permits Cross-User File Claims](high/cve-2026-142333-palmr-authorization-bypass-permits-cross-user-fi-57cbb6.md)
 - [CVE-2026-142351: OS Command Injection in InHand IR302, IR305, and IR315 Routers](high/cve-2026-142351-os-command-injection-in-inhand-ir302-ir305-and-i-fe8435.md)
+- [CVE-2026-142440: Unbounded Record-Count Parsing in netty-codec-dns Enables Remote Denial of Service](high/cve-2026-142440-unbounded-record-count-parsing-in-netty-codec-dn-051b88.md)
 - [CVE-2026-142441: netty-handler IP Filter Flaw Enables Remote Access-Control Bypass](high/cve-2026-142441-netty-handler-ip-filter-flaw-enables-remote-acce-c10b94.md)
 - [CVE-2026-142596: Mongoose sanitizeProjection bypass exposes fields marked select: false](high/cve-2026-142596-mongoose-sanitizeprojection-bypass-exposes-field-83aee7.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
