@@ -976,6 +976,7 @@
 - [CVE-2026-145173؛ تزریق فرمان در radare2 هنگام باز‌کردن فایل پروژه RPRJ](high/cve-2026-145173-radare2-rprj-85b71e.md)
 - [CVE-2026-145347 در repmgr؛ تزریق فرمان سیستم‌عامل هنگام کلون و عضویت مجدد](high/cve-2026-145347-repmgr-a132ce.md)
 - [CVE-2026-145360؛ وقتی حالت Hub در bb-browser محافظت نمی‌شود](high/cve-2026-145360-hub-bb-browser-529380.md)
+- [CVE-2026-145364 در Istio؛ احتمال عبور ترافیک plaintext از مسیر‌های mTLS](high/cve-2026-145364-istio-plaintext-mtls-e492b3.md)
 - [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
 - [CVE-2026-145372؛ اختلال سراسری در کنترلر Istio با دسترسی محدود Kubernetes](high/cve-2026-145372-istio-kubernetes-70219b.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
