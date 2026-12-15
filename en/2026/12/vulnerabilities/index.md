@@ -572,6 +572,7 @@ Vulnerabilities
 - [CVE-2026-138239: Mass Assignment Flaw in TYPO3 'TCA API' Extension Lets Relations Overwrite Password and Authorization Columns](high/cve-2026-138239-mass-assignment-flaw-in-typo3-tca-api-extension--1a0f39.md)
 - [CVE-2026-138251: Path Traversal in TYPO3 Media Upload Enables File Writes and Recursive Deletion](high/cve-2026-138251-path-traversal-in-typo3-media-upload-enables-fil-e131c0.md)
 - [CVE-2026-138252: TYPO3 Media Upload Extension Permits PHP Execution on Windows](high/cve-2026-138252-typo3-media-upload-extension-permits-php-executi-17bebc.md)
+- [CVE-2026-138296: Heap Overflow in 7-Zip and p7zip SquashFS Handling](high/cve-2026-138296-heap-overflow-in-7-zip-and-p7zip-squashfs-handli-049346.md)
 - [CVE-2026-138325: DOM-Based XSS Identified in Ailo – AI Slug Translator](high/cve-2026-138325-dom-based-xss-identified-in-ailo-ai-slug-transla-3aa1fb.md)
 - [CVE-2026-138427: Hard-Coded Credentials Surface in SourceCodester Real Estate Property Listing App 1.0](high/cve-2026-138427-hard-coded-credentials-surface-in-sourcecodester-35230d.md)
 - [CVE-2026-138448: CSRF Flaw in VillaTheme Email Template Customizer for WooCommerce](high/cve-2026-138448-csrf-flaw-in-villatheme-email-template-customize-470af3.md)
