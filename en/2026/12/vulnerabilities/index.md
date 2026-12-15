@@ -167,6 +167,7 @@ Vulnerabilities
 - [CVE-2026-124103: Windows Network Setup Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-124103-windows-network-setup-service-use-after-free-ena-0bcaa8.md)
 - [CVE-2026-124107: Local Privilege Escalation in Windows Camera Frame Server](high/cve-2026-124107-local-privilege-escalation-in-windows-camera-fra-35a51c.md)
 - [CVE-2026-124109: Windows LSA Stack Buffer Overflow Enables Local Privilege Escalation](high/cve-2026-124109-windows-lsa-stack-buffer-overflow-enables-local--c91e8b.md)
+- [CVE-2026-124110 Enables Local Privilege Escalation in Windows Diagnostic Policy Service](high/cve-2026-124110-enables-local-privilege-escalation-in-windows-di-d1afc4.md)
 - [CVE-2026-124118: Local Privilege Escalation via Double Free in Windows Diagnostic Policy Service](high/cve-2026-124118-local-privilege-escalation-via-double-free-in-wi-7dfcf1.md)
 - [CVE-2026-124119: Local Privilege Escalation in Microsoft Windows Search Component](high/cve-2026-124119-local-privilege-escalation-in-microsoft-windows--6e0ef5.md)
 - [CVE-2026-124120: Use-After-Free Flaw in Windows Event Logging Service Enables Remote Privilege Elevation](high/cve-2026-124120-use-after-free-flaw-in-windows-event-logging-ser-7d424c.md)
