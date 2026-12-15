@@ -502,6 +502,7 @@
 - [CVE-2026-133387: سرریز عدد صحیح در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-133387-sql-server-ba7f4a.md)
 - [CVE-2026-133392؛ اجرای کد از راه دور در Microsoft SQL Server](high/cve-2026-133392-microsoft-sql-server-0ce58c.md)
 - [CVE-2026-133401: آسیب‌پذیری تزریق SQL در افزونه Bit integrations وردپرس](high/cve-2026-133401-sql-bit-integrations-042363.md)
+- [آسیب‌پذیری CVE-2026-133442 در Hibernate ORM؛ تهدید تزریق SQL از راه دور](high/cve-2026-133442-hibernate-orm-sql-0182ad.md)
 - [CVE-2026-133508؛ نوشتن خارج از محدوده در Acrobat for Edge و خطر اجرای کد](high/cve-2026-133508-acrobat-for-edge-440e26.md)
 - [CVE-2026-133509؛ نوشتن خارج از محدوده در Acrobat for Edge و خطر اجرای کد دلخواه](high/cve-2026-133509-acrobat-for-edge-353463.md)
 - [CVE-2026-133638 در Apache Struts؛ ضعف CSRF در ترکیب Execute and Wait](high/cve-2026-133638-apache-struts-csrf-execute-and-wait-eb58ad.md)
