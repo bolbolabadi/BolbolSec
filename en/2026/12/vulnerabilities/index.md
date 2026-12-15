@@ -875,6 +875,7 @@ Vulnerabilities
 - [CVE-2026-142924: Linux Kernel RDMA/siw Queue Pair Use-After-Free](high/cve-2026-142924-linux-kernel-rdma-siw-queue-pair-use-after-free-8d395e.md)
 - [CVE-2026-142938: virtio-net receive path fragment overflow in Linux kernel big-packets mode](high/cve-2026-142938-virtio-net-receive-path-fragment-overflow-in-lin-2dac75.md)
 - [CVE-2026-142957: Linux Kernel HID Sensor Temperature Driver Race Causes Kernel NULL Pointer Dereference](high/cve-2026-142957-linux-kernel-hid-sensor-temperature-driver-race--93fa7a.md)
+- [CVE-2026-142961: Linux HID Sensor Drivers Share Callback State Across Devices](high/cve-2026-142961-linux-hid-sensor-drivers-share-callback-state-ac-51bd03.md)
 - [CVE-2026-142967: Linux io_edgeport USB Serial Driver Close() Use-After-Free](high/cve-2026-142967-linux-io-edgeport-usb-serial-driver-close-use-af-b67768.md)
 - [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
 - [CVE-2026-143009: Linux Kernel VT Flip Buffer Out-of-Bounds Write](high/cve-2026-143009-linux-kernel-vt-flip-buffer-out-of-bounds-write-f579d5.md)
