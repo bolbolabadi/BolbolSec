@@ -527,6 +527,7 @@
 - [CVE-2026-134140؛ تزریق SQL در Microsoft SQL Server و مسیر ارتقای امتیازات](high/cve-2026-134140-sql-microsoft-sql-server-8013b5.md)
 - [CVE-2026-134158؛ آسیب‌پذیری Use After Free در Windows RRAS با امکان ارتقای امتیازات محلی](high/cve-2026-134158-use-after-free-windows-rras-167926.md)
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
+- [CVE-2026-135216؛ قطع سرویس صوتی در GStreamer با بسته RTP دست‌کاری‌شده](high/cve-2026-135216-gstreamer-rtp-096ca0.md)
 - [CVE-2026-135304: سرریز بافر مبتنی بر heap در Windows iSCSI و ارتقای امتیازات محلی](high/cve-2026-135304-heap-windows-iscsi-38e3e0.md)
 - [CVE-2026-135308؛ سرریز بافر هیپ در هسته ویندوز و مسیر ارتقای امتیاز محلی](high/cve-2026-135308-844b5a.md)
 - [CVE-2026-135315؛ خواندن خارج از محدوده حافظه در Windows Storage Port Driver](high/cve-2026-135315-windows-storage-port-driver-dd3391.md)
