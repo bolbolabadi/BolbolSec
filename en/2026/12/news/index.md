@@ -286,6 +286,7 @@ News
 - [Chrome to Retire Trust in P-256-Signed Certificates as Cryptographic Rumors Swirl](informational/chrome-to-retire-trust-in-p-256-signed-certificates-as-cryptogra-af6d13.md)
 - [CISA and U.S. Army Guide Formalizes Defense Critical Infrastructure Coordination](informational/cisa-and-u-s-army-guide-formalizes-defense-critical-infrastructu-6c545e.md)
 - [CISA Flags AI-Accelerated Intrusions Against U.S. Government and Critical Infrastructure](informational/cisa-flags-ai-accelerated-intrusions-against-u-s-government-and--5a39cf.md)
+- [Cisco’s Action-Control Strategy Targets the Growing Security Gap Around AI Agents](informational/cisco-s-action-control-strategy-targets-the-growing-security-gap-ea48ca.md)
 - [Cloudflare Pulls Its Post-Quantum Migration Forward to 2027, Expands Scope Beyond TLS Encryption](informational/cloudflare-pulls-its-post-quantum-migration-forward-to-2027-expa-e6cffd.md)
 - [CMMC Phase II Pause Does Not Suspend Defense-Contractor Cybersecurity Duties](informational/cmmc-phase-ii-pause-does-not-suspend-defense-contractor-cybersec-4ed714.md)
 - [Compliance Snapshots Are Not Security: A Governance Playbook for CISOs Who Want Ground Truth](informational/compliance-snapshots-are-not-security-a-governance-playbook-for--61b538.md)
