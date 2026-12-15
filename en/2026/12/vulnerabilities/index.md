@@ -890,6 +890,7 @@ Vulnerabilities
 - [CVE-2026-143072: Linux nxpwifi Driver Contains High-Severity Out-of-Bounds Read](high/cve-2026-143072-linux-nxpwifi-driver-contains-high-severity-out--e5fa76.md)
 - [CVE-2026-143077: LoongArch KVM irqchip use-after-free can crash active virtual machines](high/cve-2026-143077-loongarch-kvm-irqchip-use-after-free-can-crash-a-a95808.md)
 - [CVE-2026-143083: Linux Kernel SCTP Use-After-Free Flaw Resolved After LLM-Assisted Discovery](high/cve-2026-143083-linux-kernel-sctp-use-after-free-flaw-resolved-a-95e43a.md)
+- [CVE-2026-143085: Linux Kernel sched_ext Race Can Produce a Stale Scheduler Pick](high/cve-2026-143085-linux-kernel-sched-ext-race-can-produce-a-stale--8d6f1c.md)
 - [CVE-2026-143089: Xen pvcalls Workqueue Leak Enables Guest-Triggered Kernel Resource Exhaustion](high/cve-2026-143089-xen-pvcalls-workqueue-leak-enables-guest-trigger-9abdd9.md)
 - [CVE-2026-143090: Linux Kernel Xen pvcalls Error-Path Cleanup Bug Allows Local Denial of Service](high/cve-2026-143090-linux-kernel-xen-pvcalls-error-path-cleanup-bug--105195.md)
 - [CVE-2026-143091: Double Free and Use-After-Free in the Linux Kernel's Xen privcmd irqfd Teardown](high/cve-2026-143091-double-free-and-use-after-free-in-the-linux-kern-80e2b9.md)
