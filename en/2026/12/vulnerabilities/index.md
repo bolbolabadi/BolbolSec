@@ -1013,6 +1013,7 @@ Vulnerabilities
 - [CVE-2026-58850: Missing Bounds Check Enables Local Privilege Escalation in HEIC Processing](high/cve-2026-58850-missing-bounds-check-enables-local-privilege-esca-cf8fbc.md)
 - [CVE-2026-58852: Missing Permission Check in Android DreamOverlayService Opens Local Privilege Escalation Path](high/cve-2026-58852-missing-permission-check-in-android-dreamoverlays-3280c0.md)
 - [CVE-2026-58858: Android PendingIntent Confused-Deputy Flaw Enables Local Privilege Escalation](high/cve-2026-58858-android-pendingintent-confused-deputy-flaw-enable-5d91fc.md)
+- [CVE-2026-58860: Heap Out-of-Bounds Write in MediaBuffer Enables Local Privilege Escalation](high/cve-2026-58860-heap-out-of-bounds-write-in-mediabuffer-enables-l-2d692a.md)
 - [CVE-2026-58864: Missing Permission Checks Enable Local Privilege Escalation](high/cve-2026-58864-missing-permission-checks-enable-local-privilege--4eb4e7.md)
 - [CVE-2026-58887: Local Privilege Escalation via DataLeakPrevention Permission-Bypass Logic Error](high/cve-2026-58887-local-privilege-escalation-via-dataleakprevention-05e301.md)
 - [CVE-2026-58931: Silent Confused Deputy in Android MmsProvider Lets Local Attackers Tamper with MMS Data](high/cve-2026-58931-silent-confused-deputy-in-android-mmsprovider-let-e5bcf2.md)
