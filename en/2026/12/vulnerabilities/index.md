@@ -324,6 +324,7 @@ Vulnerabilities
 - [CVE-2026-128183: Improper Authorization Flaw in Microsoft Windows IIS Enables Authenticated Tampering](high/cve-2026-128183-improper-authorization-flaw-in-microsoft-windows-fc3fd1.md)
 - [CVE-2026-128185: Windows UDFS Type-Confusion Vulnerability Enables Local Privilege Escalation](high/cve-2026-128185-windows-udfs-type-confusion-vulnerability-enable-f4a383.md)
 - [CVE-2026-128248: Local Privilege Escalation Vulnerability in Windows Storage Management Provider](high/cve-2026-128248-local-privilege-escalation-vulnerability-in-wind-d264f1.md)
+- [CVE-2026-128254: Privilege Elevation via Out-of-Bounds Read in Windows IIS](high/cve-2026-128254-privilege-elevation-via-out-of-bounds-read-in-wi-1b5396.md)
 - [CVE-2026-128256: Kernel Transaction Manager Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128256-kernel-transaction-manager-heap-overflow-enables-de4063.md)
 - [CVE-2026-128256: Local Privilege Escalation via Kernel Transaction Manager Heap Overflow](high/cve-2026-128256-local-privilege-escalation-via-kernel-transactio-fe3550.md)
 - [CVE-2026-128268: Windows DFS Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128268-windows-dfs-heap-overflow-enables-local-privileg-5c82ce.md)
