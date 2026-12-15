@@ -473,6 +473,7 @@ Vulnerabilities
 - [CVE-2026-134079: Heap Overflow Raises Remote Code-Execution Risk in SQL Server](high/cve-2026-134079-heap-overflow-raises-remote-code-execution-risk--bf97fc.md)
 - [CVE-2026-134081: High-Severity SQL Injection Enables Privilege Elevation in Microsoft SQL Server](high/cve-2026-134081-high-severity-sql-injection-enables-privilege-el-8ad480.md)
 - [CVE-2026-134083: Race Condition in Microsoft SQL Server Enables Authorized Remote Code Execution](high/cve-2026-134083-race-condition-in-microsoft-sql-server-enables-a-b3190e.md)
+- [CVE-2026-134093: Authenticated SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134093-authenticated-sql-injection-enables-privilege-es-e98940.md)
 - [CVE-2026-134095: SQL Server SQL Injection Enables Authenticated Privilege Escalation](high/cve-2026-134095-sql-server-sql-injection-enables-authenticated-p-3b272e.md)
 - [CVE-2026-134098: Local Privilege Escalation in Microsoft Office Click-To-Run](high/cve-2026-134098-local-privilege-escalation-in-microsoft-office-c-3ee043.md)
 - [CVE-2026-134103: Network-Attacker Code Execution Risk in Microsoft SQL Server](high/cve-2026-134103-network-attacker-code-execution-risk-in-microsof-07a39c.md)
