@@ -270,6 +270,7 @@ Vulnerabilities
 - [CVE-2026-128248: Local Privilege Escalation Vulnerability in Windows Storage Management Provider](high/cve-2026-128248-local-privilege-escalation-vulnerability-in-wind-d264f1.md)
 - [CVE-2026-128256: Kernel Transaction Manager Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128256-kernel-transaction-manager-heap-overflow-enables-de4063.md)
 - [CVE-2026-128256: Local Privilege Escalation via Kernel Transaction Manager Heap Overflow](high/cve-2026-128256-local-privilege-escalation-via-kernel-transactio-fe3550.md)
+- [CVE-2026-128268: Windows DFS Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128268-windows-dfs-heap-overflow-enables-local-privileg-5c82ce.md)
 - [CVE-2026-128276: Local Privilege Escalation via Heap Overflow in Servicing Stack Updates](high/cve-2026-128276-local-privilege-escalation-via-heap-overflow-in--d6ef66.md)
 - [CVE-2026-128283: Remote Code Execution Risk in Microsoft Graphics Component](high/cve-2026-128283-remote-code-execution-risk-in-microsoft-graphics-6de4fe.md)
 - [CVE-2026-128284: Local Privilege Escalation Vulnerability in Windows Resource Manager](high/cve-2026-128284-local-privilege-escalation-vulnerability-in-wind-2469e7.md)
