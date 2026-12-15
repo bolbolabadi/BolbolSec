@@ -1951,6 +1951,7 @@
 - [CVE-2026-135332؛ سرریز بافر هَپ در Microsoft Defender با امکان اجرای کد از راه دور](critical/cve-2026-135332-microsoft-defender-8cbdeb.md)
 - [CVE-2026-135353؛ اجرای کد از راه دور با نوشتن خارج از محدوده در Windows OLE](critical/cve-2026-135353-windows-ole-75c11f.md)
 - [CVE-2026-136558؛ ارتقای امتیازات در Microsoft Azure Kubernetes Service](critical/cve-2026-136558-microsoft-azure-kubernetes-service-fffe0d.md)
+- [CVE-2026-136562؛ سرریز بافر heap در Microsoft Office SharePoint با خطر اجرای کد از راه دور](critical/cve-2026-136562-heap-microsoft-office-sharepoint-ba1102.md)
 - [CVE-2026-136666 — اطلاعات ورود ثابت در WTW-NEKO، راه ورود مدیریتی بدون اعتبارنامه اختصاصی](critical/cve-2026-136666-wtw-neko-596157.md)
 - [CVE-2026-136936؛ تصاحب حساب SolusVM 2 از مسیر تغییر ایمیل](critical/cve-2026-136936-solusvm-2-c0e229.md)
 - [CVE-2026-137294؛ افشای اطلاعات ورود ثابت در HPE Networking Central On-Premises](critical/cve-2026-137294-hpe-networking-central-on-premises-f357bf.md)
