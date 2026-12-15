@@ -503,6 +503,7 @@
 - [CVE-2026-136574؛ خطای double free و ارتقای امتیازات محلی در Microsoft Visual Studio](high/cve-2026-136574-double-free-microsoft-visual-studio-7bdba7.md)
 - [CVE-2026-136575؛ شرایط رقابتی TOCTOU در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-136575-toctou-microsoft-visual-studio-854df7.md)
 - [CVE-2026-136575؛ رقابت TOCTOU و ارتقای امتیازات محلی در Visual Studio](high/cve-2026-136575-toctou-visual-studio-2721d9.md)
+- [CVE-2026-136578: آسیب‌پذیری Use-After-Free در Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-136578-use-after-free-visual-studio-be3886.md)
 - [CVE-2026-136582؛ ارتقای محلی امتیازات در Windows Installer](high/cve-2026-136582-windows-installer-72a027.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
 - [آسیب‌پذیری CVE-2026-136612 در Kiali؛ سرقت توکن ServiceAccount فقط با یک درخواست](high/cve-2026-136612-kiali-serviceaccount-342fae.md)
