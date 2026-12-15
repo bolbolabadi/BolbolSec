@@ -174,6 +174,7 @@
 - [CVE-2026-124203: سرریز بافر در Windows Management Instrumentation و خطر ارتقای امتیاز محلی](high/cve-2026-124203-windows-management-instrumentation-2ea6a7.md)
 - [CVE-2026-124208: سرریز بافر مبتنی بر heap در Microsoft Office Excel و اجرای کد از راه دور](high/cve-2026-124208-heap-microsoft-office-excel-5cf96f.md)
 - [CVE-2026-124234؛ سرریز بافر روی heap در Microsoft SQL Server با امکان اجرای کد از راه دور](high/cve-2026-124234-heap-microsoft-sql-server-d8c9da.md)
+- [CVE-2026-124243؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124243-sql-microsoft-sql-server-9666ca.md)
 - [CVE-2026-124246؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124246-sql-microsoft-sql-server-5623b5.md)
 - [CVE-2026-124247؛ تزریق SQL در SQL Server و خطر افزایش سطح دسترسی](high/cve-2026-124247-sql-sql-server-d3b74a.md)
 - [CVE-2026-124827 در Django: پارامتر name در RasterField و خطر اجرای کد از راه دور](high/cve-2026-124827-django-name-rasterfield-49596f.md)
