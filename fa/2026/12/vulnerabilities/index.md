@@ -456,6 +456,7 @@
 - [CVE-2026-134093؛ تزریق SQL در Microsoft SQL Server با امکان ارتقای امتیازات](high/cve-2026-134093-sql-microsoft-sql-server-f36f5a.md)
 - [CVE-2026-134095؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134095-sql-microsoft-sql-server-366e38.md)
 - [CVE-2026-134098؛ تحلیل آسیب‌پذیری Use after free در Microsoft Office Click-To-Run](high/cve-2026-134098-use-after-free-microsoft-office-click-to-run-246662.md)
+- [CVE-2026-134103؛ اجرای کد از راه دور در Microsoft SQL Server با دسترسی احراز هویت‌شده](high/cve-2026-134103-microsoft-sql-server-44887b.md)
 - [CVE-2026-134107؛ اجرای کد از راه شبکه در Microsoft SQL Server](high/cve-2026-134107-microsoft-sql-server-988107.md)
 - [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-051e96.md)
 - [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-bee6e8.md)
