@@ -88,6 +88,7 @@
 - [CVE-2026-122622؛ آسیب‌پذیری آزادسازی پس از استفاده در Windows Cred SSProvider Protocol](high/cve-2026-122622-windows-cred-ssprovider-protocol-cfe8f0.md)
 - [CVE-2026-122626: استفاده پس از آزادسازی حافظه در Windows Wireless Networking و مسیر محلی ارتقای امتیازات](high/cve-2026-122626-windows-wireless-networking-f183c9.md)
 - [CVE-2026-122632؛ ارتقای امتیازات محلی در Console Window Host](high/cve-2026-122632-console-window-host-9723d8.md)
+- [CVE-2026-122636؛ ارتقای امتیازات محلی در Windows DWM Core Library](high/cve-2026-122636-windows-dwm-core-library-f39168.md)
 - [CVE-2026-122638؛ افزایش امتیازات محلی در Windows PushToInstall Service](high/cve-2026-122638-windows-pushtoinstall-service-1e86cc.md)
 - [CVE-2026-122642؛ ارتقای امتیازات محلی در Windows AppX Deployment Service](high/cve-2026-122642-windows-appx-deployment-service-8b6348.md)
 - [CVE-2026-122643؛ پیروی نادرست از پیوند و ارتقای امتیازات در ویندوز](high/cve-2026-122643-5aa3d7.md)
