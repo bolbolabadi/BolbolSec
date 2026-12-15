@@ -23,6 +23,7 @@
 - [CVE-2026-109458؛ ارتقای امتیازات محلی در Windows Parental Controls](high/cve-2026-109458-windows-parental-controls-9b9471.md)
 - [CVE-2026-109792؛ انکار سرویس بدون احراز هویت در SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-sap-netweaver-application-server-for-abap-da174c.md)
 - [CVE-2026-110538: نبود بررسی سطح‌بندی دسترسی در Samba AD LDAP](high/cve-2026-110538-samba-ad-ldap-abf379.md)
+- [CVE-2026-112253: آسیب‌پذیری XXE در مؤلفه XSLT Saxon از Apache Camel](high/cve-2026-112253-xxe-xslt-saxon-apache-camel-824d0e.md)
 - [CVE-2026-114753؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114753-hitachi-8a0f48.md)
 - [CVE-2026-114759؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114759-hitachi-024131.md)
 - [CVE-2026-115405؛ توقف مسیریابی BACnet با پیام دست‌کاری‌شده در bacrouter](high/cve-2026-115405-bacnet-bacrouter-e6342c.md)
