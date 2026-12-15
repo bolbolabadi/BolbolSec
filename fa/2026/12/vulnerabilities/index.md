@@ -938,6 +938,7 @@
 - [CVE-2026-144221؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](high/cve-2026-144221-hivepress-9ddcdc.md)
 - [CVE-2026-144237: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در RabbitMQ با backend نوع LDAP](high/cve-2026-144237-rabbitmq-backend-ldap-eaa69a.md)
 - [CVE-2026-144253: آسیب‌پذیری اجرای کد از راه دور در RabbitMQ با دسترسی policymaker](high/cve-2026-144253-rabbitmq-policymaker-1cea30.md)
+- [CVE-2026-144408: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Vue I18n هنگام رندر سمت سرور](high/cve-2026-144408-vue-i18n-94647a.md)
 - [CVE-2026-144450؛ اجرای کد از راه دور با بارگذاری فایل کش مخرب در galpy](high/cve-2026-144450-galpy-c9bf65.md)
 - [CVE-2026-144475؛ کرش از راه دور readsb با هدر PROXY protocol v1 ناقص](high/cve-2026-144475-readsb-proxy-protocol-v1-ae419e.md)
 - [CVE-2026-144501 در Hermine؛ ورود JSON می‌تواند حساب superuser بسازد](high/cve-2026-144501-hermine-json-superuser-ed4fd4.md)
