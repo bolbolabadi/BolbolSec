@@ -560,6 +560,7 @@
 - [CVE-2026-136557؛ بررسی سرریز بافر heap در Windows EAPHost Service](high/cve-2026-136557-heap-windows-eaphost-service-4d520a.md)
 - [CVE-2026-136564؛ خطای use after free در Microsoft Visual Studio با خطر ارتقای امتیازات محلی](high/cve-2026-136564-use-after-free-microsoft-visual-studio-72069b.md)
 - [CVE-2026-136565: اشکال use after free در Microsoft Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-136565-use-after-free-microsoft-visual-studio-9c2126.md)
+- [CVE-2026-136568؛ پیچیدگی الگوریتمی ناکارآمد در ASP.NET Core و خطر انکار سرویس](high/cve-2026-136568-asp-net-core-b691c5.md)
 - [CVE-2026-136570؛ خطر انکار سرویس در .NET با تخصیص کنترل‌نشده منابع](high/cve-2026-136570-net-8e9aac.md)
 - [CVE-2026-136571؛ ارتقای امتیازات محلی در Microsoft Visual Studio](high/cve-2026-136571-microsoft-visual-studio-2c7251.md)
 - [CVE-2026-136572؛ کنترل نرخ در ASP.NET Core را جدی بگیرید](high/cve-2026-136572-asp-net-core-883ae9.md)
