@@ -855,6 +855,7 @@ Vulnerabilities
 - [CVE-2026-143114: Linux Kernel cgroup Race Condition Enables Kernel Use-After-Free](high/cve-2026-143114-linux-kernel-cgroup-race-condition-enables-kerne-4186e7.md)
 - [CVE-2026-143136: Linux Kernel GRO Flaw Creates Stale Packet-Header Access Risk](high/cve-2026-143136-linux-kernel-gro-flaw-creates-stale-packet-heade-8c967b.md)
 - [CVE-2026-143138: Linux Kernel GRO Header Parsing Flaw Enables Out-of-Bounds Access](high/cve-2026-143138-linux-kernel-gro-header-parsing-flaw-enables-out-261907.md)
+- [CVE-2026-143142: Linux IPVS Use-After-Free During Network Namespace Teardown](high/cve-2026-143142-linux-ipvs-use-after-free-during-network-namespa-e4b160.md)
 - [CVE-2026-143147: Linux Kernel IPv4 Fragmentation Accounting Flaw Risks Kernel Memory Corruption](high/cve-2026-143147-linux-kernel-ipv4-fragmentation-accounting-flaw--6a4789.md)
 - [CVE-2026-143148: Linux Kernel MPTCP Flaw Could Permit Out-of-Bounds Page Fragments](high/cve-2026-143148-linux-kernel-mptcp-flaw-could-permit-out-of-boun-455407.md)
 - [CVE-2026-143151: Linux Kernel TCP Authentication Bypass Exposes Per-Segment Authentication](high/cve-2026-143151-linux-kernel-tcp-authentication-bypass-exposes-p-167649.md)
