@@ -194,6 +194,7 @@ Vulnerabilities
 - [CVE-2026-124203: Local Privilege Escalation via Windows Management Instrumentation](high/cve-2026-124203-local-privilege-escalation-via-windows-managemen-8a722e.md)
 - [CVE-2026-124208: Network-Based Heap Overflow in Microsoft Office Excel](high/cve-2026-124208-network-based-heap-overflow-in-microsoft-office--cdd9f2.md)
 - [CVE-2026-124234: Heap-Based Buffer Overflow in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-124234-heap-based-buffer-overflow-in-microsoft-sql-serv-d34d18.md)
+- [CVE-2026-124238: SQL Server SQL Injection Enables Authenticated Privilege Escalation](high/cve-2026-124238-sql-server-sql-injection-enables-authenticated-p-ac1abb.md)
 - [CVE-2026-124242: SQL Server Critical Function Enables Network Privilege Escalation](high/cve-2026-124242-sql-server-critical-function-enables-network-pri-1edbcf.md)
 - [CVE-2026-124243: SQL Injection Enables Privilege Elevation in Microsoft SQL Server](high/cve-2026-124243-sql-injection-enables-privilege-elevation-in-mic-c5d572.md)
 - [CVE-2026-124246: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-124246-sql-injection-enables-privilege-escalation-in-mi-9a754c.md)
