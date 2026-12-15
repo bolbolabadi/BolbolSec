@@ -162,6 +162,7 @@ Vulnerabilities
 - [CVE-2026-122898: Local Privilege Escalation in Application Information Services](high/cve-2026-122898-local-privilege-escalation-in-application-inform-15b2d5.md)
 - [CVE-2026-122899: Remote Code Execution Vulnerability in Microsoft Windows Search Component](high/cve-2026-122899-remote-code-execution-vulnerability-in-microsoft-7c028c.md)
 - [CVE-2026-122903: Heap Overflow Enables Local Privilege Escalation in Windows EAPHost Service](high/cve-2026-122903-heap-overflow-enables-local-privilege-escalation-c4af24.md)
+- [CVE-2026-122905: SharePoint Privilege Escalation via Missing Authorization](high/cve-2026-122905-sharepoint-privilege-escalation-via-missing-auth-19ed02.md)
 - [CVE-2026-122906: High-Severity Windows EAP-TTLS Out-of-Bounds Read Enables Network Privilege Elevation](high/cve-2026-122906-high-severity-windows-eap-ttls-out-of-bounds-rea-bfd044.md)
 - [CVE-2026-122908: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-122908-heap-overflow-in-windows-fast-fat-driver-enables-d35904.md)
 - [CVE-2026-122910: Windows Biometric Service Heap Overflow Enables Local Privilege Escalation](high/cve-2026-122910-windows-biometric-service-heap-overflow-enables--aa215f.md)
