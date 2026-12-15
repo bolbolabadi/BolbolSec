@@ -833,6 +833,7 @@ Vulnerabilities
 - [CVE-2026-143083: Linux Kernel SCTP Use-After-Free Flaw Resolved After LLM-Assisted Discovery](high/cve-2026-143083-linux-kernel-sctp-use-after-free-flaw-resolved-a-95e43a.md)
 - [CVE-2026-143090: Linux Kernel Xen pvcalls Error-Path Cleanup Bug Allows Local Denial of Service](high/cve-2026-143090-linux-kernel-xen-pvcalls-error-path-cleanup-bug--105195.md)
 - [CVE-2026-143093: Linux Kernel x86 LDT Installation Race Breaks Memory Ordering](high/cve-2026-143093-linux-kernel-x86-ldt-installation-race-breaks-me-042fd6.md)
+- [CVE-2026-143114: Linux Kernel cgroup Race Condition Enables Kernel Use-After-Free](high/cve-2026-143114-linux-kernel-cgroup-race-condition-enables-kerne-4186e7.md)
 - [CVE-2026-143161: Linux RDS Use-After-Free Enables Local Kernel Memory Corruption](high/cve-2026-143161-linux-rds-use-after-free-enables-local-kernel-me-30f59a.md)
 - [CVE-2026-143165: Linux Kernel Metadata Comparison Flaw Enables Out-of-Bounds Read](high/cve-2026-143165-linux-kernel-metadata-comparison-flaw-enables-ou-e937ea.md)
 - [CVE-2026-143201: Linux Kernel GRO Protocol Confusion Enables Kernel Memory Corruption](high/cve-2026-143201-linux-kernel-gro-protocol-confusion-enables-kern-30540b.md)
