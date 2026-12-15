@@ -261,6 +261,7 @@
 - [تحلیل CVE-2026-125583: آسیب‌پذیری ارتقای امتیازات محلی در Windows Management Instrumentation](high/cve-2026-125583-windows-management-instrumentation-bc8a4d.md)
 - [CVE-2026-125586؛ آزادسازی مضاعف حافظه در Windows CNG Key Isolation Service](high/cve-2026-125586-windows-cng-key-isolation-service-7aa35a.md)
 - [CVE-2026-125587؛ بررسی آسیب‌پذیری Use after free در Windows Connected User Experiences and Telemetry](high/cve-2026-125587-use-after-free-windows-connected-user-experience-8637b1.md)
+- [CVE-2026-125590؛ اجرای کد محلی در Azure CLI از مسیر جست‌وجوی کنترل‌نشده](high/cve-2026-125590-azure-cli-9f288e.md)
 - [CVE-2026-125593؛ اجرای کد از راه دور در Windows Management Instrumentation](high/cve-2026-125593-windows-management-instrumentation-243da1.md)
 - [CVE-2026-125596؛ خطر ارتقای امتیازات از راه درایور Wi-Fi ویندوز](high/cve-2026-125596-wi-fi-6a4a85.md)
 - [CVE-2026-125597؛ ارتقای امتیازات محلی در Windows Network Connectivity Assistant Service](high/cve-2026-125597-windows-network-connectivity-assistant-service-929a36.md)
