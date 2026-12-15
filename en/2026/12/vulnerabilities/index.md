@@ -494,6 +494,7 @@ Vulnerabilities
 - [CVE-2026-134093: Authenticated SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134093-authenticated-sql-injection-enables-privilege-es-e98940.md)
 - [CVE-2026-134095: SQL Server SQL Injection Enables Authenticated Privilege Escalation](high/cve-2026-134095-sql-server-sql-injection-enables-authenticated-p-3b272e.md)
 - [CVE-2026-134098: Local Privilege Escalation in Microsoft Office Click-To-Run](high/cve-2026-134098-local-privilege-escalation-in-microsoft-office-c-3ee043.md)
+- [CVE-2026-134102: Heap-Based Buffer Overflow in Microsoft SQL Server Enables Authorized Privilege Escalation](high/cve-2026-134102-heap-based-buffer-overflow-in-microsoft-sql-serv-a4b5f2.md)
 - [CVE-2026-134103: Network-Attacker Code Execution Risk in Microsoft SQL Server](high/cve-2026-134103-network-attacker-code-execution-risk-in-microsof-07a39c.md)
 - [CVE-2026-134105: SQL Server Deserialization Vulnerability Enables Local Privilege Escalation](high/cve-2026-134105-sql-server-deserialization-vulnerability-enables-2a3891.md)
 - [CVE-2026-134107: Authorized Network Code Execution Risk in SQL Server](high/cve-2026-134107-authorized-network-code-execution-risk-in-sql-se-9203b4.md)
