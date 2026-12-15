@@ -60,6 +60,7 @@
 - [CVE-2026-122492: آسیب‌پذیری استفاده پس از آزادسازی حافظه در Microsoft Graphics Component](high/cve-2026-122492-microsoft-graphics-component-449863.md)
 - [CVE-2026-122505: آسیب‌پذیری Double Free در EAP-TTLS ویندوز با امکان اجرای کد از راه دور](high/cve-2026-122505-double-free-eap-ttls-84c35c.md)
 - [CVE-2026-122510؛ رقابت زمانی در Windows Graphics Kernel و خطر افزایش سطح دسترسی](high/cve-2026-122510-windows-graphics-kernel-db9c19.md)
+- [CVE-2026-122511؛ دور زدن محلی Windows Defender Application Control با امتیاز CVSS 7.8](high/cve-2026-122511-windows-defender-application-control-cvss-7-8-431b4b.md)
 - [CVE-2026-122514؛ ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122514-windows-kernel-41b6bf.md)
 - [CVE-2026-122516: سرریز بافر در Windows DNS و خطر ارتقای امتیازات محلی](high/cve-2026-122516-windows-dns-72b1f9.md)
 - [CVE-2026-122517؛ خواندن خارج از محدوده در Microsoft Graphics Component](high/cve-2026-122517-microsoft-graphics-component-3dd2a4.md)
