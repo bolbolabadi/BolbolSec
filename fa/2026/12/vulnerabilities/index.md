@@ -811,6 +811,7 @@
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-142924: آسیب‌پذیری استفاده پس از آزادسازی در هسته لینوکس و زیرسیستم RDMA/siw](high/cve-2026-142924-rdma-siw-ff029a.md)
+- [CVE-2026-142957؛ اشتراک callback در درایور hid-sensor-temperature هسته Linux و خطر crash هسته](high/cve-2026-142957-callback-hid-sensor-temperature-linux-crash-f1ba60.md)
 - [CVE-2026-142992؛ نقص چرخه عمر در درایور USB سریال oti6858 هسته لینوکس](high/cve-2026-142992-usb-oti6858-15b34a.md)
 - [CVE-2026-143023؛ خطای writeback در dm persistent data هسته لینوکس](high/cve-2026-143023-writeback-dm-persistent-data-94142d.md)
 - [CVE-2026-143034: وقتی هسته لینوکس ادعای موفقیت در نوشتن می‌کند ولی داده‌ها رفته‌اند](high/cve-2026-143034-a0b85d.md)
