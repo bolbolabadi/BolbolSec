@@ -812,6 +812,7 @@
 - [CVE-2026-143083؛ خرابی use-after-free در صف خروجی SCTP هسته لینوکس](high/cve-2026-143083-use-after-free-sctp-c0f7a0.md)
 - [CVE-2026-143090؛ قفل‌شدگی PVCalls و اختلال در هسته لینوکس](high/cve-2026-143090-pvcalls-afd7c8.md)
 - [CVE-2026-143093؛ ناهماهنگی حافظه هنگام نصب LDT در کرنل Linux](high/cve-2026-143093-ldt-linux-267fd9.md)
+- [CVE-2026-143108؛ سرریز بافر پشته در پارسر ADFS هسته لینوکس](high/cve-2026-143108-adfs-b548ed.md)
 - [CVE-2026-143114؛ شرایط رقابت در تایمر cgroup هسته لینوکس](high/cve-2026-143114-cgroup-19ef90.md)
 - [CVE-2026-143161؛ اشکال در مدیریت حافظه در زیرسیستم net/rds هسته لینوکس](high/cve-2026-143161-net-rds-5ff804.md)
 - [CVE-2026-143165؛ خواندن بیش از حد حافظه در هسته Linux هنگام تجمیع Geneve](high/cve-2026-143165-linux-geneve-b48f1f.md)
