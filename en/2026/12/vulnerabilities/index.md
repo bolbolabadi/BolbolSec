@@ -853,6 +853,7 @@ Vulnerabilities
 - [CVE-2026-143159: Linux SMC-R Handshake Abort Flaw Risks Deadlocks and Teardown Corruption](high/cve-2026-143159-linux-smc-r-handshake-abort-flaw-risks-deadlocks-677da3.md)
 - [CVE-2026-143161: Linux RDS Use-After-Free Enables Local Kernel Memory Corruption](high/cve-2026-143161-linux-rds-use-after-free-enables-local-kernel-me-30f59a.md)
 - [CVE-2026-143165: Linux Kernel Metadata Comparison Flaw Enables Out-of-Bounds Read](high/cve-2026-143165-linux-kernel-metadata-comparison-flaw-enables-ou-e937ea.md)
+- [CVE-2026-143173: Linux Kernel AIO exit_aio() Race Enables Local Kernel Use-After-Free](high/cve-2026-143173-linux-kernel-aio-exit-aio-race-enables-local-ker-f6fefc.md)
 - [CVE-2026-143198: Linux Kernel ENA Driver RX Buffer Double-Unmap During OOM](high/cve-2026-143198-linux-kernel-ena-driver-rx-buffer-double-unmap-d-8b4f8c.md)
 - [CVE-2026-143201: Linux Kernel GRO Protocol Confusion Enables Kernel Memory Corruption](high/cve-2026-143201-linux-kernel-gro-protocol-confusion-enables-kern-30540b.md)
 - [CVE-2026-143203: Linux Kernel TCP Use-After-Free via SO_ATTACH_REUSEPORT_[CE]BPF on a Closed Former Listener](high/cve-2026-143203-linux-kernel-tcp-use-after-free-via-so-attach-re-01b125.md)
