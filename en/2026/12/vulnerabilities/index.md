@@ -850,6 +850,7 @@ Vulnerabilities
 - [CVE-2026-143204: Linux Kernel TCP State-Transition Flaw Opens Door to Local Privilege Escalation](high/cve-2026-143204-linux-kernel-tcp-state-transition-flaw-opens-doo-eea0d8.md)
 - [CVE-2026-143210: Linux Kernel Zerocopy Send Error Leaks Accounting and Can Cause Socket Use-After-Free](high/cve-2026-143210-linux-kernel-zerocopy-send-error-leaks-accountin-fe72ef.md)
 - [CVE-2026-143219: Linux Kernel Connected UDP Race Can Trigger a Use-After-Free](high/cve-2026-143219-linux-kernel-connected-udp-race-can-trigger-a-us-edeb1b.md)
+- [CVE-2026-143228: Linux Kernel i40e Driver AF_XDP Multi-Buffer XDP_PASS Skb Construction Flaw](high/cve-2026-143228-linux-kernel-i40e-driver-af-xdp-multi-buffer-xdp-5b3a61.md)
 - [CVE-2026-143229: Linux Kernel AF_XDP/libeth Use-After-Free Can Truncate Transmitted Frames](high/cve-2026-143229-linux-kernel-af-xdp-libeth-use-after-free-can-tr-90df78.md)
 - [CVE-2026-143231: Linux Kernel ice Driver Leaks RX Buffers in AF_XDP Zero-Copy Multi-Buffer Path](high/cve-2026-143231-linux-kernel-ice-driver-leaks-rx-buffers-in-af-x-455cf8.md)
 - [CVE-2026-143234: High-Severity Linux Kernel fclone Use-After-Free in Networking Paths](high/cve-2026-143234-high-severity-linux-kernel-fclone-use-after-free-d10b09.md)
