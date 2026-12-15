@@ -874,6 +874,7 @@ Vulnerabilities
 - [CVE-2026-143023: Linux device-mapper persistent-data commits can mask writeback failures](high/cve-2026-143023-linux-device-mapper-persistent-data-commits-can--1bb949.md)
 - [CVE-2026-143034: Linux Kernel SMB Client Drops Buffered Writes After a Single Replayable Error](high/cve-2026-143034-linux-kernel-smb-client-drops-buffered-writes-af-4118f9.md)
 - [CVE-2026-143041: Linux Kernel SMB Client Use-After-Free During Oplock Breaks](high/cve-2026-143041-linux-kernel-smb-client-use-after-free-during-op-2d33c5.md)
+- [CVE-2026-143042: Linux SMB Multichannel Reconnect Use-After-Free](high/cve-2026-143042-linux-smb-multichannel-reconnect-use-after-free-8219a7.md)
 - [CVE-2026-143044: Linux Kernel CIFS Client Fixes Heap Out-of-Bounds Write on Encrypted SMB3 Mounts](high/cve-2026-143044-linux-kernel-cifs-client-fixes-heap-out-of-bound-9b7469.md)
 - [CVE-2026-143047: Linux SMB Client NTLMSSP Flaw Triggers Kernel Out-of-Bounds Read](high/cve-2026-143047-linux-smb-client-ntlmssp-flaw-triggers-kernel-ou-42b2c2.md)
 - [CVE-2026-143048: Linux OverlayFS Misresolves NFS-Exported File Data](high/cve-2026-143048-linux-overlayfs-misresolves-nfs-exported-file-da-73c7e5.md)
