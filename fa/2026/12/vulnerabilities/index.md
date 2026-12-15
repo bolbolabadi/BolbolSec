@@ -524,6 +524,7 @@
 - [CVE-2026-134107؛ اجرای کد از راه شبکه در Microsoft SQL Server](high/cve-2026-134107-microsoft-sql-server-988107.md)
 - [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-051e96.md)
 - [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-bee6e8.md)
+- [CVE-2026-134110: تزریق SQL در SQL Server و خطر ارتقای امتیازات](high/cve-2026-134110-sql-sql-server-9d04eb.md)
 - [CVE-2026-134113؛ اجرای کد از راه دور در Microsoft SQL Server با حساب معتبر](high/cve-2026-134113-microsoft-sql-server-4e0d80.md)
 - [CVE-2026-134114؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134114-sql-microsoft-sql-server-6c6203.md)
 - [CVE-2026-134115؛ اجرای کد از راه دور در SQL Server با آزادسازی پس از استفاده](high/cve-2026-134115-sql-server-d6d0bd.md)
