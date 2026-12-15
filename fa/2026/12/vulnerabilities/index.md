@@ -417,6 +417,7 @@
 - [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
 - [CVE-2026-133286؛ تهدید انکار سرویس در .NET با پیچیدگی الگوریتمی ناکارآمد](high/cve-2026-133286-net-d18425.md)
+- [CVE-2026-133289؛ پیچیدگی الگوریتمی در ASP.NET Core و خطر انکار سرویس](high/cve-2026-133289-asp-net-core-ddab16.md)
 - [CVE-2026-133347: آسیب‌پذیری بحرانی تزریق شیء PHP در هسته Joomla!](high/cve-2026-133347-php-joomla-2df0e8.md)
 - [CVE-2026-133373؛ آسیب‌پذیری Use After Free در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-133373-use-after-free-microsoft-office-5cd4a9.md)
 - [CVE-2026-133377؛ ارتقای امتیازات در Microsoft SQL Server](high/cve-2026-133377-microsoft-sql-server-7b671e.md)
