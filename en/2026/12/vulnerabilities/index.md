@@ -603,6 +603,7 @@ Vulnerabilities
 - [CVE-2026-141578: High-Severity Heap Overflow in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141578-high-severity-heap-overflow-in-microsoft-graphic-e517c8.md)
 - [CVE-2026-141579: Local Code Execution Risk in Microsoft Graphics Component](high/cve-2026-141579-local-code-execution-risk-in-microsoft-graphics--6c691c.md)
 - [CVE-2026-141580: Untrusted Pointer Dereference in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141580-untrusted-pointer-dereference-in-microsoft-graph-9925be.md)
+- [CVE-2026-141581: Heap-Based Buffer Overflow in Microsoft Office Outlook Opens Door to Remote Code Execution](high/cve-2026-141581-heap-based-buffer-overflow-in-microsoft-office-o-e7c2e0.md)
 - [CVE-2026-141582: Heap-Based Buffer Overflow Enables Code Execution Through Microsoft Office Excel](high/cve-2026-141582-heap-based-buffer-overflow-enables-code-executio-88f347.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141586: Network-Based Double-Free Vulnerability in Microsoft Office Excel](high/cve-2026-141586-network-based-double-free-vulnerability-in-micro-982a9d.md)
