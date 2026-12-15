@@ -867,6 +867,7 @@ Vulnerabilities
 - [CVE-2026-142957: Linux Kernel HID Sensor Temperature Driver Race Causes Kernel NULL Pointer Dereference](high/cve-2026-142957-linux-kernel-hid-sensor-temperature-driver-race--93fa7a.md)
 - [CVE-2026-142967: Linux io_edgeport USB Serial Driver Close() Use-After-Free](high/cve-2026-142967-linux-io-edgeport-usb-serial-driver-close-use-af-b67768.md)
 - [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
+- [CVE-2026-143009: Linux Kernel VT Flip Buffer Out-of-Bounds Write](high/cve-2026-143009-linux-kernel-vt-flip-buffer-out-of-bounds-write-f579d5.md)
 - [CVE-2026-143013: Linux dm-integrity Resume Path Enables Silent HMAC Recalculation Bypass](high/cve-2026-143013-linux-dm-integrity-resume-path-enables-silent-hm-391354.md)
 - [CVE-2026-143023: Linux device-mapper persistent-data commits can mask writeback failures](high/cve-2026-143023-linux-device-mapper-persistent-data-commits-can--1bb949.md)
 - [CVE-2026-143034: Linux Kernel SMB Client Drops Buffered Writes After a Single Replayable Error](high/cve-2026-143034-linux-kernel-smb-client-drops-buffered-writes-af-4118f9.md)
