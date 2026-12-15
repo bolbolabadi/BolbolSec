@@ -69,6 +69,7 @@
 - [CVE-2026-122555؛ اشکال null pointer dereference در Microsoft Graphics Component](high/cve-2026-122555-null-pointer-dereference-microsoft-graphics-comp-ea470a.md)
 - [CVE-2026-122566؛ سرریز بافر heap در exFAT ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-122566-heap-exfat-35ce10.md)
 - [CVE-2026-122572؛ شرایط رقابت در Windows GDI و خطر ارتقای امتیازات محلی](high/cve-2026-122572-windows-gdi-e3e75b.md)
+- [CVE-2026-122573؛ سرریز بافر heap در Windows Imaging Component و مسیر ارتقای امتیازات محلی](high/cve-2026-122573-heap-windows-imaging-component-751936.md)
 - [CVE-2026-122580؛ سرریز بافر heap در Windows GDI و خطر ارتقای امتیازات محلی](high/cve-2026-122580-heap-windows-gdi-a1b368.md)
 - [CVE-2026-122585؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows MIDI Service Module](high/cve-2026-122585-windows-midi-service-module-9b384d.md)
 - [CVE-2026-122589؛ سرریز بافر در Windows Fast FAT Driver با امکان ارتقای امتیازات محلی](high/cve-2026-122589-windows-fast-fat-driver-842919.md)
