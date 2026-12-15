@@ -266,6 +266,7 @@
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-125686؛ مسیر ارتقای امتیازات محلی در درایور صوتی TeamViewer](high/cve-2026-125686-teamviewer-470896.md)
 - [CVE-2026-125688: نوشتن خارج از محدوده در TeamViewer Full Client برای Linux](high/cve-2026-125688-teamviewer-full-client-linux-905ac6.md)
+- [CVE-2026-125689؛ نوشتن خارج از محدوده در TeamViewer Full Client و خطر اجرای کد از راه دور](high/cve-2026-125689-teamviewer-full-client-41f134.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
 - [CVE-2026-126507؛ رقابت زمانی در Windows Hyper-V و اجرای کد محلی](high/cve-2026-126507-windows-hyper-v-248167.md)
 - [CVE-2026-126507؛ شرایط رقابتی در Windows Hyper-V و خطر اجرای محلی کد](high/cve-2026-126507-windows-hyper-v-d9aab4.md)
