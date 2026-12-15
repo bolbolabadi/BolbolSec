@@ -845,6 +845,7 @@ Vulnerabilities
 - [CVE-2026-143083: Linux Kernel SCTP Use-After-Free Flaw Resolved After LLM-Assisted Discovery](high/cve-2026-143083-linux-kernel-sctp-use-after-free-flaw-resolved-a-95e43a.md)
 - [CVE-2026-143089: Xen pvcalls Workqueue Leak Enables Guest-Triggered Kernel Resource Exhaustion](high/cve-2026-143089-xen-pvcalls-workqueue-leak-enables-guest-trigger-9abdd9.md)
 - [CVE-2026-143090: Linux Kernel Xen pvcalls Error-Path Cleanup Bug Allows Local Denial of Service](high/cve-2026-143090-linux-kernel-xen-pvcalls-error-path-cleanup-bug--105195.md)
+- [CVE-2026-143091: Double Free and Use-After-Free in the Linux Kernel's Xen privcmd irqfd Teardown](high/cve-2026-143091-double-free-and-use-after-free-in-the-linux-kern-80e2b9.md)
 - [CVE-2026-143093: Linux Kernel x86 LDT Installation Race Breaks Memory Ordering](high/cve-2026-143093-linux-kernel-x86-ldt-installation-race-breaks-me-042fd6.md)
 - [CVE-2026-143114: Linux Kernel cgroup Race Condition Enables Kernel Use-After-Free](high/cve-2026-143114-linux-kernel-cgroup-race-condition-enables-kerne-4186e7.md)
 - [CVE-2026-143136: Linux Kernel GRO Flaw Creates Stale Packet-Header Access Risk](high/cve-2026-143136-linux-kernel-gro-flaw-creates-stale-packet-heade-8c967b.md)
