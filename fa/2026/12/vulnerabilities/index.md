@@ -791,6 +791,7 @@
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-142992؛ نقص چرخه عمر در درایور USB سریال oti6858 هسته لینوکس](high/cve-2026-142992-usb-oti6858-15b34a.md)
+- [CVE-2026-143041؛ اشکال چرخه عمر inode در کلاینت SMB لینوکس](high/cve-2026-143041-inode-smb-1e3ff6.md)
 - [CVE-2026-143044؛ نوشتن خارج از محدوده در کلاینت SMB/CIFS لینوکس](high/cve-2026-143044-smb-cifs-7212c3.md)
 - [CVE-2026-143047؛ خواندن خارج از محدوده در پیام خطای NTLMSSP هسته Linux](high/cve-2026-143047-ntlmssp-linux-efa3f7.md)
 - [CVE-2026-143048: نقص OverlayFS در Linux و خطر خواندن داده از مسیر اشتباه](high/cve-2026-143048-overlayfs-linux-abe27d.md)
