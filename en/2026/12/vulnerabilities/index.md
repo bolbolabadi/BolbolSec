@@ -835,6 +835,7 @@ Vulnerabilities
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
+- [CVE-2026-142861: Linux Broadcom STB DPFE Driver Out-of-Bounds Access](high/cve-2026-142861-linux-broadcom-stb-dpfe-driver-out-of-bounds-acc-5fe75e.md)
 - [CVE-2026-142924: Linux Kernel RDMA/siw Queue Pair Use-After-Free](high/cve-2026-142924-linux-kernel-rdma-siw-queue-pair-use-after-free-8d395e.md)
 - [CVE-2026-142957: Linux Kernel HID Sensor Temperature Driver Race Causes Kernel NULL Pointer Dereference](high/cve-2026-142957-linux-kernel-hid-sensor-temperature-driver-race--93fa7a.md)
 - [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
