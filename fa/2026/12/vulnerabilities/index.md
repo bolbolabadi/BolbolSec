@@ -863,6 +863,7 @@
 - [CVE-2026-143085؛ اشکال هم‌زمانی در انتخاب وظایف sched_ext در هسته Linux](high/cve-2026-143085-sched-ext-linux-f74582.md)
 - [CVE-2026-143089؛ نشت منابع در درایور xen/pvcalls هسته Linux](high/cve-2026-143089-xen-pvcalls-linux-0b997c.md)
 - [CVE-2026-143090؛ قفل‌شدگی PVCalls و اختلال در هسته لینوکس](high/cve-2026-143090-pvcalls-afd7c8.md)
+- [CVE-2026-143091؛ آزادسازی دوباره حافظه در مسیر xen/privcmd هسته لینوکس](high/cve-2026-143091-xen-privcmd-d3c031.md)
 - [CVE-2026-143093؛ ناهماهنگی حافظه هنگام نصب LDT در کرنل Linux](high/cve-2026-143093-ldt-linux-267fd9.md)
 - [CVE-2026-143096؛ نقص شمارنده در درایور axi-spi-engine هسته Linux](high/cve-2026-143096-axi-spi-engine-linux-43901d.md)
 - [CVE-2026-143108؛ سرریز بافر پشته در پارسر ADFS هسته لینوکس](high/cve-2026-143108-adfs-b548ed.md)
