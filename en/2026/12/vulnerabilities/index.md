@@ -896,6 +896,7 @@ Vulnerabilities
 - [CVE-2026-143203: Linux Kernel TCP Use-After-Free via SO_ATTACH_REUSEPORT_[CE]BPF on a Closed Former Listener](high/cve-2026-143203-linux-kernel-tcp-use-after-free-via-so-attach-re-01b125.md)
 - [CVE-2026-143204: Linux Kernel TCP State-Transition Flaw Opens Door to Local Privilege Escalation](high/cve-2026-143204-linux-kernel-tcp-state-transition-flaw-opens-doo-eea0d8.md)
 - [CVE-2026-143210: Linux Kernel Zerocopy Send Error Leaks Accounting and Can Cause Socket Use-After-Free](high/cve-2026-143210-linux-kernel-zerocopy-send-error-leaks-accountin-fe72ef.md)
+- [CVE-2026-143216: Stale-Pointer Risk in Linux mac80211 Mesh Networking](high/cve-2026-143216-stale-pointer-risk-in-linux-mac80211-mesh-networ-b0978c.md)
 - [CVE-2026-143218: Linux Kernel sock_confirm_neigh() Heap Out-of-Bounds via Socket Type Confusion](high/cve-2026-143218-linux-kernel-sock-confirm-neigh-heap-out-of-boun-ed9d96.md)
 - [CVE-2026-143219: Linux Kernel Connected UDP Race Can Trigger a Use-After-Free](high/cve-2026-143219-linux-kernel-connected-udp-race-can-trigger-a-us-edeb1b.md)
 - [CVE-2026-143222: Linux Kernel AF_UNIX Race Condition Skips Required Synchronization](high/cve-2026-143222-linux-kernel-af-unix-race-condition-skips-requir-196822.md)
