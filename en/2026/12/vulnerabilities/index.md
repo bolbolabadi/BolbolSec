@@ -314,6 +314,7 @@ Vulnerabilities
 - [CVE-2026-127980: Windows NFC Class Extension Heap Overflow Enables Privilege Escalation](high/cve-2026-127980-windows-nfc-class-extension-heap-overflow-enable-1aaf3d.md)
 - [CVE-2026-127983: Use-After-Free Flaw in Windows Kernel Enables Local Privilege Escalation](high/cve-2026-127983-use-after-free-flaw-in-windows-kernel-enables-lo-f17379.md)
 - [CVE-2026-127984: Type Confusion in Windows Remote Desktop Services Enables Network Privilege Escalation](high/cve-2026-127984-type-confusion-in-windows-remote-desktop-service-69cff4.md)
+- [CVE-2026-127986: Local Privilege Escalation in Windows Management Instrumentation](high/cve-2026-127986-local-privilege-escalation-in-windows-management-3b69a4.md)
 - [CVE-2026-127990: Local Privilege Escalation via Windows Kernel Use After Free](high/cve-2026-127990-local-privilege-escalation-via-windows-kernel-us-c215fc.md)
 - [CVE-2026-127997: Windows Kernel Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-127997-windows-kernel-double-free-vulnerability-enables-589fd7.md)
 - [CVE-2026-128000: Windows Kernel Race Condition Opens Door to Local Privilege Escalation](high/cve-2026-128000-windows-kernel-race-condition-opens-door-to-loca-68c282.md)
