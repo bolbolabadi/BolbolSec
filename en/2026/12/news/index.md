@@ -439,6 +439,7 @@ News
 - [Microsoft Azure Storage Outage Disrupts Workloads Across Multiple Regions](informational/microsoft-azure-storage-outage-disrupts-workloads-across-multipl-fa456d.md)
 - [Microsoft Copilot’s Outlook Contact Limits Highlight Consumer-Service Continuity Concerns](informational/microsoft-copilot-s-outlook-contact-limits-highlight-consumer-se-187954.md)
 - [Misrouted Intelligence: A Song Dynasty Genealogy Essay Lands in the Vulnerability Pipeline](informational/misrouted-intelligence-a-song-dynasty-genealogy-essay-lands-in-t-29ceaf.md)
+- [MIXI Extends AI-Assisted Development from Mobile Game Testing to Physical Devices](informational/mixi-extends-ai-assisted-development-from-mobile-game-testing-to-34b013.md)
 - [MongoDB and Liquibase Secure Bring Governance to AI-Era Database Changes](informational/mongodb-and-liquibase-secure-bring-governance-to-ai-era-database-8d71b8.md)
 - [NVIDIA Tightens Export-Control Compliance for Neocloud Providers Worldwide](informational/nvidia-tightens-export-control-compliance-for-neocloud-providers-d4a75c.md)
 - [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
