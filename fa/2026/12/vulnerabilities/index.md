@@ -282,6 +282,7 @@
 - [CVE-2026-129209؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-129209-microsoft-office-excel-ebcb77.md)
 - [CVE-2026-129210: خواندن خارج از محدوده حافظه در Excel و خطر اجرای کد از راه دور](high/cve-2026-129210-excel-9dbf38.md)
 - [CVE-2026-129212؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-129212-microsoft-office-excel-7a2ab9.md)
+- [CVE-2026-129213؛ خواندن خارج از محدوده در Microsoft Office Visio](high/cve-2026-129213-microsoft-office-visio-31adab.md)
 - [CVE-2026-129214؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-129214-microsoft-office-excel-2fc878.md)
 - [CVE-2026-129214؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-129214-use-after-free-microsoft-office-excel-a6353d.md)
 - [CVE-2026-129515؛ امکان توقف سرویس DNS در NLnet Labs Unbound](high/cve-2026-129515-dns-nlnet-labs-unbound-e6ba01.md)
