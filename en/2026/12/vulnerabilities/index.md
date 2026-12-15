@@ -455,6 +455,7 @@ Vulnerabilities
 - [CVE-2026-133290: Authentication Spoofing in ASP.NET Core Enables Privilege Escalation](high/cve-2026-133290-authentication-spoofing-in-asp-net-core-enables--d62e12.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-133373: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office](high/cve-2026-133373-high-severity-use-after-free-enables-remote-code-11a66b.md)
+- [CVE-2026-133377: SQL Server Incorrect Authorization Flaw Lets Authenticated Attackers Escalate Privileges](high/cve-2026-133377-sql-server-incorrect-authorization-flaw-lets-aut-9672ee.md)
 - [CVE-2026-133379: Authorized Privilege Escalation in Microsoft SQL Server](high/cve-2026-133379-authorized-privilege-escalation-in-microsoft-sql-895490.md)
 - [CVE-2026-133380: Privilege Escalation Risk in Microsoft SQL Server](high/cve-2026-133380-privilege-escalation-risk-in-microsoft-sql-serve-ac5942.md)
 - [CVE-2026-133382: Network-Reachable Code Execution Risk in Microsoft SQL Server](high/cve-2026-133382-network-reachable-code-execution-risk-in-microso-d54307.md)
