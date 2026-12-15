@@ -977,6 +977,7 @@
 - [CVE-2026-59054؛ خطای منطق در کنترل لمس نامطمئن و خطر ارتقای امتیازات محلی](high/cve-2026-59054-3b1a80.md)
 - [CVE-2026-59055؛ دور زدن جداسازی Private Compute Core در Android](high/cve-2026-59055-private-compute-core-android-a35ee4.md)
 - [سرکوب خاموش پیام‌های اضطراری در CVE-2026-59062](high/cve-2026-59062-db52a1.md)
+- [CVE-2026-59374؛ دور زدن محدودیت‌های DataBinder در Spring Framework](high/cve-2026-59374-databinder-spring-framework-a46c0e.md)
 - [CVE-2026-59383؛ دور زدن allow-list و خطر deserialization ناامن در JdbcMessageStore](high/cve-2026-59383-allow-list-deserialization-jdbcmessagestore-48fc25.md)
 - [CVE-2026-59427؛ خطر افشای داده خصوصی در حافظه نهان Spring Cloud Gateway](high/cve-2026-59427-spring-cloud-gateway-f9c99a.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
