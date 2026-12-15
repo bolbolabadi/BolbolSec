@@ -617,6 +617,7 @@
 - [CVE-2026-141336: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در وب‌هوک PHP Censor و سرقت نشست مدیر](high/cve-2026-141336-php-censor-3a3ae7.md)
 - [CVE-2026-141340؛ تزریق فرمان سیستمعامل در dRep با نام فایل ژنوم](high/cve-2026-141340-drep-29caaf.md)
 - [CVE-2026-141428؛ خطر اجرای اسکریپت در افزونه Essential Real Estate وردپرس](high/cve-2026-141428-essential-real-estate-6ef83d.md)
+- [آسیب‌پذیری CVE-2026-141565 در Visual Studio؛ افزایش محلی سطح دسترسی از مسیر double free](high/cve-2026-141565-visual-studio-double-free-f83ea1.md)
 - [CVE-2026-141566؛ ارتقای دسترسی محلی در Microsoft Visual Studio با استفاده از حافظه آزاد‌شده](high/cve-2026-141566-microsoft-visual-studio-9c3a38.md)
 - [CVE-2026-141570؛ ارتقای امتیازات محلی در Microsoft Office با آسیب‌پذیری use after free](high/cve-2026-141570-microsoft-office-use-after-free-401778.md)
 - [CVE-2026-141571؛ اجرای کد از راه دور در Microsoft Office SharePoint](high/cve-2026-141571-microsoft-office-sharepoint-a453aa.md)
