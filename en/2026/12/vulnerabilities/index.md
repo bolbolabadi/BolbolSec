@@ -286,6 +286,7 @@ Vulnerabilities
 - [CVE-2026-126514: Race Condition in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-126514-race-condition-in-windows-update-stack-enables-l-d3f6ed.md)
 - [CVE-2026-126515: Remote Code Execution Risk in Windows Imaging Component](high/cve-2026-126515-remote-code-execution-risk-in-windows-imaging-co-f1eea2.md)
 - [CVE-2026-126516: Network-Triggered Heap Overflow Raises Code-Execution Risk in Microsoft Graphics Component](high/cve-2026-126516-network-triggered-heap-overflow-raises-code-exec-32a167.md)
+- [CVE-2026-126520: Windows Hyper-V Use-After-Free Enables Local Code Execution](high/cve-2026-126520-windows-hyper-v-use-after-free-enables-local-cod-e2dd19.md)
 - [CVE-2026-126528: Code Injection Vulnerability in Microsoft Office SharePoint](high/cve-2026-126528-code-injection-vulnerability-in-microsoft-office-0b033e.md)
 - [CVE-2026-126532: Local Privilege Escalation via Null Pointer Dereference in Windows Overlay Filter](high/cve-2026-126532-local-privilege-escalation-via-null-pointer-dere-4d6fe3.md)
 - [CVE-2026-126924: Improper Authorization Enables Cross-Client NIM Operations on IBM AIX and VIOS](high/cve-2026-126924-improper-authorization-enables-cross-client-nim--ba80c0.md)
