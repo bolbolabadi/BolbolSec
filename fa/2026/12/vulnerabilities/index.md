@@ -425,6 +425,7 @@
 - [CVE-2026-133373؛ آسیب‌پذیری Use After Free در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-133373-use-after-free-microsoft-office-5cd4a9.md)
 - [CVE-2026-133377؛ ارتقای امتیازات در Microsoft SQL Server](high/cve-2026-133377-microsoft-sql-server-7b671e.md)
 - [CVE-2026-133379؛ ارتقای امتیازات شبکه‌ای در Microsoft SQL Server](high/cve-2026-133379-microsoft-sql-server-071bb1.md)
+- [CVE-2026-133380؛ ارتقای امتیازات در Microsoft SQL Server با شدت بالا](high/cve-2026-133380-microsoft-sql-server-a38257.md)
 - [CVE-2026-133384؛ سرریز بافر در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-133384-microsoft-sql-server-8812e6.md)
 - [CVE-2026-133386؛ سرریز بافر مبتنی بر heap در Microsoft SQL Server](high/cve-2026-133386-heap-microsoft-sql-server-f227b2.md)
 - [CVE-2026-133387: سرریز عدد صحیح در SQL Server و خطر اجرای کد از راه دور](high/cve-2026-133387-sql-server-ba7f4a.md)
