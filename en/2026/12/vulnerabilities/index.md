@@ -27,6 +27,7 @@ Vulnerabilities
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-114759: Local Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Hitachi Advanced Data Binder](high/cve-2026-114759-local-out-of-bounds-write-flaw-affects-hitachi-a-f3ce8b.md)
 - [CVE-2026-115405: Remote BACnet Routing Denial of Service in bacrouter](high/cve-2026-115405-remote-bacnet-routing-denial-of-service-in-bacro-63e832.md)
+- [CVE-2026-115488: TLS 1.2 Renegotiation Can Disclose Process Memory](high/cve-2026-115488-tls-1-2-renegotiation-can-disclose-process-memor-7db643.md)
 - [CVE-2026-115549: Improper Input Validation in IBM Langflow OSS Enables Remote Information Disclosure](high/cve-2026-115549-improper-input-validation-in-ibm-langflow-oss-en-1ba246.md)
 - [CVE-2026-115977: dotCMS dotSAML Authentication Bypass Enables Account Takeover](high/cve-2026-115977-dotcms-dotsaml-authentication-bypass-enables-acc-2ef1d6.md)
 - [CVE-2026-115990: dotCMS SAML Login Callback Enables Post-Authentication Script Injection](high/cve-2026-115990-dotcms-saml-login-callback-enables-post-authenti-70f9e1.md)
