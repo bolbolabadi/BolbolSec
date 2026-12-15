@@ -889,6 +889,7 @@ Vulnerabilities
 - [CVE-2026-143093: Linux Kernel x86 LDT Installation Race Breaks Memory Ordering](high/cve-2026-143093-linux-kernel-x86-ldt-installation-race-breaks-me-042fd6.md)
 - [CVE-2026-143108: Linux Kernel ADFS Big-Directory Parser Stack Buffer Overflow](high/cve-2026-143108-linux-kernel-adfs-big-directory-parser-stack-buf-1079c4.md)
 - [CVE-2026-143114: Linux Kernel cgroup Race Condition Enables Kernel Use-After-Free](high/cve-2026-143114-linux-kernel-cgroup-race-condition-enables-kerne-4186e7.md)
+- [CVE-2026-143126: Linux Kernel NTFS Index Parsing Flaw Enables Out-of-Bounds Read](high/cve-2026-143126-linux-kernel-ntfs-index-parsing-flaw-enables-out-6dbf3a.md)
 - [CVE-2026-143136: Linux Kernel GRO Flaw Creates Stale Packet-Header Access Risk](high/cve-2026-143136-linux-kernel-gro-flaw-creates-stale-packet-heade-8c967b.md)
 - [CVE-2026-143138: Linux Kernel GRO Header Parsing Flaw Enables Out-of-Bounds Access](high/cve-2026-143138-linux-kernel-gro-header-parsing-flaw-enables-out-261907.md)
 - [CVE-2026-143142: Linux IPVS Use-After-Free During Network Namespace Teardown](high/cve-2026-143142-linux-ipvs-use-after-free-during-network-namespa-e4b160.md)
