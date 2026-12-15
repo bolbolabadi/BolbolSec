@@ -1956,6 +1956,7 @@
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
+- [CVE-2026-145693: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در Microsoft Exchange Server 2016 و 2019 — بهره‌برداری فعال گزارش شد](critical/cve-2026-145693-microsoft-exchange-server-2016-2019-ff7b12.md)
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
 - [CVE-2026-148948؛ کنترل بدون احراز هویت آنتن در iNetVu 7715](critical/cve-2026-148948-inetvu-7715-49d0f0.md)
