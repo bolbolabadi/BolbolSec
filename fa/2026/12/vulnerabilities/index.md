@@ -1112,6 +1112,7 @@
 - [بررسی EUVD-2026-154717: سرریز بافر مبتنی بر پشته در BlackVue K970X Plus 1.003](high/euvd-2026-154717-blackvue-k970x-plus-1-003-e69189.md)
 - [سرریز بافر heap در Microsoft Office Excel: بررسی CVE-2026-129216](high/heap-microsoft-office-excel-cve-2026-129216-fdb181.md)
 - [سرریز بافر مبتنی بر heap در Microsoft Office Excel؛ تحلیل CVE-2026-130220](high/heap-microsoft-office-excel-cve-2026-130220-c10201.md)
+- [ارتقای سطح دسترسی از راه دور در IIS با خواندن خارج از محدوده؛ CVE-2026-128254](high/iis-cve-2026-128254-bd382b.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Excel با شناسه CVE-2026-130124: بررسی فنی و راهکار‌های کاهش](high/microsoft-office-excel-cve-2026-130124-6d3a59.md)
 - [سرریز بافر در Microsoft Office Excel؛ CVE-2026-130205 با امتیاز CVSS 8.8](high/microsoft-office-excel-cve-2026-130205-cvss-8-8-60e4fa.md)
 - [ارتقای امتیازات در Microsoft Office SharePoint با CVE-2026-122905](high/microsoft-office-sharepoint-cve-2026-122905-23fc7e.md)
