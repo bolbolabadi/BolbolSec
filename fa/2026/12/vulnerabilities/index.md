@@ -328,6 +328,7 @@
 - [CVE-2026-130187؛ اجرای کد از راه دور در Microsoft Office Excel با خطای Double free](high/cve-2026-130187-microsoft-office-excel-double-free-773b4e.md)
 - [CVE-2026-130188؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130188-microsoft-office-excel-332a55.md)
 - [CVE-2026-130189؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130189-microsoft-office-word-81026c.md)
+- [CVE-2026-130191؛ اسکریپت‌نویسی بین‌سایتی در Microsoft Office SharePoint](high/cve-2026-130191-microsoft-office-sharepoint-521b34.md)
 - [CVE-2026-130193؛ سرریز بافر heap در Microsoft Office Excel با خطر اجرای کد از راه دور](high/cve-2026-130193-heap-microsoft-office-excel-5e73a5.md)
 - [CVE-2026-130194؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-130194-use-after-free-microsoft-office-excel-74a11c.md)
 - [CVE-2026-130195: آسیب‌پذیری ارتقای امتیازات در Microsoft Office SharePoint](high/cve-2026-130195-microsoft-office-sharepoint-010252.md)
