@@ -627,6 +627,7 @@ Vulnerabilities
 - [CVE-2026-141654: High-Severity Out-of-Bounds Read in Microsoft Office Outlook](high/cve-2026-141654-high-severity-out-of-bounds-read-in-microsoft-of-685eba.md)
 - [CVE-2026-141655: Network-Triggered Heap Overflow in Microsoft Office Outlook](high/cve-2026-141655-network-triggered-heap-overflow-in-microsoft-off-04638d.md)
 - [CVE-2026-141656: High-Severity Outlook Integer Overflow Could Enable Remote Code Execution](high/cve-2026-141656-high-severity-outlook-integer-overflow-could-ena-2551af.md)
+- [CVE-2026-141657: Microsoft Office Outlook Heap Overflow Enables Network Code Execution](high/cve-2026-141657-microsoft-office-outlook-heap-overflow-enables-n-07abf6.md)
 - [CVE-2026-141659: Heap Overflow in Microsoft Office PowerPoint Enables Remote Code Execution](high/cve-2026-141659-heap-overflow-in-microsoft-office-powerpoint-ena-386a3f.md)
 - [CVE-2026-141660: Heap-Based Buffer Overflow Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-141660-heap-based-buffer-overflow-enables-remote-code-e-d9d46c.md)
 - [CVE-2026-141661: High-Severity Out-of-Bounds Write in Microsoft Office Visio Enables Remote Code Execution](high/cve-2026-141661-high-severity-out-of-bounds-write-in-microsoft-o-303299.md)
