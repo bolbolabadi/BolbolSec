@@ -291,6 +291,7 @@
 - [CVE-2026-127976؛ ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-127976-windows-kernel-34a109.md)
 - [CVE-2026-127983 — آسیب‌پذیری Use after free در هسته ویندوز با امکان ارتقای امتیازات](high/cve-2026-127983-use-after-free-e59a27.md)
 - [CVE-2026-127984؛ آشفتگی نوع در Windows Remote Desktop Services و خطر ارتقای امتیازات](high/cve-2026-127984-windows-remote-desktop-services-4e2959.md)
+- [CVE-2026-127986؛ ارتقای امتیازات محلی در Windows Management Instrumentation](high/cve-2026-127986-windows-management-instrumentation-b5a103.md)
 - [CVE-2026-127990 | نقص use after free در Windows Kernel و ارتقای محلی امتیازات](high/cve-2026-127990-use-after-free-windows-kernel-01e8dd.md)
 - [CVE-2026-128000 | آسیب‌پذیری race condition در هسته ویندوز برای ارتقای امتیازات محلی](high/cve-2026-128000-race-condition-73ec15.md)
 - [CVE-2026-128008؛ اجرای کد از راه دور در Windows Internet Information Services](high/cve-2026-128008-windows-internet-information-services-467598.md)
