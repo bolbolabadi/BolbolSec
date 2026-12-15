@@ -1091,6 +1091,7 @@
 - [CVE-2026-58860؛ ارتقای امتیاز محلی از راه سرریز بافر هیپ در MediaBuffer](high/cve-2026-58860-mediabuffer-87435a.md)
 - [CVE-2026-58864: دور زدن سطح‌بندی دسترسی محلی با امتیاز CVSS 7.8](high/cve-2026-58864-cvss-7-8-365587.md)
 - [CVE-2026-58887؛ خطای منطق در DataLeakPrevention و خطر ارتقای امتیازات محلی](high/cve-2026-58887-dataleakprevention-91917b.md)
+- [CVE-2026-58889؛ نوشتن خارج از محدوده در google android و مسیر ارتقای امتیازات محلی](high/cve-2026-58889-google-android-75fdbd.md)
 - [CVE-2026-58931؛ دور زدن سطح‌بندی دسترسی در MmsProvider اندروید](high/cve-2026-58931-mmsprovider-43c8d9.md)
 - [CVE-2026-58932 — دور زدن مجوز در WifiServiceImpl.java و ارتقای امتیازات محلی](high/cve-2026-58932-wifiserviceimpl-java-43f698.md)
 - [CVE-2026-58940؛ نوشتن خارج از محدوده حافظه و خطر ارتقای امتیازات محلی](high/cve-2026-58940-ff1856.md)
