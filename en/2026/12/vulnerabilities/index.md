@@ -20,6 +20,7 @@ Vulnerabilities
 - [CVE-2026-106481: Wavefront Plugin Resource Proxy Exposes Arbitrary GET Requests to Configured Instance](high/cve-2026-106481-wavefront-plugin-resource-proxy-exposes-arbitrar-1aa297.md)
 - [CVE-2026-108043: OpenVPN Client Option Injection Enables User-Level Code Execution](high/cve-2026-108043-openvpn-client-option-injection-enables-user-lev-9de6f4.md)
 - [CVE-2026-108556: Local Privilege Escalation in Veeam Software Appliance](high/cve-2026-108556-local-privilege-escalation-in-veeam-software-app-4766bc.md)
+- [CVE-2026-109146: Apache Camel Chunk Template Injection Exposes Message Data](high/cve-2026-109146-apache-camel-chunk-template-injection-exposes-me-145a61.md)
 - [CVE-2026-109458: Local Privilege Elevation Flaw in Windows Parental Controls](high/cve-2026-109458-local-privilege-elevation-flaw-in-windows-parent-63d50d.md)
 - [CVE-2026-109792: Unauthenticated Denial of Service in SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-unauthenticated-denial-of-service-in-sap-netweav-d2a15f.md)
 - [CVE-2026-110538: Samba AD LDAP Flaw Can Bypass Directory Authorization Checks](high/cve-2026-110538-samba-ad-ldap-flaw-can-bypass-directory-authoriz-af9fb0.md)
