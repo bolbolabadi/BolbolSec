@@ -1829,6 +1829,7 @@ Vulnerabilities
 - [CVE-2026-131664: Critical Remote Code Execution Risk in Microsoft Exchange Online](critical/cve-2026-131664-critical-remote-code-execution-risk-in-microsoft-f9cf7a.md)
 - [CVE-2026-132092: Critical SQL Injection in Django ORM Lookups](critical/cve-2026-132092-critical-sql-injection-in-django-orm-lookups-47249e.md)
 - [CVE-2026-132566: Critical Windows Kerberos Out-of-Bounds Write Enables Remote Code Execution](critical/cve-2026-132566-critical-windows-kerberos-out-of-bounds-write-en-0c0136.md)
+- [CVE-2026-132575: Critical Remote Code Execution Risk in Microsoft Exchange Server](critical/cve-2026-132575-critical-remote-code-execution-risk-in-microsoft-92275e.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-135332: Critical Heap-Based Buffer Overflow in Microsoft Defender Enables Unauthenticated Remote Code Execution](critical/cve-2026-135332-critical-heap-based-buffer-overflow-in-microsoft-406f9f.md)
 - [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
