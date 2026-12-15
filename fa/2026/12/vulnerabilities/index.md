@@ -70,6 +70,7 @@
 - [CVE-2026-122572؛ شرایط رقابت در Windows GDI و خطر ارتقای امتیازات محلی](high/cve-2026-122572-windows-gdi-e3e75b.md)
 - [CVE-2026-122580؛ سرریز بافر heap در Windows GDI و خطر ارتقای امتیازات محلی](high/cve-2026-122580-heap-windows-gdi-a1b368.md)
 - [CVE-2026-122585؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows MIDI Service Module](high/cve-2026-122585-windows-midi-service-module-9b384d.md)
+- [CVE-2026-122589؛ سرریز بافر در Windows Fast FAT Driver با امکان ارتقای امتیازات محلی](high/cve-2026-122589-windows-fast-fat-driver-842919.md)
 - [CVE-2026-122590؛ خطای use after free در Winlogon و خطر ارتقای امتیازات محلی](high/cve-2026-122590-use-after-free-winlogon-0ce1c0.md)
 - [CVE-2026-122591؛ مسیر محلی ارتقای امتیازات در Windows exFAT](high/cve-2026-122591-windows-exfat-dc6525.md)
 - [CVE-2026-122594؛ سرریز بافر در Windows Event Logging Service و خطر ارتقای امتیازات محلی](high/cve-2026-122594-windows-event-logging-service-cb5152.md)
