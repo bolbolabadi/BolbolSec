@@ -999,6 +999,7 @@ Vulnerabilities
 - [CVE-2026-145173: radare2 RPRJ Files Enable OS Command Injection](high/cve-2026-145173-radare2-rprj-files-enable-os-command-injection-2f6c34.md)
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
 - [CVE-2026-145360: bb-browser Hub Mode Exposes Unauthenticated Browser Control](high/cve-2026-145360-bb-browser-hub-mode-exposes-unauthenticated-brow-b72b7f.md)
+- [CVE-2026-145364: Istio Ambient Mesh Policy Flaw Can Permit Plaintext Traffic](high/cve-2026-145364-istio-ambient-mesh-policy-flaw-can-permit-plaint-48043d.md)
 - [CVE-2026-145367: Istio Ambient Mode Waypoint Configuration Can Trigger istiod Crash Looping](high/cve-2026-145367-istio-ambient-mode-waypoint-configuration-can-tr-fe8a01.md)
 - [CVE-2026-145372: Namespace-Scoped Triggers Can Crash Istio istiod](high/cve-2026-145372-namespace-scoped-triggers-can-crash-istio-istiod-d92180.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
