@@ -751,6 +751,7 @@
 - [CVE-2026-143044؛ نوشتن خارج از محدوده در کلاینت SMB/CIFS لینوکس](high/cve-2026-143044-smb-cifs-7212c3.md)
 - [CVE-2026-143047؛ خواندن خارج از محدوده در پیام خطای NTLMSSP هسته Linux](high/cve-2026-143047-ntlmssp-linux-efa3f7.md)
 - [CVE-2026-143072؛ خواندن خارج از محدوده در درایور وای‌فای nxpwifi هسته Linux](high/cve-2026-143072-nxpwifi-linux-545c6f.md)
+- [CVE-2026-143077؛ اشاره‌گر معلق در LoongArch KVM هسته Linux](high/cve-2026-143077-loongarch-kvm-linux-eebc83.md)
 - [CVE-2026-143090؛ قفل‌شدگی PVCalls و اختلال در هسته لینوکس](high/cve-2026-143090-pvcalls-afd7c8.md)
 - [CVE-2026-143093؛ ناهماهنگی حافظه هنگام نصب LDT در کرنل Linux](high/cve-2026-143093-ldt-linux-267fd9.md)
 - [CVE-2026-143161؛ اشکال در مدیریت حافظه در زیرسیستم net/rds هسته لینوکس](high/cve-2026-143161-net-rds-5ff804.md)
