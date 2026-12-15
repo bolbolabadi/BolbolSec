@@ -1170,6 +1170,7 @@
 - [سرریز بافر پشته‌ای در Microsoft Office Word: تحلیل CVE-2026-130097](high/microsoft-office-word-cve-2026-130097-ae5d21.md)
 - [سرریز بافر در Microsoft Office Word: CVE-2026-130142 با CVSS 8.8 و اجرای کد از راه دور](high/microsoft-office-word-cve-2026-130142-cvss-8-8-51dd92.md)
 - [جعل فرستنده در Outlook: تحلیل CVE-2026-130100](high/outlook-cve-2026-130100-507ca1.md)
+- [آسیب‌پذیری prototype pollution در React Router Framework mode با شناسه CVE-2026-139996](high/prototype-pollution-react-router-framework-mode-cve-2026-139996-d9dc67.md)
 - [آسیب‌پذیری Reflected XSS در CVE-2026-138498؛ نسخه‌های پیش از 1.6.13.13 را بررسی کنید](high/reflected-xss-cve-2026-138498-1-6-13-13-ddf1cc.md)
 - [سرریز بافر در Skia کروم؛ نگاهی به CVE-2026-141834](high/skia-cve-2026-141834-fd7644.md)
 - [سرریز بافر مبتنی بر پشته در Solace Event Broker: CVE-2026-145737](high/solace-event-broker-cve-2026-145737-0f7e35.md)
