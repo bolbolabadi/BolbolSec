@@ -659,6 +659,7 @@ Vulnerabilities
 - [CVE-2026-141336: Stored XSS in PHP Censor Webhook Endpoint Threatens Administrator Sessions](high/cve-2026-141336-stored-xss-in-php-censor-webhook-endpoint-threat-5e28d6.md)
 - [CVE-2026-141340: dRep OS Command Injection via Crafted Genome File Names in ANImf](high/cve-2026-141340-drep-os-command-injection-via-crafted-genome-fil-5e7c76.md)
 - [CVE-2026-141428: Stored DOM-Based XSS in Essential Real Estate WordPress Plugin via property_map_address Parameter](high/cve-2026-141428-stored-dom-based-xss-in-essential-real-estate-wo-695257.md)
+- [CVE-2026-141565: Double-Free Flaw in Visual Studio Opens a Local Privilege Escalation Path](high/cve-2026-141565-double-free-flaw-in-visual-studio-opens-a-local--0ab63f.md)
 - [CVE-2026-141566: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-141566-local-privilege-escalation-via-use-after-free-in-81dedf.md)
 - [CVE-2026-141568: Local Privilege Escalation via Use-After-Free in Visual Studio](high/cve-2026-141568-local-privilege-escalation-via-use-after-free-in-80a865.md)
 - [CVE-2026-141570: Microsoft Office Use-After-Free Enables Local Privilege Elevation](high/cve-2026-141570-microsoft-office-use-after-free-enables-local-pr-d3290d.md)
