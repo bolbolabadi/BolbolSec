@@ -829,6 +829,7 @@
 - [CVE-2026-143114؛ شرایط رقابت در تایمر cgroup هسته لینوکس](high/cve-2026-143114-cgroup-19ef90.md)
 - [CVE-2026-143136: آسیب‌پذیری use-after-free در زیرسیستم GRO هسته لینوکس](high/cve-2026-143136-use-after-free-gro-c08a5b.md)
 - [CVE-2026-143138؛ ناهماهنگی سرآیند در GRO هسته Linux](high/cve-2026-143138-gro-linux-2923b3.md)
+- [CVE-2026-143148؛ تحلیل آسیب‌پذیری MPTCP در Linux kernel](high/cve-2026-143148-mptcp-linux-kernel-53b03d.md)
 - [CVE-2026-143151؛ دور زدن احراز هویت TCP در هسته لینوکس](high/cve-2026-143151-tcp-c7c251.md)
 - [CVE-2026-143158؛ ناهماهنگی هدروم در پاسخ‌های ND هسته لینوکس](high/cve-2026-143158-nd-1566f7.md)
 - [CVE-2026-143159؛ نقص use-after-free در مسیر handshake زیرسیستم SMC هسته لینوکس](high/cve-2026-143159-use-after-free-handshake-smc-eb77b3.md)
