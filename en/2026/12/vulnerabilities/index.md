@@ -1321,6 +1321,7 @@ Vulnerabilities
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
 - [CVE-2026-99822: Race Condition Allows Use-After-Free in Linux Kernel SCTP Stack](high/cve-2026-99822-race-condition-allows-use-after-free-in-linux-ker-073f8e.md)
 - [CVE-2026-99827: Linux Kernel io_uring Path Enables Local Kernel Crash](high/cve-2026-99827-linux-kernel-io-uring-path-enables-local-kernel-c-4996e5.md)
+- [CVE-2026-99835: Linux AF_PACKET TX_RING Use-After-Free Enables Local Privilege Escalation](high/cve-2026-99835-linux-af-packet-tx-ring-use-after-free-enables-lo-8953d9.md)
 - [CVE-2026-99862: Linux NTFS3 Journal Replay Flaw Enables Kernel Out-of-Bounds Access](high/cve-2026-99862-linux-ntfs3-journal-replay-flaw-enables-kernel-ou-f1fdd2.md)
 - [CVE-2026-99864: Linux hisi_femac Teardown Flaw Leaves Kernel Heap Use-After-Free Exposed](high/cve-2026-99864-linux-hisi-femac-teardown-flaw-leaves-kernel-heap-beee93.md)
 - [CVE-2026-99866: Linux Kernel AMDGPU Gang-Job Cleanup Leaks Scheduler Fences](high/cve-2026-99866-linux-kernel-amdgpu-gang-job-cleanup-leaks-schedu-839168.md)
