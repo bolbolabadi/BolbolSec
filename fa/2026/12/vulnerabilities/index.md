@@ -863,6 +863,7 @@
 - [CVE-2026-142861؛ خطر دسترسی خارج از محدوده در درایور brcmstb_dpfe](high/cve-2026-142861-brcmstb-dpfe-8936c4.md)
 - [CVE-2026-142872؛ اختلال زمانبندی هسته لینوکس در مسیر TCPv6](high/cve-2026-142872-tcpv6-fa4af8.md)
 - [CVE-2026-142910؛ تحلیل رقابت هم‌زمانی و استفاده پس از آزادسازی در ALSA PCM](high/cve-2026-142910-alsa-pcm-579a8f.md)
+- [CVE-2026-142914؛ اشاره معلق در btrfs و خطر استفاده پس از آزادسازی حافظه](high/cve-2026-142914-btrfs-56bba6.md)
 - [CVE-2026-142924: آسیب‌پذیری استفاده پس از آزادسازی در هسته لینوکس و زیرسیستم RDMA/siw](high/cve-2026-142924-rdma-siw-ff029a.md)
 - [CVE-2026-142938؛ سرریز قطعه در virtio-net هسته Linux](high/cve-2026-142938-virtio-net-linux-1a8b7d.md)
 - [CVE-2026-142957؛ اشتراک callback در درایور hid-sensor-temperature هسته Linux و خطر crash هسته](high/cve-2026-142957-callback-hid-sensor-temperature-linux-crash-f1ba60.md)
