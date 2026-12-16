@@ -1090,6 +1090,7 @@
 - [CVE-2026-150674؛ خطر تصاحب حساب در better-auth با نشانی ایمیل اکسنت‌دار](high/cve-2026-150674-better-auth-181c23.md)
 - [CVE-2026-150783؛ تزریق SQL از راه دور در itsourcecode Laundry Management System 1.0](high/cve-2026-150783-sql-itsourcecode-laundry-management-system-1-0-ee803a.md)
 - [CVE-2026-151185؛ تزریق فرمان در Vim هنگام باز‌کردن راهنمای PowerShell](high/cve-2026-151185-vim-powershell-6e6977.md)
+- [CVE-2026-151515؛ مهاجم می‌تواند با FormData، سرویس Axios را از کار بیندازد](high/cve-2026-151515-formdata-axios-34970a.md)
 - [CVE-2026-16012؛ دور زدن کنترل‌های امنیتی در ABB Ability™ Edgenius](high/cve-2026-16012-abb-ability-edgenius-684726.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
 - [CVE-2026-19690؛ خواندن فایل‌های دلخواه و نوشتن محدود در DSM](high/cve-2026-19690-dsm-e62c4b.md)
