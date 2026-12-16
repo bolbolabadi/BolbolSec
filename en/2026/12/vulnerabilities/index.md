@@ -1230,6 +1230,7 @@ Vulnerabilities
 - [CVE-2026-96426: Replay Attack on dormakaba RS-485 Access Control Bus](high/cve-2026-96426-replay-attack-on-dormakaba-rs-485-access-control--5e1b87.md)
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
 - [CVE-2026-99864: Linux hisi_femac Teardown Flaw Leaves Kernel Heap Use-After-Free Exposed](high/cve-2026-99864-linux-hisi-femac-teardown-flaw-leaves-kernel-heap-beee93.md)
+- [CVE-2026-99868: Linux AMD KFD SVM Range Splitting Causes VRAM Accounting Errors](high/cve-2026-99868-linux-amd-kfd-svm-range-splitting-causes-vram-acc-4ec815.md)
 - [CVE-2026-99889: Linux Ceph Client Xattr Parsing Flaw Corrupts Kernel Memory on 32-Bit Systems](high/cve-2026-99889-linux-ceph-client-xattr-parsing-flaw-corrupts-ker-2b5ab5.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
 - [EUVD-2026-153678: Teleport Proxy Service Memory Exhaustion Through Unbounded TDP Messages](high/euvd-2026-153678-teleport-proxy-service-memory-exhaustion-throug-fda7f5.md)
