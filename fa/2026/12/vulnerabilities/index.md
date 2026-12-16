@@ -2179,6 +2179,7 @@
 - [CVE-2026-132575؛ اجرای کد از راه دور در Microsoft Exchange Server با آسیب‌پذیری Use after free](critical/cve-2026-132575-microsoft-exchange-server-use-after-free-237cea.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-135332؛ سرریز بافر هَپ در Microsoft Defender با امکان اجرای کد از راه دور](critical/cve-2026-135332-microsoft-defender-8cbdeb.md)
+- [CVE-2026-135352؛ اجرای کد از راه شبکه در Microsoft QUIC با آسیب‌پذیری use after free](critical/cve-2026-135352-microsoft-quic-use-after-free-b35013.md)
 - [CVE-2026-135353؛ اجرای کد از راه دور با نوشتن خارج از محدوده در Windows OLE](critical/cve-2026-135353-windows-ole-75c11f.md)
 - [آسیب‌پذیری CVE-2026-135497 در روتر‌های قدیمی شیائومی؛ پیکربندی نادرستی که مهاجم را به root می‌رس‌اند](critical/cve-2026-135497-root-eb0726.md)
 - [CVE-2026-136558؛ ارتقای امتیازات در Microsoft Azure Kubernetes Service](critical/cve-2026-136558-microsoft-azure-kubernetes-service-fffe0d.md)
