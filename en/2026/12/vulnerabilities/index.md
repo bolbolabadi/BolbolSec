@@ -1103,6 +1103,7 @@ Vulnerabilities
 - [CVE-2026-146838: GNU C Library Locale Flaw Can Undermine Conversion Buffer Sizing](high/cve-2026-146838-gnu-c-library-locale-flaw-can-undermine-conversi-70fcc6.md)
 - [CVE-2026-147054: Mozilla Firefox and Thunderbird Networking Privilege Escalation](high/cve-2026-147054-mozilla-firefox-and-thunderbird-networking-privi-9e8d38.md)
 - [CVE-2026-147067: Use-After-Free in Mozilla Firefox and Thunderbird JavaScript Garbage Collector](high/cve-2026-147067-use-after-free-in-mozilla-firefox-and-thunderbir-bd9b90.md)
+- [CVE-2026-147078: Mozilla Firefox and Thunderbird Layout Use-After-Free](high/cve-2026-147078-mozilla-firefox-and-thunderbird-layout-use-after-017a27.md)
 - [CVE-2026-147083: Mozilla Firefox and Thunderbird CSS Use-After-Free](high/cve-2026-147083-mozilla-firefox-and-thunderbird-css-use-after-fr-2f6f9e.md)
 - [CVE-2026-147087: Privilege Escalation in Firefox and Thunderbird CanvasWebGL](high/cve-2026-147087-privilege-escalation-in-firefox-and-thunderbird--4a2185.md)
 - [CVE-2026-147118: Use-After-Free in Mozilla's CSS Engine Fixed Across Firefox and Thunderbird](high/cve-2026-147118-use-after-free-in-mozilla-s-css-engine-fixed-acr-dcd87c.md)
