@@ -2203,6 +2203,7 @@ Vulnerabilities
 - [CVE-2026-132566: Critical Windows Kerberos Out-of-Bounds Write Enables Remote Code Execution](critical/cve-2026-132566-critical-windows-kerberos-out-of-bounds-write-en-0c0136.md)
 - [CVE-2026-132573: Critical XSS Vulnerability Enables Spoofing in Microsoft Exchange Server](critical/cve-2026-132573-critical-xss-vulnerability-enables-spoofing-in-m-18b562.md)
 - [CVE-2026-132575: Critical Remote Code Execution Risk in Microsoft Exchange Server](critical/cve-2026-132575-critical-remote-code-execution-risk-in-microsoft-92275e.md)
+- [CVE-2026-133300: Critical Authorization Flaw in Azure Center for SAP Solutions Enables Remote Code Execution](critical/cve-2026-133300-critical-authorization-flaw-in-azure-center-for--3fff01.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-135332: Critical Heap-Based Buffer Overflow in Microsoft Defender Enables Unauthenticated Remote Code Execution](critical/cve-2026-135332-critical-heap-based-buffer-overflow-in-microsoft-406f9f.md)
 - [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
