@@ -16,6 +16,7 @@ Vulnerabilities
 - [CVE-2026-102498: FreeIPA VLV ACI Flaw Could Enable Unauthenticated Administrator Takeover](high/cve-2026-102498-freeipa-vlv-aci-flaw-could-enable-unauthenticate-0a35dc.md)
 - [CVE-2026-104156: Android Bluetooth Bonding Can Bypass User Consent](high/cve-2026-104156-android-bluetooth-bonding-can-bypass-user-consen-977c9a.md)
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
+- [CVE-2026-105730: Local Privilege Escalation Vulnerability in Windows Subsystem for Linux](high/cve-2026-105730-local-privilege-escalation-vulnerability-in-wind-7bac9e.md)
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
 - [CVE-2026-106481: Wavefront Plugin Resource Proxy Exposes Arbitrary GET Requests to Configured Instance](high/cve-2026-106481-wavefront-plugin-resource-proxy-exposes-arbitrar-1aa297.md)
 - [CVE-2026-108043: OpenVPN Client Option Injection Enables User-Level Code Execution](high/cve-2026-108043-openvpn-client-option-injection-enables-user-lev-9de6f4.md)
