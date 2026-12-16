@@ -1157,6 +1157,7 @@ Vulnerabilities
 - [CVE-2026-28629: Android 17.0 BluetoothPairingReceiver Flaw Enables Local Privilege Escalation Without User Interaction](high/cve-2026-28629-android-17-0-bluetoothpairingreceiver-flaw-enable-2c51d8.md)
 - [CVE-2026-28670 — Local Privilege Escalation via Repeated Confused-Deputy Permission Bypass](high/cve-2026-28670-local-privilege-escalation-via-repeated-confused--29e2d5.md)
 - [CVE-2026-40932: Persistent Denial of Service in EVerest OCPP 2.0.1 Charging Profiles](high/cve-2026-40932-persistent-denial-of-service-in-everest-ocpp-2-0--35320f.md)
+- [CVE-2026-41867: Salt virtualenv flaws enable authenticated arbitrary code execution](high/cve-2026-41867-salt-virtualenv-flaws-enable-authenticated-arbitr-994c42.md)
 - [CVE-2026-45530: Local Privilege Escalation via Improper Manifest Validation](high/cve-2026-45530-local-privilege-escalation-via-improper-manifest--2d6244.md)
 - [CVE-2026-45590: Privilege Escalation via Unsafe Deserialization in Microsoft Identity Manager](high/cve-2026-45590-privilege-escalation-via-unsafe-deserialization-i-107d03.md)
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
