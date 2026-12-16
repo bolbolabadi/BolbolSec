@@ -1251,6 +1251,7 @@ Vulnerabilities
 - [CVE-2026-99866: Linux Kernel AMDGPU Gang-Job Cleanup Leaks Scheduler Fences](high/cve-2026-99866-linux-kernel-amdgpu-gang-job-cleanup-leaks-schedu-839168.md)
 - [CVE-2026-99868: Linux AMD KFD SVM Range Splitting Causes VRAM Accounting Errors](high/cve-2026-99868-linux-amd-kfd-svm-range-splitting-causes-vram-acc-4ec815.md)
 - [CVE-2026-99889: Linux Ceph Client Xattr Parsing Flaw Corrupts Kernel Memory on 32-Bit Systems](high/cve-2026-99889-linux-ceph-client-xattr-parsing-flaw-corrupts-ker-2b5ab5.md)
+- [CVE-2026-99896: Linux Ceph Client 32-Bit Readdir Overflow Enables Kernel Out-of-Bounds Writes](high/cve-2026-99896-linux-ceph-client-32-bit-readdir-overflow-enables-9e4446.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
 - [EUVD-2026-153678: Teleport Proxy Service Memory Exhaustion Through Unbounded TDP Messages](high/euvd-2026-153678-teleport-proxy-service-memory-exhaustion-throug-fda7f5.md)
 - [EUVD-2026-154717: Publicly Exploitable Stack Overflow Reported in BlackVue K970X Plus 1.003](high/euvd-2026-154717-publicly-exploitable-stack-overflow-reported-in-d1a18b.md)
