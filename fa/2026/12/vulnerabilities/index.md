@@ -1108,6 +1108,7 @@
 - [CVE-2026-147083: آسیب‌پذیری use-after-free در موتور CSS مرورگر‌های Mozilla](high/cve-2026-147083-use-after-free-css-mozilla-f54fe8.md)
 - [CVE-2026-147086؛ خطر استفاده پس از آزادسازی در مؤلفه HTTP مرورگر Firefox و Thunderbird](high/cve-2026-147086-http-firefox-thunderbird-30cefb.md)
 - [CVE-2026-147090: ارتقای امتیازات در مؤلفه صفحه تب جدید Firefox و Thunderbird](high/cve-2026-147090-firefox-thunderbird-fd16ce.md)
+- [CVE-2026-147116؛ آسیب‌پذیری استفاده پس از آزادسازی در موتور JavaScript محصولات Mozilla](high/cve-2026-147116-javascript-mozilla-c6e67b.md)
 - [CVE-2026-147269؛ دور زدن سقف تصویر و انکار سرویس در InternLM LMDeploy](high/cve-2026-147269-internlm-lmdeploy-27030d.md)
 - [آسیب‌پذیری CVE-2026-147279 در Atom: دور زدن کنترل دسترسی در Custom Components API](high/cve-2026-147279-atom-custom-components-api-7cc4e3.md)
 - [CVE-2026-147320؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در WP Event Aggregator](high/cve-2026-147320-wp-event-aggregator-96ee7e.md)
