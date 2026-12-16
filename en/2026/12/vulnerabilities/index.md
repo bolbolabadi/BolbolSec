@@ -652,6 +652,7 @@ Vulnerabilities
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
 - [CVE-2026-139149: Linux NVMe-oF RDMA Queue-Binding Flaw Enables Resource Exhaustion](high/cve-2026-139149-linux-nvme-of-rdma-queue-binding-flaw-enables-re-50e314.md)
 - [CVE-2026-139339: Linux Panthor GPU Driver Flaw Leaves Stale Page Tables Active](high/cve-2026-139339-linux-panthor-gpu-driver-flaw-leaves-stale-page--fd7edc.md)
+- [CVE-2026-139359: Linux kernel RDMA/rxe use-after-free lets unprivileged users corrupt kernel memory via QP destruction](high/cve-2026-139359-linux-kernel-rdma-rxe-use-after-free-lets-unpriv-a3804b.md)
 - [CVE-2026-139630: Linux Kernel accel/amdxdna Use-After-Free Exposes a Local Kernel Attack Surface](high/cve-2026-139630-linux-kernel-accel-amdxdna-use-after-free-expose-ead657.md)
 - [CVE-2026-139739: Race Condition in Linux Kernel ath11k Wi-Fi Driver Can Trigger Kernel Panics](high/cve-2026-139739-race-condition-in-linux-kernel-ath11k-wi-fi-driv-ce5670.md)
 - [CVE-2026-139770: Linux DLM Recovery Flaw Enables Out-of-Bounds Reads](high/cve-2026-139770-linux-dlm-recovery-flaw-enables-out-of-bounds-re-93f902.md)
