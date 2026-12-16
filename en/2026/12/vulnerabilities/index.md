@@ -697,6 +697,7 @@ Vulnerabilities
 - [CVE-2026-139947: Heap Buffer Overflow in 7-Zip and p7zip qcow2 Handler via Integer Underflow](high/cve-2026-139947-heap-buffer-overflow-in-7-zip-and-p7zip-qcow2-ha-23a640.md)
 - [CVE-2026-139989: Jinja2 Template Injection Enables RCE in languagemodels 1.0.0](high/cve-2026-139989-jinja2-template-injection-enables-rce-in-languag-74a2f5.md)
 - [CVE-2026-139995: React Router Server-Side Route Discovery Denial of Service](high/cve-2026-139995-react-router-server-side-route-discovery-denial--96168c.md)
+- [CVE-2026-139996: Prototype Pollution in React Router Deserialization](high/cve-2026-139996-prototype-pollution-in-react-router-deserializat-9d0a24.md)
 - [CVE-2026-139998: React Router Polynomial-Time ReDoS Enables Remote Denial of Service](high/cve-2026-139998-react-router-polynomial-time-redos-enables-remot-b67653.md)
 - [CVE-2026-140002 and CVE-2026-140015: websocket-driver Memory Exhaustion Enables Remote Denial of Service](high/cve-2026-140002-and-cve-2026-140015-websocket-driver-memory-exha-602149.md)
 - [CVE-2026-140003: websocket-driver draft76 handshake flaw enables remote denial of service](high/cve-2026-140003-websocket-driver-draft76-handshake-flaw-enables--683c12.md)
