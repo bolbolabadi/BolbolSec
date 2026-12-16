@@ -52,6 +52,7 @@
 - [CVE-2026-118062: آسیب‌پذیری پیمایش مسیر نسبی در Kibana و خطر حذف غیرمجاز منابع سازمانی](high/cve-2026-118062-kibana-cec779.md)
 - [CVE-2026-118155؛ ارتقای امتیازات در Microsoft Exchange Server با امتیاز CVSS 8.8](high/cve-2026-118155-microsoft-exchange-server-cvss-8-8-f4b14f.md)
 - [CVE-2026-118284 — نقص استفاده پس از آزادسازی حافظه در Windows Hyper-V](high/cve-2026-118284-windows-hyper-v-59e819.md)
+- [CVE-2026-119026 در Apache Camel OAuth؛ عبور از کنترل مخاطب توکن](high/cve-2026-119026-apache-camel-oauth-2b076f.md)
 - [CVE-2026-119101 در runc؛ خطر شکستن جداسازی کانتینر هنگام checkpoint/restore](high/cve-2026-119101-runc-checkpoint-restore-2f5b06.md)
 - [CVE-2026-119355؛ افشای اطلاعات حساس در IBM Concert بر اثر رمزنگاری ضعیف](high/cve-2026-119355-ibm-concert-9f70a2.md)
 - [CVE-2026-119973؛ اجرای کد محلی در Windows Hyper-V با استفاده پس از آزادسازی](high/cve-2026-119973-windows-hyper-v-d0d2af.md)
