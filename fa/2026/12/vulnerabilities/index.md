@@ -508,6 +508,7 @@
 - [CVE-2026-133509؛ نوشتن خارج از محدوده در Acrobat for Edge و خطر اجرای کد دلخواه](high/cve-2026-133509-acrobat-for-edge-353463.md)
 - [CVE-2026-133638 در Apache Struts؛ ضعف CSRF در ترکیب Execute and Wait](high/cve-2026-133638-apache-struts-csrf-execute-and-wait-eb58ad.md)
 - [CVE-2026-133732؛ تزریق Expression Language در Apache OFBiz و خطر اجرای کد از راه دور](high/cve-2026-133732-expression-language-apache-ofbiz-33fd8f.md)
+- [CVE-2026-134000: تزریق کد در MLflow Spark و خطر اجرای کد از راه دور](high/cve-2026-134000-mlflow-spark-70ba8a.md)
 - [CVE-2026-134071: آسیب‌پذیری تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134071-sql-microsoft-sql-server-6eccd3.md)
 - [CVE-2026-134071: آسیب‌پذیری تزریق SQL در Microsoft SQL Server](high/cve-2026-134071-sql-microsoft-sql-server-e2c6df.md)
 - [آسیب‌پذیری CVE-2026-134076 در Microsoft SQL Server؛ سرریز بافر مبتنی بر Heap و خطر اجرای کد](high/cve-2026-134076-microsoft-sql-server-heap-47ba8a.md)
