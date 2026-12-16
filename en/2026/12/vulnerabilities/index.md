@@ -2266,6 +2266,7 @@ Vulnerabilities
 - [CVE-2026-146629: Critical Unauthenticated Privilege Escalation in Nav Menu Manager for WordPress](critical/cve-2026-146629-critical-unauthenticated-privilege-escalation-in-324572.md)
 - [CVE-2026-147870: Chrome Images Use-After-Free Can Enable Sandbox Escape](critical/cve-2026-147870-chrome-images-use-after-free-can-enable-sandbox--d71415.md)
 - [CVE-2026-147890: Use-After-Free in Google Chrome USB Component Enables Out-of-Sandbox Code Execution](critical/cve-2026-147890-use-after-free-in-google-chrome-usb-component-en-24edca.md)
+- [CVE-2026-147896: Use-After-Free in Google Chrome Media Enables Remote Sandbox Escape](critical/cve-2026-147896-use-after-free-in-google-chrome-media-enables-re-b60a9d.md)
 - [CVE-2026-147950: Use-After-Free in Google Chrome Extensions Enables Sandbox Escape](critical/cve-2026-147950-use-after-free-in-google-chrome-extensions-enabl-495096.md)
 - [CVE-2026-147987: ANGLE Memory Corruption in Chrome Enables Sandbox Escape via Crafted HTML Page](critical/cve-2026-147987-angle-memory-corruption-in-chrome-enables-sandbo-0a9c5e.md)
 - [CVE-2026-148083: Chrome Core Use-After-Free Enables Sandbox Escape via Crafted HTML](critical/cve-2026-148083-chrome-core-use-after-free-enables-sandbox-escap-374191.md)
