@@ -2121,6 +2121,7 @@
 - [CVE-2026-99973؛ نشت منابع در مسیر حذف endpoint PCIe مبتنی بر Qualcomm در هسته Linux](informational/cve-2026-99973-endpoint-pcie-qualcomm-linux-6e86b2.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [منفعت مشروع زیر ذره‌بین EDPB: راهنمای جدید و کاربرد آن برای سازمان‌ها](informational/edpb-31a1f5.md)
+- [بررسی اکسپلویت محلی ek99235 برای گرفتن root در Android 13](informational/ek99235-root-android-13-6dd856.md)
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
 - [EUVD-2026-153690؛ بررسی ریسک اجرای کد از راه دور در Spring Tools](informational/euvd-2026-153690-spring-tools-d1bd81.md)
 - [FBI Countershift؛ آمادگی برای مهاجمانی که در کمتر از سه ساعت دسترسی می‌گیرند](informational/fbi-countershift-7ad050.md)
