@@ -643,6 +643,7 @@ Vulnerabilities
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
 - [CVE-2026-139149: Linux NVMe-oF RDMA Queue-Binding Flaw Enables Resource Exhaustion](high/cve-2026-139149-linux-nvme-of-rdma-queue-binding-flaw-enables-re-50e314.md)
 - [CVE-2026-139339: Linux Panthor GPU Driver Flaw Leaves Stale Page Tables Active](high/cve-2026-139339-linux-panthor-gpu-driver-flaw-leaves-stale-page--fd7edc.md)
+- [CVE-2026-139739: Race Condition in Linux Kernel ath11k Wi-Fi Driver Can Trigger Kernel Panics](high/cve-2026-139739-race-condition-in-linux-kernel-ath11k-wi-fi-driv-ce5670.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-139872: Armatiek XSLWeb Path Traversal Can Enable Remote Code Execution](high/cve-2026-139872-armatiek-xslweb-path-traversal-can-enable-remote-3b4d52.md)
 - [CVE-2026-139877: SQL Injection in mysql2 Under NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-injection-in-mysql2-under-no-backslash-escap-253131.md)
