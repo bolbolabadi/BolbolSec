@@ -2049,6 +2049,7 @@
 - [CVE-2026-125570؛ خطر اجرای کد از راه دور در OpenSSH for Windows](critical/cve-2026-125570-openssh-for-windows-fa341e.md)
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-126260؛ جعل درخواست سمت سرور در FortiAnalyzer و FortiManager](critical/cve-2026-126260-fortianalyzer-fortimanager-eaa332.md)
+- [CVE-2026-127470؛ آسیب‌پذیری بحرانی Oracle Forms و خطر در اختیار گرفتن سرویس](critical/cve-2026-127470-oracle-forms-977557.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
 - [CVE-2026-130196؛ سریال‌زدایی خطرناک در Microsoft Office SharePoint](critical/cve-2026-130196-microsoft-office-sharepoint-ea97fb.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
