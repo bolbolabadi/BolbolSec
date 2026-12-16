@@ -2174,6 +2174,7 @@ Vulnerabilities
 - [CVE-2026-90958: FreeIPA SMB/NTLM Authentication Bypasses Account Lockout](critical/cve-2026-90958-freeipa-smb-ntlm-authentication-bypasses-account--1a4936.md)
 - [CVE-2026-91728: Integer Overflow in Google Chrome V8 Enables Sandboxed Code Execution](critical/cve-2026-91728-integer-overflow-in-google-chrome-v8-enables-sand-7a9998.md)
 - [CVE-2026-93648: Stored XSS in Zimbra Classic Web Client Lets Unauthenticated Senders Hijack Mailbox Sessions](critical/cve-2026-93648-stored-xss-in-zimbra-classic-web-client-lets-unau-9d853d.md)
+- [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [Faye websocket-driver vulnerabilities expose WebSocket servers to message duplication and crashes](critical/faye-websocket-driver-vulnerabilities-expose-websocket-servers-t-928e2a.md)
 - [Two Critical Database Flaws: CouchDB Role Escalation and OrientDB Server-Side Code Execution](critical/two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897.md)
 - [Two Sibling Flaws in Bahmni Core Expose Patient Data and File System to Attack](critical/two-sibling-flaws-in-bahmni-core-expose-patient-data-and-file-sy-130128.md)
