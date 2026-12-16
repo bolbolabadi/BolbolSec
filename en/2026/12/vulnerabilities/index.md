@@ -1203,6 +1203,7 @@ Vulnerabilities
 - [CVE-2026-66128: Spoofed Powerline Management Messages Can Disrupt Network Availability](high/cve-2026-66128-spoofed-powerline-management-messages-can-disrupt-a42f03.md)
 - [CVE-2026-66131: Use-After-Free in DNS-Resolved Address Handling During Socket Connect](high/cve-2026-66131-use-after-free-in-dns-resolved-address-handling-d-8079bb.md)
 - [CVE-2026-66136: PMIC driver block-read IOCTL flaw permits out-of-bounds memory reads](high/cve-2026-66136-pmic-driver-block-read-ioctl-flaw-permits-out-of--1fbe25.md)
+- [CVE-2026-67634: Heap Overflow Enables Authenticated Remote Code Execution in Microsoft SQL Server](high/cve-2026-67634-heap-overflow-enables-authenticated-remote-code-e-b11c3e.md)
 - [CVE-2026-68602: Race Condition in WLAN Subsystem Enables Local Privilege Escalation](high/cve-2026-68602-race-condition-in-wlan-subsystem-enables-local-pr-faded5.md)
 - [CVE-2026-68609: Local Privilege Escalation via Out-of-Bounds Write in wlan](high/cve-2026-68609-local-privilege-escalation-via-out-of-bounds-writ-153c00.md)
 - [CVE-2026-68612: Out-of-Bounds Write in Modem Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68612-out-of-bounds-write-in-modem-enables-remote-privi-536e65.md)
