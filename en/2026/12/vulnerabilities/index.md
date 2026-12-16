@@ -2168,6 +2168,7 @@ Vulnerabilities
 - [FBI Countershift: A 90-Day National Campaign Built Around Six Threat Shifts](informational/fbi-countershift-a-90-day-national-campaign-built-around-six-thr-be85b1.md)
 - [FFmpeg 8.0.x HLS Playlist Parser Denial-of-Service Vulnerability (OSV DHI-ZU2T-NRXE-4OIG-QFVD)](informational/ffmpeg-8-0-x-hls-playlist-parser-denial-of-service-vulnerability-089442.md)
 - [FileWatchTower (FWT): Sysmon-Based File Analysis for Windows Security Teams](informational/filewatchtower-fwt-sysmon-based-file-analysis-for-windows-securi-84598b.md)
+- [Form.io 2FA Bypass via Password Reset JWT Token Reuse](informational/form-io-2fa-bypass-via-password-reset-jwt-token-reuse-18bf07.md)
 - [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
 - [Hidden File Attachments in xdg-email Create a Local Information-Disclosure Risk](informational/hidden-file-attachments-in-xdg-email-create-a-local-information--73d852.md)
