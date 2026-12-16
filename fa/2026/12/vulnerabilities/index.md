@@ -363,6 +363,7 @@
 - [CVE-2026-128284؛ سرریز بافر در Windows Resource Manager با امکان ارتقای سطح دسترسی](high/cve-2026-128284-windows-resource-manager-d5c113.md)
 - [CVE-2026-128292: ارتقای امتیازات محلی از راه استفاده پس از آزادسازی در Kernel Transaction Manager](high/cve-2026-128292-kernel-transaction-manager-0cedf9.md)
 - [CVE-2026-128303: رقابت TOCTOU در Windows Common Log File System Driver](high/cve-2026-128303-toctou-windows-common-log-file-system-driver-1b041e.md)
+- [CVE-2026-128304؛ خطر اجرای کد از راه دور در Windows Fax and Scan Service](high/cve-2026-128304-windows-fax-and-scan-service-2938cd.md)
 - [CVE-2026-128307؛ بررسی سرریز بافر در Windows Distributed File System](high/cve-2026-128307-windows-distributed-file-system-a443cb.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129191؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-129191-microsoft-office-word-820ff9.md)
