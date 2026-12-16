@@ -918,6 +918,7 @@ Vulnerabilities
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
+- [CVE-2026-142801: Linux DRM MSM Use-After-Free in with_vm_locks()](high/cve-2026-142801-linux-drm-msm-use-after-free-in-with-vm-locks-954ee7.md)
 - [CVE-2026-142830: Linux Kernel NTFS $MFT Extension Flaw Causes Use-After-Free](high/cve-2026-142830-linux-kernel-ntfs-mft-extension-flaw-causes-use--62bdeb.md)
 - [CVE-2026-142850: Out-of-Bounds Kernel Write via Missing Bounds Check in Linux Kernel's crypto: nx Decompress Routine](high/cve-2026-142850-out-of-bounds-kernel-write-via-missing-bounds-ch-835b65.md)
 - [CVE-2026-142861: Linux Broadcom STB DPFE Driver Out-of-Bounds Access](high/cve-2026-142861-linux-broadcom-stb-dpfe-driver-out-of-bounds-acc-5fe75e.md)
