@@ -1166,6 +1166,7 @@
 - [CVE-2026-59054؛ خطای منطق در کنترل لمس نامطمئن و خطر ارتقای امتیازات محلی](high/cve-2026-59054-3b1a80.md)
 - [CVE-2026-59055؛ دور زدن جداسازی Private Compute Core در Android](high/cve-2026-59055-private-compute-core-android-a35ee4.md)
 - [سرکوب خاموش پیام‌های اضطراری در CVE-2026-59062](high/cve-2026-59062-db52a1.md)
+- [CVE-2026-59325: باگ تأیید امضای GPG در VMware SALT و خطر نصب بسته‌های جعلی روی Minion ها](high/cve-2026-59325-gpg-vmware-salt-minion-fa6bda.md)
 - [CVE-2026-59333؛ دور زدن کنترل دسترسی IP در Spring Security](high/cve-2026-59333-ip-spring-security-67a367.md)
 - [CVE-2026-59374؛ دور زدن محدودیت‌های DataBinder در Spring Framework](high/cve-2026-59374-databinder-spring-framework-a46c0e.md)
 - [CVE-2026-59378: دور زدن احراز هویت در Spring Boot Jersey با Actuator](high/cve-2026-59378-spring-boot-jersey-actuator-1960c3.md)
