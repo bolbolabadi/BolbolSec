@@ -1077,6 +1077,7 @@
 - [آسیب‌پذیری CVE-2026-145371 در Istio: یک ServiceEntry ساده، کنترل‌پلن را از کار می‌اندازد](high/cve-2026-145371-istio-serviceentry-7a3b0f.md)
 - [CVE-2026-145372؛ اختلال سراسری در کنترلر Istio با دسترسی محدود Kubernetes](high/cve-2026-145372-istio-kubernetes-70219b.md)
 - [CVE-2026-145396؛ سرریز عدد صحیح و دور زدن حفاظت‌های حافظه کرنل در HomeView](high/cve-2026-145396-homeview-184ff5.md)
+- [CVE-2026-145397: نوشتن خارج از محدوده حافظه در موتور وب اپل](high/cve-2026-145397-082514.md)
 - [CVE-2026-145441: آسیب‌پذیری نوشتن خارج از محدوده در چند محصول اپل و HomeView](high/cve-2026-145441-homeview-8f549a.md)
 - [CVE-2026-145572؛ تزریق قالب سمت سرور در Formie برای Craft CMS](high/cve-2026-145572-formie-craft-cms-f161fa.md)
 - [CVE-2026-145649؛ خطر تصاحب حساب در JeecgBoot با حدس کد بازنشانی پیامکی](high/cve-2026-145649-jeecgboot-f563ad.md)
