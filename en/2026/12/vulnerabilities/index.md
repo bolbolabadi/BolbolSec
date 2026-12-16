@@ -1203,6 +1203,7 @@ Vulnerabilities
 - [CVE-2026-149508: High-Severity ZIP Parsing Flaw in Astral uv Enables Hidden Code in Installed Packages](high/cve-2026-149508-high-severity-zip-parsing-flaw-in-astral-uv-enab-46ae3b.md)
 - [CVE-2026-149552: tmuxinator Command Injection via Unescaped pane_current_path in Generated cd Commands](high/cve-2026-149552-tmuxinator-command-injection-via-unescaped-pane--7045c0.md)
 - [CVE-2026-149676: dnsmasq 2.93 DNSSEC TCP Race Condition Enables Memory Corruption](high/cve-2026-149676-dnsmasq-2-93-dnssec-tcp-race-condition-enables-m-998097.md)
+- [CVE-2026-149759: Heap Out-of-Bounds Write in Evince DVI PK Font Parser](high/cve-2026-149759-heap-out-of-bounds-write-in-evince-dvi-pk-font-p-be3496.md)
 - [CVE-2026-149830: Uncontrolled Search Path in Kima Results Loader Enables Code Execution via Crafted Archives](high/cve-2026-149830-uncontrolled-search-path-in-kima-results-loader--111440.md)
 - [CVE-2026-149833: Prompt Injection Bypasses gptme Shell Tool Auto-Approval](high/cve-2026-149833-prompt-injection-bypasses-gptme-shell-tool-auto--562d14.md)
 - [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
