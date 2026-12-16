@@ -530,6 +530,7 @@ Vulnerabilities
 - [CVE-2026-133387: SQL Server Integer Overflow Enables Remote Code Execution](high/cve-2026-133387-sql-server-integer-overflow-enables-remote-code--1077c0.md)
 - [CVE-2026-133392: Integer Overflow in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-133392-integer-overflow-in-microsoft-sql-server-enables-b076bf.md)
 - [CVE-2026-133401: Conditional SQL Injection in Bit Integrations WordPress Plugin (≤2.11.1) Tied to Specific Contact Form 7 Versions](high/cve-2026-133401-conditional-sql-injection-in-bit-integrations-wo-b5aba0.md)
+- [CVE-2026-133442: Hibernate ORM SQL Injection Puts Backend Databases at Risk](high/cve-2026-133442-hibernate-orm-sql-injection-puts-backend-databas-727708.md)
 - [CVE-2026-133508: High-Severity Out-of-Bounds Write in Adobe Acrobat for Edge](high/cve-2026-133508-high-severity-out-of-bounds-write-in-adobe-acrob-a5012b.md)
 - [CVE-2026-133509: Out-of-Bounds Write in Adobe Acrobat for Edge Enables Arbitrary Code Execution](high/cve-2026-133509-out-of-bounds-write-in-adobe-acrobat-for-edge-en-f04db8.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
