@@ -50,6 +50,7 @@ Vulnerabilities
 - [CVE-2026-116713: Windows Hyper-V Local Privilege Escalation via Null Pointer Dereference](high/cve-2026-116713-windows-hyper-v-local-privilege-escalation-via-n-6c11d2.md)
 - [CVE-2026-11705: Crafted Packets Can Modify System Data on Arista EOS Devices](high/cve-2026-11705-crafted-packets-can-modify-system-data-on-arista--89ab7d.md)
 - [CVE-2026-118062: Kibana Fleet Download Source Path Traversal Lets Low-Privileged Users Trigger Unauthorized Workspace Deletion](high/cve-2026-118062-kibana-fleet-download-source-path-traversal-lets-133acf.md)
+- [CVE-2026-119026: Apache Camel camel-oauth Improper Authentication Allows Cross-Client Token Replay](high/cve-2026-119026-apache-camel-camel-oauth-improper-authentication-b2c356.md)
 - [CVE-2026-119101: runc Checkpoint/Restore Flaw Can Break Container Isolation](high/cve-2026-119101-runc-checkpoint-restore-flaw-can-break-container-1c74d1.md)
 - [CVE-2026-119355: Weak Cryptography in IBM Concert 1.0–3.0.1.1 Opens Door to Remote Information Disclosure](high/cve-2026-119355-weak-cryptography-in-ibm-concert-1-0-3-0-1-1-ope-66b932.md)
 - [CVE-2026-120601: High-Severity Command Execution Flaw in IBM Langflow OSS](high/cve-2026-120601-high-severity-command-execution-flaw-in-ibm-lang-91b883.md)
