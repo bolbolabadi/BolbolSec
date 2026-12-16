@@ -1237,6 +1237,7 @@ Vulnerabilities
 - [CVE-2026-96170: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-96170-heap-based-buffer-overflow-in-microsoft-graphics--b08ea7.md)
 - [CVE-2026-96426: Replay Attack on dormakaba RS-485 Access Control Bus](high/cve-2026-96426-replay-attack-on-dormakaba-rs-485-access-control--5e1b87.md)
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
+- [CVE-2026-99822: Race Condition Allows Use-After-Free in Linux Kernel SCTP Stack](high/cve-2026-99822-race-condition-allows-use-after-free-in-linux-ker-073f8e.md)
 - [CVE-2026-99864: Linux hisi_femac Teardown Flaw Leaves Kernel Heap Use-After-Free Exposed](high/cve-2026-99864-linux-hisi-femac-teardown-flaw-leaves-kernel-heap-beee93.md)
 - [CVE-2026-99868: Linux AMD KFD SVM Range Splitting Causes VRAM Accounting Errors](high/cve-2026-99868-linux-amd-kfd-svm-range-splitting-causes-vram-acc-4ec815.md)
 - [CVE-2026-99889: Linux Ceph Client Xattr Parsing Flaw Corrupts Kernel Memory on 32-Bit Systems](high/cve-2026-99889-linux-ceph-client-xattr-parsing-flaw-corrupts-ker-2b5ab5.md)
