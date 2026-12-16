@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2024-7532: Critical ANGLE Memory-Safety Flaw Exploited Through Crafted Web Pages](high/cve-2024-7532-critical-angle-memory-safety-flaw-exploited-throug-36e8e3.md)
 - [CVE-2025-10502: Heap Buffer Overflow in ANGLE Patched in Google Chrome 140.0.7339.185](high/cve-2025-10502-heap-buffer-overflow-in-angle-patched-in-google-c-2795ed.md)
 - [CVE-2026-100032: Alpha Linux TLB Shootdown Flaw Can Leave Stale Translations](high/cve-2026-100032-alpha-linux-tlb-shootdown-flaw-can-leave-stale-t-274864.md)
+- [CVE-2026-100034: Linux Kernel Alpha TLB Invalidation Flaw Leaves Stale Translations](high/cve-2026-100034-linux-kernel-alpha-tlb-invalidation-flaw-leaves--6cc4f9.md)
 - [CVE-2026-100037: A Stale-Translation Bug in the Linux Kernel's Alpha TLB Flush Path](high/cve-2026-100037-a-stale-translation-bug-in-the-linux-kernel-s-al-3d0159.md)
 - [CVE-2026-100098: Linux nvmet ZNS Reports Can Disclose Stale Kernel Memory](high/cve-2026-100098-linux-nvmet-zns-reports-can-disclose-stale-kerne-1c799f.md)
 - [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
