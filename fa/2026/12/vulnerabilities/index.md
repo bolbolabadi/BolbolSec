@@ -116,6 +116,7 @@
 - [CVE-2026-122573؛ سرریز بافر heap در Windows Imaging Component و مسیر ارتقای امتیازات محلی](high/cve-2026-122573-heap-windows-imaging-component-751936.md)
 - [CVE-2026-122580؛ سرریز بافر heap در Windows GDI و خطر ارتقای امتیازات محلی](high/cve-2026-122580-heap-windows-gdi-a1b368.md)
 - [CVE-2026-122585؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows MIDI Service Module](high/cve-2026-122585-windows-midi-service-module-9b384d.md)
+- [CVE-2026-122588 — آسیب‌پذیری Use-After-Free در ماژول سرویس MIDI ویندوز](high/cve-2026-122588-use-after-free-midi-f44ad3.md)
 - [CVE-2026-122589؛ سرریز بافر در Windows Fast FAT Driver با امکان ارتقای امتیازات محلی](high/cve-2026-122589-windows-fast-fat-driver-842919.md)
 - [CVE-2026-122590؛ خطای use after free در Winlogon و خطر ارتقای امتیازات محلی](high/cve-2026-122590-use-after-free-winlogon-0ce1c0.md)
 - [CVE-2026-122591؛ مسیر محلی ارتقای امتیازات در Windows exFAT](high/cve-2026-122591-windows-exfat-dc6525.md)
