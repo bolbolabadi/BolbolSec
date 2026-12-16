@@ -236,6 +236,7 @@ Vulnerabilities
 - [CVE-2026-124202: Heap Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-124202-heap-overflow-in-windows-fast-fat-driver-enables-dd9f86.md)
 - [CVE-2026-124203: Local Privilege Escalation via Windows Management Instrumentation](high/cve-2026-124203-local-privilege-escalation-via-windows-managemen-8a722e.md)
 - [CVE-2026-124208: Network-Based Heap Overflow in Microsoft Office Excel](high/cve-2026-124208-network-based-heap-overflow-in-microsoft-office--cdd9f2.md)
+- [CVE-2026-124232: Code-Injection Vulnerability Raises SharePoint Compromise Risk](high/cve-2026-124232-code-injection-vulnerability-raises-sharepoint-c-2a6c6e.md)
 - [CVE-2026-124234: Heap-Based Buffer Overflow in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-124234-heap-based-buffer-overflow-in-microsoft-sql-serv-d34d18.md)
 - [CVE-2026-124238: SQL Server SQL Injection Enables Authenticated Privilege Escalation](high/cve-2026-124238-sql-server-sql-injection-enables-authenticated-p-ac1abb.md)
 - [CVE-2026-124240: Use-After-Free in Microsoft SQL Server Enables Code Execution by Authenticated Attackers](high/cve-2026-124240-use-after-free-in-microsoft-sql-server-enables-c-855c69.md)
