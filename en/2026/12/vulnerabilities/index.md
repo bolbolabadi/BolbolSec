@@ -89,6 +89,7 @@ Vulnerabilities
 - [CVE-2026-122566: Heap Overflow in Windows exFAT Driver Enables Local Privilege Escalation](high/cve-2026-122566-heap-overflow-in-windows-exfat-driver-enables-lo-cf8df6.md)
 - [CVE-2026-122572: Windows GDI Race Condition Enables Local Privilege Escalation](high/cve-2026-122572-windows-gdi-race-condition-enables-local-privile-58a3ba.md)
 - [CVE-2026-122573: Heap-Based Buffer Overflow in Windows Imaging Component Enables Local Privilege Escalation](high/cve-2026-122573-heap-based-buffer-overflow-in-windows-imaging-co-61815d.md)
+- [CVE-2026-122577: High-Severity Local Privilege Escalation in Windows Services and Controller App](high/cve-2026-122577-high-severity-local-privilege-escalation-in-wind-ba94a5.md)
 - [CVE-2026-122580: Heap-Based Buffer Overflow in Windows GDI Enables Local Privilege Escalation](high/cve-2026-122580-heap-based-buffer-overflow-in-windows-gdi-enable-56b686.md)
 - [CVE-2026-122585: Local Privilege Escalation via Windows MIDI Service Module Use-After-Free](high/cve-2026-122585-local-privilege-escalation-via-windows-midi-serv-e00a35.md)
 - [CVE-2026-122589: Heap-Based Buffer Overflow in Windows Fast FAT Driver Enables Local Privilege Escalation](high/cve-2026-122589-heap-based-buffer-overflow-in-windows-fast-fat-d-6adb65.md)
