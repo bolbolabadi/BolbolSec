@@ -53,6 +53,7 @@ Vulnerabilities
 - [CVE-2026-120652: Lenovo Authentication Flaw Could Enable Elevated Code Execution](high/cve-2026-120652-lenovo-authentication-flaw-could-enable-elevated-0d8587.md)
 - [CVE-2026-120667: OpenSSL Heap Overflow in Oversized DER Re-Encoding](high/cve-2026-120667-openssl-heap-overflow-in-oversized-der-re-encodi-172932.md)
 - [CVE-2026-120972: Samba SMB Reauthentication Binds Victim Identity to Attacker Session on Red Hat Enterprise Linux 10](high/cve-2026-120972-samba-smb-reauthentication-binds-victim-identity-3d69e6.md)
+- [CVE-2026-121274: Adobe Experience Manager Forms JEE CSRF Vulnerability Enables Privilege Escalation](high/cve-2026-121274-adobe-experience-manager-forms-jee-csrf-vulnerab-85cc4a.md)
 - [CVE-2026-121315: Heap Buffer Overflow in Adobe Illustrator Could Enable Code Execution](high/cve-2026-121315-heap-buffer-overflow-in-adobe-illustrator-could--273c45.md)
 - [CVE-2026-121325: Adobe Illustrator Out-of-Bounds Write Enables Malicious File Code Execution](high/cve-2026-121325-adobe-illustrator-out-of-bounds-write-enables-ma-168ec6.md)
 - [CVE-2026-121327: Adobe Illustrator Double-Free Vulnerability Enables User-Level Code Execution](high/cve-2026-121327-adobe-illustrator-double-free-vulnerability-enab-370c62.md)
