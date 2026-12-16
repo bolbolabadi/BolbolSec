@@ -2046,6 +2046,7 @@
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
+- [CVE-2026-121827: اجرای کد از راه دور در سوکت مدیریتی ZohoCorp ManageEngine Applications Manager](critical/cve-2026-121827-zohocorp-manageengine-applications-manager-0c7e1f.md)
 - [CVE-2026-122851 — سرریز بافر مبتنی بر پشته در Windows DNS و ارتقای امتیازات از راه دور](critical/cve-2026-122851-windows-dns-b8f09b.md)
 - [CVE-2026-124997؛ تصاحب حساب Administrator در افزونه frogerme WP Remote Users Sync](critical/cve-2026-124997-administrator-frogerme-wp-remote-users-sync-f5f51d.md)
 - [CVE-2026-124997؛ تصاحب حساب Administrator در WP Remote Users Sync](critical/cve-2026-124997-administrator-wp-remote-users-sync-9bb1c7.md)
