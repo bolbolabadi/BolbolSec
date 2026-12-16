@@ -630,6 +630,7 @@
 - [CVE-2026-138724: مسیر ارتقای امتیازات محلی در WatchGuard Endpoint Security agent for Windows](high/cve-2026-138724-watchguard-endpoint-security-agent-for-windows-958b46.md)
 - [CVE-2026-138889؛ خطر توقف هسته در فایل‌سیستم OCFS2](high/cve-2026-138889-ocfs2-0cf9bf.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
+- [آسیب‌پذیری CVE-2026-139375 در هسته لینوکس؛ استفاده پس از آزادسازی در مسیر ثبت Bluetooth 6LoWPAN](high/cve-2026-139375-bluetooth-6lowpan-b77029.md)
 - [CVE-2026-139377؛ اشاره‌گر آزاد‌شده در Bluetooth ISO لینوکس](high/cve-2026-139377-bluetooth-iso-ec3081.md)
 - [CVE-2026-139623: خطای جای‌گذاری دستور‌های BPF در هسته لینوکس و خطر فراخوانی زیرروال اشتباه](high/cve-2026-139623-bpf-53269e.md)
 - [CVE-2026-139738؛ خطای DMA در درایور ath12k هسته لینوکس](high/cve-2026-139738-dma-ath12k-179b7c.md)
