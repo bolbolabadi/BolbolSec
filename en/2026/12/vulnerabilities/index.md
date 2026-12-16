@@ -1120,6 +1120,7 @@ Vulnerabilities
 - [CVE-2026-147078: Mozilla Firefox and Thunderbird Layout Use-After-Free](high/cve-2026-147078-mozilla-firefox-and-thunderbird-layout-use-after-017a27.md)
 - [CVE-2026-147083: Mozilla Firefox and Thunderbird CSS Use-After-Free](high/cve-2026-147083-mozilla-firefox-and-thunderbird-css-use-after-fr-2f6f9e.md)
 - [CVE-2026-147087: Privilege Escalation in Firefox and Thunderbird CanvasWebGL](high/cve-2026-147087-privilege-escalation-in-firefox-and-thunderbird--4a2185.md)
+- [CVE-2026-147109: Mozilla Firefox and Thunderbird Audio/Video Use-After-Free](high/cve-2026-147109-mozilla-firefox-and-thunderbird-audio-video-use--5b8119.md)
 - [CVE-2026-147118: Use-After-Free in Mozilla's CSS Engine Fixed Across Firefox and Thunderbird](high/cve-2026-147118-use-after-free-in-mozilla-s-css-engine-fixed-acr-dcd87c.md)
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
 - [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
