@@ -668,6 +668,7 @@ Vulnerabilities
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
 - [CVE-2026-139149: Linux NVMe-oF RDMA Queue-Binding Flaw Enables Resource Exhaustion](high/cve-2026-139149-linux-nvme-of-rdma-queue-binding-flaw-enables-re-50e314.md)
 - [CVE-2026-139339: Linux Panthor GPU Driver Flaw Leaves Stale Page Tables Active](high/cve-2026-139339-linux-panthor-gpu-driver-flaw-leaves-stale-page--fd7edc.md)
+- [CVE-2026-139354: Out-of-Bounds Read in Linux Kernel RDMA/rxe (Soft-RoCE) Driver](high/cve-2026-139354-out-of-bounds-read-in-linux-kernel-rdma-rxe-soft-675520.md)
 - [CVE-2026-139359: Linux kernel RDMA/rxe use-after-free lets unprivileged users corrupt kernel memory via QP destruction](high/cve-2026-139359-linux-kernel-rdma-rxe-use-after-free-lets-unpriv-a3804b.md)
 - [CVE-2026-139385: Linux Kernel IPVS Race Condition Enables Possible Heap Buffer Overflow](high/cve-2026-139385-linux-kernel-ipvs-race-condition-enables-possibl-ce720e.md)
 - [CVE-2026-139630: Linux Kernel accel/amdxdna Use-After-Free Exposes a Local Kernel Attack Surface](high/cve-2026-139630-linux-kernel-accel-amdxdna-use-after-free-expose-ead657.md)
