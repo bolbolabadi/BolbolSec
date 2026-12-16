@@ -19,6 +19,7 @@ Tools
 
 - [adit Review: Read-Only Active Directory Reconnaissance and Audit over ADWS](informational/adit-review-read-only-active-directory-reconnaissance-and-audit--cbc4fb.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
+- [AI Red Teaming Tools Compared: Scanners, Jailbreak Fuzzers, and Agent Testing](informational/ai-red-teaming-tools-compared-scanners-jailbreak-fuzzers-and-age-f1d793.md)
 - [Android frameworks_av: Architecture, Build Scope, and Media-Processing Security Boundaries](informational/android-frameworks-av-architecture-build-scope-and-media-process-5bb5a2.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Automated AI Red Teaming: A Technical Guide to Continuously Testing LLM Apps and Agents](informational/automated-ai-red-teaming-a-technical-guide-to-continuously-testi-3cd56f.md)
