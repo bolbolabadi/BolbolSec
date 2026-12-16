@@ -1247,6 +1247,7 @@ Vulnerabilities
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
 - [CVE-2026-99822: Race Condition Allows Use-After-Free in Linux Kernel SCTP Stack](high/cve-2026-99822-race-condition-allows-use-after-free-in-linux-ker-073f8e.md)
 - [CVE-2026-99864: Linux hisi_femac Teardown Flaw Leaves Kernel Heap Use-After-Free Exposed](high/cve-2026-99864-linux-hisi-femac-teardown-flaw-leaves-kernel-heap-beee93.md)
+- [CVE-2026-99866: Linux Kernel AMDGPU Gang-Job Cleanup Leaks Scheduler Fences](high/cve-2026-99866-linux-kernel-amdgpu-gang-job-cleanup-leaks-schedu-839168.md)
 - [CVE-2026-99868: Linux AMD KFD SVM Range Splitting Causes VRAM Accounting Errors](high/cve-2026-99868-linux-amd-kfd-svm-range-splitting-causes-vram-acc-4ec815.md)
 - [CVE-2026-99889: Linux Ceph Client Xattr Parsing Flaw Corrupts Kernel Memory on 32-Bit Systems](high/cve-2026-99889-linux-ceph-client-xattr-parsing-flaw-corrupts-ker-2b5ab5.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
