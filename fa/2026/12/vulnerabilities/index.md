@@ -1113,6 +1113,7 @@
 - [CVE-2026-145360؛ وقتی حالت Hub در bb-browser محافظت نمی‌شود](high/cve-2026-145360-hub-bb-browser-529380.md)
 - [CVE-2026-145364 در Istio؛ احتمال عبور ترافیک plaintext از مسیر‌های mTLS](high/cve-2026-145364-istio-plaintext-mtls-e492b3.md)
 - [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
+- [CVE-2026-145368؛ پیام NACK مخرب می‌تواند کنترل‌پلن Istio را از کار بیندازد](high/cve-2026-145368-nack-istio-ee72a3.md)
 - [آسیب‌پذیری CVE-2026-145371 در Istio: یک ServiceEntry ساده، کنترل‌پلن را از کار می‌اندازد](high/cve-2026-145371-istio-serviceentry-7a3b0f.md)
 - [CVE-2026-145372؛ اختلال سراسری در کنترلر Istio با دسترسی محدود Kubernetes](high/cve-2026-145372-istio-kubernetes-70219b.md)
 - [CVE-2026-145396؛ سرریز عدد صحیح و دور زدن حفاظت‌های حافظه کرنل در HomeView](high/cve-2026-145396-homeview-184ff5.md)
