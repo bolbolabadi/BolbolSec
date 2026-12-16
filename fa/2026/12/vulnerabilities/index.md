@@ -2086,6 +2086,7 @@
 - [CVE-2026-113880؛ نوشتن دلخواه در هسته از راه سرور NFS در illumos](critical/cve-2026-113880-nfs-illumos-cedd91.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
+- [آسیب‌پذیری CVE-2026-115689 در Apache Camel Netty HTTP؛ وقتی پیکربندی اشتراکی، احراز هویت را دور می‌زند](critical/cve-2026-115689-apache-camel-netty-http-4a32b6.md)
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
 - [CVE-2026-121827: اجرای کد از راه دور در سوکت مدیریتی ZohoCorp ManageEngine Applications Manager](critical/cve-2026-121827-zohocorp-manageengine-applications-manager-0c7e1f.md)
