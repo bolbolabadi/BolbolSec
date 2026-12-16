@@ -713,6 +713,7 @@ Vulnerabilities
 - [CVE-2026-139375: Use-After-Free in Linux Kernel Bluetooth 6LoWPAN via Missed RCU Drain on Registration Failure](high/cve-2026-139375-use-after-free-in-linux-kernel-bluetooth-6lowpan-9b225e.md)
 - [CVE-2026-139385: Linux Kernel IPVS Race Condition Enables Possible Heap Buffer Overflow](high/cve-2026-139385-linux-kernel-ipvs-race-condition-enables-possibl-ce720e.md)
 - [CVE-2026-139598: Linux Kernel RDMA/hns Completion Queue Buffer Pinning Flaw](high/cve-2026-139598-linux-kernel-rdma-hns-completion-queue-buffer-pi-a7a945.md)
+- [CVE-2026-139623: Linux eBPF Verifier Misadjusts Copied Relative Instructions](high/cve-2026-139623-linux-ebpf-verifier-misadjusts-copied-relative-i-7c7e8c.md)
 - [CVE-2026-139630: Linux Kernel accel/amdxdna Use-After-Free Exposes a Local Kernel Attack Surface](high/cve-2026-139630-linux-kernel-accel-amdxdna-use-after-free-expose-ead657.md)
 - [CVE-2026-139657: Linux Kernel GUP/PIN Reference-Count Asymmetry Enables Use-After-Free on NOMMU Builds](high/cve-2026-139657-linux-kernel-gup-pin-reference-count-asymmetry-e-fe2dc3.md)
 - [CVE-2026-139715: Linux Kernel SCMI Driver Race Condition Enables Local Kernel Exploitation](high/cve-2026-139715-linux-kernel-scmi-driver-race-condition-enables--abb1db.md)
