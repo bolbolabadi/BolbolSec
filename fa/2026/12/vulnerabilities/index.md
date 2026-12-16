@@ -490,6 +490,7 @@
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
 - [CVE-2026-132323؛ نوشتن خارج از محدوده در پردازش محتوای وب اپل و خطر خرابی حافظه](high/cve-2026-132323-e60b69.md)
+- [CVE-2026-132551؛ خرابی حافظه در سیستم‌عامل‌های Apple و خطر انکار سرویس](high/cve-2026-132551-apple-60efb0.md)
 - [CVE-2026-132563؛ ارتقای امتیاز‌های محلی در Windows QoS Packet Scheduler](high/cve-2026-132563-windows-qos-packet-scheduler-9e4e50.md)
 - [CVE-2026-132564؛ اجرای کد از راه شبکه مجاور در Windows EAP-TTLS](high/cve-2026-132564-windows-eap-ttls-805e04.md)
 - [CVE-2026-132565: آسیب‌پذیری شرایط رقابتی در Windows Wi-Fi Direct Services Connection Manager](high/cve-2026-132565-windows-wi-fi-direct-services-connection-manager-15e03f.md)
