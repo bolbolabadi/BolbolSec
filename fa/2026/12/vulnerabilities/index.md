@@ -46,6 +46,7 @@
 - [CVE-2026-118284 — نقص استفاده پس از آزادسازی حافظه در Windows Hyper-V](high/cve-2026-118284-windows-hyper-v-59e819.md)
 - [CVE-2026-119101 در runc؛ خطر شکستن جداسازی کانتینر هنگام checkpoint/restore](high/cve-2026-119101-runc-checkpoint-restore-2f5b06.md)
 - [CVE-2026-119355؛ افشای اطلاعات حساس در IBM Concert بر اثر رمزنگاری ضعیف](high/cve-2026-119355-ibm-concert-9f70a2.md)
+- [CVE-2026-119973؛ اجرای کد محلی در Windows Hyper-V با استفاده پس از آزادسازی](high/cve-2026-119973-windows-hyper-v-d0d2af.md)
 - [CVE-2026-120601: اجرای فرمان با دسترسی Elevated در IBM Langflow OSS](high/cve-2026-120601-elevated-ibm-langflow-oss-9c8dba.md)
 - [CVE-2026-120652؛ گذر از احراز هویت و ارتقای امتیازات در محصولات Lenovo](high/cve-2026-120652-lenovo-11a55b.md)
 - [CVE-2026-120667؛ نوشتن خارج از محدوده در OpenSSL هنگام رمزگذاری دوباره اشیای DER](high/cve-2026-120667-openssl-der-8906f3.md)
