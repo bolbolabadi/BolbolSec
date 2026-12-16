@@ -28,6 +28,7 @@ Write-ups
 - [PortSwigger SQL Injection Walkthrough PoC: Informational Lab-Based Risk](informational/portswigger-sql-injection-walkthrough-poc-informational-lab-base-db7ab6.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Scopeward and the MCP Security Boundary: Orchestration Is Not the Same as Scope Enforcement](informational/scopeward-and-the-mcp-security-boundary-orchestration-is-not-the-6f9923.md)
+- [WorkBuddy Credential Refresh Script Bridges Windows and Android Authentication](informational/workbuddy-credential-refresh-script-bridges-windows-and-android--391c03.md)
 
 ## Critical
 
