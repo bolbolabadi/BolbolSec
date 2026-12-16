@@ -217,6 +217,7 @@
 - [CVE-2026-124119: خواندن خارج از محدوده حافظه در Windows Search و مسیر ارتقای امتیازات محلی](high/cve-2026-124119-windows-search-2f40e6.md)
 - [CVE-2026-124120: نقص use after free در Windows Event Logging Service و مسیر ارتقای امتیازات از راه دور](high/cve-2026-124120-use-after-free-windows-event-logging-service-be2914.md)
 - [CVE-2026-124124؛ ارتقای امتیازات محلی در Windows Frame Server Network Camera Source](high/cve-2026-124124-windows-frame-server-network-camera-source-171b7a.md)
+- [CVE-2026-124127؛ سرریز بافر heap در Windows Connected Devices Platform Service](high/cve-2026-124127-heap-windows-connected-devices-platform-service-7b6c18.md)
 - [CVE-2026-124129؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-124129-windows-biometric-service-0fea5d.md)
 - [CVE-2026-124139؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-124139-microsoft-office-excel-2618e8.md)
 - [CVE-2026-124154؛ افزایش سطح دسترسی محلی در Windows Device Query Broker](high/cve-2026-124154-windows-device-query-broker-425cda.md)
