@@ -514,6 +514,7 @@ Vulnerabilities
 - [CVE-2026-132577: Unauthenticated Denial-of-Service Risk in Microsoft Exchange Server](high/cve-2026-132577-unauthenticated-denial-of-service-risk-in-micros-586496.md)
 - [CVE-2026-132578: Improper Certificate Validation Enables Network Spoofing in Microsoft Exchange Server](high/cve-2026-132578-improper-certificate-validation-enables-network--9db594.md)
 - [CVE-2026-132829: Apache Camel FTPS Certificate Validation Flaw Enables Server Impersonation](high/cve-2026-132829-apache-camel-ftps-certificate-validation-flaw-en-cc6c64.md)
+- [CVE-2026-132875: Stored XSS in Adobe Experience Manager Forms JEE Enables Cross-Privilege Abuse](high/cve-2026-132875-stored-xss-in-adobe-experience-manager-forms-jee-f0e558.md)
 - [CVE-2026-133005: Unsafe Deserialization in Apache Camel Redis Aggregation Repository](high/cve-2026-133005-unsafe-deserialization-in-apache-camel-redis-agg-a80483.md)
 - [CVE-2026-133285: Unauthenticated Network Denial of Service in Microsoft .NET](high/cve-2026-133285-unauthenticated-network-denial-of-service-in-mic-d1537c.md)
 - [CVE-2026-133286: .NET Algorithmic Complexity Flaw Enables Remote Denial of Service](high/cve-2026-133286-net-algorithmic-complexity-flaw-enables-remote-d-87418a.md)
