@@ -658,6 +658,7 @@ Vulnerabilities
 - [CVE-2026-138707: Missing Authorization in JoomHelpdesk Huru Importer](high/cve-2026-138707-missing-authorization-in-joomhelpdesk-huru-impor-5db7fd.md)
 - [CVE-2026-138724 Enables Local Privilege Escalation in WatchGuard Endpoint Security](high/cve-2026-138724-enables-local-privilege-escalation-in-watchguard-a46079.md)
 - [CVE-2026-138813: Linux Kernel nvmet Memory Leak Enables Denial of Service via Out-of-Range NVMe Requests](high/cve-2026-138813-linux-kernel-nvmet-memory-leak-enables-denial-of-0657c5.md)
+- [CVE-2026-138854: Linux Kernel IOMMU/DMA Scatterlist Length Overflow Allows Orphaned Mappings](high/cve-2026-138854-linux-kernel-iommu-dma-scatterlist-length-overfl-430c55.md)
 - [CVE-2026-139042: Linux vicodec FWHT Flaw Enables Kernel Memory Corruption](high/cve-2026-139042-linux-vicodec-fwht-flaw-enables-kernel-memory-co-ea80e6.md)
 - [CVE-2026-139114: Linux Kernel rnbd-srv Deadlock Freezes a Worker on a Duplicate Open](high/cve-2026-139114-linux-kernel-rnbd-srv-deadlock-freezes-a-worker--edb0a5.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
