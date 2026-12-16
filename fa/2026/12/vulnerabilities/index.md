@@ -280,6 +280,7 @@
 - [CVE-2026-125688: نوشتن خارج از محدوده در TeamViewer Full Client برای Linux](high/cve-2026-125688-teamviewer-full-client-linux-905ac6.md)
 - [CVE-2026-125689؛ نوشتن خارج از محدوده در TeamViewer Full Client و خطر اجرای کد از راه دور](high/cve-2026-125689-teamviewer-full-client-41f134.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
+- [آسیب‌پذیری CVE-2026-126126 در Ivanti ITSM؛ تزریق SQL از راه دور با حساب معتبر](high/cve-2026-126126-ivanti-itsm-sql-27c17d.md)
 - [CVE-2026-126507؛ رقابت زمانی در Windows Hyper-V و اجرای کد محلی](high/cve-2026-126507-windows-hyper-v-248167.md)
 - [CVE-2026-126507؛ شرایط رقابتی در Windows Hyper-V و خطر اجرای محلی کد](high/cve-2026-126507-windows-hyper-v-d9aab4.md)
 - [CVE-2026-126509: آسیب‌پذیری Use After Free در Windows Update Stack و خطر ارتقای امتیاز محلی](high/cve-2026-126509-use-after-free-windows-update-stack-255952.md)
