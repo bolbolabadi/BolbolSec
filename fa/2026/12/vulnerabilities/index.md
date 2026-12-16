@@ -1309,6 +1309,7 @@
 - [CVE-2026-99837؛ بررسی double free در AppArmor هسته لینوکس](high/cve-2026-99837-double-free-apparmor-f7bfa3.md)
 - [CVE-2026-99852؛ اشکال مسیر خطای nvmet در هسته لینوکس](high/cve-2026-99852-nvmet-a3f02b.md)
 - [CVE-2026-99863: نوشتن خارج از محدوده در fs/ntfs3 هسته لینوکس هنگام mount](high/cve-2026-99863-fs-ntfs3-mount-828f96.md)
+- [CVE-2026-99868؛ خطای شمارش VRAM در تقسیم محدوده‌های SVM](high/cve-2026-99868-vram-svm-971035.md)
 - [CVE-2026-99883؛ دور زدن کنترل دسترسی loop device در هسته Linux](high/cve-2026-99883-loop-device-linux-921874.md)
 - [CVE-2026-99888؛ خرابی حافظه در خواندن فایل Ceph روی هسته لینوکس](high/cve-2026-99888-ceph-947450.md)
 - [CVE-2026-99889؛ خرابی حافظه هسته در کلاینت‌های ۳۲ بیتی Ceph](high/cve-2026-99889-ceph-f41fc1.md)
