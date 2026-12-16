@@ -628,6 +628,7 @@
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139623: خطای جای‌گذاری دستور‌های BPF در هسته لینوکس و خطر فراخوانی زیرروال اشتباه](high/cve-2026-139623-bpf-53269e.md)
 - [CVE-2026-139738؛ خطای DMA در درایور ath12k هسته لینوکس](high/cve-2026-139738-dma-ath12k-179b7c.md)
+- [CVE-2026-139769: رفع اشاره‌گر تهی در dlm هسته لینوکس و پیامد‌های واقعی آن](high/cve-2026-139769-dlm-b8b27a.md)
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
 - [CVE-2026-139877؛ تزریق SQL در mysql2 هنگام استفاده از NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-mysql2-no-backslash-escapes-f42ca9.md)
 - [CVE-2026-139878؛ سرریز عددی در Cykooz fast_image_resize و خطر خرابی حافظه](high/cve-2026-139878-cykooz-fast-image-resize-6fc7df.md)
