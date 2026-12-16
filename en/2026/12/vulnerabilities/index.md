@@ -1122,6 +1122,7 @@ Vulnerabilities
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
 - [CVE-2026-47798: Salt master eauth token exposure enables local privilege delegation](high/cve-2026-47798-salt-master-eauth-token-exposure-enables-local-pr-467d15.md)
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
+- [CVE-2026-47817: VMware SALT Queue Flaw Enables Privilege Escalation](high/cve-2026-47817-vmware-salt-queue-flaw-enables-privilege-escalati-1bf5f9.md)
 - [CVE-2026-5431: Improper Path Sanitation Enables Remote Code Execution in Honeywell Experion PKS](high/cve-2026-5431-improper-path-sanitation-enables-remote-code-execu-9d4884.md)
 - [CVE-2026-55260: Remote Android Telephony Crash Loop in Satellite Entitlement Handling](high/cve-2026-55260-remote-android-telephony-crash-loop-in-satellite--3d53dc.md)
 - [CVE-2026-55268: Use-After-Free in Bluetooth AVRCP Service Enables Paired-Device Privilege Escalation](high/cve-2026-55268-use-after-free-in-bluetooth-avrcp-service-enables-493e44.md)
