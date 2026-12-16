@@ -678,6 +678,7 @@ Vulnerabilities
 - [CVE-2026-139385: Linux Kernel IPVS Race Condition Enables Possible Heap Buffer Overflow](high/cve-2026-139385-linux-kernel-ipvs-race-condition-enables-possibl-ce720e.md)
 - [CVE-2026-139630: Linux Kernel accel/amdxdna Use-After-Free Exposes a Local Kernel Attack Surface](high/cve-2026-139630-linux-kernel-accel-amdxdna-use-after-free-expose-ead657.md)
 - [CVE-2026-139739: Race Condition in Linux Kernel ath11k Wi-Fi Driver Can Trigger Kernel Panics](high/cve-2026-139739-race-condition-in-linux-kernel-ath11k-wi-fi-driv-ce5670.md)
+- [CVE-2026-139763: Linux Kernel ath11k Driver Turns a WiFi Firmware Crash into a Full SoC Reboot on IPQ8074](high/cve-2026-139763-linux-kernel-ath11k-driver-turns-a-wifi-firmware-db94aa.md)
 - [CVE-2026-139770: Linux DLM Recovery Flaw Enables Out-of-Bounds Reads](high/cve-2026-139770-linux-dlm-recovery-flaw-enables-out-of-bounds-re-93f902.md)
 - [CVE-2026-139773: Linux Kernel Scheduler Flaw Lets Proxy-Exec Donor Tasks Be Stolen, Leaving Stale CFS State](high/cve-2026-139773-linux-kernel-scheduler-flaw-lets-proxy-exec-dono-5483ea.md)
 - [CVE-2026-139792: Linux Kernel ALSA OSS Use-After-Free May Enable Local Privilege Escalation](high/cve-2026-139792-linux-kernel-alsa-oss-use-after-free-may-enable--273240.md)
