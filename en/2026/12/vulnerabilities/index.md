@@ -734,6 +734,7 @@ Vulnerabilities
 - [CVE-2026-141621: Duplicate Top-Level Fields Can Cause Replica Divergence and Write Outages](high/cve-2026-141621-duplicate-top-level-fields-can-cause-replica-div-2c3d0a.md)
 - [CVE-2026-141622: MongoDB Server Diagnostic Output Can Expose Authentication Material](high/cve-2026-141622-mongodb-server-diagnostic-output-can-expose-auth-337aef.md)
 - [CVE-2026-141625: MongoDB Aggregation Flaw Exposes Restricted Collections](high/cve-2026-141625-mongodb-aggregation-flaw-exposes-restricted-coll-16257a.md)
+- [CVE-2026-141633: MongoDB Server Race Condition Enables Memory Corruption and Denial of Service](high/cve-2026-141633-mongodb-server-race-condition-enables-memory-cor-523b52.md)
 - [CVE-2026-141645: MongoDB Server Heap Overflow Disrupts Time-Series Databases](high/cve-2026-141645-mongodb-server-heap-overflow-disrupts-time-serie-60800a.md)
 - [CVE-2026-141649: High-Severity Remote Code Execution Flaw in Microsoft Office Word](high/cve-2026-141649-high-severity-remote-code-execution-flaw-in-micr-6cdbaf.md)
 - [CVE-2026-141651: Microsoft Office Local Privilege Escalation](high/cve-2026-141651-microsoft-office-local-privilege-escalation-1a7af7.md)
