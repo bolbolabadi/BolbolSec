@@ -302,6 +302,7 @@ Vulnerabilities
 - [CVE-2026-126516: Network-Triggered Heap Overflow Raises Code-Execution Risk in Microsoft Graphics Component](high/cve-2026-126516-network-triggered-heap-overflow-raises-code-exec-32a167.md)
 - [CVE-2026-126520: Windows Hyper-V Use-After-Free Enables Local Code Execution](high/cve-2026-126520-windows-hyper-v-use-after-free-enables-local-cod-e2dd19.md)
 - [CVE-2026-126521: Azure Arc SQL Server Local Privilege Escalation via Uncontrolled Search Path](high/cve-2026-126521-azure-arc-sql-server-local-privilege-escalation--8fe371.md)
+- [CVE-2026-126522: Argument Injection Flaw in Azure CLI Enables Local Code Execution](high/cve-2026-126522-argument-injection-flaw-in-azure-cli-enables-loc-561552.md)
 - [CVE-2026-126528: Code Injection Vulnerability in Microsoft Office SharePoint](high/cve-2026-126528-code-injection-vulnerability-in-microsoft-office-0b033e.md)
 - [CVE-2026-126532: Local Privilege Escalation via Null Pointer Dereference in Windows Overlay Filter](high/cve-2026-126532-local-privilege-escalation-via-null-pointer-dere-4d6fe3.md)
 - [CVE-2026-126924: Improper Authorization Enables Cross-Client NIM Operations on IBM AIX and VIOS](high/cve-2026-126924-improper-authorization-enables-cross-client-nim--ba80c0.md)
