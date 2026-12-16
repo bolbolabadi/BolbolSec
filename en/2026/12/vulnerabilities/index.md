@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2025-10502: Heap Buffer Overflow in ANGLE Patched in Google Chrome 140.0.7339.185](high/cve-2025-10502-heap-buffer-overflow-in-angle-patched-in-google-c-2795ed.md)
 - [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
 - [CVE-2026-102498: FreeIPA VLV ACI Flaw Could Enable Unauthenticated Administrator Takeover](high/cve-2026-102498-freeipa-vlv-aci-flaw-could-enable-unauthenticate-0a35dc.md)
+- [CVE-2026-103566: Windows Hyper-V Stack Overflow Enables Local Privilege Escalation](high/cve-2026-103566-windows-hyper-v-stack-overflow-enables-local-pri-6ab4f7.md)
 - [CVE-2026-104156: Android Bluetooth Bonding Can Bypass User Consent](high/cve-2026-104156-android-bluetooth-bonding-can-bypass-user-consen-977c9a.md)
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
 - [CVE-2026-105730: Local Privilege Escalation Vulnerability in Windows Subsystem for Linux](high/cve-2026-105730-local-privilege-escalation-vulnerability-in-wind-7bac9e.md)
