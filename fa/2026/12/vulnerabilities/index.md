@@ -2217,6 +2217,7 @@
 - [CVE-2026-147897؛ اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-147897-google-chrome-53fe3f.md)
 - [CVE-2026-147929: فرار از sandbox در مسیر چاپ Google Chrome روی ویندوز](critical/cve-2026-147929-sandbox-google-chrome-49b4e8.md)
 - [آسیب‌پذیری CVE-2026-147987 در Google Chrome؛ خطر خرابی حافظه در مولفه‌ی ANGLE](critical/cve-2026-147987-google-chrome-angle-522ac7.md)
+- [CVE-2026-148002؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-148002-sandbox-google-chrome-9031ce.md)
 - [CVE-2026-148031: سرریز بافر در GPU کروم و اجرای کد خارج از sandbox با یک صفحه HTML ساختگی](critical/cve-2026-148031-gpu-sandbox-html-8c6309.md)
 - [CVE-2026-148077؛ نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-148077-angle-google-chrome-e69fc2.md)
 - [CVE-2026-148083 در Google Chrome؛ آسیب‌پذیری Use-After-Free با امکان اجرای کد خارج از Sandbox](critical/cve-2026-148083-google-chrome-use-after-free-sandbox-e010c8.md)
