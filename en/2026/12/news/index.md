@@ -466,6 +466,7 @@ News
 - [Signal or Noise? Reading the Techevonquer Cloud Security Engineer Program Announcement](informational/signal-or-noise-reading-the-techevonquer-cloud-security-engineer-08db78.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
+- [The 8.1× Gap: OpenAI Data Shows Enterprise AI Agent Use Surged in 2026 While Adoption Inequality Widened](informational/the-8-1x-gap-openai-data-shows-enterprise-ai-agent-use-surged-in-a3e9a0.md)
 - [The CISO’s Expanding Mandate: From Risk Management to Cyber Resilience](informational/the-ciso-s-expanding-mandate-from-risk-management-to-cyber-resil-9da084.md)
 - [The First 48 Hours After a Vulnerability Report: A SaaS Startup Playbook](informational/the-first-48-hours-after-a-vulnerability-report-a-saas-startup-p-4699fd.md)
 - [The Human Weight of Cybersecurity Leadership: What Senior CISOs Say About Pressure, Trust and Preparedness](informational/the-human-weight-of-cybersecurity-leadership-what-senior-cisos-s-b6d795.md)
