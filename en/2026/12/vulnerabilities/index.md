@@ -33,6 +33,7 @@ Vulnerabilities
 - [CVE-2026-109458: Local Privilege Elevation Flaw in Windows Parental Controls](high/cve-2026-109458-local-privilege-elevation-flaw-in-windows-parent-63d50d.md)
 - [CVE-2026-109792: Unauthenticated Denial of Service in SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-unauthenticated-denial-of-service-in-sap-netweav-d2a15f.md)
 - [CVE-2026-110538: Samba AD LDAP Flaw Can Bypass Directory Authorization Checks](high/cve-2026-110538-samba-ad-ldap-flaw-can-bypass-directory-authoriz-af9fb0.md)
+- [CVE-2026-111476: CRLF Injection in Apache Camel Undertow Outbound Requests](high/cve-2026-111476-crlf-injection-in-apache-camel-undertow-outbound-94d163.md)
 - [CVE-2026-111586: TeamViewer Linux File Transfer Path Traversal Escapes Selected Directory](high/cve-2026-111586-teamviewer-linux-file-transfer-path-traversal-es-002bf2.md)
 - [CVE-2026-112194: XML External Entity Resolution Remains Possible in Apache Camel Smooks](high/cve-2026-112194-xml-external-entity-resolution-remains-possible--79e047.md)
 - [CVE-2026-112253: Apache Camel XSLT Saxon XXE Vulnerability](high/cve-2026-112253-apache-camel-xslt-saxon-xxe-vulnerability-ba736c.md)
