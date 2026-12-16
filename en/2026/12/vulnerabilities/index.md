@@ -696,6 +696,7 @@ Vulnerabilities
 - [CVE-2026-138885: RCU Locking Flaw Found in Linux mt76 Wi-Fi Drivers](high/cve-2026-138885-rcu-locking-flaw-found-in-linux-mt76-wi-fi-drive-73c93d.md)
 - [CVE-2026-138970: Linux MIPS Hugetlb Mapping Misalignment Causes Kernel Corruption](high/cve-2026-138970-linux-mips-hugetlb-mapping-misalignment-causes-k-4719d4.md)
 - [CVE-2026-139042: Linux vicodec FWHT Flaw Enables Kernel Memory Corruption](high/cve-2026-139042-linux-vicodec-fwht-flaw-enables-kernel-memory-co-ea80e6.md)
+- [CVE-2026-139049: Linux Kernel media/hws Race Condition Can Double-Complete Video Buffers and Trigger Kernel Warnings](high/cve-2026-139049-linux-kernel-media-hws-race-condition-can-double-f2ff3d.md)
 - [CVE-2026-139082: Linux Kernel Bluetooth L2CAP Locking Defect Resolved Upstream](high/cve-2026-139082-linux-kernel-bluetooth-l2cap-locking-defect-reso-20089e.md)
 - [CVE-2026-139098: Linux Kernel TCP Race in tcp_abort() Enables Use-After-Free on Unaccepted Children](high/cve-2026-139098-linux-kernel-tcp-race-in-tcp-abort-enables-use-a-dfb6b3.md)
 - [CVE-2026-139114: Linux Kernel rnbd-srv Deadlock Freezes a Worker on a Duplicate Open](high/cve-2026-139114-linux-kernel-rnbd-srv-deadlock-freezes-a-worker--edb0a5.md)
