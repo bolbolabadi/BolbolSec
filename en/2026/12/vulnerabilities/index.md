@@ -38,6 +38,7 @@ Vulnerabilities
 - [CVE-2026-115405: Remote BACnet Routing Denial of Service in bacrouter](high/cve-2026-115405-remote-bacnet-routing-denial-of-service-in-bacro-63e832.md)
 - [CVE-2026-115488: TLS 1.2 Renegotiation Can Disclose Process Memory](high/cve-2026-115488-tls-1-2-renegotiation-can-disclose-process-memor-7db643.md)
 - [CVE-2026-115489: Mbed TLS X.509 DN Output May Lack Null Termination](high/cve-2026-115489-mbed-tls-x-509-dn-output-may-lack-null-terminati-eef368.md)
+- [CVE-2026-115491: TLS 1.3 Session-Ticket Rejection May Leak Server Resources](high/cve-2026-115491-tls-1-3-session-ticket-rejection-may-leak-server-c70d20.md)
 - [CVE-2026-115549: Improper Input Validation in IBM Langflow OSS Enables Remote Information Disclosure](high/cve-2026-115549-improper-input-validation-in-ibm-langflow-oss-en-1ba246.md)
 - [CVE-2026-115977: dotCMS dotSAML Authentication Bypass Enables Account Takeover](high/cve-2026-115977-dotcms-dotsaml-authentication-bypass-enables-acc-2ef1d6.md)
 - [CVE-2026-115990: dotCMS SAML Login Callback Enables Post-Authentication Script Injection](high/cve-2026-115990-dotcms-saml-login-callback-enables-post-authenti-70f9e1.md)
