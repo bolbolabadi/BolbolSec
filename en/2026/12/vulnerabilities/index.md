@@ -28,6 +28,7 @@ Vulnerabilities
 - [CVE-2026-110538: Samba AD LDAP Flaw Can Bypass Directory Authorization Checks](high/cve-2026-110538-samba-ad-ldap-flaw-can-bypass-directory-authoriz-af9fb0.md)
 - [CVE-2026-111586: TeamViewer Linux File Transfer Path Traversal Escapes Selected Directory](high/cve-2026-111586-teamviewer-linux-file-transfer-path-traversal-es-002bf2.md)
 - [CVE-2026-112253: Apache Camel XSLT Saxon XXE Vulnerability](high/cve-2026-112253-apache-camel-xslt-saxon-xxe-vulnerability-ba736c.md)
+- [CVE-2026-113990: High-Severity File-Based Arbitrary Code Execution in Apple macOS Patched via Improved Access Restrictions](high/cve-2026-113990-high-severity-file-based-arbitrary-code-executio-dc1618.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-114759: Local Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Hitachi Advanced Data Binder](high/cve-2026-114759-local-out-of-bounds-write-flaw-affects-hitachi-a-f3ce8b.md)
 - [CVE-2026-115405: Remote BACnet Routing Denial of Service in bacrouter](high/cve-2026-115405-remote-bacnet-routing-denial-of-service-in-bacro-63e832.md)
