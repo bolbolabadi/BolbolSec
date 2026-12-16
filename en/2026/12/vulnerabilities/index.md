@@ -2232,6 +2232,7 @@ Vulnerabilities
 - [CVE-2026-147890: Use-After-Free in Google Chrome USB Component Enables Out-of-Sandbox Code Execution](critical/cve-2026-147890-use-after-free-in-google-chrome-usb-component-en-24edca.md)
 - [CVE-2026-147950: Use-After-Free in Google Chrome Extensions Enables Sandbox Escape](critical/cve-2026-147950-use-after-free-in-google-chrome-extensions-enabl-495096.md)
 - [CVE-2026-148083: Chrome Core Use-After-Free Enables Sandbox Escape via Crafted HTML](critical/cve-2026-148083-chrome-core-use-after-free-enables-sandbox-escap-374191.md)
+- [CVE-2026-148121: Google Chrome Permissions Use-After-Free Could Enable Sandbox Escape](critical/cve-2026-148121-google-chrome-permissions-use-after-free-could-e-987604.md)
 - [CVE-2026-148948: Missing Authentication in C-COM iNetVu 7715 Exposes Unauthenticated Antenna and RF Control](critical/cve-2026-148948-missing-authentication-in-c-com-inetvu-7715-expo-f6b3bb.md)
 - [CVE-2026-149136: Critical Authentication Flaw Exposes FortiAnalyzer and FortiManager](critical/cve-2026-149136-critical-authentication-flaw-exposes-fortianalyz-e28da4.md)
 - [CVE-2026-149137: Critical Path Traversal Enables Unauthenticated Command Execution in FortiAnalyzer and FortiManager](critical/cve-2026-149137-critical-path-traversal-enables-unauthenticated--59db8e.md)
