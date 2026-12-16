@@ -516,6 +516,7 @@
 - [CVE-2026-132577؛ تهدید انکار سرویس در Microsoft Exchange Server](high/cve-2026-132577-microsoft-exchange-server-3e605b.md)
 - [CVE-2026-132578؛ جعل هویت شبکه‌ای در Microsoft Exchange Server](high/cve-2026-132578-microsoft-exchange-server-956be7.md)
 - [CVE-2026-132585؛ جعل هویت در Skype for Business می‌تواند هویت کاربران را آلوده کند](high/cve-2026-132585-skype-for-business-2773db.md)
+- [CVE-2026-132828؛ ارسال ناخواسته داده‌های حساس در Apache Camel](high/cve-2026-132828-apache-camel-13fe09.md)
 - [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [آسیب‌پذیری CVE-2026-132875 در Adobe Experience Manager Forms JEE؛ خطر ذخیره‌شده XSS با تغییر محدوده](high/cve-2026-132875-adobe-experience-manager-forms-jee-xss-ad5d57.md)
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
