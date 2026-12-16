@@ -2089,6 +2089,7 @@
 - [CVE-2026-145693: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در Microsoft Exchange Server 2016 و 2019 — بهره‌برداری فعال گزارش شد](critical/cve-2026-145693-microsoft-exchange-server-2016-2019-ff7b12.md)
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
+- [CVE-2026-147897؛ اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-147897-google-chrome-53fe3f.md)
 - [CVE-2026-148031: سرریز بافر در GPU کروم و اجرای کد خارج از sandbox با یک صفحه HTML ساختگی](critical/cve-2026-148031-gpu-sandbox-html-8c6309.md)
 - [CVE-2026-148077؛ نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-148077-angle-google-chrome-e69fc2.md)
 - [CVE-2026-148083 در Google Chrome؛ آسیب‌پذیری Use-After-Free با امکان اجرای کد خارج از Sandbox](critical/cve-2026-148083-google-chrome-use-after-free-sandbox-e010c8.md)
