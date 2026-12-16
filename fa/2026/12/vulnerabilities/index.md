@@ -31,6 +31,7 @@
 - [CVE-2026-113990؛ اجرای کد دلخواه در macOS هنگام پردازش فایل مخرب](high/cve-2026-113990-macos-536f71.md)
 - [CVE-2026-114753؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114753-hitachi-8a0f48.md)
 - [CVE-2026-114759؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114759-hitachi-024131.md)
+- [CVE-2026-115279 در Mattermost؛ نوشتن فایل دلخواه و اجرای کد از راه دور](high/cve-2026-115279-mattermost-522cec.md)
 - [CVE-2026-115405؛ توقف مسیریابی BACnet با پیام دست‌کاری‌شده در bacrouter](high/cve-2026-115405-bacnet-bacrouter-e6342c.md)
 - [CVE-2026-115488؛ افشای حافظه هنگام مذاکره مجدد TLS 1.2](high/cve-2026-115488-tls-1-2-967253.md)
 - [CVE-2026-115489؛ خطر افشای داده حافظه در mbedtls_x509_dn_gets()](high/cve-2026-115489-mbedtls-x509-dn-gets-49bf9b.md)
