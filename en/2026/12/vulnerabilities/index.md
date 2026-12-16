@@ -257,6 +257,7 @@ Vulnerabilities
 - [CVE-2026-125092: Kong Gateway route confusion can bypass path-based access controls](high/cve-2026-125092-kong-gateway-route-confusion-can-bypass-path-bas-2b6f89.md)
 - [CVE-2026-125133: Authenticated SQL Injection in Microsoft Office SharePoint Enables Code Execution](high/cve-2026-125133-authenticated-sql-injection-in-microsoft-office--a13e48.md)
 - [CVE-2026-125141: TOCTOU Race Condition Enables Local Privilege Escalation in Windows Graphics Kernel](high/cve-2026-125141-toctou-race-condition-enables-local-privilege-es-0c1c43.md)
+- [CVE-2026-125144: Improper Access Control Enables Local Privilege Escalation in Windows Isolation Session Service](high/cve-2026-125144-improper-access-control-enables-local-privilege--34378c.md)
 - [CVE-2026-125145: Heap Overflow in Windows Media Foundation Creates a Network-Delivered Code Execution Risk](high/cve-2026-125145-heap-overflow-in-windows-media-foundation-create-a7172e.md)
 - [CVE-2026-125153: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-125153-heap-based-buffer-overflow-in-microsoft-office-e-c7934e.md)
 - [CVE-2026-125156: Network-Triggered Heap Overflow in Microsoft 365 Apps Excel](high/cve-2026-125156-network-triggered-heap-overflow-in-microsoft-365-5c27e0.md)
