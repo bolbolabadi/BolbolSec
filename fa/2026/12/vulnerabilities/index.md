@@ -1286,6 +1286,7 @@
 - [آسیب‌پذیری prototype pollution در React Router Framework mode با شناسه CVE-2026-139996](high/prototype-pollution-react-router-framework-mode-cve-2026-139996-d9dc67.md)
 - [آسیب‌پذیری Reflected XSS در CVE-2026-138498؛ نسخه‌های پیش از 1.6.13.13 را بررسی کنید](high/reflected-xss-cve-2026-138498-1-6-13-13-ddf1cc.md)
 - [سرریز بافر در Skia کروم؛ نگاهی به CVE-2026-141834](high/skia-cve-2026-141834-fd7644.md)
+- [ارتقای امتیازات در Skype for Business با شناسه CVE-2026-132586](high/skype-for-business-cve-2026-132586-9f1223.md)
 - [سرریز بافر مبتنی بر پشته در Solace Event Broker: CVE-2026-145737](high/solace-event-broker-cve-2026-145737-0f7e35.md)
 - [آسیب‌پذیری تزریق SQL در modified eCommerce Shopsoftware — CVE-2026-144611](high/sql-modified-ecommerce-shopsoftware-cve-2026-144611-0ebf08.md)
 - [آسیب‌پذیری تزریق SQL در سه پلاگین Quiz Maker وردپرس — CVE-2026-16795](high/sql-quiz-maker-cve-2026-16795-31fe19.md)
