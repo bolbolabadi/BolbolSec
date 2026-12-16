@@ -21,6 +21,7 @@
 - [CVE-2026-104156؛ امکان ایجاد پیوند Bluetooth بدون رضایت کاربر در Android](high/cve-2026-104156-bluetooth-android-81795f.md)
 - [CVE-2026-105519: آسیب‌پذیری اجرای کد از راه دور در Microsoft IIS](high/cve-2026-105519-microsoft-iis-eb7f21.md)
 - [CVE-2026-105966؛ دور زدن سطح‌بندی دسترسی در WebSocket‌های Apache Camel](high/cve-2026-105966-websocket-apache-camel-9b26db.md)
+- [CVE-2026-106473: آسیب‌پذیری SSRF در پلاگین Azure Data Explorer با خطر نشت توکن Azure](high/cve-2026-106473-ssrf-azure-data-explorer-azure-a35bf5.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [CVE-2026-106481: وقتی resource proxy افزونه Wavefront به دری برای نشت داده تبدیل می‌شود](high/cve-2026-106481-resource-proxy-wavefront-9644ce.md)
 - [CVE-2026-108043؛ تزریق گزینه در OpenVPN و خطر اجرای کد روی ویندوز](high/cve-2026-108043-openvpn-54a51e.md)
