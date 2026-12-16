@@ -119,6 +119,7 @@ Vulnerabilities
 - [CVE-2026-122591: Windows exFAT Use-After-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-122591-windows-exfat-use-after-free-vulnerability-enabl-1859d3.md)
 - [CVE-2026-122594: Local Privilege Escalation via Windows Event Logging Service Buffer Overflow](high/cve-2026-122594-local-privilege-escalation-via-windows-event-log-1dc6b3.md)
 - [CVE-2026-122599: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft 365 Apps](high/cve-2026-122599-high-severity-use-after-free-enables-remote-code-fe0052.md)
+- [CVE-2026-122612: Windows Remote Desktop Licensing Service Heap Overflow Enables Remote Privilege Escalation](high/cve-2026-122612-windows-remote-desktop-licensing-service-heap-ov-672200.md)
 - [CVE-2026-122614: Windows Kernel Untrusted Pointer Dereference Enables Local Privilege Escalation](high/cve-2026-122614-windows-kernel-untrusted-pointer-dereference-ena-b367a5.md)
 - [CVE-2026-122615: Local Privilege Escalation via Use-After-Free in Windows Portable Device File System Driver](high/cve-2026-122615-local-privilege-escalation-via-use-after-free-in-f6e729.md)
 - [CVE-2026-122616: Heap-Based Buffer Overflow in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-122616-heap-based-buffer-overflow-in-windows-usb-driver-ac5823.md)
