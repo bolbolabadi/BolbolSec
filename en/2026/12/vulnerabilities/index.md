@@ -2311,6 +2311,7 @@ Vulnerabilities
 - [CVE-2026-146629: Critical Unauthenticated Privilege Escalation in Nav Menu Manager for WordPress](critical/cve-2026-146629-critical-unauthenticated-privilege-escalation-in-324572.md)
 - [CVE-2026-147852: Google Chrome FileSystem Flaw Enables Sandbox Escape](critical/cve-2026-147852-google-chrome-filesystem-flaw-enables-sandbox-es-d90394.md)
 - [CVE-2026-147870: Chrome Images Use-After-Free Can Enable Sandbox Escape](critical/cve-2026-147870-chrome-images-use-after-free-can-enable-sandbox--d71415.md)
+- [CVE-2026-147880: Google Chrome Cast Flaw Enables Code Execution Outside the Sandbox](critical/cve-2026-147880-google-chrome-cast-flaw-enables-code-execution-o-af88b3.md)
 - [CVE-2026-147890: Use-After-Free in Google Chrome USB Component Enables Out-of-Sandbox Code Execution](critical/cve-2026-147890-use-after-free-in-google-chrome-usb-component-en-24edca.md)
 - [CVE-2026-147896: Use-After-Free in Google Chrome Media Enables Remote Sandbox Escape](critical/cve-2026-147896-use-after-free-in-google-chrome-media-enables-re-b60a9d.md)
 - [CVE-2026-147945: Chrome ANGLE Sandbox Escape via Crafted HTML — Patch Now](critical/cve-2026-147945-chrome-angle-sandbox-escape-via-crafted-html-pat-0653de.md)
