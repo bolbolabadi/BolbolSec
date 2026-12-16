@@ -1236,6 +1236,7 @@
 - [CVE-2026-99935: سرریز عددی در اعتبارسنجی R2T ماژول libiscsi_tcp هسته لینوکس](high/cve-2026-99935-r2t-libiscsi-tcp-c3dd08.md)
 - [CVE-2026-99950؛ رقابت هم‌زمان در شمارش سیگنال‌های هسته Linux](high/cve-2026-99950-linux-e2b0f5.md)
 - [CVE-2026-99979؛ اشاره هش به حافظه آزاد‌شده در چرخه عمر IPv6 لینوکس](high/cve-2026-99979-ipv6-03c2df.md)
+- [CVE-2026-99986؛ رقابت تخصیص doorbell در drm/amdkfd هسته Linux](high/cve-2026-99986-doorbell-drm-amdkfd-linux-ba3980.md)
 - [افشای محتوای محدود در dotCMS با CVE-2026-121987](high/dotcms-cve-2026-121987-db144c.md)
 - [افشای توکن‌های eauth در Salt master با شناسه CVE-2026-47798](high/eauth-salt-master-cve-2026-47798-e39246.md)
 - [آسیب‌پذیری آزادسازی مضاعف در EFS ویندوز با شناسه CVE-2026-122294](high/efs-cve-2026-122294-51c53a.md)
