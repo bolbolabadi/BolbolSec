@@ -1243,6 +1243,7 @@ Vulnerabilities
 - [EUVD-2026-153678: Teleport Proxy Service Memory Exhaustion Through Unbounded TDP Messages](high/euvd-2026-153678-teleport-proxy-service-memory-exhaustion-throug-fda7f5.md)
 - [EUVD-2026-154717: Publicly Exploitable Stack Overflow Reported in BlackVue K970X Plus 1.003](high/euvd-2026-154717-publicly-exploitable-stack-overflow-reported-in-d1a18b.md)
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
+- [Linux Kernel DLM NULL Pointer Dereference Enables Remote Kernel Crash via Crafted RCOM_LOOKUP (CVE-2026-139769)](high/linux-kernel-dlm-null-pointer-dereference-enables-remote-kernel--548139.md)
 - [Linux Kernel SMB Client Use-After-Free (CVE-2026-143506): Server-Controlled Response Length Corrupts Write Collector State](high/linux-kernel-smb-client-use-after-free-cve-2026-143506-server-co-0ebff4.md)
 - [Path Traversal in MONAI Bundle Downloader Allows Arbitrary File Overwrites (CVE-2026-145083)](high/path-traversal-in-monai-bundle-downloader-allows-arbitrary-file--3bf924.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
