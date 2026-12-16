@@ -1175,6 +1175,7 @@ Vulnerabilities
 - [CVE-2026-150674: better-auth emailOTP Flaw Enables Password-Reset Account Takeover](high/cve-2026-150674-better-auth-emailotp-flaw-enables-password-reset-6d4a47.md)
 - [CVE-2026-150783: Publicly Exploitable SQL Injection in Laundry Management System 1.0](high/cve-2026-150783-publicly-exploitable-sql-injection-in-laundry-ma-d5ec7c.md)
 - [CVE-2026-151021: FFmpeg v360 Stereo Processing Heap Out-of-Bounds Write](high/cve-2026-151021-ffmpeg-v360-stereo-processing-heap-out-of-bounds-dca7ed.md)
+- [CVE-2026-151041: FFmpeg dctdnoiz Filter Heap Out-of-Bounds Write](high/cve-2026-151041-ffmpeg-dctdnoiz-filter-heap-out-of-bounds-write-82037b.md)
 - [CVE-2026-151185: Vim PowerShell Help Plugin Enables OS Command Injection](high/cve-2026-151185-vim-powershell-help-plugin-enables-os-command-in-b23374.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
