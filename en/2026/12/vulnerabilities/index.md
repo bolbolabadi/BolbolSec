@@ -637,6 +637,7 @@ Vulnerabilities
 - [CVE-2026-138707: Missing Authorization in JoomHelpdesk Huru Importer](high/cve-2026-138707-missing-authorization-in-joomhelpdesk-huru-impor-5db7fd.md)
 - [CVE-2026-138724 Enables Local Privilege Escalation in WatchGuard Endpoint Security](high/cve-2026-138724-enables-local-privilege-escalation-in-watchguard-a46079.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
+- [CVE-2026-139339: Linux Panthor GPU Driver Flaw Leaves Stale Page Tables Active](high/cve-2026-139339-linux-panthor-gpu-driver-flaw-leaves-stale-page--fd7edc.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-139872: Armatiek XSLWeb Path Traversal Can Enable Remote Code Execution](high/cve-2026-139872-armatiek-xslweb-path-traversal-can-enable-remote-3b4d52.md)
 - [CVE-2026-139877: SQL Injection in mysql2 Under NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-injection-in-mysql2-under-no-backslash-escap-253131.md)
