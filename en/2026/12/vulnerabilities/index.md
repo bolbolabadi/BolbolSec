@@ -377,6 +377,7 @@ Vulnerabilities
 - [CVE-2026-129214: Excel Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-129214-excel-use-after-free-vulnerability-enables-remot-ed693c.md)
 - [CVE-2026-129216: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-129216-remote-code-execution-risk-in-microsoft-office-e-672a0b.md)
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
+- [CVE-2026-129901: Authorization Logic Flaw in Apache OFBiz Lets Low-Privilege Users Delete Production Data](high/cve-2026-129901-authorization-logic-flaw-in-apache-ofbiz-lets-lo-d559c6.md)
 - [CVE-2026-129902: CRLF Injection Enables Secondary FTP Commands in Apache Camel](high/cve-2026-129902-crlf-injection-enables-secondary-ftp-commands-in-bbcaea.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
 - [CVE-2026-130096: Stack-Based Buffer Overflow in Microsoft 365 Apps Raises Excel Code-Execution Risk](high/cve-2026-130096-stack-based-buffer-overflow-in-microsoft-365-app-096ca8.md)
