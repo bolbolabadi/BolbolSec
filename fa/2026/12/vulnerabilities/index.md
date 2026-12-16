@@ -293,6 +293,7 @@
 - [CVE-2026-126514؛ رقابت زمانی در Windows Update Stack و خطر ارتقای امتیازات محلی](high/cve-2026-126514-windows-update-stack-9e8e5f.md)
 - [CVE-2026-126515؛ خطر اجرای کد از راه دور در Windows Imaging Component](high/cve-2026-126515-windows-imaging-component-249a51.md)
 - [CVE-2026-126516: سرریز بافر در مولفه گرافیکی مایکروسافت با امکان اجرای کد از راه دور](high/cve-2026-126516-527c12.md)
+- [CVE-2026-126517: نقص استفاده پس از آزادسازی در Windows Hyper-V و مسیر ارتقای امتیازات محلی](high/cve-2026-126517-windows-hyper-v-542ae5.md)
 - [CVE-2026-126520؛ اجرای کد محلی در Windows Hyper-V با شدت بالا](high/cve-2026-126520-windows-hyper-v-8b2508.md)
 - [CVE-2026-126521؛ ارتقای امتیازات محلی در Azure Arc SQL Server](high/cve-2026-126521-azure-arc-sql-server-e0eebe.md)
 - [CVE-2026-126528؛ تزریق کد در Microsoft Office SharePoint با امکان اجرای کد از راه دور](high/cve-2026-126528-microsoft-office-sharepoint-9ead21.md)
