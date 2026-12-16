@@ -1054,6 +1054,7 @@ Vulnerabilities
 - [CVE-2026-144237: Authorization Bypass in RabbitMQ LDAP Backend via Unescaped PCRE Interpolation](high/cve-2026-144237-authorization-bypass-in-rabbitmq-ldap-backend-vi-b6e0ed.md)
 - [CVE-2026-144246: RabbitMQ Protocol Conversion Flaw Enables Consumer Denial of Service](high/cve-2026-144246-rabbitmq-protocol-conversion-flaw-enables-consum-95f15c.md)
 - [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
+- [CVE-2026-144306: Unbounded Polling Buffering Enables Socket.IO Denial of Service](high/cve-2026-144306-unbounded-polling-buffering-enables-socket-io-de-489973.md)
 - [CVE-2026-144408: Stored XSS via Incomplete HTML Attributes in Vue I18n's sanitizeTranslatedHtml()](high/cve-2026-144408-stored-xss-via-incomplete-html-attributes-in-vue-17cb45.md)
 - [CVE-2026-144410: Emby Server authentication flaw enables administrator takeover and code execution](high/cve-2026-144410-emby-server-authentication-flaw-enables-administ-2ef155.md)
 - [CVE-2026-144417: JimuReport SQL Injection Exploitable Through Password-Less Shares](high/cve-2026-144417-jimureport-sql-injection-exploitable-through-pas-b528a1.md)
