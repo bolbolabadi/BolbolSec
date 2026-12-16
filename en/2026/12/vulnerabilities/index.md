@@ -1617,6 +1617,7 @@ Vulnerabilities
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
 - [Rclone B2 Backend Leaked Account Tokens Through Redirects Until 1.75.2](medium/rclone-b2-backend-leaked-account-tokens-through-redirects-until--f248b6.md)
+- [Reported 24-Year-Old Oracle Database Flaw (Oracle24Shell) Allegedly Enables Pre-Authentication Server Command Execution](medium/reported-24-year-old-oracle-database-flaw-oracle24shell-allegedl-aebb8b.md)
 - [Stored XSS Flaw Disclosed in GamiPress WordPress Plugin (CVE-2026-138521) — Upgrade to 8.2.0 to Mitigate](medium/stored-xss-flaw-disclosed-in-gamipress-wordpress-plugin-cve-2026-836e1a.md)
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
 - [Stored XSS in Spina CMS Navigation Items Enables Privilege Escalation (CVE-2026-147290)](medium/stored-xss-in-spina-cms-navigation-items-enables-privilege-escal-023cb8.md)
