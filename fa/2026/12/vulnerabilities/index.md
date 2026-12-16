@@ -2103,6 +2103,7 @@
 - [CVE-2026-104071؛ افشای فایل و اجرای کد از راه دور در افزونه ACS برای SPIP](critical/cve-2026-104071-acs-spip-c29fd6.md)
 - [CVE-2026-107439؛ آسیب‌پذیری Path Traversal در Hitachi JP1/Integrated Management](critical/cve-2026-107439-path-traversal-hitachi-jp1-integrated-management-342d99.md)
 - [آسیب‌پذیری CVE-2026-108122 در FreeIPA؛ وقتی NT hash صفر، در را به روی مهاجم باز می‌کند](critical/cve-2026-108122-freeipa-nt-hash-518776.md)
+- [CVE-2026-108183: آسیب‌پذیری بحرانی در IBM i با اجرای فرمان دلخواه از راه دور](critical/cve-2026-108183-ibm-i-ab2e10.md)
 - [CVE-2026-110389 — سرریز بافر بحرانی در Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-hitachi-jp1-snmp-system-observer-bfed10.md)
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
 - [CVE-2026-113880؛ نوشتن دلخواه در هسته از راه سرور NFS در illumos](critical/cve-2026-113880-nfs-illumos-cedd91.md)
