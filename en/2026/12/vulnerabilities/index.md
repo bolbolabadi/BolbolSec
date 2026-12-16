@@ -1213,6 +1213,7 @@ Vulnerabilities
 - [CVE-2026-92728: Heap Out-of-Bounds Write in GRUB2 DNS Parser Opens Pre-Kernel Attack Surface](high/cve-2026-92728-heap-out-of-bounds-write-in-grub2-dns-parser-open-9665e8.md)
 - [CVE-2026-93359: Root-Level Command Injection in Advantech WISE-6610 OpenVPN Settings](high/cve-2026-93359-root-level-command-injection-in-advantech-wise-66-d119c9.md)
 - [CVE-2026-95465: Android Edge TPU Kernel Logic Flaw Enables Local Privilege Escalation](high/cve-2026-95465-android-edge-tpu-kernel-logic-flaw-enables-local--520c39.md)
+- [CVE-2026-96170: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-96170-heap-based-buffer-overflow-in-microsoft-graphics--b08ea7.md)
 - [CVE-2026-96426: Replay Attack on dormakaba RS-485 Access Control Bus](high/cve-2026-96426-replay-attack-on-dormakaba-rs-485-access-control--5e1b87.md)
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
 - [CVE-2026-99864: Linux hisi_femac Teardown Flaw Leaves Kernel Heap Use-After-Free Exposed](high/cve-2026-99864-linux-hisi-femac-teardown-flaw-leaves-kernel-heap-beee93.md)
