@@ -1241,6 +1241,7 @@
 - [آسیب‌پذیری تزریق SQL در سه پلاگین Quiz Maker وردپرس — CVE-2026-16795](high/sql-quiz-maker-cve-2026-16795-31fe19.md)
 - [دور زدن حفاظت SSRF در کتابخانه curl_cffi؛ شناسه CVE-2026-144579](high/ssrf-curl-cffi-cve-2026-144579-d02792.md)
 - [آسیب‌پذیری SSRF در IBM Langflow OSS با شناسه CVE-2026-128877؛ خطر افشای secretها و دسترسی به سرویس‌های داخلی](high/ssrf-ibm-langflow-oss-cve-2026-128877-secret-bb7a0c.md)
+- [آسیب‌پذیری SSRF در OpenEMR پیش از ۸.۶.۰ (CVE-2026-148922): نشت توکن RingCentral](high/ssrf-openemr-cve-2026-148922-ringcentral-436127.md)
 - [جعل هویت در TLS با حفظ وضعیت اعتبارسنجی گواهی در Node.js](high/tls-node-js-6d47d4.md)
 - [آسیب‌پذیری Use After Free در Windows Hyper-V (CVE-2026-128272)؛ ارتقای محلی امتیازات](high/use-after-free-windows-hyper-v-cve-2026-128272-c8866d.md)
 - [سرریز بافر در موتور V8 مرورگر Chrome: تحلیل CVE-2026-141733](high/v8-chrome-cve-2026-141733-45b4df.md)
