@@ -667,6 +667,7 @@ Vulnerabilities
 - [CVE-2026-139739: Race Condition in Linux Kernel ath11k Wi-Fi Driver Can Trigger Kernel Panics](high/cve-2026-139739-race-condition-in-linux-kernel-ath11k-wi-fi-driv-ce5670.md)
 - [CVE-2026-139770: Linux DLM Recovery Flaw Enables Out-of-Bounds Reads](high/cve-2026-139770-linux-dlm-recovery-flaw-enables-out-of-bounds-re-93f902.md)
 - [CVE-2026-139773: Linux Kernel Scheduler Flaw Lets Proxy-Exec Donor Tasks Be Stolen, Leaving Stale CFS State](high/cve-2026-139773-linux-kernel-scheduler-flaw-lets-proxy-exec-dono-5483ea.md)
+- [CVE-2026-139792: Linux Kernel ALSA OSS Use-After-Free May Enable Local Privilege Escalation](high/cve-2026-139792-linux-kernel-alsa-oss-use-after-free-may-enable--273240.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-139872: Armatiek XSLWeb Path Traversal Can Enable Remote Code Execution](high/cve-2026-139872-armatiek-xslweb-path-traversal-can-enable-remote-3b4d52.md)
 - [CVE-2026-139877: SQL Injection in mysql2 Under NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-injection-in-mysql2-under-no-backslash-escap-253131.md)
