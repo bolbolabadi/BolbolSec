@@ -6,6 +6,7 @@ Write-ups
 
 - [From Defacement to Logic Tampering: TGR-STA-1128 Reshapes CyberAv3ngers ICS Attacks Against Exposed Plant Gear](high/from-defacement-to-logic-tampering-tgr-sta-1128-reshapes-cyberav-5a59c5.md)
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
+- [Tiny File Manager Extension Whitelist Bypass Enables Authenticated PHP Upload and Remote Code Execution](high/tiny-file-manager-extension-whitelist-bypass-enables-authenticat-4bbd48.md)
 
 ## Medium
 
