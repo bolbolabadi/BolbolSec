@@ -633,6 +633,7 @@
 - [CVE-2026-138620 در grub2؛ خطر نوشتن خارج از framebuffer هنگام بوت](high/cve-2026-138620-grub2-framebuffer-29287d.md)
 - [CVE-2026-138707: حذف وارد‌کننده قدیمی Huru در JoomHelpdesk، تن‌ها راه بستن مسیر خالی‌سازی جداول](high/cve-2026-138707-huru-joomhelpdesk-89907d.md)
 - [CVE-2026-138724: مسیر ارتقای امتیازات محلی در WatchGuard Endpoint Security agent for Windows](high/cve-2026-138724-watchguard-endpoint-security-agent-for-windows-958b46.md)
+- [آسیب‌پذیری CVE-2026-138853 در هسته لینوکس؛ اشاره‌گر نال در مسیر kmap ماژول ttm](high/cve-2026-138853-kmap-ttm-2bd23e.md)
 - [CVE-2026-138889؛ خطر توقف هسته در فایل‌سیستم OCFS2](high/cve-2026-138889-ocfs2-0cf9bf.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139133؛ اشکال use-after-free در مسیر ارسال IPsec هسته لینوکس](high/cve-2026-139133-use-after-free-ipsec-0aeb68.md)
