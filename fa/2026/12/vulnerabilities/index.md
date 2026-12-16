@@ -1075,6 +1075,7 @@
 - [CVE-2026-146764؛ ارتقای امتیازات در تغییر نقش کاربران Flock Safety Platform](high/cve-2026-146764-flock-safety-platform-c76e0e.md)
 - [CVE-2026-146837؛ بارگذاری کاتالوگ پیام از مسیر دلخواه در GNU C Library](high/cve-2026-146837-gnu-c-library-f0cb61.md)
 - [CVE-2026-146838؛ سرریز بافر در GNU C Library هنگام تبدیل کاراکتر CP1255](high/cve-2026-146838-gnu-c-library-cp1255-055432.md)
+- [CVE-2026-147033: آسیب‌پذیری use-after-free در موتور JavaScript محصولات Mozilla](high/cve-2026-147033-use-after-free-javascript-mozilla-222ecc.md)
 - [CVE-2026-147053؛ استفاده پس از آزادسازی در مؤلفه XSLT مرورگر و کلاینت ایمیل Mozilla](high/cve-2026-147053-xslt-mozilla-90c48c.md)
 - [CVE-2026-147069؛ تحلیل آسیب‌پذیری Use-after-free در Firefox و Thunderbird](high/cve-2026-147069-use-after-free-firefox-thunderbird-45bd61.md)
 - [CVE-2026-147076؛ آسیب‌پذیری use-after-free در مؤلفه Layout مرورگر‌های Mozilla](high/cve-2026-147076-use-after-free-layout-mozilla-c03fdd.md)
