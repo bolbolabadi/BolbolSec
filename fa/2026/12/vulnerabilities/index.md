@@ -2258,6 +2258,7 @@
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
 - [CVE-2026-147870؛ اجرای کد از راه دور با نصب افزونه ساختگی در Google Chrome](critical/cve-2026-147870-google-chrome-d50bf2.md)
+- [CVE-2026-147880؛ اجرای کد خارج از sandbox در قابلیت Cast مرورگر Google Chrome](critical/cve-2026-147880-sandbox-cast-google-chrome-177bb7.md)
 - [CVE-2026-147897؛ اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-147897-google-chrome-53fe3f.md)
 - [CVE-2026-147929: فرار از sandbox در مسیر چاپ Google Chrome روی ویندوز](critical/cve-2026-147929-sandbox-google-chrome-49b4e8.md)
 - [CVE-2026-147945: نقص در ANGLE، فرار از sandbox مرورگر در Google Chrome](critical/cve-2026-147945-angle-sandbox-google-chrome-c269ec.md)
