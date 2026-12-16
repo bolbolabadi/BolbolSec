@@ -616,6 +616,7 @@ Vulnerabilities
 - [CVE-2026-136564: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-136564-local-privilege-escalation-via-use-after-free-in-0e39c7.md)
 - [CVE-2026-136565: Visual Studio Use-After-Free Enables Local Privilege Escalation](high/cve-2026-136565-visual-studio-use-after-free-enables-local-privi-191206.md)
 - [CVE-2026-136568: Algorithmic Complexity Flaw Enables Remote Denial of Service in ASP.NET Core](high/cve-2026-136568-algorithmic-complexity-flaw-enables-remote-denia-e44284.md)
+- [CVE-2026-136569: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-136569-local-privilege-escalation-via-use-after-free-in-7a964d.md)
 - [CVE-2026-136570: Unauthenticated Network Denial of Service in .NET](high/cve-2026-136570-unauthenticated-network-denial-of-service-in-net-a3f0f2.md)
 - [CVE-2026-136571: Use-After-Free in Microsoft Visual Studio Opens Local Privilege Escalation Path](high/cve-2026-136571-use-after-free-in-microsoft-visual-studio-opens--636166.md)
 - [CVE-2026-136572: ASP.NET Core Resource Exhaustion Enables Remote Denial of Service](high/cve-2026-136572-asp-net-core-resource-exhaustion-enables-remote--f8e243.md)
