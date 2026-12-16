@@ -1305,6 +1305,7 @@ Vulnerabilities
 - [CVE-2026-66136: PMIC driver block-read IOCTL flaw permits out-of-bounds memory reads](high/cve-2026-66136-pmic-driver-block-read-ioctl-flaw-permits-out-of--1fbe25.md)
 - [CVE-2026-67634: Heap Overflow Enables Authenticated Remote Code Execution in Microsoft SQL Server](high/cve-2026-67634-heap-overflow-enables-authenticated-remote-code-e-b11c3e.md)
 - [CVE-2026-68602: Race Condition in WLAN Subsystem Enables Local Privilege Escalation](high/cve-2026-68602-race-condition-in-wlan-subsystem-enables-local-pr-faded5.md)
+- [CVE-2026-68604: Use-After-Free in Android GPU Component Enables Local Privilege Escalation](high/cve-2026-68604-use-after-free-in-android-gpu-component-enables-l-2dac4f.md)
 - [CVE-2026-68609: Local Privilege Escalation via Out-of-Bounds Write in wlan](high/cve-2026-68609-local-privilege-escalation-via-out-of-bounds-writ-153c00.md)
 - [CVE-2026-68612: Out-of-Bounds Write in Modem Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68612-out-of-bounds-write-in-modem-enables-remote-privi-536e65.md)
 - [CVE-2026-68618: Modem Out-of-Bounds Write Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68618-modem-out-of-bounds-write-enables-remote-privileg-f70a06.md)
