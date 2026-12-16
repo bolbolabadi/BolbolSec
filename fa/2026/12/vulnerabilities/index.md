@@ -594,6 +594,7 @@
 - [CVE-2026-136582؛ ارتقای محلی امتیازات در Windows Installer](high/cve-2026-136582-windows-installer-72a027.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
 - [آسیب‌پذیری CVE-2026-136612 در Kiali؛ سرقت توکن ServiceAccount فقط با یک درخواست](high/cve-2026-136612-kiali-serviceaccount-342fae.md)
+- [CVE-2026-136826؛ کنترل دسترسی ناقص در سرویس‌های الزامات سفارش Apache OFBiz](high/cve-2026-136826-apache-ofbiz-4b6fc5.md)
 - [CVE-2026-136959؛ اجرای کد از راه دور در Sonatype Nexus Repository 3](high/cve-2026-136959-sonatype-nexus-repository-3-06f1f8.md)
 - [CVE-2026-137047؛ اسکریپتنویسی بینسایتی ذخیره‌شده در افزونه Click to Chat – HoliThemes](high/cve-2026-137047-click-to-chat-holithemes-52f011.md)
 - [CVE-2026-137111؛ دور زدن سطح‌بندی دسترسی pipeline در GitLab CE/EE](high/cve-2026-137111-pipeline-gitlab-ce-ee-6595f5.md)
