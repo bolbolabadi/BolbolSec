@@ -1078,6 +1078,7 @@ Vulnerabilities
 - [CVE-2026-147582: Unauthenticated Logical-Time Manipulation Disrupts MongoDB Sharded Clusters](high/cve-2026-147582-unauthenticated-logical-time-manipulation-disrup-ec8071.md)
 - [CVE-2026-147583: Unauthenticated NULL Pointer Dereference Crashes MongoDB Server Nodes](high/cve-2026-147583-unauthenticated-null-pointer-dereference-crashes-9240e5.md)
 - [CVE-2026-147820: Authenticated Cross-User File Deletion in chibisafe](high/cve-2026-147820-authenticated-cross-user-file-deletion-in-chibis-866650.md)
+- [CVE-2026-148490: Jenkins Git client Plugin Push Injection Enables OS Command Execution](high/cve-2026-148490-jenkins-git-client-plugin-push-injection-enables-8603ae.md)
 - [CVE-2026-148718: DoS Vulnerability in plist npm Binary Parser via Duplicate Offset Entries](high/cve-2026-148718-dos-vulnerability-in-plist-npm-binary-parser-via-b3a29e.md)
 - [CVE-2026-148745: Stored XSS Risk in Cozmoslabs Paid Member Subscriptions](high/cve-2026-148745-stored-xss-risk-in-cozmoslabs-paid-member-subscr-c392fd.md)
 - [CVE-2026-148756: Stored XSS Affects WCFM Membership Before 2.12.1](high/cve-2026-148756-stored-xss-affects-wcfm-membership-before-2-12-1-fd1fbf.md)
