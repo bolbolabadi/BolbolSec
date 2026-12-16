@@ -1108,6 +1108,7 @@ Vulnerabilities
 - [CVE-2026-145360: bb-browser Hub Mode Exposes Unauthenticated Browser Control](high/cve-2026-145360-bb-browser-hub-mode-exposes-unauthenticated-brow-b72b7f.md)
 - [CVE-2026-145364: Istio Ambient Mesh Policy Flaw Can Permit Plaintext Traffic](high/cve-2026-145364-istio-ambient-mesh-policy-flaw-can-permit-plaint-48043d.md)
 - [CVE-2026-145367: Istio Ambient Mode Waypoint Configuration Can Trigger istiod Crash Looping](high/cve-2026-145367-istio-ambient-mode-waypoint-configuration-can-tr-fe8a01.md)
+- [CVE-2026-145371: Namespace-Scoped Istio Crash-Loop in Ambient Mode](high/cve-2026-145371-namespace-scoped-istio-crash-loop-in-ambient-mod-af3f32.md)
 - [CVE-2026-145372: Namespace-Scoped Triggers Can Crash Istio istiod](high/cve-2026-145372-namespace-scoped-triggers-can-crash-istio-istiod-d92180.md)
 - [CVE-2026-145396: Apple Kernel Memory-Protection Bypass Fixed Across Platform Releases](high/cve-2026-145396-apple-kernel-memory-protection-bypass-fixed-acro-7d698b.md)
 - [CVE-2026-145397: Out-of-Bounds Write in Apple WebKit Stack Fixed Across Safari, iOS, macOS and visionOS](high/cve-2026-145397-out-of-bounds-write-in-apple-webkit-stack-fixed--c1aa38.md)
