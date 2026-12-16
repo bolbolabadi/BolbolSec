@@ -607,6 +607,7 @@ Vulnerabilities
 - [CVE-2026-136582: Improper Access Control in Windows Installer Enables Local Privilege Escalation](high/cve-2026-136582-improper-access-control-in-windows-installer-ena-675bea.md)
 - [CVE-2026-136598: Stored XSS in WordPress External Links Plugin via Comment Parameter](high/cve-2026-136598-stored-xss-in-wordpress-external-links-plugin-vi-c776f6.md)
 - [CVE-2026-136612: Kiali Tracing Check Endpoint Enables SSRF and Credential Exfiltration](high/cve-2026-136612-kiali-tracing-check-endpoint-enables-ssrf-and-cr-1a6c45.md)
+- [CVE-2026-136678: grub2 XFS Driver Heap Out-of-Bounds Write Opens Path to Secure Boot Bypass](high/cve-2026-136678-grub2-xfs-driver-heap-out-of-bounds-write-opens--560557.md)
 - [CVE-2026-136959: Untrusted CocoaPods Git Submodules Enable Code Execution in Nexus Repository 3](high/cve-2026-136959-untrusted-cocoapods-git-submodules-enable-code-e-c1d397.md)
 - [CVE-2026-137047: Stored XSS in the WordPress Click to Chat – HoliThemes Plugin](high/cve-2026-137047-stored-xss-in-the-wordpress-click-to-chat-holith-ca7d45.md)
 - [CVE-2026-137111: GitLab Composite Identity Token Authorization Bypass](high/cve-2026-137111-gitlab-composite-identity-token-authorization-by-9a1979.md)
