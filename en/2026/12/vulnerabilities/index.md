@@ -1044,6 +1044,7 @@ Vulnerabilities
 - [CVE-2026-145364: Istio Ambient Mesh Policy Flaw Can Permit Plaintext Traffic](high/cve-2026-145364-istio-ambient-mesh-policy-flaw-can-permit-plaint-48043d.md)
 - [CVE-2026-145367: Istio Ambient Mode Waypoint Configuration Can Trigger istiod Crash Looping](high/cve-2026-145367-istio-ambient-mode-waypoint-configuration-can-tr-fe8a01.md)
 - [CVE-2026-145372: Namespace-Scoped Triggers Can Crash Istio istiod](high/cve-2026-145372-namespace-scoped-triggers-can-crash-istio-istiod-d92180.md)
+- [CVE-2026-145396: Apple Kernel Memory-Protection Bypass Fixed Across Platform Releases](high/cve-2026-145396-apple-kernel-memory-protection-bypass-fixed-acro-7d698b.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
 - [CVE-2026-145649: JeecgBoot Password Reset Brute Force Enables Account Takeover](high/cve-2026-145649-jeecgboot-password-reset-brute-force-enables-acc-61b3fc.md)
 - [CVE-2026-145652: Obot MCP URL Template Injection Can Redirect Connections and Expose Sensitive Headers](high/cve-2026-145652-obot-mcp-url-template-injection-can-redirect-con-af627f.md)
