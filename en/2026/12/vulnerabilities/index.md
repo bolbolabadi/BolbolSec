@@ -1617,6 +1617,7 @@ Vulnerabilities
 - [CVE-2026-99930: Linux Kernel Commit-Charge Leak on Failed MAP_FIXED mmap Lets Local Users Skew Global Accounting](medium/cve-2026-99930-linux-kernel-commit-charge-leak-on-failed-map-fix-01a231.md)
 - [DPDK vhost-crypto TOCTOU Flaw Enables Guest-Triggered Out-of-Bounds Write](medium/dpdk-vhost-crypto-toctou-flaw-enables-guest-triggered-out-of-bou-e82e7c.md)
 - [EUVD-2026-154656: EduSoho Homework Result IDOR Exposes Student Data](medium/euvd-2026-154656-edusoho-homework-result-idor-exposes-student-da-2ecb71.md)
+- [EUVD-2026-157574: Stored XSS in FunnelKit Payment Gateway for Stripe WooCommerce Plugin via `errormessage` Parameter](medium/euvd-2026-157574-stored-xss-in-funnelkit-payment-gateway-for-str-7c8cc7.md)
 - [Google’s 2027 Chrome Trust Change: Sites Using P-256 Intermediate Certificates Need to Prepare](medium/google-s-2027-chrome-trust-change-sites-using-p-256-intermediate-a836f7.md)
 - [Jenkins Git client Plugin exposes repository credentials during Git LFS pulls — CVE-2026-148491](medium/jenkins-git-client-plugin-exposes-repository-credentials-during--b9485e.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
