@@ -2099,6 +2099,7 @@
 - [CVE-2026-84981؛ اجرای کد از راه دور با سطح root در HestiaCP](critical/cve-2026-84981-root-hestiacp-5e8e8c.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
 - [CVE-2026-90958؛ دور زدن قفل حساب در FreeIPA از مسیر SMB/NTLM](critical/cve-2026-90958-freeipa-smb-ntlm-0c799c.md)
+- [CVE-2026-99894: نقص مقداردهی اولیه در libceph هسته لینوکس](critical/cve-2026-99894-libceph-1131bc.md)
 - [جعل هویت شبک‌های در Microsoft Teams SDK با CVE-2026-139933](critical/microsoft-teams-sdk-cve-2026-139933-8c3e3d.md)
 - [سرریز عدد صحیح در V8 کروم: CVE-2026-91728 اجرای کد از راه دور با یک صفحه HTML](critical/v8-cve-2026-91728-html-96e9c2.md)
 - [بررسی خانواده آسیب‌پذیری‌های websocket-driver در Faye؛ از تکرار پیام تا انکار سرویس](critical/websocket-driver-faye-ffbb24.md)
