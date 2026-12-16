@@ -1264,6 +1264,7 @@ Vulnerabilities
 - [CVE-2026-59374: Spring Framework DataBinder Restriction Bypass Targets Indexed Properties](high/cve-2026-59374-spring-framework-databinder-restriction-bypass-ta-fea90b.md)
 - [CVE-2026-59378: Spring Boot Authentication Bypass via Actuator–Jersey Path Overlap](high/cve-2026-59378-spring-boot-authentication-bypass-via-actuator-je-05252a.md)
 - [CVE-2026-59383: Spring JdbcMessageStore allow-list regression enables unrestricted Java deserialization](high/cve-2026-59383-spring-jdbcmessagestore-allow-list-regression-ena-687173.md)
+- [CVE-2026-59416: CRLF Injection Enables FTP Command Injection in Spring Integration](high/cve-2026-59416-crlf-injection-enables-ftp-command-injection-in-s-c04944.md)
 - [CVE-2026-59427: Spring Cloud Gateway LocalResponseCache Can Disclose Protected Responses](high/cve-2026-59427-spring-cloud-gateway-localresponsecache-can-discl-12ffbd.md)
 - [CVE-2026-59433: Unauthenticated Eureka Dashboard Exposure Can Disclose Peer Credentials](high/cve-2026-59433-unauthenticated-eureka-dashboard-exposure-can-dis-e79a08.md)
 - [CVE-2026-59435: Spring Cloud Config Server Leaks Repository Credentials](high/cve-2026-59435-spring-cloud-config-server-leaks-repository-crede-b0b0b0.md)
