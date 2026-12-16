@@ -630,6 +630,7 @@
 - [آسیب‌پذیری CVE-2026-136813 در رابط NGFW DaemonManager؛ تهدیدی برای حساب‌های ممتاز](high/cve-2026-136813-ngfw-daemonmanager-cf2e96.md)
 - [CVE-2026-136826؛ کنترل دسترسی ناقص در سرویس‌های الزامات سفارش Apache OFBiz](high/cve-2026-136826-apache-ofbiz-4b6fc5.md)
 - [CVE-2026-136959؛ اجرای کد از راه دور در Sonatype Nexus Repository 3](high/cve-2026-136959-sonatype-nexus-repository-3-06f1f8.md)
+- [آسیب‌پذیری CVE-2026-137031 در arduino-esp32؛ فایل‌های حساس میکروکنترلر در دسترس مهاجم](high/cve-2026-137031-arduino-esp32-23921a.md)
 - [CVE-2026-137047؛ اسکریپتنویسی بینسایتی ذخیره‌شده در افزونه Click to Chat – HoliThemes](high/cve-2026-137047-click-to-chat-holithemes-52f011.md)
 - [CVE-2026-137111؛ دور زدن سطح‌بندی دسترسی pipeline در GitLab CE/EE](high/cve-2026-137111-pipeline-gitlab-ce-ee-6595f5.md)
 - [CVE-2026-137167؛ اجرای فرمان و نوشتن فایل در JMA Standard Receipt Software WebORCA On-Premises Edition](high/cve-2026-137167-jma-standard-receipt-software-weborca-on-premise-5683fc.md)
