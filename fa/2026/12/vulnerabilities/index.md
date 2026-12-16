@@ -558,6 +558,7 @@
 - [CVE-2026-135354: خطای use after free در Windows Storage Spaces Controller و خطر ارتقای امتیازات از راه دور](high/cve-2026-135354-use-after-free-windows-storage-spaces-controller-9ba522.md)
 - [CVE-2026-135621؛ اجرای اسکریپت ذخیره‌شده در افزونه WP Express Checkout](high/cve-2026-135621-wp-express-checkout-8d1862.md)
 - [آسیب‌پذیری CVE-2026-135621 در افزونه WP Express Checkout وردپرس؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](high/cve-2026-135621-wp-express-checkout-ca559e.md)
+- [CVE-2026-135833: نقص کنترل سطح‌بندی دسترسی در پایش CCMS در SAP NetWeaver AS ABAP](high/cve-2026-135833-ccms-sap-netweaver-as-abap-4546dc.md)
 - [CVE-2026-136002: آسیب‌پذیری XSS بازتابی در افزونه SureCart وردپرس پیش از نسخه ۴.۱۴.۰](high/cve-2026-136002-xss-surecart-8e1c8d.md)
 - [CVE-2026-136016؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Aman NextMove Lite](high/cve-2026-136016-aman-nextmove-lite-9be154.md)
 - [CVE-2026-136046: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در افزونه The Events Calendar](high/cve-2026-136046-the-events-calendar-ce34f5.md)
