@@ -8,6 +8,7 @@ Vulnerabilities
 - [Code Injection Flaw in CodeIgniter4 View Parser Conditional Tags (CVE-2026-142154)](high/code-injection-flaw-in-codeigniter4-view-parser-conditional-tags-c67dc6.md)
 - [CVE-2023-1531: Google Chrome ANGLE Use-After-Free Enables Heap Corruption](high/cve-2023-1531-google-chrome-angle-use-after-free-enables-heap-co-5e25d4.md)
 - [CVE-2024-21626: Leaked File Descriptor in runc Opens Path to Full Container Escape](high/cve-2024-21626-leaked-file-descriptor-in-runc-opens-path-to-full-97d69b.md)
+- [CVE-2024-30088: Windows Kernel TOCTOU Flaw Enables Privilege Escalation](high/cve-2024-30088-windows-kernel-toctou-flaw-enables-privilege-esca-db9245.md)
 - [CVE-2024-38517: Integer Underflow in Tencent RapidJSON ParseNumber() Enables Privilege Escalation](high/cve-2024-38517-integer-underflow-in-tencent-rapidjson-parsenumbe-f20640.md)
 - [CVE-2024-39684: Integer Overflow in Tencent RapidJSON Enables Privilege Escalation via Crafted JSON](high/cve-2024-39684-integer-overflow-in-tencent-rapidjson-enables-pri-6bd52c.md)
 - [CVE-2024-7532: Critical ANGLE Memory-Safety Flaw Exploited Through Crafted Web Pages](high/cve-2024-7532-critical-angle-memory-safety-flaw-exploited-throug-36e8e3.md)
