@@ -144,6 +144,7 @@ Vulnerabilities
 - [CVE-2026-122717: Heap Overflow Enables Local Privilege Escalation in Windows Connected User Experiences and Telemetry](high/cve-2026-122717-heap-overflow-enables-local-privilege-escalation-554828.md)
 - [CVE-2026-122722: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122722-heap-based-buffer-overflow-in-microsoft-graphics-aa0fbd.md)
 - [CVE-2026-122725: Use-After-Free in Windows Installer Enables Local Privilege Escalation](high/cve-2026-122725-use-after-free-in-windows-installer-enables-loca-98a9ef.md)
+- [CVE-2026-122732: High-Severity Relative Path Traversal in Visual Studio Enables Network-Based Code Execution](high/cve-2026-122732-high-severity-relative-path-traversal-in-visual--7e350f.md)
 - [CVE-2026-122737: Local Privilege Escalation via Race Condition in Windows User Manager Service](high/cve-2026-122737-local-privilege-escalation-via-race-condition-in-4ecb78.md)
 - [CVE-2026-122739: Heap Overflow in Windows Win32K Enables Local Privilege Escalation](high/cve-2026-122739-heap-overflow-in-windows-win32k-enables-local-pr-d0217d.md)
 - [CVE-2026-122742: Heap-Based Buffer Overflow in Windows CoreShell Enables Local Privilege Escalation](high/cve-2026-122742-heap-based-buffer-overflow-in-windows-coreshell--d7fe8b.md)
