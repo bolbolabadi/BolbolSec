@@ -56,6 +56,7 @@
 - [CVE-2026-121315؛ اجرای کد از راه دور در Adobe Illustrator با گشودن فایل مخرب](high/cve-2026-121315-adobe-illustrator-ad4156.md)
 - [CVE-2026-121325؛ نوشتن خارج از محدوده در Illustrator و خطر اجرای کد](high/cve-2026-121325-illustrator-55c90e.md)
 - [CVE-2026-121327؛ اجرای کد از راه دور در Illustrator با آزادسازی دوباره حافظه](high/cve-2026-121327-illustrator-ad063a.md)
+- [CVE-2026-121331؛ اجرای کد دلخواه در Adobe Illustrator هنگام باز کردن فایل مخرب](high/cve-2026-121331-adobe-illustrator-0d5557.md)
 - [CVE-2026-121807؛ کنترل مصرف حافظه در انتقال‌های Socket در phoenixframework phoenix](high/cve-2026-121807-socket-phoenixframework-phoenix-3a1bc6.md)
 - [CVE-2026-121834: تزریق فرمان در IBM AIX و VIOS با امتیاز ۷.۸](high/cve-2026-121834-ibm-aix-vios-b13dbb.md)
 - [CVE-2026-121883: جاوا‌سازی غیرقابل اعتماد در Apache Camel Netty](high/cve-2026-121883-apache-camel-netty-bc00dc.md)
