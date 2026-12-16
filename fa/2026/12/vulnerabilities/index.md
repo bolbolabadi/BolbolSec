@@ -1074,6 +1074,7 @@
 - [CVE-2026-145661؛ افشای کلید خصوصی CA در BaaRai ARTEX](high/cve-2026-145661-ca-baarai-artex-36be37.md)
 - [CVE-2026-145782؛ کنترل مسیر ذخیره‌سازی در pgAdmin 4](high/cve-2026-145782-pgadmin-4-de6b2e.md)
 - [CVE-2026-145785: عبور از عامل دوم احراز هویت در pgAdmin 4](high/cve-2026-145785-pgadmin-4-d76579.md)
+- [CVE-2026-145793: دور زدن احراز هویت دو مرحله‌ای در pgAdmin 4 و امکان ایجاد در پشتی پنهان](high/cve-2026-145793-pgadmin-4-ecbbe6.md)
 - [CVE-2026-145795 در pgAdmin 4: اختلاف رمزگذاری می‌تواند به اجرای فرمان برسد](high/cve-2026-145795-pgadmin-4-cd2e76.md)
 - [CVE-2026-145808؛ بارگذاری مدل دلخواه در Hugging Face Transformers و خطر اجرای کد](high/cve-2026-145808-hugging-face-transformers-20f4cd.md)
 - [CVE-2026-145815: آسیب‌پذیری سطحبندی دسترسی در xxl-job تا نسخه ۳.۵.۰](high/cve-2026-145815-xxl-job-6ece71.md)
