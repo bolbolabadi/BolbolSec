@@ -12,6 +12,7 @@
 - [CVE-2024-39684؛ سرریز عدد صحیح در Tencent RapidJSON و مسیر ارتقای امتیازات](high/cve-2024-39684-tencent-rapidjson-f3142b.md)
 - [CVE-2024-7532؛ آسیب‌پذیری حافظه در ANGLE و خطر برای Google Chrome](high/cve-2024-7532-angle-google-chrome-e308aa.md)
 - [CVE-2025-10502؛ سرریز بافر هیپ در ANGLE و خطر بهره‌برداری از راه دور در Google Chrome](high/cve-2025-10502-angle-google-chrome-9f8994.md)
+- [CVE-2026-100027؛ سرریز بافر در هسته ۳۲ بیتی لینوکس](high/cve-2026-100027-318c76.md)
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
 - [CVE-2026-102498: آسیب‌پذیری FreeIPA که به مهاجم راه دور، ارتقای امتیازات کامل می‌دهد](high/cve-2026-102498-freeipa-d0b247.md)
 - [CVE-2026-104156؛ امکان ایجاد پیوند Bluetooth بدون رضایت کاربر در Android](high/cve-2026-104156-bluetooth-android-81795f.md)
