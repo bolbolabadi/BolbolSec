@@ -484,6 +484,7 @@
 - [CVE-2026-132569؛ اجرای کد از راه دور در Microsoft Exchange Server](high/cve-2026-132569-microsoft-exchange-server-8b9251.md)
 - [CVE-2026-132577؛ تهدید انکار سرویس در Microsoft Exchange Server](high/cve-2026-132577-microsoft-exchange-server-3e605b.md)
 - [CVE-2026-132578؛ جعل هویت شبکه‌ای در Microsoft Exchange Server](high/cve-2026-132578-microsoft-exchange-server-956be7.md)
+- [CVE-2026-132585؛ جعل هویت در Skype for Business می‌تواند هویت کاربران را آلوده کند](high/cve-2026-132585-skype-for-business-2773db.md)
 - [CVE-2026-132829؛ اعتبارسنجی نادرست گواهی در مؤلفه FTP اپاچ کمل](high/cve-2026-132829-ftp-27d713.md)
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
 - [CVE-2026-133285؛ ناسازگاری پارامتر طول در .NET و خطر انکار سرویس](high/cve-2026-133285-net-b93ad3.md)
