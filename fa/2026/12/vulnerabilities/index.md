@@ -1176,6 +1176,7 @@
 - [CVE-2026-95465: خطای منطقی در درایور Edge TPU هسته اندروید و خطر ارتقای سطح دسترسی](high/cve-2026-95465-edge-tpu-fd45d1.md)
 - [CVE-2026-96426؛ بازپخش فرمان باز‌شدن دروازه در ارتباط BPA9](high/cve-2026-96426-bpa9-09390a.md)
 - [CVE-2026-96433: دور زدن بررسی انتقال فایل در افزونه Snowflake گرافانا با کمک SQL macro](high/cve-2026-96433-snowflake-sql-macro-bfcf4e.md)
+- [CVE-2026-99883؛ دور زدن کنترل دسترسی loop device در هسته Linux](high/cve-2026-99883-loop-device-linux-921874.md)
 - [افشای محتوای محدود در dotCMS با CVE-2026-121987](high/dotcms-cve-2026-121987-db144c.md)
 - [افشای توکن‌های eauth در Salt master با شناسه CVE-2026-47798](high/eauth-salt-master-cve-2026-47798-e39246.md)
 - [آسیب‌پذیری آزادسازی مضاعف در EFS ویندوز با شناسه CVE-2026-122294](high/efs-cve-2026-122294-51c53a.md)
