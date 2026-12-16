@@ -1373,6 +1373,7 @@ Vulnerabilities
 - [Stored XSS in HivePress WordPress Plugin Tracked as CVE-2026-144221](high/stored-xss-in-hivepress-wordpress-plugin-tracked-as-cve-2026-144-a07562.md)
 - [Stored XSS Patched in CyberChimps Responsive Addons for Elementor (CVE-2026-138508)](high/stored-xss-patched-in-cyberchimps-responsive-addons-for-elemento-4b8c18.md)
 - [Stored XSS Risks in Groundhogg, Geo Mashup, and Simple Product Options for WooCommerce Plugins](high/stored-xss-risks-in-groundhogg-geo-mashup-and-simple-product-opt-2a9f1e.md)
+- [Three ModSecurity Flaws (GHSA-9qx2-v93v-6hh8 and Siblings) Leak Server Secrets and Crash Apache](high/three-modsecurity-flaws-ghsa-9qx2-v93v-6hh8-and-siblings-leak-se-1f8539.md)
 
 ## Medium
 
