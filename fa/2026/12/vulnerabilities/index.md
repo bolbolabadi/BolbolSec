@@ -2073,6 +2073,7 @@
 - [CVE-2026-137331؛ حذف دائمی محتوا در vBulletin با دور زدن کنترل دسترسی](critical/cve-2026-137331-vbulletin-157813.md)
 - [آسیب‌پذیری CVE-2026-137827 در آپاچی؛ همگام‌سازی ناقص HTTP/2 می‌تواند به اجرای کد از راه دور منجر شود](critical/cve-2026-137827-http-2-75b4b4.md)
 - [CVE-2026-137834؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Zimbra Collaboration Suite](critical/cve-2026-137834-zimbra-collaboration-suite-32cebc.md)
+- [CVE-2026-137835؛ اجرای JavaScript از طریق نام فرستنده در Zimbra](critical/cve-2026-137835-javascript-zimbra-482c14.md)
 - [CVE-2026-137903؛ تزریق SQL در MY ERP و خطر دسترسی به پایگاه‌داده](critical/cve-2026-137903-sql-my-erp-80a53d.md)
 - [CVE-2026-138091؛ آسیب‌پذیری احراز هویت در روتر Tenda AC10U](critical/cve-2026-138091-tenda-ac10u-620644.md)
 - [تحلیل آسیب‌پذیری CVE-2026-138540 در Gravity Wiz GP Populate Anything](critical/cve-2026-138540-gravity-wiz-gp-populate-anything-912d29.md)
