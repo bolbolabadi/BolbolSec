@@ -295,6 +295,7 @@ Vulnerabilities
 - [CVE-2026-125604: DNS Server Race Condition Enables Authorized Remote Code Execution](high/cve-2026-125604-dns-server-race-condition-enables-authorized-rem-f0bd46.md)
 - [CVE-2026-125608 Enables Local Privilege Escalation Through Windows Graphics Kernel](high/cve-2026-125608-enables-local-privilege-escalation-through-windo-8aed13.md)
 - [CVE-2026-125610: Local Privilege Escalation in Windows Hyper-V](high/cve-2026-125610-local-privilege-escalation-in-windows-hyper-v-74f6c6.md)
+- [CVE-2026-125611: Local Privilege Escalation Vulnerability in Windows Hyper-V](high/cve-2026-125611-local-privilege-escalation-vulnerability-in-wind-97bd1a.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
 - [CVE-2026-125686: TeamViewer Audio Kernel Driver Flaw Enables Local Privilege Escalation](high/cve-2026-125686-teamviewer-audio-kernel-driver-flaw-enables-loca-897670.md)
 - [CVE-2026-125687: Local Privilege Escalation in TeamViewer Full Client and Host](high/cve-2026-125687-local-privilege-escalation-in-teamviewer-full-cl-4f8e35.md)
