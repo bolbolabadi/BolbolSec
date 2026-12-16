@@ -2120,6 +2120,7 @@ Vulnerabilities
 - [Linux Kernel CVE-2026-142933: Uninitialized S1G Rate Triggers mac80211 Warning During Station Teardown](informational/linux-kernel-cve-2026-142933-uninitialized-s1g-rate-triggers-mac-c8f129.md)
 - [Linux Kernel Race in mlx5e IPsec Path: Analyzing CVE-2026-143208](informational/linux-kernel-race-in-mlx5e-ipsec-path-analyzing-cve-2026-143208-e2f856.md)
 - [Maat Framework Listing Misclassified as Exploit Code](informational/maat-framework-listing-misclassified-as-exploit-code-df8625.md)
+- [Microsoft Issues Out-of-Band Windows Hotpatch Fixes for Enterprise Startup Failures](informational/microsoft-issues-out-of-band-windows-hotpatch-fixes-for-enterpri-935816.md)
 - [Microsoft's December 2026 Patch Tuesday: 1,329 CVEs Addressed, One Exchange Flaw Already Exploited](informational/microsoft-s-december-2026-patch-tuesday-1-329-cves-addressed-one-00e752.md)
 - [Microsoft Ships Out-of-Band Hotpatches to Fix Windows Boot Failures After December 2026 Hotpatch Rollout](informational/microsoft-ships-out-of-band-hotpatches-to-fix-windows-boot-failu-1c84ce.md)
 - [NSA Calls for Faster Post-Quantum Cryptography Migration After AI-Assisted Research](informational/nsa-calls-for-faster-post-quantum-cryptography-migration-after-a-f718e9.md)
