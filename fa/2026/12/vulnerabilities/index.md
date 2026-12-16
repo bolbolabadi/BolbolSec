@@ -2136,6 +2136,7 @@
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-135332؛ سرریز بافر هَپ در Microsoft Defender با امکان اجرای کد از راه دور](critical/cve-2026-135332-microsoft-defender-8cbdeb.md)
 - [CVE-2026-135353؛ اجرای کد از راه دور با نوشتن خارج از محدوده در Windows OLE](critical/cve-2026-135353-windows-ole-75c11f.md)
+- [آسیب‌پذیری CVE-2026-135497 در روتر‌های قدیمی شیائومی؛ پیکربندی نادرستی که مهاجم را به root می‌رس‌اند](critical/cve-2026-135497-root-eb0726.md)
 - [CVE-2026-136558؛ ارتقای امتیازات در Microsoft Azure Kubernetes Service](critical/cve-2026-136558-microsoft-azure-kubernetes-service-fffe0d.md)
 - [CVE-2026-136561؛ خطر بحرانی سرریز بافر در Microsoft Office SharePoint](critical/cve-2026-136561-microsoft-office-sharepoint-665a1e.md)
 - [CVE-2026-136562؛ سرریز بافر heap در Microsoft Office SharePoint با خطر اجرای کد از راه دور](critical/cve-2026-136562-heap-microsoft-office-sharepoint-ba1102.md)
