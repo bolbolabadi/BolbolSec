@@ -786,6 +786,7 @@ Vulnerabilities
 - [CVE-2026-140251: node-tar Crafted Archive Deadlock Causes POSIX Extraction Denial of Service](high/cve-2026-140251-node-tar-crafted-archive-deadlock-causes-posix-e-750332.md)
 - [CVE-2026-140252: node-tar synchronous stream extraction can hang indefinitely](high/cve-2026-140252-node-tar-synchronous-stream-extraction-can-hang--971a7e.md)
 - [CVE-2026-140365: ARTEX Admin Login Lacks Throttling and Ships an 8-Character Default Password](high/cve-2026-140365-artex-admin-login-lacks-throttling-and-ships-an--6c4a9c.md)
+- [CVE-2026-140406: Ghost Brute-Force Protection Bypass Enables Unauthenticated Credential Guessing](high/cve-2026-140406-ghost-brute-force-protection-bypass-enables-unau-a1ee94.md)
 - [CVE-2026-140427: Durable Workflow Task Webhooks Missing Lease Ownership Check Lets Workers Hijack Each Other's Tasks](high/cve-2026-140427-durable-workflow-task-webhooks-missing-lease-own-cb6ba6.md)
 - [CVE-2026-140849: Nokia SR OS malformed-packet flaws can reset control-plane components](high/cve-2026-140849-nokia-sr-os-malformed-packet-flaws-can-reset-con-f47049.md)
 - [CVE-2026-140999: Stored XSS Vulnerability in Contest Gallery](high/cve-2026-140999-stored-xss-vulnerability-in-contest-gallery-6e9648.md)
