@@ -1173,6 +1173,7 @@ Vulnerabilities
 - [CVE-2026-145785: pgAdmin 4 Multi-Factor Authentication Bypass Exposes Administrative and Database Operations](high/cve-2026-145785-pgadmin-4-multi-factor-authentication-bypass-exp-a33dac.md)
 - [CVE-2026-145795: Encoding Mismatch Enables Command Execution in pgAdmin 4 Import/Export](high/cve-2026-145795-encoding-mismatch-enables-command-execution-in-p-53cbd1.md)
 - [CVE-2026-145808: Unauthenticated Model Loading in Hugging Face Transformers](high/cve-2026-145808-unauthenticated-model-loading-in-hugging-face-tr-a479b5.md)
+- [CVE-2026-145815: Missing Authorization in xxl-job /jobinfo/update Enables Cross-Group Job Takeover](high/cve-2026-145815-missing-authorization-in-xxl-job-jobinfo-update--f3d873.md)
 - [CVE-2026-145824: Local Privilege Escalation in Red Star OS 3.0](high/cve-2026-145824-local-privilege-escalation-in-red-star-os-3-0-69eeda.md)
 - [CVE-2026-145832: Team Fortress 2 Heap Overflow Enables Client and Server Code Execution](high/cve-2026-145832-team-fortress-2-heap-overflow-enables-client-and-d0d08e.md)
 - [CVE-2026-145898: Linux DRM MSM Rejects Invalid GEM_SUBMIT BO Attachments in VM_BIND Contexts](high/cve-2026-145898-linux-drm-msm-rejects-invalid-gem-submit-bo-atta-1fee04.md)
