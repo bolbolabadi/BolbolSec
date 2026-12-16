@@ -32,6 +32,7 @@
 - [CVE-2026-109458؛ ارتقای امتیازات محلی در Windows Parental Controls](high/cve-2026-109458-windows-parental-controls-9b9471.md)
 - [CVE-2026-109792؛ انکار سرویس بدون احراز هویت در SAP NetWeaver Application Server for ABAP](high/cve-2026-109792-sap-netweaver-application-server-for-abap-da174c.md)
 - [CVE-2026-110538: نبود بررسی سطح‌بندی دسترسی در Samba AD LDAP](high/cve-2026-110538-samba-ad-ldap-abf379.md)
+- [CVE-2026-111476: آسیب‌پذیری تزریق CRLF در Apache Camel Undertow](high/cve-2026-111476-crlf-apache-camel-undertow-79ceea.md)
 - [CVE-2026-111586؛ نوشتن فایل خارج از پوشه مقصد در TeamViewer برای Linux](high/cve-2026-111586-teamviewer-linux-532b6f.md)
 - [CVE-2026-112194؛ خطر XXE در مؤلفه Smooks اپاچی کامل](high/cve-2026-112194-xxe-smooks-01a372.md)
 - [CVE-2026-112253: آسیب‌پذیری XXE در مؤلفه XSLT Saxon از Apache Camel](high/cve-2026-112253-xxe-xslt-saxon-apache-camel-824d0e.md)
