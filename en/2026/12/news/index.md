@@ -473,6 +473,7 @@ News
 - [The First 48 Hours After a Vulnerability Report: A SaaS Startup Playbook](informational/the-first-48-hours-after-a-vulnerability-report-a-saas-startup-p-4699fd.md)
 - [The Human Weight of Cybersecurity Leadership: What Senior CISOs Say About Pressure, Trust and Preparedness](informational/the-human-weight-of-cybersecurity-leadership-what-senior-cisos-s-b6d795.md)
 - [UK Exercises Coordinated Response to Major Cyber Incidents](informational/uk-exercises-coordinated-response-to-major-cyber-incidents-c7c868.md)
+- [Ukraine Disrupts Deepfake-Enabled Fraud Call Centers Targeting Dating Scam and Government-Impersonation Victims](informational/ukraine-disrupts-deepfake-enabled-fraud-call-centers-targeting-d-8bfb12.md)
 - [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
 - [Windows 11 Boot Failures Linked to Legacy Optical-Drive Driver](informational/windows-11-boot-failures-linked-to-legacy-optical-drive-driver-1c37c4.md)
