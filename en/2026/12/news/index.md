@@ -460,6 +460,7 @@ News
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Propaganda Defacement Hits DTEK's Kyiv Outage Website During Ongoing Blackouts](informational/propaganda-defacement-hits-dtek-s-kyiv-outage-website-during-ong-0d76ea.md)
 - [Quantum-Safe Migration Turns Cryptographic Inventory into a Strategic Security Control](informational/quantum-safe-migration-turns-cryptographic-inventory-into-a-stra-4cedfd.md)
+- [Relapse Exploit Targets PlayStation 5 Browser Across Firmware 7.00–13.60](informational/relapse-exploit-targets-playstation-5-browser-across-firmware-7--9b4c84.md)
 - [Roblox Anti-Cheat Warnings Can Masquerade as Windows Notifications](informational/roblox-anti-cheat-warnings-can-masquerade-as-windows-notificatio-403956.md)
 - [Romacs 0.1.0 Expands the Emacs Umbrella—and the Security Boundary](informational/romacs-0-1-0-expands-the-emacs-umbrella-and-the-security-boundar-0e2908.md)
 - [Ronin Ruby Security Toolkit Reference Is Informational, Not a Vulnerability](informational/ronin-ruby-security-toolkit-reference-is-informational-not-a-vul-055757.md)
