@@ -545,6 +545,7 @@ Vulnerabilities
 - [CVE-2026-133289: ASP.NET Core Remote DoS Risk Rooted in Algorithmic Complexity](high/cve-2026-133289-asp-net-core-remote-dos-risk-rooted-in-algorithm-6c7ccd.md)
 - [CVE-2026-133290: Authentication Spoofing in ASP.NET Core Enables Privilege Escalation](high/cve-2026-133290-authentication-spoofing-in-asp-net-core-enables--d62e12.md)
 - [CVE-2026-133293: Use-After-Free in .NET Opens Pre-Authentication Remote Code Execution Path](high/cve-2026-133293-use-after-free-in-net-opens-pre-authentication-r-bf08f0.md)
+- [CVE-2026-133298: Unauthenticated Denial of Service Risk in ASP.NET Core](high/cve-2026-133298-unauthenticated-denial-of-service-risk-in-asp-ne-196d63.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
 - [CVE-2026-133373: High-Severity Use-After-Free Enables Remote Code Execution in Microsoft Office](high/cve-2026-133373-high-severity-use-after-free-enables-remote-code-11a66b.md)
 - [CVE-2026-133377: SQL Server Incorrect Authorization Flaw Lets Authenticated Attackers Escalate Privileges](high/cve-2026-133377-sql-server-incorrect-authorization-flaw-lets-aut-9672ee.md)
