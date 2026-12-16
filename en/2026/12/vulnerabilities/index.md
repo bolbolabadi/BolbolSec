@@ -16,6 +16,7 @@ Vulnerabilities
 - [CVE-2026-100032: Alpha Linux TLB Shootdown Flaw Can Leave Stale Translations](high/cve-2026-100032-alpha-linux-tlb-shootdown-flaw-can-leave-stale-t-274864.md)
 - [CVE-2026-100034: Linux Kernel Alpha TLB Invalidation Flaw Leaves Stale Translations](high/cve-2026-100034-linux-kernel-alpha-tlb-invalidation-flaw-leaves--6cc4f9.md)
 - [CVE-2026-100037: A Stale-Translation Bug in the Linux Kernel's Alpha TLB Flush Path](high/cve-2026-100037-a-stale-translation-bug-in-the-linux-kernel-s-al-3d0159.md)
+- [CVE-2026-100039: Linux Alpha MMU Context Flaw Risks Cross-Process Memory Access](high/cve-2026-100039-linux-alpha-mmu-context-flaw-risks-cross-process-8b3dca.md)
 - [CVE-2026-100098: Linux nvmet ZNS Reports Can Disclose Stale Kernel Memory](high/cve-2026-100098-linux-nvmet-zns-reports-can-disclose-stale-kerne-1c799f.md)
 - [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
 - [CVE-2026-102498: FreeIPA VLV ACI Flaw Could Enable Unauthenticated Administrator Takeover](high/cve-2026-102498-freeipa-vlv-aci-flaw-could-enable-unauthenticate-0a35dc.md)
