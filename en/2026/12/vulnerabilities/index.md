@@ -1098,6 +1098,7 @@ Vulnerabilities
 - [CVE-2026-146837: GNU C Library `catopen` Locale Traversal Opens Door to Arbitrary Code Execution](high/cve-2026-146837-gnu-c-library-catopen-locale-traversal-opens-doo-c2a4ad.md)
 - [CVE-2026-146838: GNU C Library Locale Flaw Can Undermine Conversion Buffer Sizing](high/cve-2026-146838-gnu-c-library-locale-flaw-can-undermine-conversi-70fcc6.md)
 - [CVE-2026-147054: Mozilla Firefox and Thunderbird Networking Privilege Escalation](high/cve-2026-147054-mozilla-firefox-and-thunderbird-networking-privi-9e8d38.md)
+- [CVE-2026-147118: Use-After-Free in Mozilla's CSS Engine Fixed Across Firefox and Thunderbird](high/cve-2026-147118-use-after-free-in-mozilla-s-css-engine-fixed-acr-dcd87c.md)
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
 - [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
 - [CVE-2026-147320: Stored XSS in Xylus Themes WP Event Aggregator](high/cve-2026-147320-stored-xss-in-xylus-themes-wp-event-aggregator-85ba32.md)
