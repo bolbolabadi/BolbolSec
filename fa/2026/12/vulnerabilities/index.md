@@ -1149,6 +1149,7 @@
 - [CVE-2026-147582؛ اختلال گسترده در خوشه‌های Sharded MongoDB Server](high/cve-2026-147582-sharded-mongodb-server-5ad956.md)
 - [CVE-2026-147583؛ خطر توقف بدون احراز هویت در MongoDB Server](high/cve-2026-147583-mongodb-server-20e2c1.md)
 - [CVE-2026-147820؛ حذف غیرمجاز فایل‌ها در chibisafe به‌دلیل نبود کنترل مالکیت](high/cve-2026-147820-chibisafe-8d491d.md)
+- [CVE-2026-148490؛ اجرای کد از راه دور در Jenkins Git client Plugin](high/cve-2026-148490-jenkins-git-client-plugin-170db6.md)
 - [CVE-2026-148718: انکار سرویس در بسته plist npm با یک فایل چند ده کیلوبایتی](high/cve-2026-148718-plist-npm-2ddebb.md)
 - [CVE-2026-148745؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Cozmoslabs Paid Member Subscriptions](high/cve-2026-148745-cozmoslabs-paid-member-subscriptions-e89e00.md)
 - [CVE-2026-148803؛ خطر درخواست‌های جعلی در افزونه Hippoo Mobile App for WooCommerce](high/cve-2026-148803-hippoo-mobile-app-for-woocommerce-7b066e.md)
