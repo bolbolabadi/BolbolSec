@@ -1170,6 +1170,7 @@ Vulnerabilities
 - [CVE-2026-59030: Race Condition in HostEmulationManager.java Enables Local Privilege Escalation](high/cve-2026-59030-race-condition-in-hostemulationmanager-java-enabl-910fcf.md)
 - [CVE-2026-59034: Heap Out-of-Bounds Read Enables Remote Information Disclosure](high/cve-2026-59034-heap-out-of-bounds-read-enables-remote-informatio-294c01.md)
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
+- [CVE-2026-59038: Android RemoteViews Logic Error Enables Local Privilege Escalation](high/cve-2026-59038-android-remoteviews-logic-error-enables-local-pri-50bbdb.md)
 - [CVE-2026-59054: Android InputDispatcher Logic Flaw Enables Local Privilege Escalation](high/cve-2026-59054-android-inputdispatcher-logic-flaw-enables-local--90aa75.md)
 - [CVE-2026-59055: Android Private Compute Core sandbox bypass enables local privilege escalation](high/cve-2026-59055-android-private-compute-core-sandbox-bypass-enabl-301a45.md)
 - [CVE-2026-59062: Logic Flaw in Android Cell Broadcast Handling Can Silently Suppress Emergency Alerts](high/cve-2026-59062-logic-flaw-in-android-cell-broadcast-handling-can-480efb.md)
