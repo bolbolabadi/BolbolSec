@@ -292,6 +292,7 @@
 - [CVE-2026-125604: آسیب‌پذیری Race Condition در DNS Server با امکان اجرای کد از راه دور](high/cve-2026-125604-race-condition-dns-server-bf9b60.md)
 - [CVE-2026-125608؛ ارتقای امتیازات محلی از راه نوشتن خارج از محدوده در Windows Graphics Kernel](high/cve-2026-125608-windows-graphics-kernel-13a4ea.md)
 - [CVE-2026-125610؛ آسیب‌پذیری Use after free در Windows Hyper-V و مسیر ارتقای امتیازات محلی](high/cve-2026-125610-use-after-free-windows-hyper-v-1e9657.md)
+- [CVE-2026-125628؛ آشفتگی نوع در LDAP سرور Samba و خطر انکار سرویس](high/cve-2026-125628-ldap-samba-163f90.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
 - [CVE-2026-125686؛ مسیر ارتقای امتیازات محلی در درایور صوتی TeamViewer](high/cve-2026-125686-teamviewer-470896.md)
 - [CVE-2026-125687؛ ارتقای امتیازات محلی در سرویس TeamViewer ویندوز](high/cve-2026-125687-teamviewer-d7993a.md)
