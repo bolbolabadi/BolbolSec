@@ -963,6 +963,7 @@ Vulnerabilities
 - [CVE-2026-142351: OS Command Injection in InHand IR302, IR305, and IR315 Routers](high/cve-2026-142351-os-command-injection-in-inhand-ir302-ir305-and-i-fe8435.md)
 - [CVE-2026-142440: Unbounded Record-Count Parsing in netty-codec-dns Enables Remote Denial of Service](high/cve-2026-142440-unbounded-record-count-parsing-in-netty-codec-dn-051b88.md)
 - [CVE-2026-142441: netty-handler IP Filter Flaw Enables Remote Access-Control Bypass](high/cve-2026-142441-netty-handler-ip-filter-flaw-enables-remote-acce-c10b94.md)
+- [CVE-2026-142444: Quadratic CPU Exhaustion in Netty’s Delimiter-Based Frame Decoder](high/cve-2026-142444-quadratic-cpu-exhaustion-in-netty-s-delimiter-ba-026408.md)
 - [CVE-2026-142445: Slow XML Fragment Flooding Can Exhaust CPU in netty-codec-xml](high/cve-2026-142445-slow-xml-fragment-flooding-can-exhaust-cpu-in-ne-a3c19b.md)
 - [CVE-2026-142450: Unauthenticated HTTP/2 SETTINGS Flood Enables Heap Exhaustion in Netty](high/cve-2026-142450-unauthenticated-http-2-settings-flood-enables-he-52d065.md)
 - [CVE-2026-142592: Rack Multipart Parser Denial of Service via Repeated Unknown Charset Parameters](high/cve-2026-142592-rack-multipart-parser-denial-of-service-via-repe-fa7acf.md)
