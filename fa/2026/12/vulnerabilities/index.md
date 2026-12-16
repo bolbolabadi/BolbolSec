@@ -1173,6 +1173,7 @@
 - [CVE-2026-45530؛ بررسی دور زدن سطح دسترسی در ParseManifest](high/cve-2026-45530-parsemanifest-6a08ac.md)
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
 - [CVE-2026-47799؛ نوشتن فایل دلخواه در Salt از مسیر cache](high/cve-2026-47799-salt-cache-ab883a.md)
+- [CVE-2026-47817: ارتقای امتیازات در VMware SALT با یک مجوز ساده](high/cve-2026-47817-vmware-salt-0296fa.md)
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
 - [CVE-2026-55260؛ اختلال پایدار سرویس تلفن در قابلیت‌های ماهواره‌ای](high/cve-2026-55260-b4fe62.md)
 - [CVE-2026-55268؛ استفاده پس از آزادسازی در سرویس بلوتوث AVRCP](high/cve-2026-55268-avrcp-dcf61a.md)
