@@ -673,6 +673,7 @@
 - [CVE-2026-138620 در grub2؛ خطر نوشتن خارج از framebuffer هنگام بوت](high/cve-2026-138620-grub2-framebuffer-29287d.md)
 - [CVE-2026-138707: حذف وارد‌کننده قدیمی Huru در JoomHelpdesk، تن‌ها راه بستن مسیر خالی‌سازی جداول](high/cve-2026-138707-huru-joomhelpdesk-89907d.md)
 - [CVE-2026-138724: مسیر ارتقای امتیازات محلی در WatchGuard Endpoint Security agent for Windows](high/cve-2026-138724-watchguard-endpoint-security-agent-for-windows-958b46.md)
+- [CVE-2026-138850: آزادسازی دوباره در fastrpc هسته لینوکس که از فرایند بدون امتیاز قابل فعال‌سازی است](high/cve-2026-138850-fastrpc-468ac6.md)
 - [آسیب‌پذیری CVE-2026-138853 در هسته لینوکس؛ اشاره‌گر نال در مسیر kmap ماژول ttm](high/cve-2026-138853-kmap-ttm-2bd23e.md)
 - [CVE-2026-138854؛ سرریز طول scatterlist در مسیر‌های IOMMU/DMA لینوکس](high/cve-2026-138854-scatterlist-iommu-dma-f38f1b.md)
 - [CVE-2026-138885؛ نقص هم‌زمانی RCU در درایور وای‌فای mt76 هسته لینوکس](high/cve-2026-138885-rcu-mt76-829864.md)
