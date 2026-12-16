@@ -2149,6 +2149,7 @@ Vulnerabilities
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-135332: Critical Heap-Based Buffer Overflow in Microsoft Defender Enables Unauthenticated Remote Code Execution](critical/cve-2026-135332-critical-heap-based-buffer-overflow-in-microsoft-406f9f.md)
 - [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
+- [CVE-2026-135497: Critical Xiaomi Router Path Traversal Enables Administrative Takeover](critical/cve-2026-135497-critical-xiaomi-router-path-traversal-enables-ad-a23c90.md)
 - [CVE-2026-136558: Critical Authorization Flaw Enables Privilege Escalation in Microsoft Azure Kubernetes Service](critical/cve-2026-136558-critical-authorization-flaw-enables-privilege-es-d2f778.md)
 - [CVE-2026-136562: Critical Pre-Authentication Heap Overflow Enables Remote Code Execution in Microsoft Office SharePoint](critical/cve-2026-136562-critical-pre-authentication-heap-overflow-enable-c073bc.md)
 - [CVE-2026-136666: WTW-NEKO Hard-Coded Credentials Grant Administrative Access](critical/cve-2026-136666-wtw-neko-hard-coded-credentials-grant-administra-0aeaa3.md)
