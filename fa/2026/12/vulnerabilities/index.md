@@ -1253,6 +1253,7 @@
 - [CVE-2026-92614؛ تصرف حساب وردپرس از راه صفحه رضایت جعلی OAuth در افزونه Events Manager](high/cve-2026-92614-oauth-events-manager-cb5bcb.md)
 - [CVE-2026-92728؛ نوشتن خارج از محدوده heap در پارسر DNS نسخه دوم GRUB2](high/cve-2026-92728-heap-dns-grub2-31ddb8.md)
 - [CVE-2026-93359: تزریق فرمان root در تنظیمات OpenVPN دستگاه Advantech WISE-6610](high/cve-2026-93359-root-openvpn-advantech-wise-6610-86216d.md)
+- [CVE-2026-93645: ارتقای امتیازات محلی در Zimbra Collaboration Suite](high/cve-2026-93645-zimbra-collaboration-suite-64eb63.md)
 - [CVE-2026-95465: خطای منطقی در درایور Edge TPU هسته اندروید و خطر ارتقای سطح دسترسی](high/cve-2026-95465-edge-tpu-fd45d1.md)
 - [CVE-2026-96426؛ بازپخش فرمان باز‌شدن دروازه در ارتباط BPA9](high/cve-2026-96426-bpa9-09390a.md)
 - [CVE-2026-96433: دور زدن بررسی انتقال فایل در افزونه Snowflake گرافانا با کمک SQL macro](high/cve-2026-96433-snowflake-sql-macro-bfcf4e.md)
