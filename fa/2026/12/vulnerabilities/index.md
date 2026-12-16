@@ -1123,6 +1123,7 @@
 - [CVE-2026-147053؛ استفاده پس از آزادسازی در مؤلفه XSLT مرورگر و کلاینت ایمیل Mozilla](high/cve-2026-147053-xslt-mozilla-90c48c.md)
 - [CVE-2026-147061؛ ارتقای امتیازات از راه دور در Firefox و Thunderbird](high/cve-2026-147061-firefox-thunderbird-e1243f.md)
 - [CVE-2026-147069؛ تحلیل آسیب‌پذیری Use-after-free در Firefox و Thunderbird](high/cve-2026-147069-use-after-free-firefox-thunderbird-45bd61.md)
+- [CVE-2026-147075؛ تحلیل آسیب‌پذیری use-after-free در مؤلفه Networking مرورگر Firefox و کلاینت ایمیل Thunderbird](high/cve-2026-147075-use-after-free-networking-firefox-thunderbird-36f26c.md)
 - [CVE-2026-147076؛ آسیب‌پذیری use-after-free در مؤلفه Layout مرورگر‌های Mozilla](high/cve-2026-147076-use-after-free-layout-mozilla-c03fdd.md)
 - [CVE-2026-147083: آسیب‌پذیری use-after-free در موتور CSS مرورگر‌های Mozilla](high/cve-2026-147083-use-after-free-css-mozilla-f54fe8.md)
 - [CVE-2026-147086؛ خطر استفاده پس از آزادسازی در مؤلفه HTTP مرورگر Firefox و Thunderbird](high/cve-2026-147086-http-firefox-thunderbird-30cefb.md)
