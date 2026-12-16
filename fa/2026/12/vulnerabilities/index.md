@@ -548,6 +548,7 @@
 - [CVE-2026-134139؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134139-sql-microsoft-sql-server-86b9c4.md)
 - [CVE-2026-134139؛ تزریق SQL محلی در SQL Server و خطر ارتقای امتیازات](high/cve-2026-134139-sql-sql-server-5cb164.md)
 - [CVE-2026-134140؛ تزریق SQL در Microsoft SQL Server و مسیر ارتقای امتیازات](high/cve-2026-134140-sql-microsoft-sql-server-8013b5.md)
+- [CVE-2026-134144؛ اجرای کد از راه دور در Microsoft Dynamics 365 (on-premises)](high/cve-2026-134144-microsoft-dynamics-365-on-premises-c7e4eb.md)
 - [CVE-2026-134158؛ آسیب‌پذیری Use After Free در Windows RRAS با امکان ارتقای امتیازات محلی](high/cve-2026-134158-use-after-free-windows-rras-167926.md)
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
 - [CVE-2026-135109؛ گلوگاه تغییر گذرواژه Samba و خطر انکار سرویس در کنترل‌کننده دامنه](high/cve-2026-135109-samba-593ca1.md)
