@@ -2204,6 +2204,7 @@ Vulnerabilities
 - [CVE-2026-140084: Authorization Bypass in Canonical LXD Resource-Creation Endpoints (5.21.0–5.21.9)](critical/cve-2026-140084-authorization-bypass-in-canonical-lxd-resource-c-92091a.md)
 - [CVE-2026-140094: OpenShift TemplateInstance Group Forging Flaw Enables Cluster-Admin Privilege Escalation](critical/cve-2026-140094-openshift-templateinstance-group-forging-flaw-en-a329c7.md)
 - [CVE-2026-141165: Critical OS Command Injection Risk in Adobe Dreamweaver Desktop](critical/cve-2026-141165-critical-os-command-injection-risk-in-adobe-drea-075e55.md)
+- [CVE-2026-141373: Critical Flaw in Red Hat OpenShift OLM Could Enable Cluster-Wide Compromise](critical/cve-2026-141373-critical-flaw-in-red-hat-openshift-olm-could-ena-268e21.md)
 - [CVE-2026-141683: Chrome Canvas Use-After-Free Enables Remote Code Execution in the Sandbox](critical/cve-2026-141683-chrome-canvas-use-after-free-enables-remote-code-7e713c.md)
 - [CVE-2026-141685: Chrome Input Use-After-Free Enables Sandbox Escape](critical/cve-2026-141685-chrome-input-use-after-free-enables-sandbox-esca-335ed3.md)
 - [CVE-2026-141687: Critical Chrome SVG Use-After-Free Enables Sandbox Code Execution](critical/cve-2026-141687-critical-chrome-svg-use-after-free-enables-sandb-713433.md)
