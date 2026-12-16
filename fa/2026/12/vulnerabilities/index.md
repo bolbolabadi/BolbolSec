@@ -1061,6 +1061,7 @@
 - [CVE-2026-145785: عبور از عامل دوم احراز هویت در pgAdmin 4](high/cve-2026-145785-pgadmin-4-d76579.md)
 - [CVE-2026-145795 در pgAdmin 4: اختلاف رمزگذاری می‌تواند به اجرای فرمان برسد](high/cve-2026-145795-pgadmin-4-cd2e76.md)
 - [CVE-2026-145808؛ بارگذاری مدل دلخواه در Hugging Face Transformers و خطر اجرای کد](high/cve-2026-145808-hugging-face-transformers-20f4cd.md)
+- [CVE-2026-145815: آسیب‌پذیری سطحبندی دسترسی در xxl-job تا نسخه ۳.۵.۰](high/cve-2026-145815-xxl-job-6ece71.md)
 - [CVE-2026-145824؛ ارتقای امتیازات محلی در Red Star OS 3.0](high/cve-2026-145824-red-star-os-3-0-949f18.md)
 - [CVE-2026-145898؛ بررسی ایراد محلی در مسیر گرافیکی drm/msm هسته Linux](high/cve-2026-145898-drm-msm-linux-61652a.md)
 - [CVE-2026-145903؛ خطر نگهداری اشاره‌گر آزاد در مسیر GICv4 هسته Linux](high/cve-2026-145903-gicv4-linux-8ee79d.md)
