@@ -887,6 +887,7 @@ Vulnerabilities
 - [CVE-2026-142441: netty-handler IP Filter Flaw Enables Remote Access-Control Bypass](high/cve-2026-142441-netty-handler-ip-filter-flaw-enables-remote-acce-c10b94.md)
 - [CVE-2026-142445: Slow XML Fragment Flooding Can Exhaust CPU in netty-codec-xml](high/cve-2026-142445-slow-xml-fragment-flooding-can-exhaust-cpu-in-ne-a3c19b.md)
 - [CVE-2026-142450: Unauthenticated HTTP/2 SETTINGS Flood Enables Heap Exhaustion in Netty](high/cve-2026-142450-unauthenticated-http-2-settings-flood-enables-he-52d065.md)
+- [CVE-2026-142592: Rack Multipart Parser Denial of Service via Repeated Unknown Charset Parameters](high/cve-2026-142592-rack-multipart-parser-denial-of-service-via-repe-fa7acf.md)
 - [CVE-2026-142596: Mongoose sanitizeProjection bypass exposes fields marked select: false](high/cve-2026-142596-mongoose-sanitizeprojection-bypass-exposes-field-83aee7.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
