@@ -1146,6 +1146,7 @@
 - [CVE-2026-150674؛ خطر تصاحب حساب در better-auth با نشانی ایمیل اکسنت‌دار](high/cve-2026-150674-better-auth-181c23.md)
 - [CVE-2026-150783؛ تزریق SQL از راه دور در itsourcecode Laundry Management System 1.0](high/cve-2026-150783-sql-itsourcecode-laundry-management-system-1-0-ee803a.md)
 - [آسیب‌پذیری CVE-2026-151019 در FFmpeg: نوشتن خارج از محدوده روی heap در فیلتر‌های ترسیم](high/cve-2026-151019-ffmpeg-heap-dc3972.md)
+- [CVE-2026-151021؛ نوشتن خارج از محدوده در پردازش ویدئوی استریوی FFmpeg](high/cve-2026-151021-ffmpeg-6df3ca.md)
 - [CVE-2026-151029؛ سرریز نوشتن heap در فیلتر showfreqs فیلمپک](high/cve-2026-151029-heap-showfreqs-2f333e.md)
 - [CVE-2026-151036؛ نوشتن خارج از محدوده در فیلتر waveform نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151036-waveform-ffmpeg-211063.md)
 - [CVE-2026-151185؛ تزریق فرمان در Vim هنگام باز‌کردن راهنمای PowerShell](high/cve-2026-151185-vim-powershell-6e6977.md)
