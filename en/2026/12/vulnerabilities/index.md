@@ -78,6 +78,7 @@ Vulnerabilities
 - [CVE-2026-122216: Race Condition Enables Local Privilege Escalation in Windows Hyper-V](high/cve-2026-122216-race-condition-enables-local-privilege-escalatio-e40d03.md)
 - [CVE-2026-122219: Windows GDI+ Heap Overflow Enables Unauthenticated Remote Code Execution](high/cve-2026-122219-windows-gdi-heap-overflow-enables-unauthenticate-0b0fec.md)
 - [CVE-2026-122273: Remote Code Execution Risk in Windows Remote Desktop](high/cve-2026-122273-remote-code-execution-risk-in-windows-remote-des-fb4827.md)
+- [CVE-2026-122278: Stack-Based Buffer Overflow Enables Local Privilege Escalation in Windows Hyper-V](high/cve-2026-122278-stack-based-buffer-overflow-enables-local-privil-65da3f.md)
 - [CVE-2026-122280: Windows EFS Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-122280-windows-efs-double-free-vulnerability-enables-lo-85ff5b.md)
 - [CVE-2026-122283: Network-Privilege Escalation Risk in Windows DNS](high/cve-2026-122283-network-privilege-escalation-risk-in-windows-dns-1b40d4.md)
 - [CVE-2026-122284: Heap-Based Buffer Overflow in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-122284-heap-based-buffer-overflow-in-windows-update-sta-c71b5a.md)
