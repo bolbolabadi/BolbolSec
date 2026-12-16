@@ -345,6 +345,7 @@
 - [CVE-2026-128142؛ سرریز بافر heap در IIS و خطر اجرای کد از راه دور](high/cve-2026-128142-heap-iis-39d0d9.md)
 - [آسیب‌پذیری CVE-2026-128142 در IIS ویندوز؛ سرریز بافر heap و خطر اجرای کد از راه دور](high/cve-2026-128142-iis-heap-6d5991.md)
 - [CVE-2026-128149؛ خطر اجرای کد از راه دور در Windows Storage Spaces Controller](high/cve-2026-128149-windows-storage-spaces-controller-1e9d94.md)
+- [CVE-2026-128151؛ سرریز بافر مبتنی بر هیپ در Windows Telephony Service](high/cve-2026-128151-windows-telephony-service-a6961a.md)
 - [CVE-2026-128155: آسیب‌پذیری ارتقای امتیازات محلی در سرویس RRAS ویندوز](high/cve-2026-128155-rras-86669d.md)
 - [CVE-2026-128170؛ اجرای کد از راه دور در Windows Internet Information Services](high/cve-2026-128170-windows-internet-information-services-9f1831.md)
 - [CVE-2026-128171؛ تحلیل آسیب‌پذیری use after free در Windows Cloud Files Mini Filter Driver](high/cve-2026-128171-use-after-free-windows-cloud-files-mini-filter-d-8435e6.md)
