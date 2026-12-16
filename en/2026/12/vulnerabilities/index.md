@@ -1104,6 +1104,7 @@ Vulnerabilities
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
 - [CVE-2026-148929: OpenEMR Billing Notes Expose Cross-Patient Authorization Bypass](high/cve-2026-148929-openemr-billing-notes-expose-cross-patient-autho-8fe690.md)
 - [CVE-2026-149019: psqlODBC 18.00.0009 Fixes Multiple Regressions and SQL Injection Flaws](high/cve-2026-149019-psqlodbc-18-00-0009-fixes-multiple-regressions-a-2ceea5.md)
+- [CVE-2026-149038: django CMS Privilege Escalation Exposes Superuser Accounts](high/cve-2026-149038-django-cms-privilege-escalation-exposes-superuse-2e2372.md)
 - [CVE-2026-149098: ButterBase Cross-Tenant Authorization Bypass in control-api Integration Routes](high/cve-2026-149098-butterbase-cross-tenant-authorization-bypass-in--025f3d.md)
 - [CVE-2026-149133: Memory-Lifetime Flaw in Fortinet FortiOS 8.0 Enables Remote Denial of Service](high/cve-2026-149133-memory-lifetime-flaw-in-fortinet-fortios-8-0-ena-9cf242.md)
 - [CVE-2026-149135: Unauthenticated DoS Flaw Hits FortiManager and FortiAnalyzer](high/cve-2026-149135-unauthenticated-dos-flaw-hits-fortimanager-and-f-c19378.md)
