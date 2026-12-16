@@ -2100,6 +2100,7 @@ Vulnerabilities
 - [CVE-2026-116625: Unauthenticated Remote Code Execution in WordPress LocateAndFilter](critical/cve-2026-116625-unauthenticated-remote-code-execution-in-wordpre-dd5d0a.md)
 - [CVE-2026-116692: Unauthenticated RCE in MLflow Through Third-Party Scorer Prefix Bypass](critical/cve-2026-116692-unauthenticated-rce-in-mlflow-through-third-part-3bc6c9.md)
 - [CVE-2026-120353: Critical Double-Rendering Flaw Enables Worker Command Execution in Apache Airflow Providers](critical/cve-2026-120353-critical-double-rendering-flaw-enables-worker-co-03e02d.md)
+- [CVE-2026-121827: Critical RCE in ManageEngine Applications Manager Management Socket (CVSS 9.8)](critical/cve-2026-121827-critical-rce-in-manageengine-applications-manage-08d2d2.md)
 - [CVE-2026-122851: Critical Windows DNS Heap Overflow Enables Remote Privilege Escalation](critical/cve-2026-122851-critical-windows-dns-heap-overflow-enables-remot-48fa2a.md)
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Administrator Account Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--323397.md)
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Cross-Site Administrator Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--4e5beb.md)
