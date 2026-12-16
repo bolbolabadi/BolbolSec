@@ -73,6 +73,7 @@
 - [CVE-2026-122219: سرریز بافر مبتنی بر heap در Windows GDI+ و پیامد اجرای کد از راه دور](high/cve-2026-122219-heap-windows-gdi-dfa34e.md)
 - [CVE-2026-122273؛ اجرای کد از راه دور در Windows Remote Desktop](high/cve-2026-122273-windows-remote-desktop-e2e46c.md)
 - [CVE-2026-122275: سرریز بافر در Windows Hyper-V و خطر افزایش سطح دسترسی از راه دور](high/cve-2026-122275-windows-hyper-v-60a157.md)
+- [CVE-2026-122277؛ اجرای کد از راه دور در Windows Hyper-V](high/cve-2026-122277-windows-hyper-v-c6c513.md)
 - [CVE-2026-122278؛ سرریز بافر در Windows Hyper-V و خطر ارتقای امتیازات محلی](high/cve-2026-122278-windows-hyper-v-7b51b3.md)
 - [CVE-2026-122280؛ ارتقای امتیازات محلی در Windows Encrypting File System](high/cve-2026-122280-windows-encrypting-file-system-994c5a.md)
 - [CVE-2026-122283؛ سرریز بافر روی heap در Windows DNS](high/cve-2026-122283-heap-windows-dns-808456.md)
