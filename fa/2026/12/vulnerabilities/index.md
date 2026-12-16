@@ -336,6 +336,7 @@
 - [CVE-2026-128307؛ بررسی سرریز بافر در Windows Distributed File System](high/cve-2026-128307-windows-distributed-file-system-a443cb.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129191؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-129191-microsoft-office-word-820ff9.md)
+- [آسیب‌پذیری CVE-2026-129197 در Windows Hyper-V؛ اجرای کد محلی برای مهاجم مجاز](high/cve-2026-129197-windows-hyper-v-bb1043.md)
 - [CVE-2026-129198: آسیب‌پذیری use-after-free در سرویس Connected User Experiences and Telemetry ویندوز](high/cve-2026-129198-use-after-free-connected-user-experiences-and-te-f62bad.md)
 - [CVE-2026-129198؛ مسیر ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-129198-windows-connected-user-experiences-and-telemetry-5544f6.md)
 - [CVE-2026-129200؛ ارتقای امتیازات محلی در Windows CNG Key Isolation Service](high/cve-2026-129200-windows-cng-key-isolation-service-a5a9f4.md)
