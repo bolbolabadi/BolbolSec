@@ -599,6 +599,7 @@
 - [CVE-2026-135109؛ گلوگاه تغییر گذرواژه Samba و خطر انکار سرویس در کنترل‌کننده دامنه](high/cve-2026-135109-samba-593ca1.md)
 - [CVE-2026-135214؛ خطر crash در RTP JPEG 2000 depayloader پروژه GStreamer](high/cve-2026-135214-crash-rtp-jpeg-2000-depayloader-gstreamer-ad3ab9.md)
 - [CVE-2026-135216؛ قطع سرویس صوتی در GStreamer با بسته RTP دست‌کاری‌شده](high/cve-2026-135216-gstreamer-rtp-096ca0.md)
+- [CVE-2026-135217؛ افشای فایل‌های محلی از راه مانیفست‌های HLS، DASH و MSS](high/cve-2026-135217-hls-dash-mss-5d0f15.md)
 - [CVE-2026-135265؛ خطر توقف Consul و نقص کنترل دسترسی RPC](high/cve-2026-135265-consul-rpc-42f5e5.md)
 - [CVE-2026-135304: سرریز بافر مبتنی بر heap در Windows iSCSI و ارتقای امتیازات محلی](high/cve-2026-135304-heap-windows-iscsi-38e3e0.md)
 - [CVE-2026-135308؛ سرریز بافر هیپ در هسته ویندوز و مسیر ارتقای امتیاز محلی](high/cve-2026-135308-844b5a.md)
