@@ -1264,6 +1264,7 @@
 - [CVE-2026-81136: افشای اطلاعات در Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81136-dell-secure-connect-gateway-virtual-edition-8bbcaa.md)
 - [CVE-2026-81143؛ نقص احراز هویت در Dell Secure Connect Gateway Virtual Edition](high/cve-2026-81143-dell-secure-connect-gateway-virtual-edition-e8ff7c.md)
 - [CVE-2026-81966: ریس کاندیشن در سرویس ذخیره‌سازی ویندوز و مسیر ارتقای امتیازات محلی](high/cve-2026-81966-5aae1a.md)
+- [CVE-2026-81968: نقص Use After Free در سرویس مدیریت ذخیره‌سازی ویندوز](high/cve-2026-81968-use-after-free-314028.md)
 - [CVE-2026-82687؛ پیام MMS می‌تواند موتور تحلیل ترافیک را از کار بیندازد](high/cve-2026-82687-mms-4b9b15.md)
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
 - [CVE-2026-85273؛ افشای کلید API در traceهای Braintrust](high/cve-2026-85273-api-trace-braintrust-3726b4.md)
