@@ -40,6 +40,7 @@ Vulnerabilities
 - [CVE-2026-115977: dotCMS dotSAML Authentication Bypass Enables Account Takeover](high/cve-2026-115977-dotcms-dotsaml-authentication-bypass-enables-acc-2ef1d6.md)
 - [CVE-2026-115990: dotCMS SAML Login Callback Enables Post-Authentication Script Injection](high/cve-2026-115990-dotcms-saml-login-callback-enables-post-authenti-70f9e1.md)
 - [CVE-2026-116711: Local Code Execution Risk in Windows Hyper-V](high/cve-2026-116711-local-code-execution-risk-in-windows-hyper-v-2d5d31.md)
+- [CVE-2026-116713: Windows Hyper-V Local Privilege Escalation via Null Pointer Dereference](high/cve-2026-116713-windows-hyper-v-local-privilege-escalation-via-n-6c11d2.md)
 - [CVE-2026-11705: Crafted Packets Can Modify System Data on Arista EOS Devices](high/cve-2026-11705-crafted-packets-can-modify-system-data-on-arista--89ab7d.md)
 - [CVE-2026-118062: Kibana Fleet Download Source Path Traversal Lets Low-Privileged Users Trigger Unauthorized Workspace Deletion](high/cve-2026-118062-kibana-fleet-download-source-path-traversal-lets-133acf.md)
 - [CVE-2026-119101: runc Checkpoint/Restore Flaw Can Break Container Isolation](high/cve-2026-119101-runc-checkpoint-restore-flaw-can-break-container-1c74d1.md)
