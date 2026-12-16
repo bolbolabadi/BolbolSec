@@ -437,6 +437,7 @@ Vulnerabilities
 - [CVE-2026-130215: Remote Code Execution Vulnerability in Microsoft Office Excel](high/cve-2026-130215-remote-code-execution-vulnerability-in-microsoft-79f832.md)
 - [CVE-2026-130216: Heap Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-130216-heap-overflow-in-microsoft-office-excel-enables--9f1f39.md)
 - [CVE-2026-130217: Use-After-Free in Microsoft Office Excel Enables Local Code Execution](high/cve-2026-130217-use-after-free-in-microsoft-office-excel-enables-d6047c.md)
+- [CVE-2026-130218: Out-of-Bounds Read in Microsoft Office Visio Opens a Remote Path to Information Disclosure](high/cve-2026-130218-out-of-bounds-read-in-microsoft-office-visio-ope-bfdfb8.md)
 - [CVE-2026-130219: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130219-remote-code-execution-risk-in-microsoft-office-e-a95a4c.md)
 - [CVE-2026-130220: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-130220-heap-based-buffer-overflow-in-microsoft-office-e-156bd5.md)
 - [CVE-2026-130222: Microsoft Office Word Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-130222-microsoft-office-word-use-after-free-vulnerabili-ad3a71.md)
