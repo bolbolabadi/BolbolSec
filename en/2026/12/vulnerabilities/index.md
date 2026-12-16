@@ -1101,6 +1101,7 @@ Vulnerabilities
 - [CVE-2026-146838: GNU C Library Locale Flaw Can Undermine Conversion Buffer Sizing](high/cve-2026-146838-gnu-c-library-locale-flaw-can-undermine-conversi-70fcc6.md)
 - [CVE-2026-147054: Mozilla Firefox and Thunderbird Networking Privilege Escalation](high/cve-2026-147054-mozilla-firefox-and-thunderbird-networking-privi-9e8d38.md)
 - [CVE-2026-147067: Use-After-Free in Mozilla Firefox and Thunderbird JavaScript Garbage Collector](high/cve-2026-147067-use-after-free-in-mozilla-firefox-and-thunderbir-bd9b90.md)
+- [CVE-2026-147087: Privilege Escalation in Firefox and Thunderbird CanvasWebGL](high/cve-2026-147087-privilege-escalation-in-firefox-and-thunderbird--4a2185.md)
 - [CVE-2026-147118: Use-After-Free in Mozilla's CSS Engine Fixed Across Firefox and Thunderbird](high/cve-2026-147118-use-after-free-in-mozilla-s-css-engine-fixed-acr-dcd87c.md)
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
 - [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
