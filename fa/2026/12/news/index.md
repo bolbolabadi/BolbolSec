@@ -462,6 +462,7 @@
 - [کاهش سرمایه‌گذاری Microsoft در سرویس‌های مصرفی؛ پیامد‌های مهاجرت Outlook و OneDrive](informational/microsoft-outlook-onedrive-f001f2.md)
 - [کدکس در MIXI؛ تحول توسعه نرم‌افزار با هوش مصنوعی، بدون اخطار امنیتی](informational/mixi-bc24ea.md)
 - [MongoDB و Liquibase Secure؛ کنترل تغییرات شِما در مسیر توسعهٔ هوش مصنوعی](informational/mongodb-liquibase-secure-3d19ed.md)
+- [mReview در Meesho؛ بازبینی خودکار کد با GPT‑6.1 Sol و Codex SDK](informational/mreview-meesho-gpt-6-1-sol-codex-sdk-a79361.md)
 - [دامنه‌ای که با «دو اشتباه بزرگ» به گوگل رسید؛ پرونده‌ی NanoBanana.com](informational/nanobanana-com-c5b5db.md)
 - [شکاف ۸.۱ برابری در استفاده سازمانی از هوش مصنوعی؛ گزارش OpenAI از سال ۲۰۲۶](informational/openai-01201d.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
