@@ -58,6 +58,7 @@ Vulnerabilities
 - [CVE-2026-122029: Apache Camel Hazelcast Deserialization Flaw Bypasses Exchange Transfer Safeguard](high/cve-2026-122029-apache-camel-hazelcast-deserialization-flaw-bypa-4c8c23.md)
 - [CVE-2026-122184: Local Privilege Escalation via Desktop Window Manager Heap Overflow](high/cve-2026-122184-local-privilege-escalation-via-desktop-window-ma-dfb1cf.md)
 - [CVE-2026-122202: High-Severity Windows LSA Use-After-Free Enables Authorized Remote Code Execution](high/cve-2026-122202-high-severity-windows-lsa-use-after-free-enables-78b743.md)
+- [CVE-2026-122203: Use-After-Free in Windows Hyper-V Enables Local Code Execution](high/cve-2026-122203-use-after-free-in-windows-hyper-v-enables-local--655535.md)
 - [CVE-2026-122205: Network-Based Heap Buffer Overflow in Microsoft Windows Codecs Library](high/cve-2026-122205-network-based-heap-buffer-overflow-in-microsoft--dc5cfc.md)
 - [CVE-2026-122212: Use-After-Free in Windows Hyper-V Opens Path to Local Code Execution](high/cve-2026-122212-use-after-free-in-windows-hyper-v-opens-path-to--03a2d1.md)
 - [CVE-2026-122213: Unauthenticated Remote Code Execution Risk in Windows Remote Desktop](high/cve-2026-122213-unauthenticated-remote-code-execution-risk-in-wi-0e5222.md)
