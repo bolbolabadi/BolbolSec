@@ -1286,6 +1286,7 @@ Vulnerabilities
 - [CVE-2026-68612: Out-of-Bounds Write in Modem Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68612-out-of-bounds-write-in-modem-enables-remote-privi-536e65.md)
 - [CVE-2026-68618: Modem Out-of-Bounds Write Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68618-modem-out-of-bounds-write-enables-remote-privileg-f70a06.md)
 - [CVE-2026-68619: Out-of-Bounds Write in Modem Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68619-out-of-bounds-write-in-modem-enables-remote-privi-bf5289.md)
+- [CVE-2026-75938: OpenShift IBM Cloud Controller Exposes Privileged PowerVS Tokens](high/cve-2026-75938-openshift-ibm-cloud-controller-exposes-privileged-26f506.md)
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
 - [CVE-2026-77510: Taskosaur Workflow API Allows Cross-Tenant Access and Manipulation](high/cve-2026-77510-taskosaur-workflow-api-allows-cross-tenant-access-1689a5.md)
