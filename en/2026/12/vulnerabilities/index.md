@@ -1214,6 +1214,7 @@ Vulnerabilities
 - [CVE-2026-96433: Grafana Snowflake Plugin File-Transfer Guard Bypassed via SQL Macros](high/cve-2026-96433-grafana-snowflake-plugin-file-transfer-guard-bypa-7e64ab.md)
 - [CVE-2026-99864: Linux hisi_femac Teardown Flaw Leaves Kernel Heap Use-After-Free Exposed](high/cve-2026-99864-linux-hisi-femac-teardown-flaw-leaves-kernel-heap-beee93.md)
 - [CVE-2026-99889: Linux Ceph Client Xattr Parsing Flaw Corrupts Kernel Memory on 32-Bit Systems](high/cve-2026-99889-linux-ceph-client-xattr-parsing-flaw-corrupts-ker-2b5ab5.md)
+- [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
 - [EUVD-2026-153678: Teleport Proxy Service Memory Exhaustion Through Unbounded TDP Messages](high/euvd-2026-153678-teleport-proxy-service-memory-exhaustion-throug-fda7f5.md)
 - [EUVD-2026-154717: Publicly Exploitable Stack Overflow Reported in BlackVue K970X Plus 1.003](high/euvd-2026-154717-publicly-exploitable-stack-overflow-reported-in-d1a18b.md)
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
