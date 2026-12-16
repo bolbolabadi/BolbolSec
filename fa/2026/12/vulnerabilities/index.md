@@ -83,6 +83,7 @@
 - [CVE-2026-122516: سرریز بافر در Windows DNS و خطر ارتقای امتیازات محلی](high/cve-2026-122516-windows-dns-72b1f9.md)
 - [CVE-2026-122517؛ خواندن خارج از محدوده در Microsoft Graphics Component](high/cve-2026-122517-microsoft-graphics-component-3dd2a4.md)
 - [CVE-2026-122519؛ افشای اطلاعات از راه شبکه در Windows DNS](high/cve-2026-122519-windows-dns-d854f4.md)
+- [CVE-2026-122520؛ مسیر محلی ارتقای امتیازات در Windows Mobile Device Management](high/cve-2026-122520-windows-mobile-device-management-d94b65.md)
 - [CVE-2026-122530؛ سرریز بافر heap در Storage Port Driver و خطر ارتقای امتیازات محلی](high/cve-2026-122530-heap-storage-port-driver-151b95.md)
 - [CVE-2026-122535؛ امکان ارتقای امتیازات محلی در Windows Network Setup Service](high/cve-2026-122535-windows-network-setup-service-b2867b.md)
 - [CVE-2026-122537؛ خرابی حافظه در Windows NTFS و خطر ارتقای امتیازات محلی](high/cve-2026-122537-windows-ntfs-15533f.md)
