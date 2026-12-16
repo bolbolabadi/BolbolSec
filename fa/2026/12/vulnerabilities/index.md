@@ -372,6 +372,7 @@
 - [CVE-2026-129214؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-129214-use-after-free-microsoft-office-excel-a6353d.md)
 - [CVE-2026-129515؛ امکان توقف سرویس DNS در NLnet Labs Unbound](high/cve-2026-129515-dns-nlnet-labs-unbound-e6ba01.md)
 - [CVE-2026-129819؛ دور زدن سطح‌بندی دسترسی در سرویس‌های زمانی Apache OFBiz](high/cve-2026-129819-apache-ofbiz-a47dd4.md)
+- [CVE-2026-129901؛ حذف غیرمجاز داده‌های عملیاتی در Apache OFBiz](high/cve-2026-129901-apache-ofbiz-470efe.md)
 - [CVE-2026-129902؛ تزریق CRLF در مؤلفه FTP اپاکا کمل](high/cve-2026-129902-crlf-ftp-87f898.md)
 - [CVE-2026-129974؛ شکست مرز فضای نام در Apache Polaris هنگام تغییر نام جدول](high/cve-2026-129974-apache-polaris-7887d0.md)
 - [CVE-2026-130096؛ سرریز بافر پشته‌ای در Microsoft Office Excel با احتمال اجرای کد از راه دور](high/cve-2026-130096-microsoft-office-excel-d2feb5.md)
