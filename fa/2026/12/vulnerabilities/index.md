@@ -2164,6 +2164,7 @@
 - [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
 - [CVE-2026-147870؛ اجرای کد از راه دور با نصب افزونه ساختگی در Google Chrome](critical/cve-2026-147870-google-chrome-d50bf2.md)
 - [CVE-2026-147897؛ اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-147897-google-chrome-53fe3f.md)
+- [CVE-2026-147929: فرار از sandbox در مسیر چاپ Google Chrome روی ویندوز](critical/cve-2026-147929-sandbox-google-chrome-49b4e8.md)
 - [آسیب‌پذیری CVE-2026-147987 در Google Chrome؛ خطر خرابی حافظه در مولفه‌ی ANGLE](critical/cve-2026-147987-google-chrome-angle-522ac7.md)
 - [CVE-2026-148031: سرریز بافر در GPU کروم و اجرای کد خارج از sandbox با یک صفحه HTML ساختگی](critical/cve-2026-148031-gpu-sandbox-html-8c6309.md)
 - [CVE-2026-148077؛ نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-148077-angle-google-chrome-e69fc2.md)
