@@ -1142,6 +1142,7 @@ Vulnerabilities
 - [CVE-2026-21377: Memory Corruption in Trusted-App Video Decryption](high/cve-2026-21377-memory-corruption-in-trusted-app-video-decryption-134d67.md)
 - [CVE-2026-24230: Unsafe Deserialization in NVIDIA NeMo Automodel](high/cve-2026-24230-unsafe-deserialization-in-nvidia-nemo-automodel-e3fec6.md)
 - [CVE-2026-28592: Confused-Deputy Permission Bypass in UriGrantsManagerService Enables Local Privilege Escalation](high/cve-2026-28592-confused-deputy-permission-bypass-in-urigrantsman-8dd306.md)
+- [CVE-2026-28629: Android 17.0 BluetoothPairingReceiver Flaw Enables Local Privilege Escalation Without User Interaction](high/cve-2026-28629-android-17-0-bluetoothpairingreceiver-flaw-enable-2c51d8.md)
 - [CVE-2026-28670 — Local Privilege Escalation via Repeated Confused-Deputy Permission Bypass](high/cve-2026-28670-local-privilege-escalation-via-repeated-confused--29e2d5.md)
 - [CVE-2026-40932: Persistent Denial of Service in EVerest OCPP 2.0.1 Charging Profiles](high/cve-2026-40932-persistent-denial-of-service-in-everest-ocpp-2-0--35320f.md)
 - [CVE-2026-45530: Local Privilege Escalation via Improper Manifest Validation](high/cve-2026-45530-local-privilege-escalation-via-improper-manifest--2d6244.md)
