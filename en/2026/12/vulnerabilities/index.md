@@ -2205,6 +2205,7 @@ Vulnerabilities
 - [CVE-2026-149137: Critical Path Traversal Enables Unauthenticated Command Execution in FortiAnalyzer and FortiManager](critical/cve-2026-149137-critical-path-traversal-enables-unauthenticated--59db8e.md)
 - [CVE-2026-149138: Weak Password Recovery in Fortinet FortiAuthenticator Enables Unauthenticated Account Takeover](critical/cve-2026-149138-weak-password-recovery-in-fortinet-fortiauthenti-2a8d67.md)
 - [CVE-2026-149921: MongoDB Python Driver GridFS query-injection flaw can enable unintended file deletion](critical/cve-2026-149921-mongodb-python-driver-gridfs-query-injection-fla-5c43c1.md)
+- [CVE-2026-151156: Critical Remote OS Command Injection in Ruijie ReyeeOS 2.248](critical/cve-2026-151156-critical-remote-os-command-injection-in-ruijie-r-694e94.md)
 - [CVE-2026-57591: Authenticated Command Injection in HikCentral Professional ISAPI](critical/cve-2026-57591-authenticated-command-injection-in-hikcentral-pro-2bfe56.md)
 - [CVE-2026-58831: Critical Use-After-Free Flaw Raises Concern Over Remote Privilege Escalation](critical/cve-2026-58831-critical-use-after-free-flaw-raises-concern-over--162b75.md)
 - [CVE-2026-58888: Use-After-Free in bss.c Enables Remote Privilege Escalation in Wireless Stack](critical/cve-2026-58888-use-after-free-in-bss-c-enables-remote-privilege--7448d5.md)
