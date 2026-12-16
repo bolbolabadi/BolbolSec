@@ -540,6 +540,7 @@ Vulnerabilities
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
+- [CVE-2026-132323: Apple Web Content Flaw Enables Memory Corruption](high/cve-2026-132323-apple-web-content-flaw-enables-memory-corruption-ac61cb.md)
 - [CVE-2026-132471: Remote Denial-of-Service Vulnerability Fixed Across Apple Platforms](high/cve-2026-132471-remote-denial-of-service-vulnerability-fixed-acr-8bcb2c.md)
 - [CVE-2026-132544: macOS Golden Gate Archive-Extraction Flaw May Enable Code Execution](high/cve-2026-132544-macos-golden-gate-archive-extraction-flaw-may-en-80952b.md)
 - [CVE-2026-132563: Local Privilege Escalation via Use-After-Free in Windows QoS Packet Scheduler](high/cve-2026-132563-local-privilege-escalation-via-use-after-free-in-500b94.md)
