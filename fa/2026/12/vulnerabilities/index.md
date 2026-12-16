@@ -691,6 +691,7 @@
 - [CVE-2026-138970: وقتی hugetlb در هسته لینوکس MIPS درست هم‌تراز نمی‌شود](high/cve-2026-138970-hugetlb-mips-4681c1.md)
 - [CVE-2026-139049؛ نقص همزمانی در درایور media: hws کرنل لینوکس](high/cve-2026-139049-media-hws-be189b.md)
 - [CVE-2026-139108؛ سرریز عدد صحیح در table_size() اپ‌آرمور](high/cve-2026-139108-table-size-cfeb9e.md)
+- [CVE-2026-139122: ناسازگاری quiesce در blk-mq هسته لینوکس هنگام خرابی کنترلر NVMe](high/cve-2026-139122-quiesce-blk-mq-nvme-4dd47c.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139133؛ اشکال use-after-free در مسیر ارسال IPsec هسته لینوکس](high/cve-2026-139133-use-after-free-ipsec-0aeb68.md)
 - [CVE-2026-139348؛ اشکال هم‌زمانی در زیرساخت SMC هسته لینوکس](high/cve-2026-139348-smc-13eca7.md)
