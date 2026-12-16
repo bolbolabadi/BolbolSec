@@ -536,6 +536,7 @@ Vulnerabilities
 - [CVE-2026-131683: Local Privilege Escalation via Use After Free in Windows Print Spooler](high/cve-2026-131683-local-privilege-escalation-via-use-after-free-in-075bfa.md)
 - [CVE-2026-131833: Heap Overflow in llama.cpp GGUF Parsing Enables Code Execution](high/cve-2026-131833-heap-overflow-in-llama-cpp-gguf-parsing-enables--24a8f3.md)
 - [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-2f892a.md)
+- [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-4f217c.md)
 - [CVE-2026-131837: Unauthenticated Remote Code Execution Risk in llama.cpp](high/cve-2026-131837-unauthenticated-remote-code-execution-risk-in-ll-893569.md)
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
