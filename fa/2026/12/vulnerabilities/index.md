@@ -1058,6 +1058,7 @@
 - [CVE-2026-146837؛ بارگذاری کاتالوگ پیام از مسیر دلخواه در GNU C Library](high/cve-2026-146837-gnu-c-library-f0cb61.md)
 - [CVE-2026-146838؛ سرریز بافر در GNU C Library هنگام تبدیل کاراکتر CP1255](high/cve-2026-146838-gnu-c-library-cp1255-055432.md)
 - [CVE-2026-147069؛ تحلیل آسیب‌پذیری Use-after-free در Firefox و Thunderbird](high/cve-2026-147069-use-after-free-firefox-thunderbird-45bd61.md)
+- [CVE-2026-147076؛ آسیب‌پذیری use-after-free در مؤلفه Layout مرورگر‌های Mozilla](high/cve-2026-147076-use-after-free-layout-mozilla-c03fdd.md)
 - [CVE-2026-147269؛ دور زدن سقف تصویر و انکار سرویس در InternLM LMDeploy](high/cve-2026-147269-internlm-lmdeploy-27030d.md)
 - [آسیب‌پذیری CVE-2026-147279 در Atom: دور زدن کنترل دسترسی در Custom Components API](high/cve-2026-147279-atom-custom-components-api-7cc4e3.md)
 - [CVE-2026-147320؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در WP Event Aggregator](high/cve-2026-147320-wp-event-aggregator-96ee7e.md)
