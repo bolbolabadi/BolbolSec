@@ -1124,6 +1124,7 @@
 - [CVE-2026-146838؛ سرریز بافر در GNU C Library هنگام تبدیل کاراکتر CP1255](high/cve-2026-146838-gnu-c-library-cp1255-055432.md)
 - [CVE-2026-147027؛ آسیب‌پذیری Use-after-free در مؤلفه SVG مرورگر‌های موزیلا](high/cve-2026-147027-use-after-free-svg-44e602.md)
 - [CVE-2026-147033: آسیب‌پذیری use-after-free در موتور JavaScript محصولات Mozilla](high/cve-2026-147033-use-after-free-javascript-mozilla-222ecc.md)
+- [CVE-2026-147036؛ آسیب‌پذیری use-after-free در پردازش CSS مرورگر Firefox و Thunderbird](high/cve-2026-147036-use-after-free-css-firefox-thunderbird-2a13d4.md)
 - [CVE-2026-147038: آسیب‌پذیری use-after-free در Layout فایرفاکس و تاندربرد](high/cve-2026-147038-use-after-free-layout-6e6410.md)
 - [CVE-2026-147039؛ آسیب‌پذیری Use-after-free در Service Workers مرورگر‌های Firefox و Thunderbird](high/cve-2026-147039-use-after-free-service-workers-firefox-thunderbi-9730f2.md)
 - [CVE-2026-147048 — اشکال use-after-free در مؤلفه Layout: Grid مرورگر Firefox و کلاینت ایمیل Thunderbird](high/cve-2026-147048-use-after-free-layout-grid-firefox-thunderbird-a2b0f4.md)
