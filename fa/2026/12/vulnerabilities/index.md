@@ -1073,6 +1073,7 @@
 - [CVE-2026-145085 در pypdf؛ PDF دستکاری‌شده می‌تواند پردازش را از کنترل خارج کند](high/cve-2026-145085-pypdf-pdf-b98d90.md)
 - [CVE-2026-145153؛ آسیب‌پذیری تزریق در فیلتر‌های فراداده‌ی LangChain4j](high/cve-2026-145153-langchain4j-b9345e.md)
 - [CVE-2026-145173؛ تزریق فرمان در radare2 هنگام باز‌کردن فایل پروژه RPRJ](high/cve-2026-145173-radare2-rprj-85b71e.md)
+- [CVE-2026-145240 در Istio: بای‌پس mTLS و AuthorizationPolicy در حالت TPROXY](high/cve-2026-145240-istio-mtls-authorizationpolicy-tproxy-f66d34.md)
 - [CVE-2026-145347 در repmgr؛ تزریق فرمان سیستم‌عامل هنگام کلون و عضویت مجدد](high/cve-2026-145347-repmgr-a132ce.md)
 - [CVE-2026-145360؛ وقتی حالت Hub در bb-browser محافظت نمی‌شود](high/cve-2026-145360-hub-bb-browser-529380.md)
 - [CVE-2026-145364 در Istio؛ احتمال عبور ترافیک plaintext از مسیر‌های mTLS](high/cve-2026-145364-istio-plaintext-mtls-e492b3.md)
