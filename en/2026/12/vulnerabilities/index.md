@@ -646,6 +646,7 @@ Vulnerabilities
 - [CVE-2026-136575: TOCTOU Race Condition in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-136575-toctou-race-condition-in-microsoft-visual-studio-c97431.md)
 - [CVE-2026-136576: Remote Code Execution via Absolute Path Traversal in Visual Studio](high/cve-2026-136576-remote-code-execution-via-absolute-path-traversa-a86311.md)
 - [CVE-2026-136578: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-136578-local-privilege-escalation-via-use-after-free-in-fe5609.md)
+- [CVE-2026-136579: Local Privilege Escalation in Microsoft Visual Studio](high/cve-2026-136579-local-privilege-escalation-in-microsoft-visual-s-5ef79f.md)
 - [CVE-2026-136582: Improper Access Control in Windows Installer Enables Local Privilege Escalation](high/cve-2026-136582-improper-access-control-in-windows-installer-ena-675bea.md)
 - [CVE-2026-136598: Stored XSS in WordPress External Links Plugin via Comment Parameter](high/cve-2026-136598-stored-xss-in-wordpress-external-links-plugin-vi-c776f6.md)
 - [CVE-2026-136612: Kiali Tracing Check Endpoint Enables SSRF and Credential Exfiltration](high/cve-2026-136612-kiali-tracing-check-endpoint-enables-ssrf-and-cr-1a6c45.md)
