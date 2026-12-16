@@ -27,6 +27,7 @@
 - [CVE-2026-110538: نبود بررسی سطح‌بندی دسترسی در Samba AD LDAP](high/cve-2026-110538-samba-ad-ldap-abf379.md)
 - [CVE-2026-111586؛ نوشتن فایل خارج از پوشه مقصد در TeamViewer برای Linux](high/cve-2026-111586-teamviewer-linux-532b6f.md)
 - [CVE-2026-112253: آسیب‌پذیری XXE در مؤلفه XSLT Saxon از Apache Camel](high/cve-2026-112253-xxe-xslt-saxon-apache-camel-824d0e.md)
+- [CVE-2026-113990؛ اجرای کد دلخواه در macOS هنگام پردازش فایل مخرب](high/cve-2026-113990-macos-536f71.md)
 - [CVE-2026-114753؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114753-hitachi-8a0f48.md)
 - [CVE-2026-114759؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114759-hitachi-024131.md)
 - [CVE-2026-115405؛ توقف مسیریابی BACnet با پیام دست‌کاری‌شده در bacrouter](high/cve-2026-115405-bacnet-bacrouter-e6342c.md)
