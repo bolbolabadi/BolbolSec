@@ -699,6 +699,7 @@ Vulnerabilities
 - [CVE-2026-139049: Linux Kernel media/hws Race Condition Can Double-Complete Video Buffers and Trigger Kernel Warnings](high/cve-2026-139049-linux-kernel-media-hws-race-condition-can-double-f2ff3d.md)
 - [CVE-2026-139082: Linux Kernel Bluetooth L2CAP Locking Defect Resolved Upstream](high/cve-2026-139082-linux-kernel-bluetooth-l2cap-locking-defect-reso-20089e.md)
 - [CVE-2026-139098: Linux Kernel TCP Race in tcp_abort() Enables Use-After-Free on Unaccepted Children](high/cve-2026-139098-linux-kernel-tcp-race-in-tcp-abort-enables-use-a-dfb6b3.md)
+- [CVE-2026-139103: Linux bnxt XDP Flaw Leaks Receive Buffers and Produces Stale DMA State](high/cve-2026-139103-linux-bnxt-xdp-flaw-leaks-receive-buffers-and-pr-1c9a22.md)
 - [CVE-2026-139114: Linux Kernel rnbd-srv Deadlock Freezes a Worker on a Duplicate Open](high/cve-2026-139114-linux-kernel-rnbd-srv-deadlock-freezes-a-worker--edb0a5.md)
 - [CVE-2026-139122: Linux Kernel Block-MQ Race Condition Leaves NVMe Queues in Inconsistent State](high/cve-2026-139122-linux-kernel-block-mq-race-condition-leaves-nvme-31a3f0.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
