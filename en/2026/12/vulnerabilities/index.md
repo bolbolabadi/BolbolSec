@@ -744,6 +744,7 @@ Vulnerabilities
 - [CVE-2026-141580: Untrusted Pointer Dereference in Microsoft Graphics Component Enables Local Code Execution](high/cve-2026-141580-untrusted-pointer-dereference-in-microsoft-graph-9925be.md)
 - [CVE-2026-141581: Heap-Based Buffer Overflow in Microsoft Office Outlook Opens Door to Remote Code Execution](high/cve-2026-141581-heap-based-buffer-overflow-in-microsoft-office-o-e7c2e0.md)
 - [CVE-2026-141582: Heap-Based Buffer Overflow Enables Code Execution Through Microsoft Office Excel](high/cve-2026-141582-heap-based-buffer-overflow-enables-code-executio-88f347.md)
+- [CVE-2026-141583: Heap-Based Buffer Overflow in Microsoft Office Outlook Enables Remote Code Execution](high/cve-2026-141583-heap-based-buffer-overflow-in-microsoft-office-o-e46505.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141586: Network-Based Double-Free Vulnerability in Microsoft Office Excel](high/cve-2026-141586-network-based-double-free-vulnerability-in-micro-982a9d.md)
 - [CVE-2026-141618: MongoDB Server Certificate-Based Authorization Bypass](high/cve-2026-141618-mongodb-server-certificate-based-authorization-b-d911bb.md)
