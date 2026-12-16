@@ -1095,6 +1095,7 @@ Vulnerabilities
 - [CVE-2026-148761: CSRF Risk in WP Posts Carousel Prior to 2.3.1](high/cve-2026-148761-csrf-risk-in-wp-posts-carousel-prior-to-2-3-1-964064.md)
 - [CVE-2026-148803: CSRF Risk in hippooo Hippoo Mobile App for WooCommerce](high/cve-2026-148803-csrf-risk-in-hippooo-hippoo-mobile-app-for-wooco-6c82f9.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
+- [CVE-2026-148929: OpenEMR Billing Notes Expose Cross-Patient Authorization Bypass](high/cve-2026-148929-openemr-billing-notes-expose-cross-patient-autho-8fe690.md)
 - [CVE-2026-149019: psqlODBC 18.00.0009 Fixes Multiple Regressions and SQL Injection Flaws](high/cve-2026-149019-psqlodbc-18-00-0009-fixes-multiple-regressions-a-2ceea5.md)
 - [CVE-2026-149098: ButterBase Cross-Tenant Authorization Bypass in control-api Integration Routes](high/cve-2026-149098-butterbase-cross-tenant-authorization-bypass-in--025f3d.md)
 - [CVE-2026-149133: Memory-Lifetime Flaw in Fortinet FortiOS 8.0 Enables Remote Denial of Service](high/cve-2026-149133-memory-lifetime-flaw-in-fortinet-fortios-8-0-ena-9cf242.md)
