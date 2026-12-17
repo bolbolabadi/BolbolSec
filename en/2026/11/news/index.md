@@ -32,6 +32,7 @@ News
 - [PolinRider: North Korea-Linked Actors Poison 7,600+ GitHub Repositories with a Python Loader](high/polinrider-north-korea-linked-actors-poison-7-600-github-reposit-dfce13.md)
 - [PolinRider Targets 375 GitHub Repositories Through Blockchain-Backed Loaders](high/polinrider-targets-375-github-repositories-through-blockchain-ba-c46ca2.md)
 - [PolinRider Targets GitHub Projects with Blockchain-Backed Python Loaders](high/polinrider-targets-github-projects-with-blockchain-backed-python-c7d9d4.md)
+- [RedOps Exploits CVE-2024-36401 to Breach Southeast Asian Government Networks](high/redops-exploits-cve-2024-36401-to-breach-southeast-asian-governm-de85eb.md)
 - [Remus Stealer Extension Can Read Gmail Without Exporting Google Passwords](high/remus-stealer-extension-can-read-gmail-without-exporting-google--3b8067.md)
 - [RevStealer Masquerades as a Free Claude AI App to Harvest Credentials and Wallets](high/revstealer-masquerades-as-a-free-claude-ai-app-to-harvest-creden-7bcd01.md)
 - [Signed but Not Safe: How Tampered Q-Dir and DesktopOK Installers Delivered a Python RAT to Windows Users](high/signed-but-not-safe-how-tampered-q-dir-and-desktopok-installers--1a39e4.md)
