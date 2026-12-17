@@ -1298,6 +1298,7 @@ Vulnerabilities
 - [CVE-2026-47820: Pre-Authentication Memory Exhaustion in VMware SALT](high/cve-2026-47820-pre-authentication-memory-exhaustion-in-vmware-sa-cc0315.md)
 - [CVE-2026-47854: Symlink-Following Flaw in VMware SALT Enables Local Privilege Escalation](high/cve-2026-47854-symlink-following-flaw-in-vmware-salt-enables-loc-df4f89.md)
 - [CVE-2026-5431: Improper Path Sanitation Enables Remote Code Execution in Honeywell Experion PKS](high/cve-2026-5431-improper-path-sanitation-enables-remote-code-execu-9d4884.md)
+- [CVE-2026-5432: Out-of-Bounds Read in Honeywell Experion PKS Can Crash Industrial Controllers](high/cve-2026-5432-out-of-bounds-read-in-honeywell-experion-pks-can-c-41081c.md)
 - [CVE-2026-55260: Remote Android Telephony Crash Loop in Satellite Entitlement Handling](high/cve-2026-55260-remote-android-telephony-crash-loop-in-satellite--3d53dc.md)
 - [CVE-2026-55268: Use-After-Free in Bluetooth AVRCP Service Enables Paired-Device Privilege Escalation](high/cve-2026-55268-use-after-free-in-bluetooth-avrcp-service-enables-493e44.md)
 - [CVE-2026-55291: Confused-Deputy Permission Bypass Enables Local Privilege Escalation](high/cve-2026-55291-confused-deputy-permission-bypass-enables-local-p-61174f.md)
