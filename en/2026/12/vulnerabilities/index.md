@@ -424,6 +424,7 @@ Vulnerabilities
 - [CVE-2026-130116: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130116-remote-code-execution-risk-in-microsoft-office-e-0131b1.md)
 - [CVE-2026-130117: Network-Reachable Code Execution Risk in Microsoft Office Word](high/cve-2026-130117-network-reachable-code-execution-risk-in-microso-df5d17.md)
 - [CVE-2026-130119: Network-Based Code Execution Risk in Microsoft Office Excel](high/cve-2026-130119-network-based-code-execution-risk-in-microsoft-o-3f2986.md)
+- [CVE-2026-130120: Remote Code Execution Vulnerability in Microsoft Office Access](high/cve-2026-130120-remote-code-execution-vulnerability-in-microsoft-e92c88.md)
 - [CVE-2026-130122: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130122-remote-code-execution-risk-in-microsoft-office-e-f657f0.md)
 - [CVE-2026-130123: Remote Code Execution Vulnerability in Microsoft Office Excel](high/cve-2026-130123-remote-code-execution-vulnerability-in-microsoft-43b599.md)
 - [CVE-2026-130124: Stack-Based Buffer Overflow in Microsoft Office Excel Enables Network-Based Code Execution](high/cve-2026-130124-stack-based-buffer-overflow-in-microsoft-office--bb7ebf.md)
