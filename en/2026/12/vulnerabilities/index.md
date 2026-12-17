@@ -1270,6 +1270,7 @@ Vulnerabilities
 - [CVE-2026-151029: Heap Out-of-Bounds Write in FFmpeg's showfreq Filter Enables Memory Corruption](high/cve-2026-151029-heap-out-of-bounds-write-in-ffmpeg-s-showfreq-fi-81da4c.md)
 - [CVE-2026-151036: Heap Out-of-Bounds Write in FFmpeg Waveform Graticule Rendering](high/cve-2026-151036-heap-out-of-bounds-write-in-ffmpeg-waveform-grat-e69258.md)
 - [CVE-2026-151041: FFmpeg dctdnoiz Filter Heap Out-of-Bounds Write](high/cve-2026-151041-ffmpeg-dctdnoiz-filter-heap-out-of-bounds-write-82037b.md)
+- [CVE-2026-151042: Heap Out-of-Bounds Write in FFmpeg's dctdnoiz Filter via Planar/Packed Pixel Format Mismatch](high/cve-2026-151042-heap-out-of-bounds-write-in-ffmpeg-s-dctdnoiz-fi-52c96d.md)
 - [CVE-2026-151185: Vim PowerShell Help Plugin Enables OS Command Injection](high/cve-2026-151185-vim-powershell-help-plugin-enables-os-command-in-b23374.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
