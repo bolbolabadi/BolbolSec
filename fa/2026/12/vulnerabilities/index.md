@@ -394,6 +394,7 @@
 - [CVE-2026-129214؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-129214-microsoft-office-excel-2fc878.md)
 - [CVE-2026-129214؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-129214-use-after-free-microsoft-office-excel-a6353d.md)
 - [CVE-2026-129515؛ امکان توقف سرویس DNS در NLnet Labs Unbound](high/cve-2026-129515-dns-nlnet-labs-unbound-e6ba01.md)
+- [CVE-2026-129515: تحلیل کرش resolver در NLnet Labs Unbound](high/cve-2026-129515-resolver-nlnet-labs-unbound-0ada23.md)
 - [CVE-2026-129819؛ دور زدن سطح‌بندی دسترسی در سرویس‌های زمانی Apache OFBiz](high/cve-2026-129819-apache-ofbiz-a47dd4.md)
 - [CVE-2026-129901؛ حذف غیرمجاز داده‌های عملیاتی در Apache OFBiz](high/cve-2026-129901-apache-ofbiz-470efe.md)
 - [CVE-2026-129902؛ تزریق CRLF در مؤلفه FTP اپاکا کمل](high/cve-2026-129902-crlf-ftp-87f898.md)
