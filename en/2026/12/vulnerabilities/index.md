@@ -1190,6 +1190,7 @@ Vulnerabilities
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
 - [CVE-2026-145360: bb-browser Hub Mode Exposes Unauthenticated Browser Control](high/cve-2026-145360-bb-browser-hub-mode-exposes-unauthenticated-brow-b72b7f.md)
 - [CVE-2026-145364: Istio Ambient Mesh Policy Flaw Can Permit Plaintext Traffic](high/cve-2026-145364-istio-ambient-mesh-policy-flaw-can-permit-plaint-48043d.md)
+- [CVE-2026-145366: Istio External Signer Flaw Enables Cross-Namespace Identity Injection](high/cve-2026-145366-istio-external-signer-flaw-enables-cross-namespa-0589fb.md)
 - [CVE-2026-145367: Istio Ambient Mode Waypoint Configuration Can Trigger istiod Crash Looping](high/cve-2026-145367-istio-ambient-mode-waypoint-configuration-can-tr-fe8a01.md)
 - [CVE-2026-145370: Istio JWKS Resolver Vulnerability Enables Control-Plane Denial-of-Service](high/cve-2026-145370-istio-jwks-resolver-vulnerability-enables-contro-714b90.md)
 - [CVE-2026-145371: Namespace-Scoped Istio Crash-Loop in Ambient Mode](high/cve-2026-145371-namespace-scoped-istio-crash-loop-in-ambient-mod-af3f32.md)
