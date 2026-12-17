@@ -514,6 +514,7 @@
 - [CVE-2026-130325: آسیب‌پذیری Stored XSS در افزونه WPML ووکامرس](high/cve-2026-130325-stored-xss-wpml-1dc667.md)
 - [CVE-2026-130612؛ خطر تزریق در URI پویای Apache Camel Core](high/cve-2026-130612-uri-apache-camel-core-57c1aa.md)
 - [CVE-2026-130620؛ تزریق شیء در Zephyr Project Manager و خطر بهره‌برداری از راه شبکه](high/cve-2026-130620-zephyr-project-manager-a2147d.md)
+- [CVE-2026-131585؛ خطر جعل نقش NIM master در IBM AIX و IBM VIOS](high/cve-2026-131585-nim-master-ibm-aix-ibm-vios-fa975c.md)
 - [CVE-2026-131659؛ تحلیل خطر اجرای کد محلی در Microsoft Office Word](high/cve-2026-131659-microsoft-office-word-337ff5.md)
 - [CVE-2026-131661؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-131661-microsoft-office-excel-702626.md)
 - [CVE-2026-131662؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-131662-microsoft-office-excel-72c116.md)
