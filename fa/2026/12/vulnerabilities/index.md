@@ -720,6 +720,7 @@
 - [CVE-2026-139049؛ نقص همزمانی در درایور media: hws کرنل لینوکس](high/cve-2026-139049-media-hws-be189b.md)
 - [آسیب‌پذیری CVE-2026-139065 در هسته لینوکس؛ نقص اعتبارسنجی در درایور UDF](high/cve-2026-139065-udf-f31fb2.md)
 - [CVE-2026-139098؛ خطای هم‌زمانی در پاک‌سازی سوکت TCP هسته Linux](high/cve-2026-139098-tcp-linux-ea0c5c.md)
+- [CVE-2026-139103: نشت بافر در درایور bnxt هسته لینوکس هنگام شکست تخصیص XDP](high/cve-2026-139103-bnxt-xdp-27dd0a.md)
 - [CVE-2026-139108؛ سرریز عدد صحیح در table_size() اپ‌آرمور](high/cve-2026-139108-table-size-cfeb9e.md)
 - [CVE-2026-139114: بن‌بست در ماژول rnbd-srv هسته Linux و خطر اختلال سرویس](high/cve-2026-139114-rnbd-srv-linux-de73bb.md)
 - [CVE-2026-139122: ناسازگاری quiesce در blk-mq هسته لینوکس هنگام خرابی کنترلر NVMe](high/cve-2026-139122-quiesce-blk-mq-nvme-4dd47c.md)
