@@ -1390,6 +1390,7 @@
 - [CVE-2026-99982؛ رقابت زمانی خطرناک در درایور AMD KFD لینوکس](high/cve-2026-99982-amd-kfd-cf9815.md)
 - [CVE-2026-99983؛ شرایط رقابتی TLB در درایور گرافیکی AMD](high/cve-2026-99983-tlb-amd-4414eb.md)
 - [CVE-2026-99986؛ رقابت تخصیص doorbell در drm/amdkfd هسته Linux](high/cve-2026-99986-doorbell-drm-amdkfd-linux-ba3980.md)
+- [ارتقای امتیازات در مؤلفه DOM: Navigation؛ بررسی CVE-2026-147071](high/dom-navigation-cve-2026-147071-e9ea64.md)
 - [افشای محتوای محدود در dotCMS با CVE-2026-121987](high/dotcms-cve-2026-121987-db144c.md)
 - [افشای توکن‌های eauth در Salt master با شناسه CVE-2026-47798](high/eauth-salt-master-cve-2026-47798-e39246.md)
 - [آسیب‌پذیری آزادسازی مضاعف در EFS ویندوز با شناسه CVE-2026-122294](high/efs-cve-2026-122294-51c53a.md)
