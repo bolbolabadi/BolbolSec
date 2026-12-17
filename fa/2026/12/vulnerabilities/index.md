@@ -1118,6 +1118,7 @@
 - [CVE-2026-144237: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در RabbitMQ با backend نوع LDAP](high/cve-2026-144237-rabbitmq-backend-ldap-eaa69a.md)
 - [CVE-2026-144246 در RabbitMQ؛ قطع اتصال مصرف‌کنندگان با دسترسی نوشتن محدود](high/cve-2026-144246-rabbitmq-a806e2.md)
 - [CVE-2026-144253: آسیب‌پذیری اجرای کد از راه دور در RabbitMQ با دسترسی policymaker](high/cve-2026-144253-rabbitmq-policymaker-1cea30.md)
+- [CVE-2026-144306؛ مصرف بی‌رویه منابع در Engine.IO پیش از نسخه 6.6.13](high/cve-2026-144306-engine-io-6-6-13-dcf08c.md)
 - [CVE-2026-144308؛ خطر افشای اطلاعات از طریق WebSocket محلی Autodesk Fusion](high/cve-2026-144308-websocket-autodesk-fusion-22f366.md)
 - [CVE-2026-144407 — نا‌همخوانی پارسر و مرورگر در پاک‌سازی HTML در Vue I18n و خطر اسکریپت‌نویسی بین‌سایتی در سطح DOM](high/cve-2026-144407-html-vue-i18n-dom-775ab7.md)
 - [CVE-2026-144408: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Vue I18n هنگام رندر سمت سرور](high/cve-2026-144408-vue-i18n-94647a.md)
