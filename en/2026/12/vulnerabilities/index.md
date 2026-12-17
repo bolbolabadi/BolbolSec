@@ -725,6 +725,7 @@ Vulnerabilities
 - [CVE-2026-138970: Linux MIPS Hugetlb Mapping Misalignment Causes Kernel Corruption](high/cve-2026-138970-linux-mips-hugetlb-mapping-misalignment-causes-k-4719d4.md)
 - [CVE-2026-139042: Linux vicodec FWHT Flaw Enables Kernel Memory Corruption](high/cve-2026-139042-linux-vicodec-fwht-flaw-enables-kernel-memory-co-ea80e6.md)
 - [CVE-2026-139049: Linux Kernel media/hws Race Condition Can Double-Complete Video Buffers and Trigger Kernel Warnings](high/cve-2026-139049-linux-kernel-media-hws-race-condition-can-double-f2ff3d.md)
+- [CVE-2026-139054: Linux rcar-gen4 PCI Driver Flaw Can Corrupt NVMe Data](high/cve-2026-139054-linux-rcar-gen4-pci-driver-flaw-can-corrupt-nvme-0927b6.md)
 - [CVE-2026-139082: Linux Kernel Bluetooth L2CAP Locking Defect Resolved Upstream](high/cve-2026-139082-linux-kernel-bluetooth-l2cap-locking-defect-reso-20089e.md)
 - [CVE-2026-139098: Linux Kernel TCP Race in tcp_abort() Enables Use-After-Free on Unaccepted Children](high/cve-2026-139098-linux-kernel-tcp-race-in-tcp-abort-enables-use-a-dfb6b3.md)
 - [CVE-2026-139103: Linux bnxt XDP Flaw Leaks Receive Buffers and Produces Stale DMA State](high/cve-2026-139103-linux-bnxt-xdp-flaw-leaks-receive-buffers-and-pr-1c9a22.md)
