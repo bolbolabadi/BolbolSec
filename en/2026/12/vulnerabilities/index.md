@@ -960,6 +960,7 @@ Vulnerabilities
 - [CVE-2026-142153: Code Injection Flaw Discovered in CodeIgniter4 View Rendering Layer](high/cve-2026-142153-code-injection-flaw-discovered-in-codeigniter4-v-ced398.md)
 - [CVE-2026-142181: Dgraph Debug Handlers Expose the Zero Admin Token](high/cve-2026-142181-dgraph-debug-handlers-expose-the-zero-admin-toke-663aed.md)
 - [CVE-2026-142184: ReDoS Flaw in Formidable npm Package Enables Node.js Event-Loop Denial of Service](high/cve-2026-142184-redos-flaw-in-formidable-npm-package-enables-nod-b6236f.md)
+- [CVE-2026-142190: SQL Injection in Knex enu() Column Method Threatens Schema Operations](high/cve-2026-142190-sql-injection-in-knex-enu-column-method-threaten-89bc7d.md)
 - [CVE-2026-142192: SQL Injection in Knex Oracle Dialect Enables Arbitrary PL/SQL Execution](high/cve-2026-142192-sql-injection-in-knex-oracle-dialect-enables-arb-bb019f.md)
 - [CVE-2026-142198: Uncontrolled Recursion Can Crash NCalc Applications](high/cve-2026-142198-uncontrolled-recursion-can-crash-ncalc-applicati-100e24.md)
 - [CVE-2026-142320: Missing Authentication in Palmr s3StorageRoutes Plugin Allows Unauthenticated File Manipulation](high/cve-2026-142320-missing-authentication-in-palmr-s3storageroutes--6e94b5.md)
