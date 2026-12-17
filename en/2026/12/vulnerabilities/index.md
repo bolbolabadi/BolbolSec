@@ -28,6 +28,7 @@ Vulnerabilities
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
 - [CVE-2026-106481: Wavefront Plugin Resource Proxy Exposes Arbitrary GET Requests to Configured Instance](high/cve-2026-106481-wavefront-plugin-resource-proxy-exposes-arbitrar-1aa297.md)
 - [CVE-2026-107485: Apache Camel Management Endpoints Can Bypass Intended HTTP Restrictions](high/cve-2026-107485-apache-camel-management-endpoints-can-bypass-int-c26ca4.md)
+- [CVE-2026-107561: Contact-Point Testing Flaw Can Expose Stored Credentials](high/cve-2026-107561-contact-point-testing-flaw-can-expose-stored-cre-c3f6fd.md)
 - [CVE-2026-108043: OpenVPN Client Option Injection Enables User-Level Code Execution](high/cve-2026-108043-openvpn-client-option-injection-enables-user-lev-9de6f4.md)
 - [CVE-2026-108556: Local Privilege Escalation in Veeam Software Appliance](high/cve-2026-108556-local-privilege-escalation-in-veeam-software-app-4766bc.md)
 - [CVE-2026-109146: Apache Camel Chunk Template Injection Exposes Message Data](high/cve-2026-109146-apache-camel-chunk-template-injection-exposes-me-145a61.md)
