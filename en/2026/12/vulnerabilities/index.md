@@ -1253,6 +1253,7 @@ Vulnerabilities
 - [CVE-2026-150783: Publicly Exploitable SQL Injection in Laundry Management System 1.0](high/cve-2026-150783-publicly-exploitable-sql-injection-in-laundry-ma-d5ec7c.md)
 - [CVE-2026-151021: FFmpeg v360 Stereo Processing Heap Out-of-Bounds Write](high/cve-2026-151021-ffmpeg-v360-stereo-processing-heap-out-of-bounds-dca7ed.md)
 - [CVE-2026-151025: Heap Out-of-Bounds Access in FFmpeg's stereo3d Filter](high/cve-2026-151025-heap-out-of-bounds-access-in-ffmpeg-s-stereo3d-f-4e9662.md)
+- [CVE-2026-151029: Heap Out-of-Bounds Write in FFmpeg's showfreq Filter Enables Memory Corruption](high/cve-2026-151029-heap-out-of-bounds-write-in-ffmpeg-s-showfreq-fi-81da4c.md)
 - [CVE-2026-151036: Heap Out-of-Bounds Write in FFmpeg Waveform Graticule Rendering](high/cve-2026-151036-heap-out-of-bounds-write-in-ffmpeg-waveform-grat-e69258.md)
 - [CVE-2026-151041: FFmpeg dctdnoiz Filter Heap Out-of-Bounds Write](high/cve-2026-151041-ffmpeg-dctdnoiz-filter-heap-out-of-bounds-write-82037b.md)
 - [CVE-2026-151185: Vim PowerShell Help Plugin Enables OS Command Injection](high/cve-2026-151185-vim-powershell-help-plugin-enables-os-command-in-b23374.md)
