@@ -531,6 +531,7 @@
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
 - [CVE-2026-132323؛ نوشتن خارج از محدوده در پردازش محتوای وب اپل و خطر خرابی حافظه](high/cve-2026-132323-e60b69.md)
+- [CVE-2026-132324؛ آسیب‌پذیری نوشتن خارج از محدوده در پردازش مدل سه‌بعدی macOS](high/cve-2026-132324-macos-7501a0.md)
 - [CVE-2026-132409؛ اشکال use-after-free در HomeView Software و سیستم‌عامل‌های Apple](high/cve-2026-132409-use-after-free-homeview-software-apple-44d2d6.md)
 - [CVE-2026-132436؛ نوشتن خارج از محدوده در نسخه‌های قدیمی اپل](high/cve-2026-132436-cf84c2.md)
 - [CVE-2026-132519؛ نوشتن خارج از محدوده حافظه در Safari](high/cve-2026-132519-safari-92cf6b.md)
