@@ -1290,6 +1290,7 @@ Vulnerabilities
 - [CVE-2026-47798: Salt master eauth token exposure enables local privilege delegation](high/cve-2026-47798-salt-master-eauth-token-exposure-enables-local-pr-467d15.md)
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
 - [CVE-2026-47817: VMware SALT Queue Flaw Enables Privilege Escalation](high/cve-2026-47817-vmware-salt-queue-flaw-enables-privilege-escalati-1bf5f9.md)
+- [CVE-2026-47820: Pre-Authentication Memory Exhaustion in VMware SALT](high/cve-2026-47820-pre-authentication-memory-exhaustion-in-vmware-sa-cc0315.md)
 - [CVE-2026-47854: Symlink-Following Flaw in VMware SALT Enables Local Privilege Escalation](high/cve-2026-47854-symlink-following-flaw-in-vmware-salt-enables-loc-df4f89.md)
 - [CVE-2026-5431: Improper Path Sanitation Enables Remote Code Execution in Honeywell Experion PKS](high/cve-2026-5431-improper-path-sanitation-enables-remote-code-execu-9d4884.md)
 - [CVE-2026-55260: Remote Android Telephony Crash Loop in Satellite Entitlement Handling](high/cve-2026-55260-remote-android-telephony-crash-loop-in-satellite--3d53dc.md)
