@@ -2248,6 +2248,7 @@
 - [CVE-2026-132566؛ خطر اجرای کد از راه دور در Windows Kerberos](critical/cve-2026-132566-windows-kerberos-767ca1.md)
 - [CVE-2026-132573؛ اسکریپت‌نویسی بین‌سایتی در Microsoft Exchange Server با امکان جعل محتوای وب](critical/cve-2026-132573-microsoft-exchange-server-6e886c.md)
 - [CVE-2026-132575؛ اجرای کد از راه دور در Microsoft Exchange Server با آسیب‌پذیری Use after free](critical/cve-2026-132575-microsoft-exchange-server-use-after-free-237cea.md)
+- [CVE-2026-133300؛ اجرای کد از راه دور در Azure Center for SAP Solutions](critical/cve-2026-133300-azure-center-for-sap-solutions-f1991f.md)
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-135332؛ سرریز بافر هَپ در Microsoft Defender با امکان اجرای کد از راه دور](critical/cve-2026-135332-microsoft-defender-8cbdeb.md)
 - [CVE-2026-135352؛ اجرای کد از راه شبکه در Microsoft QUIC با آسیب‌پذیری use after free](critical/cve-2026-135352-microsoft-quic-use-after-free-b35013.md)
