@@ -22,6 +22,7 @@
 - [CertVerify: شناسایی فایل‌های اجرایی ویندوز با گواهی امضای نامعتبر](informational/certverify-45f6ad.md)
 - [Claude-BugHunter: بررسی ادعای اکسپلویت Claude و ریسک مصرف کنترل‌نشده](informational/claude-bughunter-claude-80df86.md)
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
+- [ابزار‌های تیم قرمز هوش مصنوعی: راهنمای انتخاب ابزار مناسب برای آزمون امنیتی AI](informational/cluster-080fd28b-6c2097.md)
 - [CodeFlow؛ وقتی ابزار تحلیل کد، خودش هم یک اسکنر امنیتی دارد](informational/codeflow-8b0f33.md)
 - [آموزش CodeFlow؛ ساخت نقشه معماری و تحلیل امنیتی کد](informational/codeflow-961b32.md)
 - [آشنایی با cookiescanner؛ ابزار خط‌فرمانی برای بررسی پرچم‌های کوکی در چند وب‌سرور](informational/cookiescanner-22eb4f.md)
