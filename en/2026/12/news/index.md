@@ -459,6 +459,7 @@ News
 - [Port of Rotterdam Authority Confirms Employee Data Exposure After Cyberattack](informational/port-of-rotterdam-authority-confirms-employee-data-exposure-afte-cf81c9.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Propaganda Defacement Hits DTEK's Kyiv Outage Website During Ongoing Blackouts](informational/propaganda-defacement-hits-dtek-s-kyiv-outage-website-during-ong-0d76ea.md)
+- [Qilin Ransomware (ex-Agenda): Cross-Platform RaaS Operation Targets Windows, Linux and VMware ESXi](informational/qilin-ransomware-ex-agenda-cross-platform-raas-operation-targets-467079.md)
 - [Quantum-Safe Migration Turns Cryptographic Inventory into a Strategic Security Control](informational/quantum-safe-migration-turns-cryptographic-inventory-into-a-stra-4cedfd.md)
 - [Relapse Exploit Targets PlayStation 5 Browser Across Firmware 7.00–13.60](informational/relapse-exploit-targets-playstation-5-browser-across-firmware-7--9b4c84.md)
 - [Roblox Anti-Cheat Warnings Can Masquerade as Windows Notifications](informational/roblox-anti-cheat-warnings-can-masquerade-as-windows-notificatio-403956.md)
