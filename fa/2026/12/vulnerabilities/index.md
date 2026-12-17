@@ -521,6 +521,7 @@
 - [CVE-2026-131659؛ تحلیل خطر اجرای کد محلی در Microsoft Office Word](high/cve-2026-131659-microsoft-office-word-337ff5.md)
 - [CVE-2026-131661؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-131661-microsoft-office-excel-702626.md)
 - [CVE-2026-131662؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-131662-microsoft-office-excel-72c116.md)
+- [CVE-2026-131669؛ بررسی ضعف سطح‌بندی دسترسی در M365 Copilot](high/cve-2026-131669-m365-copilot-2fb668.md)
 - [CVE-2026-131670؛ سرریز بافر در Windows Graphics Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-131670-windows-graphics-kernel-473dca.md)
 - [CVE-2026-131672؛ ارتقای امتیازات محلی در Windows ReFS Deduplication Service](high/cve-2026-131672-windows-refs-deduplication-service-4e44c0.md)
 - [CVE-2026-131672؛ ارتقای امتیازات محلی در Windows ReFS Deduplication Service](high/cve-2026-131672-windows-refs-deduplication-service-df86ee.md)
