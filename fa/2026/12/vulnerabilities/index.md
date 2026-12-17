@@ -579,6 +579,7 @@
 - [CVE-2026-133508؛ نوشتن خارج از محدوده در Acrobat for Edge و خطر اجرای کد](high/cve-2026-133508-acrobat-for-edge-440e26.md)
 - [CVE-2026-133509؛ نوشتن خارج از محدوده در Acrobat for Edge و خطر اجرای کد دلخواه](high/cve-2026-133509-acrobat-for-edge-353463.md)
 - [CVE-2026-133638 در Apache Struts؛ ضعف CSRF در ترکیب Execute and Wait](high/cve-2026-133638-apache-struts-csrf-execute-and-wait-eb58ad.md)
+- [CVE-2026-133641؛ مصرف نامتقارن منابع در Apache Struts](high/cve-2026-133641-apache-struts-8da662.md)
 - [CVE-2026-133732؛ تزریق Expression Language در Apache OFBiz و خطر اجرای کد از راه دور](high/cve-2026-133732-expression-language-apache-ofbiz-33fd8f.md)
 - [CVE-2026-133998؛ تزریق کد هنگام بارگذاری مدل LlamaIndex در MLflow](high/cve-2026-133998-llamaindex-mlflow-fc5a04.md)
 - [CVE-2026-134000: تزریق کد در MLflow Spark و خطر اجرای کد از راه دور](high/cve-2026-134000-mlflow-spark-70ba8a.md)
