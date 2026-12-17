@@ -2262,6 +2262,7 @@
 - [CVE-2026-13660؛ آسیب‌پذیری بحرانی در بسته‌ی Central Management System سامانه‌ی DSM پیش از نسخه‌ی 3.2.0-1257](critical/cve-2026-13660-central-management-system-dsm-3-2-0-1257-b81976.md)
 - [CVE-2026-136666 — اطلاعات ورود ثابت در WTW-NEKO، راه ورود مدیریتی بدون اعتبارنامه اختصاصی](critical/cve-2026-136666-wtw-neko-596157.md)
 - [CVE-2026-136936؛ تصاحب حساب SolusVM 2 از مسیر تغییر ایمیل](critical/cve-2026-136936-solusvm-2-c0e229.md)
+- [آسیب‌پذیری CVE-2026-137288 در HPE Networking Central On-Premises: تزریق فرمان با امتیاز ۹.۹](critical/cve-2026-137288-hpe-networking-central-on-premises-a8a4bb.md)
 - [CVE-2026-137294؛ افشای اطلاعات ورود ثابت در HPE Networking Central On-Premises](critical/cve-2026-137294-hpe-networking-central-on-premises-f357bf.md)
 - [CVE-2026-137330؛ تزریق شیء PHP در vBulletin با خطر اجرای کد از راه دور](critical/cve-2026-137330-php-vbulletin-7b9bcb.md)
 - [CVE-2026-137331؛ حذف دائمی محتوا در vBulletin با دور زدن کنترل دسترسی](critical/cve-2026-137331-vbulletin-157813.md)
