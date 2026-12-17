@@ -2343,6 +2343,7 @@ Vulnerabilities
 - [CVE-2026-141889: Chrome Plugins Use-After-Free Enables Sandbox Escape](critical/cve-2026-141889-chrome-plugins-use-after-free-enables-sandbox-es-3e6b63.md)
 - [CVE-2026-141896: Critical Chrome Fonts Use-After-Free Enables Sandboxed Code Execution](critical/cve-2026-141896-critical-chrome-fonts-use-after-free-enables-san-9f1f6b.md)
 - [CVE-2026-141898: Use-After-Free in Chrome's FileSystem Component Enables Sandbox Escape](critical/cve-2026-141898-use-after-free-in-chrome-s-filesystem-component--3c586d.md)
+- [CVE-2026-142155: Critical Upload Validation Bypass in CodeIgniter4 Enables Remote Code Execution](critical/cve-2026-142155-critical-upload-validation-bypass-in-codeigniter-34ad37.md)
 - [CVE-2026-142685: Critical Unauthenticated Admin Takeover in Essential Widgets for WordPress ≤ 3.2.1](critical/cve-2026-142685-critical-unauthenticated-admin-takeover-in-essen-fcc1ff.md)
 - [CVE-2026-142748: Critical Unauthenticated Code Injection Flaw Reported in Microsoft .NET Framework](critical/cve-2026-142748-critical-unauthenticated-code-injection-flaw-rep-cace6e.md)
 - [CVE-2026-143152: Critical Linux Kernel TCP Use-After-Free in kTLS Receive Path](critical/cve-2026-143152-critical-linux-kernel-tcp-use-after-free-in-ktls-337b32.md)
