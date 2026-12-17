@@ -651,6 +651,7 @@
 - [آسیب‌پذیری CVE-2026-136576 در Visual Studio؛ پیمایش مسیر مطلق و خطر اجرای کد از راه دور](high/cve-2026-136576-visual-studio-9621ef.md)
 - [CVE-2026-136577: رقابت ناایمن در Visual Studio و خطر ارتقای محلی سطح دسترسی](high/cve-2026-136577-visual-studio-9982fb.md)
 - [CVE-2026-136578: آسیب‌پذیری Use-After-Free در Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-136578-use-after-free-visual-studio-be3886.md)
+- [CVE-2026-136579؛ ارتقای امتیازات محلی در Visual Studio بر اثر استفاده پس از آزادسازی حافظه](high/cve-2026-136579-visual-studio-1e5bcb.md)
 - [CVE-2026-136582؛ ارتقای محلی امتیازات در Windows Installer](high/cve-2026-136582-windows-installer-72a027.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
 - [آسیب‌پذیری CVE-2026-136612 در Kiali؛ سرقت توکن ServiceAccount فقط با یک درخواست](high/cve-2026-136612-kiali-serviceaccount-342fae.md)
