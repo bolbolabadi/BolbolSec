@@ -1198,6 +1198,7 @@ Vulnerabilities
 - [CVE-2026-147027: Mozilla Firefox and Thunderbird SVG Use-After-Free Flaw](high/cve-2026-147027-mozilla-firefox-and-thunderbird-svg-use-after-fr-f5dc38.md)
 - [CVE-2026-147035: Mozilla Firefox and Thunderbird Use-After-Free Vulnerability](high/cve-2026-147035-mozilla-firefox-and-thunderbird-use-after-free-v-6d9c9b.md)
 - [CVE-2026-147038: Use-after-free in Mozilla's Layout component affects Firefox and Thunderbird](high/cve-2026-147038-use-after-free-in-mozilla-s-layout-component-aff-b61041.md)
+- [CVE-2026-147046: Use-After-Free Memory-Safety Flaw Fixed in Firefox and Thunderbird](high/cve-2026-147046-use-after-free-memory-safety-flaw-fixed-in-firef-aaff62.md)
 - [CVE-2026-147053: Use-After-Free in Firefox and Thunderbird XSLT Component Patched in Firefox 162 and ESR Channels](high/cve-2026-147053-use-after-free-in-firefox-and-thunderbird-xslt-c-1bbe75.md)
 - [CVE-2026-147054: Mozilla Firefox and Thunderbird Networking Privilege Escalation](high/cve-2026-147054-mozilla-firefox-and-thunderbird-networking-privi-9e8d38.md)
 - [CVE-2026-147067: Use-After-Free in Mozilla Firefox and Thunderbird JavaScript Garbage Collector](high/cve-2026-147067-use-after-free-in-mozilla-firefox-and-thunderbir-bd9b90.md)
