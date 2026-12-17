@@ -371,6 +371,7 @@ Vulnerabilities
 - [CVE-2026-128171: Local Privilege Escalation Risk in the Windows Cloud Files Mini Filter Driver](high/cve-2026-128171-local-privilege-escalation-risk-in-the-windows-c-a801c7.md)
 - [CVE-2026-128183: Improper Authorization Flaw in Microsoft Windows IIS Enables Authenticated Tampering](high/cve-2026-128183-improper-authorization-flaw-in-microsoft-windows-fc3fd1.md)
 - [CVE-2026-128185: Windows UDFS Type-Confusion Vulnerability Enables Local Privilege Escalation](high/cve-2026-128185-windows-udfs-type-confusion-vulnerability-enable-f4a383.md)
+- [CVE-2026-128243: Heap-Based Buffer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-128243-heap-based-buffer-overflow-in-windows-biometric--f8a6a9.md)
 - [CVE-2026-128247: Local Privilege Escalation in Windows Storage Spaces Controller](high/cve-2026-128247-local-privilege-escalation-in-windows-storage-sp-2a994c.md)
 - [CVE-2026-128248: Local Privilege Escalation Vulnerability in Windows Storage Management Provider](high/cve-2026-128248-local-privilege-escalation-vulnerability-in-wind-d264f1.md)
 - [CVE-2026-128254: Privilege Elevation via Out-of-Bounds Read in Windows IIS](high/cve-2026-128254-privilege-elevation-via-out-of-bounds-read-in-wi-1b5396.md)
