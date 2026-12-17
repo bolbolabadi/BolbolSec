@@ -2259,6 +2259,7 @@ Vulnerabilities
 - [CVE-2026-100100: Critical Authentication Bypass in Linux Kernel NVMe over Fabrics Allows Unauthenticated Namespace Access](critical/cve-2026-100100-critical-authentication-bypass-in-linux-kernel-n-34f68f.md)
 - [CVE-2026-100284: Unauthenticated Root Command Injection in Western Digital My Cloud OS 3](critical/cve-2026-100284-unauthenticated-root-command-injection-in-wester-7e0b14.md)
 - [CVE-2026-107439: Path Traversal Vulnerability Disclosed in Hitachi JP1/Integrated Management Managers](critical/cve-2026-107439-path-traversal-vulnerability-disclosed-in-hitach-eac58c.md)
+- [CVE-2026-108044: Critical VPN Client Routing Service Flaw Enables Unauthenticated Traffic Redirection on Windows](critical/cve-2026-108044-critical-vpn-client-routing-service-flaw-enables-2d2958.md)
 - [CVE-2026-108122: FreeIPA Predictable NT Hash Lets Remote Attackers Bypass Samba Authentication on RHEL 10](critical/cve-2026-108122-freeipa-predictable-nt-hash-lets-remote-attacker-f4e56d.md)
 - [CVE-2026-110389: Critical Stack-Based Buffer Overflow in Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-critical-stack-based-buffer-overflow-in-hitachi--f8086d.md)
 - [CVE-2026-111057: Unauthenticated Terminal Access in Mercury 3.0.0–3.2.3](critical/cve-2026-111057-unauthenticated-terminal-access-in-mercury-3-0-0-8b3185.md)
