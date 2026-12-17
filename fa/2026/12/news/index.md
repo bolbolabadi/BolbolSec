@@ -460,6 +460,7 @@
 - [تاب‌آوری امنیتی: از کاهش سطح حمله تا بازیابی امن پس از رخداد](informational/item-e469ae.md)
 - [نفوذ سایبری به JERA؛ تأثیر عملیاتی مهار شد، خطر داده همچنان روشن نیست](informational/jera-049037.md)
 - [نفوذ چندسالهٔ گروه چینی‌زبان به سازمان‌های روسیه و بلاروس؛ روایت Kaspersky از عملیات CoughingDown](informational/kaspersky-coughingdown-350d64.md)
+- [سایه‌های جاسوسی: پیوند‌های Kryptos Logic و Intellexa و دامنه یک اکوسیستم بدافزار جاسوسی](informational/kryptos-logic-intellexa-83a921.md)
 - [حذف ۸٬۹۳۱ خط کد قدیمی از هسته Linux؛ کاهش سطح حمله با کمک عامل‌های هوش مصنوعی](informational/linux-794b88.md)
 - [کمیسیون اروپا: توزیع گسترده تبلیغات جعلی در Meta احتمالاً با DSA نقض کرده است](informational/meta-dsa-1a56e1.md)
 - [کاهش سرمایه‌گذاری Microsoft در سرویس‌های مصرفی؛ پیامد‌های مهاجرت Outlook و OneDrive](informational/microsoft-outlook-onedrive-f001f2.md)
