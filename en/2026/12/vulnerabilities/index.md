@@ -1265,6 +1265,7 @@ Vulnerabilities
 - [CVE-2026-150603: nvm Archive Substitution Race Allows Malicious Node.js Runtime Installation](high/cve-2026-150603-nvm-archive-substitution-race-allows-malicious-n-adecae.md)
 - [CVE-2026-150674: better-auth emailOTP Flaw Enables Password-Reset Account Takeover](high/cve-2026-150674-better-auth-emailotp-flaw-enables-password-reset-6d4a47.md)
 - [CVE-2026-150783: Publicly Exploitable SQL Injection in Laundry Management System 1.0](high/cve-2026-150783-publicly-exploitable-sql-injection-in-laundry-ma-d5ec7c.md)
+- [CVE-2026-151019: FFmpeg Heap Out-of-Bounds Write in `drawgraph` Filters](high/cve-2026-151019-ffmpeg-heap-out-of-bounds-write-in-drawgraph-fil-7b0f1e.md)
 - [CVE-2026-151021: FFmpeg v360 Stereo Processing Heap Out-of-Bounds Write](high/cve-2026-151021-ffmpeg-v360-stereo-processing-heap-out-of-bounds-dca7ed.md)
 - [CVE-2026-151025: Heap Out-of-Bounds Access in FFmpeg's stereo3d Filter](high/cve-2026-151025-heap-out-of-bounds-access-in-ffmpeg-s-stereo3d-f-4e9662.md)
 - [CVE-2026-151029: Heap Out-of-Bounds Write in FFmpeg's showfreq Filter Enables Memory Corruption](high/cve-2026-151029-heap-out-of-bounds-write-in-ffmpeg-s-showfreq-fi-81da4c.md)
