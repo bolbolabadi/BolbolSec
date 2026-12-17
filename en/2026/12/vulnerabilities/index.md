@@ -1341,6 +1341,7 @@ Vulnerabilities
 - [CVE-2026-58947: Android Telephony Permission Bypass Enables Local Privilege Escalation](high/cve-2026-58947-android-telephony-permission-bypass-enables-local-c33f28.md)
 - [CVE-2026-58948: Local Permission Bypass in getAdnRecordsInEf](high/cve-2026-58948-local-permission-bypass-in-getadnrecordsinef-c3221d.md)
 - [CVE-2026-58950: Local Privilege Escalation via Permission-Check Race Condition](high/cve-2026-58950-local-privilege-escalation-via-permission-check-r-ba1926.md)
+- [CVE-2026-58952: Remote Denial of Service in Android 17.0 Carrier-Key Downloads](high/cve-2026-58952-remote-denial-of-service-in-android-17-0-carrier--d7c475.md)
 - [CVE-2026-58981: Race-Condition Permission Bypass Enables Remote Privilege Escalation](high/cve-2026-58981-race-condition-permission-bypass-enables-remote-p-57020b.md)
 - [CVE-2026-59025: Android 17.0 Connection Service Permission Bypass Enables Local Privilege Escalation](high/cve-2026-59025-android-17-0-connection-service-permission-bypass-45dbd8.md)
 - [CVE-2026-59030: Race Condition in HostEmulationManager.java Enables Local Privilege Escalation](high/cve-2026-59030-race-condition-in-hostemulationmanager-java-enabl-910fcf.md)
