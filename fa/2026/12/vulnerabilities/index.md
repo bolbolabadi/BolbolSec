@@ -965,6 +965,7 @@
 - [CVE-2026-142153؛ خطر تزریق کد در CodeIgniter4 پیش از نسخه ۴.۷.۵](high/cve-2026-142153-codeigniter4-8a87e8.md)
 - [CVE-2026-142184؛ خطر انکار سرویس در Formidable با پردازش هدر‌های multipart](high/cve-2026-142184-formidable-multipart-a975ae.md)
 - [CVE-2026-142198؛ خطر خرابی سرویس در NCalc پیش از نسخه 7.6.0](high/cve-2026-142198-ncalc-7-6-0-ebd1c0.md)
+- [CVE-2026-142202؛ افشای و حذف فایل در PHPOffice PHPWord](high/cve-2026-142202-phpoffice-phpword-153004.md)
 - [CVE-2026-142320؛ حذف و دسترسی غیرمجاز به فایل‌ها در Palmr](high/cve-2026-142320-palmr-7263cf.md)
 - [CVE-2026-142333؛ عبور از سطح‌بندی دسترسی در Palmr و خطر حذف یا دانلود فایل‌های دیگران](high/cve-2026-142333-palmr-0f9501.md)
 - [آسیب‌پذیری CVE-2026-142351 در روتر‌های InHand Networks: تزریق دستور سیستم‌عامل از مسیر شماره سریال](high/cve-2026-142351-inhand-networks-32949a.md)
