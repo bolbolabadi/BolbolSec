@@ -2325,6 +2325,7 @@
 - [CVE-2026-143522؛ سرریز افست هدر در هسته Linux هنگام باز‌کردن تودرتوی کپسوله‌ها](critical/cve-2026-143522-linux-cfcc28.md)
 - [CVE-2026-143551؛ سرریز شمارنده در RDMA/srpt و خطر نشت منابع هسته Linux](critical/cve-2026-143551-rdma-srpt-linux-b4ae14.md)
 - [CVE-2026-143754: رقابت زمانی خطرناک در درایور شبکه bcm4908_enet هسته Linux](critical/cve-2026-143754-bcm4908-enet-linux-a03357.md)
+- [CVE-2026-144371؛ تحلیل آسیب‌پذیری use after free در Microsoft Windows Hyper-V](critical/cve-2026-144371-use-after-free-microsoft-windows-hyper-v-9db024.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
