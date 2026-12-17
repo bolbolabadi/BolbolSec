@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [آسیب‌پذیری تقویت‌کننده در Apache Struts (CVE-2026-133640): پیامد ناقص ماندن وصلهٔ قبلی](high/apache-struts-cve-2026-133640-5407ae.md)
 - [آسیب‌پذیری پیمایش مسیر در Armatiek XSLWeb با شناسه CVE-2026-139872](high/armatiek-xslweb-cve-2026-139872-c1ceb6.md)
 - [آسیب‌پذیری تزریق کد در CodeIgniter4 پیش از ۴٫۷٫۵ با شناسه‌ی CVE-2026-142154](high/codeigniter4-cve-2026-142154-b70b72.md)
 - [CVE-2023-1531؛ خرابی حافظه در ANGLE مرورگر Google Chrome](high/cve-2023-1531-angle-google-chrome-4ee465.md)
