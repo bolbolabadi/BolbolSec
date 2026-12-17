@@ -718,6 +718,7 @@ Vulnerabilities
 - [CVE-2026-139114: Linux Kernel rnbd-srv Deadlock Freezes a Worker on a Duplicate Open](high/cve-2026-139114-linux-kernel-rnbd-srv-deadlock-freezes-a-worker--edb0a5.md)
 - [CVE-2026-139122: Linux Kernel Block-MQ Race Condition Leaves NVMe Queues in Inconsistent State](high/cve-2026-139122-linux-kernel-block-mq-race-condition-leaves-nvme-31a3f0.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
+- [CVE-2026-139148: Linux blk-cgroup use-after-free enables local kernel corruption](high/cve-2026-139148-linux-blk-cgroup-use-after-free-enables-local-ke-d766ba.md)
 - [CVE-2026-139149: Linux NVMe-oF RDMA Queue-Binding Flaw Enables Resource Exhaustion](high/cve-2026-139149-linux-nvme-of-rdma-queue-binding-flaw-enables-re-50e314.md)
 - [CVE-2026-139326: Linux Kernel BPF Devmap Egress XDP Mis-Releases Page-Pool Fragments](high/cve-2026-139326-linux-kernel-bpf-devmap-egress-xdp-mis-releases--40d33e.md)
 - [CVE-2026-139339: Linux Panthor GPU Driver Flaw Leaves Stale Page Tables Active](high/cve-2026-139339-linux-panthor-gpu-driver-flaw-leaves-stale-page--fd7edc.md)
