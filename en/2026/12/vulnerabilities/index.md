@@ -735,6 +735,7 @@ Vulnerabilities
 - [CVE-2026-139359: Linux kernel RDMA/rxe use-after-free lets unprivileged users corrupt kernel memory via QP destruction](high/cve-2026-139359-linux-kernel-rdma-rxe-use-after-free-lets-unpriv-a3804b.md)
 - [CVE-2026-139361: Linux Kernel ALSA PCM Linked-Stream Race Enables Use-After-Free](high/cve-2026-139361-linux-kernel-alsa-pcm-linked-stream-race-enables-b3b7f9.md)
 - [CVE-2026-139365: Linux Kernel Arm GICv3 ITS Double-Free in its_vpe_teardown()](high/cve-2026-139365-linux-kernel-arm-gicv3-its-double-free-in-its-vp-02d139.md)
+- [CVE-2026-139374: Linux Kernel btmtk Bluetooth Double-Free Vulnerability](high/cve-2026-139374-linux-kernel-btmtk-bluetooth-double-free-vulnera-3a62c9.md)
 - [CVE-2026-139375: Use-After-Free in Linux Kernel Bluetooth 6LoWPAN via Missed RCU Drain on Registration Failure](high/cve-2026-139375-use-after-free-in-linux-kernel-bluetooth-6lowpan-9b225e.md)
 - [CVE-2026-139385: Linux Kernel IPVS Race Condition Enables Possible Heap Buffer Overflow](high/cve-2026-139385-linux-kernel-ipvs-race-condition-enables-possibl-ce720e.md)
 - [CVE-2026-139598: Linux Kernel RDMA/hns Completion Queue Buffer Pinning Flaw](high/cve-2026-139598-linux-kernel-rdma-hns-completion-queue-buffer-pi-a7a945.md)
