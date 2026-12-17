@@ -762,6 +762,7 @@ Vulnerabilities
 - [CVE-2026-139877: SQL Injection in mysql2 Under NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-injection-in-mysql2-under-no-backslash-escap-253131.md)
 - [CVE-2026-139878: Integer Overflow in Cykooz fast_image_resize Enables Out-of-Bounds Image Access](high/cve-2026-139878-integer-overflow-in-cykooz-fast-image-resize-ena-91c015.md)
 - [CVE-2026-139905: Intego NetUpdate Race Condition Enables Local Privilege Escalation](high/cve-2026-139905-intego-netupdate-race-condition-enables-local-pr-75264c.md)
+- [CVE-2026-139907: Unbounded Body Size in Elastic Filebeat http_endpoint Enables Denial of Service](high/cve-2026-139907-unbounded-body-size-in-elastic-filebeat-http-end-bc4573.md)
 - [CVE-2026-139915: High-Severity Integer Overflow in Microsoft Management Infrastructure](high/cve-2026-139915-high-severity-integer-overflow-in-microsoft-mana-5b4b86.md)
 - [CVE-2026-139917: Improper Certificate Validation in Microsoft Exchange Server Enables Network-Based Privilege Escalation](high/cve-2026-139917-improper-certificate-validation-in-microsoft-exc-bb62b2.md)
 - [CVE-2026-139922: Network-Based Code Execution Risk in Microsoft QUIC](high/cve-2026-139922-network-based-code-execution-risk-in-microsoft-q-1a7467.md)
