@@ -2210,6 +2210,7 @@ Vulnerabilities
 
 - [Critical Authentication Bypass in Keycloak Identity-Provider Broker Login (CVE-2026-127227)](critical/critical-authentication-bypass-in-keycloak-identity-provider-bro-0b7749.md)
 - [Critical Configuration Flaw in SAP Commerce Cloud Exposes Internal Components (CVE-2026-120171)](critical/critical-configuration-flaw-in-sap-commerce-cloud-exposes-intern-308ec9.md)
+- [Critical Oracle Hyperion Calculation Manager Flaw (CVE-2026-127583) Enables Full Takeover via HTTP](critical/critical-oracle-hyperion-calculation-manager-flaw-cve-2026-12758-f13c26.md)
 - [Critical SQL Injection in tedious Node.js Driver (CVE-2026-150443) via BulkLoad.addColumn()](critical/critical-sql-injection-in-tedious-node-js-driver-cve-2026-150443-7ce4ec.md)
 - [Critical Unauthenticated File Upload in Melis Platform melis-cms-slider: Dissecting CVE-2025-10353](critical/critical-unauthenticated-file-upload-in-melis-platform-melis-cms-4d346d.md)
 - [CVE-2017-17733: Maccms 8.x Template Injection Enables Unauthenticated Remote Code Execution](critical/cve-2017-17733-maccms-8-x-template-injection-enables-unauthentic-6c0759.md)
