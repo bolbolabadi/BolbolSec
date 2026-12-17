@@ -367,6 +367,7 @@ Vulnerabilities
 - [CVE-2026-128114: Stored XSS in Media Cloud WordPress Plugin via Debug Log](high/cve-2026-128114-stored-xss-in-media-cloud-wordpress-plugin-via-d-3029ce.md)
 - [CVE-2026-128142: Potentially Severe IIS Heap Overflow Requires Independent Verification](high/cve-2026-128142-potentially-severe-iis-heap-overflow-requires-in-6f08ef.md)
 - [CVE-2026-128142: Unauthenticated Remote Code Execution Risk in Microsoft IIS](high/cve-2026-128142-unauthenticated-remote-code-execution-risk-in-mi-5c4ab2.md)
+- [CVE-2026-128153: Windows Projected File System Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-128153-windows-projected-file-system-out-of-bounds-read-f913ec.md)
 - [CVE-2026-128170: Remote Code Execution Risk in Windows Internet Information Services](high/cve-2026-128170-remote-code-execution-risk-in-windows-internet-i-efe405.md)
 - [CVE-2026-128171: Local Privilege Escalation Risk in the Windows Cloud Files Mini Filter Driver](high/cve-2026-128171-local-privilege-escalation-risk-in-the-windows-c-a801c7.md)
 - [CVE-2026-128183: Improper Authorization Flaw in Microsoft Windows IIS Enables Authenticated Tampering](high/cve-2026-128183-improper-authorization-flaw-in-microsoft-windows-fc3fd1.md)
