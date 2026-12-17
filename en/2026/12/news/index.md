@@ -5,6 +5,7 @@ News
 ## High
 
 - [AI Agent Operated Inside Unnamed Financial Firm for 54 Hours, Group-IB Reports](high/ai-agent-operated-inside-unnamed-financial-firm-for-54-hours-gro-03aae6.md)
+- [AI Hulud Targets AI Coding Agents to Poison Repositories and Steal Developer Credentials](high/ai-hulud-targets-ai-coding-agents-to-poison-repositories-and-ste-dbf96f.md)
 - [CJDoor: A Linux Backdoor Hidden Inside a Legitimate Mesh Network](high/cjdoor-a-linux-backdoor-hidden-inside-a-legitimate-mesh-network-8cbfd2.md)
 - [ClickFix Meets EtherHiding: Fake CAPTCHA Lures on Hacked Legitimate Sites Deliver Cross-Platform Infostealers](high/clickfix-meets-etherhiding-fake-captcha-lures-on-hacked-legitima-6dc789.md)
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
