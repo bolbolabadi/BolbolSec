@@ -2265,6 +2265,7 @@
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [CVE-2026-140097؛ اجرای کد از راه دور در سرور توسعه Vite](critical/cve-2026-140097-vite-3242d1.md)
 - [آسیب‌پذیری CVE-2026-141373 در OpenShift؛ نشت توکن OLM و خطر تسخیر کامل کلاستر](critical/cve-2026-141373-openshift-olm-1e74a2.md)
+- [CVE-2026-141666؛ سرریز بافر heap در Windows Imaging Component با خطر اجرای کد از راه دور](critical/cve-2026-141666-heap-windows-imaging-component-50a52d.md)
 - [CVE-2026-141683؛ اجرای کد از راه دور در Canvas مرورگر Google Chrome](critical/cve-2026-141683-canvas-google-chrome-7b2129.md)
 - [CVE-2026-141685؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-141685-sandbox-google-chrome-f13b60.md)
 - [CVE-2026-141687؛ اجرای کد از راه دور در Google Chrome با کمک SVG](critical/cve-2026-141687-google-chrome-svg-dedf9d.md)
