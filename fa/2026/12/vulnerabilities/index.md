@@ -127,6 +127,7 @@
 - [CVE-2026-122591؛ مسیر محلی ارتقای امتیازات در Windows exFAT](high/cve-2026-122591-windows-exfat-dc6525.md)
 - [CVE-2026-122594؛ سرریز بافر در Windows Event Logging Service و خطر ارتقای امتیازات محلی](high/cve-2026-122594-windows-event-logging-service-cb5152.md)
 - [CVE-2026-122599؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-122599-microsoft-office-excel-ef4d9c.md)
+- [CVE-2026-122612؛ سرریز بافر heap در Windows Remote Desktop Licensing Service](high/cve-2026-122612-heap-windows-remote-desktop-licensing-service-e3e4f6.md)
 - [CVE-2026-122613؛ اجرای کد از راه شبکه در Microsoft Office Excel](high/cve-2026-122613-microsoft-office-excel-18e172.md)
 - [CVE-2026-122614؛ مسیر ارتقای امتیازات محلی در Windows Kernel](high/cve-2026-122614-windows-kernel-5306b0.md)
 - [CVE-2026-122615؛ اشکال use after free در Windows Portable Device File System Driver](high/cve-2026-122615-use-after-free-windows-portable-device-file-syst-b223b9.md)
