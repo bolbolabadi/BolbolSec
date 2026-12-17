@@ -432,6 +432,7 @@ News
 - [HttpDoom Expands the Scale of HTTP Attack-Surface Discovery](informational/httpdoom-expands-the-scale-of-http-attack-surface-discovery-8fdf2d.md)
 - [Hugging Face and GitHub Reportedly Used to Seed More Than 5,000 Fake Game-Cheat Malware Lures](informational/hugging-face-and-github-reportedly-used-to-seed-more-than-5-000--063c86.md)
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
+- [India’s 2027 SIM-Binding Rule Targets Persistent Messaging-Account Abuse](informational/india-s-2027-sim-binding-rule-targets-persistent-messaging-accou-77cd62.md)
 - [Inside the 'Native' Pipeline: Nisos Documents U.S. Facilitators for DPRK IT-Worker Cells](informational/inside-the-native-pipeline-nisos-documents-u-s-facilitators-for--b4ec84.md)
 - [Iran’s State-Sponsored Cyber Capability: Strategic Context Without an Immediate Technical Alert](informational/iran-s-state-sponsored-cyber-capability-strategic-context-withou-872067.md)
 - [iStat Menus 7 Drops to Lifetime-License Pricing on BundleHunt: A Promotional Note, Not a Security Advisory](informational/istat-menus-7-drops-to-lifetime-license-pricing-on-bundlehunt-a--a935c5.md)
