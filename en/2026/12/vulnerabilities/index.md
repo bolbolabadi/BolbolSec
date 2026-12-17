@@ -1357,6 +1357,7 @@ Vulnerabilities
 - [CVE-2026-59036: Local Privilege Escalation via Confused Deputy in ServiceRecord.java](high/cve-2026-59036-local-privilege-escalation-via-confused-deputy-in-97864c.md)
 - [CVE-2026-59037: Android Call-Redirection Permission Bypass Enables Local Privilege Escalation](high/cve-2026-59037-android-call-redirection-permission-bypass-enable-ccb206.md)
 - [CVE-2026-59038: Android RemoteViews Logic Error Enables Local Privilege Escalation](high/cve-2026-59038-android-remoteviews-logic-error-enables-local-pri-50bbdb.md)
+- [CVE-2026-59039: Android 17.0 Race Condition Could Enable Remote Code Execution](high/cve-2026-59039-android-17-0-race-condition-could-enable-remote-c-cb9177.md)
 - [CVE-2026-59054: Android InputDispatcher Logic Flaw Enables Local Privilege Escalation](high/cve-2026-59054-android-inputdispatcher-logic-flaw-enables-local--90aa75.md)
 - [CVE-2026-59055: Android Private Compute Core sandbox bypass enables local privilege escalation](high/cve-2026-59055-android-private-compute-core-sandbox-bypass-enabl-301a45.md)
 - [CVE-2026-59062: Logic Flaw in Android Cell Broadcast Handling Can Silently Suppress Emergency Alerts](high/cve-2026-59062-logic-flaw-in-android-cell-broadcast-handling-can-480efb.md)
