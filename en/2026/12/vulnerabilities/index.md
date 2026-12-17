@@ -1200,6 +1200,7 @@ Vulnerabilities
 - [CVE-2026-145782: pgAdmin 4 Path Traversal Lets Authenticated Users Escape Their Storage Directory](high/cve-2026-145782-pgadmin-4-path-traversal-lets-authenticated-user-72504e.md)
 - [CVE-2026-145785: pgAdmin 4 Multi-Factor Authentication Bypass Exposes Administrative and Database Operations](high/cve-2026-145785-pgadmin-4-multi-factor-authentication-bypass-exp-a33dac.md)
 - [CVE-2026-145795: Encoding Mismatch Enables Command Execution in pgAdmin 4 Import/Export](high/cve-2026-145795-encoding-mismatch-enables-command-execution-in-p-53cbd1.md)
+- [CVE-2026-145797: Authenticated SQL Injection in Pi-hole FTL 6.8 Escalates to OS Command Execution](high/cve-2026-145797-authenticated-sql-injection-in-pi-hole-ftl-6-8-e-fe8025.md)
 - [CVE-2026-145808: Unauthenticated Model Loading in Hugging Face Transformers](high/cve-2026-145808-unauthenticated-model-loading-in-hugging-face-tr-a479b5.md)
 - [CVE-2026-145815: Missing Authorization in xxl-job /jobinfo/update Enables Cross-Group Job Takeover](high/cve-2026-145815-missing-authorization-in-xxl-job-jobinfo-update--f3d873.md)
 - [CVE-2026-145824: Local Privilege Escalation in Red Star OS 3.0](high/cve-2026-145824-local-privilege-escalation-in-red-star-os-3-0-69eeda.md)
