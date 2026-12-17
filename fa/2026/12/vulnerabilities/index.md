@@ -649,6 +649,7 @@
 - [CVE-2026-136575؛ شرایط رقابتی TOCTOU در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-136575-toctou-microsoft-visual-studio-854df7.md)
 - [CVE-2026-136575؛ رقابت TOCTOU و ارتقای امتیازات محلی در Visual Studio](high/cve-2026-136575-toctou-visual-studio-2721d9.md)
 - [آسیب‌پذیری CVE-2026-136576 در Visual Studio؛ پیمایش مسیر مطلق و خطر اجرای کد از راه دور](high/cve-2026-136576-visual-studio-9621ef.md)
+- [CVE-2026-136577: رقابت ناایمن در Visual Studio و خطر ارتقای محلی سطح دسترسی](high/cve-2026-136577-visual-studio-9982fb.md)
 - [CVE-2026-136578: آسیب‌پذیری Use-After-Free در Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-136578-use-after-free-visual-studio-be3886.md)
 - [CVE-2026-136582؛ ارتقای محلی امتیازات در Windows Installer](high/cve-2026-136582-windows-installer-72a027.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
