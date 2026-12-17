@@ -704,6 +704,7 @@
 - [CVE-2026-139122: ناسازگاری quiesce در blk-mq هسته لینوکس هنگام خرابی کنترلر NVMe](high/cve-2026-139122-quiesce-blk-mq-nvme-4dd47c.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139133؛ اشکال use-after-free در مسیر ارسال IPsec هسته لینوکس](high/cve-2026-139133-use-after-free-ipsec-0aeb68.md)
+- [CVE-2026-139326؛ اشکال چرخه عمر صفحه در مسیر BPF/XDP کرنل Linux](high/cve-2026-139326-bpf-xdp-linux-1b6e2f.md)
 - [CVE-2026-139339؛ ناهماهنگی جدول صفحه در drm/panthor کرنل لینوکس](high/cve-2026-139339-drm-panthor-ebf2b5.md)
 - [CVE-2026-139348؛ اشکال هم‌زمانی در زیرساخت SMC هسته لینوکس](high/cve-2026-139348-smc-13eca7.md)
 - [CVE-2026-139359: آسیب‌پذیری use-after-free در زیرسیستم RDMA/rxe هسته لینوکس](high/cve-2026-139359-use-after-free-rdma-rxe-8b87a7.md)
