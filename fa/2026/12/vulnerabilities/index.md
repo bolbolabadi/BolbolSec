@@ -330,6 +330,7 @@
 - [CVE-2026-126528؛ تزریق کد در Microsoft Office SharePoint با امکان اجرای کد از راه دور](high/cve-2026-126528-microsoft-office-sharepoint-9ead21.md)
 - [CVE-2026-126530؛ سرریز بافر مبتنی بر heap در Windows Smart Card](high/cve-2026-126530-heap-windows-smart-card-3bdaeb.md)
 - [CVE-2026-126532: اشاره‌گر تهی در Windows Overlay Filter و خطر ارتقای امتیازات محلی](high/cve-2026-126532-windows-overlay-filter-e195d6.md)
+- [CVE-2026-126635؛ افشای هدر احراز هویت در مؤلفه OData اپاچی کمل](high/cve-2026-126635-odata-a7e6ec.md)
 - [آسیب‌پذیری CVE-2026-126924 در NIM سیستم‌های IBM AIX و VIOS](high/cve-2026-126924-nim-ibm-aix-vios-227ec4.md)
 - [CVE-2026-126931؛ شرایط رقابتی در IBM AIX و VIOS با پیامد ارتقای امتیازات و انکار سرویس](high/cve-2026-126931-ibm-aix-vios-f79648.md)
 - [CVE-2026-126983: جعل پیام SMB3 با استفاده مجدد از nonce در Samba](high/cve-2026-126983-smb3-nonce-samba-50e2e0.md)
