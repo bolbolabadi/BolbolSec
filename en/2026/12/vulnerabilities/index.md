@@ -1217,6 +1217,7 @@ Vulnerabilities
 - [CVE-2026-147054: Mozilla Firefox and Thunderbird Networking Privilege Escalation](high/cve-2026-147054-mozilla-firefox-and-thunderbird-networking-privi-9e8d38.md)
 - [CVE-2026-147067: Use-After-Free in Mozilla Firefox and Thunderbird JavaScript Garbage Collector](high/cve-2026-147067-use-after-free-in-mozilla-firefox-and-thunderbir-bd9b90.md)
 - [CVE-2026-147070: High-Severity Privilege Escalation in Mozilla Safe Browsing](high/cve-2026-147070-high-severity-privilege-escalation-in-mozilla-sa-7e4728.md)
+- [CVE-2026-147076: High-Severity Use-After-Free in Mozilla Firefox and Thunderbird Layout Component](high/cve-2026-147076-high-severity-use-after-free-in-mozilla-firefox--50f738.md)
 - [CVE-2026-147078: Mozilla Firefox and Thunderbird Layout Use-After-Free](high/cve-2026-147078-mozilla-firefox-and-thunderbird-layout-use-after-017a27.md)
 - [CVE-2026-147079: Mozilla Firefox and Thunderbird Use-After-Free Flaw in Text and Font Layout](high/cve-2026-147079-mozilla-firefox-and-thunderbird-use-after-free-f-8489f8.md)
 - [CVE-2026-147080: Mozilla Firefox and Thunderbird ImageLib Use-After-Free Vulnerability](high/cve-2026-147080-mozilla-firefox-and-thunderbird-imagelib-use-aft-38fbfe.md)
