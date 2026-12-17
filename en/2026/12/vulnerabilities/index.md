@@ -2248,6 +2248,7 @@ Vulnerabilities
 - [CVE-2026-137331: Critical vBulletin Type-Juggling Flaw Lets Guests Permanently Delete Posts, Private Messages, and Channels](critical/cve-2026-137331-critical-vbulletin-type-juggling-flaw-lets-guest-96ddfc.md)
 - [CVE-2026-137827: Critical mod_http2 Race Condition Enables Remote Heap Corruption](critical/cve-2026-137827-critical-mod-http2-race-condition-enables-remote-06ae79.md)
 - [CVE-2026-137834: Stored XSS in Zimbra Collaboration Suite Classic Web Client via iCalendar RESOURCE Field](critical/cve-2026-137834-stored-xss-in-zimbra-collaboration-suite-classic-dc85cc.md)
+- [CVE-2026-137835: Stored XSS in Zimbra Attach Mail Zimlet Turns Any Sender into a Session Hijacker](critical/cve-2026-137835-stored-xss-in-zimbra-attach-mail-zimlet-turns-an-228550.md)
 - [CVE-2026-137836: Critical Stored XSS in Zimbra Collaboration Suite XML Sanitizer](critical/cve-2026-137836-critical-stored-xss-in-zimbra-collaboration-suit-b3af27.md)
 - [CVE-2026-137903: Critical SQL Injection Risk in MY ERP Versions Before 1.204](critical/cve-2026-137903-critical-sql-injection-risk-in-my-erp-versions-b-ef0916.md)
 - [CVE-2026-138540: Critical Object Injection in Gravity Wiz GP Populate Anything](critical/cve-2026-138540-critical-object-injection-in-gravity-wiz-gp-popu-1239e5.md)
