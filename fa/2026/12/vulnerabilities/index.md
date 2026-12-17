@@ -1130,6 +1130,7 @@
 - [CVE-2026-144408: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Vue I18n هنگام رندر سمت سرور](high/cve-2026-144408-vue-i18n-94647a.md)
 - [CVE-2026-144409: آسیب‌پذیری Prototype Pollution در vue-i18n و خطر آلودگی prototype](high/cve-2026-144409-prototype-pollution-vue-i18n-prototype-9cded0.md)
 - [CVE-2026-144450؛ اجرای کد از راه دور با بارگذاری فایل کش مخرب در galpy](high/cve-2026-144450-galpy-c9bf65.md)
+- [CVE-2026-144458؛ سرریز بافر heap در بازگشایی فایل‌های چندبلوکی CERN ROOT](high/cve-2026-144458-heap-cern-root-49be74.md)
 - [CVE-2026-144475؛ کرش از راه دور readsb با هدر PROXY protocol v1 ناقص](high/cve-2026-144475-readsb-proxy-protocol-v1-ae419e.md)
 - [CVE-2026-144501 در Hermine؛ ورود JSON می‌تواند حساب superuser بسازد](high/cve-2026-144501-hermine-json-superuser-ed4fd4.md)
 - [CVE-2026-144590؛ آرشیو ZIP خراب می‌تواند سرویس Node.js را از کار بیندازد](high/cve-2026-144590-zip-node-js-fc5bee.md)
