@@ -713,6 +713,7 @@ Vulnerabilities
 - [CVE-2026-138724 Enables Local Privilege Escalation in WatchGuard Endpoint Security](high/cve-2026-138724-enables-local-privilege-escalation-in-watchguard-a46079.md)
 - [CVE-2026-138813: Linux Kernel nvmet Memory Leak Enables Denial of Service via Out-of-Range NVMe Requests](high/cve-2026-138813-linux-kernel-nvmet-memory-leak-enables-denial-of-0657c5.md)
 - [CVE-2026-138821: Linux sh_mobile_lcdc NULL Pointer Dereference Can Disrupt Framebuffer Devices](high/cve-2026-138821-linux-sh-mobile-lcdc-null-pointer-dereference-ca-7a4f3e.md)
+- [CVE-2026-138849: Unsafe Userspace Memory Lifecycle in Linux Kernel fastrpc Audio PD](high/cve-2026-138849-unsafe-userspace-memory-lifecycle-in-linux-kerne-d8b548.md)
 - [CVE-2026-138853: Linux Kernel DRM/TTM NULL Pointer Dereference Crashes Systems via AMDGPU Mapping Path](high/cve-2026-138853-linux-kernel-drm-ttm-null-pointer-dereference-cr-0ed2da.md)
 - [CVE-2026-138854: Linux Kernel IOMMU/DMA Scatterlist Length Overflow Allows Orphaned Mappings](high/cve-2026-138854-linux-kernel-iommu-dma-scatterlist-length-overfl-430c55.md)
 - [CVE-2026-138872: Linux ext4 Online Resize Race Enables Out-of-Bounds Read](high/cve-2026-138872-linux-ext4-online-resize-race-enables-out-of-bou-087f09.md)
