@@ -1408,6 +1408,7 @@ Vulnerabilities
 - [CVE-2026-91745: Use-After-Free in Google Chrome V8 Enables Sandboxed Code Execution](high/cve-2026-91745-use-after-free-in-google-chrome-v8-enables-sandbo-c4c762.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
+- [CVE-2026-92373: TeamViewer Remote Management Backup Add-on Flaw Enables Local Privilege Escalation](high/cve-2026-92373-teamviewer-remote-management-backup-add-on-flaw-e-ba21cf.md)
 - [CVE-2026-92614: OAuth Flaw Enables Persistent WordPress Account Takeover](high/cve-2026-92614-oauth-flaw-enables-persistent-wordpress-account-t-9cb5dc.md)
 - [CVE-2026-92728: Heap Out-of-Bounds Write in GRUB2 DNS Parser Opens Pre-Kernel Attack Surface](high/cve-2026-92728-heap-out-of-bounds-write-in-grub2-dns-parser-open-9665e8.md)
 - [CVE-2026-93359: Root-Level Command Injection in Advantech WISE-6610 OpenVPN Settings](high/cve-2026-93359-root-level-command-injection-in-advantech-wise-66-d119c9.md)
