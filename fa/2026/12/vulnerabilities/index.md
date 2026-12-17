@@ -2195,6 +2195,7 @@
 - [CVE-2026-126260؛ جعل درخواست سمت سرور در FortiAnalyzer و FortiManager](critical/cve-2026-126260-fortianalyzer-fortimanager-eaa332.md)
 - [CVE-2026-127470؛ آسیب‌پذیری بحرانی Oracle Forms و خطر در اختیار گرفتن سرویس](critical/cve-2026-127470-oracle-forms-977557.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
+- [CVE-2026-130098: آسیب‌پذیری بحرانی Visio با اجرای کد از راه دور](critical/cve-2026-130098-visio-eb0c5a.md)
 - [CVE-2026-130196؛ سریال‌زدایی خطرناک در Microsoft Office SharePoint](critical/cve-2026-130196-microsoft-office-sharepoint-ea97fb.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
 - [CVE-2026-132092؛ تزریق SQL در Lookupهای range و in جنگو](critical/cve-2026-132092-sql-lookup-range-in-35ed92.md)
