@@ -523,6 +523,7 @@
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
 - [CVE-2026-132323؛ نوشتن خارج از محدوده در پردازش محتوای وب اپل و خطر خرابی حافظه](high/cve-2026-132323-e60b69.md)
 - [CVE-2026-132409؛ اشکال use-after-free در HomeView Software و سیستم‌عامل‌های Apple](high/cve-2026-132409-use-after-free-homeview-software-apple-44d2d6.md)
+- [CVE-2026-132436؛ نوشتن خارج از محدوده در نسخه‌های قدیمی اپل](high/cve-2026-132436-cf84c2.md)
 - [CVE-2026-132519؛ نوشتن خارج از محدوده حافظه در Safari](high/cve-2026-132519-safari-92cf6b.md)
 - [CVE-2026-132551؛ خرابی حافظه در سیستم‌عامل‌های Apple و خطر انکار سرویس](high/cve-2026-132551-apple-60efb0.md)
 - [CVE-2026-132563؛ ارتقای امتیاز‌های محلی در Windows QoS Packet Scheduler](high/cve-2026-132563-windows-qos-packet-scheduler-9e4e50.md)
