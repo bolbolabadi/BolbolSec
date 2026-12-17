@@ -1189,6 +1189,7 @@ Vulnerabilities
 - [CVE-2026-145396: Apple Kernel Memory-Protection Bypass Fixed Across Platform Releases](high/cve-2026-145396-apple-kernel-memory-protection-bypass-fixed-acro-7d698b.md)
 - [CVE-2026-145397: Out-of-Bounds Write in Apple WebKit Stack Fixed Across Safari, iOS, macOS and visionOS](high/cve-2026-145397-out-of-bounds-write-in-apple-webkit-stack-fixed--c1aa38.md)
 - [CVE-2026-145427: Out-of-Bounds Write Patched Across Apple Audio Platforms](high/cve-2026-145427-out-of-bounds-write-patched-across-apple-audio-p-52d7f4.md)
+- [CVE-2026-145441: Out-of-Bounds Write in Apple HomeView Software](high/cve-2026-145441-out-of-bounds-write-in-apple-homeview-software-a1f2c5.md)
 - [CVE-2026-145572: Pre-Auth SSTI Exposes Craft CMS Secrets via Verbb Formie](high/cve-2026-145572-pre-auth-ssti-exposes-craft-cms-secrets-via-verb-b4847d.md)
 - [CVE-2026-145649: JeecgBoot Password Reset Brute Force Enables Account Takeover](high/cve-2026-145649-jeecgboot-password-reset-brute-force-enables-acc-61b3fc.md)
 - [CVE-2026-145652: Obot MCP URL Template Injection Can Redirect Connections and Expose Sensitive Headers](high/cve-2026-145652-obot-mcp-url-template-injection-can-redirect-con-af627f.md)
