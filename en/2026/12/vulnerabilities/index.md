@@ -1039,6 +1039,7 @@ Vulnerabilities
 - [CVE-2026-142749: Heap-Based Buffer Overflow in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-142749-heap-based-buffer-overflow-in-microsoft-visual-s-75e83b.md)
 - [CVE-2026-142750: Local Privilege Escalation Vulnerability in Microsoft Visual Studio](high/cve-2026-142750-local-privilege-escalation-vulnerability-in-micr-305e57.md)
 - [CVE-2026-142751: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-142751-local-privilege-escalation-via-use-after-free-in-57a8d6.md)
+- [CVE-2026-142755: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-142755-sql-injection-enables-privilege-escalation-in-mi-0031bf.md)
 - [CVE-2026-142758: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-142758-sql-injection-enables-privilege-escalation-in-mi-ee1e2d.md)
 - [CVE-2026-142759: SQL Injection in Microsoft SQL Server Enables Network-Based Privilege Escalation](high/cve-2026-142759-sql-injection-in-microsoft-sql-server-enables-ne-0a50f8.md)
 - [CVE-2026-142760: Local Privilege Escalation Race Condition in Microsoft Visual Studio](high/cve-2026-142760-local-privilege-escalation-race-condition-in-mic-0454d4.md)
