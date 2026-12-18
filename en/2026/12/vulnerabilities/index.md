@@ -14,6 +14,7 @@ Vulnerabilities
 - [CVE-2024-39684: Integer Overflow in Tencent RapidJSON Enables Privilege Escalation via Crafted JSON](high/cve-2024-39684-integer-overflow-in-tencent-rapidjson-enables-pri-6bd52c.md)
 - [CVE-2024-7532: Critical ANGLE Memory-Safety Flaw Exploited Through Crafted Web Pages](high/cve-2024-7532-critical-angle-memory-safety-flaw-exploited-throug-36e8e3.md)
 - [CVE-2025-10502: Heap Buffer Overflow in ANGLE Patched in Google Chrome 140.0.7339.185](high/cve-2025-10502-heap-buffer-overflow-in-angle-patched-in-google-c-2795ed.md)
+- [CVE-2026-100026: Linux Kernel Netfilter Reject Flaw Enables Remote Stack Memory Corruption](high/cve-2026-100026-linux-kernel-netfilter-reject-flaw-enables-remot-650f92.md)
 - [CVE-2026-100032: Alpha Linux TLB Shootdown Flaw Can Leave Stale Translations](high/cve-2026-100032-alpha-linux-tlb-shootdown-flaw-can-leave-stale-t-274864.md)
 - [CVE-2026-100034: Linux Kernel Alpha TLB Invalidation Flaw Leaves Stale Translations](high/cve-2026-100034-linux-kernel-alpha-tlb-invalidation-flaw-leaves--6cc4f9.md)
 - [CVE-2026-100037: A Stale-Translation Bug in the Linux Kernel's Alpha TLB Flush Path](high/cve-2026-100037-a-stale-translation-bug-in-the-linux-kernel-s-al-3d0159.md)
