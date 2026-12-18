@@ -2580,6 +2580,7 @@
 - [CVE-2026-83824؛ اجرای کد PHP در IXP Manager و خطر compromise محیط برنامه](critical/cve-2026-83824-php-ixp-manager-compromise-909e38.md)
 - [CVE-2026-84981؛ اجرای کد از راه دور با سطح root در HestiaCP](critical/cve-2026-84981-root-hestiacp-5e8e8c.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
+- [CVE-2026-90625؛ خطر ساخت فایل دلخواه در Apache OpenOffice](critical/cve-2026-90625-apache-openoffice-82b414.md)
 - [CVE-2026-90958؛ دور زدن قفل حساب در FreeIPA از مسیر SMB/NTLM](critical/cve-2026-90958-freeipa-smb-ntlm-0c799c.md)
 - [CVE-2026-93646؛ اجرای فرمان از راه دور در Zimbra Collaboration Suite](critical/cve-2026-93646-zimbra-collaboration-suite-9ccfcd.md)
 - [CVE-2026-93648؛ اجرای کد در نشست کاربر Zimbra با اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](critical/cve-2026-93648-zimbra-db8b64.md)
