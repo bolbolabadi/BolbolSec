@@ -39,6 +39,7 @@
 - [CVE-2026-106480؛ افشای داده از طریق پراکسی ناخواسته در Dynatrace plugin](high/cve-2026-106480-dynatrace-plugin-c2eb84.md)
 - [CVE-2026-106481: وقتی resource proxy افزونه Wavefront به دری برای نشت داده تبدیل می‌شود](high/cve-2026-106481-resource-proxy-wavefront-9644ce.md)
 - [CVE-2026-107485؛ مرز امنیتی سرور مدیریت Apache Camel در معرض خطر](high/cve-2026-107485-apache-camel-ec141a.md)
+- [CVE-2026-107561؛ افشای اطلاعات ورود ذخیره‌شده هنگام آزمایش Contact Point](high/cve-2026-107561-contact-point-fa6081.md)
 - [CVE-2026-108043؛ تزریق گزینه در OpenVPN و خطر اجرای کد روی ویندوز](high/cve-2026-108043-openvpn-54a51e.md)
 - [CVE-2026-108556: اجرای کد با دسترسی root از راه یک ابزار setuid در Veeam Software Appliance](high/cve-2026-108556-root-setuid-veeam-software-appliance-8926cf.md)
 - [CVE-2026-109113؛ اجرای کد در pipelineهای GitLab با دسترسی به اسرار شاخه‌های محافظت‌شده](high/cve-2026-109113-pipeline-gitlab-d324e5.md)
