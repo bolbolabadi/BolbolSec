@@ -2747,6 +2747,7 @@ Vulnerabilities
 - [CVE-2026-138090: Critical OS Command Injection in Tenda AC10U `ate_ifconfig_set` Function](critical/cve-2026-138090-critical-os-command-injection-in-tenda-ac10u-ate-8c8099.md)
 - [CVE-2026-138091: Critical Authentication Bypass Puts Tenda AC10U Routers at Risk](critical/cve-2026-138091-critical-authentication-bypass-puts-tenda-ac10u--064643.md)
 - [CVE-2026-138540: Critical Object Injection in Gravity Wiz GP Populate Anything](critical/cve-2026-138540-critical-object-injection-in-gravity-wiz-gp-popu-1239e5.md)
+- [CVE-2026-138816: Critical Linux Kernel nvme-rdma Flaw Allows Post-Completion Writes via Stale rkey](critical/cve-2026-138816-critical-linux-kernel-nvme-rdma-flaw-allows-post-5b52ae.md)
 - [CVE-2026-138871: Linux Kernel nilfs2 Directory Read Lacks Bounds Validation, Enabling Kernel Memory Disclosure](critical/cve-2026-138871-linux-kernel-nilfs2-directory-read-lacks-bounds--7889d0.md)
 - [CVE-2026-139115: Linux RNBD Server Use-After-Free and Double-Free](critical/cve-2026-139115-linux-rnbd-server-use-after-free-and-double-free-2c360e.md)
 - [CVE-2026-139120: Linux Kernel blk-mq Queue Initialization Race Condition Enables Memory Corruption](critical/cve-2026-139120-linux-kernel-blk-mq-queue-initialization-race-co-0a230f.md)
