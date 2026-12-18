@@ -588,6 +588,7 @@ Vulnerabilities
 - [CVE-2026-132875: Stored XSS in Adobe Experience Manager Forms JEE Enables Cross-Privilege Abuse](high/cve-2026-132875-stored-xss-in-adobe-experience-manager-forms-jee-f0e558.md)
 - [CVE-2026-133005: Unsafe Deserialization in Apache Camel Redis Aggregation Repository](high/cve-2026-133005-unsafe-deserialization-in-apache-camel-redis-agg-a80483.md)
 - [CVE-2026-133279: Unauthenticated Information Disclosure in Microsoft Skype for Business (CVSS 7.5)](high/cve-2026-133279-unauthenticated-information-disclosure-in-micros-bf6bc4.md)
+- [CVE-2026-133280: Skype for Business Deserialization Flaw Enables Network-Based Code Execution](high/cve-2026-133280-skype-for-business-deserialization-flaw-enables--8b523c.md)
 - [CVE-2026-133284: .NET Certificate Revocation Check Bypass Puts TLS Trust Decisions at Risk](high/cve-2026-133284-net-certificate-revocation-check-bypass-puts-tls-66bdf0.md)
 - [CVE-2026-133285: Unauthenticated Network Denial of Service in Microsoft .NET](high/cve-2026-133285-unauthenticated-network-denial-of-service-in-mic-d1537c.md)
 - [CVE-2026-133286: .NET Algorithmic Complexity Flaw Enables Remote Denial of Service](high/cve-2026-133286-net-algorithmic-complexity-flaw-enables-remote-d-87418a.md)
