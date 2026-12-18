@@ -2417,6 +2417,7 @@ Vulnerabilities
 - [OpenSSH 10.1 Highlights the Long-Term Risk of Classical SSH Key Exchange](informational/openssh-10-1-highlights-the-long-term-risk-of-classical-ssh-key--2d4a2c.md)
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
+- [Seven tar CVEs Patch the npm Archive Supply Chain: CVE-2026-24842 and Six Related Flaws](informational/seven-tar-cves-patch-the-npm-archive-supply-chain-cve-2026-24842-f40b8f.md)
 - [Skydive Exploit Listing Lacks Evidence of an Actual Vulnerability](informational/skydive-exploit-listing-lacks-evidence-of-an-actual-vulnerabilit-0e79d1.md)
 - [Three Qt and libcurl Defects Surface in the Vulners Feed: SVG Integer Overflow, XBM Buffer Over-Read, and Schannel Cache Mismatch](informational/three-qt-and-libcurl-defects-surface-in-the-vulners-feed-svg-int-05105d.md)
 - [ThreeOneOSFive / OGIOS Bundles iOS Kernel Exploit and Free Fire Modification Capabilities](informational/threeoneosfive-ogios-bundles-ios-kernel-exploit-and-free-fire-mo-7aedf2.md)
