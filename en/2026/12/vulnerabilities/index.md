@@ -1545,6 +1545,7 @@ Vulnerabilities
 - [CVE-2026-59427: Spring Cloud Gateway LocalResponseCache Can Disclose Protected Responses](high/cve-2026-59427-spring-cloud-gateway-localresponsecache-can-discl-12ffbd.md)
 - [CVE-2026-59433: Unauthenticated Eureka Dashboard Exposure Can Disclose Peer Credentials](high/cve-2026-59433-unauthenticated-eureka-dashboard-exposure-can-dis-e79a08.md)
 - [CVE-2026-59435: Spring Cloud Config Server Leaks Repository Credentials](high/cve-2026-59435-spring-cloud-config-server-leaks-repository-crede-b0b0b0.md)
+- [CVE-2026-59444: Unsafe Java Deserialization in Spring Integration Redis Queues](high/cve-2026-59444-unsafe-java-deserialization-in-spring-integration-4358a1.md)
 - [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-63487: LDAP Injection in OpenAM Entitlement REST API Allows Authenticated Users to Extract Directory Data](high/cve-2026-63487-ldap-injection-in-openam-entitlement-rest-api-all-36b8d6.md)
 - [CVE-2026-65152: Authorization Flaw in NVIDIA GPU Display Driver for Linux Kernel-Mode Component Allows Local Privilege Escalation](high/cve-2026-65152-authorization-flaw-in-nvidia-gpu-display-driver-f-634fea.md)
