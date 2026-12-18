@@ -1429,6 +1429,7 @@ Vulnerabilities
 - [CVE-2026-147046: Use-After-Free Memory-Safety Flaw Fixed in Firefox and Thunderbird](high/cve-2026-147046-use-after-free-memory-safety-flaw-fixed-in-firef-aaff62.md)
 - [CVE-2026-147048: Mozilla Firefox and Thunderbird Grid Layout Use-After-Free](high/cve-2026-147048-mozilla-firefox-and-thunderbird-grid-layout-use--0e20ff.md)
 - [CVE-2026-147050: Mozilla Firefox and Thunderbird HTTP Flaw Enables Privilege Escalation](high/cve-2026-147050-mozilla-firefox-and-thunderbird-http-flaw-enable-e6ac9b.md)
+- [CVE-2026-147051: High-Severity Use-After-Free in Firefox and Thunderbird DOM Navigation](high/cve-2026-147051-high-severity-use-after-free-in-firefox-and-thun-580a4c.md)
 - [CVE-2026-147053: Use-After-Free in Firefox and Thunderbird XSLT Component Patched in Firefox 162 and ESR Channels](high/cve-2026-147053-use-after-free-in-firefox-and-thunderbird-xslt-c-1bbe75.md)
 - [CVE-2026-147054: Mozilla Firefox and Thunderbird Networking Privilege Escalation](high/cve-2026-147054-mozilla-firefox-and-thunderbird-networking-privi-9e8d38.md)
 - [CVE-2026-147056: Use-After-Free in Firefox and Thunderbird Layout Engine Fixed in Firefox 162](high/cve-2026-147056-use-after-free-in-firefox-and-thunderbird-layout-5a9004.md)
