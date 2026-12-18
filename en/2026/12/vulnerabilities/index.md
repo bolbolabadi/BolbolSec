@@ -1538,6 +1538,7 @@ Vulnerabilities
 - [CVE-2026-148889: OpenEMR Chart Tracker Authorization Flaw Exposes Restricted Patient Data](high/cve-2026-148889-openemr-chart-tracker-authorization-flaw-exposes-1bbb2d.md)
 - [CVE-2026-148905: OpenEMR Prior Authorization Manager Flaw Lets Authenticated Users Cross Patient Squad Boundaries](high/cve-2026-148905-openemr-prior-authorization-manager-flaw-lets-au-c1e790.md)
 - [CVE-2026-148907: OpenEMR Comlink Telehealth Authorization Flaws Expose Patient Data and Credentials](high/cve-2026-148907-openemr-comlink-telehealth-authorization-flaws-e-765d6b.md)
+- [CVE-2026-148910: OpenEMR ACL Bypass Lets Low-Privileged Users Reach Restricted Zend Module Controllers](high/cve-2026-148910-openemr-acl-bypass-lets-low-privileged-users-rea-45ca6b.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
 - [CVE-2026-148929: OpenEMR Billing Notes Expose Cross-Patient Authorization Bypass](high/cve-2026-148929-openemr-billing-notes-expose-cross-patient-autho-8fe690.md)
 - [CVE-2026-149019: psqlODBC 18.00.0009 Fixes Multiple Regressions and SQL Injection Flaws](high/cve-2026-149019-psqlodbc-18-00-0009-fixes-multiple-regressions-a-2ceea5.md)
