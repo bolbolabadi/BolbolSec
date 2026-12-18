@@ -1258,6 +1258,7 @@ Vulnerabilities
 - [CVE-2026-144363: Heap Overflow in Microsoft VBScript Enables Local Code Execution](high/cve-2026-144363-heap-overflow-in-microsoft-vbscript-enables-loca-e0430e.md)
 - [CVE-2026-144368: Use-After-Free Flaw in Windows Hyper-V Opens Path to Network-Based Privilege Escalation](high/cve-2026-144368-use-after-free-flaw-in-windows-hyper-v-opens-pat-9d70d8.md)
 - [CVE-2026-144369: Authenticated Network Privilege Escalation in Windows Hyper-V](high/cve-2026-144369-authenticated-network-privilege-escalation-in-wi-3c2078.md)
+- [CVE-2026-144370: Windows Hyper-V Race Condition Enables Local Code Execution](high/cve-2026-144370-windows-hyper-v-race-condition-enables-local-cod-f06da5.md)
 - [CVE-2026-144372: High-Severity Use-After-Free in Windows Hyper-V](high/cve-2026-144372-high-severity-use-after-free-in-windows-hyper-v-5f7acb.md)
 - [CVE-2026-144377: Local Privilege Escalation via Heap Overflow in Microsoft UxTheme Library](high/cve-2026-144377-local-privilege-escalation-via-heap-overflow-in--f64f94.md)
 - [CVE-2026-144408: Stored XSS via Incomplete HTML Attributes in Vue I18n's sanitizeTranslatedHtml()](high/cve-2026-144408-stored-xss-via-incomplete-html-attributes-in-vue-17cb45.md)
