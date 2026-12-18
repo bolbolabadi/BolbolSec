@@ -37,6 +37,7 @@ Vulnerabilities
 - [CVE-2026-105555: Integer Underflow in Windows Maps Opens a Local Privilege-Escalation Path](high/cve-2026-105555-integer-underflow-in-windows-maps-opens-a-local--dce32e.md)
 - [CVE-2026-105730: Local Privilege Escalation Vulnerability in Windows Subsystem for Linux](high/cve-2026-105730-local-privilege-escalation-vulnerability-in-wind-7bac9e.md)
 - [CVE-2026-105843: Namespace-Scoped Route Injection Disrupts OpenShift Ingress Cluster-Wide](high/cve-2026-105843-namespace-scoped-route-injection-disrupts-opensh-f452b7.md)
+- [CVE-2026-105966: Missing Authorization on Apache Camel Undertow WebSocket Endpoints](high/cve-2026-105966-missing-authorization-on-apache-camel-undertow-w-b9f583.md)
 - [CVE-2026-106473: Server-Side Request Forgery in Azure Data Explorer Plugin Exposes Access Tokens](high/cve-2026-106473-server-side-request-forgery-in-azure-data-explor-c900da.md)
 - [CVE-2026-106474: OpenSearch Plugin Resource Proxy Permits Unauthorized OpenSearch Requests](high/cve-2026-106474-opensearch-plugin-resource-proxy-permits-unautho-50b35c.md)
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
