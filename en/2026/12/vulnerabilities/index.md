@@ -1381,6 +1381,7 @@ Vulnerabilities
 - [CVE-2026-151042: Heap Out-of-Bounds Write in FFmpeg's dctdnoiz Filter via Planar/Packed Pixel Format Mismatch](high/cve-2026-151042-heap-out-of-bounds-write-in-ffmpeg-s-dctdnoiz-fi-52c96d.md)
 - [CVE-2026-151185: Vim PowerShell Help Plugin Enables OS Command Injection](high/cve-2026-151185-vim-powershell-help-plugin-enables-os-command-in-b23374.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
+- [CVE-2026-16549: Synology DSM Flaw Enables Unauthorized File Access and Service Disruption](high/cve-2026-16549-synology-dsm-flaw-enables-unauthorized-file-acces-092043.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
 - [CVE-2026-16795: Unauthenticated SQL Injection in Quiz Maker WordPress Plugins](high/cve-2026-16795-unauthenticated-sql-injection-in-quiz-maker-wordp-2b1de3.md)
 - [CVE-2026-19690: Synology DSM Authorization Flaw Enables File Read and Limited File Write](high/cve-2026-19690-synology-dsm-authorization-flaw-enables-file-read-4b703f.md)
