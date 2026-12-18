@@ -1174,6 +1174,7 @@ Vulnerabilities
 - [CVE-2026-144246: RabbitMQ Protocol Conversion Flaw Enables Consumer Denial of Service](high/cve-2026-144246-rabbitmq-protocol-conversion-flaw-enables-consum-95f15c.md)
 - [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
 - [CVE-2026-144306: Unbounded Polling Buffering Enables Socket.IO Denial of Service](high/cve-2026-144306-unbounded-polling-buffering-enables-socket-io-de-489973.md)
+- [CVE-2026-144368: Use-After-Free Flaw in Windows Hyper-V Opens Path to Network-Based Privilege Escalation](high/cve-2026-144368-use-after-free-flaw-in-windows-hyper-v-opens-pat-9d70d8.md)
 - [CVE-2026-144369: Authenticated Network Privilege Escalation in Windows Hyper-V](high/cve-2026-144369-authenticated-network-privilege-escalation-in-wi-3c2078.md)
 - [CVE-2026-144377: Local Privilege Escalation via Heap Overflow in Microsoft UxTheme Library](high/cve-2026-144377-local-privilege-escalation-via-heap-overflow-in--f64f94.md)
 - [CVE-2026-144408: Stored XSS via Incomplete HTML Attributes in Vue I18n's sanitizeTranslatedHtml()](high/cve-2026-144408-stored-xss-via-incomplete-html-attributes-in-vue-17cb45.md)
