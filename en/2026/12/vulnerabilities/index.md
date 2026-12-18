@@ -1610,6 +1610,7 @@ Vulnerabilities
 - [CVE-2026-149463: NocoDB Nested Link Endpoints Can Expose Restricted Data](high/cve-2026-149463-nocodb-nested-link-endpoints-can-expose-restrict-a80c75.md)
 - [CVE-2026-149467: Path Traversal in Grav CMS API Plugin Enables Permission-Protected Page Overwrites](high/cve-2026-149467-path-traversal-in-grav-cms-api-plugin-enables-pe-df5513.md)
 - [CVE-2026-149480: Code Injection in markdown-exec Documentation Builds](high/cve-2026-149480-code-injection-in-markdown-exec-documentation-bu-625bfc.md)
+- [CVE-2026-149498: SvelteKit Remote Form SSR Flaw Enables Unauthenticated CPU Exhaustion](high/cve-2026-149498-sveltekit-remote-form-ssr-flaw-enables-unauthent-aef2cb.md)
 - [CVE-2026-149508: High-Severity ZIP Parsing Flaw in Astral uv Enables Hidden Code in Installed Packages](high/cve-2026-149508-high-severity-zip-parsing-flaw-in-astral-uv-enab-46ae3b.md)
 - [CVE-2026-149552: tmuxinator Command Injection via Unescaped pane_current_path in Generated cd Commands](high/cve-2026-149552-tmuxinator-command-injection-via-unescaped-pane--7045c0.md)
 - [CVE-2026-149587: PixelYourSite Authorization Flaw Enables Plugin Privilege Escalation](high/cve-2026-149587-pixelyoursite-authorization-flaw-enables-plugin--de71a8.md)
