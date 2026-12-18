@@ -353,6 +353,7 @@ Vulnerabilities
 - [CVE-2026-126514: Race Condition in Windows Update Stack Enables Local Privilege Escalation](high/cve-2026-126514-race-condition-in-windows-update-stack-enables-l-d3f6ed.md)
 - [CVE-2026-126515: Remote Code Execution Risk in Windows Imaging Component](high/cve-2026-126515-remote-code-execution-risk-in-windows-imaging-co-f1eea2.md)
 - [CVE-2026-126516: Network-Triggered Heap Overflow Raises Code-Execution Risk in Microsoft Graphics Component](high/cve-2026-126516-network-triggered-heap-overflow-raises-code-exec-32a167.md)
+- [CVE-2026-126517: Use-After-Free in Windows Hyper-V Enables Local Privilege Escalation](high/cve-2026-126517-use-after-free-in-windows-hyper-v-enables-local--ec0f57.md)
 - [CVE-2026-126520: Windows Hyper-V Use-After-Free Enables Local Code Execution](high/cve-2026-126520-windows-hyper-v-use-after-free-enables-local-cod-e2dd19.md)
 - [CVE-2026-126521: Azure Arc SQL Server Local Privilege Escalation via Uncontrolled Search Path](high/cve-2026-126521-azure-arc-sql-server-local-privilege-escalation--8fe371.md)
 - [CVE-2026-126522: Argument Injection Flaw in Azure CLI Enables Local Code Execution](high/cve-2026-126522-argument-injection-flaw-in-azure-cli-enables-loc-561552.md)
