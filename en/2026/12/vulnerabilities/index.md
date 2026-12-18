@@ -679,6 +679,7 @@ Vulnerabilities
 - [CVE-2026-134144: Authenticated Remote Code Execution in Microsoft Dynamics 365 On-Premises](high/cve-2026-134144-authenticated-remote-code-execution-in-microsoft-cdf1d8.md)
 - [CVE-2026-134158: Windows RRAS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-134158-windows-rras-use-after-free-enables-local-privil-63399d.md)
 - [CVE-2026-134943: Stored XSS Risk in Creative-Solutions GSpeech TTS](high/cve-2026-134943-stored-xss-risk-in-creative-solutions-gspeech-tt-948510.md)
+- [CVE-2026-135072: Apache OFBiz Authorization Bypass Exposes Unpublished Ecommerce Content](high/cve-2026-135072-apache-ofbiz-authorization-bypass-exposes-unpubl-bb0a2c.md)
 - [CVE-2026-135109: Samba SAMR Password-Change Flaw Enables Unauthenticated Denial of Service](high/cve-2026-135109-samba-samr-password-change-flaw-enables-unauthen-6fd3d4.md)
 - [CVE-2026-135198: SOLIDWORKS eDrawings EPRT Parsing Flaw Enables Arbitrary Code Execution](high/cve-2026-135198-solidworks-edrawings-eprt-parsing-flaw-enables-a-14b073.md)
 - [CVE-2026-135214: GStreamer JPEG 2000 RTP Depayloader Memory-Safety Flaw](high/cve-2026-135214-gstreamer-jpeg-2000-rtp-depayloader-memory-safet-7a6053.md)
