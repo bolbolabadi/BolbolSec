@@ -2662,6 +2662,7 @@
 - [CVE-2026-147852؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-147852-sandbox-google-chrome-d12929.md)
 - [CVE-2026-147870؛ اجرای کد از راه دور با نصب افزونه ساختگی در Google Chrome](critical/cve-2026-147870-google-chrome-d50bf2.md)
 - [CVE-2026-147880؛ اجرای کد خارج از sandbox در قابلیت Cast مرورگر Google Chrome](critical/cve-2026-147880-sandbox-cast-google-chrome-177bb7.md)
+- [CVE-2026-147890؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-147890-sandbox-google-chrome-d85ece.md)
 - [CVE-2026-147896؛ اجرای کد خارج از سندباکس در Google Chrome](critical/cve-2026-147896-google-chrome-7685b0.md)
 - [CVE-2026-147897؛ اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-147897-google-chrome-53fe3f.md)
 - [CVE-2026-147929: فرار از sandbox در مسیر چاپ Google Chrome روی ویندوز](critical/cve-2026-147929-sandbox-google-chrome-49b4e8.md)
