@@ -329,6 +329,7 @@ Vulnerabilities
 - [CVE-2026-125688: TeamViewer Linux Heap Corruption Flaw Could Enable Code Execution](high/cve-2026-125688-teamviewer-linux-heap-corruption-flaw-could-enab-b92058.md)
 - [CVE-2026-125689: High-Severity Out-of-Bounds Write in TeamViewer Full Client](high/cve-2026-125689-high-severity-out-of-bounds-write-in-teamviewer--a9cc96.md)
 - [CVE-2026-125940: Use-After-Free in Valkey's RDB Hash Loader Enables Cross-ACL Heap Exploitation](high/cve-2026-125940-use-after-free-in-valkey-s-rdb-hash-loader-enabl-fbb1bf.md)
+- [CVE-2026-125941: Heap Overflow in Valkey's FUNCTION RESTORE Path Enables Cross-ACL Key Tampering and Server Crash](high/cve-2026-125941-heap-overflow-in-valkey-s-function-restore-path--2f8d99.md)
 - [CVE-2026-125944: Valkey Sentinel Trust Flaw Exposes Primary Passwords in Plaintext](high/cve-2026-125944-valkey-sentinel-trust-flaw-exposes-primary-passw-3c5e43.md)
 - [CVE-2026-125947: Valkey Use-After-Free Enables Host-Level Command Execution](high/cve-2026-125947-valkey-use-after-free-enables-host-level-command-390cfb.md)
 - [CVE-2026-12603: Deeply Nested XML Can Crash JAXB Processing Threads](high/cve-2026-12603-deeply-nested-xml-can-crash-jaxb-processing-threa-eeeb9c.md)
