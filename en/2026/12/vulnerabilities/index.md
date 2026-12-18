@@ -1777,6 +1777,7 @@ Vulnerabilities
 - [CVE-2026-92614: OAuth Flaw Enables Persistent WordPress Account Takeover](high/cve-2026-92614-oauth-flaw-enables-persistent-wordpress-account-t-9cb5dc.md)
 - [CVE-2026-92728: Heap Out-of-Bounds Write in GRUB2 DNS Parser Opens Pre-Kernel Attack Surface](high/cve-2026-92728-heap-out-of-bounds-write-in-grub2-dns-parser-open-9665e8.md)
 - [CVE-2026-93359: Root-Level Command Injection in Advantech WISE-6610 OpenVPN Settings](high/cve-2026-93359-root-level-command-injection-in-advantech-wise-66-d119c9.md)
+- [CVE-2026-93645: Local Privilege Escalation in Zimbra Collaboration Suite via Statistics-Monitoring Component](high/cve-2026-93645-local-privilege-escalation-in-zimbra-collaboratio-a1ae02.md)
 - [CVE-2026-95465: Android Edge TPU Kernel Logic Flaw Enables Local Privilege Escalation](high/cve-2026-95465-android-edge-tpu-kernel-logic-flaw-enables-local--520c39.md)
 - [CVE-2026-95967: Use-After-Free in Windows Installer Enables Local Privilege Escalation](high/cve-2026-95967-use-after-free-in-windows-installer-enables-local-79dbf5.md)
 - [CVE-2026-96170: Heap-Based Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-96170-heap-based-buffer-overflow-in-microsoft-graphics--b08ea7.md)
