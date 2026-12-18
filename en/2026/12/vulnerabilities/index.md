@@ -2519,6 +2519,7 @@ Vulnerabilities
 - [Microsoft Issues Out-of-Band Windows Hotpatch Fixes for Enterprise Startup Failures](informational/microsoft-issues-out-of-band-windows-hotpatch-fixes-for-enterpri-935816.md)
 - [Microsoft's December 2026 Patch Tuesday: 1,329 CVEs Addressed, One Exchange Flaw Already Exploited](informational/microsoft-s-december-2026-patch-tuesday-1-329-cves-addressed-one-00e752.md)
 - [Microsoft Ships Out-of-Band Hotpatches to Fix Windows Boot Failures After December 2026 Hotpatch Rollout](informational/microsoft-ships-out-of-band-hotpatches-to-fix-windows-boot-failu-1c84ce.md)
+- [Microsoft Warns of Freezes and High CPU on TPM-Less Windows 11 Systems After November 2026 Updates](informational/microsoft-warns-of-freezes-and-high-cpu-on-tpm-less-windows-11-s-4799b5.md)
 - [NSA Calls for Faster Post-Quantum Cryptography Migration After AI-Assisted Research](informational/nsa-calls-for-faster-post-quantum-cryptography-migration-after-a-f718e9.md)
 - [OceanLens v2.6.0: Exploit Repository Entry Contains No Substantiated Vulnerability](informational/oceanlens-v2-6-0-exploit-repository-entry-contains-no-substantia-71fd30.md)
 - [OpenJPEG 2.3.0 Memory-Exhaustion Denial of Service Highlights the Importance of Decoder Resource Controls](informational/openjpeg-2-3-0-memory-exhaustion-denial-of-service-highlights-th-ab7c61.md)
