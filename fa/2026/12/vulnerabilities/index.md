@@ -1035,6 +1035,7 @@
 - [CVE-2026-142731: آسیب‌پذیری Use After Free در DirectX ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-142731-use-after-free-directx-e9d252.md)
 - [CVE-2026-142744: آسیب‌پذیری ارجاع به اشاره‌گر نامعتبر در درایور ODBC مایکروسافت SQL Server](high/cve-2026-142744-odbc-sql-server-63e1f3.md)
 - [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
+- [CVE-2026-142750؛ ارتقای امتیازات محلی در Microsoft Visual Studio با CVSS 7.0](high/cve-2026-142750-microsoft-visual-studio-cvss-7-0-1deec0.md)
 - [تحلیل CVE-2026-142753: آسیب‌پذیری use after free در Microsoft Visual Studio](high/cve-2026-142753-use-after-free-microsoft-visual-studio-dd654d.md)
 - [CVE-2026-142755؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142755-sql-microsoft-sql-server-f50b86.md)
 - [CVE-2026-142756؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142756-sql-microsoft-sql-server-c45285.md)
