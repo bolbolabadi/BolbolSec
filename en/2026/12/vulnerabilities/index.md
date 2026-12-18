@@ -652,6 +652,7 @@ Vulnerabilities
 - [CVE-2026-135354: Network-Based Privilege Elevation Risk in Windows Storage Spaces Controller](high/cve-2026-135354-network-based-privilege-elevation-risk-in-window-b0d992.md)
 - [CVE-2026-135621: Stored XSS in mra13 WP Express Checkout for WordPress](high/cve-2026-135621-stored-xss-in-mra13-wp-express-checkout-for-word-2bbae3.md)
 - [CVE-2026-135621: Stored XSS in WP Express Checkout Affects Versions Through 2.5.5](high/cve-2026-135621-stored-xss-in-wp-express-checkout-affects-versio-978ba3.md)
+- [CVE-2026-135990: Stored XSS in Envira Photo Gallery Patched in Version 1.17.1](high/cve-2026-135990-stored-xss-in-envira-photo-gallery-patched-in-ve-06d419.md)
 - [CVE-2026-136002: Reflected XSS Flaw in Brainstorm Force SureCart](high/cve-2026-136002-reflected-xss-flaw-in-brainstorm-force-surecart-38473e.md)
 - [CVE-2026-136016: Stored XSS in Aman NextMove Lite](high/cve-2026-136016-stored-xss-in-aman-nextmove-lite-dbe1ed.md)
 - [CVE-2026-136046: Stored XSS Flaw in The Events Calendar Fixed in 6.18.5](high/cve-2026-136046-stored-xss-flaw-in-the-events-calendar-fixed-in--eecaa2.md)
