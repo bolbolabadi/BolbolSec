@@ -180,6 +180,7 @@
 - [CVE-2026-122770؛ بررسی ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-122770-windows-connected-user-experiences-and-telemetry-37d4b8.md)
 - [CVE-2026-122771؛ ارتقای امتیازات محلی در Windows DHCP Client](high/cve-2026-122771-windows-dhcp-client-2b444d.md)
 - [CVE-2026-122777: شرایط رقابتی در Windows DHCP Server که می‌تواند به اجرای کد منجر شود](high/cve-2026-122777-windows-dhcp-server-6980d3.md)
+- [CVE-2026-122779: آسیب‌پذیری Use After Free در Windows Assigned Access و ارتقای محلی سطح دسترسی](high/cve-2026-122779-use-after-free-windows-assigned-access-7d6c11.md)
 - [CVE-2026-122786: سرریز بافر مبتنی بر heap در Windows Biometric Service و خطر ارتقای امتیازات محلی](high/cve-2026-122786-heap-windows-biometric-service-e1322b.md)
 - [CVE-2026-122787؛ بررسی ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122787-windows-biometric-service-02f185.md)
 - [CVE-2026-122789؛ تزریق کد در Visual Studio Code و خطر اجرای کد از راه دور](high/cve-2026-122789-visual-studio-code-187aa6.md)
