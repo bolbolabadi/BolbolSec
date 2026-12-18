@@ -754,6 +754,7 @@
 - [CVE-2026-136582؛ ارتقای محلی امتیازات در Windows Installer](high/cve-2026-136582-windows-installer-72a027.md)
 - [CVE-2026-136598: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه External Links وردپرس](high/cve-2026-136598-external-links-e103fd.md)
 - [آسیب‌پذیری CVE-2026-136612 در Kiali؛ سرقت توکن ServiceAccount فقط با یک درخواست](high/cve-2026-136612-kiali-serviceaccount-342fae.md)
+- [CVE-2026-136678: نقص در درایور XFS پروژه GRUB2 و خطر دور زدن Secure Boot](high/cve-2026-136678-xfs-grub2-secure-boot-4046b6.md)
 - [آسیب‌پذیری CVE-2026-136813 در رابط NGFW DaemonManager؛ تهدیدی برای حساب‌های ممتاز](high/cve-2026-136813-ngfw-daemonmanager-cf2e96.md)
 - [CVE-2026-136826؛ کنترل دسترسی ناقص در سرویس‌های الزامات سفارش Apache OFBiz](high/cve-2026-136826-apache-ofbiz-4b6fc5.md)
 - [CVE-2026-136827: ضعف سطح‌بندی دسترسی در سرویس‌های تولید Apache OFBiz](high/cve-2026-136827-apache-ofbiz-6173b7.md)
