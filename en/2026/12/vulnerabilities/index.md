@@ -2742,6 +2742,7 @@ Vulnerabilities
 - [CVE-2026-147945: Chrome ANGLE Sandbox Escape via Crafted HTML — Patch Now](critical/cve-2026-147945-chrome-angle-sandbox-escape-via-crafted-html-pat-0653de.md)
 - [CVE-2026-147950: Use-After-Free in Google Chrome Extensions Enables Sandbox Escape](critical/cve-2026-147950-use-after-free-in-google-chrome-extensions-enabl-495096.md)
 - [CVE-2026-147955: Chrome Tint Out-of-Bounds Write Enables Sandbox Escape on Windows](critical/cve-2026-147955-chrome-tint-out-of-bounds-write-enables-sandbox--30c2ab.md)
+- [CVE-2026-147962: Chrome FileSystem Use-After-Free Enables Sandbox Escape via Crafted HTML](critical/cve-2026-147962-chrome-filesystem-use-after-free-enables-sandbox-4dcde3.md)
 - [CVE-2026-147973: Privilege Escalation in Chrome's OptimizationGuide Earns Critical 9.6 CVSS](critical/cve-2026-147973-privilege-escalation-in-chrome-s-optimizationgui-7fc78d.md)
 - [CVE-2026-147982: Google Chrome Use-After-Free Enables Sandbox Escape](critical/cve-2026-147982-google-chrome-use-after-free-enables-sandbox-esc-57a5b8.md)
 - [CVE-2026-147987: ANGLE Memory Corruption in Chrome Enables Sandbox Escape via Crafted HTML Page](critical/cve-2026-147987-angle-memory-corruption-in-chrome-enables-sandbo-0a9c5e.md)
