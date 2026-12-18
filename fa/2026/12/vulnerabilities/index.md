@@ -1016,6 +1016,7 @@
 - [CVE-2026-142440؛ خطر انکار سرویس در netty-codec-dns با پیام‌های DNS دست‌کاری‌شده](high/cve-2026-142440-netty-codec-dns-dns-eec6f5.md)
 - [CVE-2026-142441؛ دور زدن کنترل دسترسی IP در netty-handler](high/cve-2026-142441-ip-netty-handler-77f98a.md)
 - [CVE-2026-142443؛ خستگی حافظه در netty-codec-http و خطر انکار سرویس](high/cve-2026-142443-netty-codec-http-522737.md)
+- [CVE-2026-142444؛ حمله انکار سرویس به رمزگشای فریم Netty](high/cve-2026-142444-netty-68de84.md)
 - [CVE-2026-142445؛ حمله XML آهسته، پردازنده Netty را از کار میاندازد](high/cve-2026-142445-xml-netty-b927b2.md)
 - [آسیب‌پذیری CVE-2026-142450 در Netty؛ انکار سرویس از راه دور با بمباران فریم‌های HTTP/2](high/cve-2026-142450-netty-http-2-eb8aaa.md)
 - [CVE-2026-142592؛ حمله multipart در Rack و اشغال طولانی نخ‌های پردازشی](high/cve-2026-142592-multipart-rack-9f2e11.md)
