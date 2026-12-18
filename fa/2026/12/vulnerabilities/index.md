@@ -1481,6 +1481,7 @@
 - [آسیب‌پذیری CVE-2026-151034 در FFmpeg: نوشتن خارج از محدوده روی heap در فیلتر showvolume](high/cve-2026-151034-ffmpeg-heap-showvolume-1d4bf0.md)
 - [CVE-2026-151036؛ نوشتن خارج از محدوده در فیلتر waveform نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151036-waveform-ffmpeg-211063.md)
 - [CVE-2026-151040؛ نوشتن خارج از محدوده در فیلتر headphone نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151040-headphone-ffmpeg-0c78e2.md)
+- [CVE-2026-151041؛ نوشتن خارج از محدوده روی heap در FFmpeg تا نسخه 9.1](high/cve-2026-151041-heap-ffmpeg-9-1-ac4c7e.md)
 - [CVE-2026-151042؛ نوشتن خارج از محدوده در هیپ فیلتر dctdnoiz در FFmpeg](high/cve-2026-151042-dctdnoiz-ffmpeg-ce3414.md)
 - [CVE-2026-151153؛ حلقه بی‌پایان ImageMagick در پردازش فایل FITS](high/cve-2026-151153-imagemagick-fits-e364ce.md)
 - [CVE-2026-151185؛ تزریق فرمان در Vim هنگام باز‌کردن راهنمای PowerShell](high/cve-2026-151185-vim-powershell-6e6977.md)
