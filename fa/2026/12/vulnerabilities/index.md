@@ -331,6 +331,7 @@
 - [CVE-2026-125611: آسیب‌پذیری Use After Free در Windows Hyper-V با امکان ارتقای امتیاز محلی](high/cve-2026-125611-use-after-free-windows-hyper-v-130693.md)
 - [CVE-2026-125628؛ آشفتگی نوع در LDAP سرور Samba و خطر انکار سرویس](high/cve-2026-125628-ldap-samba-163f90.md)
 - [CVE-2026-125657: دور زدن کنترل عمق در ash_graphql از مسیر Relay node و خطر انکار سرویس](high/cve-2026-125657-ash-graphql-relay-node-4adf49.md)
+- [CVE-2026-125684؛ XXE در ماژول GPO MigrationManageEngine ADManager Plus](high/cve-2026-125684-xxe-gpo-migrationmanageengine-admanager-plus-a8ebdd.md)
 - [CVE-2026-125686؛ مسیر ارتقای امتیازات محلی در درایور صوتی TeamViewer](high/cve-2026-125686-teamviewer-470896.md)
 - [CVE-2026-125687؛ ارتقای امتیازات محلی در سرویس TeamViewer ویندوز](high/cve-2026-125687-teamviewer-d7993a.md)
 - [CVE-2026-125688: نوشتن خارج از محدوده در TeamViewer Full Client برای Linux](high/cve-2026-125688-teamviewer-full-client-linux-905ac6.md)
