@@ -1193,6 +1193,7 @@ Vulnerabilities
 - [CVE-2026-144714: Single-Request Memory Exhaustion Targets MIT krb5 KDCs](high/cve-2026-144714-single-request-memory-exhaustion-targets-mit-krb-5f7f99.md)
 - [CVE-2026-144738: Nokia 7210 SAS OS Control-Plane Malformed-Packet Handling Flaws Enable Packet-Triggered CPM Resets](high/cve-2026-144738-nokia-7210-sas-os-control-plane-malformed-packet-fcec00.md)
 - [CVE-2026-144886: Public Exploit Targets SQL Injection in Kinkando Dormitory-Management-System Registration](high/cve-2026-144886-public-exploit-targets-sql-injection-in-kinkando-2c9ba3.md)
+- [CVE-2026-144944: Dolibarr EventAttendees REST API Skips Project Access Checks, Exposing Private Project Data](high/cve-2026-144944-dolibarr-eventattendees-rest-api-skips-project-a-fdfe38.md)
 - [CVE-2026-144965: Docutils Local File Disclosure Bypasses file_insertion_enabled in HTML and ODT Writers](high/cve-2026-144965-docutils-local-file-disclosure-bypasses-file-ins-670d0e.md)
 - [CVE-2026-145020: SiYuan TLS Enforcement Bypass Exposes Workspace Access Codes](high/cve-2026-145020-siyuan-tls-enforcement-bypass-exposes-workspace--9edff9.md)
 - [CVE-2026-145028: Missing Authorization in WWBN AVideo Roku Feed Bypasses Video Password Protection](high/cve-2026-145028-missing-authorization-in-wwbn-avideo-roku-feed-b-1b5c25.md)
