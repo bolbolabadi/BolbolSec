@@ -2341,6 +2341,7 @@
 - [CVE-2025-47539: ارتقای امتیازات بدون احراز هویت در افزونه Eventin وردپرس](critical/cve-2025-47539-eventin-ec2344.md)
 - [CVE-2025-47812 در Wing FTP Server: اجرای کد از راه دور بدون احراز هویت](critical/cve-2025-47812-wing-ftp-server-0049f3.md)
 - [CVE-2026-100051: آسیب‌پذیری خارج از محدوده در هسته لینوکس از مسیر RDS](critical/cve-2026-100051-rds-7e37d6.md)
+- [CVE-2026-100100؛ دور زدن احراز هویت NVMe/TCP در زیرسیستم nvmet هسته لینوکس](critical/cve-2026-100100-nvme-tcp-nvmet-33a154.md)
 - [CVE-2026-100284؛ تزریق دستور ریشه‌ای بدون احراز هویت در Western Digital My Cloud OS 3](critical/cve-2026-100284-western-digital-my-cloud-os-3-de0472.md)
 - [CVE-2026-104071؛ افشای فایل و اجرای کد از راه دور در افزونه ACS برای SPIP](critical/cve-2026-104071-acs-spip-c29fd6.md)
 - [CVE-2026-107439؛ آسیب‌پذیری Path Traversal در Hitachi JP1/Integrated Management](critical/cve-2026-107439-path-traversal-hitachi-jp1-integrated-management-342d99.md)
