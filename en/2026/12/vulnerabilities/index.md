@@ -87,6 +87,7 @@ Vulnerabilities
 - [CVE-2026-122205: Network-Based Heap Buffer Overflow in Microsoft Windows Codecs Library](high/cve-2026-122205-network-based-heap-buffer-overflow-in-microsoft--dc5cfc.md)
 - [CVE-2026-122212: Use-After-Free in Windows Hyper-V Opens Path to Local Code Execution](high/cve-2026-122212-use-after-free-in-windows-hyper-v-opens-path-to--03a2d1.md)
 - [CVE-2026-122213: Unauthenticated Remote Code Execution Risk in Windows Remote Desktop](high/cve-2026-122213-unauthenticated-remote-code-execution-risk-in-wi-0e5222.md)
+- [CVE-2026-122214: Heap-Based Buffer Overflow in Windows Hyper-V Threatens Host-Level Code Execution](high/cve-2026-122214-heap-based-buffer-overflow-in-windows-hyper-v-th-096d21.md)
 - [CVE-2026-122215: Double-Free Flaw in Windows Cryptographic Services Enables Local Code Execution](high/cve-2026-122215-double-free-flaw-in-windows-cryptographic-servic-adad62.md)
 - [CVE-2026-122216: Race Condition Enables Local Privilege Escalation in Windows Hyper-V](high/cve-2026-122216-race-condition-enables-local-privilege-escalatio-e40d03.md)
 - [CVE-2026-122217: Improper Authentication Flaw in Windows Hyper-V Enables Network-Based Privilege Escalation](high/cve-2026-122217-improper-authentication-flaw-in-windows-hyper-v--c5d44c.md)
