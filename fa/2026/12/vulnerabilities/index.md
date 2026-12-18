@@ -704,6 +704,7 @@
 - [CVE-2026-137225؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows BITS](high/cve-2026-137225-windows-bits-db8f7d.md)
 - [CVE-2026-137227؛ اجرای کد از راه دور در NVMe over Fabrics ویندوز](high/cve-2026-137227-nvme-over-fabrics-df3393.md)
 - [CVE-2026-137305: آسیب‌پذیری تزریق کد در افزونه Grav Form پیش از نسخه 9.2.4](high/cve-2026-137305-grav-form-9-2-4-bfa40f.md)
+- [CVE-2026-137838؛ اجرای JavaScript ذخیره‌شده در Zimbra Collaboration Suite](high/cve-2026-137838-javascript-zimbra-collaboration-suite-b24688.md)
 - [CVE-2026-137856: انکار سرویس بدون احراز هویت در سرویس GraphQL زیمبرا](high/cve-2026-137856-graphql-69b247.md)
 - [بررسی CVE-2026-137920؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Nks Full Width Banner Slider Wp](high/cve-2026-137920-nks-full-width-banner-slider-wp-4c4952.md)
 - [CVE-2026-137933؛ اجرای فرمان از طریق workspace در Language Servers for AWS](high/cve-2026-137933-workspace-language-servers-for-aws-a77dc6.md)
