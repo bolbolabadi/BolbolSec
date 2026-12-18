@@ -793,6 +793,7 @@
 - [CVE-2026-138821: اشاره‌گر NULL در درایور نمایشگر sh_mobile_lcdc هسته لینوکس](high/cve-2026-138821-null-sh-mobile-lcdc-74d373.md)
 - [CVE-2026-138849؛ اشکال مدیریت حافظه Audio PD در fastrpc هسته Linux](high/cve-2026-138849-audio-pd-fastrpc-linux-5c875e.md)
 - [CVE-2026-138850: آزادسازی دوباره در fastrpc هسته لینوکس که از فرایند بدون امتیاز قابل فعال‌سازی است](high/cve-2026-138850-fastrpc-468ac6.md)
+- [CVE-2026-138852: سرریز حافظه در درایور ath12k هسته لینوکس هنگام پردازش اطلاعات فریم‌ور Wi-Fi](high/cve-2026-138852-ath12k-wi-fi-35f063.md)
 - [آسیب‌پذیری CVE-2026-138853 در هسته لینوکس؛ اشاره‌گر نال در مسیر kmap ماژول ttm](high/cve-2026-138853-kmap-ttm-2bd23e.md)
 - [CVE-2026-138854؛ سرریز طول scatterlist در مسیر‌های IOMMU/DMA لینوکس](high/cve-2026-138854-scatterlist-iommu-dma-f38f1b.md)
 - [CVE-2026-138870؛ نوشتن چهار بایت صفر در حافظه هسته Linux روی RISC-V](high/cve-2026-138870-linux-risc-v-7707e1.md)
