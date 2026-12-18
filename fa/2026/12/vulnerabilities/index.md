@@ -777,6 +777,7 @@
 - [CVE-2026-139149؛ نشت کنترل‌کننده NVMe و اختلال در سرویس هسته لینوکس](high/cve-2026-139149-nvme-dda9aa.md)
 - [CVE-2026-139326؛ اشکال چرخه عمر صفحه در مسیر BPF/XDP کرنل Linux](high/cve-2026-139326-bpf-xdp-linux-1b6e2f.md)
 - [CVE-2026-139339؛ ناهماهنگی جدول صفحه در drm/panthor کرنل لینوکس](high/cve-2026-139339-drm-panthor-ebf2b5.md)
+- [CVE-2026-139343؛ رقابت زمانی Use-After-Free در تنظیمات IPv4 هسته لینوکس](high/cve-2026-139343-use-after-free-ipv4-ee593c.md)
 - [CVE-2026-139348؛ اشکال هم‌زمانی در زیرساخت SMC هسته لینوکس](high/cve-2026-139348-smc-13eca7.md)
 - [آسیب‌پذیری CVE-2026-139352؛ اشکال هم‌زمانی در IB/mlx4 هسته‌ی لینوکس](high/cve-2026-139352-ib-mlx4-031c37.md)
 - [CVE-2026-139354؛ خواندن خارج از محدوده در RDMA/rxe هسته Linux](high/cve-2026-139354-rdma-rxe-linux-00dccf.md)
