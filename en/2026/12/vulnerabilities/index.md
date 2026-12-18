@@ -32,6 +32,7 @@ Vulnerabilities
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
 - [CVE-2026-105730: Local Privilege Escalation Vulnerability in Windows Subsystem for Linux](high/cve-2026-105730-local-privilege-escalation-vulnerability-in-wind-7bac9e.md)
 - [CVE-2026-106473: Server-Side Request Forgery in Azure Data Explorer Plugin Exposes Access Tokens](high/cve-2026-106473-server-side-request-forgery-in-azure-data-explor-c900da.md)
+- [CVE-2026-106474: OpenSearch Plugin Resource Proxy Permits Unauthorized OpenSearch Requests](high/cve-2026-106474-opensearch-plugin-resource-proxy-permits-unautho-50b35c.md)
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
 - [CVE-2026-106477: Credentialed SSRF in the Azure Monitor Managed Service for Prometheus Plugin](high/cve-2026-106477-credentialed-ssrf-in-the-azure-monitor-managed-s-688738.md)
 - [CVE-2026-106480: Unintended Proxy in Dynatrace Grafana Plugin Lets Query Users Read Beyond Their Role (CVSS 7.7)](high/cve-2026-106480-unintended-proxy-in-dynatrace-grafana-plugin-let-81ad28.md)
