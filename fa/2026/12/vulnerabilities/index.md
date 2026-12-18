@@ -1540,6 +1540,7 @@
 - [CVE-2026-41867؛ اجرای کد از راه دور در Salt از مسیر eauth و virtualenv](high/cve-2026-41867-salt-eauth-virtualenv-57386f.md)
 - [CVE-2026-45477؛ اجرای کد از راه دور در Microsoft Identity Manager](high/cve-2026-45477-microsoft-identity-manager-8ea9a6.md)
 - [CVE-2026-45530؛ بررسی دور زدن سطح دسترسی در ParseManifest](high/cve-2026-45530-parsemanifest-6a08ac.md)
+- [CVE-2026-47796 در Salt؛ تزریق فرمان سیستمعامل از راه توابع شبکه](high/cve-2026-47796-salt-fa660f.md)
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
 - [CVE-2026-47799؛ نوشتن فایل دلخواه در Salt از مسیر cache](high/cve-2026-47799-salt-cache-ab883a.md)
 - [CVE-2026-47805: آسیب‌پذیری مسیر در eauth که به جعل توکن و حذف فایل‌ها می‌انجامد](high/cve-2026-47805-eauth-b9ea02.md)
