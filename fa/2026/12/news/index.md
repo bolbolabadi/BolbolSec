@@ -478,6 +478,7 @@
 - [گواهی‌های P-256 و آینده TLS: چه چیزی در مارس ۲۰۲۷ تغییر می‌کند؟](informational/p-256-tls-589f93.md)
 - [نشت داده در Port of Rotterdam Authority؛ عملیات بندر بدون اختلال ماند](informational/port-of-rotterdam-authority-8c388c.md)
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
+- [شبکه باج‌افزار Qilin؛ از سرقت داده تا رمزگذاری زیرساخت مجازی‌سازی](informational/qilin-4cac36.md)
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
 - [Romacs و آینده ویرایشگر‌های هوشمند؛ عملکرد بالا با سطح حمله‌ای قابل‌توجه](informational/romacs-871b27.md)
 - [کلاستر «ronin» در فهرست اکسپلویت‌ها: معرفی یک جعبه‌ابزار امنیتی، نه گزارش یک آسیب‌پذیری](informational/ronin-fc0d92.md)
