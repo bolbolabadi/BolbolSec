@@ -1342,6 +1342,7 @@
 - [CVE-2026-151029؛ سرریز نوشتن heap در فیلتر showfreqs فیلمپک](high/cve-2026-151029-heap-showfreqs-2f333e.md)
 - [آسیب‌پذیری CVE-2026-151034 در FFmpeg: نوشتن خارج از محدوده روی heap در فیلتر showvolume](high/cve-2026-151034-ffmpeg-heap-showvolume-1d4bf0.md)
 - [CVE-2026-151036؛ نوشتن خارج از محدوده در فیلتر waveform نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151036-waveform-ffmpeg-211063.md)
+- [CVE-2026-151040؛ نوشتن خارج از محدوده در فیلتر headphone نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151040-headphone-ffmpeg-0c78e2.md)
 - [CVE-2026-151042؛ نوشتن خارج از محدوده در هیپ فیلتر dctdnoiz در FFmpeg](high/cve-2026-151042-dctdnoiz-ffmpeg-ce3414.md)
 - [CVE-2026-151185؛ تزریق فرمان در Vim هنگام باز‌کردن راهنمای PowerShell](high/cve-2026-151185-vim-powershell-6e6977.md)
 - [CVE-2026-151237: تزریق آرگومان در Evince به‌خاطر اصلاح ناقص](high/cve-2026-151237-evince-4e5340.md)
