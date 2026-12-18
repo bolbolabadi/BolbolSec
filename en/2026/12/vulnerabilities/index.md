@@ -641,6 +641,7 @@ Vulnerabilities
 - [CVE-2026-134103: Network-Attacker Code Execution Risk in Microsoft SQL Server](high/cve-2026-134103-network-attacker-code-execution-risk-in-microsof-07a39c.md)
 - [CVE-2026-134105: SQL Server Deserialization Vulnerability Enables Local Privilege Escalation](high/cve-2026-134105-sql-server-deserialization-vulnerability-enables-2a3891.md)
 - [CVE-2026-134107: Authorized Network Code Execution Risk in SQL Server](high/cve-2026-134107-authorized-network-code-execution-risk-in-sql-se-9203b4.md)
+- [CVE-2026-134108: SQL Server XXE Flaw Enables Network-Based Information Disclosure](high/cve-2026-134108-sql-server-xxe-flaw-enables-network-based-inform-27e841.md)
 - [CVE-2026-134109: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-134109-sql-injection-enables-privilege-escalation-in-mi-1bcdca.md)
 - [CVE-2026-134110: SQL Injection in Microsoft SQL Server Enables Authenticated Privilege Escalation](high/cve-2026-134110-sql-injection-in-microsoft-sql-server-enables-au-1720a9.md)
 - [CVE-2026-134113: Authenticated Use-After-Free in Microsoft SQL Server Enables Remote Code Execution](high/cve-2026-134113-authenticated-use-after-free-in-microsoft-sql-se-c3a031.md)
