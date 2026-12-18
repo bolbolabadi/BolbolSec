@@ -987,6 +987,7 @@
 - [آسیب‌پذیری CVE-2026-142712؛ سرریز بافر هپ در Windows Failover Cluster مایکروسافت](high/cve-2026-142712-windows-failover-cluster-58e0b6.md)
 - [CVE-2026-142721: رقابت زمانی در درایور Windows Cloud Files و ارتقای امتیازات محلی](high/cve-2026-142721-windows-cloud-files-55e79f.md)
 - [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
+- [CVE-2026-142762 — مسیر جست‌وجوی نامعتبر در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-142762-microsoft-sql-server-2a5053.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142830؛ اشاره‌گر کهنه در بازگردانی تخصیص NTFS هسته لینوکس](high/cve-2026-142830-ntfs-d546aa.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
