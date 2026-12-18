@@ -1588,6 +1588,7 @@ Vulnerabilities
 - [CVE-2026-148889: OpenEMR Chart Tracker Authorization Flaw Exposes Restricted Patient Data](high/cve-2026-148889-openemr-chart-tracker-authorization-flaw-exposes-1bbb2d.md)
 - [CVE-2026-148905: OpenEMR Prior Authorization Manager Flaw Lets Authenticated Users Cross Patient Squad Boundaries](high/cve-2026-148905-openemr-prior-authorization-manager-flaw-lets-au-c1e790.md)
 - [CVE-2026-148907: OpenEMR Comlink Telehealth Authorization Flaws Expose Patient Data and Credentials](high/cve-2026-148907-openemr-comlink-telehealth-authorization-flaws-e-765d6b.md)
+- [CVE-2026-148908: OpenEMR Authorization Flaw Enables Fabricated Documents in Patient Charts](high/cve-2026-148908-openemr-authorization-flaw-enables-fabricated-do-7c2a75.md)
 - [CVE-2026-148910: OpenEMR ACL Bypass Lets Low-Privileged Users Reach Restricted Zend Module Controllers](high/cve-2026-148910-openemr-acl-bypass-lets-low-privileged-users-rea-45ca6b.md)
 - [CVE-2026-148922: OpenEMR FaxSMS SSRF Enables RingCentral Token Theft](high/cve-2026-148922-openemr-faxsms-ssrf-enables-ringcentral-token-th-66f970.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
