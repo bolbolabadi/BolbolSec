@@ -1199,6 +1199,7 @@
 - [CVE-2026-145653: سوءاستفاده از توکن OAuth در Obot و خطر اجرای ابزار‌های MCP به‌جای قربانی](high/cve-2026-145653-oauth-obot-mcp-30fc06.md)
 - [CVE-2026-145661؛ افشای کلید خصوصی CA در BaaRai ARTEX](high/cve-2026-145661-ca-baarai-artex-36be37.md)
 - [CVE-2026-145698؛ بررسی استفاده پس از آزادسازی در Windows Update Stack](high/cve-2026-145698-windows-update-stack-d4d3c3.md)
+- [CVE-2026-145707؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows Push Notifications](high/cve-2026-145707-windows-push-notifications-6b8959.md)
 - [CVE-2026-145709؛ سرریز بافر روی heap در Windows Fax and Scan Service](high/cve-2026-145709-heap-windows-fax-and-scan-service-e7666e.md)
 - [CVE-2026-145782؛ کنترل مسیر ذخیره‌سازی در pgAdmin 4](high/cve-2026-145782-pgadmin-4-de6b2e.md)
 - [CVE-2026-145785: عبور از عامل دوم احراز هویت در pgAdmin 4](high/cve-2026-145785-pgadmin-4-d76579.md)
