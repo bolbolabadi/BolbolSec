@@ -29,6 +29,7 @@
 - [مهاجرت به رمزنگاری پساکوانتومی: از کشف دارایی تا گذار عملی](informational/item-24dd17.md)
 - [شایعه شکستن RSA-2048 واقعیت دارد؟ پژوهش Anthropic و اهمیت چابکی رمزنگاری](informational/rsa-2048-anthropic-fe43c4.md)
 - [رکورد جدید سایت sploitus درباره تزریق SQL؛ محتوای آموزشی است، نه تهدید عملیاتی](informational/sploitus-sql-324d5a.md)
+- [انتقال اطلاعات ورود WorkBuddy به DSH Go؛ ابزاری برای دور زدن حفاظت محلی](informational/workbuddy-dsh-go-41c14e.md)
 
 ## Critical
 
