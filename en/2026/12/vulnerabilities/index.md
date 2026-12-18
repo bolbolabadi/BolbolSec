@@ -205,6 +205,7 @@ Vulnerabilities
 - [CVE-2026-122813: Local Privilege Escalation via Use-After-Free in Windows Autopilot](high/cve-2026-122813-local-privilege-escalation-via-use-after-free-in-1a15a0.md)
 - [CVE-2026-122819: Windows Servicing Stack Link-Following Privilege Escalation](high/cve-2026-122819-windows-servicing-stack-link-following-privilege-d9a9fd.md)
 - [CVE-2026-122821: Integer Underflow in Windows NTFS Enables Local Privilege Escalation](high/cve-2026-122821-integer-underflow-in-windows-ntfs-enables-local--231c5b.md)
+- [CVE-2026-122823: Local Privilege Escalation Vulnerability in Microsoft Windows Autopilot](high/cve-2026-122823-local-privilege-escalation-vulnerability-in-micr-fd544f.md)
 - [CVE-2026-122825: Unauthenticated DoS Flaw in Windows HTTP Protocol Stack (http.sys)](high/cve-2026-122825-unauthenticated-dos-flaw-in-windows-http-protoco-695f18.md)
 - [CVE-2026-122837: Heap-Based Buffer Overflow Enables Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122837-heap-based-buffer-overflow-enables-local-privile-80012f.md)
 - [CVE-2026-122839: Heap Buffer Overflow in Microsoft Graphics Component Enables Local Privilege Escalation](high/cve-2026-122839-heap-buffer-overflow-in-microsoft-graphics-compo-14a6dd.md)
