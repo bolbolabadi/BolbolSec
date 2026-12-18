@@ -762,6 +762,7 @@ Vulnerabilities
 - [CVE-2026-136458: Stored XSS in PPOM for WooCommerce](high/cve-2026-136458-stored-xss-in-ppom-for-woocommerce-fa8fe4.md)
 - [CVE-2026-136524: GRUB2 Command-List Flaw Enables Code Execution Under Secure Boot](high/cve-2026-136524-grub2-command-list-flaw-enables-code-execution-u-e5f02b.md)
 - [CVE-2026-136557: Local Privilege Escalation via Heap Overflow in Windows EAPHost Service](high/cve-2026-136557-local-privilege-escalation-via-heap-overflow-in--882840.md)
+- [CVE-2026-136563: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-136563-local-privilege-escalation-via-use-after-free-in-4306aa.md)
 - [CVE-2026-136564: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-136564-local-privilege-escalation-via-use-after-free-in-0e39c7.md)
 - [CVE-2026-136565: Visual Studio Use-After-Free Enables Local Privilege Escalation](high/cve-2026-136565-visual-studio-use-after-free-enables-local-privi-191206.md)
 - [CVE-2026-136568: Algorithmic Complexity Flaw Enables Remote Denial of Service in ASP.NET Core](high/cve-2026-136568-algorithmic-complexity-flaw-enables-remote-denia-e44284.md)
