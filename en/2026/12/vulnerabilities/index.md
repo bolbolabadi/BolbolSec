@@ -899,6 +899,7 @@ Vulnerabilities
 - [CVE-2026-140999: Stored XSS Vulnerability in Contest Gallery](high/cve-2026-140999-stored-xss-vulnerability-in-contest-gallery-6e9648.md)
 - [CVE-2026-141014: Stored XSS Flaw in EWWW Image Optimizer Patched in Version 8.9.3](high/cve-2026-141014-stored-xss-flaw-in-ewww-image-optimizer-patched--9ba9b4.md)
 - [CVE-2026-141087: High-Severity CSRF Flaw in WPFunnels Team Mail Mint](high/cve-2026-141087-high-severity-csrf-flaw-in-wpfunnels-team-mail-m-8e4b73.md)
+- [CVE-2026-141160: Code Injection Risk in Adobe Dreamweaver Desktop](high/cve-2026-141160-code-injection-risk-in-adobe-dreamweaver-desktop-d37ad2.md)
 - [CVE-2026-141162: Eval Injection Flaw in Adobe Dreamweaver Desktop Enables Arbitrary Code Execution](high/cve-2026-141162-eval-injection-flaw-in-adobe-dreamweaver-desktop-99bfe5.md)
 - [CVE-2026-141281: Postiz Lets Channel Members Steer WordPress REST Requests to Other Routes](high/cve-2026-141281-postiz-lets-channel-members-steer-wordpress-rest-c279b0.md)
 - [CVE-2026-141311: Path Traversal Write in Zr.Admin.NET Lets Any Authenticated User Place Files Anywhere the Process Can Write](high/cve-2026-141311-path-traversal-write-in-zr-admin-net-lets-any-au-3ede08.md)
