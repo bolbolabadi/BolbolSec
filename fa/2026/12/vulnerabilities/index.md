@@ -1528,6 +1528,7 @@
 - [CVE-2026-55260؛ اختلال پایدار سرویس تلفن در قابلیت‌های ماهواره‌ای](high/cve-2026-55260-b4fe62.md)
 - [CVE-2026-55268؛ استفاده پس از آزادسازی در سرویس بلوتوث AVRCP](high/cve-2026-55268-avrcp-dcf61a.md)
 - [CVE-2026-55291: دور زدن مجوز محلی با الگوی «نماینده سردرگم» — چه می‌دانیم و چه باید بکنیم؟](high/cve-2026-55291-706032.md)
+- [CVE-2026-55293؛ ارتقای امتیازات محلی در google android 17.0](high/cve-2026-55293-google-android-17-0-92b337.md)
 - [CVE-2026-55296: ارتقای امتیازات محلی از راه دور کش در `prepare_app_cache_dir`](high/cve-2026-55296-prepare-app-cache-dir-1e83ea.md)
 - [CVE-2026-56290: بررسی بارگذاری فایل بدون احراز هویت در Joomlack Page Builder](high/cve-2026-56290-joomlack-page-builder-394589.md)
 - [CVE-2026-56476؛ جعل توکن JWT در HCL Telco Observability](high/cve-2026-56476-jwt-hcl-telco-observability-56ec05.md)
