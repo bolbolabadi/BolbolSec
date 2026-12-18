@@ -201,6 +201,7 @@
 - [CVE-2026-122798؛ ارتقای امتیازات محلی در Windows Biometric Service](high/cve-2026-122798-windows-biometric-service-ca3c51.md)
 - [CVE-2026-122801؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیاز محلی](high/cve-2026-122801-heap-windows-win32k-c3fa9e.md)
 - [CVE-2026-122805؛ تحلیل آسیب‌پذیری use after free در Windows Hyper-V](high/cve-2026-122805-use-after-free-windows-hyper-v-876a2d.md)
+- [CVE-2026-122813؛ ارتقای سطح دسترسی محلی در Windows Autopilot](high/cve-2026-122813-windows-autopilot-a34a74.md)
 - [CVE-2026-122819؛ مسیر اعتماد شکسته در Servicing Stack Updates و خطر ارتقای امتیازات محلی](high/cve-2026-122819-servicing-stack-updates-78fc50.md)
 - [CVE-2026-122821؛ سرریز صحیح معکوس در Windows NTFS و خطر ارتقای امتیازات محلی](high/cve-2026-122821-windows-ntfs-dbc6cb.md)
 - [CVE-2026-122825؛ اختلال شبکه‌ای در Windows HTTP Protocol Stack](high/cve-2026-122825-windows-http-protocol-stack-3811b9.md)
