@@ -1469,6 +1469,7 @@
 - [CVE-2026-47820: آسیب‌پذیری انکار سرویس در VMware SALT که سه شاخه اصلی را تهدید می‌کند](high/cve-2026-47820-vmware-salt-8c1180.md)
 - [CVE-2026-47854: آسیب‌پذیری symlink در VMware SALT و مسیر ارتقای امتیازات محلی](high/cve-2026-47854-symlink-vmware-salt-7f7a44.md)
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
+- [CVE-2026-5432؛ کرش کنترل‌کننده‌های Honeywell Experion PKS با دستکاری داده](high/cve-2026-5432-honeywell-experion-pks-a4aacd.md)
 - [CVE-2026-55260؛ اختلال پایدار سرویس تلفن در قابلیت‌های ماهواره‌ای](high/cve-2026-55260-b4fe62.md)
 - [CVE-2026-55268؛ استفاده پس از آزادسازی در سرویس بلوتوث AVRCP](high/cve-2026-55268-avrcp-dcf61a.md)
 - [CVE-2026-55291: دور زدن مجوز محلی با الگوی «نماینده سردرگم» — چه می‌دانیم و چه باید بکنیم؟](high/cve-2026-55291-706032.md)
