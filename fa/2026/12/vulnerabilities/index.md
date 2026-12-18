@@ -1423,6 +1423,7 @@
 - [CVE-2026-47805: آسیب‌پذیری مسیر در eauth که به جعل توکن و حذف فایل‌ها می‌انجامد](high/cve-2026-47805-eauth-b9ea02.md)
 - [CVE-2026-47817: ارتقای امتیازات در VMware SALT با یک مجوز ساده](high/cve-2026-47817-vmware-salt-0296fa.md)
 - [CVE-2026-47820: آسیب‌پذیری انکار سرویس در VMware SALT که سه شاخه اصلی را تهدید می‌کند](high/cve-2026-47820-vmware-salt-8c1180.md)
+- [CVE-2026-47854: آسیب‌پذیری symlink در VMware SALT و مسیر ارتقای امتیازات محلی](high/cve-2026-47854-symlink-vmware-salt-7f7a44.md)
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
 - [CVE-2026-55260؛ اختلال پایدار سرویس تلفن در قابلیت‌های ماهواره‌ای](high/cve-2026-55260-b4fe62.md)
 - [CVE-2026-55268؛ استفاده پس از آزادسازی در سرویس بلوتوث AVRCP](high/cve-2026-55268-avrcp-dcf61a.md)
