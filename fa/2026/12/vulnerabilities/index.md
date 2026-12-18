@@ -1540,6 +1540,7 @@
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
 - [CVE-2026-5432؛ کرش کنترل‌کننده‌های Honeywell Experion PKS با دستکاری داده](high/cve-2026-5432-honeywell-experion-pks-a4aacd.md)
 - [CVE-2026-55260؛ اختلال پایدار سرویس تلفن در قابلیت‌های ماهواره‌ای](high/cve-2026-55260-b4fe62.md)
+- [CVE-2026-55267؛ دور زدن مجوز و ارتقای سطح دسترسی محلی در Google Android](high/cve-2026-55267-google-android-b3f973.md)
 - [CVE-2026-55268؛ استفاده پس از آزادسازی در سرویس بلوتوث AVRCP](high/cve-2026-55268-avrcp-dcf61a.md)
 - [CVE-2026-55291: دور زدن مجوز محلی با الگوی «نماینده سردرگم» — چه می‌دانیم و چه باید بکنیم؟](high/cve-2026-55291-706032.md)
 - [CVE-2026-55293؛ ارتقای امتیازات محلی در google android 17.0](high/cve-2026-55293-google-android-17-0-92b337.md)
