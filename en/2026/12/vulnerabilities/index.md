@@ -6,6 +6,7 @@ Vulnerabilities
 
 - [Apache HTTP Server HTTP/2 Flaw Raises RCE Concerns in Reverse-DNS Deployments](high/apache-http-server-http-2-flaw-raises-rce-concerns-in-reverse-dn-d89501.md)
 - [Code Injection Flaw in CodeIgniter4 View Parser Conditional Tags (CVE-2026-142154)](high/code-injection-flaw-in-codeigniter4-view-parser-conditional-tags-c67dc6.md)
+- [CVE-2021-24112: High-Severity Remote Code Execution Flaw in .NET Core Rated 8.1](high/cve-2021-24112-high-severity-remote-code-execution-flaw-in-net-c-c22867.md)
 - [CVE-2023-1531: Google Chrome ANGLE Use-After-Free Enables Heap Corruption](high/cve-2023-1531-google-chrome-angle-use-after-free-enables-heap-co-5e25d4.md)
 - [CVE-2024-21626: Leaked File Descriptor in runc Opens Path to Full Container Escape](high/cve-2024-21626-leaked-file-descriptor-in-runc-opens-path-to-full-97d69b.md)
 - [CVE-2024-30088: Windows Kernel TOCTOU Flaw Enables Privilege Escalation](high/cve-2024-30088-windows-kernel-toctou-flaw-enables-privilege-esca-db9245.md)
