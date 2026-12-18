@@ -996,6 +996,7 @@
 - [آسیب‌پذیری CVE-2026-142450 در Netty؛ انکار سرویس از راه دور با بمباران فریم‌های HTTP/2](high/cve-2026-142450-netty-http-2-eb8aaa.md)
 - [CVE-2026-142596؛ دور زدن sanitizeProjection و افشای فیلد‌های حساس در Mongoose](high/cve-2026-142596-sanitizeprojection-mongoose-932bc1.md)
 - [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
+- [CVE-2026-142664؛ ارتقای امتیازات محلی در Windows Overlay Filter](high/cve-2026-142664-windows-overlay-filter-afeac5.md)
 - [CVE-2026-142672؛ آسیب‌پذیری آزادسازی پس از استفاده در Windows NetBIOS](high/cve-2026-142672-windows-netbios-0235a6.md)
 - [CVE-2026-142674؛ خطر ارتقای امتیازات محلی در Application Virtualization مایکروسافت](high/cve-2026-142674-application-virtualization-bb8685.md)
 - [CVE-2026-142675: خطای Use after free در Windows Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-142675-use-after-free-windows-kernel-c93e5d.md)
