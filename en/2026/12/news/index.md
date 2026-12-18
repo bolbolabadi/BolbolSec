@@ -51,6 +51,7 @@ News
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
 - [Microsoft Azure Storage Failure Cascades Across Cloud Services and Databases](high/microsoft-azure-storage-failure-cascades-across-cloud-services-a-54b310.md)
 - [Microsoft Reports Sub-Three-Hour Privileged Intrusions Using Agentic AI and Open-Source Offensive Tools](high/microsoft-reports-sub-three-hour-privileged-intrusions-using-age-d5e37d.md)
+- [Nineteen Malicious Firefox Add-ons Target Banco do Brasil Corporate Banking Credentials](high/nineteen-malicious-firefox-add-ons-target-banco-do-brasil-corpor-7e0891.md)
 - [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
 - [Protopterus: Targeted Windows Spyware Adds Audio Capture to Civil-Society Surveillance Toolkit](high/protopterus-targeted-windows-spyware-adds-audio-capture-to-civil-af1644.md)
 - [Ransomware Activity Hits Record November as Healthcare Exposure and Extortion Pressure Rise](high/ransomware-activity-hits-record-november-as-healthcare-exposure--a014ee.md)
