@@ -1312,6 +1312,7 @@ Vulnerabilities
 - [CVE-2026-145153: LangChain4j Embedding Store Metadata Filter Injection Affects Five Vector Backends](high/cve-2026-145153-langchain4j-embedding-store-metadata-filter-inje-8136d0.md)
 - [CVE-2026-145173: radare2 RPRJ Files Enable OS Command Injection](high/cve-2026-145173-radare2-rprj-files-enable-os-command-injection-2f6c34.md)
 - [CVE-2026-145189: Wiki.js 3.0.0 Authorization Bypass Lets Authenticated Users Overwrite Protected Assets](high/cve-2026-145189-wiki-js-3-0-0-authorization-bypass-lets-authenti-64bc30.md)
+- [CVE-2026-145238: Authenticated istiod Crash Creates an Istio Control-Plane Denial-of-Service Risk](high/cve-2026-145238-authenticated-istiod-crash-creates-an-istio-cont-d50ed7.md)
 - [CVE-2026-145261: Network Code Execution Risk in Windows Storage Port Driver](high/cve-2026-145261-network-code-execution-risk-in-windows-storage-p-484b17.md)
 - [CVE-2026-145284: Local Privilege Escalation via SSRF in Windows DIAL Client](high/cve-2026-145284-local-privilege-escalation-via-ssrf-in-windows-d-397c17.md)
 - [CVE-2026-145285: Use-After-Free Vulnerability in Microsoft QWAVE Service Enables Local Privilege Escalation](high/cve-2026-145285-use-after-free-vulnerability-in-microsoft-qwave--93c0d4.md)
