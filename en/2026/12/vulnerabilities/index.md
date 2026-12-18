@@ -1191,6 +1191,7 @@ Vulnerabilities
 - [CVE-2026-143757: Linux bcm4908_enet TX-ring flaw can stall router traffic](high/cve-2026-143757-linux-bcm4908-enet-tx-ring-flaw-can-stall-router-c13578.md)
 - [CVE-2026-143777: Linux Kernel Bluetooth SMP Link-Key Race Condition](high/cve-2026-143777-linux-kernel-bluetooth-smp-link-key-race-conditi-bdc06d.md)
 - [CVE-2026-143786: Race Condition in Linux lpfc ELS Retry Handling Enables Use-After-Free](high/cve-2026-143786-race-condition-in-linux-lpfc-els-retry-handling--0a925c.md)
+- [CVE-2026-143825: NetEase AcFilter64 Kernel Driver Exposes a Dangerous Routine Through Its WFP Callout Handler](high/cve-2026-143825-netease-acfilter64-kernel-driver-exposes-a-dange-0ba2cd.md)
 - [CVE-2026-143861: Missing Authentication Exposes Deloitte Digital-T-Suite Utility Endpoint](high/cve-2026-143861-missing-authentication-exposes-deloitte-digital--864467.md)
 - [CVE-2026-143941: Use-After-Free in Node.js HTTP/2 File Responses Enables Remote Denial of Service](high/cve-2026-143941-use-after-free-in-node-js-http-2-file-responses--67e887.md)
 - [CVE-2026-143943: Node.js TLS Flaw Can Misverify Bracketed IPv6 Endpoints](high/cve-2026-143943-node-js-tls-flaw-can-misverify-bracketed-ipv6-en-f2717b.md)
