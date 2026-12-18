@@ -939,6 +939,7 @@ Vulnerabilities
 - [CVE-2026-139998: React Router Polynomial-Time ReDoS Enables Remote Denial of Service](high/cve-2026-139998-react-router-polynomial-time-redos-enables-remot-b67653.md)
 - [CVE-2026-140002 and CVE-2026-140015: websocket-driver Memory Exhaustion Enables Remote Denial of Service](high/cve-2026-140002-and-cve-2026-140015-websocket-driver-memory-exha-602149.md)
 - [CVE-2026-140003: websocket-driver draft76 handshake flaw enables remote denial of service](high/cve-2026-140003-websocket-driver-draft76-handshake-flaw-enables--683c12.md)
+- [CVE-2026-140008: Quadratic Pattern Compilation in isaacs minimatch Enables Event-Loop Denial of Service](high/cve-2026-140008-quadratic-pattern-compilation-in-isaacs-minimatc-d9c414.md)
 - [CVE-2026-140009: ws Unbounded Pong Queues Enable Remote Memory Exhaustion](high/cve-2026-140009-ws-unbounded-pong-queues-enable-remote-memory-ex-a24ed3.md)
 - [CVE-2026-140010: Quadratic ReDoS in HTML Minifier and HTML Minifier Next via Ambiguous Ignore-Block Patterns](high/cve-2026-140010-quadratic-redos-in-html-minifier-and-html-minifi-591f13.md)
 - [CVE-2026-140011: Ruby WebSocket Compression Flaw Enables Memory Exhaustion](high/cve-2026-140011-ruby-websocket-compression-flaw-enables-memory-e-9dc205.md)
