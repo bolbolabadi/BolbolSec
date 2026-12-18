@@ -318,6 +318,7 @@ Vulnerabilities
 - [CVE-2026-125505: Local Code Execution Risk in Microsoft Windows Search Component](high/cve-2026-125505-local-code-execution-risk-in-microsoft-windows-s-073d9c.md)
 - [CVE-2026-125513: Type Confusion in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125513-type-confusion-in-windows-management-instrumenta-90bff1.md)
 - [CVE-2026-125516: Heap Overflow in Windows COM Enables Local Privilege Escalation](high/cve-2026-125516-heap-overflow-in-windows-com-enables-local-privi-ba721e.md)
+- [CVE-2026-125524: Microsoft OneDrive Link-Following Vulnerability Enables Local Privilege Escalation](high/cve-2026-125524-microsoft-onedrive-link-following-vulnerability--708671.md)
 - [CVE-2026-125526: Local Privilege Escalation via Unsafe Link Resolution in Windows Shell](high/cve-2026-125526-local-privilege-escalation-via-unsafe-link-resol-f96be7.md)
 - [CVE-2026-125527: High-Severity Local Privilege Escalation in Windows Win32K](high/cve-2026-125527-high-severity-local-privilege-escalation-in-wind-71a10e.md)
 - [CVE-2026-125529: Heap-Based Buffer Overflow in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-125529-heap-based-buffer-overflow-in-windows-management-d51c4e.md)
