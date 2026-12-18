@@ -793,6 +793,7 @@
 - [CVE-2026-139049؛ نقص همزمانی در درایور media: hws کرنل لینوکس](high/cve-2026-139049-media-hws-be189b.md)
 - [CVE-2026-139054: خواندن داده تکراری در کنترلر PCIe R-Car Gen4 با SSDهای NVMe غیر HMB](high/cve-2026-139054-pcie-r-car-gen4-ssd-nvme-hmb-f6a731.md)
 - [آسیب‌پذیری CVE-2026-139065 در هسته لینوکس؛ نقص اعتبارسنجی در درایور UDF](high/cve-2026-139065-udf-f31fb2.md)
+- [CVE-2026-139072: اشکال AMDGPU در هسته لینوکس که حلقه GPU را معلق می‌کند](high/cve-2026-139072-amdgpu-gpu-15f22d.md)
 - [CVE-2026-139075؛ رقابت زمانی در Nouveau و دسترسی به حافظه آزاد‌شده](high/cve-2026-139075-nouveau-432277.md)
 - [CVE-2026-139076: آسیب‌پذیری use-after-free در درایور nouveau هسته لینوکس](high/cve-2026-139076-use-after-free-nouveau-7c3daf.md)
 - [CVE-2026-139082؛ نقص قفل‌گذاری در بلوتوث L2CAP هسته لینوکس](high/cve-2026-139082-l2cap-b99307.md)
