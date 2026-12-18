@@ -1545,6 +1545,7 @@ Vulnerabilities
 - [CVE-2026-68618: Modem Out-of-Bounds Write Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68618-modem-out-of-bounds-write-enables-remote-privileg-f70a06.md)
 - [CVE-2026-68619: Out-of-Bounds Write in Modem Enables Remote Privilege Escalation via Rogue Base Station](high/cve-2026-68619-out-of-bounds-write-in-modem-enables-remote-privi-bf5289.md)
 - [CVE-2026-70002: Remote Code Execution Race Condition in Windows Remote Desktop Services](high/cve-2026-70002-remote-code-execution-race-condition-in-windows-r-1883d2.md)
+- [CVE-2026-70061: Remote Code Execution Vulnerability in Microsoft Windows iSCSI](high/cve-2026-70061-remote-code-execution-vulnerability-in-microsoft--39a4c6.md)
 - [CVE-2026-75938: OpenShift IBM Cloud Controller Exposes Privileged PowerVS Tokens](high/cve-2026-75938-openshift-ibm-cloud-controller-exposes-privileged-26f506.md)
 - [CVE-2026-77230: Camunda Persistent Session Deserialization Flaw Turns Datastore Write Access Into Code Execution](high/cve-2026-77230-camunda-persistent-session-deserialization-flaw-t-bc470b.md)
 - [CVE-2026-77417: Unauthenticated Local CI Endpoints Enable Runner Code Execution](high/cve-2026-77417-unauthenticated-local-ci-endpoints-enable-runner--50f5d2.md)
