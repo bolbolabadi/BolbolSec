@@ -806,6 +806,7 @@ Vulnerabilities
 - [CVE-2026-139623: Linux eBPF Verifier Misadjusts Copied Relative Instructions](high/cve-2026-139623-linux-ebpf-verifier-misadjusts-copied-relative-i-7c7e8c.md)
 - [CVE-2026-139630: Linux Kernel accel/amdxdna Use-After-Free Exposes a Local Kernel Attack Surface](high/cve-2026-139630-linux-kernel-accel-amdxdna-use-after-free-expose-ead657.md)
 - [CVE-2026-139657: Linux Kernel GUP/PIN Reference-Count Asymmetry Enables Use-After-Free on NOMMU Builds](high/cve-2026-139657-linux-kernel-gup-pin-reference-count-asymmetry-e-fe2dc3.md)
+- [CVE-2026-139706: Linux Kernel RSASSA-PKCS1 v1.5 Flaw Enables Out-of-Bounds Write](high/cve-2026-139706-linux-kernel-rsassa-pkcs1-v1-5-flaw-enables-out--ffc804.md)
 - [CVE-2026-139715: Linux Kernel SCMI Driver Race Condition Enables Local Kernel Exploitation](high/cve-2026-139715-linux-kernel-scmi-driver-race-condition-enables--abb1db.md)
 - [CVE-2026-139739: Race Condition in Linux Kernel ath11k Wi-Fi Driver Can Trigger Kernel Panics](high/cve-2026-139739-race-condition-in-linux-kernel-ath11k-wi-fi-driv-ce5670.md)
 - [CVE-2026-139763: Linux Kernel ath11k Driver Turns a WiFi Firmware Crash into a Full SoC Reboot on IPQ8074](high/cve-2026-139763-linux-kernel-ath11k-driver-turns-a-wifi-firmware-db94aa.md)
