@@ -1192,6 +1192,7 @@ Vulnerabilities
 - [CVE-2026-144246: RabbitMQ Protocol Conversion Flaw Enables Consumer Denial of Service](high/cve-2026-144246-rabbitmq-protocol-conversion-flaw-enables-consum-95f15c.md)
 - [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
 - [CVE-2026-144306: Unbounded Polling Buffering Enables Socket.IO Denial of Service](high/cve-2026-144306-unbounded-polling-buffering-enables-socket-io-de-489973.md)
+- [CVE-2026-144359: Relative Path Traversal Enables Local Privilege Escalation in Microsoft Visual Studio](high/cve-2026-144359-relative-path-traversal-enables-local-privilege--4a055a.md)
 - [CVE-2026-144363: Heap Overflow in Microsoft VBScript Enables Local Code Execution](high/cve-2026-144363-heap-overflow-in-microsoft-vbscript-enables-loca-e0430e.md)
 - [CVE-2026-144368: Use-After-Free Flaw in Windows Hyper-V Opens Path to Network-Based Privilege Escalation](high/cve-2026-144368-use-after-free-flaw-in-windows-hyper-v-opens-pat-9d70d8.md)
 - [CVE-2026-144369: Authenticated Network Privilege Escalation in Windows Hyper-V](high/cve-2026-144369-authenticated-network-privilege-escalation-in-wi-3c2078.md)
