@@ -841,6 +841,7 @@ Vulnerabilities
 - [CVE-2026-138821: Linux sh_mobile_lcdc NULL Pointer Dereference Can Disrupt Framebuffer Devices](high/cve-2026-138821-linux-sh-mobile-lcdc-null-pointer-dereference-ca-7a4f3e.md)
 - [CVE-2026-138839: Seccomp BPF Silently Bypassed on Linux m68k ColdFire and 68000 Builds](high/cve-2026-138839-seccomp-bpf-silently-bypassed-on-linux-m68k-cold-23978f.md)
 - [CVE-2026-138849: Unsafe Userspace Memory Lifecycle in Linux Kernel fastrpc Audio PD](high/cve-2026-138849-unsafe-userspace-memory-lifecycle-in-linux-kerne-d8b548.md)
+- [CVE-2026-138852: Linux Kernel ath12k Wi-Fi Driver Out-of-Bounds Write Advisory](high/cve-2026-138852-linux-kernel-ath12k-wi-fi-driver-out-of-bounds-w-75a615.md)
 - [CVE-2026-138853: Linux Kernel DRM/TTM NULL Pointer Dereference Crashes Systems via AMDGPU Mapping Path](high/cve-2026-138853-linux-kernel-drm-ttm-null-pointer-dereference-cr-0ed2da.md)
 - [CVE-2026-138854: Linux Kernel IOMMU/DMA Scatterlist Length Overflow Allows Orphaned Mappings](high/cve-2026-138854-linux-kernel-iommu-dma-scatterlist-length-overfl-430c55.md)
 - [CVE-2026-138870: Linux Kernel RISC-V CFI Shadow-Stack Bug Enables Kernel Memory Corruption](high/cve-2026-138870-linux-kernel-risc-v-cfi-shadow-stack-bug-enables-905265.md)
