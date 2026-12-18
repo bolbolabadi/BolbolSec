@@ -420,6 +420,7 @@ Vulnerabilities
 - [CVE-2026-128307: Heap Overflow Enables Local Privilege Escalation in Windows DFS](high/cve-2026-128307-heap-overflow-enables-local-privilege-escalation-2f4c2a.md)
 - [CVE-2026-128314: Windows Failover Cluster Heap Overflow Enables Local Privilege Escalation](high/cve-2026-128314-windows-failover-cluster-heap-overflow-enables-l-47843d.md)
 - [CVE-2026-128315: Local Privilege Escalation via Heap Overflow in Windows Failover Cluster](high/cve-2026-128315-local-privilege-escalation-via-heap-overflow-in--c440c1.md)
+- [CVE-2026-128319: Improper Channel Restriction in Windows Failover Cluster Enables Local Privilege Elevation](high/cve-2026-128319-improper-channel-restriction-in-windows-failover-e78f77.md)
 - [CVE-2026-128877: Authenticated SSRF in IBM Langflow OSS Can Leak Secrets](high/cve-2026-128877-authenticated-ssrf-in-ibm-langflow-oss-can-leak--b8368d.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129191: Remote Code Execution Vulnerability in Microsoft Office Word](high/cve-2026-129191-remote-code-execution-vulnerability-in-microsoft-a4df55.md)
