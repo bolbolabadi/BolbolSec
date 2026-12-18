@@ -37,6 +37,7 @@
 - [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
 - [CyberAv3ngers چگونه منطق ایمنی PLCهای اینترنت‌محور را دستکاری می‌کنند؟](high/cyberav3ngers-plc-a9b9a9.md)
 - [نفوذ‌های لینوکسی با CyberStrikeAI: از سرقت داده تا گسترش در چند دقیقه](high/cyberstrikeai-afaf8d.md)
+- [نفوذ به مسیر رسمی به‌روزرسانی DEUTZ SerDia؛ بدافزار سرقت‌کننده اطلاعات ورود به بیش از ۱۰۰۰ دستگاه رسید](high/deutz-serdia-b69b3e.md)
 - [هشدار FCA: آمادگی بخش مالی بریتانیا برای بحران سایبری کافی نیست](high/fca-0d0cf2.md)
 - [سوءاستفاده از نرم‌افزار مدیریت دوربین GeoVision برای استقرار XMRig روی ویندوز](high/geovision-xmrig-eda08b.md)
 - [نفوذ به GoodCloud و ارسال فرمان به روتر‌ها و KVMهای GL.iNet](high/goodcloud-kvm-gl-inet-860ca7.md)
