@@ -1586,6 +1586,7 @@ Vulnerabilities
 - [CVE-2026-151042: Heap Out-of-Bounds Write in FFmpeg's dctdnoiz Filter via Planar/Packed Pixel Format Mismatch](high/cve-2026-151042-heap-out-of-bounds-write-in-ffmpeg-s-dctdnoiz-fi-52c96d.md)
 - [CVE-2026-151153: ImageMagick FITS Decoder Hang Enables CPU-Exhaustion Denial of Service](high/cve-2026-151153-imagemagick-fits-decoder-hang-enables-cpu-exhaus-98c815.md)
 - [CVE-2026-151185: Vim PowerShell Help Plugin Enables OS Command Injection](high/cve-2026-151185-vim-powershell-help-plugin-enables-os-command-in-b23374.md)
+- [CVE-2026-151237: Evince Argument Injection Survives an Earlier Fix](high/cve-2026-151237-evince-argument-injection-survives-an-earlier-fi-e92aa2.md)
 - [CVE-2026-151517: Axios Node.js HTTP Adapter Event-Loop Starvation Denial of Service](high/cve-2026-151517-axios-node-js-http-adapter-event-loop-starvation-1591f6.md)
 - [CVE-2026-151522: Axios Uncontrolled Recursion in utils.merge() Enables Remote Node.js Service Crashes](high/cve-2026-151522-axios-uncontrolled-recursion-in-utils-merge-enab-87a3d1.md)
 - [CVE-2026-151531: pnpm Lockfile Verification Bypass Enables CI/CD Script Execution](high/cve-2026-151531-pnpm-lockfile-verification-bypass-enables-ci-cd--a9e6b7.md)
