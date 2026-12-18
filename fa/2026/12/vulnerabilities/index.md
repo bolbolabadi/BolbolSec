@@ -1390,6 +1390,7 @@
 - [CVE-2026-150783؛ تزریق SQL از راه دور در itsourcecode Laundry Management System 1.0](high/cve-2026-150783-sql-itsourcecode-laundry-management-system-1-0-ee803a.md)
 - [آسیب‌پذیری CVE-2026-151019 در FFmpeg: نوشتن خارج از محدوده روی heap در فیلتر‌های ترسیم](high/cve-2026-151019-ffmpeg-heap-dc3972.md)
 - [CVE-2026-151021؛ نوشتن خارج از محدوده در پردازش ویدئوی استریوی FFmpeg](high/cve-2026-151021-ffmpeg-6df3ca.md)
+- [CVE-2026-151025؛ خطر کنترل‌شده در فیلتر stereo3d نسخه‌های قدیمی FFmpeg](high/cve-2026-151025-stereo3d-ffmpeg-2920aa.md)
 - [CVE-2026-151029؛ سرریز نوشتن heap در فیلتر showfreqs فیلمپک](high/cve-2026-151029-heap-showfreqs-2f333e.md)
 - [آسیب‌پذیری CVE-2026-151034 در FFmpeg: نوشتن خارج از محدوده روی heap در فیلتر showvolume](high/cve-2026-151034-ffmpeg-heap-showvolume-1d4bf0.md)
 - [CVE-2026-151036؛ نوشتن خارج از محدوده در فیلتر waveform نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151036-waveform-ffmpeg-211063.md)
