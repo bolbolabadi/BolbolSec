@@ -709,6 +709,7 @@ Vulnerabilities
 - [CVE-2026-134943: Stored XSS Risk in Creative-Solutions GSpeech TTS](high/cve-2026-134943-stored-xss-risk-in-creative-solutions-gspeech-tt-948510.md)
 - [CVE-2026-135072: Apache OFBiz Authorization Bypass Exposes Unpublished Ecommerce Content](high/cve-2026-135072-apache-ofbiz-authorization-bypass-exposes-unpubl-bb0a2c.md)
 - [CVE-2026-135109: Samba SAMR Password-Change Flaw Enables Unauthenticated Denial of Service](high/cve-2026-135109-samba-samr-password-change-flaw-enables-unauthen-6fd3d4.md)
+- [CVE-2026-135130: Neo4j APOC Extended ML Procedures Can Leak Server Credentials](high/cve-2026-135130-neo4j-apoc-extended-ml-procedures-can-leak-serve-6bd4f6.md)
 - [CVE-2026-135196: Unchecked Array Index in SOLIDWORKS eDrawings EPRT Reader Opens a Code Execution Path](high/cve-2026-135196-unchecked-array-index-in-solidworks-edrawings-ep-37dcc5.md)
 - [CVE-2026-135198: SOLIDWORKS eDrawings EPRT Parsing Flaw Enables Arbitrary Code Execution](high/cve-2026-135198-solidworks-edrawings-eprt-parsing-flaw-enables-a-14b073.md)
 - [CVE-2026-135214: GStreamer JPEG 2000 RTP Depayloader Memory-Safety Flaw](high/cve-2026-135214-gstreamer-jpeg-2000-rtp-depayloader-memory-safet-7a6053.md)
