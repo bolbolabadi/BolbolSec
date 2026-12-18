@@ -999,6 +999,7 @@ Vulnerabilities
 - [CVE-2026-142592: Rack Multipart Parser Denial of Service via Repeated Unknown Charset Parameters](high/cve-2026-142592-rack-multipart-parser-denial-of-service-via-repe-fa7acf.md)
 - [CVE-2026-142596: Mongoose sanitizeProjection bypass exposes fields marked select: false](high/cve-2026-142596-mongoose-sanitizeprojection-bypass-exposes-field-83aee7.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
+- [CVE-2026-142678: Double Free in Windows Defender Firewall Service Enables Local Privilege Escalation](high/cve-2026-142678-double-free-in-windows-defender-firewall-service-7bfda5.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142718: Local Privilege Elevation Flaw Found in Windows NetBIOS](high/cve-2026-142718-local-privilege-elevation-flaw-found-in-windows--ab3d4e.md)
