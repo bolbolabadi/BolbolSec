@@ -1539,6 +1539,7 @@ Vulnerabilities
 - [CVE-2026-99889: Linux Ceph Client Xattr Parsing Flaw Corrupts Kernel Memory on 32-Bit Systems](high/cve-2026-99889-linux-ceph-client-xattr-parsing-flaw-corrupts-ker-2b5ab5.md)
 - [CVE-2026-99890: Integer Overflow in Linux Kernel Ceph Client Fragtree Parser Enables Client-Side Denial-of-Service via Malicious MDS Reply](high/cve-2026-99890-integer-overflow-in-linux-kernel-ceph-client-frag-fee21a.md)
 - [CVE-2026-99896: Linux Ceph Client 32-Bit Readdir Overflow Enables Kernel Out-of-Bounds Writes](high/cve-2026-99896-linux-ceph-client-32-bit-readdir-overflow-enables-9e4446.md)
+- [CVE-2026-99902: Out-of-Bounds Read in Linux Kernel libceph via ceph_redirect_decode](high/cve-2026-99902-out-of-bounds-read-in-linux-kernel-libceph-via-ce-7e61ad.md)
 - [CVE-2026-99904: Linux Ceph Client Longname Buffer Overflow in ceph_fname_to_usr()](high/cve-2026-99904-linux-ceph-client-longname-buffer-overflow-in-cep-3aa2c4.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
 - [CVE-2026-99982: GPU Reset Race in AMD KFD Driver Allows Stale-Translation Use-After-Free on MI300X](high/cve-2026-99982-gpu-reset-race-in-amd-kfd-driver-allows-stale-tra-67bc41.md)
