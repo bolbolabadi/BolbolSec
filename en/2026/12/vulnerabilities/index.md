@@ -1584,6 +1584,7 @@ Vulnerabilities
 - [CVE-2026-85273: Braintrust Library Leaked Inline API Keys Into Tracing Telemetry](high/cve-2026-85273-braintrust-library-leaked-inline-api-keys-into-tr-b97209.md)
 - [CVE-2026-85710: Cache-Key Collision in middleware-if-unless Enables Authentication Bypass](high/cve-2026-85710-cache-key-collision-in-middleware-if-unless-enabl-3f717f.md)
 - [CVE-2026-85937: Use-After-Free Vulnerability in Microsoft Windows Maps Enables Local Privilege Escalation](high/cve-2026-85937-use-after-free-vulnerability-in-microsoft-windows-8f9c22.md)
+- [CVE-2026-85944: Windows Maps Use-After-Free Enables Local Privilege Escalation](high/cve-2026-85944-windows-maps-use-after-free-enables-local-privile-6cf8b5.md)
 - [CVE-2026-87489: V8 Memory Corruption in Google Chrome](high/cve-2026-87489-v8-memory-corruption-in-google-chrome-b45d41.md)
 - [CVE-2026-87536: Use-After-Free in Chrome V8 Enables Sandbox-Level Code Execution](high/cve-2026-87536-use-after-free-in-chrome-v8-enables-sandbox-level-7dc033.md)
 - [CVE-2026-87587: High-Severity V8 Use-After-Free Flaw Exploitable Through Crafted HTML in Google Chrome](high/cve-2026-87587-high-severity-v8-use-after-free-flaw-exploitable--e6be68.md)
