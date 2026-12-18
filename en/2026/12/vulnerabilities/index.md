@@ -1701,6 +1701,7 @@ Vulnerabilities
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
 - [CVE-2026-47805: Path Traversal Enables Cache Token Tampering and Arbitrary Directory Deletion](high/cve-2026-47805-path-traversal-enables-cache-token-tampering-and--657265.md)
 - [CVE-2026-47808: Salt master wheel.key.gen_keys enables arbitrary RSA key file writes](high/cve-2026-47808-salt-master-wheel-key-gen-keys-enables-arbitrary--6d854c.md)
+- [CVE-2026-47811: Case-Sensitive Filter in Salt salt-ssh Lets Authorized eauth Users Run Code on the Salt Master](high/cve-2026-47811-case-sensitive-filter-in-salt-salt-ssh-lets-autho-dec092.md)
 - [CVE-2026-47817: VMware SALT Queue Flaw Enables Privilege Escalation](high/cve-2026-47817-vmware-salt-queue-flaw-enables-privilege-escalati-1bf5f9.md)
 - [CVE-2026-47820: Pre-Authentication Memory Exhaustion in VMware SALT](high/cve-2026-47820-pre-authentication-memory-exhaustion-in-vmware-sa-cc0315.md)
 - [CVE-2026-47824: VMware SALT auth.del_token Path Traversal Enables Arbitrary File Deletion](high/cve-2026-47824-vmware-salt-auth-del-token-path-traversal-enables-adb0e5.md)
