@@ -628,6 +628,7 @@
 - [CVE-2026-133998؛ تزریق کد هنگام بارگذاری مدل LlamaIndex در MLflow](high/cve-2026-133998-llamaindex-mlflow-fc5a04.md)
 - [CVE-2026-134000: تزریق کد در MLflow Spark و خطر اجرای کد از راه دور](high/cve-2026-134000-mlflow-spark-70ba8a.md)
 - [CVE-2026-134001: تزریق کد در keras_module پروژه‌ی MLflow هنگام بارگذاری مدل‌های TensorFlow](high/cve-2026-134001-keras-module-mlflow-tensorflow-110f0b.md)
+- [CVE-2026-134002؛ تزریق کد هنگام بارگذاری مدل TensorFlow در MLflow](high/cve-2026-134002-tensorflow-mlflow-4ad15b.md)
 - [CVE-2026-134008؛ اجرای کد از راه دور هنگام پردازش فایل XPM در GIMP](high/cve-2026-134008-xpm-gimp-51c4bf.md)
 - [CVE-2026-134071: آسیب‌پذیری تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134071-sql-microsoft-sql-server-6eccd3.md)
 - [CVE-2026-134071: آسیب‌پذیری تزریق SQL در Microsoft SQL Server](high/cve-2026-134071-sql-microsoft-sql-server-e2c6df.md)
