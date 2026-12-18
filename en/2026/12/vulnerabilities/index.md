@@ -1118,6 +1118,7 @@ Vulnerabilities
 - [CVE-2026-142190: SQL Injection in Knex enu() Column Method Threatens Schema Operations](high/cve-2026-142190-sql-injection-in-knex-enu-column-method-threaten-89bc7d.md)
 - [CVE-2026-142192: SQL Injection in Knex Oracle Dialect Enables Arbitrary PL/SQL Execution](high/cve-2026-142192-sql-injection-in-knex-oracle-dialect-enables-arb-bb019f.md)
 - [CVE-2026-142198: Uncontrolled Recursion Can Crash NCalc Applications](high/cve-2026-142198-uncontrolled-recursion-can-crash-ncalc-applicati-100e24.md)
+- [CVE-2026-142202: Path Traversal in PHPOffice PHPWord Enables Arbitrary File Read and Deletion](high/cve-2026-142202-path-traversal-in-phpoffice-phpword-enables-arbi-324c21.md)
 - [CVE-2026-142320: Missing Authentication in Palmr s3StorageRoutes Plugin Allows Unauthenticated File Manipulation](high/cve-2026-142320-missing-authentication-in-palmr-s3storageroutes--6e94b5.md)
 - [CVE-2026-142333: Palmr Authorization Bypass Permits Cross-User File Claims](high/cve-2026-142333-palmr-authorization-bypass-permits-cross-user-fi-57cbb6.md)
 - [CVE-2026-142351: OS Command Injection in InHand IR302, IR305, and IR315 Routers](high/cve-2026-142351-os-command-injection-in-inhand-ir302-ir305-and-i-fe8435.md)
