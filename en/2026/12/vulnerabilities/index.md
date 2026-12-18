@@ -2386,6 +2386,7 @@ Vulnerabilities
 - [CVE-2025-25257: Critical Unauthenticated SQL Injection in Fortinet FortiWeb](critical/cve-2025-25257-critical-unauthenticated-sql-injection-in-fortine-05e53f.md)
 - [CVE-2025-47539: Critical Unauthenticated Admin Creation Flaw in WordPress Eventin Plugin](critical/cve-2025-47539-critical-unauthenticated-admin-creation-flaw-in-w-e31d0b.md)
 - [CVE-2025-47812: Critical Wing FTP Server RCE and JooLun-wx SQL Injection](critical/cve-2025-47812-critical-wing-ftp-server-rce-and-joolun-wx-sql-in-c59149.md)
+- [CVE-2026-100051: Critical Out-of-Bounds Read in Linux Kernel RDS Handshake Processing](critical/cve-2026-100051-critical-out-of-bounds-read-in-linux-kernel-rds--516776.md)
 - [CVE-2026-100100: Critical Authentication Bypass in Linux Kernel NVMe over Fabrics Allows Unauthenticated Namespace Access](critical/cve-2026-100100-critical-authentication-bypass-in-linux-kernel-n-34f68f.md)
 - [CVE-2026-100284: Unauthenticated Root Command Injection in Western Digital My Cloud OS 3](critical/cve-2026-100284-unauthenticated-root-command-injection-in-wester-7e0b14.md)
 - [CVE-2026-107439: Path Traversal Vulnerability Disclosed in Hitachi JP1/Integrated Management Managers](critical/cve-2026-107439-path-traversal-vulnerability-disclosed-in-hitach-eac58c.md)
