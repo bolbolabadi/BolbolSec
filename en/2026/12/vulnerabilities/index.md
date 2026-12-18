@@ -741,6 +741,7 @@ Vulnerabilities
 - [CVE-2026-138887: Linux mt76 mt792x SDIO Use-After-Free During Memory Pressure](high/cve-2026-138887-linux-mt76-mt792x-sdio-use-after-free-during-mem-a55274.md)
 - [CVE-2026-138921: Linux Kernel CAAM Driver Patched for RSA Private-Key Double-Free](high/cve-2026-138921-linux-kernel-caam-driver-patched-for-rsa-private-c3f5b0.md)
 - [CVE-2026-138970: Linux MIPS Hugetlb Mapping Misalignment Causes Kernel Corruption](high/cve-2026-138970-linux-mips-hugetlb-mapping-misalignment-causes-k-4719d4.md)
+- [CVE-2026-138991: Linux md RAID Metadata Flaw Can Leak Kernel Memory](high/cve-2026-138991-linux-md-raid-metadata-flaw-can-leak-kernel-memo-d60160.md)
 - [CVE-2026-139042: Linux vicodec FWHT Flaw Enables Kernel Memory Corruption](high/cve-2026-139042-linux-vicodec-fwht-flaw-enables-kernel-memory-co-ea80e6.md)
 - [CVE-2026-139049: Linux Kernel media/hws Race Condition Can Double-Complete Video Buffers and Trigger Kernel Warnings](high/cve-2026-139049-linux-kernel-media-hws-race-condition-can-double-f2ff3d.md)
 - [CVE-2026-139054: Linux rcar-gen4 PCI Driver Flaw Can Corrupt NVMe Data](high/cve-2026-139054-linux-rcar-gen4-pci-driver-flaw-can-corrupt-nvme-0927b6.md)
