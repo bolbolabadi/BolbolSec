@@ -19,6 +19,7 @@ Vulnerabilities
 - [CVE-2026-100034: Linux Kernel Alpha TLB Invalidation Flaw Leaves Stale Translations](high/cve-2026-100034-linux-kernel-alpha-tlb-invalidation-flaw-leaves--6cc4f9.md)
 - [CVE-2026-100037: A Stale-Translation Bug in the Linux Kernel's Alpha TLB Flush Path](high/cve-2026-100037-a-stale-translation-bug-in-the-linux-kernel-s-al-3d0159.md)
 - [CVE-2026-100039: Linux Alpha MMU Context Flaw Risks Cross-Process Memory Access](high/cve-2026-100039-linux-alpha-mmu-context-flaw-risks-cross-process-8b3dca.md)
+- [CVE-2026-100053: High-Severity Race Condition in Linux Kernel ublk Subsystem Threatens Server Lifecycle Integrity](high/cve-2026-100053-high-severity-race-condition-in-linux-kernel-ubl-e46623.md)
 - [CVE-2026-100055: Linux Kernel ublk Race Condition Enables Kernel Crash via Misordered Command Publication and Cancellation](high/cve-2026-100055-linux-kernel-ublk-race-condition-enables-kernel--3201c0.md)
 - [CVE-2026-100098: Linux nvmet ZNS Reports Can Disclose Stale Kernel Memory](high/cve-2026-100098-linux-nvmet-zns-reports-can-disclose-stale-kerne-1c799f.md)
 - [CVE-2026-100099: Linux Kernel NVMe FDP Configuration Log Parser Lacks Bounds Checks](high/cve-2026-100099-linux-kernel-nvme-fdp-configuration-log-parser-l-d30b94.md)
