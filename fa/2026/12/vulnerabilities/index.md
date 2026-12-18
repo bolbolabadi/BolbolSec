@@ -248,6 +248,7 @@
 - [CVE-2026-122953؛ ارتقای امتیازات محلی در Application Virtualization](high/cve-2026-122953-application-virtualization-ac3ade.md)
 - [تحلیل CVE-2026-122970: سرریز بافر مبتنی بر heap در Windows Biometric Service](high/cve-2026-122970-heap-windows-biometric-service-0d95f0.md)
 - [CVE-2026-122973؛ سرریز بافر روی heap در Windows AppX Deployment Service](high/cve-2026-122973-heap-windows-appx-deployment-service-93b88e.md)
+- [CVE-2026-122978؛ ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-122978-windows-hyper-v-27722f.md)
 - [CVE-2026-122981؛ اجرای کد از راه دور در Microsoft Office SharePoint](high/cve-2026-122981-microsoft-office-sharepoint-5757d7.md)
 - [CVE-2026-123399؛ بررسی خطر ارتقای امتیازات محلی در Windows Diagnostic Policy Service](high/cve-2026-123399-windows-diagnostic-policy-service-88f20b.md)
 - [CVE-2026-123422؛ جعل طبقه‌بندی اطلاعات در DCS for Windows](high/cve-2026-123422-dcs-for-windows-3f54e4.md)
