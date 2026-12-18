@@ -1417,6 +1417,7 @@ Vulnerabilities
 - [CVE-2026-149133: Memory-Lifetime Flaw in Fortinet FortiOS 8.0 Enables Remote Denial of Service](high/cve-2026-149133-memory-lifetime-flaw-in-fortinet-fortios-8-0-ena-9cf242.md)
 - [CVE-2026-149135: Unauthenticated DoS Flaw Hits FortiManager and FortiAnalyzer](high/cve-2026-149135-unauthenticated-dos-flaw-hits-fortimanager-and-f-c19378.md)
 - [CVE-2026-149415: Improper Authorization in n8n Chroma Vector Store Node Exposes Host Chroma Cloud Account](high/cve-2026-149415-improper-authorization-in-n8n-chroma-vector-stor-67f321.md)
+- [CVE-2026-149451: NocoDB Cross-Tenant Attachment Disclosure and Deletion Vulnerability](high/cve-2026-149451-nocodb-cross-tenant-attachment-disclosure-and-de-0bbdd7.md)
 - [CVE-2026-149463: NocoDB Nested Link Endpoints Can Expose Restricted Data](high/cve-2026-149463-nocodb-nested-link-endpoints-can-expose-restrict-a80c75.md)
 - [CVE-2026-149467: Path Traversal in Grav CMS API Plugin Enables Permission-Protected Page Overwrites](high/cve-2026-149467-path-traversal-in-grav-cms-api-plugin-enables-pe-df5513.md)
 - [CVE-2026-149480: Code Injection in markdown-exec Documentation Builds](high/cve-2026-149480-code-injection-in-markdown-exec-documentation-bu-625bfc.md)
