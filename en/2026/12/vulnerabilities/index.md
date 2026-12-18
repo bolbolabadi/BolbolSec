@@ -829,6 +829,7 @@ Vulnerabilities
 - [CVE-2026-139149: Linux NVMe-oF RDMA Queue-Binding Flaw Enables Resource Exhaustion](high/cve-2026-139149-linux-nvme-of-rdma-queue-binding-flaw-enables-re-50e314.md)
 - [CVE-2026-139326: Linux Kernel BPF Devmap Egress XDP Mis-Releases Page-Pool Fragments](high/cve-2026-139326-linux-kernel-bpf-devmap-egress-xdp-mis-releases--40d33e.md)
 - [CVE-2026-139339: Linux Panthor GPU Driver Flaw Leaves Stale Page Tables Active](high/cve-2026-139339-linux-panthor-gpu-driver-flaw-leaves-stale-page--fd7edc.md)
+- [CVE-2026-139348: Linux Kernel net/smc Use-After-Free Enables Kernel Memory Corruption](high/cve-2026-139348-linux-kernel-net-smc-use-after-free-enables-kern-3eeca1.md)
 - [CVE-2026-139354: Out-of-Bounds Read in Linux Kernel RDMA/rxe (Soft-RoCE) Driver](high/cve-2026-139354-out-of-bounds-read-in-linux-kernel-rdma-rxe-soft-675520.md)
 - [CVE-2026-139357: Linux RDMA/rxe ODP Flaw Enables Out-of-Bounds Kernel Access](high/cve-2026-139357-linux-rdma-rxe-odp-flaw-enables-out-of-bounds-ke-34dd58.md)
 - [CVE-2026-139359: Linux kernel RDMA/rxe use-after-free lets unprivileged users corrupt kernel memory via QP destruction](high/cve-2026-139359-linux-kernel-rdma-rxe-use-after-free-lets-unpriv-a3804b.md)
