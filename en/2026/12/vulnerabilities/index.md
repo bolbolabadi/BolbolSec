@@ -1522,6 +1522,7 @@ Vulnerabilities
 - [CVE-2026-58860: Heap Out-of-Bounds Write in MediaBuffer Enables Local Privilege Escalation](high/cve-2026-58860-heap-out-of-bounds-write-in-mediabuffer-enables-l-2d692a.md)
 - [CVE-2026-58864: Missing Permission Checks Enable Local Privilege Escalation](high/cve-2026-58864-missing-permission-checks-enable-local-privilege--4eb4e7.md)
 - [CVE-2026-58887: Local Privilege Escalation via DataLeakPrevention Permission-Bypass Logic Error](high/cve-2026-58887-local-privilege-escalation-via-dataleakprevention-05e301.md)
+- [CVE-2026-58889: Missing Bounds Check in Android 17.0 Enables Local Privilege Escalation](high/cve-2026-58889-missing-bounds-check-in-android-17-0-enables-loca-26b481.md)
 - [CVE-2026-58931: Silent Confused Deputy in Android MmsProvider Lets Local Attackers Tamper with MMS Data](high/cve-2026-58931-silent-confused-deputy-in-android-mmsprovider-let-e5bcf2.md)
 - [CVE-2026-58932: Confused-Deputy Permission Bypass in WifiServiceImpl.java — A Local Privilege-Escalation Risk Worth Watching](high/cve-2026-58932-confused-deputy-permission-bypass-in-wifiservicei-a67dac.md)
 - [CVE-2026-58940: High-Severity Out-of-Bounds Write Enables Local Privilege Escalation](high/cve-2026-58940-high-severity-out-of-bounds-write-enables-local-p-720a35.md)
