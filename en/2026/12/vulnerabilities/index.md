@@ -2575,6 +2575,7 @@ Vulnerabilities
 - [CVE-2026-147890: Use-After-Free in Google Chrome USB Component Enables Out-of-Sandbox Code Execution](critical/cve-2026-147890-use-after-free-in-google-chrome-usb-component-en-24edca.md)
 - [CVE-2026-147896: Use-After-Free in Google Chrome Media Enables Remote Sandbox Escape](critical/cve-2026-147896-use-after-free-in-google-chrome-media-enables-re-b60a9d.md)
 - [CVE-2026-147929: Chrome Printing-Path Flaw on Windows Could Enable Sandbox Escape](critical/cve-2026-147929-chrome-printing-path-flaw-on-windows-could-enabl-65668a.md)
+- [CVE-2026-147939: Remote Code Execution Outside the Chrome Sandbox](critical/cve-2026-147939-remote-code-execution-outside-the-chrome-sandbox-427365.md)
 - [CVE-2026-147941: Critical ANGLE Out-of-Bounds Write Patched in Google Chrome 159.0.8154.58](critical/cve-2026-147941-critical-angle-out-of-bounds-write-patched-in-go-781ddd.md)
 - [CVE-2026-147945: Chrome ANGLE Sandbox Escape via Crafted HTML — Patch Now](critical/cve-2026-147945-chrome-angle-sandbox-escape-via-crafted-html-pat-0653de.md)
 - [CVE-2026-147950: Use-After-Free in Google Chrome Extensions Enables Sandbox Escape](critical/cve-2026-147950-use-after-free-in-google-chrome-extensions-enabl-495096.md)
