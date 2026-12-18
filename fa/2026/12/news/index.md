@@ -495,4 +495,5 @@
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [نفوذ خودکار به ۸۱ سرور دولتی آمریکا با بهره‌برداری از NemesIIS](critical/nemesiis-a58b08.md)
 - [نفوذ به ۸۱ سرور دولتی آمریکا در کمتر از ۱۳ ساعت؛ بهره‌برداری از آسیب‌پذیری NemesIIS با کمک هوش مصنوعی](critical/nemesiis-d9f27b.md)
+- [افشای گسترده داده بیماران NHS Dumfries and Galloway پس از نفوذ با حساب معتبر](critical/nhs-dumfries-and-galloway-b55b23.md)
 - [بررسی خانواده آسیب‌پذیری‌های websocket-driver در Faye؛ از تکرار پیام تا انکار سرویس](critical/websocket-driver-faye-ffbb24.md)
