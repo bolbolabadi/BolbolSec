@@ -2335,6 +2335,7 @@
 - [تحلیل آسیب‌پذیری CVE-2026-138540 در Gravity Wiz GP Populate Anything](critical/cve-2026-138540-gravity-wiz-gp-populate-anything-912d29.md)
 - [CVE-2026-138871: اعتبارسنجی ضعیف موقعیت پوشه در nilfs2 هسته لینوکس و خطر افشای حافظه](critical/cve-2026-138871-nilfs2-768906.md)
 - [آسیب‌پذیری رقابتی در هسته لینوکس (CVE-2026-139120): وقتی بازنشانی NVMe با اسکن namespace هم‌زمان می‌شود](critical/cve-2026-139120-nvme-namespace-2b528d.md)
+- [CVE-2026-139768؛ سرریز بافر پشته در زیرسیستم DLM هسته لینوکس](critical/cve-2026-139768-dlm-1983ee.md)
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [CVE-2026-140097؛ اجرای کد از راه دور در سرور توسعه Vite](critical/cve-2026-140097-vite-3242d1.md)
