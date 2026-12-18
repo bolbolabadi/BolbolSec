@@ -1499,6 +1499,7 @@ Vulnerabilities
 - [CVE-2026-150505: Cockpit CMS Unrestricted File Upload Enables Authenticated Code Execution](high/cve-2026-150505-cockpit-cms-unrestricted-file-upload-enables-aut-16e78a.md)
 - [CVE-2026-150602: Malicious `.npmrc` Files Can Hijack nvm Operations in Untrusted Project Directories](high/cve-2026-150602-malicious-npmrc-files-can-hijack-nvm-operations--b09ccd.md)
 - [CVE-2026-150603: nvm Archive Substitution Race Allows Malicious Node.js Runtime Installation](high/cve-2026-150603-nvm-archive-substitution-race-allows-malicious-n-adecae.md)
+- [CVE-2026-150608: nvm Installer Allows Local Git Source Substitution](high/cve-2026-150608-nvm-installer-allows-local-git-source-substituti-4844b6.md)
 - [CVE-2026-150674: better-auth emailOTP Flaw Enables Password-Reset Account Takeover](high/cve-2026-150674-better-auth-emailotp-flaw-enables-password-reset-6d4a47.md)
 - [CVE-2026-150717: Public Exploit Targets PureVPN's macOS HelperTool Authentication Gap (CVSS 7.8)](high/cve-2026-150717-public-exploit-targets-purevpn-s-macos-helpertoo-7a6417.md)
 - [CVE-2026-150783: Publicly Exploitable SQL Injection in Laundry Management System 1.0](high/cve-2026-150783-publicly-exploitable-sql-injection-in-laundry-ma-d5ec7c.md)
