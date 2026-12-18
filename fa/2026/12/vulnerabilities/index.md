@@ -1306,6 +1306,7 @@
 - [CVE-2026-144359: پیمایش نسبی مسیر در Visual Studio و خطر ارتقای محلی سطح دسترسی](high/cve-2026-144359-visual-studio-00f53c.md)
 - [CVE-2026-144360؛ Double Free در Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-144360-double-free-visual-studio-820cdb.md)
 - [CVE-2026-144361؛ بررسی آسیب‌پذیری استفاده پس از آزادسازی در Microsoft Visual Studio](high/cve-2026-144361-microsoft-visual-studio-c2c6be.md)
+- [CVE-2026-144362: سرریز بافر در Visual Studio و خطر اجرای کد از راه دور](high/cve-2026-144362-visual-studio-fdf656.md)
 - [CVE-2026-144363: سرریز بافر هیپ در VBScript مایکروسافت و راه‌های کاهش ریسک](high/cve-2026-144363-vbscript-832193.md)
 - [CVE-2026-144367: آسیب‌پذیری سرریز بافر در Hyper-V مایکروسافت و خطر ارتقای امتیازات محلی](high/cve-2026-144367-hyper-v-b8b0e6.md)
 - [CVE-2026-144368: نقص Use After Free در Windows Hyper-V مایکروسافت](high/cve-2026-144368-use-after-free-windows-hyper-v-95f4c5.md)
