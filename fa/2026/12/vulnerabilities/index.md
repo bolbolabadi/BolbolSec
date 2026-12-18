@@ -403,6 +403,7 @@
 - [CVE-2026-128303: رقابت TOCTOU در Windows Common Log File System Driver](high/cve-2026-128303-toctou-windows-common-log-file-system-driver-1b041e.md)
 - [CVE-2026-128304؛ خطر اجرای کد از راه دور در Windows Fax and Scan Service](high/cve-2026-128304-windows-fax-and-scan-service-2938cd.md)
 - [CVE-2026-128307؛ بررسی سرریز بافر در Windows Distributed File System](high/cve-2026-128307-windows-distributed-file-system-a443cb.md)
+- [آسیب‌پذیری CVE-2026-128319 در Windows Failover Cluster؛ ارتقای امتیازات محلی با نیاز به دسترسی اولیه](high/cve-2026-128319-windows-failover-cluster-895fab.md)
 - [CVE-2026-128967؛ خطر اشتراک کش احراز هویت LDAP در Kong](high/cve-2026-128967-ldap-kong-997452.md)
 - [CVE-2026-129191؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-129191-microsoft-office-word-820ff9.md)
 - [آسیب‌پذیری CVE-2026-129197 در Windows Hyper-V؛ اجرای کد محلی برای مهاجم مجاز](high/cve-2026-129197-windows-hyper-v-bb1043.md)
