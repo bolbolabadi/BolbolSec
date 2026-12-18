@@ -939,6 +939,7 @@
 - [CVE-2026-141580؛ اشاره‌گر نامعتبر در Microsoft Graphics Component](high/cve-2026-141580-microsoft-graphics-component-f0c9c8.md)
 - [CVE-2026-141581؛ سرریز بافر heap در Microsoft Office Outlook با امکان اجرای کد از راه دور](high/cve-2026-141581-heap-microsoft-office-outlook-cb9a7e.md)
 - [CVE-2026-141582؛ اجرای کد از راه دور با باز‌کردن فایل Excel](high/cve-2026-141582-excel-96f55f.md)
+- [CVE-2026-141583: سرریز بافر heap در Microsoft Office Outlook با قابلیت اجرای کد از راه دور](high/cve-2026-141583-heap-microsoft-office-outlook-fd24d6.md)
 - [CVE-2026-141584؛ سرریز بافر در Microsoft Graphics Component با اجرای کد محلی](high/cve-2026-141584-microsoft-graphics-component-b9bca9.md)
 - [CVE-2026-141586؛ خطای double free در Microsoft Office Excel با امکان اجرای کد از راه دور](high/cve-2026-141586-double-free-microsoft-office-excel-890a50.md)
 - [CVE-2026-141595؛ محاصره CPU در libexpat با XML حاوی DTD داخلی](high/cve-2026-141595-cpu-libexpat-xml-dtd-9da46a.md)
