@@ -864,6 +864,7 @@ Vulnerabilities
 - [CVE-2026-138620: grub2 Graphical Menu Rendering Flaw Enables Boot-Time Code Execution](high/cve-2026-138620-grub2-graphical-menu-rendering-flaw-enables-boot-badfeb.md)
 - [CVE-2026-138707: Missing Authorization in JoomHelpdesk Huru Importer](high/cve-2026-138707-missing-authorization-in-joomhelpdesk-huru-impor-5db7fd.md)
 - [CVE-2026-138724 Enables Local Privilege Escalation in WatchGuard Endpoint Security](high/cve-2026-138724-enables-local-privilege-escalation-in-watchguard-a46079.md)
+- [CVE-2026-138781: Out-of-Bounds Read in GIMP's file-psd Plugin Exposes PSD Importers](high/cve-2026-138781-out-of-bounds-read-in-gimp-s-file-psd-plugin-exp-2ccb0e.md)
 - [CVE-2026-138813: Linux Kernel nvmet Memory Leak Enables Denial of Service via Out-of-Range NVMe Requests](high/cve-2026-138813-linux-kernel-nvmet-memory-leak-enables-denial-of-0657c5.md)
 - [CVE-2026-138814: Linux Kernel NVMe Authentication Bypass Enables Bidirectional DH-HMAC-CHAP Downgrade](high/cve-2026-138814-linux-kernel-nvme-authentication-bypass-enables--acce1f.md)
 - [CVE-2026-138821: Linux sh_mobile_lcdc NULL Pointer Dereference Can Disrupt Framebuffer Devices](high/cve-2026-138821-linux-sh-mobile-lcdc-null-pointer-dereference-ca-7a4f3e.md)
