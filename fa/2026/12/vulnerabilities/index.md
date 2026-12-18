@@ -2410,6 +2410,7 @@
 - [آسیب‌پذیری CVE-2026-115689 در Apache Camel Netty HTTP؛ وقتی پیکربندی اشتراکی، احراز هویت را دور می‌زند](critical/cve-2026-115689-apache-camel-netty-http-4a32b6.md)
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
+- [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
 - [CVE-2026-120171؛ دسترسی ناخواسته به SAP Commerce Cloud با شدت بحرانی](critical/cve-2026-120171-sap-commerce-cloud-b62c76.md)
 - [CVE-2026-120665؛ اشکال اعتبارسنجی گواهی در کلاینت‌های ECH کتابخانه OpenSSL](critical/cve-2026-120665-ech-openssl-070b36.md)
 - [CVE-2026-121827: اجرای کد از راه دور در سوکت مدیریتی ZohoCorp ManageEngine Applications Manager](critical/cve-2026-121827-zohocorp-manageengine-applications-manager-0c7e1f.md)
