@@ -28,6 +28,7 @@ Vulnerabilities
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
 - [CVE-2026-105730: Local Privilege Escalation Vulnerability in Windows Subsystem for Linux](high/cve-2026-105730-local-privilege-escalation-vulnerability-in-wind-7bac9e.md)
 - [CVE-2026-106476: Authenticated SSRF in Grafana Amazon Managed Service for Prometheus Plugin](high/cve-2026-106476-authenticated-ssrf-in-grafana-amazon-managed-ser-bd7568.md)
+- [CVE-2026-106477: Credentialed SSRF in the Azure Monitor Managed Service for Prometheus Plugin](high/cve-2026-106477-credentialed-ssrf-in-the-azure-monitor-managed-s-688738.md)
 - [CVE-2026-106480: Unintended Proxy in Dynatrace Grafana Plugin Lets Query Users Read Beyond Their Role (CVSS 7.7)](high/cve-2026-106480-unintended-proxy-in-dynatrace-grafana-plugin-let-81ad28.md)
 - [CVE-2026-106481: Wavefront Plugin Resource Proxy Exposes Arbitrary GET Requests to Configured Instance](high/cve-2026-106481-wavefront-plugin-resource-proxy-exposes-arbitrar-1aa297.md)
 - [CVE-2026-107485: Apache Camel Management Endpoints Can Bypass Intended HTTP Restrictions](high/cve-2026-107485-apache-camel-management-endpoints-can-bypass-int-c26ca4.md)
