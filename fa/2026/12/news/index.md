@@ -483,6 +483,7 @@
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
 - [شبکه باج‌افزار Qilin؛ از سرقت داده تا رمزگذاری زیرساخت مجازی‌سازی](informational/qilin-4cac36.md)
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
+- [زنجیره اکسپلویت Relapse برای PlayStation 5؛ از خرابی حافظه WebKit تا کنترل هسته](informational/relapse-playstation-5-webkit-877bae.md)
 - [Romacs و آینده ویرایشگر‌های هوشمند؛ عملکرد بالا با سطح حمله‌ای قابل‌توجه](informational/romacs-871b27.md)
 - [کلاستر «ronin» در فهرست اکسپلویت‌ها: معرفی یک جعبه‌ابزار امنیتی، نه گزارش یک آسیب‌پذیری](informational/ronin-fc0d92.md)
 - [شایعه شکست RSA-2048؛ پژوهش نظری Anthropic و ریسک ارتباطات امنیتی](informational/rsa-2048-anthropic-180d73.md)
