@@ -2707,6 +2707,7 @@
 - [CVE-2026-147890؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-147890-sandbox-google-chrome-d85ece.md)
 - [CVE-2026-147896؛ اجرای کد خارج از سندباکس در Google Chrome](critical/cve-2026-147896-google-chrome-7685b0.md)
 - [CVE-2026-147897؛ اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-147897-google-chrome-53fe3f.md)
+- [CVE-2026-147911؛ آسیب‌پذیری «استفاده پس از آزادسازی» در DNS کروم](critical/cve-2026-147911-dns-b5b005.md)
 - [CVE-2026-147929: فرار از sandbox در مسیر چاپ Google Chrome روی ویندوز](critical/cve-2026-147929-sandbox-google-chrome-49b4e8.md)
 - [CVE-2026-147939: آسیب‌پذیری Use after free در Chromoting مرورگر Google Chrome](critical/cve-2026-147939-use-after-free-chromoting-google-chrome-5e785a.md)
 - [CVE-2026-147941؛ نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-147941-angle-google-chrome-88c2b6.md)
