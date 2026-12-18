@@ -1364,6 +1364,7 @@ Vulnerabilities
 - [CVE-2026-145364: Istio Ambient Mesh Policy Flaw Can Permit Plaintext Traffic](high/cve-2026-145364-istio-ambient-mesh-policy-flaw-can-permit-plaint-48043d.md)
 - [CVE-2026-145366: Istio External Signer Flaw Enables Cross-Namespace Identity Injection](high/cve-2026-145366-istio-external-signer-flaw-enables-cross-namespa-0589fb.md)
 - [CVE-2026-145367: Istio Ambient Mode Waypoint Configuration Can Trigger istiod Crash Looping](high/cve-2026-145367-istio-ambient-mode-waypoint-configuration-can-tr-fe8a01.md)
+- [CVE-2026-145368: Crafted xDS NACK Can Crash Istio istiod](high/cve-2026-145368-crafted-xds-nack-can-crash-istio-istiod-0bc1d7.md)
 - [CVE-2026-145370: Istio JWKS Resolver Vulnerability Enables Control-Plane Denial-of-Service](high/cve-2026-145370-istio-jwks-resolver-vulnerability-enables-contro-714b90.md)
 - [CVE-2026-145371: Namespace-Scoped Istio Crash-Loop in Ambient Mode](high/cve-2026-145371-namespace-scoped-istio-crash-loop-in-ambient-mod-af3f32.md)
 - [CVE-2026-145372: Namespace-Scoped Triggers Can Crash Istio istiod](high/cve-2026-145372-namespace-scoped-triggers-can-crash-istio-istiod-d92180.md)
