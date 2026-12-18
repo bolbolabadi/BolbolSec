@@ -1159,6 +1159,7 @@
 - [CVE-2026-142961؛ اشتراک وضعیت نادرست در درایور‌های حسگر HID لینوکس](high/cve-2026-142961-hid-e5cf72.md)
 - [CVE-2026-142967؛ اشکال use-after-free در درایور USB سریال io_edgeport کرنل لینوکس](high/cve-2026-142967-use-after-free-usb-io-edgeport-0c4865.md)
 - [CVE-2026-142992؛ نقص چرخه عمر در درایور USB سریال oti6858 هسته لینوکس](high/cve-2026-142992-usb-oti6858-15b34a.md)
+- [CVE-2026-143004؛ سرریز بافر در مسیر MEI هسته Linux](high/cve-2026-143004-mei-linux-ed4f4a.md)
 - [CVE-2026-143009؛ نوشتن خارج از محدوده در flip buffer کنسول مجازی Linux kernel](high/cve-2026-143009-flip-buffer-linux-kernel-321093.md)
 - [CVE-2026-143013: دور زدن یکپارچگی داده در dm-integrity کرنل Linux با راه‌اندازی دوباره بازمحاسبه](high/cve-2026-143013-dm-integrity-linux-2d125f.md)
 - [CVE-2026-143023؛ خطای writeback در dm persistent data هسته لینوکس](high/cve-2026-143023-writeback-dm-persistent-data-94142d.md)
