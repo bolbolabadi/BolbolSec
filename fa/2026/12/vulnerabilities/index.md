@@ -1488,6 +1488,7 @@
 - [CVE-2026-99835: نقص حساب‌داری حافظه در هسته لینوکس و خطر آزادسازی زودهنگام سوکت packet](high/cve-2026-99835-packet-e144a1.md)
 - [CVE-2026-99837؛ بررسی double free در AppArmor هسته لینوکس](high/cve-2026-99837-double-free-apparmor-f7bfa3.md)
 - [CVE-2026-99852؛ اشکال مسیر خطای nvmet در هسته لینوکس](high/cve-2026-99852-nvmet-a3f02b.md)
+- [CVE-2026-99854 — اشاره به حافظه آزاد‌شده در nvmet-fc هسته Linux](high/cve-2026-99854-nvmet-fc-linux-d25a79.md)
 - [CVE-2026-99861؛ کنترل کران نادرست در درایور ntfs3 هسته Linux](high/cve-2026-99861-ntfs3-linux-87a88f.md)
 - [CVE-2026-99863: نوشتن خارج از محدوده در fs/ntfs3 هسته لینوکس هنگام mount](high/cve-2026-99863-fs-ntfs3-mount-828f96.md)
 - [CVE-2026-99868؛ خطای شمارش VRAM در تقسیم محدوده‌های SVM](high/cve-2026-99868-vram-svm-971035.md)
