@@ -1253,6 +1253,7 @@
 - [CVE-2026-144360؛ Double Free در Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-144360-double-free-visual-studio-820cdb.md)
 - [CVE-2026-144361؛ بررسی آسیب‌پذیری استفاده پس از آزادسازی در Microsoft Visual Studio](high/cve-2026-144361-microsoft-visual-studio-c2c6be.md)
 - [CVE-2026-144363: سرریز بافر هیپ در VBScript مایکروسافت و راه‌های کاهش ریسک](high/cve-2026-144363-vbscript-832193.md)
+- [CVE-2026-144367: آسیب‌پذیری سرریز بافر در Hyper-V مایکروسافت و خطر ارتقای امتیازات محلی](high/cve-2026-144367-hyper-v-b8b0e6.md)
 - [CVE-2026-144368: نقص Use After Free در Windows Hyper-V مایکروسافت](high/cve-2026-144368-use-after-free-windows-hyper-v-95f4c5.md)
 - [CVE-2026-144369 — اشکال استفاده پس از آزادسازی حافظه در Windows Hyper-V و خطر ارتقای امتیازات](high/cve-2026-144369-windows-hyper-v-41d095.md)
 - [CVE-2026-144370: آسیب‌پذیری race condition در Windows Hyper-V](high/cve-2026-144370-race-condition-windows-hyper-v-112b08.md)
