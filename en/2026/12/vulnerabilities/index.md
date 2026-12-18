@@ -2507,6 +2507,7 @@ Vulnerabilities
 - [CVE-2026-145717: Actively Exploited Critical RCE in F5 BIG-IP APM VDI Profiles](critical/cve-2026-145717-actively-exploited-critical-rce-in-f5-big-ip-apm-440c8f.md)
 - [CVE-2026-145825: Hardcoded Default Root Password in Memphis Through 1.4.4 Enables Unauthenticated Administrative Takeover](critical/cve-2026-145825-hardcoded-default-root-password-in-memphis-throu-e15b5d.md)
 - [CVE-2026-146629: Critical Unauthenticated Privilege Escalation in Nav Menu Manager for WordPress](critical/cve-2026-146629-critical-unauthenticated-privilege-escalation-in-324572.md)
+- [CVE-2026-147030: Critical Use-After-Free Sandbox Escape in Mozilla Networking Cache](critical/cve-2026-147030-critical-use-after-free-sandbox-escape-in-mozill-6d7e25.md)
 - [CVE-2026-147065: Critical Use-After-Free Sandbox Escape in Mozilla Firefox and Thunderbird Places Component](critical/cve-2026-147065-critical-use-after-free-sandbox-escape-in-mozill-9e7410.md)
 - [CVE-2026-147852: Google Chrome FileSystem Flaw Enables Sandbox Escape](critical/cve-2026-147852-google-chrome-filesystem-flaw-enables-sandbox-es-d90394.md)
 - [CVE-2026-147870: Chrome Images Use-After-Free Can Enable Sandbox Escape](critical/cve-2026-147870-chrome-images-use-after-free-can-enable-sandbox--d71415.md)
