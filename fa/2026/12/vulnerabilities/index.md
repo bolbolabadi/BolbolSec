@@ -2770,6 +2770,7 @@
 - [CVE-2026-148083 در Google Chrome؛ آسیب‌پذیری Use-After-Free با امکان اجرای کد خارج از Sandbox](critical/cve-2026-148083-google-chrome-use-after-free-sandbox-e010c8.md)
 - [CVE-2026-148093؛ نوشتن خارج از محدوده در ANGLE و فرار از جعبه‌شنی Google Chrome](critical/cve-2026-148093-angle-google-chrome-e87113.md)
 - [CVE-2026-148106؛ سرریز بافر ANGLE در Google Chrome و خطر اجرای کد خارج از sandbox](critical/cve-2026-148106-angle-google-chrome-sandbox-79927d.md)
+- [CVE-2026-148114؛ اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-148114-google-chrome-9f702d.md)
 - [CVE-2026-148121؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-148121-sandbox-google-chrome-c145a2.md)
 - [CVE-2026-148948؛ کنترل بدون احراز هویت آنتن در iNetVu 7715](critical/cve-2026-148948-inetvu-7715-49d0f0.md)
 - [CVE-2026-149136: آسیب‌پذیری بحرانی احراز هویت نامناسب در FortiAnalyzer و FortiManager](critical/cve-2026-149136-fortianalyzer-fortimanager-aa06f2.md)
