@@ -387,6 +387,7 @@ Vulnerabilities
 - [CVE-2026-125947: Valkey Use-After-Free Enables Host-Level Command Execution](high/cve-2026-125947-valkey-use-after-free-enables-host-level-command-390cfb.md)
 - [CVE-2026-12603: Deeply Nested XML Can Crash JAXB Processing Threads](high/cve-2026-12603-deeply-nested-xml-can-crash-jaxb-processing-threa-eeeb9c.md)
 - [CVE-2026-126126: SQL Injection Flaw in Ivanti IT Service Management Allows Authenticated Attackers to Run Arbitrary SQL](high/cve-2026-126126-sql-injection-flaw-in-ivanti-it-service-manageme-df7d10.md)
+- [CVE-2026-126127: Authenticated SQL Injection in Ivanti IT Service Management Enables Arbitrary SQL Execution](high/cve-2026-126127-authenticated-sql-injection-in-ivanti-it-service-d8054b.md)
 - [CVE-2026-126195: Unsafe Pickle Deserialization in Ray Data's NumpyDatasource Enables Code Execution Without Cluster Credentials](high/cve-2026-126195-unsafe-pickle-deserialization-in-ray-data-s-nump-f3fed7.md)
 - [CVE-2026-126507: Race Condition in Windows Hyper-V Enables Local Code Execution](high/cve-2026-126507-race-condition-in-windows-hyper-v-enables-local--8e7458.md)
 - [CVE-2026-126509: Local Privilege Escalation via Use-After-Free in Windows Update Stack](high/cve-2026-126509-local-privilege-escalation-via-use-after-free-in-deccc7.md)
