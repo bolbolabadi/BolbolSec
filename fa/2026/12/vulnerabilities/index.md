@@ -1225,6 +1225,7 @@
 - [CVE-2026-145347 در repmgr؛ تزریق فرمان سیستم‌عامل هنگام کلون و عضویت مجدد](high/cve-2026-145347-repmgr-a132ce.md)
 - [CVE-2026-145360؛ وقتی حالت Hub در bb-browser محافظت نمی‌شود](high/cve-2026-145360-hub-bb-browser-529380.md)
 - [CVE-2026-145364 در Istio؛ احتمال عبور ترافیک plaintext از مسیر‌های mTLS](high/cve-2026-145364-istio-plaintext-mtls-e492b3.md)
+- [CVE-2026-145366؛ جعل هویت گواهی در Istio هنگام استفاده از امضا‌کننده خارجی](high/cve-2026-145366-istio-a55e72.md)
 - [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
 - [CVE-2026-145368؛ پیام NACK مخرب می‌تواند کنترل‌پلن Istio را از کار بیندازد](high/cve-2026-145368-nack-istio-ee72a3.md)
 - [آسیب‌پذیری CVE-2026-145371 در Istio: یک ServiceEntry ساده، کنترل‌پلن را از کار می‌اندازد](high/cve-2026-145371-istio-serviceentry-7a3b0f.md)
