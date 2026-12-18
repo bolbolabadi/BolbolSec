@@ -1085,6 +1085,7 @@
 - [CVE-2026-142672؛ آسیب‌پذیری آزادسازی پس از استفاده در Windows NetBIOS](high/cve-2026-142672-windows-netbios-0235a6.md)
 - [CVE-2026-142674؛ خطر ارتقای امتیازات محلی در Application Virtualization مایکروسافت](high/cve-2026-142674-application-virtualization-bb8685.md)
 - [CVE-2026-142675: خطای Use after free در Windows Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-142675-use-after-free-windows-kernel-c93e5d.md)
+- [CVE-2026-142676؛ بررسی ارتقای امتیازات محلی در Windows Bind Filter Driver](high/cve-2026-142676-windows-bind-filter-driver-d87a14.md)
 - [CVE-2026-142679: سرریز بافر مبتنی بر heap در Windows Print Spooler Components](high/cve-2026-142679-heap-windows-print-spooler-components-c32405.md)
 - [CVE-2026-142681: آسیب‌پذیری «استفاده پس از آزادسازی» در سرویس چاپگر ویندوز مایکروسافت](high/cve-2026-142681-8dbe86.md)
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
