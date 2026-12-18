@@ -1069,6 +1069,7 @@
 - [CVE-2026-142731: آسیب‌پذیری Use After Free در DirectX ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-142731-use-after-free-directx-e9d252.md)
 - [CVE-2026-142740: سرریز بافر heap در Windows Management Instrumentation و خطر ارتقای امتیازات محلی](high/cve-2026-142740-heap-windows-management-instrumentation-bf8095.md)
 - [CVE-2026-142744: آسیب‌پذیری ارجاع به اشاره‌گر نامعتبر در درایور ODBC مایکروسافت SQL Server](high/cve-2026-142744-odbc-sql-server-63e1f3.md)
+- [CVE-2026-142747: نقص استفاده پس از آزادسازی در DNS ویندوز](high/cve-2026-142747-dns-de1221.md)
 - [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
 - [CVE-2026-142750؛ ارتقای امتیازات محلی در Microsoft Visual Studio با CVSS 7.0](high/cve-2026-142750-microsoft-visual-studio-cvss-7-0-1deec0.md)
 - [CVE-2026-142751: آسیب‌پذیری Use After Free در Microsoft Visual Studio](high/cve-2026-142751-use-after-free-microsoft-visual-studio-60d37d.md)
