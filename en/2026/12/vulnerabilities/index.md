@@ -30,6 +30,7 @@ Vulnerabilities
 - [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
 - [CVE-2026-102498: FreeIPA VLV ACI Flaw Could Enable Unauthenticated Administrator Takeover](high/cve-2026-102498-freeipa-vlv-aci-flaw-could-enable-unauthenticate-0a35dc.md)
 - [CVE-2026-103566: Windows Hyper-V Stack Overflow Enables Local Privilege Escalation](high/cve-2026-103566-windows-hyper-v-stack-overflow-enables-local-pri-6ab4f7.md)
+- [CVE-2026-104017: A Six-Byte Protobuf Message Can Force a 2 GB Allocation in Jackson Dataformat Protobuf](high/cve-2026-104017-a-six-byte-protobuf-message-can-force-a-2-gb-all-095d65.md)
 - [CVE-2026-104156: Android Bluetooth Bonding Can Bypass User Consent](high/cve-2026-104156-android-bluetooth-bonding-can-bypass-user-consen-977c9a.md)
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
 - [CVE-2026-105555: Integer Underflow in Windows Maps Opens a Local Privilege-Escalation Path](high/cve-2026-105555-integer-underflow-in-windows-maps-opens-a-local--dce32e.md)
