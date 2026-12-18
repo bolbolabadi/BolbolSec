@@ -762,6 +762,7 @@
 - [CVE-2026-137957 — آسیب‌پذیری path traversal در n8n که credential ذخیره‌شده را به خطر می‌اندازد](high/cve-2026-137957-path-traversal-n8n-credential-7a53df.md)
 - [CVE-2026-137959 در n8n: سطوح دسترسی ناکافی و سوءاستفاده از اعتبارنامه‌ها](high/cve-2026-137959-n8n-218e3b.md)
 - [CVE-2026-137977؛ اجرای کد آسیب‌پذیر در Nmap هنگام پاسخ DNS جعلی](high/cve-2026-137977-nmap-dns-7f4f0f.md)
+- [CVE-2026-137978؛ آسیب‌پذیری استفاده پس از آزادسازی در Nmap](high/cve-2026-137978-nmap-54e013.md)
 - [CVE-2026-137992 در libexpat؛ خطر انکار سرویس با اعلان‌های ATTLIST تکراری](high/cve-2026-137992-libexpat-attlist-393241.md)
 - [CVE-2026-138017؛ تزریق کد در Adobe Acrobat Reader و خطر اجرای کد هنگام باز کردن فایل مخرب](high/cve-2026-138017-adobe-acrobat-reader-98f8a5.md)
 - [CVE-2026-138022: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-138022-adobe-acrobat-reader-3e21d2.md)
