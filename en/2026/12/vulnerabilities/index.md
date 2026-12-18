@@ -2255,6 +2255,7 @@ Vulnerabilities
 - [Jenkins Git client Plugin exposes repository credentials during Git LFS pulls — CVE-2026-148491](medium/jenkins-git-client-plugin-exposes-repository-credentials-during--b9485e.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
+- [Oracle VirtualBox 7.2.24 Lands as Security Maintenance Release — What Administrators Should Do Now](medium/oracle-virtualbox-7-2-24-lands-as-security-maintenance-release-w-778674.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
 - [Rclone B2 Backend Leaked Account Tokens Through Redirects Until 1.75.2](medium/rclone-b2-backend-leaked-account-tokens-through-redirects-until--f248b6.md)
