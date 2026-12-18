@@ -1502,6 +1502,7 @@ Vulnerabilities
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
 - [CVE-2026-81143: Missing Authentication Flaw in Dell Secure Connect Gateway Virtual Edition Lets Local Users Reach Remote Execution](high/cve-2026-81143-missing-authentication-flaw-in-dell-secure-connec-2991d4.md)
 - [CVE-2026-81966: Race Condition in Windows Standards-Based Storage Management Service Enables Local Privilege Escalation](high/cve-2026-81966-race-condition-in-windows-standards-based-storage-3ec30e.md)
+- [CVE-2026-81967: Heap-Based Buffer Overflow in Windows Standards-Based Storage Management Service Enables Local Privilege Escalation](high/cve-2026-81967-heap-based-buffer-overflow-in-windows-standards-b-cd3ace.md)
 - [CVE-2026-81968: Use-After-Free in Windows Standards-Based Storage Management Service Enables Local Privilege Escalation](high/cve-2026-81968-use-after-free-in-windows-standards-based-storage-50b684.md)
 - [CVE-2026-81970: Windows Maps Use-After-Free Enables Local Privilege Elevation](high/cve-2026-81970-windows-maps-use-after-free-enables-local-privile-28d9fa.md)
 - [CVE-2026-82687: Single-Packet MMS Parsing Crash Can Blind Traffic Sensors](high/cve-2026-82687-single-packet-mms-parsing-crash-can-blind-traffic-c0057b.md)
