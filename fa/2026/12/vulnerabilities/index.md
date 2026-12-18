@@ -1371,6 +1371,7 @@
 - [CVE-2026-28601؛ خطای منطقی اعلان‌ها در google android و خطر ارتقای امتیازات محلی](high/cve-2026-28601-google-android-9e55bc.md)
 - [CVE-2026-28629؛ دور زدن مجوز در Android 17.0 و افزایش سطح دسترسی](high/cve-2026-28629-android-17-0-f94ed7.md)
 - [CVE-2026-28670: بررسی دور زدن مجوز و ارتقای امتیازات محلی](high/cve-2026-28670-fc2046.md)
+- [CVE-2026-31431 (Copy Fail): ارتقای امتیازات محلی در Linux Kernel از مسیر algif_aead](high/cve-2026-31431-copy-fail-linux-kernel-algif-aead-34c5b8.md)
 - [CVE-2026-45530؛ بررسی دور زدن سطح دسترسی در ParseManifest](high/cve-2026-45530-parsemanifest-6a08ac.md)
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
 - [CVE-2026-47799؛ نوشتن فایل دلخواه در Salt از مسیر cache](high/cve-2026-47799-salt-cache-ab883a.md)
