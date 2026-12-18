@@ -2672,6 +2672,7 @@
 - [CVE-2026-145700: آسیب‌پذیری سرریز بافر در Microsoft Intune](critical/cve-2026-145700-microsoft-intune-bfcf77.md)
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
 - [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
+- [CVE-2026-147030: فرار از sandbox در Firefox و Thunderbird با یک نقص حیاتی در حافظه](critical/cve-2026-147030-sandbox-firefox-thunderbird-e196be.md)
 - [CVE-2026-147065: فرار از سندباکس در Firefox و Thunderbird منتشر شد](critical/cve-2026-147065-firefox-thunderbird-85afa2.md)
 - [CVE-2026-147068؛ فرار از sandbox در Firefox و Thunderbird با شدت بحرانی](critical/cve-2026-147068-sandbox-firefox-thunderbird-cb8fef.md)
 - [آسیب‌پذیری بحرانی CVE-2026-147577 در FortiAnalyzer و FortiManager؛ اجرای کد بدون احراز هویت](critical/cve-2026-147577-fortianalyzer-fortimanager-621844.md)
