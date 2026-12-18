@@ -263,6 +263,7 @@
 - [CVE-2026-124202؛ بررسی سرریز بافر در Windows Fast FAT Driver](high/cve-2026-124202-windows-fast-fat-driver-184029.md)
 - [CVE-2026-124203: سرریز بافر در Windows Management Instrumentation و خطر ارتقای امتیاز محلی](high/cve-2026-124203-windows-management-instrumentation-2ea6a7.md)
 - [CVE-2026-124208: سرریز بافر مبتنی بر heap در Microsoft Office Excel و اجرای کد از راه دور](high/cve-2026-124208-heap-microsoft-office-excel-5cf96f.md)
+- [CVE-2026-124232؛ تزریق کد در Microsoft Office SharePoint با امکان اجرای کد از راه دور](high/cve-2026-124232-microsoft-office-sharepoint-274c07.md)
 - [CVE-2026-124234؛ سرریز بافر روی heap در Microsoft SQL Server با امکان اجرای کد از راه دور](high/cve-2026-124234-heap-microsoft-sql-server-d8c9da.md)
 - [CVE-2026-124238؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-124238-sql-microsoft-sql-server-07d6f1.md)
 - [CVE-2026-124240؛ اجرای کد از راه دور در Microsoft SQL Server با دسترسی معتبر](high/cve-2026-124240-microsoft-sql-server-413557.md)
