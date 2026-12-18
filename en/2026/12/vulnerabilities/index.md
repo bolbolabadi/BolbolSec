@@ -2736,6 +2736,7 @@ Vulnerabilities
 - [CVE-2026-132575: Critical Remote Code Execution Risk in Microsoft Exchange Server](critical/cve-2026-132575-critical-remote-code-execution-risk-in-microsoft-92275e.md)
 - [CVE-2026-133300: Critical Authorization Flaw in Azure Center for SAP Solutions Enables Remote Code Execution](critical/cve-2026-133300-critical-authorization-flaw-in-azure-center-for--3fff01.md)
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
+- [CVE-2026-133644: Apache Struts HTTP Method Restriction Bypass Exposes Actions to Unauthorized Invocation](critical/cve-2026-133644-apache-struts-http-method-restriction-bypass-exp-75f47e.md)
 - [CVE-2026-133649: Apache Struts 6.9.0 Incorrect Authorization Bypass](critical/cve-2026-133649-apache-struts-6-9-0-incorrect-authorization-bypa-d8c17c.md)
 - [CVE-2026-135332: Critical Heap-Based Buffer Overflow in Microsoft Defender Enables Unauthenticated Remote Code Execution](critical/cve-2026-135332-critical-heap-based-buffer-overflow-in-microsoft-406f9f.md)
 - [CVE-2026-135352: Critical Remote Code Execution Vulnerability in Microsoft QUIC](critical/cve-2026-135352-critical-remote-code-execution-vulnerability-in--51cbc0.md)
