@@ -1231,6 +1231,7 @@ Vulnerabilities
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145305: Heap Overflow Enables Local Privilege Escalation in Windows Fax and Scan Service](high/cve-2026-145305-heap-overflow-enables-local-privilege-escalation-1d5f69.md)
 - [CVE-2026-145312: Remote Code Execution Risk in Windows Fax Compose Form](high/cve-2026-145312-remote-code-execution-risk-in-windows-fax-compos-3e2550.md)
+- [CVE-2026-145318: Local Privilege Escalation via Heap Overflow in Internet Explorer](high/cve-2026-145318-local-privilege-escalation-via-heap-overflow-in--c454c8.md)
 - [CVE-2026-145320: Local Privilege Escalation via Untrusted Pointer Dereference in Windows Portable Device MTP Driver](high/cve-2026-145320-local-privilege-escalation-via-untrusted-pointer-b83837.md)
 - [CVE-2026-145323: Remote Code Execution Vulnerability in Windows Redirected Drive Buffering](high/cve-2026-145323-remote-code-execution-vulnerability-in-windows-r-3173f7.md)
 - [CVE-2026-145325: Use-After-Free in Windows LLTD Protocol Enables Local Privilege Escalation](high/cve-2026-145325-use-after-free-in-windows-lltd-protocol-enables--926d46.md)
