@@ -2464,6 +2464,7 @@
 - [تحلیل آسیب‌پذیری CVE-2026-138540 در Gravity Wiz GP Populate Anything](critical/cve-2026-138540-gravity-wiz-gp-populate-anything-912d29.md)
 - [CVE-2026-138816؛ نگه‌داشتن نامعتبر rkey در مسیر nvme-rdma](critical/cve-2026-138816-rkey-nvme-rdma-607ea0.md)
 - [CVE-2026-138871: اعتبارسنجی ضعیف موقعیت پوشه در nilfs2 هسته لینوکس و خطر افشای حافظه](critical/cve-2026-138871-nilfs2-768906.md)
+- [CVE-2026-139115؛ آزادسازی دوباره در سرویس RNBD هسته لینوکس](critical/cve-2026-139115-rnbd-56de07.md)
 - [آسیب‌پذیری رقابتی در هسته لینوکس (CVE-2026-139120): وقتی بازنشانی NVMe با اسکن namespace هم‌زمان می‌شود](critical/cve-2026-139120-nvme-namespace-2b528d.md)
 - [CVE-2026-139768؛ سرریز بافر پشته در زیرسیستم DLM هسته لینوکس](critical/cve-2026-139768-dlm-1983ee.md)
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
