@@ -173,6 +173,7 @@ Vulnerabilities
 - [CVE-2026-122770: Use-After-Free Flaw in Windows Connected User Experiences and Telemetry Enables Local Privilege Escalation](high/cve-2026-122770-use-after-free-flaw-in-windows-connected-user-ex-834184.md)
 - [CVE-2026-122771: Windows DHCP Client Local Privilege-Escalation Vulnerability](high/cve-2026-122771-windows-dhcp-client-local-privilege-escalation-v-e76955.md)
 - [CVE-2026-122777: Race Condition in Windows DHCP Server Enables Adjacent-Network Code Execution](high/cve-2026-122777-race-condition-in-windows-dhcp-server-enables-ad-ace496.md)
+- [CVE-2026-122783: Incorrect Authorization Flaw in Microsoft Teams for Android Enables Network-Based Privilege Escalation](high/cve-2026-122783-incorrect-authorization-flaw-in-microsoft-teams--824dea.md)
 - [CVE-2026-122786: Heap Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-122786-heap-overflow-in-windows-biometric-service-enabl-4b6ac6.md)
 - [CVE-2026-122787: Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122787-local-privilege-escalation-in-windows-biometric--6f6be3.md)
 - [CVE-2026-122789: Network-Based Code Injection Risk in Visual Studio Code](high/cve-2026-122789-network-based-code-injection-risk-in-visual-stud-d1d6f1.md)
