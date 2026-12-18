@@ -1646,6 +1646,7 @@
 - [CVE-2026-87625؛ اجرای کد در sandbox مرورگر Chrome از راه افزونه مخرب](high/cve-2026-87625-sandbox-chrome-31e741.md)
 - [CVE-2026-87703: آسیب‌پذیری Use after free در Windows Maps مایکروسافت و خطر ارتقای امتیازات محلی](high/cve-2026-87703-use-after-free-windows-maps-518a72.md)
 - [CVE-2026-88913؛ خطر اجرای کد از راه دور در Autodesk Fusion](high/cve-2026-88913-autodesk-fusion-f62f40.md)
+- [CVE-2026-89109: آسیب‌پذیری کش در SAP NetWeaver — تهدیدی افقی برای یکپارچگی داده‌ها](high/cve-2026-89109-sap-netweaver-cd2c5e.md)
 - [CVE-2026-89123؛ اختلال دسترس‌پذیری در SAP NetWeaver Application Server for ABAP](high/cve-2026-89123-sap-netweaver-application-server-for-abap-aa98ad.md)
 - [CVE-2026-91745؛ اجرای کد دلخواه در sandbox مرورگر Google Chrome](high/cve-2026-91745-sandbox-google-chrome-cfc29d.md)
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
