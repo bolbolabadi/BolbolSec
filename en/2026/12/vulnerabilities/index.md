@@ -2707,6 +2707,7 @@ Vulnerabilities
 - [CVE-2026-19216: Critical SQL Injection in DSM Central Management System Enables Arbitrary File Access](critical/cve-2026-19216-critical-sql-injection-in-dsm-central-management--9031d8.md)
 - [CVE-2026-21413: Critical Heap Buffer Overflow in LibRaw Lossless JPEG Decoding](critical/cve-2026-21413-critical-heap-buffer-overflow-in-libraw-lossless--82aad6.md)
 - [CVE-2026-44816: Critical Privilege Escalation Risk in Microsoft Identity Manager](critical/cve-2026-44816-critical-privilege-escalation-risk-in-microsoft-i-009f06.md)
+- [CVE-2026-45493: Critical Deserialization RCE in Microsoft Identity Manager](critical/cve-2026-45493-critical-deserialization-rce-in-microsoft-identit-303a02.md)
 - [CVE-2026-57591: Authenticated Command Injection in HikCentral Professional ISAPI](critical/cve-2026-57591-authenticated-command-injection-in-hikcentral-pro-2bfe56.md)
 - [CVE-2026-57593: Command Injection Vulnerability in Hikvision HikCentral Professional Backup Function](critical/cve-2026-57593-command-injection-vulnerability-in-hikvision-hikc-f277a9.md)
 - [CVE-2026-58831: Critical Use-After-Free Flaw Raises Concern Over Remote Privilege Escalation](critical/cve-2026-58831-critical-use-after-free-flaw-raises-concern-over--162b75.md)
