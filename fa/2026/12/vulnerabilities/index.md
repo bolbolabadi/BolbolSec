@@ -768,6 +768,7 @@
 - [CVE-2026-137225؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows BITS](high/cve-2026-137225-windows-bits-db8f7d.md)
 - [CVE-2026-137227؛ اجرای کد از راه دور در NVMe over Fabrics ویندوز](high/cve-2026-137227-nvme-over-fabrics-df3393.md)
 - [CVE-2026-137305: آسیب‌پذیری تزریق کد در افزونه Grav Form پیش از نسخه 9.2.4](high/cve-2026-137305-grav-form-9-2-4-bfa40f.md)
+- [آسیب‌پذیری CVE-2026-137328 در vBulletin؛ دسترسی مهمان‌ها به پیام‌های خصوصی](high/cve-2026-137328-vbulletin-35829c.md)
 - [CVE-2026-137352؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در LimeSurvey Community Edition](high/cve-2026-137352-limesurvey-community-edition-831fbc.md)
 - [CVE-2026-137717؛ امکان crash کردن KDC در MIT krb5 با درخواست AS-REQ](high/cve-2026-137717-crash-kdc-mit-krb5-as-req-91ef66.md)
 - [CVE-2026-137838؛ اجرای JavaScript ذخیره‌شده در Zimbra Collaboration Suite](high/cve-2026-137838-javascript-zimbra-collaboration-suite-b24688.md)
