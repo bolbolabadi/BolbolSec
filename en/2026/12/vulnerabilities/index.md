@@ -115,6 +115,7 @@ Vulnerabilities
 - [CVE-2026-122516: High-Severity Windows DNS Stack Overflow Enables Local Privilege Escalation](high/cve-2026-122516-high-severity-windows-dns-stack-overflow-enables-9fff99.md)
 - [CVE-2026-122517: Local Privilege Escalation via Microsoft Graphics Component Out-of-Bounds Read](high/cve-2026-122517-local-privilege-escalation-via-microsoft-graphic-be1c7f.md)
 - [CVE-2026-122519: High-Severity Windows DNS Flaw Enables Remote Information Disclosure](high/cve-2026-122519-high-severity-windows-dns-flaw-enables-remote-in-c321a6.md)
+- [CVE-2026-122520: Local Privilege Elevation in Windows Mobile Device Management](high/cve-2026-122520-local-privilege-elevation-in-windows-mobile-devi-272453.md)
 - [CVE-2026-122528: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122528-windows-kernel-use-after-free-enables-local-priv-4d3737.md)
 - [CVE-2026-122530: Local Privilege Escalation via Storage Port Driver Heap Overflow](high/cve-2026-122530-local-privilege-escalation-via-storage-port-driv-923c4e.md)
 - [CVE-2026-122535: Local Privilege Escalation via Use-After-Free in Windows Network Setup Service](high/cve-2026-122535-local-privilege-escalation-via-use-after-free-in-9f09b2.md)
