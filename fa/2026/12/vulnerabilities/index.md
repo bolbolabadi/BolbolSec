@@ -564,6 +564,7 @@
 - [CVE-2026-132519؛ نوشتن خارج از محدوده حافظه در Safari](high/cve-2026-132519-safari-92cf6b.md)
 - [CVE-2026-132543؛ اجرای کد دلخواه با باز کردن آرشیو آسیب‌ناسازه در macOS Golden Gate](high/cve-2026-132543-macos-golden-gate-6aa9ba.md)
 - [CVE-2026-132551؛ خرابی حافظه در سیستم‌عامل‌های Apple و خطر انکار سرویس](high/cve-2026-132551-apple-60efb0.md)
+- [CVE-2026-132552؛ نوشتن خارج از محدوده در HomeView Software و محصولات اپل](high/cve-2026-132552-homeview-software-c5a358.md)
 - [CVE-2026-132563؛ ارتقای امتیاز‌های محلی در Windows QoS Packet Scheduler](high/cve-2026-132563-windows-qos-packet-scheduler-9e4e50.md)
 - [CVE-2026-132564؛ اجرای کد از راه شبکه مجاور در Windows EAP-TTLS](high/cve-2026-132564-windows-eap-ttls-805e04.md)
 - [CVE-2026-132565: آسیب‌پذیری شرایط رقابتی در Windows Wi-Fi Direct Services Connection Manager](high/cve-2026-132565-windows-wi-fi-direct-services-connection-manager-15e03f.md)
