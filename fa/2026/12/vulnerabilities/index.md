@@ -1107,6 +1107,7 @@
 - [CVE-2026-142722؛ ارتقای امتیازات محلی از راه Use after free در Windows TPM](high/cve-2026-142722-use-after-free-windows-tpm-f848af.md)
 - [CVE-2026-142726؛ مسیر ارتقای امتیازات محلی در Windows Active Directory](high/cve-2026-142726-windows-active-directory-05e820.md)
 - [CVE-2026-142727: نقص use-after-free در Windows DHCP Server با پیامد بالقوه اجرای کد از راه دور](high/cve-2026-142727-use-after-free-windows-dhcp-server-96b2ef.md)
+- [آسیب‌پذیری CVE-2026-142730 در کتابخانه کدک‌های ویندوز مایکروسافت؛ سرریز بافر با قابلیت اجرای کد از راه دور](high/cve-2026-142730-170f9c.md)
 - [CVE-2026-142731: آسیب‌پذیری Use After Free در DirectX ویندوز و خطر ارتقای امتیازات محلی](high/cve-2026-142731-use-after-free-directx-e9d252.md)
 - [CVE-2026-142740: سرریز بافر heap در Windows Management Instrumentation و خطر ارتقای امتیازات محلی](high/cve-2026-142740-heap-windows-management-instrumentation-bf8095.md)
 - [CVE-2026-142744: آسیب‌پذیری ارجاع به اشاره‌گر نامعتبر در درایور ODBC مایکروسافت SQL Server](high/cve-2026-142744-odbc-sql-server-63e1f3.md)
