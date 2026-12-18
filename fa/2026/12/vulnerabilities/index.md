@@ -13,6 +13,7 @@
 - [CVE-2024-39684؛ سرریز عدد صحیح در Tencent RapidJSON و مسیر ارتقای امتیازات](high/cve-2024-39684-tencent-rapidjson-f3142b.md)
 - [CVE-2024-7532؛ آسیب‌پذیری حافظه در ANGLE و خطر برای Google Chrome](high/cve-2024-7532-angle-google-chrome-e308aa.md)
 - [CVE-2025-10502؛ سرریز بافر هیپ در ANGLE و خطر بهره‌برداری از راه دور در Google Chrome](high/cve-2025-10502-angle-google-chrome-9f8994.md)
+- [CVE-2026-100026؛ سرریز پشته در مسیر inet ingress هسته Linux](high/cve-2026-100026-inet-ingress-linux-f29ea9.md)
 - [CVE-2026-100027؛ سرریز بافر در هسته ۳۲ بیتی لینوکس](high/cve-2026-100027-318c76.md)
 - [CVE-2026-100032؛ خطر استفاده از TLB قدیمی در هسته Linux معماری Alpha](high/cve-2026-100032-tlb-linux-alpha-4f3131.md)
 - [CVE-2026-100037؛ اشتباه در باطل‌سازی TLB در هسته Linux معماری Alpha](high/cve-2026-100037-tlb-linux-alpha-d3383d.md)
