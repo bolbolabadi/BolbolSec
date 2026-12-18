@@ -20,6 +20,7 @@
 - [CVE-2026-100032؛ خطر استفاده از TLB قدیمی در هسته Linux معماری Alpha](high/cve-2026-100032-tlb-linux-alpha-4f3131.md)
 - [CVE-2026-100034؛ خطای باطلسازی TLB در معماری Alpha](high/cve-2026-100034-tlb-alpha-7cb857.md)
 - [CVE-2026-100037؛ اشتباه در باطل‌سازی TLB در هسته Linux معماری Alpha](high/cve-2026-100037-tlb-linux-alpha-d3383d.md)
+- [آسیب‌پذیری CVE-2026-100038 در هسته لینوکس؛ ایراد همگام‌سازی در معماری Alpha](high/cve-2026-100038-alpha-f0a58e.md)
 - [CVE-2026-100039؛ ناهماهنگی زمینهٔ MMU در معماری Alpha](high/cve-2026-100039-mmu-alpha-f5b3b7.md)
 - [CVE-2026-100053: آسیب‌پذیری هم‌زمانی در زیرسیستم ublk هسته لینوکس](high/cve-2026-100053-ublk-6af73a.md)
 - [CVE-2026-100054؛ ارجاع به حافظه آزاد‌شده در ublk هسته Linux](high/cve-2026-100054-ublk-linux-e6e0ed.md)
