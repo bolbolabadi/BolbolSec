@@ -428,6 +428,7 @@
 - [CVE-2026-129213؛ خواندن خارج از محدوده در Microsoft Office Visio](high/cve-2026-129213-microsoft-office-visio-31adab.md)
 - [CVE-2026-129214؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-129214-microsoft-office-excel-2fc878.md)
 - [CVE-2026-129214؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-129214-use-after-free-microsoft-office-excel-a6353d.md)
+- [CVE-2026-129270؛ اجرای دستور دلخواه هنگام نصب IBM Db2](high/cve-2026-129270-ibm-db2-d666a5.md)
 - [CVE-2026-129515؛ امکان توقف سرویس DNS در NLnet Labs Unbound](high/cve-2026-129515-dns-nlnet-labs-unbound-e6ba01.md)
 - [CVE-2026-129515: تحلیل کرش resolver در NLnet Labs Unbound](high/cve-2026-129515-resolver-nlnet-labs-unbound-0ada23.md)
 - [CVE-2026-129819؛ دور زدن سطح‌بندی دسترسی در سرویس‌های زمانی Apache OFBiz](high/cve-2026-129819-apache-ofbiz-a47dd4.md)
