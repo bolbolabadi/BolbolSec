@@ -2762,6 +2762,7 @@
 - [CVE-2026-58897؛ دور زدن سطح‌بندی دسترسی با امکان ارتقای امتیازات از راه دور](critical/cve-2026-58897-3262e4.md)
 - [CVE-2026-58983: آسیب‌پذیری بحرانی در EapSessionConfig با شدت CVSS ۹.۸ ولی بدون شواهد بهره‌برداری فعال](critical/cve-2026-58983-eapsessionconfig-cvss-2d9c33.md)
 - [CVE-2026-59024؛ نوشتن خارج از محدوده در google android 17.0 با امکان اجرای کد از راه دور](critical/cve-2026-59024-google-android-17-0-418715.md)
+- [CVE-2026-59367: انتشار شبکه‌ای سرور LDAP آزمایشی با اعتبارنامه مدیر ثابت](critical/cve-2026-59367-ldap-0daab9.md)
 - [CVE-2026-59411؛ خطر غیرفعال‌شدن امنیت وب در Spring Boot روی Cloud Foundry](critical/cve-2026-59411-spring-boot-cloud-foundry-4ce30a.md)
 - [CVE-2026-59414؛ خطای تطبیق مسیر می‌تواند قواعد امنیتی را دور بزند](critical/cve-2026-59414-2a7f2a.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
