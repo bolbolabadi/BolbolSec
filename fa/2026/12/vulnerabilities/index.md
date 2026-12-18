@@ -2781,6 +2781,7 @@
 - [CVE-2026-21413 — سرریز بافر heap در تابع lossless_jpeg_load_raw کتابخانه LibRaw](critical/cve-2026-21413-heap-lossless-jpeg-load-raw-libraw-9cebb0.md)
 - [CVE-2026-45493: آسیب‌پذیری Deserialization در Microsoft Identity Manager](critical/cve-2026-45493-deserialization-microsoft-identity-manager-808ac1.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
+- [CVE-2026-57593: تزریق فرمان در تابع پشتیبان‌گیری Hikvision HikCentral Professional](critical/cve-2026-57593-hikvision-hikcentral-professional-9ac39e.md)
 - [CVE-2026-58831: آسیب‌پذیری use-after-free با امتیاز ۹.۸، شدت واقعی پایین](critical/cve-2026-58831-use-after-free-b94a08.md)
 - [CVE-2026-58888؛ بررسی آسیب‌پذیری use-after-free با امکان ارتقای امتیازات از راه دور](critical/cve-2026-58888-use-after-free-5c3a43.md)
 - [CVE-2026-58896؛ خطای منطقی P-256 با امکان ارتقای امتیازات از راه دور](critical/cve-2026-58896-p-256-8b40af.md)
