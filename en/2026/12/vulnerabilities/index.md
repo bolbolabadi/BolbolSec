@@ -117,6 +117,7 @@ Vulnerabilities
 - [CVE-2026-122219: Windows GDI+ Heap Overflow Enables Unauthenticated Remote Code Execution](high/cve-2026-122219-windows-gdi-heap-overflow-enables-unauthenticate-0b0fec.md)
 - [CVE-2026-122273: Remote Code Execution Risk in Windows Remote Desktop](high/cve-2026-122273-remote-code-execution-risk-in-windows-remote-des-fb4827.md)
 - [CVE-2026-122275: Heap-Based Buffer Overflow in Windows Hyper-V Enables Network-Accessible Privilege Elevation](high/cve-2026-122275-heap-based-buffer-overflow-in-windows-hyper-v-en-d195a9.md)
+- [CVE-2026-122277: Windows Hyper-V Use-After-Free Enables Remote Code Execution](high/cve-2026-122277-windows-hyper-v-use-after-free-enables-remote-co-f54e2e.md)
 - [CVE-2026-122278: Stack-Based Buffer Overflow Enables Local Privilege Escalation in Windows Hyper-V](high/cve-2026-122278-stack-based-buffer-overflow-enables-local-privil-65da3f.md)
 - [CVE-2026-122280: Windows EFS Double-Free Vulnerability Enables Local Privilege Escalation](high/cve-2026-122280-windows-efs-double-free-vulnerability-enables-lo-85ff5b.md)
 - [CVE-2026-122283: Network-Privilege Escalation Risk in Windows DNS](high/cve-2026-122283-network-privilege-escalation-risk-in-windows-dns-1b40d4.md)
