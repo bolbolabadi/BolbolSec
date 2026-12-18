@@ -2849,6 +2849,7 @@ Vulnerabilities
 - [CVE-2026-149137: Critical Path Traversal Enables Unauthenticated Command Execution in FortiAnalyzer and FortiManager](critical/cve-2026-149137-critical-path-traversal-enables-unauthenticated--59db8e.md)
 - [CVE-2026-149138: Weak Password Recovery in Fortinet FortiAuthenticator Enables Unauthenticated Account Takeover](critical/cve-2026-149138-weak-password-recovery-in-fortinet-fortiauthenti-2a8d67.md)
 - [CVE-2026-149921: MongoDB Python Driver GridFS query-injection flaw can enable unintended file deletion](critical/cve-2026-149921-mongodb-python-driver-gridfs-query-injection-fla-5c43c1.md)
+- [CVE-2026-150350: Critical Authorization Bypass in Incus Lets Restricted Clients Inject Root-Level Storage Options](critical/cve-2026-150350-critical-authorization-bypass-in-incus-lets-rest-8257a9.md)
 - [CVE-2026-151156: Critical Remote OS Command Injection in Ruijie ReyeeOS 2.248](critical/cve-2026-151156-critical-remote-os-command-injection-in-ruijie-r-694e94.md)
 - [CVE-2026-152163: Critical OS Command Injection in D-Link DIR-629 UPnP SSDP Service](critical/cve-2026-152163-critical-os-command-injection-in-d-link-dir-629--c86395.md)
 - [CVE-2026-152164: Critical Command Injection Exploited in D-Link AQUILA PRO AI M60](critical/cve-2026-152164-critical-command-injection-exploited-in-d-link-a-2106bf.md)
