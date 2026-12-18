@@ -266,6 +266,7 @@ News
 ## Informational
 
 - [1Password GitHub Account Compromise Highlights the Path from Private Code to Backend Access](informational/1password-github-account-compromise-highlights-the-path-from-pri-fa17e6.md)
+- [2026 Threat Trends Setting the SOC Agenda for 2027: Trusted-Tool Abuse, Conditional Supply-Chain Payloads, and AI-Agent Risk Surfaces](informational/2026-threat-trends-setting-the-soc-agenda-for-2027-trusted-tool--dc7a8b.md)
 - [AARP Takes Systems Offline Over Unspecified AI-Related Security Concerns](informational/aarp-takes-systems-offline-over-unspecified-ai-related-security--bd7daf.md)
 - [Address-Poisoning on TRON: How Look-Alike Wallets Drained at Least 89 Million USDT](informational/address-poisoning-on-tron-how-look-alike-wallets-drained-at-leas-fa8c1b.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
