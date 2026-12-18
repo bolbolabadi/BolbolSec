@@ -1313,6 +1313,7 @@
 - [CVE-2026-145286؛ سرریز بافر در Windows Print Spooler با امکان ارتقای امتیازات محلی](high/cve-2026-145286-windows-print-spooler-e7bee8.md)
 - [CVE-2026-145296؛ ارتقای امتیازات محلی در Windows Broadcast DVR User Service](high/cve-2026-145296-windows-broadcast-dvr-user-service-21c80c.md)
 - [CVE-2026-145298: آسیب‌پذیری ارتقای امتیاز محلی در Windows Graphics Kernel مایکروسافت](high/cve-2026-145298-windows-graphics-kernel-2859b5.md)
+- [CVE-2026-145303: آسیب‌پذیری Use-After-Free در زمان‌بند بسته QoS ویندوز مایکروسافت](high/cve-2026-145303-use-after-free-qos-ff4f62.md)
 - [CVE-2026-145304؛ ارتقای محلی امتیازات در Windows Smart Card](high/cve-2026-145304-windows-smart-card-77d64d.md)
 - [CVE-2026-145305؛ سرریز بافر در Windows Fax and Scan Service](high/cve-2026-145305-windows-fax-and-scan-service-470943.md)
 - [CVE-2026-145308: آسیب‌پذیری Use-After-Free در Windows QoS Packet Scheduler مایکروسافت](high/cve-2026-145308-use-after-free-windows-qos-packet-scheduler-a69b72.md)
