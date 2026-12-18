@@ -1737,6 +1737,7 @@
 - [ارتقای امتیازات محلی در Windows Defender Firewall Service با CVE-2026-142678](high/windows-defender-firewall-service-cve-2026-142678-03f853.md)
 - [ارتقای سطح‌بندی دسترسی در Windows exFAT با CVE-2026-142724](high/windows-exfat-cve-2026-142724-d593db.md)
 - [سرریز بافر در Windows Failover Cluster: نگاهی به CVE-2026-128314 و مسیر ارتقای امتیازات](high/windows-failover-cluster-cve-2026-128314-17283e.md)
+- [سرریز بافر در Windows Failover Cluster: نگاهی به CVE-2026-142713](high/windows-failover-cluster-cve-2026-142713-37b005.md)
 - [ارتقای امتیازات محلی در Windows Fast FAT Driver با CVE-2026-142728](high/windows-fast-fat-driver-cve-2026-142728-13a92b.md)
 - [ارتقای امتیازات محلی در Windows Graphics Kernel با CVE-2026-122714](high/windows-graphics-kernel-cve-2026-122714-ef11c8.md)
 - [ارتقای امتیازات محلی در Windows Hyper-V با CVE-2026-125601](high/windows-hyper-v-cve-2026-125601-003cff.md)
