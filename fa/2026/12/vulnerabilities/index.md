@@ -1742,6 +1742,7 @@
 - [ارتقای امتیازات در Microsoft Office SharePoint با CVE-2026-122905](high/microsoft-office-sharepoint-cve-2026-122905-23fc7e.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Word: تحلیل CVE-2026-130097](high/microsoft-office-word-cve-2026-130097-ae5d21.md)
 - [سرریز بافر در Microsoft Office Word: CVE-2026-130142 با CVSS 8.8 و اجرای کد از راه دور](high/microsoft-office-word-cve-2026-130142-cvss-8-8-51dd92.md)
+- [ارتقای امتیازات محلی در Microsoft UxTheme Library با CVE-2026-144377](high/microsoft-uxtheme-library-cve-2026-144377-c6638a.md)
 - [سه نقص ModSecurity با GHSA-9qx2-v93v-6hh8؛ افشای داده و خرابی Apache](high/modsecurity-ghsa-9qx2-v93v-6hh8-apache-aaca02.md)
 - [نشت تدریجی حافظه در nvmet لینوکس؛ بررسی CVE-2026-99851](high/nvmet-cve-2026-99851-5b8dbd.md)
 - [ارتقای امتیازات در OpenShift با CVE-2026-136125؛ خطر کنترل کامل کلاستر](high/openshift-cve-2026-136125-f78430.md)
