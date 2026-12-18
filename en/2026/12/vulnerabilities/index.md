@@ -21,6 +21,7 @@ Vulnerabilities
 - [CVE-2026-100039: Linux Alpha MMU Context Flaw Risks Cross-Process Memory Access](high/cve-2026-100039-linux-alpha-mmu-context-flaw-risks-cross-process-8b3dca.md)
 - [CVE-2026-100055: Linux Kernel ublk Race Condition Enables Kernel Crash via Misordered Command Publication and Cancellation](high/cve-2026-100055-linux-kernel-ublk-race-condition-enables-kernel--3201c0.md)
 - [CVE-2026-100098: Linux nvmet ZNS Reports Can Disclose Stale Kernel Memory](high/cve-2026-100098-linux-nvmet-zns-reports-can-disclose-stale-kerne-1c799f.md)
+- [CVE-2026-100099: Linux Kernel NVMe FDP Configuration Log Parser Lacks Bounds Checks](high/cve-2026-100099-linux-kernel-nvme-fdp-configuration-log-parser-l-d30b94.md)
 - [CVE-2026-101353: LibreOffice HyperSQL Flaw Enables Arbitrary File Creation via Crafted Documents](high/cve-2026-101353-libreoffice-hypersql-flaw-enables-arbitrary-file-ea16f6.md)
 - [CVE-2026-102498: FreeIPA VLV ACI Flaw Could Enable Unauthenticated Administrator Takeover](high/cve-2026-102498-freeipa-vlv-aci-flaw-could-enable-unauthenticate-0a35dc.md)
 - [CVE-2026-103566: Windows Hyper-V Stack Overflow Enables Local Privilege Escalation](high/cve-2026-103566-windows-hyper-v-stack-overflow-enables-local-pri-6ab4f7.md)
