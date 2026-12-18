@@ -1557,6 +1557,7 @@ Vulnerabilities
 - [CVE-2026-150139: Integer Overflow in GStreamer's IIR Equalizer Plugins Enables Out-of-Bounds Write](high/cve-2026-150139-integer-overflow-in-gstreamer-s-iir-equalizer-pl-0474fc.md)
 - [CVE-2026-150287: Public Exploit Targets RTSP Denial of Service in Imou LC-TA4D](high/cve-2026-150287-public-exploit-targets-rtsp-denial-of-service-in-c8f410.md)
 - [CVE-2026-150325: Symlink-Following File Write in Incus Recursive Pull Operations](high/cve-2026-150325-symlink-following-file-write-in-incus-recursive--b1ea86.md)
+- [CVE-2026-150333: Incus Authorization Bypass Exposes Servers to Privilege Escalation](high/cve-2026-150333-incus-authorization-bypass-exposes-servers-to-pr-0aaaa8.md)
 - [CVE-2026-150505: Cockpit CMS Unrestricted File Upload Enables Authenticated Code Execution](high/cve-2026-150505-cockpit-cms-unrestricted-file-upload-enables-aut-16e78a.md)
 - [CVE-2026-150602: Malicious `.npmrc` Files Can Hijack nvm Operations in Untrusted Project Directories](high/cve-2026-150602-malicious-npmrc-files-can-hijack-nvm-operations--b09ccd.md)
 - [CVE-2026-150603: nvm Archive Substitution Race Allows Malicious Node.js Runtime Installation](high/cve-2026-150603-nvm-archive-substitution-race-allows-malicious-n-adecae.md)
