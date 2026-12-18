@@ -754,6 +754,7 @@
 - [CVE-2026-139339؛ ناهماهنگی جدول صفحه در drm/panthor کرنل لینوکس](high/cve-2026-139339-drm-panthor-ebf2b5.md)
 - [CVE-2026-139348؛ اشکال هم‌زمانی در زیرساخت SMC هسته لینوکس](high/cve-2026-139348-smc-13eca7.md)
 - [آسیب‌پذیری CVE-2026-139352؛ اشکال هم‌زمانی در IB/mlx4 هسته‌ی لینوکس](high/cve-2026-139352-ib-mlx4-031c37.md)
+- [CVE-2026-139357؛ خواندن خارج از محدوده در درایور RDMA/rxe لینوکس](high/cve-2026-139357-rdma-rxe-63cd5d.md)
 - [CVE-2026-139359: آسیب‌پذیری use-after-free در زیرسیستم RDMA/rxe هسته لینوکس](high/cve-2026-139359-use-after-free-rdma-rxe-8b87a7.md)
 - [آسیب‌پذیری CVE-2026-139375 در هسته لینوکس؛ استفاده پس از آزادسازی در مسیر ثبت Bluetooth 6LoWPAN](high/cve-2026-139375-bluetooth-6lowpan-b77029.md)
 - [CVE-2026-139377؛ اشاره‌گر آزاد‌شده در Bluetooth ISO لینوکس](high/cve-2026-139377-bluetooth-iso-ec3081.md)
