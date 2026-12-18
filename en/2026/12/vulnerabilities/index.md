@@ -1693,6 +1693,7 @@ Vulnerabilities
 - [CVE-2026-99835: Linux AF_PACKET TX_RING Use-After-Free Enables Local Privilege Escalation](high/cve-2026-99835-linux-af-packet-tx-ring-use-after-free-enables-lo-8953d9.md)
 - [CVE-2026-99851: Linux Kernel nvmet DH-HMAC-CHAP Restart Flaw Leaks Target Memory](high/cve-2026-99851-linux-kernel-nvmet-dh-hmac-chap-restart-flaw-leak-0990e4.md)
 - [CVE-2026-99852: Linux nvmet Block-Device Path Leaves Stale Plug State After Integrity Allocation Failure](high/cve-2026-99852-linux-nvmet-block-device-path-leaves-stale-plug-s-38ea7c.md)
+- [CVE-2026-99854: Use-After-Free in Linux Kernel nvmet-fc Target Driver Enables Remote Trigger via FC Fabric](high/cve-2026-99854-use-after-free-in-linux-kernel-nvmet-fc-target-dr-76367c.md)
 - [CVE-2026-99861: Linux Kernel ntfs3 Mapping-Pairs Alignment Bug Enables Out-of-Bounds Write](high/cve-2026-99861-linux-kernel-ntfs3-mapping-pairs-alignment-bug-en-bfdc86.md)
 - [CVE-2026-99862: Linux NTFS3 Journal Replay Flaw Enables Kernel Out-of-Bounds Access](high/cve-2026-99862-linux-ntfs3-journal-replay-flaw-enables-kernel-ou-f1fdd2.md)
 - [CVE-2026-99863: Linux ntfs3 Log Replay Enables Kernel Heap Out-of-Bounds Write](high/cve-2026-99863-linux-ntfs3-log-replay-enables-kernel-heap-out-of-bd5f06.md)
