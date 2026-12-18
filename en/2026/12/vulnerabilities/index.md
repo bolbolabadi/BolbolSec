@@ -1387,6 +1387,7 @@ Vulnerabilities
 - [CVE-2026-145286: Windows Print Spooler Heap Overflow Enables Local Privilege Escalation](high/cve-2026-145286-windows-print-spooler-heap-overflow-enables-loca-8e05fe.md)
 - [CVE-2026-145296: Local Privilege Escalation via Use-After-Free in Windows Broadcast DVR User Service](high/cve-2026-145296-local-privilege-escalation-via-use-after-free-in-e3a1ea.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
+- [CVE-2026-145303: Windows QoS Packet Scheduler Use-After-Free Enables Local Privilege Escalation](high/cve-2026-145303-windows-qos-packet-scheduler-use-after-free-enab-2a3ac6.md)
 - [CVE-2026-145304: Local Privilege Escalation via Use-After-Free in Windows Smart Card](high/cve-2026-145304-local-privilege-escalation-via-use-after-free-in-63f3f9.md)
 - [CVE-2026-145305: Heap Overflow Enables Local Privilege Escalation in Windows Fax and Scan Service](high/cve-2026-145305-heap-overflow-enables-local-privilege-escalation-1d5f69.md)
 - [CVE-2026-145308: Local Privilege Escalation Flaw in Windows QoS Packet Scheduler](high/cve-2026-145308-local-privilege-escalation-flaw-in-windows-qos-p-d436bb.md)
