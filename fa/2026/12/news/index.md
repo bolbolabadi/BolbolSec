@@ -5,6 +5,7 @@
 ## بحرانی
 
 - [جعل به‌روزرسانی Adobe؛ توزیع RAT با کمک ایمیل‌های فیشینگ](high/adobe-rat-3841d2.md)
+- [خودگسترایی کرم سایبری از راه آسیب‌پذیری بحرانی ASP.NET در سرور‌های Microsoft IIS](high/asp-net-microsoft-iis-b55f59.md)
 - [قطعی گسترده Azure؛ اختلال ذخیره‌سازی ابری و بازیابی تدریجی سرویس‌ها](high/azure-112544.md)
 - [CAPTCHA جعلی و ClickFix؛ تله‌ای برای سرقت داده از ویندوز و مک](high/captcha-clickfix-8e0381.md)
 - [CJDoor؛ بدافزار لینوکسی پنهان‌شده در شبکه مش cjdns](high/cjdoor-cjdns-7290b4.md)
