@@ -1019,6 +1019,7 @@ Vulnerabilities
 - [CVE-2026-142596: Mongoose sanitizeProjection bypass exposes fields marked select: false](high/cve-2026-142596-mongoose-sanitizeprojection-bypass-exposes-field-83aee7.md)
 - [CVE-2026-142610: Laravel Numeric Validation Exponent Denial of Service](high/cve-2026-142610-laravel-numeric-validation-exponent-denial-of-se-052319.md)
 - [CVE-2026-142657: Code Injection Flaw in Microsoft PowerShell Lets Authorized Users Bypass a Security Control](high/cve-2026-142657-code-injection-flaw-in-microsoft-powershell-lets-9df640.md)
+- [CVE-2026-142662: Race Condition in Windows MIDI Service Module Enables Local Privilege Escalation](high/cve-2026-142662-race-condition-in-windows-midi-service-module-en-2e66e1.md)
 - [CVE-2026-142672: Use-After-Free in Windows NetBIOS Enables Local Privilege Escalation](high/cve-2026-142672-use-after-free-in-windows-netbios-enables-local--998cf2.md)
 - [CVE-2026-142678: Double Free in Windows Defender Firewall Service Enables Local Privilege Escalation](high/cve-2026-142678-double-free-in-windows-defender-firewall-service-7bfda5.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
