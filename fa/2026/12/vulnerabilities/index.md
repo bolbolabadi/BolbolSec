@@ -1609,6 +1609,7 @@
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
 - [CVE-2026-85273؛ افشای کلید API در traceهای Braintrust](high/cve-2026-85273-api-trace-braintrust-3726b4.md)
 - [CVE-2026-85710؛ دور زدن کنترل دسترسی در middleware-if-unless نسخه 1.6.0](high/cve-2026-85710-middleware-if-unless-1-6-0-ffb798.md)
+- [CVE-2026-85944؛ تحلیل Use after free در Windows Maps](high/cve-2026-85944-use-after-free-windows-maps-b62035.md)
 - [CVE-2026-87489؛ خرابی حافظه در V8 و اجرای کد از راه دور در Google Chrome](high/cve-2026-87489-v8-google-chrome-86b2e4.md)
 - [CVE-2026-87536: اجرای کد در sandbox مرورگر Chrome از راه صفحه HTML خاص‌شده](high/cve-2026-87536-sandbox-chrome-html-a271be.md)
 - [CVE-2026-87587؛ خطر اجرای کد در sandbox مرورگر Google Chrome](high/cve-2026-87587-sandbox-google-chrome-2e3f98.md)
