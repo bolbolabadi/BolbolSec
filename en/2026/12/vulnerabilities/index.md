@@ -1003,6 +1003,7 @@ Vulnerabilities
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142718: Local Privilege Elevation Flaw Found in Windows NetBIOS](high/cve-2026-142718-local-privilege-elevation-flaw-found-in-windows--ab3d4e.md)
+- [CVE-2026-142719: Local Privilege Escalation in Microsoft NDIS via Unchecked Buffer Length in ndis.sys](high/cve-2026-142719-local-privilege-escalation-in-microsoft-ndis-via-092166.md)
 - [CVE-2026-142751: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-142751-local-privilege-escalation-via-use-after-free-in-57a8d6.md)
 - [CVE-2026-142760: Local Privilege Escalation Race Condition in Microsoft Visual Studio](high/cve-2026-142760-local-privilege-escalation-race-condition-in-mic-0454d4.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
