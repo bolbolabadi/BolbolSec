@@ -831,6 +831,7 @@ Vulnerabilities
 - [CVE-2026-137959: Authorization Flaw in n8n Allows Workflow Activation With Other Users' Credentials](high/cve-2026-137959-authorization-flaw-in-n8n-allows-workflow-activa-38556c.md)
 - [CVE-2026-137977: Nmap use-after-free can disrupt DNS-enabled scans](high/cve-2026-137977-nmap-use-after-free-can-disrupt-dns-enabled-scan-d42c67.md)
 - [CVE-2026-137978: Use-after-free can disrupt Nmap DNS resolution](high/cve-2026-137978-use-after-free-can-disrupt-nmap-dns-resolution-3a03bb.md)
+- [CVE-2026-137987: undici Replay-Budget Gap Lets a Hostile HTTP/2 Origin Spin Up Thousands of Sessions From One Request](high/cve-2026-137987-undici-replay-budget-gap-lets-a-hostile-http-2-o-de1ba1.md)
 - [CVE-2026-137992: libexpat Duplicate ATTLIST Handling Enables Quadratic-CPU Denial of Service](high/cve-2026-137992-libexpat-duplicate-attlist-handling-enables-quad-a2212c.md)
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
 - [CVE-2026-138022: Adobe Acrobat Reader DC Embedded-Font Out-of-Bounds Write](high/cve-2026-138022-adobe-acrobat-reader-dc-embedded-font-out-of-bou-1a4e99.md)
