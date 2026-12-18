@@ -548,6 +548,7 @@
 - [CVE-2026-131913: یک بستن سادهٔ DNS-over-QUIC می‌تواند Unbound را از کار بیندازد](high/cve-2026-131913-dns-over-quic-unbound-e6ca3d.md)
 - [CVE-2026-132095؛ نشت توکن dotCMS می‌تواند به دسترسی خواندن و نوشتن WebDAV منجر شود](high/cve-2026-132095-dotcms-webdav-17ec6e.md)
 - [CVE-2026-132116؛ تزریق SQL در Integrity Checker نسخه‌های قدیمی dotCMS Enterprise](high/cve-2026-132116-sql-integrity-checker-dotcms-enterprise-426d01.md)
+- [آسیب‌پذیری CVE-2026-132172 در Apache Camel Kamelets؛ رمزنگاری‌ای که هویت کارگزار را بررسی نمی‌کند](high/cve-2026-132172-apache-camel-kamelets-f49ffe.md)
 - [CVE-2026-132192: آسیب‌پذیری تزریق دستور در Adtran SmartOS](high/cve-2026-132192-adtran-smartos-468411.md)
 - [CVE-2026-132323؛ نوشتن خارج از محدوده در پردازش محتوای وب اپل و خطر خرابی حافظه](high/cve-2026-132323-e60b69.md)
 - [CVE-2026-132324؛ آسیب‌پذیری نوشتن خارج از محدوده در پردازش مدل سه‌بعدی macOS](high/cve-2026-132324-macos-7501a0.md)
