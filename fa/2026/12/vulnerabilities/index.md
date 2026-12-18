@@ -2561,6 +2561,7 @@
 - [مایکروسافت وصله‌های اضطراری Hotpatch برای رفع مشکل راه‌اندازی ویندوز منتشر کرد](informational/hotpatch-68bf7b.md)
 - [نقص hyper-threading در پردازنده‌های اینتل؛ ریشه‌ای سخت‌افزاری با پیامد‌های نرم‌افزاری](informational/hyper-threading-e234b7.md)
 - [هماهنگی پیش از بحران؛ کلید تاب‌آوری زیرساخت‌های حیاتی دفاعی](informational/item-371b3a.md)
+- [مایکروسافت در دسامبر ۲۰۲۶ بیش از ۱٬۳۲۹ آسیب‌پذیری را وصله کرد](informational/item-400c3c.md)
 - [اخطار امنیتی برای lede-17.01.3 و CVE-2019-12272؛ چرا فعلاً informational است؟](informational/lede-17-01-3-cve-2019-12272-informational-c08760.md)
 - [آسیب‌پذیری Local PHP File Inclusion در افزونه WordPress Access Governance for WordPress (AAM)](informational/local-php-file-inclusion-wordpress-access-governance-for-wordpre-780d49.md)
 - [Maat؛ ابزاری برای تحلیل دودویی، بدون شواهد آسیب‌پذیری تأیید‌شده](informational/maat-8f7c82.md)
