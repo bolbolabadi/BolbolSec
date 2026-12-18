@@ -1803,6 +1803,7 @@ Vulnerabilities
 - [MongoDB Python Driver Vulnerabilities CVE-2026-135146 and CVE-2026-135898 Highlight TLS and Native BSON Risks](high/mongodb-python-driver-vulnerabilities-cve-2026-135146-and-cve-20-029f1d.md)
 - [Path Traversal in MONAI Bundle Downloader Allows Arbitrary File Overwrites (CVE-2026-145083)](high/path-traversal-in-monai-bundle-downloader-allows-arbitrary-file--3bf924.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
+- [Salt SSDP Master Discovery Flaw (CVE-2026-47815) Lets Local Attackers Impersonate the Master](high/salt-ssdp-master-discovery-flaw-cve-2026-47815-lets-local-attack-0fcc59.md)
 - [Stale Authorization in Node.js TLS: Anatomy of CVE-2026-143942](high/stale-authorization-in-node-js-tls-anatomy-of-cve-2026-143942-693cba.md)
 - [Stored XSS in HivePress WordPress Plugin Tracked as CVE-2026-144221](high/stored-xss-in-hivepress-wordpress-plugin-tracked-as-cve-2026-144-a07562.md)
 - [Stored XSS Patched in CyberChimps Responsive Addons for Elementor (CVE-2026-138508)](high/stored-xss-patched-in-cyberchimps-responsive-addons-for-elemento-4b8c18.md)
