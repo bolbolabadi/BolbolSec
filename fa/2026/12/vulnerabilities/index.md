@@ -1143,6 +1143,7 @@
 - [CVE-2026-142801؛ اشکال use-after-free در مسیر گرافیکی drm/msm هسته Linux](high/cve-2026-142801-use-after-free-drm-msm-linux-d97c6f.md)
 - [CVE-2026-142830؛ اشاره‌گر کهنه در بازگردانی تخصیص NTFS هسته لینوکس](high/cve-2026-142830-ntfs-d546aa.md)
 - [CVE-2026-142839؛ خطر خرابی حافظه و کرش هسته در درایور hp-wmi لینوکس](high/cve-2026-142839-hp-wmi-cf9700.md)
+- [CVE-2026-142844؛ نوشتن خارج از محدوده در درایور Wi‑Fi mt76x02 هسته Linux](high/cve-2026-142844-wi-fi-mt76x02-linux-c3d5c9.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
 - [CVE-2026-142861؛ خطر دسترسی خارج از محدوده در درایور brcmstb_dpfe](high/cve-2026-142861-brcmstb-dpfe-8936c4.md)
 - [CVE-2026-142870؛ خواندن خارج از محدوده در درایور NTFS3 هسته لینوکس](high/cve-2026-142870-ntfs3-c0dfa8.md)
