@@ -786,6 +786,7 @@
 - [CVE-2026-139742: آسیب‌پذیری Use-After-Free در درایور sun6i-dma هسته لینوکس](high/cve-2026-139742-use-after-free-sun6i-dma-d17d49.md)
 - [CVE-2026-139769: رفع اشاره‌گر تهی در dlm هسته لینوکس و پیامد‌های واقعی آن](high/cve-2026-139769-dlm-b8b27a.md)
 - [CVE-2026-139770؛ خواندن خارج از محدوده در بازیابی قفل‌های DLM](high/cve-2026-139770-dlm-f77521.md)
+- [CVE-2026-139773: اشکال scheduler هستهٔ لینوکس که می‌تواند به kernel panic منجر شود](high/cve-2026-139773-scheduler-kernel-panic-603985.md)
 - [CVE-2026-139788: وقتی هسته لینوکس ساختار گزینه‌های CIPSO را در جای اشتباه دست‌کاری می‌کند](high/cve-2026-139788-cipso-aa886d.md)
 - [CVE-2026-139792: آسیب‌پذیری UAF در ALSA PCM هسته لینوکس و خطر ارتقای امتیازات](high/cve-2026-139792-uaf-alsa-pcm-5e2afe.md)
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
