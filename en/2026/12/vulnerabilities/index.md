@@ -1598,6 +1598,7 @@ Vulnerabilities
 - [CVE-2026-148908: OpenEMR Authorization Flaw Enables Fabricated Documents in Patient Charts](high/cve-2026-148908-openemr-authorization-flaw-enables-fabricated-do-7c2a75.md)
 - [CVE-2026-148910: OpenEMR ACL Bypass Lets Low-Privileged Users Reach Restricted Zend Module Controllers](high/cve-2026-148910-openemr-acl-bypass-lets-low-privileged-users-rea-45ca6b.md)
 - [CVE-2026-148922: OpenEMR FaxSMS SSRF Enables RingCentral Token Theft](high/cve-2026-148922-openemr-faxsms-ssrf-enables-ringcentral-token-th-66f970.md)
+- [CVE-2026-148925: OpenEMR Portal Access Guard Flaw Lets Staff Users Reach Restricted Patient Records](high/cve-2026-148925-openemr-portal-access-guard-flaw-lets-staff-user-5aadc7.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
 - [CVE-2026-148929: OpenEMR Billing Notes Expose Cross-Patient Authorization Bypass](high/cve-2026-148929-openemr-billing-notes-expose-cross-patient-autho-8fe690.md)
 - [CVE-2026-149019: psqlODBC 18.00.0009 Fixes Multiple Regressions and SQL Injection Flaws](high/cve-2026-149019-psqlodbc-18-00-0009-fixes-multiple-regressions-a-2ceea5.md)
