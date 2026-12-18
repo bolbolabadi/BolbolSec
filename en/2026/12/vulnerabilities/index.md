@@ -2316,6 +2316,7 @@ Vulnerabilities
 - [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
 - [GHSA-RGGM-JJMC-3394: A Wolfi kyverno Advisory Record That Arrives Without an Advisory](informational/ghsa-rggm-jjmc-3394-a-wolfi-kyverno-advisory-record-that-arrives-bd7733.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
+- [GoldHEN Browser-Based Jailbreak Payloads Target PlayStation 4 and PlayStation 5](informational/goldhen-browser-based-jailbreak-payloads-target-playstation-4-an-7dc32c.md)
 - [Hidden File Attachments in xdg-email Create a Local Information-Disclosure Risk](informational/hidden-file-attachments-in-xdg-email-create-a-local-information--73d852.md)
 - [IDNA Rust Crate Flaw Lets Crafted Punycode Labels Slip Past Hostname Checks (CVE-2024-12224)](informational/idna-rust-crate-flaw-lets-crafted-punycode-labels-slip-past-host-5dda6b.md)
 - [英特尔多代酷睿处理器新增超线程勘误，影响范围与安全影响仍待明确](informational/item-bed62f.md)
