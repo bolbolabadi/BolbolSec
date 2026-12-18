@@ -561,6 +561,7 @@ Vulnerabilities
 - [CVE-2026-131833: Heap Overflow in llama.cpp GGUF Parsing Enables Code Execution](high/cve-2026-131833-heap-overflow-in-llama-cpp-gguf-parsing-enables--24a8f3.md)
 - [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-2f892a.md)
 - [CVE-2026-131834: llama.cpp Multimodal GGUF Parsing Flaw Enables Code Execution](high/cve-2026-131834-llama-cpp-multimodal-gguf-parsing-flaw-enables-c-4f217c.md)
+- [CVE-2026-131835: Heap-Based Buffer Overflow in llama.cpp HunyuanVL GGUF Parser Enables Remote Code Execution](high/cve-2026-131835-heap-based-buffer-overflow-in-llama-cpp-hunyuanv-bf8257.md)
 - [CVE-2026-131836: Heap Overflow in llama.cpp MiniCPM-V Model Parsing](high/cve-2026-131836-heap-overflow-in-llama-cpp-minicpm-v-model-parsi-0686e7.md)
 - [CVE-2026-131837: Unauthenticated Remote Code Execution Risk in llama.cpp](high/cve-2026-131837-unauthenticated-remote-code-execution-risk-in-ll-893569.md)
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
