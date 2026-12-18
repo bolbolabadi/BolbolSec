@@ -2686,6 +2686,7 @@
 - [CVE-2026-141889؛ اجرای کد از راه دور در Google Chrome](critical/cve-2026-141889-google-chrome-3d26db.md)
 - [CVE-2026-141896؛ اجرای کد از راه دور در مؤلفه Fonts مرورگر Google Chrome](critical/cve-2026-141896-fonts-google-chrome-f681e5.md)
 - [آسیب‌پذیری CVE-2026-141898 در Google Chrome: اجرای کد خارج از سندباکس با یک صفحه HTML دستکاری‌شده](critical/cve-2026-141898-google-chrome-html-ed2735.md)
+- [CVE-2026-142155؛ دور زدن اعتبارسنجی آپلود در CodeIgniter4 و خطر اجرای کد از راه دور](critical/cve-2026-142155-codeigniter4-39c0e8.md)
 - [CVE-2026-142475؛ مدیریت نادرست امتیازات در HS86Pro14 از Shenzhen Hugsun Technology](critical/cve-2026-142475-hs86pro14-shenzhen-hugsun-technology-d8bbac.md)
 - [CVE-2026-142685؛ تصرف حساب مدیر در افزونه Essential Widgets وردپرس](critical/cve-2026-142685-essential-widgets-1f8ed6.md)
 - [CVE-2026-142748: آسیب‌پذیری تزریق کد در .NET Framework مایکروسافت](critical/cve-2026-142748-net-framework-2cebaf.md)
