@@ -860,6 +860,7 @@ Vulnerabilities
 - [CVE-2026-138872: Linux ext4 Online Resize Race Enables Out-of-Bounds Read](high/cve-2026-138872-linux-ext4-online-resize-race-enables-out-of-bou-087f09.md)
 - [CVE-2026-138885: RCU Locking Flaw Found in Linux mt76 Wi-Fi Drivers](high/cve-2026-138885-rcu-locking-flaw-found-in-linux-mt76-wi-fi-drive-73c93d.md)
 - [CVE-2026-138887: Linux mt76 mt792x SDIO Use-After-Free During Memory Pressure](high/cve-2026-138887-linux-mt76-mt792x-sdio-use-after-free-during-mem-a55274.md)
+- [CVE-2026-138889: Linux Kernel ocfs2 Suballoc Slot Validation Flaw Enables Local Kernel Panic via Unprivileged Unlink](high/cve-2026-138889-linux-kernel-ocfs2-suballoc-slot-validation-flaw-5ce224.md)
 - [CVE-2026-138891: Linux Kernel OCFS2 Mount-Error Path Leaves Recovery Thread Blocked on Freed Memory](high/cve-2026-138891-linux-kernel-ocfs2-mount-error-path-leaves-recov-19a238.md)
 - [CVE-2026-138914: Linux Kernel Meson VDEC Out-of-Bounds Write from Misaligned Canvas Sizing](high/cve-2026-138914-linux-kernel-meson-vdec-out-of-bounds-write-from-1a0f16.md)
 - [CVE-2026-138921: Linux Kernel CAAM Driver Patched for RSA Private-Key Double-Free](high/cve-2026-138921-linux-kernel-caam-driver-patched-for-rsa-private-c3f5b0.md)
