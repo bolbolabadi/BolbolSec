@@ -389,6 +389,7 @@
 - [CVE-2026-127931؛ رقابت زمانی در Windows MIDI Service Module و خطر ارتقای سطح دسترسی](high/cve-2026-127931-windows-midi-service-module-c07c1a.md)
 - [CVE-2026-127936 | آسیب‌پذیری اشاره‌گر نامعتبر در Windows NTFS؛ ارتقای امتیازات محلی](high/cve-2026-127936-windows-ntfs-8440ee.md)
 - [CVE-2026-127939؛ مسیر محلی ارتقای امتیازات در Windows Kernel](high/cve-2026-127939-windows-kernel-c536cd.md)
+- [CVE-2026-127949؛ سرریز بافر در Windows Fax Service و مسیر ارتقای امتیازات](high/cve-2026-127949-windows-fax-service-632a8d.md)
 - [CVE-2026-127951؛ ارتقای امتیازات محلی در Windows Process State Manager](high/cve-2026-127951-windows-process-state-manager-fc5363.md)
 - [CVE-2026-127953: سرریز بافر مبتنی بر heap در Windows iSCSI و خطر ارتقای امتیازات محلی](high/cve-2026-127953-heap-windows-iscsi-dc1ad4.md)
 - [آسیب‌پذیری CVE-2026-127954 در Windows NTFS؛ ارتقای محلی امتیازات در سایه نبود وصله](high/cve-2026-127954-windows-ntfs-8c438e.md)
