@@ -1035,6 +1035,7 @@
 - [CVE-2026-142674؛ خطر ارتقای امتیازات محلی در Application Virtualization مایکروسافت](high/cve-2026-142674-application-virtualization-bb8685.md)
 - [CVE-2026-142675: خطای Use after free در Windows Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-142675-use-after-free-windows-kernel-c93e5d.md)
 - [CVE-2026-142679: سرریز بافر مبتنی بر heap در Windows Print Spooler Components](high/cve-2026-142679-heap-windows-print-spooler-components-c32405.md)
+- [CVE-2026-142681: آسیب‌پذیری «استفاده پس از آزادسازی» در سرویس چاپگر ویندوز مایکروسافت](high/cve-2026-142681-8dbe86.md)
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [آسیب‌پذیری CVE-2026-142712؛ سرریز بافر هپ در Windows Failover Cluster مایکروسافت](high/cve-2026-142712-windows-failover-cluster-58e0b6.md)
