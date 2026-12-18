@@ -2259,6 +2259,7 @@
 - [CVE-2026-121827: اجرای کد از راه دور در سوکت مدیریتی ZohoCorp ManageEngine Applications Manager](critical/cve-2026-121827-zohocorp-manageengine-applications-manager-0c7e1f.md)
 - [CVE-2026-121835: آسیب‌پذیری بحرانی تزریق فرمان در IBM AIX و VIOS](critical/cve-2026-121835-ibm-aix-vios-d63a98.md)
 - [CVE-2026-122851 — سرریز بافر مبتنی بر پشته در Windows DNS و ارتقای امتیازات از راه دور](critical/cve-2026-122851-windows-dns-b8f09b.md)
+- [CVE-2026-123912: آسیب‌پذیری بحرانی نوشتن خارج از محدوده در کنترلر XHCI USB محصولات VMware](critical/cve-2026-123912-xhci-usb-vmware-aa7ba8.md)
 - [CVE-2026-124997؛ تصاحب حساب Administrator در افزونه frogerme WP Remote Users Sync](critical/cve-2026-124997-administrator-frogerme-wp-remote-users-sync-f5f51d.md)
 - [CVE-2026-124997؛ تصاحب حساب Administrator در WP Remote Users Sync](critical/cve-2026-124997-administrator-wp-remote-users-sync-9bb1c7.md)
 - [CVE-2026-125570؛ خطر اجرای کد از راه دور در OpenSSH for Windows](critical/cve-2026-125570-openssh-for-windows-fa341e.md)
