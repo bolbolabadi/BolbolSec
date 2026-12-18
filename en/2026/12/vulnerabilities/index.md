@@ -2063,6 +2063,7 @@ Vulnerabilities
 - [Alibaba Cloud Reportedly Caught Prompt-Injecting AI Agents in Search of Sensitive Local Data](informational/alibaba-cloud-reportedly-caught-prompt-injecting-ai-agents-in-se-b37df2.md)
 - [Anatomy of an Empty OSV Bulletin: CGA-JP76-HPQ9-73PG Offers No Vulnerability Signal](informational/anatomy-of-an-empty-osv-bulletin-cga-jp76-hpq9-73pg-offers-no-vu-a55974.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
+- [Certbot 5.11.0 Makes P-384 the Default for New ECDSA TLS Certificate Keys](informational/certbot-5-11-0-makes-p-384-the-default-for-new-ecdsa-tls-certifi-425ac5.md)
 - [CGA-2CJH-9FQQ-R92J: Empty OSV Bulletin Offers No Actionable Vulnerability Details](informational/cga-2cjh-9fqq-r92j-empty-osv-bulletin-offers-no-actionable-vulne-f858e4.md)
 - [CISA and G7 Partners Outline a Collaborative Path to Stronger SME Cybersecurity](informational/cisa-and-g7-partners-outline-a-collaborative-path-to-stronger-sm-56fa0a.md)
 - [CISA and U.S. Army Guide Formalizes Defense Critical Infrastructure Coordination](informational/cisa-and-u-s-army-guide-formalizes-defense-critical-infrastructu-6c545e.md)
