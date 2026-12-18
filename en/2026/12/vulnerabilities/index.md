@@ -445,6 +445,7 @@ Vulnerabilities
 - [CVE-2026-128282: Use-After-Free in Windows Hyper-V Enables Local Code Execution](high/cve-2026-128282-use-after-free-in-windows-hyper-v-enables-local--46271b.md)
 - [CVE-2026-128283: Remote Code Execution Risk in Microsoft Graphics Component](high/cve-2026-128283-remote-code-execution-risk-in-microsoft-graphics-6de4fe.md)
 - [CVE-2026-128284: Local Privilege Escalation Vulnerability in Windows Resource Manager](high/cve-2026-128284-local-privilege-escalation-vulnerability-in-wind-2469e7.md)
+- [CVE-2026-128290: High-Severity Privilege Escalation in Windows Hyper-V](high/cve-2026-128290-high-severity-privilege-escalation-in-windows-hy-d571df.md)
 - [CVE-2026-128292: Local Privilege Escalation via Windows Kernel Transaction Manager Use-After-Free](high/cve-2026-128292-local-privilege-escalation-via-windows-kernel-tr-1f2a88.md)
 - [CVE-2026-128303: Local Privilege Escalation via Windows Common Log File System Driver Race Condition](high/cve-2026-128303-local-privilege-escalation-via-windows-common-lo-701d7e.md)
 - [CVE-2026-128304: Remote Code Execution Vulnerability in Windows Fax and Scan Service](high/cve-2026-128304-remote-code-execution-vulnerability-in-windows-f-e31695.md)
