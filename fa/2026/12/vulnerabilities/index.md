@@ -1365,6 +1365,7 @@
 - [CVE-2026-145366؛ جعل هویت گواهی در Istio هنگام استفاده از امضا‌کننده خارجی](high/cve-2026-145366-istio-a55e72.md)
 - [CVE-2026-145367 — کرش‌لوپ istiod در Istio با یک ServiceEntry بدون endpoint](high/cve-2026-145367-istiod-istio-serviceentry-endpoint-8a10b5.md)
 - [CVE-2026-145368؛ پیام NACK مخرب می‌تواند کنترل‌پلن Istio را از کار بیندازد](high/cve-2026-145368-nack-istio-ee72a3.md)
+- [CVE-2026-145370 در Istio؛ یک RequestAuthentication مخرب، کنترل‌پلن را زمین می‌زند](high/cve-2026-145370-istio-requestauthentication-851bb4.md)
 - [آسیب‌پذیری CVE-2026-145371 در Istio: یک ServiceEntry ساده، کنترل‌پلن را از کار می‌اندازد](high/cve-2026-145371-istio-serviceentry-7a3b0f.md)
 - [CVE-2026-145372؛ اختلال سراسری در کنترلر Istio با دسترسی محدود Kubernetes](high/cve-2026-145372-istio-kubernetes-70219b.md)
 - [CVE-2026-145396؛ سرریز عدد صحیح و دور زدن حفاظت‌های حافظه کرنل در HomeView](high/cve-2026-145396-homeview-184ff5.md)
