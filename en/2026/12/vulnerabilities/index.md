@@ -2577,6 +2577,7 @@ Vulnerabilities
 - [CVE-2026-130098: Critical Remote Code Execution Vulnerability in Microsoft Office Visio](critical/cve-2026-130098-critical-remote-code-execution-vulnerability-in--a17d96.md)
 - [CVE-2026-130134: Critical Remote Code Execution Flaw in Microsoft Office Visio via Type Conversion Error](critical/cve-2026-130134-critical-remote-code-execution-flaw-in-microsoft-9fb2ca.md)
 - [CVE-2026-130196: Critical Unauthenticated Remote Code Execution in Microsoft Office SharePoint](critical/cve-2026-130196-critical-unauthenticated-remote-code-execution-i-790ff8.md)
+- [CVE-2026-131524: Critical Unauthenticated RCE Flaw in Cisco ASA and FTD VPN Web Servers](critical/cve-2026-131524-critical-unauthenticated-rce-flaw-in-cisco-asa-a-e3c054.md)
 - [CVE-2026-131664: Critical Remote Code Execution Risk in Microsoft Exchange Online](critical/cve-2026-131664-critical-remote-code-execution-risk-in-microsoft-f9cf7a.md)
 - [CVE-2026-132092: Critical SQL Injection in Django ORM Lookups](critical/cve-2026-132092-critical-sql-injection-in-django-orm-lookups-47249e.md)
 - [CVE-2026-132566: Critical Windows Kerberos Out-of-Bounds Write Enables Remote Code Execution](critical/cve-2026-132566-critical-windows-kerberos-out-of-bounds-write-en-0c0136.md)
