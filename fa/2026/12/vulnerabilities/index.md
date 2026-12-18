@@ -2803,6 +2803,7 @@
 - [CVE-2026-19215؛ تزریق SQL در DSM و خطر خواندن، نوشتن فایل‌های دلخواه](critical/cve-2026-19215-sql-dsm-7e9174.md)
 - [CVE-2026-19216: تزریق SQL در بسته Central Management System سامانه DSM](critical/cve-2026-19216-sql-central-management-system-dsm-078d2f.md)
 - [CVE-2026-21413 — سرریز بافر heap در تابع lossless_jpeg_load_raw کتابخانه LibRaw](critical/cve-2026-21413-heap-lossless-jpeg-load-raw-libraw-9cebb0.md)
+- [CVE-2026-44816؛ خطر ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-44816-microsoft-identity-manager-15df7c.md)
 - [CVE-2026-45493: آسیب‌پذیری Deserialization در Microsoft Identity Manager](critical/cve-2026-45493-deserialization-microsoft-identity-manager-808ac1.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
 - [CVE-2026-57593: تزریق فرمان در تابع پشتیبان‌گیری Hikvision HikCentral Professional](critical/cve-2026-57593-hikvision-hikcentral-professional-9ac39e.md)
