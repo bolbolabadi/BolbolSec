@@ -738,6 +738,7 @@ Vulnerabilities
 - [CVE-2026-138854: Linux Kernel IOMMU/DMA Scatterlist Length Overflow Allows Orphaned Mappings](high/cve-2026-138854-linux-kernel-iommu-dma-scatterlist-length-overfl-430c55.md)
 - [CVE-2026-138872: Linux ext4 Online Resize Race Enables Out-of-Bounds Read](high/cve-2026-138872-linux-ext4-online-resize-race-enables-out-of-bou-087f09.md)
 - [CVE-2026-138885: RCU Locking Flaw Found in Linux mt76 Wi-Fi Drivers](high/cve-2026-138885-rcu-locking-flaw-found-in-linux-mt76-wi-fi-drive-73c93d.md)
+- [CVE-2026-138887: Linux mt76 mt792x SDIO Use-After-Free During Memory Pressure](high/cve-2026-138887-linux-mt76-mt792x-sdio-use-after-free-during-mem-a55274.md)
 - [CVE-2026-138921: Linux Kernel CAAM Driver Patched for RSA Private-Key Double-Free](high/cve-2026-138921-linux-kernel-caam-driver-patched-for-rsa-private-c3f5b0.md)
 - [CVE-2026-138970: Linux MIPS Hugetlb Mapping Misalignment Causes Kernel Corruption](high/cve-2026-138970-linux-mips-hugetlb-mapping-misalignment-causes-k-4719d4.md)
 - [CVE-2026-139042: Linux vicodec FWHT Flaw Enables Kernel Memory Corruption](high/cve-2026-139042-linux-vicodec-fwht-flaw-enables-kernel-memory-co-ea80e6.md)
