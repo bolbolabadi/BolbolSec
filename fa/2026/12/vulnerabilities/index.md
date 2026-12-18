@@ -2478,6 +2478,7 @@
 - [CVE-2026-108183: آسیب‌پذیری بحرانی در IBM i با اجرای فرمان دلخواه از راه دور](critical/cve-2026-108183-ibm-i-ab2e10.md)
 - [CVE-2026-110389 — سرریز بافر بحرانی در Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-hitachi-jp1-snmp-system-observer-bfed10.md)
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
+- [CVE-2026-113473؛ تزریق SQL در اعتبارسنجی نشست WebSocket](critical/cve-2026-113473-sql-websocket-eba5b1.md)
 - [CVE-2026-113880؛ نوشتن دلخواه در هسته از راه سرور NFS در illumos](critical/cve-2026-113880-nfs-illumos-cedd91.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
