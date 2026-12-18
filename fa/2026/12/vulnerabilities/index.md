@@ -1510,6 +1510,7 @@
 - [CVE-2026-55268؛ استفاده پس از آزادسازی در سرویس بلوتوث AVRCP](high/cve-2026-55268-avrcp-dcf61a.md)
 - [CVE-2026-55291: دور زدن مجوز محلی با الگوی «نماینده سردرگم» — چه می‌دانیم و چه باید بکنیم؟](high/cve-2026-55291-706032.md)
 - [CVE-2026-55296: ارتقای امتیازات محلی از راه دور کش در `prepare_app_cache_dir`](high/cve-2026-55296-prepare-app-cache-dir-1e83ea.md)
+- [CVE-2026-56290: بررسی بارگذاری فایل بدون احراز هویت در Joomlack Page Builder](high/cve-2026-56290-joomlack-page-builder-394589.md)
 - [CVE-2026-56476؛ جعل توکن JWT در HCL Telco Observability](high/cve-2026-56476-jwt-hcl-telco-observability-56ec05.md)
 - [CVE-2026-5763؛ رقابت TOCTOU در virtio-scsi و خطر سرریز بافر هیپ در QEMU](high/cve-2026-5763-toctou-virtio-scsi-qemu-b5157b.md)
 - [CVE-2026-58818؛ دور زدن مجوز و ارتقای محلی امتیازات در چندین نقطه](high/cve-2026-58818-5d12ad.md)
