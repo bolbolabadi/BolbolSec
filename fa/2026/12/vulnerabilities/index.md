@@ -1510,6 +1510,7 @@
 - [CVE-2026-47815؛ جعل نقش master در SaltStack Salt و اجرای فرمان از راه دور](high/cve-2026-47815-master-saltstack-salt-a75e3c.md)
 - [CVE-2026-47817: ارتقای امتیازات در VMware SALT با یک مجوز ساده](high/cve-2026-47817-vmware-salt-0296fa.md)
 - [CVE-2026-47820: آسیب‌پذیری انکار سرویس در VMware SALT که سه شاخه اصلی را تهدید می‌کند](high/cve-2026-47820-vmware-salt-8c1180.md)
+- [CVE-2026-47824 در VMware SALT؛ حذف فایل‌های حساس از مسیر نامعتبر](high/cve-2026-47824-vmware-salt-a5681d.md)
 - [CVE-2026-47854: آسیب‌پذیری symlink در VMware SALT و مسیر ارتقای امتیازات محلی](high/cve-2026-47854-symlink-vmware-salt-7f7a44.md)
 - [CVE-2026-5431: آسیب‌پذیری Path Traversal در Honeywell Experion PKS با امکان اجرای کد از راه دور](high/cve-2026-5431-path-traversal-honeywell-experion-pks-e378ae.md)
 - [CVE-2026-5432؛ کرش کنترل‌کننده‌های Honeywell Experion PKS با دستکاری داده](high/cve-2026-5432-honeywell-experion-pks-a4aacd.md)
