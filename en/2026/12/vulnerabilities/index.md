@@ -224,6 +224,7 @@ Vulnerabilities
 - [CVE-2026-122793: Type Confusion Flaw in Windows DNS Opens Path to Remote Code Execution](high/cve-2026-122793-type-confusion-flaw-in-windows-dns-opens-path-to-b96faf.md)
 - [CVE-2026-122798: Local Privilege Escalation in Windows Biometric Service](high/cve-2026-122798-local-privilege-escalation-in-windows-biometric--c94b81.md)
 - [CVE-2026-122801: Local Privilege Escalation Through a Win32K Heap Overflow](high/cve-2026-122801-local-privilege-escalation-through-a-win32k-heap-3ef1a6.md)
+- [CVE-2026-122804: Stack-Based Buffer Overflow in Microsoft Office Visio Enables Local Code Execution](high/cve-2026-122804-stack-based-buffer-overflow-in-microsoft-office--c319c1.md)
 - [CVE-2026-122805: Windows Hyper-V Use-After-Free Enables Local Code Execution](high/cve-2026-122805-windows-hyper-v-use-after-free-enables-local-cod-e7919f.md)
 - [CVE-2026-122813: Local Privilege Escalation via Use-After-Free in Windows Autopilot](high/cve-2026-122813-local-privilege-escalation-via-use-after-free-in-1a15a0.md)
 - [CVE-2026-122819: Windows Servicing Stack Link-Following Privilege Escalation](high/cve-2026-122819-windows-servicing-stack-link-following-privilege-d9a9fd.md)
