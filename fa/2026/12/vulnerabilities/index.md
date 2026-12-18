@@ -2468,6 +2468,7 @@
 - [CVE-2026-149921؛ تهدید حذف و تغییر فایل در MongoDB Python Driver 4.12.0](critical/cve-2026-149921-mongodb-python-driver-4-12-0-4d6727.md)
 - [CVE-2026-150350؛ دور زدن سطح‌بندی دسترسی در Incus با امکان اجرای کد از راه دور](critical/cve-2026-150350-incus-bb9f5f.md)
 - [CVE-2026-150443: تزریق SQL در کتابخانه tedious از راه نام ستون‌های Bulk Load](critical/cve-2026-150443-sql-tedious-bulk-load-a223ab.md)
+- [CVE-2026-151156: آسیب‌پذیری تزریق دستور بحرانی در Ruijie ReyeeOS با اکسپلویت عمومی](critical/cve-2026-151156-ruijie-reyeeos-3f9a3f.md)
 - [CVE-2026-151973؛ اجرای کد از راه دور در net-snmp snmpd بر اثر غیبت کنترل دسترسی](critical/cve-2026-151973-net-snmp-snmpd-7c9ee0.md)
 - [CVE-2026-152164: آسیب‌پذیری تزریق فرمان در روتر D-Link AQUILA PRO AI M60](critical/cve-2026-152164-d-link-aquila-pro-ai-m60-09a4a1.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
