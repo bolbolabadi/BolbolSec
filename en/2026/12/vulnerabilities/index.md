@@ -2853,6 +2853,7 @@ Vulnerabilities
 - [CVE-2026-58897: Critical Remote Privilege-Escalation Risk Identified](critical/cve-2026-58897-critical-remote-privilege-escalation-risk-identif-840f9a.md)
 - [CVE-2026-58983: Critical Permission Bypass in EAP Session Configuration](critical/cve-2026-58983-critical-permission-bypass-in-eap-session-configu-d24d18.md)
 - [CVE-2026-59024: Critical Out-of-Bounds Write in Google Android 17.0](critical/cve-2026-59024-critical-out-of-bounds-write-in-google-android-17-dfc73c.md)
+- [CVE-2026-59367: Spring LDAP Test Server Exposes Administrative Directory Access](critical/cve-2026-59367-spring-ldap-test-server-exposes-administrative-di-bd8a19.md)
 - [CVE-2026-59411: Spring Boot Actuator Security Disabled on Cloud Foundry](critical/cve-2026-59411-spring-boot-actuator-security-disabled-on-cloud-f-054ec3.md)
 - [CVE-2026-59414: Trailing-Slash Mismatch Can Bypass Path Security Rules](critical/cve-2026-59414-trailing-slash-mismatch-can-bypass-path-security--ebf2e4.md)
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
