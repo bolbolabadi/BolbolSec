@@ -2198,6 +2198,7 @@ Vulnerabilities
 - [CVE-2026-24202: Insecure Default Initialization in NVIDIA NemoClaw for Linux](medium/cve-2026-24202-insecure-default-initialization-in-nvidia-nemocla-560fa9.md)
 - [CVE-2026-34870: Unthrottled Resource Allocation in Hitachi Virtual Storage Platform One Block Disk Arrays](medium/cve-2026-34870-unthrottled-resource-allocation-in-hitachi-virtua-d3cc56.md)
 - [CVE-2026-41531: Integrity-check validation flaw affects broad Hitachi Virtual Storage Platform portfolio](medium/cve-2026-41531-integrity-check-validation-flaw-affects-broad-hit-d2d7a5.md)
+- [CVE-2026-43994: Coturn OAuth Token Stack Overflow Confirms Stack Corruption, Not Verified RCE](medium/cve-2026-43994-coturn-oauth-token-stack-overflow-confirms-stack--1d064a.md)
 - [CVE-2026-47677: FacturaScripts TOTP Authentication Bypass](medium/cve-2026-47677-facturascripts-totp-authentication-bypass-d3c626.md)
 - [CVE-2026-59348: RediSearch Query Injection in RedisChatMemoryRepository Broadens Search Scope](medium/cve-2026-59348-redisearch-query-injection-in-redischatmemoryrepo-27d69c.md)
 - [CVE-2026-59353: XMPP Response Spoofing in `XmppSenderConnection` via Cleartext Thread Identifiers](medium/cve-2026-59353-xmpp-response-spoofing-in-xmppsenderconnection-vi-096016.md)
