@@ -293,6 +293,7 @@ Vulnerabilities
 - [CVE-2026-124119: Local Privilege Escalation in Microsoft Windows Search Component](high/cve-2026-124119-local-privilege-escalation-in-microsoft-windows--6e0ef5.md)
 - [CVE-2026-124120: Use-After-Free Flaw in Windows Event Logging Service Enables Remote Privilege Elevation](high/cve-2026-124120-use-after-free-flaw-in-windows-event-logging-ser-7d424c.md)
 - [CVE-2026-124124: Local Privilege Escalation via Type Confusion in Windows Frame Server Network Camera Source](high/cve-2026-124124-local-privilege-escalation-via-type-confusion-in-71e9df.md)
+- [CVE-2026-124128: Heap-Based Buffer Overflow in Application Virtualization Allows Local Privilege Elevation](high/cve-2026-124128-heap-based-buffer-overflow-in-application-virtua-f256b4.md)
 - [CVE-2026-124129: Integer Overflow in Windows Biometric Service Enables Local Privilege Escalation](high/cve-2026-124129-integer-overflow-in-windows-biometric-service-en-2725c3.md)
 - [CVE-2026-124139: Stack-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-124139-stack-based-buffer-overflow-in-microsoft-office--b874f9.md)
 - [CVE-2026-124154: Local Privilege Escalation in Windows Device Query Broker](high/cve-2026-124154-local-privilege-escalation-in-windows-device-que-b3d6aa.md)
