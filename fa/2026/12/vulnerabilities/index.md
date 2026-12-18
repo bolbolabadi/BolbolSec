@@ -2526,6 +2526,7 @@
 - [CVE-2026-140084؛ دور زدن جداسازی پروژه‌ها و اجرای کد root در Canonical LXD](critical/cve-2026-140084-root-canonical-lxd-b5032c.md)
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
 - [CVE-2026-140097؛ اجرای کد از راه دور در سرور توسعه Vite](critical/cve-2026-140097-vite-3242d1.md)
+- [CVE-2026-141271: مسیر ارتقای امتیازات از manager به admin در Apache Karaf](critical/cve-2026-141271-manager-admin-apache-karaf-92f175.md)
 - [آسیب‌پذیری CVE-2026-141373 در OpenShift؛ نشت توکن OLM و خطر تسخیر کامل کلاستر](critical/cve-2026-141373-openshift-olm-1e74a2.md)
 - [CVE-2026-141666؛ سرریز بافر heap در Windows Imaging Component با خطر اجرای کد از راه دور](critical/cve-2026-141666-heap-windows-imaging-component-50a52d.md)
 - [CVE-2026-141683؛ اجرای کد از راه دور در Canvas مرورگر Google Chrome](critical/cve-2026-141683-canvas-google-chrome-7b2129.md)
