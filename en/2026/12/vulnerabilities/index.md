@@ -1545,6 +1545,7 @@ Vulnerabilities
 - [CVE-2026-41867: Salt virtualenv flaws enable authenticated arbitrary code execution](high/cve-2026-41867-salt-virtualenv-flaws-enable-authenticated-arbitr-994c42.md)
 - [CVE-2026-45530: Local Privilege Escalation via Improper Manifest Validation](high/cve-2026-45530-local-privilege-escalation-via-improper-manifest--2d6244.md)
 - [CVE-2026-45590: Privilege Escalation via Unsafe Deserialization in Microsoft Identity Manager](high/cve-2026-45590-privilege-escalation-via-unsafe-deserialization-i-107d03.md)
+- [CVE-2026-47796: Authenticated Command Injection in Salt Network Functions](high/cve-2026-47796-authenticated-command-injection-in-salt-network-f-4014df.md)
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
 - [CVE-2026-47798: Salt master eauth token exposure enables local privilege delegation](high/cve-2026-47798-salt-master-eauth-token-exposure-enables-local-pr-467d15.md)
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
