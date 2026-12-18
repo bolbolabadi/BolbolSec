@@ -2824,6 +2824,7 @@ Vulnerabilities
 - [CVE-2026-144371: Critical Use-After-Free in Windows Hyper-V Enables Pre-Auth Remote Privilege Elevation](critical/cve-2026-144371-critical-use-after-free-in-windows-hyper-v-enabl-7e1548.md)
 - [CVE-2026-144884: Critical Unauthenticated Stack Buffer Overflow Disclosed in D-Link DIR-505 Web UI](critical/cve-2026-144884-critical-unauthenticated-stack-buffer-overflow-d-5d1dec.md)
 - [CVE-2026-144988: TOTOLINK CA1200-PoE Authentication Bypass Enables Remote Admin Takeover](critical/cve-2026-144988-totolink-ca1200-poe-authentication-bypass-enable-4ef0bf.md)
+- [CVE-2026-145393: Critical macOS Input-Validation Flaw Enables Remote Code Execution](critical/cve-2026-145393-critical-macos-input-validation-flaw-enables-rem-b3339d.md)
 - [CVE-2026-145650: pnpm Path Traversal Can Escape the Global Virtual Store](critical/cve-2026-145650-pnpm-path-traversal-can-escape-the-global-virtua-16ed2c.md)
 - [CVE-2026-145693: Critical Cross-Site Scripting Vulnerability Disclosed in Microsoft Exchange Server 2016 and 2019](critical/cve-2026-145693-critical-cross-site-scripting-vulnerability-disc-cfecb5.md)
 - [CVE-2026-145700: Critical Pre-Authentication RCE Flaw Disclosed in Microsoft Intune](critical/cve-2026-145700-critical-pre-authentication-rce-flaw-disclosed-i-499927.md)
