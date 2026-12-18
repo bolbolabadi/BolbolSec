@@ -1273,6 +1273,7 @@
 - [CVE-2026-151036؛ نوشتن خارج از محدوده در فیلتر waveform نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151036-waveform-ffmpeg-211063.md)
 - [CVE-2026-151042؛ نوشتن خارج از محدوده در هیپ فیلتر dctdnoiz در FFmpeg](high/cve-2026-151042-dctdnoiz-ffmpeg-ce3414.md)
 - [CVE-2026-151185؛ تزریق فرمان در Vim هنگام باز‌کردن راهنمای PowerShell](high/cve-2026-151185-vim-powershell-6e6977.md)
+- [CVE-2026-151237: تزریق آرگومان در Evince به‌خاطر اصلاح ناقص](high/cve-2026-151237-evince-4e5340.md)
 - [CVE-2026-151515؛ مهاجم می‌تواند با FormData، سرویس Axios را از کار بیندازد](high/cve-2026-151515-formdata-axios-34970a.md)
 - [CVE-2026-16012؛ دور زدن کنترل‌های امنیتی در ABB Ability™ Edgenius](high/cve-2026-16012-abb-ability-edgenius-684726.md)
 - [CVE-2026-16549؛ کنترل دسترسی ناقص در DSM فایل‌های دلخواه را در اختیار کاربران می‌گذارد](high/cve-2026-16549-dsm-919810.md)
