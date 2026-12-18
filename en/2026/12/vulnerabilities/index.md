@@ -1342,6 +1342,7 @@ Vulnerabilities
 - [CVE-2026-146837: GNU C Library `catopen` Locale Traversal Opens Door to Arbitrary Code Execution](high/cve-2026-146837-gnu-c-library-catopen-locale-traversal-opens-doo-c2a4ad.md)
 - [CVE-2026-146838: GNU C Library Locale Flaw Can Undermine Conversion Buffer Sizing](high/cve-2026-146838-gnu-c-library-locale-flaw-can-undermine-conversi-70fcc6.md)
 - [CVE-2026-147027: Mozilla Firefox and Thunderbird SVG Use-After-Free Flaw](high/cve-2026-147027-mozilla-firefox-and-thunderbird-svg-use-after-fr-f5dc38.md)
+- [CVE-2026-147029: Use-after-free vulnerability affects Firefox and Thunderbird Layout component](high/cve-2026-147029-use-after-free-vulnerability-affects-firefox-and-aa9755.md)
 - [CVE-2026-147033: High-Severity Use-After-Free in Mozilla JavaScript Engines](high/cve-2026-147033-high-severity-use-after-free-in-mozilla-javascri-542114.md)
 - [CVE-2026-147035: Mozilla Firefox and Thunderbird Use-After-Free Vulnerability](high/cve-2026-147035-mozilla-firefox-and-thunderbird-use-after-free-v-6d9c9b.md)
 - [CVE-2026-147038: Use-after-free in Mozilla's Layout component affects Firefox and Thunderbird](high/cve-2026-147038-use-after-free-in-mozilla-s-layout-component-aff-b61041.md)
