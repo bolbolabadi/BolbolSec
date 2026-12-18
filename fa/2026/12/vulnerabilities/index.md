@@ -2396,6 +2396,7 @@
 - [CVE-2026-137294؛ افشای اطلاعات ورود ثابت در HPE Networking Central On-Premises](critical/cve-2026-137294-hpe-networking-central-on-premises-f357bf.md)
 - [CVE-2026-137330؛ تزریق شیء PHP در vBulletin با خطر اجرای کد از راه دور](critical/cve-2026-137330-php-vbulletin-7b9bcb.md)
 - [CVE-2026-137331؛ حذف دائمی محتوا در vBulletin با دور زدن کنترل دسترسی](critical/cve-2026-137331-vbulletin-157813.md)
+- [CVE-2026-137481؛ دور زدن احراز هویت و سطح‌بندی دسترسی در Traefik](critical/cve-2026-137481-traefik-9e7874.md)
 - [آسیب‌پذیری CVE-2026-137827 در آپاچی؛ همگام‌سازی ناقص HTTP/2 می‌تواند به اجرای کد از راه دور منجر شود](critical/cve-2026-137827-http-2-75b4b4.md)
 - [CVE-2026-137834؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Zimbra Collaboration Suite](critical/cve-2026-137834-zimbra-collaboration-suite-32cebc.md)
 - [CVE-2026-137835؛ اجرای JavaScript از طریق نام فرستنده در Zimbra](critical/cve-2026-137835-javascript-zimbra-482c14.md)
