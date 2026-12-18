@@ -1527,6 +1527,7 @@ Vulnerabilities
 - [CVE-2026-99868: Linux AMD KFD SVM Range Splitting Causes VRAM Accounting Errors](high/cve-2026-99868-linux-amd-kfd-svm-range-splitting-causes-vram-acc-4ec815.md)
 - [CVE-2026-99874: Linux Kernel AMD KFD CRIU Queue Restoration Lacks Control-Stack Validation](high/cve-2026-99874-linux-kernel-amd-kfd-criu-queue-restoration-lacks-231df5.md)
 - [CVE-2026-99889: Linux Ceph Client Xattr Parsing Flaw Corrupts Kernel Memory on 32-Bit Systems](high/cve-2026-99889-linux-ceph-client-xattr-parsing-flaw-corrupts-ker-2b5ab5.md)
+- [CVE-2026-99890: Integer Overflow in Linux Kernel Ceph Client Fragtree Parser Enables Client-Side Denial-of-Service via Malicious MDS Reply](high/cve-2026-99890-integer-overflow-in-linux-kernel-ceph-client-frag-fee21a.md)
 - [CVE-2026-99896: Linux Ceph Client 32-Bit Readdir Overflow Enables Kernel Out-of-Bounds Writes](high/cve-2026-99896-linux-ceph-client-32-bit-readdir-overflow-enables-9e4446.md)
 - [CVE-2026-99904: Linux Ceph Client Longname Buffer Overflow in ceph_fname_to_usr()](high/cve-2026-99904-linux-ceph-client-longname-buffer-overflow-in-cep-3aa2c4.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
