@@ -1581,6 +1581,7 @@
 - [CVE-2026-91745؛ اجرای کد دلخواه در sandbox مرورگر Google Chrome](high/cve-2026-91745-sandbox-google-chrome-cfc29d.md)
 - [CVE-2026-92350؛ اختلال موقت مودم Unisoc پس از پردازش پیام‌های نامعتبر](high/cve-2026-92350-unisoc-6afdae.md)
 - [CVE-2026-92352 در مودم Unisoc؛ انکار سرویس موقت با پیام ناقص 5G NR RRC](high/cve-2026-92352-unisoc-5g-nr-rrc-4a25c3.md)
+- [CVE-2026-92373: آسیب‌پذیری ارتقای امتیاز محلی در افزونه پشتیبان‌گیری TeamViewer برای ویندوز](high/cve-2026-92373-teamviewer-64cd73.md)
 - [CVE-2026-92614؛ تصرف حساب وردپرس از راه صفحه رضایت جعلی OAuth در افزونه Events Manager](high/cve-2026-92614-oauth-events-manager-cb5bcb.md)
 - [CVE-2026-92728؛ نوشتن خارج از محدوده heap در پارسر DNS نسخه دوم GRUB2](high/cve-2026-92728-heap-dns-grub2-31ddb8.md)
 - [CVE-2026-93359: تزریق فرمان root در تنظیمات OpenVPN دستگاه Advantech WISE-6610](high/cve-2026-93359-root-openvpn-advantech-wise-6610-86216d.md)
