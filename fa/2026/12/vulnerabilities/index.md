@@ -921,6 +921,7 @@
 - [آسیب‌پذیری CVE-2026-141565 در Visual Studio؛ افزایش محلی سطح دسترسی از مسیر double free](high/cve-2026-141565-visual-studio-double-free-f83ea1.md)
 - [CVE-2026-141566؛ ارتقای دسترسی محلی در Microsoft Visual Studio با استفاده از حافظه آزاد‌شده](high/cve-2026-141566-microsoft-visual-studio-9c3a38.md)
 - [CVE-2026-141567؛ مسیر ارتقای امتیازات محلی در Visual Studio](high/cve-2026-141567-visual-studio-d7d1cf.md)
+- [آسیب‌پذیری CVE-2026-141569 در Visual Studio؛ ارتقای محلی امتیازات با یک ایراد use after free](high/cve-2026-141569-visual-studio-use-after-free-4a5a56.md)
 - [CVE-2026-141570؛ ارتقای امتیازات محلی در Microsoft Office با آسیب‌پذیری use after free](high/cve-2026-141570-microsoft-office-use-after-free-401778.md)
 - [CVE-2026-141571؛ اجرای کد از راه دور در Microsoft Office SharePoint](high/cve-2026-141571-microsoft-office-sharepoint-a453aa.md)
 - [CVE-2026-141572؛ دور زدن احراز هویت و ارتقای امتیازات در Microsoft Office SharePoint](high/cve-2026-141572-microsoft-office-sharepoint-5f5399.md)
