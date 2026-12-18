@@ -950,6 +950,7 @@ Vulnerabilities
 - [CVE-2026-141659: Heap Overflow in Microsoft Office PowerPoint Enables Remote Code Execution](high/cve-2026-141659-heap-overflow-in-microsoft-office-powerpoint-ena-386a3f.md)
 - [CVE-2026-141660: Heap-Based Buffer Overflow Enables Remote Code Execution in Microsoft Office Excel](high/cve-2026-141660-heap-based-buffer-overflow-enables-remote-code-e-d9d46c.md)
 - [CVE-2026-141661: High-Severity Out-of-Bounds Write in Microsoft Office Visio Enables Remote Code Execution](high/cve-2026-141661-high-severity-out-of-bounds-write-in-microsoft-o-303299.md)
+- [CVE-2026-141662: Heap-Based Buffer Overflow in Microsoft PowerPoint Enables Remote Code Execution (CVSS 8.8)](high/cve-2026-141662-heap-based-buffer-overflow-in-microsoft-powerpoi-436401.md)
 - [CVE-2026-141664: High-Severity Double-Free Vulnerability in Microsoft Office Word](high/cve-2026-141664-high-severity-double-free-vulnerability-in-micro-d8e655.md)
 - [CVE-2026-141665: Heap-Based Buffer Overflow in Microsoft PowerPoint Enables Network Code Execution](high/cve-2026-141665-heap-based-buffer-overflow-in-microsoft-powerpoi-b4845d.md)
 - [CVE-2026-141667: Heap-Based Buffer Overflow in Windows Imaging Component Rated 8.8 — Details Remain Thin](high/cve-2026-141667-heap-based-buffer-overflow-in-windows-imaging-co-664dbd.md)
