@@ -1209,6 +1209,7 @@ Vulnerabilities
 - [CVE-2026-145091: Resource Exhaustion Flaw in pypdf Allows Malicious PDFs to Trigger Denial of Service](high/cve-2026-145091-resource-exhaustion-flaw-in-pypdf-allows-malicio-2c58ca.md)
 - [CVE-2026-145153: LangChain4j Embedding Store Metadata Filter Injection Affects Five Vector Backends](high/cve-2026-145153-langchain4j-embedding-store-metadata-filter-inje-8136d0.md)
 - [CVE-2026-145173: radare2 RPRJ Files Enable OS Command Injection](high/cve-2026-145173-radare2-rprj-files-enable-os-command-injection-2f6c34.md)
+- [CVE-2026-145261: Network Code Execution Risk in Windows Storage Port Driver](high/cve-2026-145261-network-code-execution-risk-in-windows-storage-p-484b17.md)
 - [CVE-2026-145284: Local Privilege Escalation via SSRF in Windows DIAL Client](high/cve-2026-145284-local-privilege-escalation-via-ssrf-in-windows-d-397c17.md)
 - [CVE-2026-145285: Use-After-Free Vulnerability in Microsoft QWAVE Service Enables Local Privilege Escalation](high/cve-2026-145285-use-after-free-vulnerability-in-microsoft-qwave--93c0d4.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
