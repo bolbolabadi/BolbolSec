@@ -1336,6 +1336,7 @@ Vulnerabilities
 - [CVE-2026-143943: Node.js TLS Flaw Can Misverify Bracketed IPv6 Endpoints](high/cve-2026-143943-node-js-tls-flaw-can-misverify-bracketed-ipv6-en-f2717b.md)
 - [CVE-2026-143948: Node.js Crypto PEM Passphrase Prompt Enables Remote Denial of Service](high/cve-2026-143948-node-js-crypto-pem-passphrase-prompt-enables-rem-c3a999.md)
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
+- [CVE-2026-144070: Stored XSS in The Plus Addons for Elementor Page Builder Lite Fixed in 6.6.3](high/cve-2026-144070-stored-xss-in-the-plus-addons-for-elementor-page-e06885.md)
 - [CVE-2026-144158: Local File Inclusion Flaw in Castos Seriously Simple Podcasting](high/cve-2026-144158-local-file-inclusion-flaw-in-castos-seriously-si-e8effb.md)
 - [CVE-2026-144222: Exposed Dangerous Method in Autodesk Fusion Could Hand Attackers Valid Authentication Tokens](high/cve-2026-144222-exposed-dangerous-method-in-autodesk-fusion-coul-dd3543.md)
 - [CVE-2026-144223: Unprotected WebView Debugging Interface Enables Local File and Token Theft in Autodesk Fusion](high/cve-2026-144223-unprotected-webview-debugging-interface-enables--d73083.md)
