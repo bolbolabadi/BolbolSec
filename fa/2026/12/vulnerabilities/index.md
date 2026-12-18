@@ -995,6 +995,7 @@
 - [آسیب‌پذیری CVE-2026-142712؛ سرریز بافر هپ در Windows Failover Cluster مایکروسافت](high/cve-2026-142712-windows-failover-cluster-58e0b6.md)
 - [CVE-2026-142714؛ ارتقای امتیازات محلی در Microsoft Windows Cryptographic Services](high/cve-2026-142714-microsoft-windows-cryptographic-services-ff82cd.md)
 - [CVE-2026-142721: رقابت زمانی در درایور Windows Cloud Files و ارتقای امتیازات محلی](high/cve-2026-142721-windows-cloud-files-55e79f.md)
+- [CVE-2026-142722؛ ارتقای امتیازات محلی از راه Use after free در Windows TPM](high/cve-2026-142722-use-after-free-windows-tpm-f848af.md)
 - [CVE-2026-142726؛ مسیر ارتقای امتیازات محلی در Windows Active Directory](high/cve-2026-142726-windows-active-directory-05e820.md)
 - [CVE-2026-142727: نقص use-after-free در Windows DHCP Server با پیامد بالقوه اجرای کد از راه دور](high/cve-2026-142727-use-after-free-windows-dhcp-server-96b2ef.md)
 - [CVE-2026-142744: آسیب‌پذیری ارجاع به اشاره‌گر نامعتبر در درایور ODBC مایکروسافت SQL Server](high/cve-2026-142744-odbc-sql-server-63e1f3.md)
