@@ -2288,6 +2288,7 @@ Vulnerabilities
 - [CVE-2026-81222: Dell Secure Connect Gateway Virtual Edition Improper Certificate Validation](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-impro-da564e.md)
 - [CVE-2026-81229: Sensitive Information Exposure in Dell Secure Connect Gateway Logs](low/cve-2026-81229-sensitive-information-exposure-in-dell-secure-con-59ba6d.md)
 - [CVE-2026-88713: SSRF in vexa.ai Vexa Exposes Deployment-Internal Hosts Below 0.12.27](low/cve-2026-88713-ssrf-in-vexa-ai-vexa-exposes-deployment-internal--a48bae.md)
+- [Directorist WordPress Plugin Authorization Bypass (EUVD-2026-156320) Enables Unauthenticated Subscriber Account Creation](low/directorist-wordpress-plugin-authorization-bypass-euvd-2026-1563-67554c.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [Linux Kernel CVE-2026-139409: Missing IRQ Validation in comedi dt2814 Driver Enables Kernel Use-After-Free](low/linux-kernel-cve-2026-139409-missing-irq-validation-in-comedi-dt-0a0369.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
