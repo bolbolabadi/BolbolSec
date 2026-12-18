@@ -1429,6 +1429,7 @@ Vulnerabilities
 - [CVE-2026-147320: Stored XSS in Xylus Themes WP Event Aggregator](high/cve-2026-147320-stored-xss-in-xylus-themes-wp-event-aggregator-85ba32.md)
 - [CVE-2026-147388: Psono Client WebAuthn Origin-Validation Flaw](high/cve-2026-147388-psono-client-webauthn-origin-validation-flaw-6948ce.md)
 - [CVE-2026-147393: Psono Android App Allows SSO Callback Hijack via Shared URI Scheme](high/cve-2026-147393-psono-android-app-allows-sso-callback-hijack-via-e65ea4.md)
+- [CVE-2026-147499: Authenticated Path Traversal in Wazuh Manager Enables Queue Deletion](high/cve-2026-147499-authenticated-path-traversal-in-wazuh-manager-en-42f007.md)
 - [CVE-2026-147505: Uncontrolled Recursion in jsdiff applyPatches() Enables Denial-of-Service via Crafted Multi-File Patches](high/cve-2026-147505-uncontrolled-recursion-in-jsdiff-applypatches-en-e841eb.md)
 - [CVE-2026-147581: Unauthenticated MongoDB Server Diagnostic Command Can Cause Persistent Denial of Service](high/cve-2026-147581-unauthenticated-mongodb-server-diagnostic-comman-0c80bb.md)
 - [CVE-2026-147582: Unauthenticated Logical-Time Manipulation Disrupts MongoDB Sharded Clusters](high/cve-2026-147582-unauthenticated-logical-time-manipulation-disrup-ec8071.md)
