@@ -1134,6 +1134,7 @@ Vulnerabilities
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142712: Remote Code Execution Flaw in Windows Failover Cluster](high/cve-2026-142712-remote-code-execution-flaw-in-windows-failover-c-c9764b.md)
 - [CVE-2026-142713: Unauthenticated Remote Code Execution Flaw in Windows Failover Cluster](high/cve-2026-142713-unauthenticated-remote-code-execution-flaw-in-wi-0ab3db.md)
+- [CVE-2026-142714: Use-After-Free in Windows Cryptographic Services Opens Local Privilege Escalation Path](high/cve-2026-142714-use-after-free-in-windows-cryptographic-services-dc98db.md)
 - [CVE-2026-142718: Local Privilege Elevation Flaw Found in Windows NetBIOS](high/cve-2026-142718-local-privilege-elevation-flaw-found-in-windows--ab3d4e.md)
 - [CVE-2026-142719: Local Privilege Escalation in Microsoft NDIS via Unchecked Buffer Length in ndis.sys](high/cve-2026-142719-local-privilege-escalation-in-microsoft-ndis-via-092166.md)
 - [CVE-2026-142721: Race Condition in Windows Cloud Files Mini Filter Driver Enables Local Privilege Escalation](high/cve-2026-142721-race-condition-in-windows-cloud-files-mini-filte-5dfd0f.md)
