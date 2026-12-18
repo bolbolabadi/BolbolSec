@@ -583,6 +583,7 @@
 - [CVE-2026-132324؛ آسیب‌پذیری نوشتن خارج از محدوده در پردازش مدل سه‌بعدی macOS](high/cve-2026-132324-macos-7501a0.md)
 - [CVE-2026-132409؛ اشکال use-after-free در HomeView Software و سیستم‌عامل‌های Apple](high/cve-2026-132409-use-after-free-homeview-software-apple-44d2d6.md)
 - [CVE-2026-132436؛ نوشتن خارج از محدوده در نسخه‌های قدیمی اپل](high/cve-2026-132436-cf84c2.md)
+- [CVE-2026-132512؛ نوشتن خارج از محدوده حافظه در پردازش محتوای وب اپل](high/cve-2026-132512-3bdf60.md)
 - [CVE-2026-132519؛ نوشتن خارج از محدوده حافظه در Safari](high/cve-2026-132519-safari-92cf6b.md)
 - [CVE-2026-132543؛ اجرای کد دلخواه با باز کردن آرشیو آسیب‌ناسازه در macOS Golden Gate](high/cve-2026-132543-macos-golden-gate-6aa9ba.md)
 - [CVE-2026-132551؛ خرابی حافظه در سیستم‌عامل‌های Apple و خطر انکار سرویس](high/cve-2026-132551-apple-60efb0.md)
