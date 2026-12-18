@@ -923,6 +923,7 @@
 - [CVE-2026-141582؛ اجرای کد از راه دور با باز‌کردن فایل Excel](high/cve-2026-141582-excel-96f55f.md)
 - [CVE-2026-141584؛ سرریز بافر در Microsoft Graphics Component با اجرای کد محلی](high/cve-2026-141584-microsoft-graphics-component-b9bca9.md)
 - [CVE-2026-141586؛ خطای double free در Microsoft Office Excel با امکان اجرای کد از راه دور](high/cve-2026-141586-double-free-microsoft-office-excel-890a50.md)
+- [CVE-2026-141595؛ محاصره CPU در libexpat با XML حاوی DTD داخلی](high/cve-2026-141595-cpu-libexpat-xml-dtd-9da46a.md)
 - [CVE-2026-141618: دور زدن محدودیت منبع اتصال نقش‌ها در MongoDB Server از راه گواهی کلاینت](high/cve-2026-141618-mongodb-server-c61102.md)
 - [CVE-2026-141621؛ خطرناک‌ترین چیز، اختلاف داده در replica set است](high/cve-2026-141621-replica-set-599fc4.md)
 - [CVE-2026-141622: افشای اطلاعات احراز هویت در MongoDB Server از مسیر خروجی فرمان‌های تشخیصی](high/cve-2026-141622-mongodb-server-c5775e.md)
