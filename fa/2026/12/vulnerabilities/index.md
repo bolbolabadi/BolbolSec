@@ -1722,6 +1722,7 @@
 - [ارتقای امتیازات در Emby Server با CVE-2026-144410؛ از حساب عادی تا اجرای کد روی سرور](high/emby-server-cve-2026-144410-e2f6db.md)
 - [EUVD-2026-153678؛ خطر انکار سرویس Teleport با پیام‌های بیش‌ازحد بزرگ](high/euvd-2026-153678-teleport-7941a3.md)
 - [بررسی EUVD-2026-154717: سرریز بافر مبتنی بر پشته در BlackVue K970X Plus 1.003](high/euvd-2026-154717-blackvue-k970x-plus-1-003-e69189.md)
+- [سرریز بافر در Excel مایکروسافت: نگاهی به CVE-2026-145706](high/excel-cve-2026-145706-e5d9a0.md)
 - [سرریز بافر heap در Hyper-V مایکروسافت (CVE-2026-122214): راهنمای کامل برای تیم‌های امنیتی](high/heap-hyper-v-cve-2026-122214-9febaa.md)
 - [سرریز بافر heap در Microsoft Office Excel: بررسی CVE-2026-129216](high/heap-microsoft-office-excel-cve-2026-129216-fdb181.md)
 - [سرریز بافر مبتنی بر heap در Microsoft Office Excel؛ تحلیل CVE-2026-130220](high/heap-microsoft-office-excel-cve-2026-130220-c10201.md)
