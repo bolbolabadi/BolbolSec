@@ -833,6 +833,7 @@ Vulnerabilities
 - [CVE-2026-138849: Unsafe Userspace Memory Lifecycle in Linux Kernel fastrpc Audio PD](high/cve-2026-138849-unsafe-userspace-memory-lifecycle-in-linux-kerne-d8b548.md)
 - [CVE-2026-138853: Linux Kernel DRM/TTM NULL Pointer Dereference Crashes Systems via AMDGPU Mapping Path](high/cve-2026-138853-linux-kernel-drm-ttm-null-pointer-dereference-cr-0ed2da.md)
 - [CVE-2026-138854: Linux Kernel IOMMU/DMA Scatterlist Length Overflow Allows Orphaned Mappings](high/cve-2026-138854-linux-kernel-iommu-dma-scatterlist-length-overfl-430c55.md)
+- [CVE-2026-138870: Linux Kernel RISC-V CFI Shadow-Stack Bug Enables Kernel Memory Corruption](high/cve-2026-138870-linux-kernel-risc-v-cfi-shadow-stack-bug-enables-905265.md)
 - [CVE-2026-138872: Linux ext4 Online Resize Race Enables Out-of-Bounds Read](high/cve-2026-138872-linux-ext4-online-resize-race-enables-out-of-bou-087f09.md)
 - [CVE-2026-138885: RCU Locking Flaw Found in Linux mt76 Wi-Fi Drivers](high/cve-2026-138885-rcu-locking-flaw-found-in-linux-mt76-wi-fi-drive-73c93d.md)
 - [CVE-2026-138887: Linux mt76 mt792x SDIO Use-After-Free During Memory Pressure](high/cve-2026-138887-linux-mt76-mt792x-sdio-use-after-free-during-mem-a55274.md)
