@@ -1219,6 +1219,7 @@ Vulnerabilities
 - [CVE-2026-145312: Remote Code Execution Risk in Windows Fax Compose Form](high/cve-2026-145312-remote-code-execution-risk-in-windows-fax-compos-3e2550.md)
 - [CVE-2026-145320: Local Privilege Escalation via Untrusted Pointer Dereference in Windows Portable Device MTP Driver](high/cve-2026-145320-local-privilege-escalation-via-untrusted-pointer-b83837.md)
 - [CVE-2026-145323: Remote Code Execution Vulnerability in Windows Redirected Drive Buffering](high/cve-2026-145323-remote-code-execution-vulnerability-in-windows-r-3173f7.md)
+- [CVE-2026-145325: Use-After-Free in Windows LLTD Protocol Enables Local Privilege Escalation](high/cve-2026-145325-use-after-free-in-windows-lltd-protocol-enables--926d46.md)
 - [CVE-2026-145326: Improper Authorization in Windows Error Reporting Enables Local Privilege Escalation](high/cve-2026-145326-improper-authorization-in-windows-error-reportin-439490.md)
 - [CVE-2026-145330: Local Privilege Escalation in Microsoft Windows Hyper-V](high/cve-2026-145330-local-privilege-escalation-in-microsoft-windows--4a381f.md)
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
