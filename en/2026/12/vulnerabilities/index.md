@@ -2709,6 +2709,7 @@ Vulnerabilities
 - [CVE-2026-139115: Linux RNBD Server Use-After-Free and Double-Free](critical/cve-2026-139115-linux-rnbd-server-use-after-free-and-double-free-2c360e.md)
 - [CVE-2026-139120: Linux Kernel blk-mq Queue Initialization Race Condition Enables Memory Corruption](critical/cve-2026-139120-linux-kernel-blk-mq-queue-initialization-race-co-0a230f.md)
 - [CVE-2026-139768: Critical Signed-to-Unsigned Confusion in Linux Kernel DLM Triggers Stack Buffer Overflow](critical/cve-2026-139768-critical-signed-to-unsigned-confusion-in-linux-k-ae865a.md)
+- [CVE-2026-139934: Critical Authorization Flaw Enables Unauthenticated Privilege Escalation in Microsoft Azure API Management](critical/cve-2026-139934-critical-authorization-flaw-enables-unauthentica-fa9f74.md)
 - [CVE-2026-140084: Authorization Bypass in Canonical LXD Resource-Creation Endpoints (5.21.0–5.21.9)](critical/cve-2026-140084-authorization-bypass-in-canonical-lxd-resource-c-92091a.md)
 - [CVE-2026-140094: OpenShift TemplateInstance Group Forging Flaw Enables Cluster-Admin Privilege Escalation](critical/cve-2026-140094-openshift-templateinstance-group-forging-flaw-en-a329c7.md)
 - [CVE-2026-140097: Critical Code Execution in Vite Dev Server via Unescaped Virtual Module Identifiers](critical/cve-2026-140097-critical-code-execution-in-vite-dev-server-via-u-e5e762.md)
