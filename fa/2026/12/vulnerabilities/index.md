@@ -404,6 +404,7 @@
 - [آسیب‌پذیری CVE-2026-129197 در Windows Hyper-V؛ اجرای کد محلی برای مهاجم مجاز](high/cve-2026-129197-windows-hyper-v-bb1043.md)
 - [CVE-2026-129198: آسیب‌پذیری use-after-free در سرویس Connected User Experiences and Telemetry ویندوز](high/cve-2026-129198-use-after-free-connected-user-experiences-and-te-f62bad.md)
 - [CVE-2026-129198؛ مسیر ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-129198-windows-connected-user-experiences-and-telemetry-5544f6.md)
+- [CVE-2026-129199؛ ارتقای امتیازات محلی در Windows Hyper-V با استفاده از حافظه آزاد‌شده](high/cve-2026-129199-windows-hyper-v-a9971d.md)
 - [CVE-2026-129200؛ ارتقای امتیازات محلی در Windows CNG Key Isolation Service](high/cve-2026-129200-windows-cng-key-isolation-service-a5a9f4.md)
 - [CVE-2026-129204؛ خطر ارتقای امتیازات در Microsoft Office SharePoint](high/cve-2026-129204-microsoft-office-sharepoint-745b4a.md)
 - [CVE-2026-129205: خطای double free در Microsoft Office Word و خطر اجرای کد از راه دور](high/cve-2026-129205-double-free-microsoft-office-word-48e0d4.md)
