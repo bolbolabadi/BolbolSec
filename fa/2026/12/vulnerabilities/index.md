@@ -1355,6 +1355,7 @@
 - [CVE-2026-144475؛ کرش از راه دور readsb با هدر PROXY protocol v1 ناقص](high/cve-2026-144475-readsb-proxy-protocol-v1-ae419e.md)
 - [CVE-2026-144501 در Hermine؛ ورود JSON می‌تواند حساب superuser بسازد](high/cve-2026-144501-hermine-json-superuser-ed4fd4.md)
 - [CVE-2026-144590؛ آرشیو ZIP خراب می‌تواند سرویس Node.js را از کار بیندازد](high/cve-2026-144590-zip-node-js-fc5bee.md)
+- [CVE-2026-144603؛ سرریز عددی در رستر PostGIS و خطر دسترسی به حافظه](high/cve-2026-144603-postgis-3ad702.md)
 - [CVE-2026-144607 در Tencent WeKnora؛ مدیر اجار‌های می‌تواند داده‌های همه مستأجر‌ها را هدف بگیرد](high/cve-2026-144607-tencent-weknora-f0222c.md)
 - [CVE-2026-144663؛ سرریز بافر پشته در Galera و خطر توقف MariaDB](high/cve-2026-144663-galera-mariadb-bb2326.md)
 - [CVE-2026-144713؛ تطبیق نادرست قواعد auth_to_local در MIT krb5](high/cve-2026-144713-auth-to-local-mit-krb5-a5bdfc.md)
