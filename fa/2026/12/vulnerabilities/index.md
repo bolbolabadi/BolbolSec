@@ -1299,6 +1299,7 @@
 - [CVE-2026-144368: نقص Use After Free در Windows Hyper-V مایکروسافت](high/cve-2026-144368-use-after-free-windows-hyper-v-95f4c5.md)
 - [CVE-2026-144369 — اشکال استفاده پس از آزادسازی حافظه در Windows Hyper-V و خطر ارتقای امتیازات](high/cve-2026-144369-windows-hyper-v-41d095.md)
 - [CVE-2026-144370: آسیب‌پذیری race condition در Windows Hyper-V](high/cve-2026-144370-race-condition-windows-hyper-v-112b08.md)
+- [CVE-2026-144372 — آسیب‌پذیری Use After Free در Windows Hyper-V مایکروسافت](high/cve-2026-144372-use-after-free-windows-hyper-v-5a90b4.md)
 - [CVE-2026-144378: ارتقای امتیاز محلی از مسیر ناامن در Windows PowerShell](high/cve-2026-144378-windows-powershell-c2183b.md)
 - [CVE-2026-144407 — نا‌همخوانی پارسر و مرورگر در پاک‌سازی HTML در Vue I18n و خطر اسکریپت‌نویسی بین‌سایتی در سطح DOM](high/cve-2026-144407-html-vue-i18n-dom-775ab7.md)
 - [CVE-2026-144408: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Vue I18n هنگام رندر سمت سرور](high/cve-2026-144408-vue-i18n-94647a.md)
