@@ -326,6 +326,7 @@
 - [CVE-2026-125687؛ ارتقای امتیازات محلی در سرویس TeamViewer ویندوز](high/cve-2026-125687-teamviewer-d7993a.md)
 - [CVE-2026-125688: نوشتن خارج از محدوده در TeamViewer Full Client برای Linux](high/cve-2026-125688-teamviewer-full-client-linux-905ac6.md)
 - [CVE-2026-125689؛ نوشتن خارج از محدوده در TeamViewer Full Client و خطر اجرای کد از راه دور](high/cve-2026-125689-teamviewer-full-client-41f134.md)
+- [CVE-2026-125727؛ خواندن فایل‌های خارج از محدوده در Adobe Experience Manager Forms JEE](high/cve-2026-125727-adobe-experience-manager-forms-jee-7c1d4e.md)
 - [CVE-2026-125940؛ خطر خواندن و بازنویسی حافظه در Valkey](high/cve-2026-125940-valkey-c0a1cd.md)
 - [CVE-2026-125943؛ سرریز حافظه در دیباگر Lua برای Valkey و خطر اختلال سرویس](high/cve-2026-125943-lua-valkey-26d96a.md)
 - [CVE-2026-125944: مهاجم می‌تواند Sentinel Valkey را به سرازیری کند و گذرواژه primary را بگیرد](high/cve-2026-125944-sentinel-valkey-primary-995166.md)
