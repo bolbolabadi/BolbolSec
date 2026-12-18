@@ -104,6 +104,7 @@
 - [CVE-2026-122213؛ اجرای کد از راه دور در Windows Remote Desktop با خطای Use after free](high/cve-2026-122213-windows-remote-desktop-use-after-free-9b0754.md)
 - [CVE-2026-122215؛ اجرای کد محلی از راه double free در Windows Cryptographic Services](high/cve-2026-122215-double-free-windows-cryptographic-services-c4f855.md)
 - [CVE-2026-122216؛ مسیر ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-122216-windows-hyper-v-c1d45c.md)
+- [CVE-2026-122217؛ ارتقای امتیازات شبکه‌ای در Windows Hyper-V](high/cve-2026-122217-windows-hyper-v-06e80c.md)
 - [CVE-2026-122218؛ اجرای کد محلی در Windows Hyper-V با دسترسی احراز هویت‌شده](high/cve-2026-122218-windows-hyper-v-61ad9e.md)
 - [CVE-2026-122219: سرریز بافر مبتنی بر heap در Windows GDI+ و پیامد اجرای کد از راه دور](high/cve-2026-122219-heap-windows-gdi-dfa34e.md)
 - [CVE-2026-122273؛ اجرای کد از راه دور در Windows Remote Desktop](high/cve-2026-122273-windows-remote-desktop-e2e46c.md)
