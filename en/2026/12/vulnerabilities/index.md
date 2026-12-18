@@ -1310,6 +1310,7 @@ Vulnerabilities
 - [CVE-2026-144246: RabbitMQ Protocol Conversion Flaw Enables Consumer Denial of Service](high/cve-2026-144246-rabbitmq-protocol-conversion-flaw-enables-consum-95f15c.md)
 - [CVE-2026-144253: RabbitMQ Federation Management Flaw Enables Arbitrary BEAM Function Execution](high/cve-2026-144253-rabbitmq-federation-management-flaw-enables-arbi-4a8db4.md)
 - [CVE-2026-144306: Unbounded Polling Buffering Enables Socket.IO Denial of Service](high/cve-2026-144306-unbounded-polling-buffering-enables-socket-io-de-489973.md)
+- [CVE-2026-144308: Autodesk Fusion Local WebSocket Flaw Enables Browser-Triggered Data Exposure](high/cve-2026-144308-autodesk-fusion-local-websocket-flaw-enables-bro-145681.md)
 - [CVE-2026-144354: High-Severity Stack Overflow Enables Remote Code Execution in Microsoft SQL Server](high/cve-2026-144354-high-severity-stack-overflow-enables-remote-code-fd713a.md)
 - [CVE-2026-144359: Relative Path Traversal Enables Local Privilege Escalation in Microsoft Visual Studio](high/cve-2026-144359-relative-path-traversal-enables-local-privilege--4a055a.md)
 - [CVE-2026-144360: Local Privilege Elevation Risk in Microsoft Visual Studio](high/cve-2026-144360-local-privilege-elevation-risk-in-microsoft-visu-b7766d.md)
