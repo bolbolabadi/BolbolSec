@@ -23,6 +23,7 @@ Write-ups
 - [Citizen Developer Security and the Expanding Credential Layer: What a Promotional Page Reveals About an Emerging Research Agenda](informational/citizen-developer-security-and-the-expanding-credential-layer-wh-32b1bd.md)
 - [Does Prompt Order Change How Well LLMs Explain Hard Topics? A Look at the ELI5 Ordering Experiment](informational/does-prompt-order-change-how-well-llms-explain-hard-topics-a-loo-8ba753.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
+- [From Periodic Patching to Continuous Validation: What Really Changes Between VM, RBVM, and CTEM](informational/from-periodic-patching-to-continuous-validation-what-really-chan-bcff22.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [Gargoyle Research Explores Transient Memory States Across Windows Architectures](informational/gargoyle-research-explores-transient-memory-states-across-window-0d97e0.md)
 - [High Precision, Low Recall: Semgrep’s Colosseum Study on AI Vulnerability Detection](informational/high-precision-low-recall-semgrep-s-colosseum-study-on-ai-vulner-a344e7.md)
