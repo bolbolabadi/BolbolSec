@@ -24,6 +24,7 @@
 - [CVE-2026-100054؛ ارجاع به حافظه آزاد‌شده در ublk هسته Linux](high/cve-2026-100054-ublk-linux-e6e0ed.md)
 - [CVE-2026-100095: نوشتن خارج از محدوده در هسته لینوکس هنگام mount تصاویر F2FS](high/cve-2026-100095-mount-f2fs-d8db52.md)
 - [CVE-2026-100098: نشت حافظه کرنل در مسیر ZNS سرویس‌دهنده NVMe لینوکس](high/cve-2026-100098-zns-nvme-b9afd5.md)
+- [CVE-2026-100099؛ خواند خارج از بافر در لاگ FDP کنترلر‌های NVMe](high/cve-2026-100099-fdp-nvme-eebe27.md)
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
 - [CVE-2026-102498: آسیب‌پذیری FreeIPA که به مهاجم راه دور، ارتقای امتیازات کامل می‌دهد](high/cve-2026-102498-freeipa-d0b247.md)
 - [CVE-2026-103566؛ ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-103566-windows-hyper-v-e366b1.md)
