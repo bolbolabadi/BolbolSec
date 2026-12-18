@@ -1559,6 +1559,7 @@
 - [CVE-2026-59435: نشت گذرواژه‌ی مخزن Git/SVN در نام منبع ویژگی Spring Cloud Config Server](high/cve-2026-59435-git-svn-spring-cloud-config-server-4222d3.md)
 - [CVE-2026-59444؛ خطر deserialize ناامن در صف‌های Redis در Spring Integration](high/cve-2026-59444-deserialize-redis-spring-integration-4a7894.md)
 - [CVE-2026-62962؛ کنترل ناقص سطح‌بندی دسترسی در تنظیمات ماژول‌های FOSSBilling](high/cve-2026-62962-fossbilling-65b4c8.md)
+- [CVE-2026-63487: تزریق LDAP در OpenAM و افشای داده‌های دایرکتوری](high/cve-2026-63487-ldap-openam-31b4b1.md)
 - [CVE-2026-65152: نقص سطح‌بندی دسترسی در درایور NVIDIA GPU برای لینوکس](high/cve-2026-65152-nvidia-gpu-c03a0c.md)
 - [CVE-2026-66120؛ خرابی حافظه در درایور دوربین با پردازش داده مسیر AXI](high/cve-2026-66120-axi-df23a0.md)
 - [CVE-2026-66121: آسیب‌پذیری Use-After-Free در FastRPC که منتظر وصله مانده](high/cve-2026-66121-use-after-free-fastrpc-108939.md)
