@@ -1210,6 +1210,7 @@ Vulnerabilities
 - [CVE-2026-145284: Local Privilege Escalation via SSRF in Windows DIAL Client](high/cve-2026-145284-local-privilege-escalation-via-ssrf-in-windows-d-397c17.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145305: Heap Overflow Enables Local Privilege Escalation in Windows Fax and Scan Service](high/cve-2026-145305-heap-overflow-enables-local-privilege-escalation-1d5f69.md)
+- [CVE-2026-145323: Remote Code Execution Vulnerability in Windows Redirected Drive Buffering](high/cve-2026-145323-remote-code-execution-vulnerability-in-windows-r-3173f7.md)
 - [CVE-2026-145326: Improper Authorization in Windows Error Reporting Enables Local Privilege Escalation](high/cve-2026-145326-improper-authorization-in-windows-error-reportin-439490.md)
 - [CVE-2026-145330: Local Privilege Escalation in Microsoft Windows Hyper-V](high/cve-2026-145330-local-privilege-escalation-in-microsoft-windows--4a381f.md)
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
