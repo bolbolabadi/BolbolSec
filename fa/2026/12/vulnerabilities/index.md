@@ -2768,6 +2768,7 @@
 - [CVE-2026-148002؛ خطر اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-148002-sandbox-google-chrome-9031ce.md)
 - [CVE-2026-148031: سرریز بافر در GPU کروم و اجرای کد خارج از sandbox با یک صفحه HTML ساختگی](critical/cve-2026-148031-gpu-sandbox-html-8c6309.md)
 - [آسیب‌پذیری CVE-2026-148044 در Google Chrome: یک افزونه ساختگی، یک کلیک ساده و اجرای کد خارج از جعبه‌ای‌امن](critical/cve-2026-148044-google-chrome-590f16.md)
+- [CVE-2026-148050: نقص سطح‌بندی دسترسی در Updater کروم و فرار از جعبه‌شنی روی ویندوز](critical/cve-2026-148050-updater-421cee.md)
 - [آسیب‌پذیری CVE-2026-148058 در کروم؛ اشکال حافظه‌ای که فعلاً خاموش است](critical/cve-2026-148058-0ba4cd.md)
 - [CVE-2026-148077؛ نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-148077-angle-google-chrome-e69fc2.md)
 - [CVE-2026-148079؛ اجرای کد خارج از sandbox در Notifications مرورگر Google Chrome](critical/cve-2026-148079-sandbox-notifications-google-chrome-172967.md)
