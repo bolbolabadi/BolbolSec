@@ -645,6 +645,7 @@ Vulnerabilities
 - [CVE-2026-132323: Apple Web Content Flaw Enables Memory Corruption](high/cve-2026-132323-apple-web-content-flaw-enables-memory-corruption-ac61cb.md)
 - [CVE-2026-132324: High-Severity macOS Out-of-Bounds Write Risk in 3D Model Processing](high/cve-2026-132324-high-severity-macos-out-of-bounds-write-risk-in--c1de5b.md)
 - [CVE-2026-132409: Apple Platform Use-After-Free Enables Local Root Privilege Escalation](high/cve-2026-132409-apple-platform-use-after-free-enables-local-root-72c5e3.md)
+- [CVE-2026-132436: Apple Out-of-Bounds Write Flaw Could Enable Arbitrary Code Execution](high/cve-2026-132436-apple-out-of-bounds-write-flaw-could-enable-arbi-5d3667.md)
 - [CVE-2026-132471: Remote Denial-of-Service Vulnerability Fixed Across Apple Platforms](high/cve-2026-132471-remote-denial-of-service-vulnerability-fixed-acr-8bcb2c.md)
 - [CVE-2026-132512: High-Severity Out-of-Bounds Write in Apple Web Content Stack](high/cve-2026-132512-high-severity-out-of-bounds-write-in-apple-web-c-257cda.md)
 - [CVE-2026-132519: Out-of-Bounds Write Vulnerability in Apple Web Content Processing](high/cve-2026-132519-out-of-bounds-write-vulnerability-in-apple-web-c-a722d1.md)
