@@ -1308,6 +1308,7 @@
 - [CVE-2026-149135؛ خطر انکار سرویس در FortiAnalyzer و FortiManager](high/cve-2026-149135-fortianalyzer-fortimanager-f2c188.md)
 - [CVE-2026-149213؛ ورود بدون احراز هویت به Webmin و Usermin از راه تزریق CRLF](high/cve-2026-149213-webmin-usermin-crlf-ead7d0.md)
 - [CVE-2026-149415؛ سوءاستفاده از اعتبارنامه Chroma در n8n](high/cve-2026-149415-chroma-n8n-ca3931.md)
+- [آسیب‌پذیری CVE-2026-149451 در NocoDB؛ دسترسی متقاطع به فایل‌های پیوست مستاجران](high/cve-2026-149451-nocodb-569f03.md)
 - [CVE-2026-149467؛ آسیب‌پذیری پیمایش مسیر در Grav CMS با پیامد ارتقای امتیاز](high/cve-2026-149467-grav-cms-1ab679.md)
 - [CVE-2026-149508؛ اجرای کد پنهان هنگام نصب بسته‌های پایتون با Astral uv](high/cve-2026-149508-astral-uv-d04bf7.md)
 - [آسیب‌پذیری CVE-2026-149587 در افزونه‌ی PixelYourSite وردپرس؛ ارتقای امتیازات در سایه‌ی یک مسیر REST فراموش‌شده](high/cve-2026-149587-pixelyoursite-rest-f06f1e.md)
