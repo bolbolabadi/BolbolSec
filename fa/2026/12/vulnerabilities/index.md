@@ -747,6 +747,7 @@
 - [CVE-2026-138926: باگ پنهان device-mapper که write-cache روی حافظه دائمی لینوکس را خراب می‌کند](high/cve-2026-138926-device-mapper-write-cache-c1a70c.md)
 - [CVE-2026-138928: اشکال طول عمر V4L2 در درایور tw686x هسته لینوکس](high/cve-2026-138928-v4l2-tw686x-db4589.md)
 - [CVE-2026-138970: وقتی hugetlb در هسته لینوکس MIPS درست هم‌تراز نمی‌شود](high/cve-2026-138970-hugetlb-mips-4681c1.md)
+- [CVE-2026-139042؛ نوشتن خارج از محدوده در کدک FWHT کرنل Linux](high/cve-2026-139042-fwht-linux-04f358.md)
 - [CVE-2026-139049؛ نقص همزمانی در درایور media: hws کرنل لینوکس](high/cve-2026-139049-media-hws-be189b.md)
 - [CVE-2026-139054: خواندن داده تکراری در کنترلر PCIe R-Car Gen4 با SSDهای NVMe غیر HMB](high/cve-2026-139054-pcie-r-car-gen4-ssd-nvme-hmb-f6a731.md)
 - [آسیب‌پذیری CVE-2026-139065 در هسته لینوکس؛ نقص اعتبارسنجی در درایور UDF](high/cve-2026-139065-udf-f31fb2.md)
