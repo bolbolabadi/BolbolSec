@@ -815,6 +815,7 @@
 - [آسیب‌پذیری CVE-2026-139352؛ اشکال هم‌زمانی در IB/mlx4 هسته‌ی لینوکس](high/cve-2026-139352-ib-mlx4-031c37.md)
 - [CVE-2026-139354؛ خواندن خارج از محدوده در RDMA/rxe هسته Linux](high/cve-2026-139354-rdma-rxe-linux-00dccf.md)
 - [CVE-2026-139357؛ خواندن خارج از محدوده در درایور RDMA/rxe لینوکس](high/cve-2026-139357-rdma-rxe-63cd5d.md)
+- [CVE-2026-139358؛ ارجاع دلخواه به حافظه هسته از مسیر RDMA/rxe در هسته لینوکس](high/cve-2026-139358-rdma-rxe-746e12.md)
 - [CVE-2026-139359: آسیب‌پذیری use-after-free در زیرسیستم RDMA/rxe هسته لینوکس](high/cve-2026-139359-use-after-free-rdma-rxe-8b87a7.md)
 - [آسیب‌پذیری CVE-2026-139361 در هسته لینوکس؛ use-after-free در زیرسیستم ALSA PCM](high/cve-2026-139361-use-after-free-alsa-pcm-37cf1b.md)
 - [CVE-2026-139374؛ آزادسازی مضاعف در درایور Bluetooth هسته لینوکس](high/cve-2026-139374-bluetooth-3bfdf5.md)
