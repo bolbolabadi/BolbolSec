@@ -1804,6 +1804,7 @@ Vulnerabilities
 - [CVE-2026-89123: Unauthenticated SAP NetWeaver ABAP Work-Process Denial of Service](high/cve-2026-89123-unauthenticated-sap-netweaver-abap-work-process-d-e7803c.md)
 - [CVE-2026-91745: Use-After-Free in Google Chrome V8 Enables Sandboxed Code Execution](high/cve-2026-91745-use-after-free-in-google-chrome-v8-enables-sandbo-c4c762.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
+- [CVE-2026-92351: Unisoc Modem Mishandles Malformed 5G NR RRC Messages, Causing Transient Denial of Service](high/cve-2026-92351-unisoc-modem-mishandles-malformed-5g-nr-rrc-messa-6c5fbc.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
 - [CVE-2026-92373: TeamViewer Remote Management Backup Add-on Flaw Enables Local Privilege Escalation](high/cve-2026-92373-teamviewer-remote-management-backup-add-on-flaw-e-ba21cf.md)
 - [CVE-2026-92614: OAuth Flaw Enables Persistent WordPress Account Takeover](high/cve-2026-92614-oauth-flaw-enables-persistent-wordpress-account-t-9cb5dc.md)
