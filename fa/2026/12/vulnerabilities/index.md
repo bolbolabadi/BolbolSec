@@ -1474,6 +1474,7 @@
 - [آسیب‌پذیری CVE-2026-148908 در OpenEMR؛ دور زدن سطح‌بندی دسترسی و آلودگی پرونده‌های پزشکی](high/cve-2026-148908-openemr-1ae95c.md)
 - [CVE-2026-148925؛ دور زدن کنترل دسترسی در پرتال OpenEMR](high/cve-2026-148925-openemr-0a134c.md)
 - [CVE-2026-148929؛ افشای یادداشت‌های صورت‌حساب در OpenEMR پیش از 8.6.0](high/cve-2026-148929-openemr-8-6-0-2d2e12.md)
+- [CVE-2026-149027: فریب دیالوگ نصب در Cursor و خطر اجرای فرمان پنهان](high/cve-2026-149027-cursor-421b2b.md)
 - [CVE-2026-149038؛ امکان تصرف حساب superuser در django CMS](high/cve-2026-149038-superuser-django-cms-54d61a.md)
 - [CVE-2026-149098: دور زدن کنترل مالکیت در مسیر‌های integration در ButterBase](high/cve-2026-149098-integration-butterbase-a527ee.md)
 - [CVE-2026-149133: آسیب‌پذیری نشت حافظه در Fortinet FortiOS و خطر انکار سرویس از راه دور](high/cve-2026-149133-fortinet-fortios-91074b.md)
