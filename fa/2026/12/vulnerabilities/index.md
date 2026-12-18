@@ -1477,6 +1477,7 @@
 - [CVE-2026-147137: ارتقای امتیازات در پردازش درخواست فایرفاکس و تاندربرد](high/cve-2026-147137-7f5711.md)
 - [CVE-2026-147139: بررسی ارتقای امتیازات در Firefox ESR و Thunderbird](high/cve-2026-147139-firefox-esr-thunderbird-889685.md)
 - [CVE-2026-147140؛ آسیب‌پذیری use-after-free در مؤلفه Audio/Video: cubeb](high/cve-2026-147140-use-after-free-audio-video-cubeb-47c2d9.md)
+- [آسیب‌پذیری CVE-2026-147166 در lwIP؛ وقتی یک قطعه TCP خارج از ترتیب، شبکه دستگاه را زمین‌گیر می‌کند](high/cve-2026-147166-lwip-tcp-1ebfbe.md)
 - [CVE-2026-147269؛ دور زدن سقف تصویر و انکار سرویس در InternLM LMDeploy](high/cve-2026-147269-internlm-lmdeploy-27030d.md)
 - [آسیب‌پذیری CVE-2026-147279 در Atom: دور زدن کنترل دسترسی در Custom Components API](high/cve-2026-147279-atom-custom-components-api-7cc4e3.md)
 - [CVE-2026-147320؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در WP Event Aggregator](high/cve-2026-147320-wp-event-aggregator-96ee7e.md)
