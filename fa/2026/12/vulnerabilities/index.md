@@ -9,6 +9,7 @@
 - [آسیب‌پذیری تزریق کد در CodeIgniter4 پیش از ۴٫۷٫۵ با شناسه‌ی CVE-2026-142154](high/codeigniter4-cve-2026-142154-b70b72.md)
 - [CVE-2023-1531؛ خرابی حافظه در ANGLE مرورگر Google Chrome](high/cve-2023-1531-angle-google-chrome-4ee465.md)
 - [CVE-2024-21626؛ خطر خروج از کانتینر در linuxfoundation runc](high/cve-2024-21626-linuxfoundation-runc-a6d25a.md)
+- [CVE-2024-30088: رقابت زمانی در هسته ویندوز که با دو اکسپلویت عمومی به سطح SYSTEM می‌رسد](high/cve-2024-30088-system-a76039.md)
 - [CVE-2024-38517؛ سرریز منفی در RapidJSON که با یک فایل JSON فعال می‌شود](high/cve-2024-38517-rapidjson-json-52a5cd.md)
 - [CVE-2024-39684؛ سرریز عدد صحیح در Tencent RapidJSON و مسیر ارتقای امتیازات](high/cve-2024-39684-tencent-rapidjson-f3142b.md)
 - [CVE-2024-7532؛ آسیب‌پذیری حافظه در ANGLE و خطر برای Google Chrome](high/cve-2024-7532-angle-google-chrome-e308aa.md)
