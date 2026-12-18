@@ -853,6 +853,7 @@ Vulnerabilities
 - [CVE-2026-139042: Linux vicodec FWHT Flaw Enables Kernel Memory Corruption](high/cve-2026-139042-linux-vicodec-fwht-flaw-enables-kernel-memory-co-ea80e6.md)
 - [CVE-2026-139049: Linux Kernel media/hws Race Condition Can Double-Complete Video Buffers and Trigger Kernel Warnings](high/cve-2026-139049-linux-kernel-media-hws-race-condition-can-double-f2ff3d.md)
 - [CVE-2026-139054: Linux rcar-gen4 PCI Driver Flaw Can Corrupt NVMe Data](high/cve-2026-139054-linux-rcar-gen4-pci-driver-flaw-can-corrupt-nvme-0927b6.md)
+- [CVE-2026-139072: Stale State in Linux AMDGPU Driver Can Hang the GPU Ring](high/cve-2026-139072-stale-state-in-linux-amdgpu-driver-can-hang-the--fa27fa.md)
 - [CVE-2026-139075: Linux Kernel Nouveau DRM Driver Use-After-Free in Fence UEVENT Teardown](high/cve-2026-139075-linux-kernel-nouveau-drm-driver-use-after-free-i-ab509f.md)
 - [CVE-2026-139076: Use-After-Free Race in Linux Kernel Nouveau SVM Fault Handler](high/cve-2026-139076-use-after-free-race-in-linux-kernel-nouveau-svm--c6515e.md)
 - [CVE-2026-139082: Linux Kernel Bluetooth L2CAP Locking Defect Resolved Upstream](high/cve-2026-139082-linux-kernel-bluetooth-l2cap-locking-defect-reso-20089e.md)
