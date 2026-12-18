@@ -1443,6 +1443,7 @@
 - [CVE-2026-147109؛ خطر استفاده پس از آزادسازی در Firefox و Thunderbird](high/cve-2026-147109-firefox-thunderbird-18a9e5.md)
 - [CVE-2026-147116؛ آسیب‌پذیری استفاده پس از آزادسازی در موتور JavaScript محصولات Mozilla](high/cve-2026-147116-javascript-mozilla-c6e67b.md)
 - [CVE-2026-147118: نقص use-after-free در موتور پردازش CSS فایرفاکس و تاندربرد](high/cve-2026-147118-use-after-free-css-e312c3.md)
+- [CVE-2026-147137: ارتقای امتیازات در پردازش درخواست فایرفاکس و تاندربرد](high/cve-2026-147137-7f5711.md)
 - [CVE-2026-147139: بررسی ارتقای امتیازات در Firefox ESR و Thunderbird](high/cve-2026-147139-firefox-esr-thunderbird-889685.md)
 - [CVE-2026-147140؛ آسیب‌پذیری use-after-free در مؤلفه Audio/Video: cubeb](high/cve-2026-147140-use-after-free-audio-video-cubeb-47c2d9.md)
 - [CVE-2026-147269؛ دور زدن سقف تصویر و انکار سرویس در InternLM LMDeploy](high/cve-2026-147269-internlm-lmdeploy-27030d.md)
