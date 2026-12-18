@@ -2298,6 +2298,7 @@ Vulnerabilities
 - [FileWatchTower (FWT): Sysmon-Based File Analysis for Windows Security Teams](informational/filewatchtower-fwt-sysmon-based-file-analysis-for-windows-securi-84598b.md)
 - [Form.io 2FA Bypass via Password Reset JWT Token Reuse](informational/form-io-2fa-bypass-via-password-reset-jwt-token-reuse-18bf07.md)
 - [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
+- [GHSA-RGGM-JJMC-3394: A Wolfi kyverno Advisory Record That Arrives Without an Advisory](informational/ghsa-rggm-jjmc-3394-a-wolfi-kyverno-advisory-record-that-arrives-bd7733.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
 - [Hidden File Attachments in xdg-email Create a Local Information-Disclosure Risk](informational/hidden-file-attachments-in-xdg-email-create-a-local-information--73d852.md)
 - [IDNA Rust Crate Flaw Lets Crafted Punycode Labels Slip Past Hostname Checks (CVE-2024-12224)](informational/idna-rust-crate-flaw-lets-crafted-punycode-labels-slip-past-host-5dda6b.md)
