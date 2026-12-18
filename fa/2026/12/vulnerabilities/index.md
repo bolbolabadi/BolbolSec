@@ -42,6 +42,7 @@
 - [CVE-2026-108043؛ تزریق گزینه در OpenVPN و خطر اجرای کد روی ویندوز](high/cve-2026-108043-openvpn-54a51e.md)
 - [CVE-2026-108556: اجرای کد با دسترسی root از راه یک ابزار setuid در Veeam Software Appliance](high/cve-2026-108556-root-setuid-veeam-software-appliance-8926cf.md)
 - [CVE-2026-109113؛ اجرای کد در pipelineهای GitLab با دسترسی به اسرار شاخه‌های محافظت‌شده](high/cve-2026-109113-pipeline-gitlab-d324e5.md)
+- [آسیب‌پذیری CVE-2026-109128 در Apache Camel؛ احراز هویت ناموجود در callback‌های LRA](high/cve-2026-109128-apache-camel-callback-lra-18964d.md)
 - [CVE-2026-109130: آسیب‌پذیری SSRF در مؤلفه LRA اپاچ کمل](high/cve-2026-109130-ssrf-lra-9f2d01.md)
 - [CVE-2026-109146؛ تفسیر داده پیام به‌عنوان قالب در Apache Camel Chunk](high/cve-2026-109146-apache-camel-chunk-66068a.md)
 - [CVE-2026-109458؛ ارتقای امتیازات محلی در Windows Parental Controls](high/cve-2026-109458-windows-parental-controls-9b9471.md)
