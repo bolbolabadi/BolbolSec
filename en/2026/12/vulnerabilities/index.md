@@ -1041,6 +1041,7 @@ Vulnerabilities
 - [CVE-2026-142672: Use-After-Free in Windows NetBIOS Enables Local Privilege Escalation](high/cve-2026-142672-use-after-free-in-windows-netbios-enables-local--998cf2.md)
 - [CVE-2026-142674: Microsoft App-V Link-Following Privilege Escalation](high/cve-2026-142674-microsoft-app-v-link-following-privilege-escalat-55693b.md)
 - [CVE-2026-142675: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142675-windows-kernel-use-after-free-enables-local-priv-3ce8b6.md)
+- [CVE-2026-142676: Local Privilege Escalation via Use-After-Free in Windows Bind Filter Driver](high/cve-2026-142676-local-privilege-escalation-via-use-after-free-in-6de0b5.md)
 - [CVE-2026-142678: Double Free in Windows Defender Firewall Service Enables Local Privilege Escalation](high/cve-2026-142678-double-free-in-windows-defender-firewall-service-7bfda5.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
