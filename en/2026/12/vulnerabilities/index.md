@@ -1198,6 +1198,7 @@ Vulnerabilities
 - [CVE-2026-142722: Windows TPM Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142722-windows-tpm-use-after-free-enables-local-privile-6c82b6.md)
 - [CVE-2026-142724: Use-After-Free in Windows exFAT File System Enables Local Privilege Escalation](high/cve-2026-142724-use-after-free-in-windows-exfat-file-system-enab-7de95c.md)
 - [CVE-2026-142726: Local Privilege Escalation via Use-After-Free in Windows Active Directory](high/cve-2026-142726-local-privilege-escalation-via-use-after-free-in-2414f8.md)
+- [CVE-2026-142727: Use-After-Free Flaw in Microsoft Windows DHCP Server Allows Unauthenticated Remote Code Execution](high/cve-2026-142727-use-after-free-flaw-in-microsoft-windows-dhcp-se-6b5c75.md)
 - [CVE-2026-142728: Local Privilege Escalation in Microsoft Windows Fast FAT Driver](high/cve-2026-142728-local-privilege-escalation-in-microsoft-windows--f30e72.md)
 - [CVE-2026-142730: Network Code Execution Risk in Microsoft Windows Codecs Library](high/cve-2026-142730-network-code-execution-risk-in-microsoft-windows-d091a3.md)
 - [CVE-2026-142731: Windows DirectX Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142731-windows-directx-use-after-free-enables-local-pri-486f49.md)
