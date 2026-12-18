@@ -2540,6 +2540,7 @@
 - [CVE-2026-128173؛ اجرای کد از راه دور در Microsoft Exchange Online با شدت بحرانی](critical/cve-2026-128173-microsoft-exchange-online-3ca3e6.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
 - [CVE-2026-130098: آسیب‌پذیری بحرانی Visio با اجرای کد از راه دور](critical/cve-2026-130098-visio-eb0c5a.md)
+- [CVE-2026-130134؛ اجرای کد از راه دور در Microsoft Office Visio](critical/cve-2026-130134-microsoft-office-visio-b37c7f.md)
 - [CVE-2026-130196؛ سریال‌زدایی خطرناک در Microsoft Office SharePoint](critical/cve-2026-130196-microsoft-office-sharepoint-ea97fb.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
 - [CVE-2026-132092؛ تزریق SQL در Lookupهای range و in جنگو](critical/cve-2026-132092-sql-lookup-range-in-35ed92.md)
