@@ -1514,6 +1514,7 @@
 - [سرریز بافر heap در Microsoft Office Excel: بررسی CVE-2026-129216](high/heap-microsoft-office-excel-cve-2026-129216-fdb181.md)
 - [سرریز بافر مبتنی بر heap در Microsoft Office Excel؛ تحلیل CVE-2026-130220](high/heap-microsoft-office-excel-cve-2026-130220-c10201.md)
 - [ارتقای سطح دسترسی از راه دور در IIS با خواندن خارج از محدوده؛ CVE-2026-128254](high/iis-cve-2026-128254-bd382b.md)
+- [نشت حافظه هسته Linux از مسیر md؛ تحلیل CVE-2026-138991](high/linux-md-cve-2026-138991-e5c0ba.md)
 - [ارتقای امتیازات در Microsoft Identity Manager با CVE-2026-45590](high/microsoft-identity-manager-cve-2026-45590-13961b.md)
 - [سرریز بافر در Microsoft Office Access؛ بررسی CVE-2026-130128](high/microsoft-office-access-cve-2026-130128-7e839c.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Excel با شناسه CVE-2026-130124: بررسی فنی و راهکار‌های کاهش](high/microsoft-office-excel-cve-2026-130124-6d3a59.md)
