@@ -1419,6 +1419,7 @@ Vulnerabilities
 - [CVE-2026-19689: Synology DSM CMS Path Traversal Enables Arbitrary File Writes](high/cve-2026-19689-synology-dsm-cms-path-traversal-enables-arbitrary-e87595.md)
 - [CVE-2026-19690: Synology DSM Authorization Flaw Enables File Read and Limited File Write](high/cve-2026-19690-synology-dsm-authorization-flaw-enables-file-read-4b703f.md)
 - [CVE-2026-2025: Apache TCI Vulnerability Advisory](high/cve-2026-2025-apache-tci-vulnerability-advisory-553864.md)
+- [CVE-2026-20961: Privilege Escalation in Microsoft Entra Connect Sync](high/cve-2026-20961-privilege-escalation-in-microsoft-entra-connect-s-a8ba29.md)
 - [CVE-2026-21377: Memory Corruption in Trusted-App Video Decryption](high/cve-2026-21377-memory-corruption-in-trusted-app-video-decryption-134d67.md)
 - [CVE-2026-24230: Unsafe Deserialization in NVIDIA NeMo Automodel](high/cve-2026-24230-unsafe-deserialization-in-nvidia-nemo-automodel-e3fec6.md)
 - [CVE-2026-28592: Confused-Deputy Permission Bypass in UriGrantsManagerService Enables Local Privilege Escalation](high/cve-2026-28592-confused-deputy-permission-bypass-in-urigrantsman-8dd306.md)
