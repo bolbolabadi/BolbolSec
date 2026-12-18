@@ -2529,6 +2529,7 @@
 - [آسیب‌پذیری Local PHP File Inclusion در افزونه WordPress Access Governance for WordPress (AAM)](informational/local-php-file-inclusion-wordpress-access-governance-for-wordpre-780d49.md)
 - [Maat؛ ابزاری برای تحلیل دودویی، بدون شواهد آسیب‌پذیری تأیید‌شده](informational/maat-8f7c82.md)
 - [فراخوان NSA برای تسریع رمزنگاری پساکوانتومی؛ تهدیدی آینده‌نگر با پیامد‌های خرید سخت‌افزاری](informational/nsa-bacde9.md)
+- [OceanLens؛ یک ادعای بهره‌برداری تأییدنشده که هنوز آسیب‌پذیری نیست](informational/oceanlens-a1b32e.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
 - [هشدار OpenSSH: ترافیک SSH امروز، رمزگشایی فردا با رایانه‌های کوانتومی](informational/openssh-ssh-196737.md)
 - [شناسه OSV:CGA-2CJH-9FQQ-R92J؛ رکوردی بدون جزئیات فنی و فعلاً اطلاع‌رسانی](informational/osv-cga-2cjh-9fqq-r92j-022ab1.md)
