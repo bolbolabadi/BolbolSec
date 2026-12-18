@@ -2692,6 +2692,7 @@ Vulnerabilities
 - [CVE-2026-137289: Critical Pre-Authentication Insecure Deserialization in HPE Networking Central On-Premises](critical/cve-2026-137289-critical-pre-authentication-insecure-deserializa-93c475.md)
 - [CVE-2026-137294: Hard-Coded Credentials in HPE Networking Central On-Premises Enable Unauthenticated Remote Access](critical/cve-2026-137294-hard-coded-credentials-in-hpe-networking-central-5e40cb.md)
 - [CVE-2026-137331: Critical vBulletin Type-Juggling Flaw Lets Guests Permanently Delete Posts, Private Messages, and Channels](critical/cve-2026-137331-critical-vbulletin-type-juggling-flaw-lets-guest-96ddfc.md)
+- [CVE-2026-137481: Critical Traefik sanitizePath Authorization Bypass Exposes Protected Routes to Unauthenticated Attackers](critical/cve-2026-137481-critical-traefik-sanitizepath-authorization-bypa-a72591.md)
 - [CVE-2026-137827: Critical mod_http2 Race Condition Enables Remote Heap Corruption](critical/cve-2026-137827-critical-mod-http2-race-condition-enables-remote-06ae79.md)
 - [CVE-2026-137834: Stored XSS in Zimbra Collaboration Suite Classic Web Client via iCalendar RESOURCE Field](critical/cve-2026-137834-stored-xss-in-zimbra-collaboration-suite-classic-dc85cc.md)
 - [CVE-2026-137835: Stored XSS in Zimbra Attach Mail Zimlet Turns Any Sender into a Session Hijacker](critical/cve-2026-137835-stored-xss-in-zimbra-attach-mail-zimlet-turns-an-228550.md)
