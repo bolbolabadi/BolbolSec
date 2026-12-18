@@ -1621,6 +1621,7 @@ Vulnerabilities
 - [CVE-2026-87612: Type Confusion in Google Chrome V8 Enables Sandbox Code Execution](high/cve-2026-87612-type-confusion-in-google-chrome-v8-enables-sandbo-033aa8.md)
 - [CVE-2026-87625: Chrome V8 Use-After-Free Enables Sandbox Code Execution via Crafted Extension](high/cve-2026-87625-chrome-v8-use-after-free-enables-sandbox-code-exe-7a7cea.md)
 - [CVE-2026-87703: Use-After-Free Vulnerability in Microsoft Windows Maps Enables Local Privilege Escalation](high/cve-2026-87703-use-after-free-vulnerability-in-microsoft-windows-0a098b.md)
+- [CVE-2026-88911: Heap Overflow in Autodesk Fusion Could Enable Code Execution Through Crafted F3D Files](high/cve-2026-88911-heap-overflow-in-autodesk-fusion-could-enable-cod-fae015.md)
 - [CVE-2026-88913: Autodesk Fusion F3D Parsing Flaw Could Enable Code Execution](high/cve-2026-88913-autodesk-fusion-f3d-parsing-flaw-could-enable-cod-9be850.md)
 - [CVE-2026-88965: Grafana Signup Flaw Enables Account Takeover and Privilege Escalation](high/cve-2026-88965-grafana-signup-flaw-enables-account-takeover-and--04f475.md)
 - [CVE-2026-89123: Unauthenticated SAP NetWeaver ABAP Work-Process Denial of Service](high/cve-2026-89123-unauthenticated-sap-netweaver-abap-work-process-d-e7803c.md)
