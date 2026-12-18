@@ -879,6 +879,7 @@ Vulnerabilities
 - [CVE-2026-141669: Numeric Truncation Flaw in Windows Imaging Component Enables Local Code Execution](high/cve-2026-141669-numeric-truncation-flaw-in-windows-imaging-compo-85e0ef.md)
 - [CVE-2026-141670: Heap Buffer Overflow in Microsoft's Windows Imaging Component Enables Remote Code Execution](high/cve-2026-141670-heap-buffer-overflow-in-microsoft-s-windows-imag-2d8f20.md)
 - [CVE-2026-141671: Integer Overflow in Microsoft Windows Text Shaping Enables Network Code Execution (CVSS 8.8)](high/cve-2026-141671-integer-overflow-in-microsoft-windows-text-shapi-15c721.md)
+- [CVE-2026-141672: High-Severity Heap Buffer Overflow in Microsoft Office Enables Network-Based Code Execution](high/cve-2026-141672-high-severity-heap-buffer-overflow-in-microsoft--751ca3.md)
 - [CVE-2026-141674: Microsoft PowerShell Isolation Flaw Enables Local Bypass of a Security Feature](high/cve-2026-141674-microsoft-powershell-isolation-flaw-enables-loca-8fbb09.md)
 - [CVE-2026-141680: Chrome SiteIsolation Flaw Enables Sandbox Escape After Renderer Compromise](high/cve-2026-141680-chrome-siteisolation-flaw-enables-sandbox-escape-1d160d.md)
 - [CVE-2026-141682: Chrome Sources Type Confusion Enables Sandbox-Scoped Code Execution](high/cve-2026-141682-chrome-sources-type-confusion-enables-sandbox-sc-4a5a45.md)
