@@ -894,6 +894,7 @@ Vulnerabilities
 - [CVE-2026-139788: Linux Kernel CIPSO RCU Consistency Flaw](high/cve-2026-139788-linux-kernel-cipso-rcu-consistency-flaw-1511eb.md)
 - [CVE-2026-139792: Linux Kernel ALSA OSS Use-After-Free May Enable Local Privilege Escalation](high/cve-2026-139792-linux-kernel-alsa-oss-use-after-free-may-enable--273240.md)
 - [CVE-2026-139799: Linux Kernel shmem Writeback Race Can Trigger Use-After-Free](high/cve-2026-139799-linux-kernel-shmem-writeback-race-can-trigger-us-b9ac46.md)
+- [CVE-2026-139801: Linux KVM nSVM RSM Flaw Lets Nested AMD Guests Crash the Host](high/cve-2026-139801-linux-kvm-nsvm-rsm-flaw-lets-nested-amd-guests-c-6c21a5.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
 - [CVE-2026-139872: Armatiek XSLWeb Path Traversal Can Enable Remote Code Execution](high/cve-2026-139872-armatiek-xslweb-path-traversal-can-enable-remote-3b4d52.md)
 - [CVE-2026-139877: SQL Injection in mysql2 Under NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-injection-in-mysql2-under-no-backslash-escap-253131.md)
