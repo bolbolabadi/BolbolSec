@@ -33,6 +33,7 @@
 - [CVE-2026-106474: کنترل ناکافی دسترسی در resource proxy پلاگین OpenSearch](high/cve-2026-106474-resource-proxy-opensearch-8e066c.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [آسیب‌پذیری CVE-2026-106477 در پلاگین Azure Monitor Managed Service for Prometheus](high/cve-2026-106477-azure-monitor-managed-service-for-prometheus-2a0b75.md)
+- [CVE-2026-106480؛ افشای داده از طریق پراکسی ناخواسته در Dynatrace plugin](high/cve-2026-106480-dynatrace-plugin-c2eb84.md)
 - [CVE-2026-106481: وقتی resource proxy افزونه Wavefront به دری برای نشت داده تبدیل می‌شود](high/cve-2026-106481-resource-proxy-wavefront-9644ce.md)
 - [CVE-2026-107485؛ مرز امنیتی سرور مدیریت Apache Camel در معرض خطر](high/cve-2026-107485-apache-camel-ec141a.md)
 - [CVE-2026-108043؛ تزریق گزینه در OpenVPN و خطر اجرای کد روی ویندوز](high/cve-2026-108043-openvpn-54a51e.md)
