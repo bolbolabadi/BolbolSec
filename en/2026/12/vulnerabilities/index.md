@@ -734,6 +734,7 @@ Vulnerabilities
 - [CVE-2026-135308: Windows Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-135308-windows-kernel-heap-overflow-enables-local-privi-409f9d.md)
 - [CVE-2026-135309: Out-of-Bounds Read in Windows Fax and Scan Service Enables Remote Denial of Service](high/cve-2026-135309-out-of-bounds-read-in-windows-fax-and-scan-servi-85aeaa.md)
 - [CVE-2026-135315: Windows Storage Port Driver Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-135315-windows-storage-port-driver-out-of-bounds-read-e-1e77a0.md)
+- [CVE-2026-135321: Command Injection Flaw in Windows File Server Resource Management Service Enables Local Privilege Escalation](high/cve-2026-135321-command-injection-flaw-in-windows-file-server-re-c452f5.md)
 - [CVE-2026-135322: Local Privilege Escalation Vulnerability in Windows RRAS](high/cve-2026-135322-local-privilege-escalation-vulnerability-in-wind-525610.md)
 - [CVE-2026-135327: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-135327-windows-hyper-v-use-after-free-enables-local-pri-fc1a18.md)
 - [CVE-2026-135336: High-Severity Excel Heap Overflow Enables Remote Code Execution](high/cve-2026-135336-high-severity-excel-heap-overflow-enables-remote-33526d.md)
