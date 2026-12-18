@@ -1323,6 +1323,7 @@
 - [CVE-2026-147061؛ ارتقای امتیازات از راه دور در Firefox و Thunderbird](high/cve-2026-147061-firefox-thunderbird-e1243f.md)
 - [CVE-2026-147069؛ تحلیل آسیب‌پذیری Use-after-free در Firefox و Thunderbird](high/cve-2026-147069-use-after-free-firefox-thunderbird-45bd61.md)
 - [CVE-2026-147070؛ ارتقای امتیازات در Safe Browsing موزیلا](high/cve-2026-147070-safe-browsing-01696e.md)
+- [CVE-2026-147072؛ خطر آزادسازی نادرست حافظه در Firefox و Thunderbird](high/cve-2026-147072-firefox-thunderbird-914521.md)
 - [CVE-2026-147074؛ آسیب‌پذیری استفاده پس از آزادسازی در DOM محصولات Mozilla](high/cve-2026-147074-dom-mozilla-bb1e9e.md)
 - [CVE-2026-147075؛ تحلیل آسیب‌پذیری use-after-free در مؤلفه Networking مرورگر Firefox و کلاینت ایمیل Thunderbird](high/cve-2026-147075-use-after-free-networking-firefox-thunderbird-36f26c.md)
 - [CVE-2026-147076؛ آسیب‌پذیری use-after-free در مؤلفه Layout مرورگر‌های Mozilla](high/cve-2026-147076-use-after-free-layout-mozilla-c03fdd.md)
