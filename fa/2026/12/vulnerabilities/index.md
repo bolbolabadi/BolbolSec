@@ -342,6 +342,7 @@
 - [CVE-2026-125727؛ خواندن فایل‌های خارج از محدوده در Adobe Experience Manager Forms JEE](high/cve-2026-125727-adobe-experience-manager-forms-jee-7c1d4e.md)
 - [CVE-2026-125736: آسیب‌پذیری انکار سرویس در ManageEngine Applications Manager با گذرواژه پیش‌فرض](high/cve-2026-125736-manageengine-applications-manager-643b2c.md)
 - [CVE-2026-125940؛ خطر خواندن و بازنویسی حافظه در Valkey](high/cve-2026-125940-valkey-c0a1cd.md)
+- [CVE-2026-125941: سرریز بافر heap در Valkey از مسیر FUNCTION RESTORE](high/cve-2026-125941-heap-valkey-function-restore-66b772.md)
 - [CVE-2026-125943؛ سرریز حافظه در دیباگر Lua برای Valkey و خطر اختلال سرویس](high/cve-2026-125943-lua-valkey-26d96a.md)
 - [CVE-2026-125944: مهاجم می‌تواند Sentinel Valkey را به سرازیری کند و گذرواژه primary را بگیرد](high/cve-2026-125944-sentinel-valkey-primary-995166.md)
 - [CVE-2026-125947 در Valkey؛ اجرای فرمان روی replica از مسیر تابع Lua](high/cve-2026-125947-valkey-replica-lua-a0350b.md)
