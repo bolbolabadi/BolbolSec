@@ -600,6 +600,7 @@ Vulnerabilities
 - [CVE-2026-132409: Apple Platform Use-After-Free Enables Local Root Privilege Escalation](high/cve-2026-132409-apple-platform-use-after-free-enables-local-root-72c5e3.md)
 - [CVE-2026-132471: Remote Denial-of-Service Vulnerability Fixed Across Apple Platforms](high/cve-2026-132471-remote-denial-of-service-vulnerability-fixed-acr-8bcb2c.md)
 - [CVE-2026-132512: High-Severity Out-of-Bounds Write in Apple Web Content Stack](high/cve-2026-132512-high-severity-out-of-bounds-write-in-apple-web-c-257cda.md)
+- [CVE-2026-132519: Out-of-Bounds Write Vulnerability in Apple Web Content Processing](high/cve-2026-132519-out-of-bounds-write-vulnerability-in-apple-web-c-a722d1.md)
 - [CVE-2026-132544: macOS Golden Gate Archive-Extraction Flaw May Enable Code Execution](high/cve-2026-132544-macos-golden-gate-archive-extraction-flaw-may-en-80952b.md)
 - [CVE-2026-132551: Remote Memory Corruption in Apple Platforms Exposes iPhone, iPad, Mac and Vision Pro to Denial-of-Service](high/cve-2026-132551-remote-memory-corruption-in-apple-platforms-expo-48e064.md)
 - [CVE-2026-132552: Remote Out-of-Bounds Write Raises HomeView Software DoS Risk](high/cve-2026-132552-remote-out-of-bounds-write-raises-homeview-softw-867376.md)
