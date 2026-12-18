@@ -1913,6 +1913,7 @@
 - [CVE-2026-21610؛ جعل هویت کاربر در Confluence Data Center](medium/cve-2026-21610-confluence-data-center-94582b.md)
 - [CVE-2026-34870؛ تهدید انکار سرویس در آرایه‌های ذخیره‌سازی Hitachi](medium/cve-2026-34870-hitachi-4f2816.md)
 - [CVE-2026-41531: نقص اعتبارسنجی یکپارچگی در آرایه‌های دیسک Hitachi](medium/cve-2026-41531-hitachi-8b1765.md)
+- [CVE-2026-43994 در coturn: سرریز بافر در رمزگشایی توکن OAuth](medium/cve-2026-43994-coturn-oauth-f5e30e.md)
 - [آسیب‌پذیری CVE-2026-47677 در FacturaScripts؛ دور زدن احراز هویت دومرحله‌ای با حمله جست‌وجوی فراگیر](medium/cve-2026-47677-facturascripts-f13198.md)
 - [CVE-2026-59348؛ تزریق پرس‌وجوی RediSearch در RedisChatMemoryRepository](medium/cve-2026-59348-redisearch-redischatmemoryrepository-152f45.md)
 - [CVE-2026-59353؛ جعل پاسخ در مؤلفه‌ی XmppSenderConnection بدون بررسی JID فرستنده](medium/cve-2026-59353-xmppsenderconnection-jid-a87862.md)
