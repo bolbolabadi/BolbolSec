@@ -1309,6 +1309,7 @@ Vulnerabilities
 - [CVE-2026-143978: Out-of-Bounds Write in Pale Moon's TypedArrayCopyWithin Linked to WebAssembly-to-Native Code Chain](high/cve-2026-143978-out-of-bounds-write-in-pale-moon-s-typedarraycop-f7261d.md)
 - [CVE-2026-144158: Local File Inclusion Flaw in Castos Seriously Simple Podcasting](high/cve-2026-144158-local-file-inclusion-flaw-in-castos-seriously-si-e8effb.md)
 - [CVE-2026-144222: Exposed Dangerous Method in Autodesk Fusion Could Hand Attackers Valid Authentication Tokens](high/cve-2026-144222-exposed-dangerous-method-in-autodesk-fusion-coul-dd3543.md)
+- [CVE-2026-144223: Unprotected WebView Debugging Interface Enables Local File and Token Theft in Autodesk Fusion](high/cve-2026-144223-unprotected-webview-debugging-interface-enables--d73083.md)
 - [CVE-2026-144233: Unauthenticated JWT Minting Through RabbitMQ OAuth2 Token Proxy](high/cve-2026-144233-unauthenticated-jwt-minting-through-rabbitmq-oau-cdb0e2.md)
 - [CVE-2026-144237: Authorization Bypass in RabbitMQ LDAP Backend via Unescaped PCRE Interpolation](high/cve-2026-144237-authorization-bypass-in-rabbitmq-ldap-backend-vi-b6e0ed.md)
 - [CVE-2026-144246: RabbitMQ Protocol Conversion Flaw Enables Consumer Denial of Service](high/cve-2026-144246-rabbitmq-protocol-conversion-flaw-enables-consum-95f15c.md)
