@@ -1247,6 +1247,7 @@ Vulnerabilities
 - [CVE-2026-142870: Linux ntfs3 Extended-Attribute Flaw Enables Kernel Memory Disclosure](high/cve-2026-142870-linux-ntfs3-extended-attribute-flaw-enables-kern-050458.md)
 - [CVE-2026-142872: Linux Kernel __release_sock() Flaw Can Trigger Scheduler Starvation](high/cve-2026-142872-linux-kernel-release-sock-flaw-can-trigger-sched-de6e29.md)
 - [CVE-2026-142910: Linux ALSA PCM Race Condition Enables Local Kernel Use-After-Free](high/cve-2026-142910-linux-alsa-pcm-race-condition-enables-local-kern-44b51c.md)
+- [CVE-2026-142913: Concurrent ALSA PCM Operations Trigger Linux Kernel Use-After-Free](high/cve-2026-142913-concurrent-alsa-pcm-operations-trigger-linux-ker-d31336.md)
 - [CVE-2026-142914: Linux Kernel btrfs Tree-Mod-Log Use-After-Free](high/cve-2026-142914-linux-kernel-btrfs-tree-mod-log-use-after-free-80700e.md)
 - [CVE-2026-142924: Linux Kernel RDMA/siw Queue Pair Use-After-Free](high/cve-2026-142924-linux-kernel-rdma-siw-queue-pair-use-after-free-8d395e.md)
 - [CVE-2026-142938: virtio-net receive path fragment overflow in Linux kernel big-packets mode](high/cve-2026-142938-virtio-net-receive-path-fragment-overflow-in-lin-2dac75.md)
