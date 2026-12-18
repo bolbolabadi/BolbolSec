@@ -415,6 +415,7 @@ Vulnerabilities
 - [CVE-2026-128142: Potentially Severe IIS Heap Overflow Requires Independent Verification](high/cve-2026-128142-potentially-severe-iis-heap-overflow-requires-in-6f08ef.md)
 - [CVE-2026-128142: Unauthenticated Remote Code Execution Risk in Microsoft IIS](high/cve-2026-128142-unauthenticated-remote-code-execution-risk-in-mi-5c4ab2.md)
 - [CVE-2026-128145: Unauthenticated Algorithmic-Complexity DoS in .NET Rated 7.5](high/cve-2026-128145-unauthenticated-algorithmic-complexity-dos-in-ne-2a4dec.md)
+- [CVE-2026-128149: Pre-Authentication RCE Risk in Windows Storage Spaces Controller](high/cve-2026-128149-pre-authentication-rce-risk-in-windows-storage-s-6cdfd3.md)
 - [CVE-2026-128153: Windows Projected File System Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-128153-windows-projected-file-system-out-of-bounds-read-f913ec.md)
 - [CVE-2026-128155: Local Privilege Escalation Vulnerability in Windows RRAS](high/cve-2026-128155-local-privilege-escalation-vulnerability-in-wind-79038e.md)
 - [CVE-2026-128160: Authorization Flaw in Windows Remote Assistance Poses High Enterprise Risk](high/cve-2026-128160-authorization-flaw-in-windows-remote-assistance--e2246e.md)
