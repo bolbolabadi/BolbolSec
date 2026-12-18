@@ -803,6 +803,7 @@
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139133؛ اشکال use-after-free در مسیر ارسال IPsec هسته لینوکس](high/cve-2026-139133-use-after-free-ipsec-0aeb68.md)
 - [آسیب‌پذیری CVE-2026-139145 در هسته لینوکس؛ خطر استفاده پس از آزادسازی در blk-cgroup](high/cve-2026-139145-blk-cgroup-65b007.md)
+- [CVE-2026-139148؛ رقابت زمانی در blk-cgroup هسته لینوکس](high/cve-2026-139148-blk-cgroup-9920e0.md)
 - [CVE-2026-139149؛ نشت کنترل‌کننده NVMe و اختلال در سرویس هسته لینوکس](high/cve-2026-139149-nvme-dda9aa.md)
 - [CVE-2026-139326؛ اشکال چرخه عمر صفحه در مسیر BPF/XDP کرنل Linux](high/cve-2026-139326-bpf-xdp-linux-1b6e2f.md)
 - [CVE-2026-139339؛ ناهماهنگی جدول صفحه در drm/panthor کرنل لینوکس](high/cve-2026-139339-drm-panthor-ebf2b5.md)
