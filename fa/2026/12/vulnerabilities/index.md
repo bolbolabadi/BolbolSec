@@ -1518,6 +1518,7 @@
 - [CVE-2026-99854 — اشاره به حافظه آزاد‌شده در nvmet-fc هسته Linux](high/cve-2026-99854-nvmet-fc-linux-d25a79.md)
 - [CVE-2026-99861؛ کنترل کران نادرست در درایور ntfs3 هسته Linux](high/cve-2026-99861-ntfs3-linux-87a88f.md)
 - [CVE-2026-99863: نوشتن خارج از محدوده در fs/ntfs3 هسته لینوکس هنگام mount](high/cve-2026-99863-fs-ntfs3-mount-828f96.md)
+- [CVE-2026-99864؛ نگاره‌ای از DMA پس از آزادسازی بافر در درایور hisi_femac](high/cve-2026-99864-dma-hisi-femac-ef8ba8.md)
 - [CVE-2026-99866: نشت منابع هسته لینوکس در درایور AMDGPU و خطر فرسایش حافظه](high/cve-2026-99866-amdgpu-8ebb6e.md)
 - [CVE-2026-99868؛ خطای شمارش VRAM در تقسیم محدوده‌های SVM](high/cve-2026-99868-vram-svm-971035.md)
 - [CVE-2026-99883؛ دور زدن کنترل دسترسی loop device در هسته Linux](high/cve-2026-99883-loop-device-linux-921874.md)
