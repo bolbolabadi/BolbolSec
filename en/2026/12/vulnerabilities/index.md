@@ -326,6 +326,7 @@ Vulnerabilities
 - [CVE-2026-125609: Use-After-Free in Windows Hyper-V Enables Local Code Execution](high/cve-2026-125609-use-after-free-in-windows-hyper-v-enables-local--76a78c.md)
 - [CVE-2026-125610: Local Privilege Escalation in Windows Hyper-V](high/cve-2026-125610-local-privilege-escalation-in-windows-hyper-v-74f6c6.md)
 - [CVE-2026-125611: Local Privilege Escalation Vulnerability in Windows Hyper-V](high/cve-2026-125611-local-privilege-escalation-vulnerability-in-wind-97bd1a.md)
+- [CVE-2026-125628: Type Confusion in Samba LDAP Server Enables Repeatable Denial of Service](high/cve-2026-125628-type-confusion-in-samba-ldap-server-enables-repe-3f5197.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
 - [CVE-2026-125686: TeamViewer Audio Kernel Driver Flaw Enables Local Privilege Escalation](high/cve-2026-125686-teamviewer-audio-kernel-driver-flaw-enables-loca-897670.md)
 - [CVE-2026-125687: Local Privilege Escalation in TeamViewer Full Client and Host](high/cve-2026-125687-local-privilege-escalation-in-teamviewer-full-cl-4f8e35.md)
