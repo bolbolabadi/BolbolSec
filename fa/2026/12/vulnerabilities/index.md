@@ -737,6 +737,7 @@
 - [CVE-2026-139049؛ نقص همزمانی در درایور media: hws کرنل لینوکس](high/cve-2026-139049-media-hws-be189b.md)
 - [CVE-2026-139054: خواندن داده تکراری در کنترلر PCIe R-Car Gen4 با SSDهای NVMe غیر HMB](high/cve-2026-139054-pcie-r-car-gen4-ssd-nvme-hmb-f6a731.md)
 - [آسیب‌پذیری CVE-2026-139065 در هسته لینوکس؛ نقص اعتبارسنجی در درایور UDF](high/cve-2026-139065-udf-f31fb2.md)
+- [CVE-2026-139075؛ رقابت زمانی در Nouveau و دسترسی به حافظه آزاد‌شده](high/cve-2026-139075-nouveau-432277.md)
 - [CVE-2026-139098؛ خطای هم‌زمانی در پاک‌سازی سوکت TCP هسته Linux](high/cve-2026-139098-tcp-linux-ea0c5c.md)
 - [CVE-2026-139103: نشت بافر در درایور bnxt هسته لینوکس هنگام شکست تخصیص XDP](high/cve-2026-139103-bnxt-xdp-27dd0a.md)
 - [CVE-2026-139108؛ سرریز عدد صحیح در table_size() اپ‌آرمور](high/cve-2026-139108-table-size-cfeb9e.md)
