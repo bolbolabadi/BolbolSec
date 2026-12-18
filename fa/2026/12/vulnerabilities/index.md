@@ -2558,6 +2558,7 @@
 - [سه اخطار امنیتی تازه در Qt و libcurl؛ خطر برای پردازش تصویر و اتصال‌های ویندوز](informational/qt-libcurl-22fd10.md)
 - [نقض خواندن یک‌باره secret در OTS با رقابت هم‌زمان Redis](informational/secret-ots-redis-2ed224.md)
 - [بررسی امنیتی Skydive: صفحه «Exploit Code» بدون شواهد کافی برای بهره‌برداری](informational/skydive-exploit-code-69efb4.md)
+- [ThreeOneOSFive و OGIOS: ابزار jailbreak و دستکاری Free Fire روی iOS](informational/threeoneosfive-ogios-jailbreak-free-fire-ios-71913e.md)
 - [خواندن دلخواه فایل در WPvivid Plugins Pro؛ تهدیدی واقعی برای حساب‌های کم‌اعتبار](informational/wpvivid-plugins-pro-9038c0.md)
 - [آسیب‌پذیری xdg-email و خطر پیوست پنهان در نشانی‌های mailto](informational/xdg-email-mailto-aacc36.md)
 - [نشت بافر zerocopy در درایور tun لینوکس: CVE-2026-143734 و قفل‌شدن دائمی vhost-net](informational/zerocopy-tun-cve-2026-143734-vhost-net-86e315.md)
