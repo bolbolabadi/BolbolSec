@@ -782,6 +782,7 @@
 - [CVE-2026-138724: مسیر ارتقای امتیازات محلی در WatchGuard Endpoint Security agent for Windows](high/cve-2026-138724-watchguard-endpoint-security-agent-for-windows-958b46.md)
 - [CVE-2026-138813؛ نشت حافظه در nvmet و خطر انکار سرویس](high/cve-2026-138813-nvmet-8b4b8f.md)
 - [باگ احراز هویتی CVE-2026-138814 در هسته لینوکس؛ کنترلر NVMe می‌تواند بدون اثبات هویت پذیرفته شود](high/cve-2026-138814-nvme-44561e.md)
+- [CVE-2026-138821: اشاره‌گر NULL در درایور نمایشگر sh_mobile_lcdc هسته لینوکس](high/cve-2026-138821-null-sh-mobile-lcdc-74d373.md)
 - [CVE-2026-138849؛ اشکال مدیریت حافظه Audio PD در fastrpc هسته Linux](high/cve-2026-138849-audio-pd-fastrpc-linux-5c875e.md)
 - [CVE-2026-138850: آزادسازی دوباره در fastrpc هسته لینوکس که از فرایند بدون امتیاز قابل فعال‌سازی است](high/cve-2026-138850-fastrpc-468ac6.md)
 - [آسیب‌پذیری CVE-2026-138853 در هسته لینوکس؛ اشاره‌گر نال در مسیر kmap ماژول ttm](high/cve-2026-138853-kmap-ttm-2bd23e.md)
