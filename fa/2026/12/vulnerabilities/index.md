@@ -1356,6 +1356,7 @@
 - [CVE-2026-150325؛ نوشتن فایل دلخواه در Incus هنگام دریافت بازگشتی فایل](high/cve-2026-150325-incus-3a0f64.md)
 - [CVE-2026-150602: وقتی nvm فریب فایل .npmrc یک پروژه ناشناس را می‌خورد](high/cve-2026-150602-nvm-npmrc-83b027.md)
 - [CVE-2026-150603: آسیب‌پذیری رقابت زمانی در nvm که در نسخه ۰.۴۲.۰ برطرف شد](high/cve-2026-150603-nvm-8e4d7d.md)
+- [CVE-2026-150608؛ خطر اجرای کد نامطمئن هنگام نصب nvm-sh nvm](high/cve-2026-150608-nvm-sh-nvm-107c1c.md)
 - [CVE-2026-150674؛ خطر تصاحب حساب در better-auth با نشانی ایمیل اکسنت‌دار](high/cve-2026-150674-better-auth-181c23.md)
 - [CVE-2026-150783؛ تزریق SQL از راه دور در itsourcecode Laundry Management System 1.0](high/cve-2026-150783-sql-itsourcecode-laundry-management-system-1-0-ee803a.md)
 - [آسیب‌پذیری CVE-2026-151019 در FFmpeg: نوشتن خارج از محدوده روی heap در فیلتر‌های ترسیم](high/cve-2026-151019-ffmpeg-heap-dc3972.md)
