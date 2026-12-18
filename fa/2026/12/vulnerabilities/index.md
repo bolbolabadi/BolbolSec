@@ -1509,6 +1509,7 @@
 - [CVE-2026-149038؛ امکان تصرف حساب superuser در django CMS](high/cve-2026-149038-superuser-django-cms-54d61a.md)
 - [CVE-2026-149098: دور زدن کنترل مالکیت در مسیر‌های integration در ButterBase](high/cve-2026-149098-integration-butterbase-a527ee.md)
 - [CVE-2026-149133: آسیب‌پذیری نشت حافظه در Fortinet FortiOS و خطر انکار سرویس از راه دور](high/cve-2026-149133-fortinet-fortios-91074b.md)
+- [CVE-2026-149134؛ خطر انکار سرویس در FortiAnalyzer و FortiManager با درخواست‌های همزمان](high/cve-2026-149134-fortianalyzer-fortimanager-9a38ae.md)
 - [CVE-2026-149135؛ خطر انکار سرویس در FortiAnalyzer و FortiManager](high/cve-2026-149135-fortianalyzer-fortimanager-f2c188.md)
 - [CVE-2026-149213؛ ورود بدون احراز هویت به Webmin و Usermin از راه تزریق CRLF](high/cve-2026-149213-webmin-usermin-crlf-ead7d0.md)
 - [CVE-2026-149414؛ فرار از sandbox در n8n و خطر اجرای کد در فرایند اصلی](high/cve-2026-149414-sandbox-n8n-e13716.md)
