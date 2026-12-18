@@ -405,6 +405,7 @@ Vulnerabilities
 - [CVE-2026-128142: Unauthenticated Remote Code Execution Risk in Microsoft IIS](high/cve-2026-128142-unauthenticated-remote-code-execution-risk-in-mi-5c4ab2.md)
 - [CVE-2026-128145: Unauthenticated Algorithmic-Complexity DoS in .NET Rated 7.5](high/cve-2026-128145-unauthenticated-algorithmic-complexity-dos-in-ne-2a4dec.md)
 - [CVE-2026-128153: Windows Projected File System Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-128153-windows-projected-file-system-out-of-bounds-read-f913ec.md)
+- [CVE-2026-128160: Authorization Flaw in Windows Remote Assistance Poses High Enterprise Risk](high/cve-2026-128160-authorization-flaw-in-windows-remote-assistance--e2246e.md)
 - [CVE-2026-128163: TOCTOU Race Condition in Windows Encrypting File System Enables Local Privilege Escalation](high/cve-2026-128163-toctou-race-condition-in-windows-encrypting-file-fd22a6.md)
 - [CVE-2026-128170: Remote Code Execution Risk in Windows Internet Information Services](high/cve-2026-128170-remote-code-execution-risk-in-windows-internet-i-efe405.md)
 - [CVE-2026-128171: Local Privilege Escalation Risk in the Windows Cloud Files Mini Filter Driver](high/cve-2026-128171-local-privilege-escalation-risk-in-the-windows-c-a801c7.md)
