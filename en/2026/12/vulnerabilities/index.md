@@ -2468,6 +2468,7 @@ Vulnerabilities
 - [CVE-2026-116375: TLS 1.3 HelloRetryRequest Flaw Bypasses SNI-Based Client Authentication](critical/cve-2026-116375-tls-1-3-helloretryrequest-flaw-bypasses-sni-base-260556.md)
 - [CVE-2026-116625: Unauthenticated Remote Code Execution in WordPress LocateAndFilter](critical/cve-2026-116625-unauthenticated-remote-code-execution-in-wordpre-dd5d0a.md)
 - [CVE-2026-116692: Unauthenticated RCE in MLflow Through Third-Party Scorer Prefix Bypass](critical/cve-2026-116692-unauthenticated-rce-in-mlflow-through-third-part-3bc6c9.md)
+- [CVE-2026-118158: Critical Use-After-Free Vulnerability in Microsoft Exchange Server](critical/cve-2026-118158-critical-use-after-free-vulnerability-in-microso-f35fa2.md)
 - [CVE-2026-120164: Critical Authorization Bypass in SAP Kyma API Gateway Exposes Protected Functionality](critical/cve-2026-120164-critical-authorization-bypass-in-sap-kyma-api-ga-1f63e7.md)
 - [CVE-2026-120172: Critical Unauthenticated Memory Corruption Flaw in SAP HANA Exposed via SQL Port](critical/cve-2026-120172-critical-unauthenticated-memory-corruption-flaw--922388.md)
 - [CVE-2026-120353: Critical Double-Rendering Flaw Enables Worker Command Execution in Apache Airflow Providers](critical/cve-2026-120353-critical-double-rendering-flaw-enables-worker-co-03e02d.md)
