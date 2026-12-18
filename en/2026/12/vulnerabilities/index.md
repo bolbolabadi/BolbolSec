@@ -461,6 +461,7 @@ Vulnerabilities
 - [CVE-2026-129270: Local Command Execution Flaw Puts IBM Db2 Installations at Risk](high/cve-2026-129270-local-command-execution-flaw-puts-ibm-db2-instal-bab83f.md)
 - [CVE-2026-129515: Crafted DNS Response Can Crash NLnet Labs Unbound Resolvers](high/cve-2026-129515-crafted-dns-response-can-crash-nlnet-labs-unboun-3159b3.md)
 - [CVE-2026-129515: Single-Response Denial of Service in NLnet Labs Unbound](high/cve-2026-129515-single-response-denial-of-service-in-nlnet-labs--161368.md)
+- [CVE-2026-129819: Authorization Bypass in Apache OFBiz Timesheet and Time-Entry Services](high/cve-2026-129819-authorization-bypass-in-apache-ofbiz-timesheet-a-4fec29.md)
 - [CVE-2026-129901: Authorization Logic Flaw in Apache OFBiz Lets Low-Privilege Users Delete Production Data](high/cve-2026-129901-authorization-logic-flaw-in-apache-ofbiz-lets-lo-d559c6.md)
 - [CVE-2026-129902: CRLF Injection Enables Secondary FTP Commands in Apache Camel](high/cve-2026-129902-crlf-injection-enables-secondary-ftp-commands-in-bbcaea.md)
 - [CVE-2026-129974: Apache Polaris Cross-Namespace Rename Flaw Breaks Data-Location Boundaries](high/cve-2026-129974-apache-polaris-cross-namespace-rename-flaw-break-017f8f.md)
