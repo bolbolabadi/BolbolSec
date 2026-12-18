@@ -2796,6 +2796,7 @@ Vulnerabilities
 - [CVE-2026-147987: ANGLE Memory Corruption in Chrome Enables Sandbox Escape via Crafted HTML Page](critical/cve-2026-147987-angle-memory-corruption-in-chrome-enables-sandbo-0a9c5e.md)
 - [CVE-2026-148002: Use-After-Free in Google Chrome Network Component Could Enable Sandbox Escape](critical/cve-2026-148002-use-after-free-in-google-chrome-network-componen-fa1e43.md)
 - [CVE-2026-148031: Buffer Overflow in Google Chrome GPU Enables Sandbox Escape and Remote Code Execution](critical/cve-2026-148031-buffer-overflow-in-google-chrome-gpu-enables-san-756f06.md)
+- [CVE-2026-148044: Use-After-Free in Chrome Safe Browsing Enables Sandbox-Escape RCE](critical/cve-2026-148044-use-after-free-in-chrome-safe-browsing-enables-s-5159cf.md)
 - [CVE-2026-148050: Local Authorization Failure in Google Chrome Updater Enables Unsandboxed Code Execution](critical/cve-2026-148050-local-authorization-failure-in-google-chrome-upd-0a22f9.md)
 - [CVE-2026-148058: Use-After-Free in Chrome's Network Stack Patched in 159.0.8154.58](critical/cve-2026-148058-use-after-free-in-chrome-s-network-stack-patched-9f6d40.md)
 - [CVE-2026-148077: Critical ANGLE Out-of-Bounds Write in Google Chrome on Windows Enables Sandbox Escape](critical/cve-2026-148077-critical-angle-out-of-bounds-write-in-google-chr-429c9e.md)
