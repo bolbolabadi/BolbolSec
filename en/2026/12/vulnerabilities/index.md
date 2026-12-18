@@ -1189,6 +1189,7 @@ Vulnerabilities
 - [CVE-2026-145173: radare2 RPRJ Files Enable OS Command Injection](high/cve-2026-145173-radare2-rprj-files-enable-os-command-injection-2f6c34.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145326: Improper Authorization in Windows Error Reporting Enables Local Privilege Escalation](high/cve-2026-145326-improper-authorization-in-windows-error-reportin-439490.md)
+- [CVE-2026-145330: Local Privilege Escalation in Microsoft Windows Hyper-V](high/cve-2026-145330-local-privilege-escalation-in-microsoft-windows--4a381f.md)
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
 - [CVE-2026-145360: bb-browser Hub Mode Exposes Unauthenticated Browser Control](high/cve-2026-145360-bb-browser-hub-mode-exposes-unauthenticated-brow-b72b7f.md)
 - [CVE-2026-145364: Istio Ambient Mesh Policy Flaw Can Permit Plaintext Traffic](high/cve-2026-145364-istio-ambient-mesh-policy-flaw-can-permit-plaint-48043d.md)
