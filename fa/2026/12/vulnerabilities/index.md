@@ -999,6 +999,7 @@
 - [CVE-2026-142443؛ خستگی حافظه در netty-codec-http و خطر انکار سرویس](high/cve-2026-142443-netty-codec-http-522737.md)
 - [CVE-2026-142445؛ حمله XML آهسته، پردازنده Netty را از کار میاندازد](high/cve-2026-142445-xml-netty-b927b2.md)
 - [آسیب‌پذیری CVE-2026-142450 در Netty؛ انکار سرویس از راه دور با بمباران فریم‌های HTTP/2](high/cve-2026-142450-netty-http-2-eb8aaa.md)
+- [CVE-2026-142592؛ حمله multipart در Rack و اشغال طولانی نخ‌های پردازشی](high/cve-2026-142592-multipart-rack-9f2e11.md)
 - [CVE-2026-142596؛ دور زدن sanitizeProjection و افشای فیلد‌های حساس در Mongoose](high/cve-2026-142596-sanitizeprojection-mongoose-932bc1.md)
 - [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
 - [CVE-2026-142664؛ ارتقای امتیازات محلی در Windows Overlay Filter](high/cve-2026-142664-windows-overlay-filter-afeac5.md)
