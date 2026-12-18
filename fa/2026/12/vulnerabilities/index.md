@@ -62,6 +62,7 @@
 - [CVE-2026-115549؛ افشای اطلاعات حساس در IBM Langflow OSS](high/cve-2026-115549-ibm-langflow-oss-71b6ed.md)
 - [CVE-2026-115977؛ دور زدن احراز هویت SAML در dotCMS](high/cve-2026-115977-saml-dotcms-0ac957.md)
 - [CVE-2026-115990؛ اسکریپت‌نویسی بین‌سایتی در بازگشت ورود SAML در dotCMS](high/cve-2026-115990-saml-dotcms-8f4bec.md)
+- [CVE-2026-116709؛ آسیب‌پذیری Use After Free در Windows Hyper-V با امکان اجرای کد محلی](high/cve-2026-116709-use-after-free-windows-hyper-v-8f9e7d.md)
 - [CVE-2026-116711؛ اجرای کد محلی در Windows Hyper-V](high/cve-2026-116711-windows-hyper-v-f09d22.md)
 - [آسیب‌پذیری CVE-2026-116713 در Windows Hyper-V؛ ارتقای دسترسی محلی با سوءاستفاده از null pointer](high/cve-2026-116713-windows-hyper-v-null-pointer-6e36ef.md)
 - [آسیب‌پذیری CVE-2026-11705 در Arista EOS؛ خطر تغییر داده‌های سیستمی از راه دور](high/cve-2026-11705-arista-eos-175c72.md)
