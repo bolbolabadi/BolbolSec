@@ -318,6 +318,7 @@
 - [CVE-2026-125688: نوشتن خارج از محدوده در TeamViewer Full Client برای Linux](high/cve-2026-125688-teamviewer-full-client-linux-905ac6.md)
 - [CVE-2026-125689؛ نوشتن خارج از محدوده در TeamViewer Full Client و خطر اجرای کد از راه دور](high/cve-2026-125689-teamviewer-full-client-41f134.md)
 - [CVE-2026-125943؛ سرریز حافظه در دیباگر Lua برای Valkey و خطر اختلال سرویس](high/cve-2026-125943-lua-valkey-26d96a.md)
+- [CVE-2026-125947 در Valkey؛ اجرای فرمان روی replica از مسیر تابع Lua](high/cve-2026-125947-valkey-replica-lua-a0350b.md)
 - [CVE-2026-12603: انکار سرویس در Eclipse JAXB با یک XML تودرتو](high/cve-2026-12603-eclipse-jaxb-xml-a939e0.md)
 - [آسیب‌پذیری CVE-2026-126126 در Ivanti ITSM؛ تزریق SQL از راه دور با حساب معتبر](high/cve-2026-126126-ivanti-itsm-sql-27c17d.md)
 - [CVE-2026-126507؛ رقابت زمانی در Windows Hyper-V و اجرای کد محلی](high/cve-2026-126507-windows-hyper-v-248167.md)
