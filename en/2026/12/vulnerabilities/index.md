@@ -19,6 +19,7 @@ Vulnerabilities
 - [CVE-2026-100032: Alpha Linux TLB Shootdown Flaw Can Leave Stale Translations](high/cve-2026-100032-alpha-linux-tlb-shootdown-flaw-can-leave-stale-t-274864.md)
 - [CVE-2026-100034: Linux Kernel Alpha TLB Invalidation Flaw Leaves Stale Translations](high/cve-2026-100034-linux-kernel-alpha-tlb-invalidation-flaw-leaves--6cc4f9.md)
 - [CVE-2026-100037: A Stale-Translation Bug in the Linux Kernel's Alpha TLB Flush Path](high/cve-2026-100037-a-stale-translation-bug-in-the-linux-kernel-s-al-3d0159.md)
+- [CVE-2026-100038: Linux Kernel Alpha MMU Context Handling Flaw](high/cve-2026-100038-linux-kernel-alpha-mmu-context-handling-flaw-f372fb.md)
 - [CVE-2026-100039: Linux Alpha MMU Context Flaw Risks Cross-Process Memory Access](high/cve-2026-100039-linux-alpha-mmu-context-flaw-risks-cross-process-8b3dca.md)
 - [CVE-2026-100053: High-Severity Race Condition in Linux Kernel ublk Subsystem Threatens Server Lifecycle Integrity](high/cve-2026-100053-high-severity-race-condition-in-linux-kernel-ubl-e46623.md)
 - [CVE-2026-100055: Linux Kernel ublk Race Condition Enables Kernel Crash via Misordered Command Publication and Cancellation](high/cve-2026-100055-linux-kernel-ublk-race-condition-enables-kernel--3201c0.md)
