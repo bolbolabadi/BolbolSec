@@ -1068,6 +1068,7 @@
 - [CVE-2026-141905: آسیب‌پذیری هم‌زمانی در موتور V8 کروم و فرار از جعبه‌ شن](high/cve-2026-141905-v8-cccc35.md)
 - [CVE-2026-141996؛ دور زدن اعتبارسنجی گواهی TLS در undici هنگام ریدایرکشن بین‌دامنه‌ای](high/cve-2026-141996-tls-undici-529934.md)
 - [CVE-2026-142092؛ اجرای کد هنگام خواندن فایل‌های LabVIEW با lvm_read](high/cve-2026-142092-labview-lvm-read-98986b.md)
+- [CVE-2026-142136؛ افشای اسرار Keycloak از منبع KeycloakRealmImport](high/cve-2026-142136-keycloak-keycloakrealmimport-36d0ac.md)
 - [CVE-2026-142150؛ تزریق SQL در CodeIgniter4 پیش از نسخه 4.7.6](high/cve-2026-142150-sql-codeigniter4-4-7-6-4827dd.md)
 - [CVE-2026-142153؛ خطر تزریق کد در CodeIgniter4 پیش از نسخه ۴.۷.۵](high/cve-2026-142153-codeigniter4-8a87e8.md)
 - [CVE-2026-142184؛ خطر انکار سرویس در Formidable با پردازش هدر‌های multipart](high/cve-2026-142184-formidable-multipart-a975ae.md)
