@@ -2505,6 +2505,7 @@
 - [CVE-2026-93646؛ اجرای فرمان از راه دور در Zimbra Collaboration Suite](critical/cve-2026-93646-zimbra-collaboration-suite-9ccfcd.md)
 - [CVE-2026-93648؛ اجرای کد در نشست کاربر Zimbra با اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](critical/cve-2026-93648-zimbra-db8b64.md)
 - [CVE-2026-96240؛ ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-96240-microsoft-identity-manager-0e83a4.md)
+- [CVE-2026-99891: اشاره‌گر نامعتبر در تجزیه‌گر Ceph هسته لینوکس روی کلاینت‌های ۳۲ بیتی](critical/cve-2026-99891-ceph-8e0654.md)
 - [CVE-2026-99894: نقص مقداردهی اولیه در libceph هسته لینوکس](critical/cve-2026-99894-libceph-1131bc.md)
 - [جعل هویت شبک‌های در Microsoft Teams SDK با CVE-2026-139933](critical/microsoft-teams-sdk-cve-2026-139933-8c3e3d.md)
 - [سرریز عدد صحیح در V8 کروم: CVE-2026-91728 اجرای کد از راه دور با یک صفحه HTML](critical/v8-cve-2026-91728-html-96e9c2.md)
