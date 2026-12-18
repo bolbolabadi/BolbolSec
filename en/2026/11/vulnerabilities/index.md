@@ -6,6 +6,7 @@ Vulnerabilities
 
 - [AI Agents Helped Exploit a MONAI Label Zero-Day, According to Threat Report](high/ai-agents-helped-exploit-a-monai-label-zero-day-according-to-thr-a9dd57.md)
 - [CVE-2018-11776: Public Exploit Targets Configuration-Dependent RCE in Apache Struts](high/cve-2018-11776-public-exploit-targets-configuration-dependent-rc-29e2b8.md)
+- [CVE-2024-10441: Improper Output Escaping in Synology DSM Plugin Daemon Enables Remote Code Execution](high/cve-2024-10441-improper-output-escaping-in-synology-dsm-plugin-d-35420b.md)
 - [CVE-2026-114938: OpenAI and Cisco introduce Shirudo for temporary Linux exploit mitigation](high/cve-2026-114938-openai-and-cisco-introduce-shirudo-for-temporary-93cdd3.md)
 - [CVE-2026-121756: Parallels Desktop CSHAShellExt Flaw Enables Guest-to-Host Privilege Escalation](high/cve-2026-121756-parallels-desktop-cshashellext-flaw-enables-gues-3d643e.md)
 - [CVE-2026-131814: ChargePoint Home Flex tar Command Injection Enables Local Privilege Escalation](high/cve-2026-131814-chargepoint-home-flex-tar-command-injection-enab-99f6d8.md)
