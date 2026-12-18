@@ -1787,6 +1787,7 @@ Vulnerabilities
 - [CVE-2026-88911: Heap Overflow in Autodesk Fusion Could Enable Code Execution Through Crafted F3D Files](high/cve-2026-88911-heap-overflow-in-autodesk-fusion-could-enable-cod-fae015.md)
 - [CVE-2026-88913: Autodesk Fusion F3D Parsing Flaw Could Enable Code Execution](high/cve-2026-88913-autodesk-fusion-f3d-parsing-flaw-could-enable-cod-9be850.md)
 - [CVE-2026-88965: Grafana Signup Flaw Enables Account Takeover and Privilege Escalation](high/cve-2026-88965-grafana-signup-flaw-enables-account-takeover-and--04f475.md)
+- [CVE-2026-89109: SAP NetWeaver ABAP Cache-Poisoning Authorization Flaw Lets Low-Privilege Users Corrupt Content Served to Others](high/cve-2026-89109-sap-netweaver-abap-cache-poisoning-authorization--c0548b.md)
 - [CVE-2026-89123: Unauthenticated SAP NetWeaver ABAP Work-Process Denial of Service](high/cve-2026-89123-unauthenticated-sap-netweaver-abap-work-process-d-e7803c.md)
 - [CVE-2026-91745: Use-After-Free in Google Chrome V8 Enables Sandboxed Code Execution](high/cve-2026-91745-use-after-free-in-google-chrome-v8-enables-sandbo-c4c762.md)
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
