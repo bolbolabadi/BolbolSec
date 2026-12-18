@@ -615,6 +615,7 @@ Vulnerabilities
 - [CVE-2026-131837: Unauthenticated Remote Code Execution Risk in llama.cpp](high/cve-2026-131837-unauthenticated-remote-code-execution-risk-in-ll-893569.md)
 - [CVE-2026-132095: Any Valid JWT Could Authenticate Against dotCMS WebDAV — Including Stolen Browser Login Tokens](high/cve-2026-132095-any-valid-jwt-could-authenticate-against-dotcms--ee161a.md)
 - [CVE-2026-132116: dotCMS Integrity Checker SQL Injection Enables Database Read and Modification](high/cve-2026-132116-dotcms-integrity-checker-sql-injection-enables-d-ee02a1.md)
+- [CVE-2026-132172: Apache Camel Kamelets RabbitMQ Templates Skip TLS Server Authentication](high/cve-2026-132172-apache-camel-kamelets-rabbitmq-templates-skip-tl-a765e7.md)
 - [CVE-2026-132192: ADTRAN SmartOS JSON-RPC Flaw Enables Root Command Execution](high/cve-2026-132192-adtran-smartos-json-rpc-flaw-enables-root-comman-d6692a.md)
 - [CVE-2026-132323: Apple Web Content Flaw Enables Memory Corruption](high/cve-2026-132323-apple-web-content-flaw-enables-memory-corruption-ac61cb.md)
 - [CVE-2026-132409: Apple Platform Use-After-Free Enables Local Root Privilege Escalation](high/cve-2026-132409-apple-platform-use-after-free-enables-local-root-72c5e3.md)
