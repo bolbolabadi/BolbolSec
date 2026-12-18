@@ -1386,6 +1386,7 @@
 - [CVE-2026-148745؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Cozmoslabs Paid Member Subscriptions](high/cve-2026-148745-cozmoslabs-paid-member-subscriptions-e89e00.md)
 - [CVE-2026-148803؛ خطر درخواست‌های جعلی در افزونه Hippoo Mobile App for WooCommerce](high/cve-2026-148803-hippoo-mobile-app-for-woocommerce-7b066e.md)
 - [CVE-2026-148889: نقص سطح‌بندی دسترسی در OpenEMR و خطر افشای داده‌های حساس بیماران](high/cve-2026-148889-openemr-1160f5.md)
+- [CVE-2026-148907؛ کنترل دسترسی ناکافی در ماژول Comlink Telehealth_openEMR](high/cve-2026-148907-comlink-telehealth-openemr-fdf68e.md)
 - [آسیب‌پذیری CVE-2026-148908 در OpenEMR؛ دور زدن سطح‌بندی دسترسی و آلودگی پرونده‌های پزشکی](high/cve-2026-148908-openemr-1ae95c.md)
 - [CVE-2026-148925؛ دور زدن کنترل دسترسی در پرتال OpenEMR](high/cve-2026-148925-openemr-0a134c.md)
 - [CVE-2026-149038؛ امکان تصرف حساب superuser در django CMS](high/cve-2026-149038-superuser-django-cms-54d61a.md)
