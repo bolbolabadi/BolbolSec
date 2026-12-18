@@ -699,6 +699,7 @@
 - [CVE-2026-135315؛ خواندن خارج از محدوده حافظه در Windows Storage Port Driver](high/cve-2026-135315-windows-storage-port-driver-dd3391.md)
 - [CVE-2026-135321؛ تزریق فرمان محلی و ارتقای امتیازات در Windows File Server Resource Management Service](high/cve-2026-135321-windows-file-server-resource-management-service-85d8a9.md)
 - [CVE-2026-135322: آسیب‌پذیری Use After Free در سرویس RRAS ویندوز](high/cve-2026-135322-use-after-free-rras-251a8c.md)
+- [CVE-2026-135327؛ خطر ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-135327-windows-hyper-v-09cf86.md)
 - [CVE-2026-135336؛ سرریز بافر heap در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-135336-heap-microsoft-office-excel-8f5430.md)
 - [CVE-2026-135338؛ اجرای کد از راه دور در Microsoft Office PowerPoint](high/cve-2026-135338-microsoft-office-powerpoint-7edd0b.md)
 - [CVE-2026-135342؛ سرریز بافر در Microsoft Office Outlook و خطر اجرای کد از راه دور](high/cve-2026-135342-microsoft-office-outlook-43b95f.md)
