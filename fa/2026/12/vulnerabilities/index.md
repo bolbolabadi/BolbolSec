@@ -86,6 +86,7 @@
 - [CVE-2026-1220؛ اشکال هم‌زمانی در V8 و خطر نوع‌گمراهی در Google Chrome](high/cve-2026-1220-v8-google-chrome-a35625.md)
 - [CVE-2026-122029؛ خطر deserialization نامطمئن در Apache Camel Hazelcast](high/cve-2026-122029-deserialization-apache-camel-hazelcast-9439f9.md)
 - [آسیب‌پذیری CVE-2026-122184 در Desktop Window Manager؛ وقتی یک سرریز بافر، دسترسی محلی را بالا می‌برد](high/cve-2026-122184-desktop-window-manager-337983.md)
+- [CVE-2026-122200؛ سرریز بافر مبتنی بر heap در Windows Hyper-V](high/cve-2026-122200-heap-windows-hyper-v-2ce155.md)
 - [CVE-2026-122202؛ اجرای کد از راه دور در Windows LSA](high/cve-2026-122202-windows-lsa-6cc761.md)
 - [CVE-2026-122205؛ سرریز بافر در Microsoft Windows Codecs Library با امکان اجرای کد از راه دور](high/cve-2026-122205-microsoft-windows-codecs-library-2fde21.md)
 - [CVE-2026-122208؛ اجرای کد از راه دور در Windows Remote Desktop](high/cve-2026-122208-windows-remote-desktop-9a00bd.md)
