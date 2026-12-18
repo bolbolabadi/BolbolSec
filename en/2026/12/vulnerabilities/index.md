@@ -1476,6 +1476,7 @@ Vulnerabilities
 - [CVE-2026-151025: Heap Out-of-Bounds Access in FFmpeg's stereo3d Filter](high/cve-2026-151025-heap-out-of-bounds-access-in-ffmpeg-s-stereo3d-f-4e9662.md)
 - [CVE-2026-151029: Heap Out-of-Bounds Write in FFmpeg's showfreq Filter Enables Memory Corruption](high/cve-2026-151029-heap-out-of-bounds-write-in-ffmpeg-s-showfreq-fi-81da4c.md)
 - [CVE-2026-151036: Heap Out-of-Bounds Write in FFmpeg Waveform Graticule Rendering](high/cve-2026-151036-heap-out-of-bounds-write-in-ffmpeg-waveform-grat-e69258.md)
+- [CVE-2026-151040: Heap Out-of-Bounds Write in FFmpeg Headphone Filter](high/cve-2026-151040-heap-out-of-bounds-write-in-ffmpeg-headphone-fil-994368.md)
 - [CVE-2026-151041: FFmpeg dctdnoiz Filter Heap Out-of-Bounds Write](high/cve-2026-151041-ffmpeg-dctdnoiz-filter-heap-out-of-bounds-write-82037b.md)
 - [CVE-2026-151042: Heap Out-of-Bounds Write in FFmpeg's dctdnoiz Filter via Planar/Packed Pixel Format Mismatch](high/cve-2026-151042-heap-out-of-bounds-write-in-ffmpeg-s-dctdnoiz-fi-52c96d.md)
 - [CVE-2026-151153: ImageMagick FITS Decoder Hang Enables CPU-Exhaustion Denial of Service](high/cve-2026-151153-imagemagick-fits-decoder-hang-enables-cpu-exhaus-98c815.md)
