@@ -2711,6 +2711,7 @@ Vulnerabilities
 - [CVE-2026-147030: Critical Use-After-Free Sandbox Escape in Mozilla Networking Cache](critical/cve-2026-147030-critical-use-after-free-sandbox-escape-in-mozill-6d7e25.md)
 - [CVE-2026-147065: Critical Use-After-Free Sandbox Escape in Mozilla Firefox and Thunderbird Places Component](critical/cve-2026-147065-critical-use-after-free-sandbox-escape-in-mozill-9e7410.md)
 - [CVE-2026-147068: Critical Mozilla Firefox and Thunderbird Sandbox Escape](critical/cve-2026-147068-critical-mozilla-firefox-and-thunderbird-sandbox-9be171.md)
+- [CVE-2026-147577: Critical Unauthenticated Code Execution Flaw in Fortinet FortiAnalyzer and FortiManager](critical/cve-2026-147577-critical-unauthenticated-code-execution-flaw-in--36a8e2.md)
 - [CVE-2026-147852: Google Chrome FileSystem Flaw Enables Sandbox Escape](critical/cve-2026-147852-google-chrome-filesystem-flaw-enables-sandbox-es-d90394.md)
 - [CVE-2026-147870: Chrome Images Use-After-Free Can Enable Sandbox Escape](critical/cve-2026-147870-chrome-images-use-after-free-can-enable-sandbox--d71415.md)
 - [CVE-2026-147880: Google Chrome Cast Flaw Enables Code Execution Outside the Sandbox](critical/cve-2026-147880-google-chrome-cast-flaw-enables-code-execution-o-af88b3.md)
