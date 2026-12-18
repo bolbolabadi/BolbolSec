@@ -1473,6 +1473,7 @@ Vulnerabilities
 - [CVE-2026-145653: Obot OAuth Account Linking Flaw Enables Cross-User MCP Access](high/cve-2026-145653-obot-oauth-account-linking-flaw-enables-cross-us-8b31ca.md)
 - [CVE-2026-145658: BaaRai ARTEX Task Asset Scope Bypass Enables Unauthorized Data Disclosure](high/cve-2026-145658-baarai-artex-task-asset-scope-bypass-enables-una-07f861.md)
 - [CVE-2026-145661: ARTEX Workspace API Exposes MITM CA Private Keys](high/cve-2026-145661-artex-workspace-api-exposes-mitm-ca-private-keys-136e56.md)
+- [CVE-2026-145698: Local Privilege Escalation in the Microsoft Windows Update Stack](high/cve-2026-145698-local-privilege-escalation-in-the-microsoft-wind-6c4a32.md)
 - [CVE-2026-145701: Double-Free Flaw in Windows Network Connectivity Assistant Service Enables Local Privilege Escalation](high/cve-2026-145701-double-free-flaw-in-windows-network-connectivity-b32fdc.md)
 - [CVE-2026-145702: TOCTOU Race Condition in Microsoft Windows Storage Enables Local Privilege Escalation](high/cve-2026-145702-toctou-race-condition-in-microsoft-windows-stora-da6c2e.md)
 - [CVE-2026-145703: Link-Following Flaw in Microsoft Content Delivery Manager Allows Local Privilege Escalation](high/cve-2026-145703-link-following-flaw-in-microsoft-content-deliver-ad535c.md)
