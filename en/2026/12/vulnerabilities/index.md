@@ -1535,6 +1535,7 @@ Vulnerabilities
 - [Linux Kernel iomap Flaw (CVE-2026-99845): Integer Underflow Lets Large Writes Overrun Integrity Buffers](high/linux-kernel-iomap-flaw-cve-2026-99845-integer-underflow-lets-la-6f8409.md)
 - [Linux Kernel SMB Client Use-After-Free (CVE-2026-143506): Server-Controlled Response Length Corrupts Write Collector State](high/linux-kernel-smb-client-use-after-free-cve-2026-143506-server-co-0ebff4.md)
 - [Linux Kernel sun6i-dma Use-After-Free (CVE-2026-139742): Error-Path Bug Threatens Allwinner SoC Stability and Local Privilege Boundaries](high/linux-kernel-sun6i-dma-use-after-free-cve-2026-139742-error-path-072244.md)
+- [MongoDB Python Driver Vulnerabilities CVE-2026-135146 and CVE-2026-135898 Highlight TLS and Native BSON Risks](high/mongodb-python-driver-vulnerabilities-cve-2026-135146-and-cve-20-029f1d.md)
 - [Path Traversal in MONAI Bundle Downloader Allows Arbitrary File Overwrites (CVE-2026-145083)](high/path-traversal-in-monai-bundle-downloader-allows-arbitrary-file--3bf924.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
 - [Stale Authorization in Node.js TLS: Anatomy of CVE-2026-143942](high/stale-authorization-in-node-js-tls-anatomy-of-cve-2026-143942-693cba.md)
