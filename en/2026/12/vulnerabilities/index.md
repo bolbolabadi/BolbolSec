@@ -2499,6 +2499,7 @@ Vulnerabilities
 - [CVE-2026-120172: Critical Unauthenticated Memory Corruption Flaw in SAP HANA Exposed via SQL Port](critical/cve-2026-120172-critical-unauthenticated-memory-corruption-flaw--922388.md)
 - [CVE-2026-120353: Critical Double-Rendering Flaw Enables Worker Command Execution in Apache Airflow Providers](critical/cve-2026-120353-critical-double-rendering-flaw-enables-worker-co-03e02d.md)
 - [CVE-2026-120665: OpenSSL ECH Client Certificate Validation Flaw Enables Server Impersonation](critical/cve-2026-120665-openssl-ech-client-certificate-validation-flaw-e-98ff70.md)
+- [CVE-2026-121566: Gravity Forms WordPress Plugin RCE via copy_post_image — Critical Chain Exploitable by Unauthenticated Attackers](critical/cve-2026-121566-gravity-forms-wordpress-plugin-rce-via-copy-post-5f1846.md)
 - [CVE-2026-121827: Critical RCE in ManageEngine Applications Manager Management Socket (CVSS 9.8)](critical/cve-2026-121827-critical-rce-in-manageengine-applications-manage-08d2d2.md)
 - [CVE-2026-121835: Critical OS Command Injection in IBM AIX and VIOS Allows Remote Arbitrary Command Execution](critical/cve-2026-121835-critical-os-command-injection-in-ibm-aix-and-vio-7033f4.md)
 - [CVE-2026-122851: Critical Windows DNS Heap Overflow Enables Remote Privilege Escalation](critical/cve-2026-122851-critical-windows-dns-heap-overflow-enables-remot-48fa2a.md)
