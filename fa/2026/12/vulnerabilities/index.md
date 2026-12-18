@@ -619,6 +619,7 @@
 - [CVE-2026-134103؛ اجرای کد از راه دور در Microsoft SQL Server با دسترسی احراز هویت‌شده](high/cve-2026-134103-microsoft-sql-server-44887b.md)
 - [بررسی CVE-2026-134105: ارتقای امتیازات محلی از راه سریالسازی داده‌های نامعتبر در SQL Server](high/cve-2026-134105-sql-server-e027fc.md)
 - [CVE-2026-134107؛ اجرای کد از راه شبکه در Microsoft SQL Server](high/cve-2026-134107-microsoft-sql-server-988107.md)
+- [CVE-2026-134108؛ افشای اطلاعات از راه XXE در Microsoft SQL Server](high/cve-2026-134108-xxe-microsoft-sql-server-90d1fa.md)
 - [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-051e96.md)
 - [CVE-2026-134109؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-134109-sql-microsoft-sql-server-bee6e8.md)
 - [CVE-2026-134110: تزریق SQL در SQL Server و خطر ارتقای امتیازات](high/cve-2026-134110-sql-sql-server-9d04eb.md)
