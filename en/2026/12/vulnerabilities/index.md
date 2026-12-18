@@ -1808,6 +1808,7 @@ Vulnerabilities
 - [CVE-2026-92350: Improper Input Validation Enables Transient DoS in Unisoc T8100 and T9100 Modems](high/cve-2026-92350-improper-input-validation-enables-transient-dos-i-1bff63.md)
 - [CVE-2026-92351: Unisoc Modem Mishandles Malformed 5G NR RRC Messages, Causing Transient Denial of Service](high/cve-2026-92351-unisoc-modem-mishandles-malformed-5g-nr-rrc-messa-6c5fbc.md)
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
+- [CVE-2026-92353: Oversized NAS Container in RRC Reconfiguration Can Take Down Unisoc Modem Firmware](high/cve-2026-92353-oversized-nas-container-in-rrc-reconfiguration-ca-8767d9.md)
 - [CVE-2026-92373: TeamViewer Remote Management Backup Add-on Flaw Enables Local Privilege Escalation](high/cve-2026-92373-teamviewer-remote-management-backup-add-on-flaw-e-ba21cf.md)
 - [CVE-2026-92614: OAuth Flaw Enables Persistent WordPress Account Takeover](high/cve-2026-92614-oauth-flaw-enables-persistent-wordpress-account-t-9cb5dc.md)
 - [CVE-2026-92728: Heap Out-of-Bounds Write in GRUB2 DNS Parser Opens Pre-Kernel Attack Surface](high/cve-2026-92728-heap-out-of-bounds-write-in-grub2-dns-parser-open-9665e8.md)
