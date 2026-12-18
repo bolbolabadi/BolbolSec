@@ -1080,6 +1080,7 @@ Vulnerabilities
 - [CVE-2026-142675: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142675-windows-kernel-use-after-free-enables-local-priv-3ce8b6.md)
 - [CVE-2026-142676: Local Privilege Escalation via Use-After-Free in Windows Bind Filter Driver](high/cve-2026-142676-local-privilege-escalation-via-use-after-free-in-6de0b5.md)
 - [CVE-2026-142678: Double Free in Windows Defender Firewall Service Enables Local Privilege Escalation](high/cve-2026-142678-double-free-in-windows-defender-firewall-service-7bfda5.md)
+- [CVE-2026-142679: Heap Overflow in Windows Print Spooler Enables Local Privilege Escalation](high/cve-2026-142679-heap-overflow-in-windows-print-spooler-enables-l-3c6ec8.md)
 - [CVE-2026-142695: Textpattern CMS Authentication Bypass Advisory — What Is Disclosed, What Is Missing, and a Metadata Anomaly to Flag](high/cve-2026-142695-textpattern-cms-authentication-bypass-advisory-w-5e18a9.md)
 - [CVE-2026-142696: SQL Injection in Textpattern CMS File Download Tag](high/cve-2026-142696-sql-injection-in-textpattern-cms-file-download-t-825648.md)
 - [CVE-2026-142712: Remote Code Execution Flaw in Windows Failover Cluster](high/cve-2026-142712-remote-code-execution-flaw-in-windows-failover-c-c9764b.md)
