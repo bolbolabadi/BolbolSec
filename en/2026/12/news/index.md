@@ -458,6 +458,7 @@ News
 - [Linux Kernel Removes 8,931 Lines of Obsolete VME Driver Code Amid AI Report Flood](informational/linux-kernel-removes-8-931-lines-of-obsolete-vme-driver-code-ami-16dec4.md)
 - [Meesho’s mReview Uses AI to Catch Low-Risk Pull Request Defects Before Merge](informational/meesho-s-mreview-uses-ai-to-catch-low-risk-pull-request-defects--ba7bd0.md)
 - [Meta’s Scam Ads Face a Pivotal EU Compliance Test](informational/meta-s-scam-ads-face-a-pivotal-eu-compliance-test-9e4f8e.md)
+- [MetLife Confirms Data Exposure in Cyberattack on U.S. Group Benefits Portals](informational/metlife-confirms-data-exposure-in-cyberattack-on-u-s-group-benef-711fe6.md)
 - [Microsoft Azure Storage Outage Disrupts Workloads Across Multiple Regions](informational/microsoft-azure-storage-outage-disrupts-workloads-across-multipl-fa456d.md)
 - [Microsoft Copilot’s Outlook Contact Limits Highlight Consumer-Service Continuity Concerns](informational/microsoft-copilot-s-outlook-contact-limits-highlight-consumer-se-187954.md)
 - [Misrouted Intelligence: A Song Dynasty Genealogy Essay Lands in the Vulnerability Pipeline](informational/misrouted-intelligence-a-song-dynasty-genealogy-essay-lands-in-t-29ceaf.md)
