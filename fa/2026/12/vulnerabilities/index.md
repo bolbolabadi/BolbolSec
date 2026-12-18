@@ -2534,6 +2534,7 @@
 - [CVE-2026-151973؛ اجرای کد از راه دور در net-snmp snmpd بر اثر غیبت کنترل دسترسی](critical/cve-2026-151973-net-snmp-snmpd-7c9ee0.md)
 - [CVE-2026-152164: آسیب‌پذیری تزریق فرمان در روتر D-Link AQUILA PRO AI M60](critical/cve-2026-152164-d-link-aquila-pro-ai-m60-09a4a1.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
+- [CVE-2026-19215؛ تزریق SQL در DSM و خطر خواندن، نوشتن فایل‌های دلخواه](critical/cve-2026-19215-sql-dsm-7e9174.md)
 - [CVE-2026-19216: تزریق SQL در بسته Central Management System سامانه DSM](critical/cve-2026-19216-sql-central-management-system-dsm-078d2f.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
 - [CVE-2026-58831: آسیب‌پذیری use-after-free با امتیاز ۹.۸، شدت واقعی پایین](critical/cve-2026-58831-use-after-free-b94a08.md)
