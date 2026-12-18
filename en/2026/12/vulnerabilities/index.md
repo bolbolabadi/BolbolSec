@@ -2699,6 +2699,7 @@ Vulnerabilities
 - [CVE-2026-93648: Stored XSS in Zimbra Classic Web Client Lets Unauthenticated Senders Hijack Mailbox Sessions](critical/cve-2026-93648-stored-xss-in-zimbra-classic-web-client-lets-unau-9d853d.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [CVE-2026-99891: Linux Kernel Ceph MDSMap Parser Flaw Enables Remote Kernel-Level Crash on 32-bit Clients](critical/cve-2026-99891-linux-kernel-ceph-mdsmap-parser-flaw-enables-remo-4f6903.md)
+- [CVE-2026-99894: Critical libceph Flaw Leaves CRUSH Weight Data in an Undefined State](critical/cve-2026-99894-critical-libceph-flaw-leaves-crush-weight-data-in-71b2d4.md)
 - [CVE-2026-99895: Linux libceph CRUSH Decoder Flaw Enables Out-of-Bounds Read During RBD Placement](critical/cve-2026-99895-linux-libceph-crush-decoder-flaw-enables-out-of-b-949bb9.md)
 - [Faye websocket-driver vulnerabilities expose WebSocket servers to message duplication and crashes](critical/faye-websocket-driver-vulnerabilities-expose-websocket-servers-t-928e2a.md)
 - [Two Critical Database Flaws: CouchDB Role Escalation and OrientDB Server-Side Code Execution](critical/two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897.md)
