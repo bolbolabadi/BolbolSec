@@ -107,6 +107,7 @@
 - [CVE-2026-122205؛ سرریز بافر در Microsoft Windows Codecs Library با امکان اجرای کد از راه دور](high/cve-2026-122205-microsoft-windows-codecs-library-2fde21.md)
 - [CVE-2026-122208؛ اجرای کد از راه دور در Windows Remote Desktop](high/cve-2026-122208-windows-remote-desktop-9a00bd.md)
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
+- [CVE-2026-122212؛ اجرای کد محلی در Windows Hyper-V با شدت high](high/cve-2026-122212-windows-hyper-v-high-3b10bd.md)
 - [CVE-2026-122213؛ اجرای کد از راه دور در Windows Remote Desktop با خطای Use after free](high/cve-2026-122213-windows-remote-desktop-use-after-free-9b0754.md)
 - [CVE-2026-122215؛ اجرای کد محلی از راه double free در Windows Cryptographic Services](high/cve-2026-122215-double-free-windows-cryptographic-services-c4f855.md)
 - [CVE-2026-122216؛ مسیر ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-122216-windows-hyper-v-c1d45c.md)
