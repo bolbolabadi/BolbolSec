@@ -1332,6 +1332,7 @@ Vulnerabilities
 - [CVE-2026-148761: CSRF Risk in WP Posts Carousel Prior to 2.3.1](high/cve-2026-148761-csrf-risk-in-wp-posts-carousel-prior-to-2-3-1-964064.md)
 - [CVE-2026-148803: CSRF Risk in hippooo Hippoo Mobile App for WooCommerce](high/cve-2026-148803-csrf-risk-in-hippooo-hippoo-mobile-app-for-wooco-6c82f9.md)
 - [CVE-2026-148889: OpenEMR Chart Tracker Authorization Flaw Exposes Restricted Patient Data](high/cve-2026-148889-openemr-chart-tracker-authorization-flaw-exposes-1bbb2d.md)
+- [CVE-2026-148905: OpenEMR Prior Authorization Manager Flaw Lets Authenticated Users Cross Patient Squad Boundaries](high/cve-2026-148905-openemr-prior-authorization-manager-flaw-lets-au-c1e790.md)
 - [CVE-2026-148907: OpenEMR Comlink Telehealth Authorization Flaws Expose Patient Data and Credentials](high/cve-2026-148907-openemr-comlink-telehealth-authorization-flaws-e-765d6b.md)
 - [CVE-2026-148925: OpenEMR Portal Authorization Flaw Exposes Patient Records](high/cve-2026-148925-openemr-portal-authorization-flaw-exposes-patien-9865f9.md)
 - [CVE-2026-148929: OpenEMR Billing Notes Expose Cross-Patient Authorization Bypass](high/cve-2026-148929-openemr-billing-notes-expose-cross-patient-autho-8fe690.md)
