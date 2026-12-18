@@ -1458,6 +1458,7 @@
 - [CVE-2026-147388؛ جعل مبدأ در Psono Client و خطر جعل درخواست‌های passkey](high/cve-2026-147388-psono-client-passkey-d7f143.md)
 - [CVE-2026-147393: ره‌گیری callback در Psono App for Android](high/cve-2026-147393-callback-psono-app-for-android-4f621a.md)
 - [CVE-2026-147499: حذف بازگشتی پوشه queue در Wazuh Manager](high/cve-2026-147499-queue-wazuh-manager-e407f3.md)
+- [CVE-2026-147505؛ تخلیه پشته در applyPatches() و خطر انکار سرویس در jsdiff](high/cve-2026-147505-applypatches-jsdiff-ab713a.md)
 - [CVE-2026-147581؛ اشغال منابع و انکار سرویس در MongoDB Server](high/cve-2026-147581-mongodb-server-ff7692.md)
 - [CVE-2026-147582؛ اختلال گسترده در خوشه‌های Sharded MongoDB Server](high/cve-2026-147582-sharded-mongodb-server-5ad956.md)
 - [CVE-2026-147583؛ خطر توقف بدون احراز هویت در MongoDB Server](high/cve-2026-147583-mongodb-server-20e2c1.md)
