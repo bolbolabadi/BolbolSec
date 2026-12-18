@@ -826,6 +826,7 @@ Vulnerabilities
 - [CVE-2026-139122: Linux Kernel Block-MQ Race Condition Leaves NVMe Queues in Inconsistent State](high/cve-2026-139122-linux-kernel-block-mq-race-condition-leaves-nvme-31a3f0.md)
 - [CVE-2026-139124: Linux blk-mq Timeout Race Can Trigger Duplicate Request Completion](high/cve-2026-139124-linux-blk-mq-timeout-race-can-trigger-duplicate--be4f8e.md)
 - [CVE-2026-139131: Linux Kernel Use-After-Free in BPF Task Reference Lifecycle](high/cve-2026-139131-linux-kernel-use-after-free-in-bpf-task-referenc-2b8cf9.md)
+- [CVE-2026-139133: Linux Kernel octeontx2-pf IPsec Use-After-Free and DMA Mapping Leak](high/cve-2026-139133-linux-kernel-octeontx2-pf-ipsec-use-after-free-a-d07da0.md)
 - [CVE-2026-139144: Linux Kernel blk-iolatency Use-After-Free Discovered in Policy Teardown Path](high/cve-2026-139144-linux-kernel-blk-iolatency-use-after-free-discov-2cccff.md)
 - [CVE-2026-139145: Linux Kernel Block-Cgroup Use-After-Free Fixed Across Multiple Release Lines](high/cve-2026-139145-linux-kernel-block-cgroup-use-after-free-fixed-a-7aa18c.md)
 - [CVE-2026-139148: Linux blk-cgroup use-after-free enables local kernel corruption](high/cve-2026-139148-linux-blk-cgroup-use-after-free-enables-local-ke-d766ba.md)
