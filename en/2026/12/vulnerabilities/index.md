@@ -826,6 +826,7 @@ Vulnerabilities
 - [CVE-2026-139054: Linux rcar-gen4 PCI Driver Flaw Can Corrupt NVMe Data](high/cve-2026-139054-linux-rcar-gen4-pci-driver-flaw-can-corrupt-nvme-0927b6.md)
 - [CVE-2026-139075: Linux Kernel Nouveau DRM Driver Use-After-Free in Fence UEVENT Teardown](high/cve-2026-139075-linux-kernel-nouveau-drm-driver-use-after-free-i-ab509f.md)
 - [CVE-2026-139082: Linux Kernel Bluetooth L2CAP Locking Defect Resolved Upstream](high/cve-2026-139082-linux-kernel-bluetooth-l2cap-locking-defect-reso-20089e.md)
+- [CVE-2026-139085: Linux Bluetooth L2CAP Race Condition Exposes Kernel Memory Corruption Risk](high/cve-2026-139085-linux-bluetooth-l2cap-race-condition-exposes-ker-ff68ab.md)
 - [CVE-2026-139098: Linux Kernel TCP Race in tcp_abort() Enables Use-After-Free on Unaccepted Children](high/cve-2026-139098-linux-kernel-tcp-race-in-tcp-abort-enables-use-a-dfb6b3.md)
 - [CVE-2026-139103: Linux bnxt XDP Flaw Leaks Receive Buffers and Produces Stale DMA State](high/cve-2026-139103-linux-bnxt-xdp-flaw-leaks-receive-buffers-and-pr-1c9a22.md)
 - [CVE-2026-139114: Linux Kernel rnbd-srv Deadlock Freezes a Worker on a Duplicate Open](high/cve-2026-139114-linux-kernel-rnbd-srv-deadlock-freezes-a-worker--edb0a5.md)
