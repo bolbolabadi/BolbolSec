@@ -441,6 +441,7 @@ News
 - [Google Clarifies Antigravity Integration Rules for AI Agents](informational/google-clarifies-antigravity-integration-rules-for-ai-agents-9fa301.md)
 - [Google Decouples Search History From AI Training Consent: A Quiet Shift in User Privacy Controls](informational/google-decouples-search-history-from-ai-training-consent-a-quiet-464839.md)
 - [Google Expands Chrome Automatic Browsing to AI Plus Subscribers, Raising Questions About Agentic Browser Risk](informational/google-expands-chrome-automatic-browsing-to-ai-plus-subscribers--3873af.md)
+- [Google's Gemini Titanium Puts a Frontier Security Model Behind a Vetted-Partner Gate](informational/google-s-gemini-titanium-puts-a-frontier-security-model-behind-a-35ed20.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [Google Wins NanoBanana.com Arbitration as Brand-Impersonation Risks Rise](informational/google-wins-nanobanana-com-arbitration-as-brand-impersonation-ri-e3be07.md)
 - [Hackers-for-Hire Group Reportedly Harvests Gulf Policy and Investment Data From UAE and Saudi Institutions](informational/hackers-for-hire-group-reportedly-harvests-gulf-policy-and-inves-195527.md)
