@@ -470,6 +470,7 @@
 - [CVE-2026-130193؛ سرریز بافر heap در Microsoft Office Excel با خطر اجرای کد از راه دور](high/cve-2026-130193-heap-microsoft-office-excel-5e73a5.md)
 - [CVE-2026-130194؛ آسیب‌پذیری Use after free در Microsoft Office Excel](high/cve-2026-130194-use-after-free-microsoft-office-excel-74a11c.md)
 - [CVE-2026-130195: آسیب‌پذیری ارتقای امتیازات در Microsoft Office SharePoint](high/cve-2026-130195-microsoft-office-sharepoint-010252.md)
+- [CVE-2026-130197؛ ارتقای امتیازات در Microsoft Office SharePoint](high/cve-2026-130197-microsoft-office-sharepoint-245cc2.md)
 - [CVE-2026-130198؛ خطر اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130198-microsoft-office-excel-341525.md)
 - [CVE-2026-130198؛ اجرای کد از راه شبکه در Microsoft Office Excel](high/cve-2026-130198-microsoft-office-excel-b64ead.md)
 - [CVE-2026-130199: آسیب‌پذیری ارتقای دسترسی در Microsoft Office SharePoint](high/cve-2026-130199-microsoft-office-sharepoint-450fd8.md)
