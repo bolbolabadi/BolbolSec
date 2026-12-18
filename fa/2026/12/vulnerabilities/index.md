@@ -706,6 +706,7 @@
 - [CVE-2026-137950؛ اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در افزونه Nks](high/cve-2026-137950-nks-e730aa.md)
 - [CVE-2026-137957 — آسیب‌پذیری path traversal در n8n که credential ذخیره‌شده را به خطر می‌اندازد](high/cve-2026-137957-path-traversal-n8n-credential-7a53df.md)
 - [CVE-2026-137959 در n8n: سطوح دسترسی ناکافی و سوءاستفاده از اعتبارنامه‌ها](high/cve-2026-137959-n8n-218e3b.md)
+- [CVE-2026-137977؛ اجرای کد آسیب‌پذیر در Nmap هنگام پاسخ DNS جعلی](high/cve-2026-137977-nmap-dns-7f4f0f.md)
 - [CVE-2026-138017؛ تزریق کد در Adobe Acrobat Reader و خطر اجرای کد هنگام باز کردن فایل مخرب](high/cve-2026-138017-adobe-acrobat-reader-98f8a5.md)
 - [CVE-2026-138022: آسیب‌پذیری نوشتن خارج از محدوده در Adobe Acrobat Reader](high/cve-2026-138022-adobe-acrobat-reader-3e21d2.md)
 - [CVE-2026-138022؛ نوشتن خارج از محدوده هنگام پردازش قلم در Adobe Acrobat Reader DC](high/cve-2026-138022-adobe-acrobat-reader-dc-825b7c.md)
