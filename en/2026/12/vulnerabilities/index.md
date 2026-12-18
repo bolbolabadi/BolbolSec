@@ -1807,6 +1807,7 @@ Vulnerabilities
 - [CVE-2026-99900: Linux libceph CRUSH Validation Flaw Enables Kernel Crash](high/cve-2026-99900-linux-libceph-crush-validation-flaw-enables-kerne-c4b836.md)
 - [CVE-2026-99902: Out-of-Bounds Read in Linux Kernel libceph via ceph_redirect_decode](high/cve-2026-99902-out-of-bounds-read-in-linux-kernel-libceph-via-ce-7e61ad.md)
 - [CVE-2026-99904: Linux Ceph Client Longname Buffer Overflow in ceph_fname_to_usr()](high/cve-2026-99904-linux-ceph-client-longname-buffer-overflow-in-cep-3aa2c4.md)
+- [CVE-2026-99906: Linux KVM arm64 Flaw Can Leak Guest State Across VM Boundaries](high/cve-2026-99906-linux-kvm-arm64-flaw-can-leak-guest-state-across--d0881b.md)
 - [CVE-2026-99915: Linux Kernel Folio-Walk Flaw Can Lead to Memory Corruption](high/cve-2026-99915-linux-kernel-folio-walk-flaw-can-lead-to-memory-c-87c630.md)
 - [CVE-2026-99932: Linux UFS Abort Path Can Complete a SCSI Command Twice](high/cve-2026-99932-linux-ufs-abort-path-can-complete-a-scsi-command--e6f6e6.md)
 - [CVE-2026-99935: Integer Wraparound in Linux Kernel libiscsi_tcp Enables Remote Kernel Crash via Malicious R2T PDU](high/cve-2026-99935-integer-wraparound-in-linux-kernel-libiscsi-tcp-e-32b003.md)
