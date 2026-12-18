@@ -1424,6 +1424,7 @@
 - [CVE-2026-147040؛ اشکال use-after-free در پردازش CSS در Firefox و Thunderbird](high/cve-2026-147040-use-after-free-css-firefox-thunderbird-c4dc99.md)
 - [CVE-2026-147046: آسیب‌پذیری Use-after-free در مؤلفه Layout مرورگر Firefox و کلاینت ایمیل Thunderbird](high/cve-2026-147046-use-after-free-layout-firefox-thunderbird-7e525e.md)
 - [CVE-2026-147048 — اشکال use-after-free در مؤلفه Layout: Grid مرورگر Firefox و کلاینت ایمیل Thunderbird](high/cve-2026-147048-use-after-free-layout-grid-firefox-thunderbird-a2b0f4.md)
+- [CVE-2026-147050؛ ارتقای امتیازات در پردازش HTTP مرورگر و Thunderbird](high/cve-2026-147050-http-thunderbird-662303.md)
 - [CVE-2026-147053؛ استفاده پس از آزادسازی در مؤلفه XSLT مرورگر و کلاینت ایمیل Mozilla](high/cve-2026-147053-xslt-mozilla-90c48c.md)
 - [CVE-2026-147054؛ ارتقای امتیازات در مؤلفه Networking مرورگر‌های Mozilla](high/cve-2026-147054-networking-mozilla-f9ec5a.md)
 - [CVE-2026-147056: استفاده پس از آزادسازی در Firefox و Thunderbird](high/cve-2026-147056-firefox-thunderbird-2c7c42.md)
