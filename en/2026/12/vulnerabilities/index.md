@@ -378,6 +378,7 @@ Vulnerabilities
 - [CVE-2026-125687: Local Privilege Escalation in TeamViewer Full Client and Host](high/cve-2026-125687-local-privilege-escalation-in-teamviewer-full-cl-4f8e35.md)
 - [CVE-2026-125688: TeamViewer Linux Heap Corruption Flaw Could Enable Code Execution](high/cve-2026-125688-teamviewer-linux-heap-corruption-flaw-could-enab-b92058.md)
 - [CVE-2026-125689: High-Severity Out-of-Bounds Write in TeamViewer Full Client](high/cve-2026-125689-high-severity-out-of-bounds-write-in-teamviewer--a9cc96.md)
+- [CVE-2026-125693: High-Privilege Code Execution in ManageEngine ADManager Plus Orchestration Module](high/cve-2026-125693-high-privilege-code-execution-in-manageengine-ad-fede57.md)
 - [CVE-2026-125727: XML Entity Flaw Enables File-System Reads in Adobe Experience Manager Forms JEE](high/cve-2026-125727-xml-entity-flaw-enables-file-system-reads-in-ado-8e9a31.md)
 - [CVE-2026-125736: Default Credential Exposes ManageEngine Applications Manager to Denial-of-Service](high/cve-2026-125736-default-credential-exposes-manageengine-applicat-8a7a0c.md)
 - [CVE-2026-125940: Use-After-Free in Valkey's RDB Hash Loader Enables Cross-ACL Heap Exploitation](high/cve-2026-125940-use-after-free-in-valkey-s-rdb-hash-loader-enabl-fbb1bf.md)
