@@ -1702,6 +1702,7 @@ Vulnerabilities
 - [CVE-2026-99902: Out-of-Bounds Read in Linux Kernel libceph via ceph_redirect_decode](high/cve-2026-99902-out-of-bounds-read-in-linux-kernel-libceph-via-ce-7e61ad.md)
 - [CVE-2026-99904: Linux Ceph Client Longname Buffer Overflow in ceph_fname_to_usr()](high/cve-2026-99904-linux-ceph-client-longname-buffer-overflow-in-cep-3aa2c4.md)
 - [CVE-2026-99935: Integer Wraparound in Linux Kernel libiscsi_tcp Enables Remote Kernel Crash via Malicious R2T PDU](high/cve-2026-99935-integer-wraparound-in-linux-kernel-libiscsi-tcp-e-32b003.md)
+- [CVE-2026-99958: Linux PPPoE Session Cleanup Flaw Enables Local Denial of Service](high/cve-2026-99958-linux-pppoe-session-cleanup-flaw-enables-local-de-5a4045.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
 - [CVE-2026-99982: GPU Reset Race in AMD KFD Driver Allows Stale-Translation Use-After-Free on MI300X](high/cve-2026-99982-gpu-reset-race-in-amd-kfd-driver-allows-stale-tra-67bc41.md)
 - [CVE-2026-99986: Linux drm/amdkfd Race Can Create Duplicate Doorbell Allocations](high/cve-2026-99986-linux-drm-amdkfd-race-can-create-duplicate-doorbe-7b1af3.md)
