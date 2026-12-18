@@ -1533,6 +1533,7 @@ Vulnerabilities
 - [CVE-2026-47797: Authenticated Command Injection in Salt rpm_lowpkg.diff](high/cve-2026-47797-authenticated-command-injection-in-salt-rpm-lowpk-f5caf1.md)
 - [CVE-2026-47798: Salt master eauth token exposure enables local privilege delegation](high/cve-2026-47798-salt-master-eauth-token-exposure-enables-local-pr-467d15.md)
 - [CVE-2026-47799: Path Traversal in Salt's File-Serving Logic Lets a Malicious Master Write to Minion Filesystems](high/cve-2026-47799-path-traversal-in-salt-s-file-serving-logic-lets--f68792.md)
+- [CVE-2026-47805: Path Traversal Enables Cache Token Tampering and Arbitrary Directory Deletion](high/cve-2026-47805-path-traversal-enables-cache-token-tampering-and--657265.md)
 - [CVE-2026-47808: Salt master wheel.key.gen_keys enables arbitrary RSA key file writes](high/cve-2026-47808-salt-master-wheel-key-gen-keys-enables-arbitrary--6d854c.md)
 - [CVE-2026-47817: VMware SALT Queue Flaw Enables Privilege Escalation](high/cve-2026-47817-vmware-salt-queue-flaw-enables-privilege-escalati-1bf5f9.md)
 - [CVE-2026-47820: Pre-Authentication Memory Exhaustion in VMware SALT](high/cve-2026-47820-pre-authentication-memory-exhaustion-in-vmware-sa-cc0315.md)
