@@ -61,6 +61,7 @@ News
 - [Trojanized 'Authenticator' Apps on the Microsoft Store: A Signed-Path MFA Trap](high/trojanized-authenticator-apps-on-the-microsoft-store-a-signed-pa-9b40ca.md)
 - [TZRat: Android Spyware Disguised as Chrome Targets Users in Romania and UAE](high/tzrat-android-spyware-disguised-as-chrome-targets-users-in-roman-97d450.md)
 - [UltraMob Spyware Used the Apple App Store and Phishing Sites to Target Italian Mobile Users](high/ultramob-spyware-used-the-apple-app-store-and-phishing-sites-to--94e70b.md)
+- [Woolworths Reports $180 Million Sales Impact After Second Cyberattack](high/woolworths-reports-180-million-sales-impact-after-second-cyberat-497f34.md)
 
 ## Medium
 
