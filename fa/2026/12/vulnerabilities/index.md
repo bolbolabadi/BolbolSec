@@ -444,6 +444,7 @@
 - [CVE-2026-130116؛ سرریز بافر در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130116-microsoft-office-excel-91868d.md)
 - [CVE-2026-130117؛ اجرای کد از راه دور در Microsoft Office Word](high/cve-2026-130117-microsoft-office-word-e37912.md)
 - [CVE-2026-130119؛ اجرای کد از راه دور در Microsoft Office Excel](high/cve-2026-130119-microsoft-office-excel-1addfd.md)
+- [CVE-2026-130120 — آسیب‌پذیری سرریز بافر در Microsoft Office Access](high/cve-2026-130120-microsoft-office-access-825ba1.md)
 - [CVE-2026-130122؛ خطر اجرای کد از راه دور در Microsoft 365 Apps و Excel](high/cve-2026-130122-microsoft-365-apps-excel-b12f65.md)
 - [CVE-2026-130123 — نقص حافظه در Microsoft Office Excel و اجرای کد از راه دور](high/cve-2026-130123-microsoft-office-excel-b9dcb5.md)
 - [CVE-2026-130125؛ سرریز بافر در Microsoft Office Excel و خطر اجرای کد از راه دور](high/cve-2026-130125-microsoft-office-excel-0e6b18.md)
