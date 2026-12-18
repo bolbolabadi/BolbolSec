@@ -1000,6 +1000,7 @@
 - [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
 - [تحلیل CVE-2026-142753: آسیب‌پذیری use after free در Microsoft Visual Studio](high/cve-2026-142753-use-after-free-microsoft-visual-studio-dd654d.md)
 - [CVE-2026-142762 — مسیر جست‌وجوی نامعتبر در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-142762-microsoft-sql-server-2a5053.md)
+- [CVE-2026-142763؛ ارتقای امتیازات در Microsoft SQL Server با CVSS 8.0](high/cve-2026-142763-microsoft-sql-server-cvss-8-0-af6d14.md)
 - [CVE-2026-142764؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142764-sql-microsoft-sql-server-4bc036.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142830؛ اشاره‌گر کهنه در بازگردانی تخصیص NTFS هسته لینوکس](high/cve-2026-142830-ntfs-d546aa.md)
