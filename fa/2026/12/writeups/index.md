@@ -16,6 +16,7 @@
 
 - [پروژه دانشگاهی ABC University؛ اشتباه‌گیری Proof of Concept با اکسپلویت](informational/abc-university-proof-of-concept-9cc0b2.md)
 - [شبیهسازی ۱۵ مهاجم ایرانی؛ AttackIQ پوشش دفاعی سازمان‌ها را گسترش می‌دهد](informational/attackiq-3c485f.md)
+- [پژوهش Colosseum: مدل‌های هوش مصنوعی در کشف آسیب‌پذیری دقیق‌اند، اما کم‌پوشش](informational/colosseum-80984b.md)
 - [از مدیریت آسیب‌پذیری تا CTEM: مسیر واقعی کاهش ریسک در سازمان](informational/ctem-f3bc48.md)
 - [وقتی منبع، آسیب‌پذیری نیست: بررسی یک مستند پژوهشی CTF در بستر Exegol](informational/ctf-exegol-03e61f.md)
 - [ELI5 با مدل‌های زبانی: کدام روش توضیح ساده‌تر و دقیق‌تر می‌سازد؟](informational/eli5-6426f6.md)
