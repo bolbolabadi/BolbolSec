@@ -1284,6 +1284,7 @@
 - [CVE-2026-145263: آسیب‌پذیری Use-After-Free در درایور USB ویندوز مایکروسافت و خطر ارتقای امتیازات محلی](high/cve-2026-145263-use-after-free-usb-efcfa7.md)
 - [CVE-2026-145283: نقص use after free در درایور‌های کرنل ویندوز و ارتقای محلی امتیازات](high/cve-2026-145283-use-after-free-8e1466.md)
 - [CVE-2026-145284؛ جعل درخواست سمت سرور در Windows DIAL Client](high/cve-2026-145284-windows-dial-client-138dc6.md)
+- [CVE-2026-145285؛ خطای Use After Free در سرویس Microsoft QWAVE](high/cve-2026-145285-use-after-free-microsoft-qwave-0c209d.md)
 - [CVE-2026-145286؛ سرریز بافر در Windows Print Spooler با امکان ارتقای امتیازات محلی](high/cve-2026-145286-windows-print-spooler-e7bee8.md)
 - [CVE-2026-145298: آسیب‌پذیری ارتقای امتیاز محلی در Windows Graphics Kernel مایکروسافت](high/cve-2026-145298-windows-graphics-kernel-2859b5.md)
 - [CVE-2026-145304؛ ارتقای محلی امتیازات در Windows Smart Card](high/cve-2026-145304-windows-smart-card-77d64d.md)
