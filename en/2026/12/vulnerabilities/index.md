@@ -796,6 +796,7 @@ Vulnerabilities
 - [CVE-2026-139922: Network-Based Code Execution Risk in Microsoft QUIC](high/cve-2026-139922-network-based-code-execution-risk-in-microsoft-q-1a7467.md)
 - [CVE-2026-139924: Heap Overflow in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-139924-heap-overflow-in-microsoft-visual-studio-enables-0ae5c2.md)
 - [CVE-2026-139925: Network-Based Stack Buffer Overflow in Visual Studio Poses Remote Code Execution Risk](high/cve-2026-139925-network-based-stack-buffer-overflow-in-visual-st-c85630.md)
+- [CVE-2026-139926: Local Privilege Escalation via Stack Overflow in Visual Studio](high/cve-2026-139926-local-privilege-escalation-via-stack-overflow-in-bcc4ec.md)
 - [CVE-2026-139927: Local Privilege Elevation Vulnerability in Microsoft Visual Studio](high/cve-2026-139927-local-privilege-elevation-vulnerability-in-micro-f9f55a.md)
 - [CVE-2026-139929: OS Command Injection in Visual Studio Code Enables Local Code Execution](high/cve-2026-139929-os-command-injection-in-visual-studio-code-enabl-ec22af.md)
 - [CVE-2026-139930: Local Authorization Bypass in Visual Studio Code](high/cve-2026-139930-local-authorization-bypass-in-visual-studio-code-ec9f7a.md)
