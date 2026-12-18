@@ -698,6 +698,7 @@ Vulnerabilities
 - [CVE-2026-137920: Stored XSS Flaw in Full Width Banner Slider Wp WordPress Plugin](high/cve-2026-137920-stored-xss-flaw-in-full-width-banner-slider-wp-w-14d714.md)
 - [CVE-2026-137933: OS Command Injection in AWS Language Servers Code Review Tool](high/cve-2026-137933-os-command-injection-in-aws-language-servers-cod-f8c434.md)
 - [CVE-2026-137950: Stored XSS Risk in Nks WP Responsive Tabs Plugin](high/cve-2026-137950-stored-xss-risk-in-nks-wp-responsive-tabs-plugin-25cce4.md)
+- [CVE-2026-137959: Authorization Flaw in n8n Allows Workflow Activation With Other Users' Credentials](high/cve-2026-137959-authorization-flaw-in-n8n-allows-workflow-activa-38556c.md)
 - [CVE-2026-137977: Nmap use-after-free can disrupt DNS-enabled scans](high/cve-2026-137977-nmap-use-after-free-can-disrupt-dns-enabled-scan-d42c67.md)
 - [CVE-2026-138017: Code Injection Vulnerability in Adobe Acrobat Reader Enables Arbitrary Code Execution](high/cve-2026-138017-code-injection-vulnerability-in-adobe-acrobat-re-24ffd4.md)
 - [CVE-2026-138022: Adobe Acrobat Reader DC Embedded-Font Out-of-Bounds Write](high/cve-2026-138022-adobe-acrobat-reader-dc-embedded-font-out-of-bou-1a4e99.md)
