@@ -1167,6 +1167,7 @@ Vulnerabilities
 - [CVE-2026-142730: Network Code Execution Risk in Microsoft Windows Codecs Library](high/cve-2026-142730-network-code-execution-risk-in-microsoft-windows-d091a3.md)
 - [CVE-2026-142731: Windows DirectX Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142731-windows-directx-use-after-free-enables-local-pri-486f49.md)
 - [CVE-2026-142732: SQL Injection in Microsoft SQL Server Enables Privilege Elevation](high/cve-2026-142732-sql-injection-in-microsoft-sql-server-enables-pr-f441b6.md)
+- [CVE-2026-142740: Heap-Based Buffer Overflow in Windows Management Instrumentation Enables Local Privilege Escalation](high/cve-2026-142740-heap-based-buffer-overflow-in-windows-management-92d72e.md)
 - [CVE-2026-142741: High-Severity Windows DWM Buffer Over-Read Enables Local Privilege Escalation](high/cve-2026-142741-high-severity-windows-dwm-buffer-over-read-enabl-069a1e.md)
 - [CVE-2026-142744: Remote Code Execution Vulnerability in Microsoft SQL Server ODBC Driver](high/cve-2026-142744-remote-code-execution-vulnerability-in-microsoft-3561b7.md)
 - [CVE-2026-142749: Heap-Based Buffer Overflow in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-142749-heap-based-buffer-overflow-in-microsoft-visual-s-75e83b.md)
