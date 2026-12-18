@@ -1691,6 +1691,7 @@ Vulnerabilities
 - [CVE-2026-81135: OS Command Injection in Dell Secure Connect Gateway - Virtual Edition](high/cve-2026-81135-os-command-injection-in-dell-secure-connect-gatew-ed4547.md)
 - [CVE-2026-81136: Local Authentication Gap Exposes Dell Secure Connect Gateway Data](high/cve-2026-81136-local-authentication-gap-exposes-dell-secure-conn-0e026b.md)
 - [CVE-2026-81143: Missing Authentication Flaw in Dell Secure Connect Gateway Virtual Edition Lets Local Users Reach Remote Execution](high/cve-2026-81143-missing-authentication-flaw-in-dell-secure-connec-2991d4.md)
+- [CVE-2026-81965: Local Privilege Escalation in Windows Storage Management Service](high/cve-2026-81965-local-privilege-escalation-in-windows-storage-man-f0d57f.md)
 - [CVE-2026-81966: Race Condition in Windows Standards-Based Storage Management Service Enables Local Privilege Escalation](high/cve-2026-81966-race-condition-in-windows-standards-based-storage-3ec30e.md)
 - [CVE-2026-81967: Heap-Based Buffer Overflow in Windows Standards-Based Storage Management Service Enables Local Privilege Escalation](high/cve-2026-81967-heap-based-buffer-overflow-in-windows-standards-b-cd3ace.md)
 - [CVE-2026-81968: Use-After-Free in Windows Standards-Based Storage Management Service Enables Local Privilege Escalation](high/cve-2026-81968-use-after-free-in-windows-standards-based-storage-50b684.md)
