@@ -1386,6 +1386,7 @@
 - [CVE-2026-149133: آسیب‌پذیری نشت حافظه در Fortinet FortiOS و خطر انکار سرویس از راه دور](high/cve-2026-149133-fortinet-fortios-91074b.md)
 - [CVE-2026-149135؛ خطر انکار سرویس در FortiAnalyzer و FortiManager](high/cve-2026-149135-fortianalyzer-fortimanager-f2c188.md)
 - [CVE-2026-149213؛ ورود بدون احراز هویت به Webmin و Usermin از راه تزریق CRLF](high/cve-2026-149213-webmin-usermin-crlf-ead7d0.md)
+- [CVE-2026-149414؛ فرار از sandbox در n8n و خطر اجرای کد در فرایند اصلی](high/cve-2026-149414-sandbox-n8n-e13716.md)
 - [CVE-2026-149415؛ سوءاستفاده از اعتبارنامه Chroma در n8n](high/cve-2026-149415-chroma-n8n-ca3931.md)
 - [آسیب‌پذیری CVE-2026-149451 در NocoDB؛ دسترسی متقاطع به فایل‌های پیوست مستاجران](high/cve-2026-149451-nocodb-569f03.md)
 - [CVE-2026-149467؛ آسیب‌پذیری پیمایش مسیر در Grav CMS با پیامد ارتقای امتیاز](high/cve-2026-149467-grav-cms-1ab679.md)
