@@ -1535,6 +1535,7 @@
 - [CVE-2026-28646؛ خطای منطقی Android و خطر ارتقای محلی امتیازات](high/cve-2026-28646-android-bc6193.md)
 - [CVE-2026-28670: بررسی دور زدن مجوز و ارتقای امتیازات محلی](high/cve-2026-28670-fc2046.md)
 - [CVE-2026-31431 (Copy Fail): ارتقای امتیازات محلی در Linux Kernel از مسیر algif_aead](high/cve-2026-31431-copy-fail-linux-kernel-algif-aead-34c5b8.md)
+- [CVE-2026-41867؛ اجرای کد از راه دور در Salt از مسیر eauth و virtualenv](high/cve-2026-41867-salt-eauth-virtualenv-57386f.md)
 - [CVE-2026-45477؛ اجرای کد از راه دور در Microsoft Identity Manager](high/cve-2026-45477-microsoft-identity-manager-8ea9a6.md)
 - [CVE-2026-45530؛ بررسی دور زدن سطح دسترسی در ParseManifest](high/cve-2026-45530-parsemanifest-6a08ac.md)
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
