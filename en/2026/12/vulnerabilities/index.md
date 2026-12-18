@@ -1293,6 +1293,7 @@ Vulnerabilities
 - [CVE-2026-144354: High-Severity Stack Overflow Enables Remote Code Execution in Microsoft SQL Server](high/cve-2026-144354-high-severity-stack-overflow-enables-remote-code-fd713a.md)
 - [CVE-2026-144359: Relative Path Traversal Enables Local Privilege Escalation in Microsoft Visual Studio](high/cve-2026-144359-relative-path-traversal-enables-local-privilege--4a055a.md)
 - [CVE-2026-144363: Heap Overflow in Microsoft VBScript Enables Local Code Execution](high/cve-2026-144363-heap-overflow-in-microsoft-vbscript-enables-loca-e0430e.md)
+- [CVE-2026-144367: Heap Overflow in Windows Hyper-V Opens Door to Local Privilege Escalation](high/cve-2026-144367-heap-overflow-in-windows-hyper-v-opens-door-to-l-b1f596.md)
 - [CVE-2026-144368: Use-After-Free Flaw in Windows Hyper-V Opens Path to Network-Based Privilege Escalation](high/cve-2026-144368-use-after-free-flaw-in-windows-hyper-v-opens-pat-9d70d8.md)
 - [CVE-2026-144369: Authenticated Network Privilege Escalation in Windows Hyper-V](high/cve-2026-144369-authenticated-network-privilege-escalation-in-wi-3c2078.md)
 - [CVE-2026-144370: Windows Hyper-V Race Condition Enables Local Code Execution](high/cve-2026-144370-windows-hyper-v-race-condition-enables-local-cod-f06da5.md)
