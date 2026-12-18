@@ -2668,6 +2668,7 @@
 - [CVE-2026-144371؛ تحلیل آسیب‌پذیری use after free در Microsoft Windows Hyper-V](critical/cve-2026-144371-use-after-free-microsoft-windows-hyper-v-9db024.md)
 - [CVE-2026-144884: سرریز بافر پشته‌ای در روتر D-Link DIR-505 و انتشار اکسپلویت عمومی](critical/cve-2026-144884-d-link-dir-505-d64695.md)
 - [CVE-2026-144988؛ دور زدن احراز هویت در TOTOLINK CA1200-PoE](critical/cve-2026-144988-totolink-ca1200-poe-4b63a3.md)
+- [CVE-2026-145393؛ نقص اعتبارسنجی ورودی در macOS با امکان اجرای کد از راه دور](critical/cve-2026-145393-macos-99438d.md)
 - [CVE-2026-145650: پیمایش مسیر در pnpm و خطر اجرای کد از راه دور](critical/cve-2026-145650-pnpm-9de606.md)
 - [CVE-2026-145693: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در Microsoft Exchange Server 2016 و 2019 — بهره‌برداری فعال گزارش شد](critical/cve-2026-145693-microsoft-exchange-server-2016-2019-ff7b12.md)
 - [CVE-2026-145700: آسیب‌پذیری سرریز بافر در Microsoft Intune](critical/cve-2026-145700-microsoft-intune-bfcf77.md)
