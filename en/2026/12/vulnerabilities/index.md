@@ -807,6 +807,7 @@ Vulnerabilities
 - [CVE-2026-139365: Linux Kernel Arm GICv3 ITS Double-Free in its_vpe_teardown()](high/cve-2026-139365-linux-kernel-arm-gicv3-its-double-free-in-its-vp-02d139.md)
 - [CVE-2026-139374: Linux Kernel btmtk Bluetooth Double-Free Vulnerability](high/cve-2026-139374-linux-kernel-btmtk-bluetooth-double-free-vulnera-3a62c9.md)
 - [CVE-2026-139375: Use-After-Free in Linux Kernel Bluetooth 6LoWPAN via Missed RCU Drain on Registration Failure](high/cve-2026-139375-use-after-free-in-linux-kernel-bluetooth-6lowpan-9b225e.md)
+- [CVE-2026-139377: Linux Bluetooth ISO Socket Use-After-Free Can Trigger Kernel Crash](high/cve-2026-139377-linux-bluetooth-iso-socket-use-after-free-can-tr-94de52.md)
 - [CVE-2026-139385: Linux Kernel IPVS Race Condition Enables Possible Heap Buffer Overflow](high/cve-2026-139385-linux-kernel-ipvs-race-condition-enables-possibl-ce720e.md)
 - [CVE-2026-139400: Linux Kernel NVMe Passthrough Check Bypass Enables Cross-Partition Access](high/cve-2026-139400-linux-kernel-nvme-passthrough-check-bypass-enabl-56b2ef.md)
 - [CVE-2026-139414: Race Condition in Linux Kernel RDMA/efa Driver Exposes Kernel Stack Data](high/cve-2026-139414-race-condition-in-linux-kernel-rdma-efa-driver-e-9bd6d3.md)
