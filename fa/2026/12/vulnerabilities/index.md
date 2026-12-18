@@ -1143,6 +1143,7 @@
 - [CVE-2026-144306؛ مصرف بی‌رویه منابع در Engine.IO پیش از نسخه 6.6.13](high/cve-2026-144306-engine-io-6-6-13-dcf08c.md)
 - [CVE-2026-144308؛ خطر افشای اطلاعات از طریق WebSocket محلی Autodesk Fusion](high/cve-2026-144308-websocket-autodesk-fusion-22f366.md)
 - [CVE-2026-144359: پیمایش نسبی مسیر در Visual Studio و خطر ارتقای محلی سطح دسترسی](high/cve-2026-144359-visual-studio-00f53c.md)
+- [CVE-2026-144361؛ بررسی آسیب‌پذیری استفاده پس از آزادسازی در Microsoft Visual Studio](high/cve-2026-144361-microsoft-visual-studio-c2c6be.md)
 - [CVE-2026-144363: سرریز بافر هیپ در VBScript مایکروسافت و راه‌های کاهش ریسک](high/cve-2026-144363-vbscript-832193.md)
 - [CVE-2026-144407 — نا‌همخوانی پارسر و مرورگر در پاک‌سازی HTML در Vue I18n و خطر اسکریپت‌نویسی بین‌سایتی در سطح DOM](high/cve-2026-144407-html-vue-i18n-dom-775ab7.md)
 - [CVE-2026-144408: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Vue I18n هنگام رندر سمت سرور](high/cve-2026-144408-vue-i18n-94647a.md)
