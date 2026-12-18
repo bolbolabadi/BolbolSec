@@ -1512,6 +1512,7 @@
 - [CVE-2026-151025؛ خطر کنترل‌شده در فیلتر stereo3d نسخه‌های قدیمی FFmpeg](high/cve-2026-151025-stereo3d-ffmpeg-2920aa.md)
 - [CVE-2026-151029؛ سرریز نوشتن heap در فیلتر showfreqs فیلمپک](high/cve-2026-151029-heap-showfreqs-2f333e.md)
 - [آسیب‌پذیری CVE-2026-151034 در FFmpeg: نوشتن خارج از محدوده روی heap در فیلتر showvolume](high/cve-2026-151034-ffmpeg-heap-showvolume-1d4bf0.md)
+- [CVE-2026-151035 در FFmpeg؛ آزادسازی اشاره‌گر مقداردهی‌نشده در فیلتر removelogo](high/cve-2026-151035-ffmpeg-removelogo-355db2.md)
 - [CVE-2026-151036؛ نوشتن خارج از محدوده در فیلتر waveform نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151036-waveform-ffmpeg-211063.md)
 - [CVE-2026-151040؛ نوشتن خارج از محدوده در فیلتر headphone نسخه‌های آسیب‌پذیر FFmpeg](high/cve-2026-151040-headphone-ffmpeg-0c78e2.md)
 - [CVE-2026-151041؛ نوشتن خارج از محدوده روی heap در FFmpeg تا نسخه 9.1](high/cve-2026-151041-heap-ffmpeg-9-1-ac4c7e.md)
