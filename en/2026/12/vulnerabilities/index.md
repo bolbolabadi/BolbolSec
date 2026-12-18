@@ -2591,6 +2591,7 @@ Vulnerabilities
 - [CVE-2026-149138: Weak Password Recovery in Fortinet FortiAuthenticator Enables Unauthenticated Account Takeover](critical/cve-2026-149138-weak-password-recovery-in-fortinet-fortiauthenti-2a8d67.md)
 - [CVE-2026-149921: MongoDB Python Driver GridFS query-injection flaw can enable unintended file deletion](critical/cve-2026-149921-mongodb-python-driver-gridfs-query-injection-fla-5c43c1.md)
 - [CVE-2026-151156: Critical Remote OS Command Injection in Ruijie ReyeeOS 2.248](critical/cve-2026-151156-critical-remote-os-command-injection-in-ruijie-r-694e94.md)
+- [CVE-2026-152164: Critical Command Injection Exploited in D-Link AQUILA PRO AI M60](critical/cve-2026-152164-critical-command-injection-exploited-in-d-link-a-2106bf.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19216: Critical SQL Injection in DSM Central Management System Enables Arbitrary File Access](critical/cve-2026-19216-critical-sql-injection-in-dsm-central-management--9031d8.md)
