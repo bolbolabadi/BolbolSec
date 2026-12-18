@@ -1002,6 +1002,7 @@ Vulnerabilities
 - [CVE-2026-141566: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-141566-local-privilege-escalation-via-use-after-free-in-81dedf.md)
 - [CVE-2026-141567: Use-After-Free in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-141567-use-after-free-in-microsoft-visual-studio-enable-0beb50.md)
 - [CVE-2026-141568: Local Privilege Escalation via Use-After-Free in Visual Studio](high/cve-2026-141568-local-privilege-escalation-via-use-after-free-in-80a865.md)
+- [CVE-2026-141569: Use-After-Free Vulnerability in Visual Studio Enables Local Privilege Escalation](high/cve-2026-141569-use-after-free-vulnerability-in-visual-studio-en-49edf5.md)
 - [CVE-2026-141570: Microsoft Office Use-After-Free Enables Local Privilege Elevation](high/cve-2026-141570-microsoft-office-use-after-free-enables-local-pr-d3290d.md)
 - [CVE-2026-141571: SharePoint Deserialization Flaw Enables Authenticated Remote Code Execution](high/cve-2026-141571-sharepoint-deserialization-flaw-enables-authenti-97c3fb.md)
 - [CVE-2026-141572: Authentication Bypass Enables Privilege Escalation in Microsoft Office SharePoint](high/cve-2026-141572-authentication-bypass-enables-privilege-escalati-169261.md)
