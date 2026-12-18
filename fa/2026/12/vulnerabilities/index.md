@@ -1216,6 +1216,7 @@
 - [CVE-2026-144306؛ مصرف بی‌رویه منابع در Engine.IO پیش از نسخه 6.6.13](high/cve-2026-144306-engine-io-6-6-13-dcf08c.md)
 - [CVE-2026-144308؛ خطر افشای اطلاعات از طریق WebSocket محلی Autodesk Fusion](high/cve-2026-144308-websocket-autodesk-fusion-22f366.md)
 - [CVE-2026-144354؛ سرریز بافر پشته در Microsoft SQL Server با امکان اجرای کد از راه دور](high/cve-2026-144354-microsoft-sql-server-cee0b3.md)
+- [CVE-2026-144357: سرریز بافر مبتنی بر heap در Microsoft SQL Server و مسیر ارتقای امتیازات از راه دور](high/cve-2026-144357-heap-microsoft-sql-server-e9a32f.md)
 - [CVE-2026-144359: پیمایش نسبی مسیر در Visual Studio و خطر ارتقای محلی سطح دسترسی](high/cve-2026-144359-visual-studio-00f53c.md)
 - [CVE-2026-144360؛ Double Free در Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-144360-double-free-visual-studio-820cdb.md)
 - [CVE-2026-144361؛ بررسی آسیب‌پذیری استفاده پس از آزادسازی در Microsoft Visual Studio](high/cve-2026-144361-microsoft-visual-studio-c2c6be.md)
