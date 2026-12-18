@@ -696,6 +696,7 @@ Vulnerabilities
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-133640: Amplification Flaw in Apache Struts Exposes Servers to Low-Volume DoS](high/cve-2026-133640-amplification-flaw-in-apache-struts-exposes-serv-557601.md)
 - [CVE-2026-133641: Apache Struts BigDecimal Amplification Flaw Enables Remote Denial of Service](high/cve-2026-133641-apache-struts-bigdecimal-amplification-flaw-enab-17e082.md)
+- [CVE-2026-133711: Groovy Eval Injection in Apache OFBiz HR Training Approvals Enables Authenticated Code Execution](high/cve-2026-133711-groovy-eval-injection-in-apache-ofbiz-hr-trainin-00f121.md)
 - [CVE-2026-133732: Apache OFBiz Product Feature Expression Injection Could Enable Server-Side Code Execution](high/cve-2026-133732-apache-ofbiz-product-feature-expression-injectio-aae435.md)
 - [CVE-2026-133890: undici Cache Poisoning Guard Bypassed via Protocol-Relative Redirect Paths](high/cve-2026-133890-undici-cache-poisoning-guard-bypassed-via-protoc-4444d9.md)
 - [CVE-2026-133950: LearnPress PHP Object Injection Stores a Payload That Visitors Trigger](high/cve-2026-133950-learnpress-php-object-injection-stores-a-payload-79a08a.md)
