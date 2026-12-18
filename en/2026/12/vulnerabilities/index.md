@@ -721,6 +721,7 @@ Vulnerabilities
 - [CVE-2026-136813: Improper Input Validation Enables Unauthorized Commands Through NGFW DaemonManager](high/cve-2026-136813-improper-input-validation-enables-unauthorized-c-fc5dd2.md)
 - [CVE-2026-136827: Forced Browsing Flaw in Apache OFBiz Lets Low-Privilege Users Tamper with Production Runs](high/cve-2026-136827-forced-browsing-flaw-in-apache-ofbiz-lets-low-pr-a8272b.md)
 - [CVE-2026-136959: Untrusted CocoaPods Git Submodules Enable Code Execution in Nexus Repository 3](high/cve-2026-136959-untrusted-cocoapods-git-submodules-enable-code-e-c1d397.md)
+- [CVE-2026-137031: Directory Traversal in arduino-esp32 WebServer::serveStatic() Exposes Files Outside the Document Root](high/cve-2026-137031-directory-traversal-in-arduino-esp32-webserver-s-2f52f3.md)
 - [CVE-2026-137047: Stored XSS in the WordPress Click to Chat – HoliThemes Plugin](high/cve-2026-137047-stored-xss-in-the-wordpress-click-to-chat-holith-ca7d45.md)
 - [CVE-2026-137111: GitLab Composite Identity Token Authorization Bypass](high/cve-2026-137111-gitlab-composite-identity-token-authorization-by-9a1979.md)
 - [CVE-2026-137136: Conditional Stored DOM XSS in VenoBox Lightbox](high/cve-2026-137136-conditional-stored-dom-xss-in-venobox-lightbox-b2b88a.md)
