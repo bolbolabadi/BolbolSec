@@ -1372,6 +1372,7 @@ Vulnerabilities
 - [CVE-2026-144359: Relative Path Traversal Enables Local Privilege Escalation in Microsoft Visual Studio](high/cve-2026-144359-relative-path-traversal-enables-local-privilege--4a055a.md)
 - [CVE-2026-144360: Local Privilege Elevation Risk in Microsoft Visual Studio](high/cve-2026-144360-local-privilege-elevation-risk-in-microsoft-visu-b7766d.md)
 - [CVE-2026-144361: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-144361-local-privilege-escalation-via-use-after-free-in-1aaf4c.md)
+- [CVE-2026-144362: Heap-Based Buffer Overflow in Microsoft Visual Studio Enables Remote Code Execution](high/cve-2026-144362-heap-based-buffer-overflow-in-microsoft-visual-s-3ef482.md)
 - [CVE-2026-144363: Heap Overflow in Microsoft VBScript Enables Local Code Execution](high/cve-2026-144363-heap-overflow-in-microsoft-vbscript-enables-loca-e0430e.md)
 - [CVE-2026-144367: Heap Overflow in Windows Hyper-V Opens Door to Local Privilege Escalation](high/cve-2026-144367-heap-overflow-in-windows-hyper-v-opens-door-to-l-b1f596.md)
 - [CVE-2026-144368: Use-After-Free Flaw in Windows Hyper-V Opens Path to Network-Based Privilege Escalation](high/cve-2026-144368-use-after-free-flaw-in-windows-hyper-v-opens-pat-9d70d8.md)
