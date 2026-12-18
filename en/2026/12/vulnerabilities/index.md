@@ -141,6 +141,7 @@ Vulnerabilities
 - [CVE-2026-122616: Heap-Based Buffer Overflow in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-122616-heap-based-buffer-overflow-in-windows-usb-driver-ac5823.md)
 - [CVE-2026-122622: Network-Reachable Privilege Escalation via Windows Cred SSProvider Use-After-Free](high/cve-2026-122622-network-reachable-privilege-escalation-via-windo-8fb92b.md)
 - [CVE-2026-122626: Use-After-Free in Windows Wireless Networking Opens Local Privilege Escalation Path](high/cve-2026-122626-use-after-free-in-windows-wireless-networking-op-375fe2.md)
+- [CVE-2026-122630: Use-After-Free in Windows Remote Assistance Opens a Network Path to Code Execution](high/cve-2026-122630-use-after-free-in-windows-remote-assistance-open-531a47.md)
 - [CVE-2026-122632: High-Severity Privilege Escalation Flaw Disclosed in Console Window Host](high/cve-2026-122632-high-severity-privilege-escalation-flaw-disclose-387292.md)
 - [CVE-2026-122636: Windows DWM Core Library Local Privilege Escalation Vulnerability](high/cve-2026-122636-windows-dwm-core-library-local-privilege-escalat-d0ff26.md)
 - [CVE-2026-122638: Windows PushToInstall Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-122638-windows-pushtoinstall-service-use-after-free-ena-29a75a.md)
