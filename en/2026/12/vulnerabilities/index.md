@@ -23,6 +23,7 @@ Vulnerabilities
 - [CVE-2026-100038: Linux Kernel Alpha MMU Context Handling Flaw](high/cve-2026-100038-linux-kernel-alpha-mmu-context-handling-flaw-f372fb.md)
 - [CVE-2026-100039: Linux Alpha MMU Context Flaw Risks Cross-Process Memory Access](high/cve-2026-100039-linux-alpha-mmu-context-flaw-risks-cross-process-8b3dca.md)
 - [CVE-2026-100053: High-Severity Race Condition in Linux Kernel ublk Subsystem Threatens Server Lifecycle Integrity](high/cve-2026-100053-high-severity-race-condition-in-linux-kernel-ubl-e46623.md)
+- [CVE-2026-100054: Linux Kernel ublk Race Leaves Completed Requests on io_uring's Cancelable List](high/cve-2026-100054-linux-kernel-ublk-race-leaves-completed-requests-f46e99.md)
 - [CVE-2026-100055: Linux Kernel ublk Race Condition Enables Kernel Crash via Misordered Command Publication and Cancellation](high/cve-2026-100055-linux-kernel-ublk-race-condition-enables-kernel--3201c0.md)
 - [CVE-2026-100095: Linux f2fs Checkpoint Validation Flaw Enables Kernel Heap Writes](high/cve-2026-100095-linux-f2fs-checkpoint-validation-flaw-enables-ke-228a2a.md)
 - [CVE-2026-100098: Linux nvmet ZNS Reports Can Disclose Stale Kernel Memory](high/cve-2026-100098-linux-nvmet-zns-reports-can-disclose-stale-kerne-1c799f.md)
