@@ -1508,6 +1508,7 @@
 - [CVE-2026-151237: تزریق آرگومان در Evince به‌خاطر اصلاح ناقص](high/cve-2026-151237-evince-4e5340.md)
 - [CVE-2026-151515؛ مهاجم می‌تواند با FormData، سرویس Axios را از کار بیندازد](high/cve-2026-151515-formdata-axios-34970a.md)
 - [CVE-2026-151516 در Axios؛ ورودی کوچک، فشار حافظه سنگین](high/cve-2026-151516-axios-50ddc8.md)
+- [CVE-2026-151517 در Axios؛ سرور مخرب می‌تواند حلقه رویداد Node.js را اشغال کند](high/cve-2026-151517-axios-node-js-b65439.md)
 - [CVE-2026-151522؛ کنترل عمق JSON در Axios را جدی بگیرید](high/cve-2026-151522-json-axios-f9bc65.md)
 - [CVE-2026-151531؛ دور زدن اعتبارسنجی pnpm و خطر اجرای کد مخرب در CI/CD](high/cve-2026-151531-pnpm-ci-cd-c79124.md)
 - [CVE-2026-16012؛ دور زدن کنترل‌های امنیتی در ABB Ability™ Edgenius](high/cve-2026-16012-abb-ability-edgenius-684726.md)
