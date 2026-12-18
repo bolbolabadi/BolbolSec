@@ -443,6 +443,7 @@ News
 - [Google Expands Chrome Automatic Browsing to AI Plus Subscribers, Raising Questions About Agentic Browser Risk](informational/google-expands-chrome-automatic-browsing-to-ai-plus-subscribers--3873af.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [Google Wins NanoBanana.com Arbitration as Brand-Impersonation Risks Rise](informational/google-wins-nanobanana-com-arbitration-as-brand-impersonation-ri-e3be07.md)
+- [Hackers-for-Hire Group Reportedly Harvests Gulf Policy and Investment Data From UAE and Saudi Institutions](informational/hackers-for-hire-group-reportedly-harvests-gulf-policy-and-inves-195527.md)
 - [Holiday Shopping Scams Reach Record Scale as Fraudulent Stores Mimic Trusted Brands](informational/holiday-shopping-scams-reach-record-scale-as-fraudulent-stores-m-6366a3.md)
 - [Home Router DNS Tampering Campaign Hijacks Legitimate Web Traffic Across Affected Networks](informational/home-router-dns-tampering-campaign-hijacks-legitimate-web-traffi-d3b8c7.md)
 - [HttpDoom Expands the Scale of HTTP Attack-Surface Discovery](informational/httpdoom-expands-the-scale-of-http-attack-surface-discovery-8fdf2d.md)
