@@ -1431,6 +1431,7 @@ Vulnerabilities
 - [CVE-2026-144468: NGINX Unit setup-unit Helper Trusts Forged Process Titles, Enabling Root Command Injection](high/cve-2026-144468-nginx-unit-setup-unit-helper-trusts-forged-proce-a7575f.md)
 - [CVE-2026-144475: Malformed PROXY Headers Can Crash readsb](high/cve-2026-144475-malformed-proxy-headers-can-crash-readsb-bd5796.md)
 - [CVE-2026-144501: Hermine JSON Import Flaw Enables Administrative Database Tampering](high/cve-2026-144501-hermine-json-import-flaw-enables-administrative--b8b76e.md)
+- [CVE-2026-144510: Mass-Assignment Flaw in Discourse Signup Custom User Field Handler, Public Exploit Disclosed](high/cve-2026-144510-mass-assignment-flaw-in-discourse-signup-custom--ce674d.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-144590: adm-zip Malformed Archives Can Crash Node.js Processes](high/cve-2026-144590-adm-zip-malformed-archives-can-crash-node-js-pro-7cedfe.md)
 - [CVE-2026-144603: Integer Overflow in PostGIS Raster Engine Allows Out-of-Bounds Memory Access](high/cve-2026-144603-integer-overflow-in-postgis-raster-engine-allows-071d22.md)
