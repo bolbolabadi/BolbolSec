@@ -2886,6 +2886,7 @@ Vulnerabilities
 - [CVE-2026-151156: Critical Remote OS Command Injection in Ruijie ReyeeOS 2.248](critical/cve-2026-151156-critical-remote-os-command-injection-in-ruijie-r-694e94.md)
 - [CVE-2026-152163: Critical OS Command Injection in D-Link DIR-629 UPnP SSDP Service](critical/cve-2026-152163-critical-os-command-injection-in-d-link-dir-629--c86395.md)
 - [CVE-2026-152164: Critical Command Injection Exploited in D-Link AQUILA PRO AI M60](critical/cve-2026-152164-critical-command-injection-exploited-in-d-link-a-2106bf.md)
+- [CVE-2026-155242: Critical Use-After-Free in Chrome FileAPI Enables Code Execution Outside the Sandbox](critical/cve-2026-155242-critical-use-after-free-in-chrome-fileapi-enable-d51d87.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
