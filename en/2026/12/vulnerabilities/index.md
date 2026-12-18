@@ -1692,6 +1692,7 @@ Vulnerabilities
 - [CVE-2026-99996: Linux Kernel NTFS Runlist Race Can Trigger Kernel Use-After-Free](high/cve-2026-99996-linux-kernel-ntfs-runlist-race-can-trigger-kernel-6c9722.md)
 - [EUVD-2026-153678: Teleport Proxy Service Memory Exhaustion Through Unbounded TDP Messages](high/euvd-2026-153678-teleport-proxy-service-memory-exhaustion-throug-fda7f5.md)
 - [EUVD-2026-154717: Publicly Exploitable Stack Overflow Reported in BlackVue K970X Plus 1.003](high/euvd-2026-154717-publicly-exploitable-stack-overflow-reported-in-d1a18b.md)
+- [EUVD-2026-157577: Stored XSS in Event Tickets Manager for WooCommerce Plugin Exposes Admin Sessions](high/euvd-2026-157577-stored-xss-in-event-tickets-manager-for-woocomm-7217a1.md)
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
 - [Linux Kernel DLM NULL Pointer Dereference Enables Remote Kernel Crash via Crafted RCOM_LOOKUP (CVE-2026-139769)](high/linux-kernel-dlm-null-pointer-dereference-enables-remote-kernel--548139.md)
 - [Linux Kernel iomap Flaw (CVE-2026-99845): Integer Underflow Lets Large Writes Overrun Integrity Buffers](high/linux-kernel-iomap-flaw-cve-2026-99845-integer-underflow-lets-la-6f8409.md)
