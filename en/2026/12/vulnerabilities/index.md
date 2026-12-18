@@ -1175,6 +1175,7 @@ Vulnerabilities
 - [CVE-2026-141903: Critical Use-After-Free in Chrome Layout Engine Threatens Renderer Sandbox Security](high/cve-2026-141903-critical-use-after-free-in-chrome-layout-engine--ee0b8e.md)
 - [CVE-2026-141905: Chrome V8 Race Condition in Microsoft Chromium Allows Sandbox Code Execution After Renderer Compromise](high/cve-2026-141905-chrome-v8-race-condition-in-microsoft-chromium-a-096977.md)
 - [CVE-2026-141996: undici Reuses TLS Servername Across Cross-Origin Redirects, Weakening Certificate Validation](high/cve-2026-141996-undici-reuses-tls-servername-across-cross-origin-5ae490.md)
+- [CVE-2026-141997: Single Malicious Response Can Crash Node.js via undici HTTP/1.1 Assertion Failure](high/cve-2026-141997-single-malicious-response-can-crash-node-js-via--05f17d.md)
 - [CVE-2026-142092: Unsafe Deserialization in ladisk lvm_read Lets Crafted LabVIEW Sidecar Files Execute Code](high/cve-2026-142092-unsafe-deserialization-in-ladisk-lvm-read-lets-c-82c776.md)
 - [CVE-2026-142136: Keycloak Operator Realm Import Exposes Client Secrets and Private Keys to Low-Privilege Readers](high/cve-2026-142136-keycloak-operator-realm-import-exposes-client-se-3a390c.md)
 - [CVE-2026-142150: CodeIgniter4 Named-Bind Substitution Flaw Enables SQL Injection](high/cve-2026-142150-codeigniter4-named-bind-substitution-flaw-enable-b49fbf.md)
