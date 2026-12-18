@@ -1436,6 +1436,7 @@
 - [CVE-2026-147092؛ ارتقای امتیازات در WebExtensions فایرفاکس و Thunderbird](high/cve-2026-147092-webextensions-thunderbird-c1bed8.md)
 - [CVE-2026-147094؛ ارتقای امتیازات در مؤلفه صوتی و تصویری مرورگر‌های موزیلا](high/cve-2026-147094-aca0ca.md)
 - [CVE-2026-147095: آسیب‌پذیری use-after-free در Firefox و Thunderbird](high/cve-2026-147095-use-after-free-firefox-thunderbird-e74161.md)
+- [CVE-2026-147109؛ خطر استفاده پس از آزادسازی در Firefox و Thunderbird](high/cve-2026-147109-firefox-thunderbird-18a9e5.md)
 - [CVE-2026-147116؛ آسیب‌پذیری استفاده پس از آزادسازی در موتور JavaScript محصولات Mozilla](high/cve-2026-147116-javascript-mozilla-c6e67b.md)
 - [CVE-2026-147118: نقص use-after-free در موتور پردازش CSS فایرفاکس و تاندربرد](high/cve-2026-147118-use-after-free-css-e312c3.md)
 - [CVE-2026-147139: بررسی ارتقای امتیازات در Firefox ESR و Thunderbird](high/cve-2026-147139-firefox-esr-thunderbird-889685.md)
