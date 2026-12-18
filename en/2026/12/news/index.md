@@ -46,6 +46,7 @@ News
 - [GreedyRat Botnet Monetizes 450,000 Compromised Android TV Boxes Through Proxyjacking and Cloud-Phone Rental](high/greedyrat-botnet-monetizes-450-000-compromised-android-tv-boxes--799946.md)
 - [HashiCorp GitHub Build Environment Breach Exposes Release-Signing Credentials Across Terraform, Vault and Packer](high/hashicorp-github-build-environment-breach-exposes-release-signin-9f47e2.md)
 - [Hostile Harbor Phishing Kit Automates 2,800 Microsoft 365 Account Takeovers](high/hostile-harbor-phishing-kit-automates-2-800-microsoft-365-accoun-fc5ca8.md)
+- [Julia's CI Pipeline Reported Breached: AWS Keys and PyPI Tokens Stolen in Supply-Chain Credential Theft](high/julia-s-ci-pipeline-reported-breached-aws-keys-and-pypi-tokens-s-7a8b60.md)
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
 - [Latitude.sh Discloses Security Incident, Suspends Virtual Machines and Management Services](high/latitude-sh-discloses-security-incident-suspends-virtual-machine-ed1aa0.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
