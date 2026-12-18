@@ -2572,6 +2572,7 @@ Vulnerabilities
 - [CVE-2026-145700: Critical Pre-Authentication RCE Flaw Disclosed in Microsoft Intune](critical/cve-2026-145700-critical-pre-authentication-rce-flaw-disclosed-i-499927.md)
 - [CVE-2026-145705 (iis2bleed): HTTP.sys Out-of-Bounds Read Enables Pre-Authentication RCE on IIS](critical/cve-2026-145705-iis2bleed-http-sys-out-of-bounds-read-enables-pr-6e40c6.md)
 - [CVE-2026-145717: Actively Exploited Critical RCE in F5 BIG-IP APM VDI Profiles](critical/cve-2026-145717-actively-exploited-critical-rce-in-f5-big-ip-apm-440c8f.md)
+- [CVE-2026-145783: Critical Authentication Bypass in pgAdmin 4 Server Mode with Kerberos Enabled](critical/cve-2026-145783-critical-authentication-bypass-in-pgadmin-4-serv-a044fa.md)
 - [CVE-2026-145825: Hardcoded Default Root Password in Memphis Through 1.4.4 Enables Unauthenticated Administrative Takeover](critical/cve-2026-145825-hardcoded-default-root-password-in-memphis-throu-e15b5d.md)
 - [CVE-2026-146629: Critical Unauthenticated Privilege Escalation in Nav Menu Manager for WordPress](critical/cve-2026-146629-critical-unauthenticated-privilege-escalation-in-324572.md)
 - [CVE-2026-147030: Critical Use-After-Free Sandbox Escape in Mozilla Networking Cache](critical/cve-2026-147030-critical-use-after-free-sandbox-escape-in-mozill-6d7e25.md)
