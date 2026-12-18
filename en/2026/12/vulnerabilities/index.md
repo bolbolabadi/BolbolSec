@@ -1371,6 +1371,7 @@ Vulnerabilities
 - [CVE-2026-145261: Network Code Execution Risk in Windows Storage Port Driver](high/cve-2026-145261-network-code-execution-risk-in-windows-storage-p-484b17.md)
 - [CVE-2026-145284: Local Privilege Escalation via SSRF in Windows DIAL Client](high/cve-2026-145284-local-privilege-escalation-via-ssrf-in-windows-d-397c17.md)
 - [CVE-2026-145285: Use-After-Free Vulnerability in Microsoft QWAVE Service Enables Local Privilege Escalation](high/cve-2026-145285-use-after-free-vulnerability-in-microsoft-qwave--93c0d4.md)
+- [CVE-2026-145286: Windows Print Spooler Heap Overflow Enables Local Privilege Escalation](high/cve-2026-145286-windows-print-spooler-heap-overflow-enables-loca-8e05fe.md)
 - [CVE-2026-145296: Local Privilege Escalation via Use-After-Free in Windows Broadcast DVR User Service](high/cve-2026-145296-local-privilege-escalation-via-use-after-free-in-e3a1ea.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145304: Local Privilege Escalation via Use-After-Free in Windows Smart Card](high/cve-2026-145304-local-privilege-escalation-via-use-after-free-in-63f3f9.md)
