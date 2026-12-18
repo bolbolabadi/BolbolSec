@@ -582,6 +582,7 @@
 - [آسیب‌پذیری CVE-2026-132875 در Adobe Experience Manager Forms JEE؛ خطر ذخیره‌شده XSS با تغییر محدوده](high/cve-2026-132875-adobe-experience-manager-forms-jee-xss-ad5d57.md)
 - [CVE-2026-133005؛ خطر اجرای کد از راه دور در مؤلفه Redis از Apache Camel](high/cve-2026-133005-redis-apache-camel-8ae3d2.md)
 - [CVE-2026-133280: آسیب‌پذیری deserialization در Skype for Business و خطر اجرای کد از راه دور](high/cve-2026-133280-deserialization-skype-for-business-380886.md)
+- [CVE-2026-133284؛ دور زدن کنترل ابطال گواهی در .NET](high/cve-2026-133284-net-75125e.md)
 - [CVE-2026-133285؛ ناسازگاری پارامتر طول در .NET و خطر انکار سرویس](high/cve-2026-133285-net-b93ad3.md)
 - [CVE-2026-133286؛ تهدید انکار سرویس در .NET با پیچیدگی الگوریتمی ناکارآمد](high/cve-2026-133286-net-d18425.md)
 - [CVE-2026-133289؛ پیچیدگی الگوریتمی در ASP.NET Core و خطر انکار سرویس](high/cve-2026-133289-asp-net-core-ddab16.md)
