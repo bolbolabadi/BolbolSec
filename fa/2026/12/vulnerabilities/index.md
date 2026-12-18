@@ -2754,6 +2754,7 @@
 - [CVE-2026-152163؛ تزریق فرمان از راه دور در D-Link DIR-629 1.03.B01](critical/cve-2026-152163-d-link-dir-629-1-03-b01-a9a470.md)
 - [CVE-2026-152164: آسیب‌پذیری تزریق فرمان در روتر D-Link AQUILA PRO AI M60](critical/cve-2026-152164-d-link-aquila-pro-ai-m60-09a4a1.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
+- [CVE-2026-18919؛ تزریق SQL در DSM و خطر خواندن و نوشتن فایل](critical/cve-2026-18919-sql-dsm-44ce65.md)
 - [CVE-2026-19215؛ تزریق SQL در DSM و خطر خواندن، نوشتن فایل‌های دلخواه](critical/cve-2026-19215-sql-dsm-7e9174.md)
 - [CVE-2026-19216: تزریق SQL در بسته Central Management System سامانه DSM](critical/cve-2026-19216-sql-central-management-system-dsm-078d2f.md)
 - [CVE-2026-21413 — سرریز بافر heap در تابع lossless_jpeg_load_raw کتابخانه LibRaw](critical/cve-2026-21413-heap-lossless-jpeg-load-raw-libraw-9cebb0.md)
