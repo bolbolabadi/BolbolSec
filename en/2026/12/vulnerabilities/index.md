@@ -2380,6 +2380,7 @@ Vulnerabilities
 - [CVE-2026-125690: Critical Unauthenticated RCE Chain in TeamViewer Clients](critical/cve-2026-125690-critical-unauthenticated-rce-chain-in-teamviewer-9dc33a.md)
 - [CVE-2026-126260: Critical SSRF Risk in FortiAnalyzer and FortiManager](critical/cve-2026-126260-critical-ssrf-risk-in-fortianalyzer-and-fortiman-4f5bc5.md)
 - [CVE-2026-127226: Govee Home Cloud API Password-Reset Endpoint Accepted Unlimited 4-Digit Code Guesses, Enabling Account Takeover](critical/cve-2026-127226-govee-home-cloud-api-password-reset-endpoint-acc-f98880.md)
+- [CVE-2026-127454: Critical Unauthenticated Oracle Internet Directory Takeover](critical/cve-2026-127454-critical-unauthenticated-oracle-internet-directo-aaf5f5.md)
 - [CVE-2026-127506: Critical Oracle Text Flaw Enables Network-Based Database Takeover](critical/cve-2026-127506-critical-oracle-text-flaw-enables-network-based--9c901f.md)
 - [CVE-2026-128173: Critical Heap-Based Buffer Overflow in Microsoft Exchange Online Enables Pre-Auth Remote Code Execution](critical/cve-2026-128173-critical-heap-based-buffer-overflow-in-microsoft-6a322d.md)
 - [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
