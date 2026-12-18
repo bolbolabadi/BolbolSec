@@ -2647,6 +2647,7 @@
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-19215؛ تزریق SQL در DSM و خطر خواندن، نوشتن فایل‌های دلخواه](critical/cve-2026-19215-sql-dsm-7e9174.md)
 - [CVE-2026-19216: تزریق SQL در بسته Central Management System سامانه DSM](critical/cve-2026-19216-sql-central-management-system-dsm-078d2f.md)
+- [CVE-2026-21413 — سرریز بافر heap در تابع lossless_jpeg_load_raw کتابخانه LibRaw](critical/cve-2026-21413-heap-lossless-jpeg-load-raw-libraw-9cebb0.md)
 - [CVE-2026-57591: تزریق فرمان بحرانی در پروتکل ISAPI محصول HikCentral Professional](critical/cve-2026-57591-isapi-hikcentral-professional-4da807.md)
 - [CVE-2026-58831: آسیب‌پذیری use-after-free با امتیاز ۹.۸، شدت واقعی پایین](critical/cve-2026-58831-use-after-free-b94a08.md)
 - [CVE-2026-58888؛ بررسی آسیب‌پذیری use-after-free با امکان ارتقای امتیازات از راه دور](critical/cve-2026-58888-use-after-free-5c3a43.md)
