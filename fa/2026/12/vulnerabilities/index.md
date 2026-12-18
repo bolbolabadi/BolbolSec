@@ -582,6 +582,7 @@
 - [CVE-2026-133289؛ پیچیدگی الگوریتمی در ASP.NET Core و خطر انکار سرویس](high/cve-2026-133289-asp-net-core-ddab16.md)
 - [CVE-2026-133290؛ دور زدن احراز هویت و ارتقای امتیازات در ASP.NET Core](high/cve-2026-133290-asp-net-core-da3f71.md)
 - [CVE-2026-133293؛ تحلیل آسیب‌پذیری Use after free در .NET با پیامد اجرای کد از راه دور](high/cve-2026-133293-use-after-free-net-7cf88f.md)
+- [CVE-2026-133298؛ خطر انکار سرویس در ASP.NET Core](high/cve-2026-133298-asp-net-core-bd7c5e.md)
 - [CVE-2026-133347: آسیب‌پذیری بحرانی تزریق شیء PHP در هسته Joomla!](high/cve-2026-133347-php-joomla-2df0e8.md)
 - [CVE-2026-133373؛ آسیب‌پذیری Use After Free در Microsoft Office با امکان اجرای کد از راه دور](high/cve-2026-133373-use-after-free-microsoft-office-5cd4a9.md)
 - [CVE-2026-133377؛ ارتقای امتیازات در Microsoft SQL Server](high/cve-2026-133377-microsoft-sql-server-7b671e.md)
