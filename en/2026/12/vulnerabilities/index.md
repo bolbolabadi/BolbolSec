@@ -564,6 +564,7 @@ Vulnerabilities
 - [CVE-2026-131659: Microsoft Office Word Use-After-Free Enables Local Code Execution](high/cve-2026-131659-microsoft-office-word-use-after-free-enables-loc-43adf8.md)
 - [CVE-2026-131661: Microsoft Office Excel Integer Underflow Raises Network Code-Execution Risk](high/cve-2026-131661-microsoft-office-excel-integer-underflow-raises--1b38ff.md)
 - [CVE-2026-131662: High-Severity Out-of-Bounds Read in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-131662-high-severity-out-of-bounds-read-in-microsoft-of-97d093.md)
+- [CVE-2026-131669: Improper Authorization Lets Authorized Users Escalate Privileges in M365 Copilot](high/cve-2026-131669-improper-authorization-lets-authorized-users-esc-b0235c.md)
 - [CVE-2026-131670: Windows Graphics Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-131670-windows-graphics-kernel-heap-overflow-enables-lo-00da57.md)
 - [CVE-2026-131672: Local Privilege Escalation in Windows ReFS Deduplication Service](high/cve-2026-131672-local-privilege-escalation-in-windows-refs-dedup-603df5.md)
 - [CVE-2026-131672: Local Privilege Escalation in Windows ReFS Deduplication Service](high/cve-2026-131672-local-privilege-escalation-in-windows-refs-dedup-8f50c8.md)
