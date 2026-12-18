@@ -1369,6 +1369,7 @@
 - [CVE-2026-147083: آسیب‌پذیری use-after-free در موتور CSS مرورگر‌های Mozilla](high/cve-2026-147083-use-after-free-css-mozilla-f54fe8.md)
 - [آسیب‌پذیری CVE-2026-147085 در Firefox و Thunderbird؛ خطر استفاده پس از آزادسازی حافظه](high/cve-2026-147085-firefox-thunderbird-a3fa32.md)
 - [CVE-2026-147086؛ خطر استفاده پس از آزادسازی در مؤلفه HTTP مرورگر Firefox و Thunderbird](high/cve-2026-147086-http-firefox-thunderbird-30cefb.md)
+- [CVE-2026-147087؛ ارتقای امتیازات در Graphics: CanvasWebGL مرورگر Firefox و Thunderbird](high/cve-2026-147087-graphics-canvaswebgl-firefox-thunderbird-ef0fe5.md)
 - [CVE-2026-147090: ارتقای امتیازات در مؤلفه صفحه تب جدید Firefox و Thunderbird](high/cve-2026-147090-firefox-thunderbird-fd16ce.md)
 - [CVE-2026-147092؛ ارتقای امتیازات در WebExtensions فایرفاکس و Thunderbird](high/cve-2026-147092-webextensions-thunderbird-c1bed8.md)
 - [CVE-2026-147094؛ ارتقای امتیازات در مؤلفه صوتی و تصویری مرورگر‌های موزیلا](high/cve-2026-147094-aca0ca.md)
