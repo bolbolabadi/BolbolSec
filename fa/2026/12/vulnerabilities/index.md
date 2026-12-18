@@ -782,6 +782,7 @@
 - [CVE-2026-139108؛ سرریز عدد صحیح در table_size() اپ‌آرمور](high/cve-2026-139108-table-size-cfeb9e.md)
 - [CVE-2026-139114: بن‌بست در ماژول rnbd-srv هسته Linux و خطر اختلال سرویس](high/cve-2026-139114-rnbd-srv-linux-de73bb.md)
 - [CVE-2026-139122: ناسازگاری quiesce در blk-mq هسته لینوکس هنگام خرابی کنترلر NVMe](high/cve-2026-139122-quiesce-blk-mq-nvme-4dd47c.md)
+- [CVE-2026-139124: اجرای دوباره پایان درخواست بلوکی در هسته لینوکس با تغییر پرچم RQF_TIMED_OUT](high/cve-2026-139124-rqf-timed-out-371e60.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139133؛ اشکال use-after-free در مسیر ارسال IPsec هسته لینوکس](high/cve-2026-139133-use-after-free-ipsec-0aeb68.md)
 - [آسیب‌پذیری CVE-2026-139145 در هسته لینوکس؛ خطر استفاده پس از آزادسازی در blk-cgroup](high/cve-2026-139145-blk-cgroup-65b007.md)
