@@ -1448,6 +1448,7 @@
 - [CVE-2026-59374؛ دور زدن محدودیت‌های DataBinder در Spring Framework](high/cve-2026-59374-databinder-spring-framework-a46c0e.md)
 - [CVE-2026-59378: دور زدن احراز هویت در Spring Boot Jersey با Actuator](high/cve-2026-59378-spring-boot-jersey-actuator-1960c3.md)
 - [CVE-2026-59383؛ دور زدن allow-list و خطر deserialization ناامن در JdbcMessageStore](high/cve-2026-59383-allow-list-deserialization-jdbcmessagestore-48fc25.md)
+- [CVE-2026-59416: وقتی نام فایل، فرمان FTP مخفی می‌شود](high/cve-2026-59416-ftp-b0aef0.md)
 - [CVE-2026-59425؛ نشت منابع در فیلتر JsonToGrpc و خطر انکار سرویس در Spring Cloud Gateway](high/cve-2026-59425-jsontogrpc-spring-cloud-gateway-ce8617.md)
 - [CVE-2026-59427؛ خطر افشای داده خصوصی در حافظه نهان Spring Cloud Gateway](high/cve-2026-59427-spring-cloud-gateway-f9c99a.md)
 - [CVE-2026-59433 — افشای اطلاعات ورود همتاها در داشبورد Eureka Server](high/cve-2026-59433-eureka-server-c49117.md)
