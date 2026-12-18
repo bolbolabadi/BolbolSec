@@ -1216,6 +1216,7 @@ Vulnerabilities
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
 - [CVE-2026-144450: Code Execution Risk in galpy Plot Caches](high/cve-2026-144450-code-execution-risk-in-galpy-plot-caches-b66eb2.md)
 - [CVE-2026-144458: Heap overflow in CERN ROOT multi-block decompression](high/cve-2026-144458-heap-overflow-in-cern-root-multi-block-decompres-15e960.md)
+- [CVE-2026-144468: NGINX Unit setup-unit Helper Trusts Forged Process Titles, Enabling Root Command Injection](high/cve-2026-144468-nginx-unit-setup-unit-helper-trusts-forged-proce-a7575f.md)
 - [CVE-2026-144475: Malformed PROXY Headers Can Crash readsb](high/cve-2026-144475-malformed-proxy-headers-can-crash-readsb-bd5796.md)
 - [CVE-2026-144501: Hermine JSON Import Flaw Enables Administrative Database Tampering](high/cve-2026-144501-hermine-json-import-flaw-enables-administrative--b8b76e.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
