@@ -1738,6 +1738,7 @@ Vulnerabilities
 - [CVE-2026-59344: Metadata Filter Bypass in Spring AI CoherenceVectorStore Can Return Documents Beyond the Intended Scope](high/cve-2026-59344-metadata-filter-bypass-in-spring-ai-coherencevect-6f3bf5.md)
 - [CVE-2026-59374: Spring Framework DataBinder Restriction Bypass Targets Indexed Properties](high/cve-2026-59374-spring-framework-databinder-restriction-bypass-ta-fea90b.md)
 - [CVE-2026-59378: Spring Boot Authentication Bypass via Actuator–Jersey Path Overlap](high/cve-2026-59378-spring-boot-authentication-bypass-via-actuator-je-05252a.md)
+- [CVE-2026-59381: Incomplete Patch Leaves FTP, SFTP and SMB Outbound Gateways Open to Server-Driven Directory Escape](high/cve-2026-59381-incomplete-patch-leaves-ftp-sftp-and-smb-outbound-164ef5.md)
 - [CVE-2026-59383: Spring JdbcMessageStore allow-list regression enables unrestricted Java deserialization](high/cve-2026-59383-spring-jdbcmessagestore-allow-list-regression-ena-687173.md)
 - [CVE-2026-59384: Unsafe Pickling in VMware Salt State Compiler Enables Authenticated Remote Code Execution](high/cve-2026-59384-unsafe-pickling-in-vmware-salt-state-compiler-ena-6a8a2f.md)
 - [CVE-2026-59416: CRLF Injection Enables FTP Command Injection in Spring Integration](high/cve-2026-59416-crlf-injection-enables-ftp-command-injection-in-s-c04944.md)
