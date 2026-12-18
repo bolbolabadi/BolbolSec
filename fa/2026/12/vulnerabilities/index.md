@@ -986,6 +986,7 @@
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [آسیب‌پذیری CVE-2026-142712؛ سرریز بافر هپ در Windows Failover Cluster مایکروسافت](high/cve-2026-142712-windows-failover-cluster-58e0b6.md)
+- [CVE-2026-142714؛ ارتقای امتیازات محلی در Microsoft Windows Cryptographic Services](high/cve-2026-142714-microsoft-windows-cryptographic-services-ff82cd.md)
 - [CVE-2026-142721: رقابت زمانی در درایور Windows Cloud Files و ارتقای امتیازات محلی](high/cve-2026-142721-windows-cloud-files-55e79f.md)
 - [CVE-2026-142726؛ مسیر ارتقای امتیازات محلی در Windows Active Directory](high/cve-2026-142726-windows-active-directory-05e820.md)
 - [CVE-2026-142744: آسیب‌پذیری ارجاع به اشاره‌گر نامعتبر در درایور ODBC مایکروسافت SQL Server](high/cve-2026-142744-odbc-sql-server-63e1f3.md)
