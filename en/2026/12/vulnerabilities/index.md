@@ -578,6 +578,7 @@ Vulnerabilities
 - [CVE-2026-132471: Remote Denial-of-Service Vulnerability Fixed Across Apple Platforms](high/cve-2026-132471-remote-denial-of-service-vulnerability-fixed-acr-8bcb2c.md)
 - [CVE-2026-132512: High-Severity Out-of-Bounds Write in Apple Web Content Stack](high/cve-2026-132512-high-severity-out-of-bounds-write-in-apple-web-c-257cda.md)
 - [CVE-2026-132544: macOS Golden Gate Archive-Extraction Flaw May Enable Code Execution](high/cve-2026-132544-macos-golden-gate-archive-extraction-flaw-may-en-80952b.md)
+- [CVE-2026-132551: Remote Memory Corruption in Apple Platforms Exposes iPhone, iPad, Mac and Vision Pro to Denial-of-Service](high/cve-2026-132551-remote-memory-corruption-in-apple-platforms-expo-48e064.md)
 - [CVE-2026-132552: Remote Out-of-Bounds Write Raises HomeView Software DoS Risk](high/cve-2026-132552-remote-out-of-bounds-write-raises-homeview-softw-867376.md)
 - [CVE-2026-132563: Local Privilege Escalation via Use-After-Free in Windows QoS Packet Scheduler](high/cve-2026-132563-local-privilege-escalation-via-use-after-free-in-500b94.md)
 - [CVE-2026-132564: Windows EAP-TTLS Out-of-Bounds Write Enables Adjacent-Network Code Execution](high/cve-2026-132564-windows-eap-ttls-out-of-bounds-write-enables-adj-01fd26.md)
