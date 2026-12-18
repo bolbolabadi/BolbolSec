@@ -1208,6 +1208,7 @@
 - [CVE-2026-144607 در Tencent WeKnora؛ مدیر اجار‌های می‌تواند داده‌های همه مستأجر‌ها را هدف بگیرد](high/cve-2026-144607-tencent-weknora-f0222c.md)
 - [CVE-2026-144663؛ سرریز بافر پشته در Galera و خطر توقف MariaDB](high/cve-2026-144663-galera-mariadb-bb2326.md)
 - [CVE-2026-144713؛ تطبیق نادرست قواعد auth_to_local در MIT krb5](high/cve-2026-144713-auth-to-local-mit-krb5-a5bdfc.md)
+- [CVE-2026-144714؛ مصرف درجه‌دو حافظه در MIT krb5 و خطر انکار سرویس KDC](high/cve-2026-144714-mit-krb5-kdc-45d22d.md)
 - [CVE-2026-144886؛ تزریق SQL در فرایند ثبت‌نام Kinkando Dormitory-Management-System](high/cve-2026-144886-sql-kinkando-dormitory-management-system-f83de7.md)
 - [CVE-2026-144965؛ افشای فایل محلی در Docutils از مسیر image directive](high/cve-2026-144965-docutils-image-directive-a8c0ae.md)
 - [CVE-2026-145020؛ دور زدن TLS در SiYuan و سرقت کد دسترسی](high/cve-2026-145020-tls-siyuan-cab7f7.md)
