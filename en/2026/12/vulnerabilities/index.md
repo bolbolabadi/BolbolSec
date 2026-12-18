@@ -1227,6 +1227,7 @@ Vulnerabilities
 - [CVE-2026-145261: Network Code Execution Risk in Windows Storage Port Driver](high/cve-2026-145261-network-code-execution-risk-in-windows-storage-p-484b17.md)
 - [CVE-2026-145284: Local Privilege Escalation via SSRF in Windows DIAL Client](high/cve-2026-145284-local-privilege-escalation-via-ssrf-in-windows-d-397c17.md)
 - [CVE-2026-145285: Use-After-Free Vulnerability in Microsoft QWAVE Service Enables Local Privilege Escalation](high/cve-2026-145285-use-after-free-vulnerability-in-microsoft-qwave--93c0d4.md)
+- [CVE-2026-145296: Local Privilege Escalation via Use-After-Free in Windows Broadcast DVR User Service](high/cve-2026-145296-local-privilege-escalation-via-use-after-free-in-e3a1ea.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145305: Heap Overflow Enables Local Privilege Escalation in Windows Fax and Scan Service](high/cve-2026-145305-heap-overflow-enables-local-privilege-escalation-1d5f69.md)
 - [CVE-2026-145312: Remote Code Execution Risk in Windows Fax Compose Form](high/cve-2026-145312-remote-code-execution-risk-in-windows-fax-compos-3e2550.md)
