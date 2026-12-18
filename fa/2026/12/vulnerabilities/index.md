@@ -1456,6 +1456,7 @@
 - [CVE-2026-147075؛ تحلیل آسیب‌پذیری use-after-free در مؤلفه Networking مرورگر Firefox و کلاینت ایمیل Thunderbird](high/cve-2026-147075-use-after-free-networking-firefox-thunderbird-36f26c.md)
 - [CVE-2026-147076؛ آسیب‌پذیری use-after-free در مؤلفه Layout مرورگر‌های Mozilla](high/cve-2026-147076-use-after-free-layout-mozilla-c03fdd.md)
 - [CVE-2026-147079؛ استفاده پس از آزادسازی در Layout: Text and Fonts مرورگر و کلاینت ایمیل](high/cve-2026-147079-layout-text-and-fonts-d12293.md)
+- [CVE-2026-147080؛ بررسی آسیب‌پذیری استفاده پس از آزادسازی در Graphics: ImageLib](high/cve-2026-147080-graphics-imagelib-14d7de.md)
 - [CVE-2026-147083: آسیب‌پذیری use-after-free در موتور CSS مرورگر‌های Mozilla](high/cve-2026-147083-use-after-free-css-mozilla-f54fe8.md)
 - [آسیب‌پذیری CVE-2026-147085 در Firefox و Thunderbird؛ خطر استفاده پس از آزادسازی حافظه](high/cve-2026-147085-firefox-thunderbird-a3fa32.md)
 - [CVE-2026-147086؛ خطر استفاده پس از آزادسازی در مؤلفه HTTP مرورگر Firefox و Thunderbird](high/cve-2026-147086-http-firefox-thunderbird-30cefb.md)
