@@ -1175,6 +1175,7 @@
 - [CVE-2026-145238: یک نام منبع بدشکل، istiod را زمین می‌زند](high/cve-2026-145238-istiod-9a7724.md)
 - [CVE-2026-145240 در Istio: بای‌پس mTLS و AuthorizationPolicy در حالت TPROXY](high/cve-2026-145240-istio-mtls-authorizationpolicy-tproxy-f66d34.md)
 - [CVE-2026-145286؛ سرریز بافر در Windows Print Spooler با امکان ارتقای امتیازات محلی](high/cve-2026-145286-windows-print-spooler-e7bee8.md)
+- [CVE-2026-145305؛ سرریز بافر در Windows Fax and Scan Service](high/cve-2026-145305-windows-fax-and-scan-service-470943.md)
 - [آسیب‌پذیری CVE-2026-145309 در Windows Remote Access API؛ ارتقای امتیازات محلی با سرریز بافر هیپ](high/cve-2026-145309-windows-remote-access-api-9ea027.md)
 - [CVE-2026-145328؛ بررسی سرریز بافر در Windows Secure Kernel Mode](high/cve-2026-145328-windows-secure-kernel-mode-480efd.md)
 - [CVE-2026-145347 در repmgr؛ تزریق فرمان سیستم‌عامل هنگام کلون و عضویت مجدد](high/cve-2026-145347-repmgr-a132ce.md)
