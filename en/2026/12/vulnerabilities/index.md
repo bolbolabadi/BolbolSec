@@ -1676,6 +1676,7 @@ Vulnerabilities
 - [CVE-2026-99852: Linux nvmet Block-Device Path Leaves Stale Plug State After Integrity Allocation Failure](high/cve-2026-99852-linux-nvmet-block-device-path-leaves-stale-plug-s-38ea7c.md)
 - [CVE-2026-99861: Linux Kernel ntfs3 Mapping-Pairs Alignment Bug Enables Out-of-Bounds Write](high/cve-2026-99861-linux-kernel-ntfs3-mapping-pairs-alignment-bug-en-bfdc86.md)
 - [CVE-2026-99862: Linux NTFS3 Journal Replay Flaw Enables Kernel Out-of-Bounds Access](high/cve-2026-99862-linux-ntfs3-journal-replay-flaw-enables-kernel-ou-f1fdd2.md)
+- [CVE-2026-99863: Linux ntfs3 Log Replay Enables Kernel Heap Out-of-Bounds Write](high/cve-2026-99863-linux-ntfs3-log-replay-enables-kernel-heap-out-of-bd5f06.md)
 - [CVE-2026-99864: Linux hisi_femac Teardown Flaw Leaves Kernel Heap Use-After-Free Exposed](high/cve-2026-99864-linux-hisi-femac-teardown-flaw-leaves-kernel-heap-beee93.md)
 - [CVE-2026-99866: Linux Kernel AMDGPU Gang-Job Cleanup Leaks Scheduler Fences](high/cve-2026-99866-linux-kernel-amdgpu-gang-job-cleanup-leaks-schedu-839168.md)
 - [CVE-2026-99868: Linux AMD KFD SVM Range Splitting Causes VRAM Accounting Errors](high/cve-2026-99868-linux-amd-kfd-svm-range-splitting-causes-vram-acc-4ec815.md)
