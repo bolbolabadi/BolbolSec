@@ -51,6 +51,7 @@
 - [CVE-2026-112194؛ خطر XXE در مؤلفه Smooks اپاچی کامل](high/cve-2026-112194-xxe-smooks-01a372.md)
 - [CVE-2026-112253: آسیب‌پذیری XXE در مؤلفه XSLT Saxon از Apache Camel](high/cve-2026-112253-xxe-xslt-saxon-apache-camel-824d0e.md)
 - [CVE-2026-113990؛ اجرای کد دلخواه در macOS هنگام پردازش فایل مخرب](high/cve-2026-113990-macos-536f71.md)
+- [CVE-2026-113992؛ اجرای JavaScript دلخواه با پردازش فایل مخرب در macOS](high/cve-2026-113992-javascript-macos-f6f994.md)
 - [CVE-2026-114753؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114753-hitachi-8a0f48.md)
 - [CVE-2026-114759؛ نوشتن خارج از محدوده در محصولات Hitachi](high/cve-2026-114759-hitachi-024131.md)
 - [CVE-2026-115279 در Mattermost؛ نوشتن فایل دلخواه و اجرای کد از راه دور](high/cve-2026-115279-mattermost-522cec.md)
