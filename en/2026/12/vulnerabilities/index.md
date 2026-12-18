@@ -826,6 +826,7 @@ Vulnerabilities
 - [CVE-2026-138872: Linux ext4 Online Resize Race Enables Out-of-Bounds Read](high/cve-2026-138872-linux-ext4-online-resize-race-enables-out-of-bou-087f09.md)
 - [CVE-2026-138885: RCU Locking Flaw Found in Linux mt76 Wi-Fi Drivers](high/cve-2026-138885-rcu-locking-flaw-found-in-linux-mt76-wi-fi-drive-73c93d.md)
 - [CVE-2026-138887: Linux mt76 mt792x SDIO Use-After-Free During Memory Pressure](high/cve-2026-138887-linux-mt76-mt792x-sdio-use-after-free-during-mem-a55274.md)
+- [CVE-2026-138891: Linux Kernel OCFS2 Mount-Error Path Leaves Recovery Thread Blocked on Freed Memory](high/cve-2026-138891-linux-kernel-ocfs2-mount-error-path-leaves-recov-19a238.md)
 - [CVE-2026-138921: Linux Kernel CAAM Driver Patched for RSA Private-Key Double-Free](high/cve-2026-138921-linux-kernel-caam-driver-patched-for-rsa-private-c3f5b0.md)
 - [CVE-2026-138926: Linux dm-writecache pmem Flaw Risks Filesystem Data Corruption](high/cve-2026-138926-linux-dm-writecache-pmem-flaw-risks-filesystem-d-a56087.md)
 - [CVE-2026-138928: Linux Kernel tw686x Driver V4L2 Device Lifetime Flaw Enables Use-After-Free on Probe Failure](high/cve-2026-138928-linux-kernel-tw686x-driver-v4l2-device-lifetime--fb0c30.md)
