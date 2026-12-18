@@ -655,6 +655,7 @@ Vulnerabilities
 - [CVE-2026-133999: MLflow PyFunc Code Injection Turns Untrusted Model Contexts into Python Execution](high/cve-2026-133999-mlflow-pyfunc-code-injection-turns-untrusted-mod-9861c4.md)
 - [CVE-2026-134000: Code Injection in MLflow Spark `_load_spark_connect_model` Allows Remote Code Execution](high/cve-2026-134000-code-injection-in-mlflow-spark-load-spark-connec-1e7fae.md)
 - [CVE-2026-134001: Code Injection in MLflow TensorFlow Keras Model Loading](high/cve-2026-134001-code-injection-in-mlflow-tensorflow-keras-model--9cad69.md)
+- [CVE-2026-134002: Code Injection in MLflow TensorFlow Model Loading](high/cve-2026-134002-code-injection-in-mlflow-tensorflow-model-loadin-dfd603.md)
 - [CVE-2026-134008: GIMP’s Use of Vulnerable libXpm Enables Code Execution Through Malicious XPM Content](high/cve-2026-134008-gimp-s-use-of-vulnerable-libxpm-enables-code-exe-76d0fe.md)
 - [CVE-2026-134071: SQL Injection in Microsoft SQL Server Opens Path to Privilege Escalation](high/cve-2026-134071-sql-injection-in-microsoft-sql-server-opens-path-364c7f.md)
 - [CVE-2026-134071: SQL Server SQL Injection Enables Network-Based Privilege Escalation](high/cve-2026-134071-sql-server-sql-injection-enables-network-based-p-7cfdd0.md)
