@@ -638,6 +638,7 @@
 - [CVE-2026-134943: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Creative-Solutions GSpeech TTS](high/cve-2026-134943-creative-solutions-gspeech-tts-403f32.md)
 - [CVE-2026-135072؛ افشای محتوای منتشرنشده در Apache OFBiz](high/cve-2026-135072-apache-ofbiz-abe2e1.md)
 - [CVE-2026-135109؛ گلوگاه تغییر گذرواژه Samba و خطر انکار سرویس در کنترل‌کننده دامنه](high/cve-2026-135109-samba-593ca1.md)
+- [CVE-2026-135198؛ خطر اجرای کد از راه دور هنگام باز کردن فایل EPRT در SOLIDWORKS eDrawings](high/cve-2026-135198-eprt-solidworks-edrawings-7fca5f.md)
 - [CVE-2026-135214؛ خطر crash در RTP JPEG 2000 depayloader پروژه GStreamer](high/cve-2026-135214-crash-rtp-jpeg-2000-depayloader-gstreamer-ad3ab9.md)
 - [CVE-2026-135216؛ قطع سرویس صوتی در GStreamer با بسته RTP دست‌کاری‌شده](high/cve-2026-135216-gstreamer-rtp-096ca0.md)
 - [CVE-2026-135217؛ افشای فایل‌های محلی از راه مانیفست‌های HLS، DASH و MSS](high/cve-2026-135217-hls-dash-mss-5d0f15.md)
