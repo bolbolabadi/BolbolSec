@@ -352,6 +352,7 @@
 - [CVE-2026-126517: نقص استفاده پس از آزادسازی در Windows Hyper-V و مسیر ارتقای امتیازات محلی](high/cve-2026-126517-windows-hyper-v-542ae5.md)
 - [CVE-2026-126520؛ اجرای کد محلی در Windows Hyper-V با شدت بالا](high/cve-2026-126520-windows-hyper-v-8b2508.md)
 - [CVE-2026-126521؛ ارتقای امتیازات محلی در Azure Arc SQL Server](high/cve-2026-126521-azure-arc-sql-server-e0eebe.md)
+- [CVE-2026-126522: تزریق آرگومان در Azure CLI و ریسک اجرای محلی کد](high/cve-2026-126522-azure-cli-61fd9e.md)
 - [CVE-2026-126528؛ تزریق کد در Microsoft Office SharePoint با امکان اجرای کد از راه دور](high/cve-2026-126528-microsoft-office-sharepoint-9ead21.md)
 - [CVE-2026-126530؛ سرریز بافر مبتنی بر heap در Windows Smart Card](high/cve-2026-126530-heap-windows-smart-card-3bdaeb.md)
 - [CVE-2026-126532: اشاره‌گر تهی در Windows Overlay Filter و خطر ارتقای امتیازات محلی](high/cve-2026-126532-windows-overlay-filter-e195d6.md)
