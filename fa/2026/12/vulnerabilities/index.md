@@ -1284,6 +1284,7 @@
 - [CVE-2026-145653: سوءاستفاده از توکن OAuth در Obot و خطر اجرای ابزار‌های MCP به‌جای قربانی](high/cve-2026-145653-oauth-obot-mcp-30fc06.md)
 - [CVE-2026-145661؛ افشای کلید خصوصی CA در BaaRai ARTEX](high/cve-2026-145661-ca-baarai-artex-36be37.md)
 - [CVE-2026-145698؛ بررسی استفاده پس از آزادسازی در Windows Update Stack](high/cve-2026-145698-windows-update-stack-d4d3c3.md)
+- [CVE-2026-145701؛ خطای double free و خطر ارتقای امتیازات محلی در Microsoft Windows](high/cve-2026-145701-double-free-microsoft-windows-1a1f3b.md)
 - [CVE-2026-145702؛ رقابت زمانی در Windows Storage و خطر ارتقای امتیازات محلی](high/cve-2026-145702-windows-storage-31c256.md)
 - [آسیب‌پذیری CVE-2026-145704 در Winlogon ویندوز؛ ارتقای امتیازات محلی از مسیر اشتباه پیوند](high/cve-2026-145704-winlogon-2f7cd0.md)
 - [CVE-2026-145707؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows Push Notifications](high/cve-2026-145707-windows-push-notifications-6b8959.md)
