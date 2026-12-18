@@ -1615,6 +1615,7 @@ Vulnerabilities
 - [CVE-2026-62962: FOSSBilling Flawed Authorization Exposes Staff Configuration Endpoints](high/cve-2026-62962-fossbilling-flawed-authorization-exposes-staff-co-456817.md)
 - [CVE-2026-63487: LDAP Injection in OpenAM Entitlement REST API Allows Authenticated Users to Extract Directory Data](high/cve-2026-63487-ldap-injection-in-openam-entitlement-rest-api-all-36b8d6.md)
 - [CVE-2026-65152: Authorization Flaw in NVIDIA GPU Display Driver for Linux Kernel-Mode Component Allows Local Privilege Escalation](high/cve-2026-65152-authorization-flaw-in-nvidia-gpu-display-driver-f-634fea.md)
+- [CVE-2026-66120: Memory Corruption Flaw in AXI Camera Driver Path Processing](high/cve-2026-66120-memory-corruption-flaw-in-axi-camera-driver-path--f8825c.md)
 - [CVE-2026-66121: Use-After-Free in FastRPC Client-ID Context Destruction](high/cve-2026-66121-use-after-free-in-fastrpc-client-id-context-destr-a5dbaa.md)
 - [CVE-2026-66124: Nearby Attackers Can Trigger a Wireless Management-Frame Denial of Service](high/cve-2026-66124-nearby-attackers-can-trigger-a-wireless-managemen-f75540.md)
 - [CVE-2026-66126: Out-of-Bounds Read in DSP Attribute Retrieval for DMA Buffer Handles](high/cve-2026-66126-out-of-bounds-read-in-dsp-attribute-retrieval-for-2fec2c.md)
