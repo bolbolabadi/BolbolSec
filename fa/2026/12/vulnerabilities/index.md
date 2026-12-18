@@ -2372,6 +2372,7 @@
 - [CVE-2026-138090؛ تزریق فرمان سیستم‌عامل در Tenda AC10U با امکان بهره‌برداری از راه دور](critical/cve-2026-138090-tenda-ac10u-9d9f70.md)
 - [CVE-2026-138091؛ آسیب‌پذیری احراز هویت در روتر Tenda AC10U](critical/cve-2026-138091-tenda-ac10u-620644.md)
 - [تحلیل آسیب‌پذیری CVE-2026-138540 در Gravity Wiz GP Populate Anything](critical/cve-2026-138540-gravity-wiz-gp-populate-anything-912d29.md)
+- [CVE-2026-138816؛ نگه‌داشتن نامعتبر rkey در مسیر nvme-rdma](critical/cve-2026-138816-rkey-nvme-rdma-607ea0.md)
 - [CVE-2026-138871: اعتبارسنجی ضعیف موقعیت پوشه در nilfs2 هسته لینوکس و خطر افشای حافظه](critical/cve-2026-138871-nilfs2-768906.md)
 - [آسیب‌پذیری رقابتی در هسته لینوکس (CVE-2026-139120): وقتی بازنشانی NVMe با اسکن namespace هم‌زمان می‌شود](critical/cve-2026-139120-nvme-namespace-2b528d.md)
 - [CVE-2026-139768؛ سرریز بافر پشته در زیرسیستم DLM هسته لینوکس](critical/cve-2026-139768-dlm-1983ee.md)
