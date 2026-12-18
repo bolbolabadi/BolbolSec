@@ -69,6 +69,7 @@ News
 - [ARTEX and Its Forks Are Turning Technical Debt into an Automated Attack Surface](medium/artex-and-its-forks-are-turning-technical-debt-into-an-automated-7aa47d.md)
 - [BreachForums (bf[.]st) Database Exposure: 711,500 Email Addresses and Argon2 Hashes Surface in December 2026](medium/breachforums-bf-st-database-exposure-711-500-email-addresses-and-7f28a2.md)
 - [Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](medium/canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69.md)
+- [Cloud Credential Rotation Is Not Enough When OIDC Trust Remains](medium/cloud-credential-rotation-is-not-enough-when-oidc-trust-remains-2f876e.md)
 - [CVE-2026-106479: Splunk Plugin Query Users Can Enumerate REST API Objects](medium/cve-2026-106479-splunk-plugin-query-users-can-enumerate-rest-api-bfb555.md)
 - [CVE-2026-107140: Unauthenticated REST API Access Exposes Device and Operational Data](medium/cve-2026-107140-unauthenticated-rest-api-access-exposes-device-a-885066.md)
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
