@@ -386,6 +386,7 @@
 - [آسیب‌پذیری CVE-2026-127956 در Windows TCP/IP: ارتقای امتیازات محلی با امتیاز ۷.۸](high/cve-2026-127956-windows-tcp-ip-e773ef.md)
 - [CVE-2026-127961؛ سرریز بافر heap در Windows SMB Client و خطر ارتقای سطح دسترسی](high/cve-2026-127961-heap-windows-smb-client-9d846b.md)
 - [CVE-2026-127962؛ افزایش امتیاز محلی در Windows Kernel با Race Condition](high/cve-2026-127962-windows-kernel-race-condition-49316b.md)
+- [CVE-2026-127963؛ نوشتن خارج از محدوده در Windows Failover Cluster و خطر ارتقای امتیازات](high/cve-2026-127963-windows-failover-cluster-c936b4.md)
 - [CVE-2026-127966 | نقص Use after free در Windows Kernel؛ ارتقای امتیازات محلی](high/cve-2026-127966-use-after-free-windows-kernel-5fc404.md)
 - [CVE-2026-127971؛ آسیب‌پذیری استفاده پس از آزادسازی در Windows Kernel](high/cve-2026-127971-windows-kernel-ac051f.md)
 - [CVE-2026-127972؛ آسیب‌پذیری use after free در هسته ویندوز](high/cve-2026-127972-use-after-free-68daf7.md)
