@@ -1585,6 +1585,7 @@ Vulnerabilities
 - [CVE-2026-59384: Unsafe Pickling in VMware Salt State Compiler Enables Authenticated Remote Code Execution](high/cve-2026-59384-unsafe-pickling-in-vmware-salt-state-compiler-ena-6a8a2f.md)
 - [CVE-2026-59416: CRLF Injection Enables FTP Command Injection in Spring Integration](high/cve-2026-59416-crlf-injection-enables-ftp-command-injection-in-s-c04944.md)
 - [CVE-2026-59425: Spring Cloud Gateway JsonToGrpc Filter Resource Leak Enables Denial of Service](high/cve-2026-59425-spring-cloud-gateway-jsontogrpc-filter-resource-l-d7f318.md)
+- [CVE-2026-59426: Spring Cloud Gateway Global Cache Can Return One Route's Response to Another Route's Caller](high/cve-2026-59426-spring-cloud-gateway-global-cache-can-return-one--55501a.md)
 - [CVE-2026-59427: Spring Cloud Gateway LocalResponseCache Can Disclose Protected Responses](high/cve-2026-59427-spring-cloud-gateway-localresponsecache-can-discl-12ffbd.md)
 - [CVE-2026-59433: Unauthenticated Eureka Dashboard Exposure Can Disclose Peer Credentials](high/cve-2026-59433-unauthenticated-eureka-dashboard-exposure-can-dis-e79a08.md)
 - [CVE-2026-59435: Spring Cloud Config Server Leaks Repository Credentials](high/cve-2026-59435-spring-cloud-config-server-leaks-repository-crede-b0b0b0.md)
