@@ -1182,6 +1182,7 @@
 - [CVE-2026-144158؛ درج فایل محلی PHP در Castos Seriously Simple Podcasting](high/cve-2026-144158-php-castos-seriously-simple-podcasting-3c5186.md)
 - [CVE-2026-144221؛ خطر اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در HivePress](high/cve-2026-144221-hivepress-9ddcdc.md)
 - [CVE-2026-144222؛ خطر سرقت نشست در Autodesk Fusion از مسیر اسکریپت و افزونه مخرب](high/cve-2026-144222-autodesk-fusion-ddb59b.md)
+- [CVE-2026-144223؛ نقص کنترل دسترسی در رابط اشکال‌زدایی Autodesk Fusion](high/cve-2026-144223-autodesk-fusion-ba04f8.md)
 - [CVE-2026-144233: ضعف احراز هویت در RabbitMQ و خطر صدور JWT بدون دسترسی اولیه](high/cve-2026-144233-rabbitmq-jwt-45b4d9.md)
 - [CVE-2026-144237: آسیب‌پذیری دور زدن سطح‌بندی دسترسی در RabbitMQ با backend نوع LDAP](high/cve-2026-144237-rabbitmq-backend-ldap-eaa69a.md)
 - [CVE-2026-144246 در RabbitMQ؛ قطع اتصال مصرف‌کنندگان با دسترسی نوشتن محدود](high/cve-2026-144246-rabbitmq-a806e2.md)
