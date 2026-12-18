@@ -1756,6 +1756,7 @@
 - [ارتقای امتیازات محلی در Visual Studio با CVE-2026-141568](high/visual-studio-cve-2026-141568-c7ba66.md)
 - [ارتقای امتیازات محلی در VMware SALT با CVE-2026-47855](high/vmware-salt-cve-2026-47855-135a8d.md)
 - [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122706](high/windows-autopilot-cve-2026-122706-7c5208.md)
+- [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122823](high/windows-autopilot-cve-2026-122823-4f0214.md)
 - [ارتقای امتیازات محلی در Windows Biometric Service با CVE-2026-122910](high/windows-biometric-service-cve-2026-122910-1d37e6.md)
 - [ارتقای امتیازات محلی در Windows Biometric Service با CVE-2026-122947](high/windows-biometric-service-cve-2026-122947-c7c3dc.md)
 - [ارتقای امتیازات محلی در Windows Cloud Files Mini Filter Driver با CVE-2026-124086](high/windows-cloud-files-mini-filter-driver-cve-2026-124086-0e4964.md)
