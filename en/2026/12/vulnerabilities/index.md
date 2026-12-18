@@ -846,6 +846,7 @@ Vulnerabilities
 - [CVE-2026-139657: Linux Kernel GUP/PIN Reference-Count Asymmetry Enables Use-After-Free on NOMMU Builds](high/cve-2026-139657-linux-kernel-gup-pin-reference-count-asymmetry-e-fe2dc3.md)
 - [CVE-2026-139706: Linux Kernel RSASSA-PKCS1 v1.5 Flaw Enables Out-of-Bounds Write](high/cve-2026-139706-linux-kernel-rsassa-pkcs1-v1-5-flaw-enables-out--ffc804.md)
 - [CVE-2026-139715: Linux Kernel SCMI Driver Race Condition Enables Local Kernel Exploitation](high/cve-2026-139715-linux-kernel-scmi-driver-race-condition-enables--abb1db.md)
+- [CVE-2026-139738: ath12k Wi-Fi 7 transmit path contains a DMA cleanup flaw](high/cve-2026-139738-ath12k-wi-fi-7-transmit-path-contains-a-dma-clea-b99054.md)
 - [CVE-2026-139739: Race Condition in Linux Kernel ath11k Wi-Fi Driver Can Trigger Kernel Panics](high/cve-2026-139739-race-condition-in-linux-kernel-ath11k-wi-fi-driv-ce5670.md)
 - [CVE-2026-139763: Linux Kernel ath11k Driver Turns a WiFi Firmware Crash into a Full SoC Reboot on IPQ8074](high/cve-2026-139763-linux-kernel-ath11k-driver-turns-a-wifi-firmware-db94aa.md)
 - [CVE-2026-139770: Linux DLM Recovery Flaw Enables Out-of-Bounds Reads](high/cve-2026-139770-linux-dlm-recovery-flaw-enables-out-of-bounds-re-93f902.md)
