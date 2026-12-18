@@ -1789,6 +1789,7 @@ Vulnerabilities
 - [CVE-2026-99958: Linux PPPoE Session Cleanup Flaw Enables Local Denial of Service](high/cve-2026-99958-linux-pppoe-session-cleanup-flaw-enables-local-de-5a4045.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
 - [CVE-2026-99982: GPU Reset Race in AMD KFD Driver Allows Stale-Translation Use-After-Free on MI300X](high/cve-2026-99982-gpu-reset-race-in-amd-kfd-driver-allows-stale-tra-67bc41.md)
+- [CVE-2026-99983: Linux amdgpu gmc9 Driver Misses Type-2 TLB Flush on gfx942/gfx950 GPUs](high/cve-2026-99983-linux-amdgpu-gmc9-driver-misses-type-2-tlb-flush--c17fcf.md)
 - [CVE-2026-99986: Linux drm/amdkfd Race Can Create Duplicate Doorbell Allocations](high/cve-2026-99986-linux-drm-amdkfd-race-can-create-duplicate-doorbe-7b1af3.md)
 - [CVE-2026-99996: Linux Kernel NTFS Runlist Race Can Trigger Kernel Use-After-Free](high/cve-2026-99996-linux-kernel-ntfs-runlist-race-can-trigger-kernel-6c9722.md)
 - [EUVD-2026-153678: Teleport Proxy Service Memory Exhaustion Through Unbounded TDP Messages](high/euvd-2026-153678-teleport-proxy-service-memory-exhaustion-throug-fda7f5.md)
