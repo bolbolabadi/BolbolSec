@@ -750,6 +750,7 @@
 - [CVE-2026-137225؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows BITS](high/cve-2026-137225-windows-bits-db8f7d.md)
 - [CVE-2026-137227؛ اجرای کد از راه دور در NVMe over Fabrics ویندوز](high/cve-2026-137227-nvme-over-fabrics-df3393.md)
 - [CVE-2026-137305: آسیب‌پذیری تزریق کد در افزونه Grav Form پیش از نسخه 9.2.4](high/cve-2026-137305-grav-form-9-2-4-bfa40f.md)
+- [CVE-2026-137717؛ امکان crash کردن KDC در MIT krb5 با درخواست AS-REQ](high/cve-2026-137717-crash-kdc-mit-krb5-as-req-91ef66.md)
 - [CVE-2026-137838؛ اجرای JavaScript ذخیره‌شده در Zimbra Collaboration Suite](high/cve-2026-137838-javascript-zimbra-collaboration-suite-b24688.md)
 - [CVE-2026-137844؛ ساخت رمز اختصاصی اپلیکیشن برای حساب دیگر در Zimbra](high/cve-2026-137844-zimbra-0fe916.md)
 - [CVE-2026-137853: مسیر پنهان از حساب zimbra تا دسترسی root در Zimbra Collaboration Suite](high/cve-2026-137853-zimbra-root-zimbra-collaboration-suite-a01eb7.md)
