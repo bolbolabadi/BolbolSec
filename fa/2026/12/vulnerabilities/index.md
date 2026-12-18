@@ -1378,6 +1378,7 @@
 - [CVE-2026-59030؛ رقابت زمانی در کنترل مجوز و خطر ارتقای امتیازات محلی](high/cve-2026-59030-752fa9.md)
 - [CVE-2026-59036: دور زدن مجوز در `ServiceRecord.java` و خطر ارتقای امتیازات محلی](high/cve-2026-59036-servicerecord-java-0bb369.md)
 - [CVE-2026-59037؛ دور زدن مجوز و ارتقای امتیازات محلی در Google Android 17.0](high/cve-2026-59037-google-android-17-0-1dc3d8.md)
+- [CVE-2026-59038: خطای منطقی در setCompoundButtonChecked و ارتقای امتیازات محلی در Android 17.0](high/cve-2026-59038-setcompoundbuttonchecked-android-17-0-c32195.md)
 - [CVE-2026-59039؛ خطر خرابی حافظه و اجرای کد از راه دور در Android 17.0](high/cve-2026-59039-android-17-0-2418ad.md)
 - [CVE-2026-59040: خطای منطقی در RemoteViews.java و ارتقای محلی امتیازات در Google Android 17.0](high/cve-2026-59040-remoteviews-java-google-android-17-0-4820f0.md)
 - [CVE-2026-59054؛ خطای منطق در کنترل لمس نامطمئن و خطر ارتقای امتیازات محلی](high/cve-2026-59054-3b1a80.md)
