@@ -2615,6 +2615,7 @@ Vulnerabilities
 - [CVE-2026-148031: Buffer Overflow in Google Chrome GPU Enables Sandbox Escape and Remote Code Execution](critical/cve-2026-148031-buffer-overflow-in-google-chrome-gpu-enables-san-756f06.md)
 - [CVE-2026-148083: Chrome Core Use-After-Free Enables Sandbox Escape via Crafted HTML](critical/cve-2026-148083-chrome-core-use-after-free-enables-sandbox-escap-374191.md)
 - [CVE-2026-148106: ANGLE Buffer Overflow in Chrome Enables Remote Sandbox Escape](critical/cve-2026-148106-angle-buffer-overflow-in-chrome-enables-remote-s-057197.md)
+- [CVE-2026-148114: Use-After-Free in Chrome Contextual Tasks Enables Sandbox Escape](critical/cve-2026-148114-use-after-free-in-chrome-contextual-tasks-enable-aeb3f9.md)
 - [CVE-2026-148121: Google Chrome Permissions Use-After-Free Could Enable Sandbox Escape](critical/cve-2026-148121-google-chrome-permissions-use-after-free-could-e-987604.md)
 - [CVE-2026-148948: Missing Authentication in C-COM iNetVu 7715 Exposes Unauthenticated Antenna and RF Control](critical/cve-2026-148948-missing-authentication-in-c-com-inetvu-7715-expo-f6b3bb.md)
 - [CVE-2026-149136: Critical Authentication Flaw Exposes FortiAnalyzer and FortiManager](critical/cve-2026-149136-critical-authentication-flaw-exposes-fortianalyz-e28da4.md)
