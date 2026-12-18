@@ -1102,6 +1102,7 @@ Vulnerabilities
 - [CVE-2026-142718: Local Privilege Elevation Flaw Found in Windows NetBIOS](high/cve-2026-142718-local-privilege-elevation-flaw-found-in-windows--ab3d4e.md)
 - [CVE-2026-142719: Local Privilege Escalation in Microsoft NDIS via Unchecked Buffer Length in ndis.sys](high/cve-2026-142719-local-privilege-escalation-in-microsoft-ndis-via-092166.md)
 - [CVE-2026-142721: Race Condition in Windows Cloud Files Mini Filter Driver Enables Local Privilege Escalation](high/cve-2026-142721-race-condition-in-windows-cloud-files-mini-filte-5dfd0f.md)
+- [CVE-2026-142722: Windows TPM Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142722-windows-tpm-use-after-free-enables-local-privile-6c82b6.md)
 - [CVE-2026-142724: Use-After-Free in Windows exFAT File System Enables Local Privilege Escalation](high/cve-2026-142724-use-after-free-in-windows-exfat-file-system-enab-7de95c.md)
 - [CVE-2026-142726: Local Privilege Escalation via Use-After-Free in Windows Active Directory](high/cve-2026-142726-local-privilege-escalation-via-use-after-free-in-2414f8.md)
 - [CVE-2026-142728: Local Privilege Escalation in Microsoft Windows Fast FAT Driver](high/cve-2026-142728-local-privilege-escalation-in-microsoft-windows--f30e72.md)
