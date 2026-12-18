@@ -66,6 +66,7 @@ Vulnerabilities
 - [CVE-2026-115549: Improper Input Validation in IBM Langflow OSS Enables Remote Information Disclosure](high/cve-2026-115549-improper-input-validation-in-ibm-langflow-oss-en-1ba246.md)
 - [CVE-2026-115977: dotCMS dotSAML Authentication Bypass Enables Account Takeover](high/cve-2026-115977-dotcms-dotsaml-authentication-bypass-enables-acc-2ef1d6.md)
 - [CVE-2026-115990: dotCMS SAML Login Callback Enables Post-Authentication Script Injection](high/cve-2026-115990-dotcms-saml-login-callback-enables-post-authenti-70f9e1.md)
+- [CVE-2026-116709: Use-After-Free in Windows Hyper-V Opens Local Code Execution Path for Authorized Attackers](high/cve-2026-116709-use-after-free-in-windows-hyper-v-opens-local-co-fe2069.md)
 - [CVE-2026-116711: Local Code Execution Risk in Windows Hyper-V](high/cve-2026-116711-local-code-execution-risk-in-windows-hyper-v-2d5d31.md)
 - [CVE-2026-116713: Windows Hyper-V Local Privilege Escalation via Null Pointer Dereference](high/cve-2026-116713-windows-hyper-v-local-privilege-escalation-via-n-6c11d2.md)
 - [CVE-2026-11705: Crafted Packets Can Modify System Data on Arista EOS Devices](high/cve-2026-11705-crafted-packets-can-modify-system-data-on-arista--89ab7d.md)
