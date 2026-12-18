@@ -1309,6 +1309,7 @@ Vulnerabilities
 - [CVE-2026-144501: Hermine JSON Import Flaw Enables Administrative Database Tampering](high/cve-2026-144501-hermine-json-import-flaw-enables-administrative--b8b76e.md)
 - [CVE-2026-144579: SSRF Bypass in curl_cffi's Safe-Redirect Guard](high/cve-2026-144579-ssrf-bypass-in-curl-cffi-s-safe-redirect-guard-5d1475.md)
 - [CVE-2026-144590: adm-zip Malformed Archives Can Crash Node.js Processes](high/cve-2026-144590-adm-zip-malformed-archives-can-crash-node-js-pro-7cedfe.md)
+- [CVE-2026-144603: Integer Overflow in PostGIS Raster Engine Allows Out-of-Bounds Memory Access](high/cve-2026-144603-integer-overflow-in-postgis-raster-engine-allows-071d22.md)
 - [CVE-2026-144663: MariaDB Galera WSREP Stack Overflow Puts Cluster Availability at Risk](high/cve-2026-144663-mariadb-galera-wsrep-stack-overflow-puts-cluster-5db12b.md)
 - [CVE-2026-144713: MIT krb5 Cross-Realm Authentication Mapping Flaw Enables Local Account Impersonation](high/cve-2026-144713-mit-krb5-cross-realm-authentication-mapping-flaw-fef554.md)
 - [CVE-2026-144714: Single-Request Memory Exhaustion Targets MIT krb5 KDCs](high/cve-2026-144714-single-request-memory-exhaustion-targets-mit-krb-5f7f99.md)
