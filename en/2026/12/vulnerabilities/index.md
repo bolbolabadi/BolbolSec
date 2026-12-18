@@ -597,6 +597,7 @@ Vulnerabilities
 - [CVE-2026-133509: Out-of-Bounds Write in Adobe Acrobat for Edge Enables Arbitrary Code Execution](high/cve-2026-133509-out-of-bounds-write-in-adobe-acrobat-for-edge-en-f04db8.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-133732: Apache OFBiz Product Feature Expression Injection Could Enable Server-Side Code Execution](high/cve-2026-133732-apache-ofbiz-product-feature-expression-injectio-aae435.md)
+- [CVE-2026-133950: LearnPress PHP Object Injection Stores a Payload That Visitors Trigger](high/cve-2026-133950-learnpress-php-object-injection-stores-a-payload-79a08a.md)
 - [CVE-2026-134000: Code Injection in MLflow Spark `_load_spark_connect_model` Allows Remote Code Execution](high/cve-2026-134000-code-injection-in-mlflow-spark-load-spark-connec-1e7fae.md)
 - [CVE-2026-134008: GIMP’s Use of Vulnerable libXpm Enables Code Execution Through Malicious XPM Content](high/cve-2026-134008-gimp-s-use-of-vulnerable-libxpm-enables-code-exe-76d0fe.md)
 - [CVE-2026-134071: SQL Injection in Microsoft SQL Server Opens Path to Privilege Escalation](high/cve-2026-134071-sql-injection-in-microsoft-sql-server-opens-path-364c7f.md)
