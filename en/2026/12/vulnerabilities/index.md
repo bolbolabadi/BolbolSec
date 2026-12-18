@@ -1119,6 +1119,7 @@ Vulnerabilities
 - [CVE-2026-142961: Linux HID Sensor Drivers Share Callback State Across Devices](high/cve-2026-142961-linux-hid-sensor-drivers-share-callback-state-ac-51bd03.md)
 - [CVE-2026-142967: Linux io_edgeport USB Serial Driver Close() Use-After-Free](high/cve-2026-142967-linux-io-edgeport-usb-serial-driver-close-use-af-b67768.md)
 - [CVE-2026-142992: Linux Kernel oti6858 Teardown Race Enables Use-After-Free](high/cve-2026-142992-linux-kernel-oti6858-teardown-race-enables-use-a-bc9a9d.md)
+- [CVE-2026-143004: Linux Kernel MEI Local-Bridge Flaw Enables Kernel Memory Corruption](high/cve-2026-143004-linux-kernel-mei-local-bridge-flaw-enables-kerne-a8bc4e.md)
 - [CVE-2026-143009: Linux Kernel VT Flip Buffer Out-of-Bounds Write](high/cve-2026-143009-linux-kernel-vt-flip-buffer-out-of-bounds-write-f579d5.md)
 - [CVE-2026-143013: Linux dm-integrity Resume Path Enables Silent HMAC Recalculation Bypass](high/cve-2026-143013-linux-dm-integrity-resume-path-enables-silent-hm-391354.md)
 - [CVE-2026-143023: Linux device-mapper persistent-data commits can mask writeback failures](high/cve-2026-143023-linux-device-mapper-persistent-data-commits-can--1bb949.md)
