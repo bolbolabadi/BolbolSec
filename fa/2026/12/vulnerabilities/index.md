@@ -2636,6 +2636,7 @@
 - [CVE-2026-130098: آسیب‌پذیری بحرانی Visio با اجرای کد از راه دور](critical/cve-2026-130098-visio-eb0c5a.md)
 - [CVE-2026-130134؛ اجرای کد از راه دور در Microsoft Office Visio](critical/cve-2026-130134-microsoft-office-visio-b37c7f.md)
 - [CVE-2026-130196؛ سریال‌زدایی خطرناک در Microsoft Office SharePoint](critical/cve-2026-130196-microsoft-office-sharepoint-ea97fb.md)
+- [آسیب‌پذیری بحرانی CVE-2026-131524 در وب‌سرور VPN سیسکو؛ اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-131524-vpn-3db0e7.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
 - [CVE-2026-132092؛ تزریق SQL در Lookupهای range و in جنگو](critical/cve-2026-132092-sql-lookup-range-in-35ed92.md)
 - [CVE-2026-132566؛ خطر اجرای کد از راه دور در Windows Kerberos](critical/cve-2026-132566-windows-kerberos-767ca1.md)
