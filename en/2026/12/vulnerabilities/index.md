@@ -714,6 +714,7 @@ Vulnerabilities
 - [CVE-2026-137227: High-Severity Use-After-Free in Windows NVMe over Fabrics Opens Pre-Authentication Remote Code Execution Path](high/cve-2026-137227-high-severity-use-after-free-in-windows-nvme-ove-e080c3.md)
 - [CVE-2026-137305: Grav Form Plugin Code Injection via Upload Destination](high/cve-2026-137305-grav-form-plugin-code-injection-via-upload-desti-bdbb11.md)
 - [CVE-2026-137328: Unauthenticated vBulletin Private Message Disclosure](high/cve-2026-137328-unauthenticated-vbulletin-private-message-disclo-6c94f9.md)
+- [CVE-2026-137352: Stored XSS in LimeSurvey Community Edition Map Questions Lets Unauthenticated Attackers Hijack Admin Sessions](high/cve-2026-137352-stored-xss-in-limesurvey-community-edition-map-q-d115c8.md)
 - [CVE-2026-137717: Stack-Exhaustion DoS Flaw in MIT krb5 KDC Lets Unauthenticated Attackers Crash Authentication](high/cve-2026-137717-stack-exhaustion-dos-flaw-in-mit-krb5-kdc-lets-u-bdab27.md)
 - [CVE-2026-137844: Zimbra Cross-Account Flaw Enables Persistent Mailbox Credential Theft](high/cve-2026-137844-zimbra-cross-account-flaw-enables-persistent-mai-083c31.md)
 - [CVE-2026-137848: Zimbra Archiving Extension Lets a Delegated Admin Mint a Global Administrator](high/cve-2026-137848-zimbra-archiving-extension-lets-a-delegated-admi-ffd590.md)
