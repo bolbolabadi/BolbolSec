@@ -1164,6 +1164,7 @@
 - [CVE-2026-144361؛ بررسی آسیب‌پذیری استفاده پس از آزادسازی در Microsoft Visual Studio](high/cve-2026-144361-microsoft-visual-studio-c2c6be.md)
 - [CVE-2026-144363: سرریز بافر هیپ در VBScript مایکروسافت و راه‌های کاهش ریسک](high/cve-2026-144363-vbscript-832193.md)
 - [CVE-2026-144368: نقص Use After Free در Windows Hyper-V مایکروسافت](high/cve-2026-144368-use-after-free-windows-hyper-v-95f4c5.md)
+- [CVE-2026-144370: آسیب‌پذیری race condition در Windows Hyper-V](high/cve-2026-144370-race-condition-windows-hyper-v-112b08.md)
 - [CVE-2026-144407 — نا‌همخوانی پارسر و مرورگر در پاک‌سازی HTML در Vue I18n و خطر اسکریپت‌نویسی بین‌سایتی در سطح DOM](high/cve-2026-144407-html-vue-i18n-dom-775ab7.md)
 - [CVE-2026-144408: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Vue I18n هنگام رندر سمت سرور](high/cve-2026-144408-vue-i18n-94647a.md)
 - [CVE-2026-144409: آسیب‌پذیری Prototype Pollution در vue-i18n و خطر آلودگی prototype](high/cve-2026-144409-prototype-pollution-vue-i18n-prototype-9cded0.md)
