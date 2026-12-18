@@ -1410,6 +1410,7 @@ Vulnerabilities
 - [CVE-2026-147033: High-Severity Use-After-Free in Mozilla JavaScript Engines](high/cve-2026-147033-high-severity-use-after-free-in-mozilla-javascri-542114.md)
 - [CVE-2026-147035: Mozilla Firefox and Thunderbird Use-After-Free Vulnerability](high/cve-2026-147035-mozilla-firefox-and-thunderbird-use-after-free-v-6d9c9b.md)
 - [CVE-2026-147038: Use-after-free in Mozilla's Layout component affects Firefox and Thunderbird](high/cve-2026-147038-use-after-free-in-mozilla-s-layout-component-aff-b61041.md)
+- [CVE-2026-147039: Firefox and Thunderbird Service Workers Use-After-Free](high/cve-2026-147039-firefox-and-thunderbird-service-workers-use-afte-551c61.md)
 - [CVE-2026-147040: Mozilla Firefox and Thunderbird CSS Use-After-Free Vulnerability](high/cve-2026-147040-mozilla-firefox-and-thunderbird-css-use-after-fr-71d2db.md)
 - [CVE-2026-147046: Use-After-Free Memory-Safety Flaw Fixed in Firefox and Thunderbird](high/cve-2026-147046-use-after-free-memory-safety-flaw-fixed-in-firef-aaff62.md)
 - [CVE-2026-147048: Mozilla Firefox and Thunderbird Grid Layout Use-After-Free](high/cve-2026-147048-mozilla-firefox-and-thunderbird-grid-layout-use--0e20ff.md)
