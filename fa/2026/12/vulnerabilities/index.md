@@ -984,6 +984,7 @@
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [CVE-2026-142721: رقابت زمانی در درایور Windows Cloud Files و ارتقای امتیازات محلی](high/cve-2026-142721-windows-cloud-files-55e79f.md)
+- [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
 - [CVE-2026-142830؛ اشاره‌گر کهنه در بازگردانی تخصیص NTFS هسته لینوکس](high/cve-2026-142830-ntfs-d546aa.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
