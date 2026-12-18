@@ -1463,6 +1463,7 @@ Vulnerabilities
 - [CVE-2026-145324: Use-After-Free in Microsoft Windows Remote POS Driver Enables Adjacent-Network Code Execution](high/cve-2026-145324-use-after-free-in-microsoft-windows-remote-pos-d-e0080b.md)
 - [CVE-2026-145325: Use-After-Free in Windows LLTD Protocol Enables Local Privilege Escalation](high/cve-2026-145325-use-after-free-in-windows-lltd-protocol-enables--926d46.md)
 - [CVE-2026-145326: Improper Authorization in Windows Error Reporting Enables Local Privilege Escalation](high/cve-2026-145326-improper-authorization-in-windows-error-reportin-439490.md)
+- [CVE-2026-145327: Network-Based Information Disclosure in Windows Fax and Scan Service](high/cve-2026-145327-network-based-information-disclosure-in-windows--c13cb3.md)
 - [CVE-2026-145328: Heap Overflow in Windows Secure Kernel Mode Enables Local Privilege Escalation](high/cve-2026-145328-heap-overflow-in-windows-secure-kernel-mode-enab-166e0a.md)
 - [CVE-2026-145330: Local Privilege Escalation in Microsoft Windows Hyper-V](high/cve-2026-145330-local-privilege-escalation-in-microsoft-windows--4a381f.md)
 - [CVE-2026-145331: Windows exFAT Heap Overflow Enables Local Privilege Escalation](high/cve-2026-145331-windows-exfat-heap-overflow-enables-local-privil-e4d319.md)
