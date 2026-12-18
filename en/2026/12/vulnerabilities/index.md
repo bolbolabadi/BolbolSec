@@ -1030,6 +1030,7 @@ Vulnerabilities
 - [CVE-2026-142724: Use-After-Free in Windows exFAT File System Enables Local Privilege Escalation](high/cve-2026-142724-use-after-free-in-windows-exfat-file-system-enab-7de95c.md)
 - [CVE-2026-142728: Local Privilege Escalation in Microsoft Windows Fast FAT Driver](high/cve-2026-142728-local-privilege-escalation-in-microsoft-windows--f30e72.md)
 - [CVE-2026-142730: Network Code Execution Risk in Microsoft Windows Codecs Library](high/cve-2026-142730-network-code-execution-risk-in-microsoft-windows-d091a3.md)
+- [CVE-2026-142741: High-Severity Windows DWM Buffer Over-Read Enables Local Privilege Escalation](high/cve-2026-142741-high-severity-windows-dwm-buffer-over-read-enabl-069a1e.md)
 - [CVE-2026-142744: Remote Code Execution Vulnerability in Microsoft SQL Server ODBC Driver](high/cve-2026-142744-remote-code-execution-vulnerability-in-microsoft-3561b7.md)
 - [CVE-2026-142749: Heap-Based Buffer Overflow in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-142749-heap-based-buffer-overflow-in-microsoft-visual-s-75e83b.md)
 - [CVE-2026-142751: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-142751-local-privilege-escalation-via-use-after-free-in-57a8d6.md)
