@@ -58,6 +58,7 @@ Vulnerabilities
 - [CVE-2026-113990: High-Severity File-Based Arbitrary Code Execution in Apple macOS Patched via Improved Access Restrictions](high/cve-2026-113990-high-severity-file-based-arbitrary-code-executio-dc1618.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-114759: Local Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Hitachi Advanced Data Binder](high/cve-2026-114759-local-out-of-bounds-write-flaw-affects-hitachi-a-f3ce8b.md)
+- [CVE-2026-115278: Apache Camel Vert.x Components Can Bypass Custom TLS Trust Policies](high/cve-2026-115278-apache-camel-vert-x-components-can-bypass-custom-4a2f68.md)
 - [CVE-2026-115279: Mattermost Advanced Logging Misconfiguration Flaw Lets Delegated Admins Reach RCE](high/cve-2026-115279-mattermost-advanced-logging-misconfiguration-fla-b6226d.md)
 - [CVE-2026-115405: Remote BACnet Routing Denial of Service in bacrouter](high/cve-2026-115405-remote-bacnet-routing-denial-of-service-in-bacro-63e832.md)
 - [CVE-2026-115488: TLS 1.2 Renegotiation Can Disclose Process Memory](high/cve-2026-115488-tls-1-2-renegotiation-can-disclose-process-memor-7db643.md)
