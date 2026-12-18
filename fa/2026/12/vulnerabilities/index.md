@@ -1724,6 +1724,7 @@
 - [سرریز بافر در موتور V8 مرورگر Chrome: تحلیل CVE-2026-141733](high/v8-chrome-cve-2026-141733-45b4df.md)
 - [باگ اجرای کد در موتور V8 کروم (CVE-2026-141846)؛ چه باید بدانید](high/v8-cve-2026-141846-2d619a.md)
 - [آسیب‌پذیری تزریق کد در Visual Studio Code با شناسه CVE-2026-139931](high/visual-studio-code-cve-2026-139931-efa3aa.md)
+- [پیمایش نسبی مسیر در Visual Studio با شناسه CVE-2026-122732؛ خطر اجرای کد از راه دور](high/visual-studio-cve-2026-122732-78638b.md)
 - [ارتقای امتیازات محلی در Visual Studio با CVE-2026-141568](high/visual-studio-cve-2026-141568-c7ba66.md)
 - [ارتقای امتیازات محلی در VMware SALT با CVE-2026-47855](high/vmware-salt-cve-2026-47855-135a8d.md)
 - [ارتقای امتیازات محلی در Windows Autopilot با CVE-2026-122706](high/windows-autopilot-cve-2026-122706-7c5208.md)
