@@ -1700,6 +1700,7 @@ Vulnerabilities
 - [CVE-2026-59062: Logic Flaw in Android Cell Broadcast Handling Can Silently Suppress Emergency Alerts](high/cve-2026-59062-logic-flaw-in-android-cell-broadcast-handling-can-480efb.md)
 - [CVE-2026-59325: Silent GPG Signature Bypass in VMware SALT pkg Module Threatens RPM-Based Fleets](high/cve-2026-59325-silent-gpg-signature-bypass-in-vmware-salt-pkg-mo-31cb75.md)
 - [CVE-2026-59333: Spring Security IP Address Matching Flaw Can Bypass Access Controls](high/cve-2026-59333-spring-security-ip-address-matching-flaw-can-bypa-55e6b6.md)
+- [CVE-2026-59338: Spring AI's TikaDocumentReader Leaves Text Extraction Unbounded, Opening a Memory-Exhaustion Path](high/cve-2026-59338-spring-ai-s-tikadocumentreader-leaves-text-extrac-79ccd4.md)
 - [CVE-2026-59344: Metadata Filter Bypass in Spring AI CoherenceVectorStore Can Return Documents Beyond the Intended Scope](high/cve-2026-59344-metadata-filter-bypass-in-spring-ai-coherencevect-6f3bf5.md)
 - [CVE-2026-59374: Spring Framework DataBinder Restriction Bypass Targets Indexed Properties](high/cve-2026-59374-spring-framework-databinder-restriction-bypass-ta-fea90b.md)
 - [CVE-2026-59378: Spring Boot Authentication Bypass via Actuator–Jersey Path Overlap](high/cve-2026-59378-spring-boot-authentication-bypass-via-actuator-je-05252a.md)
