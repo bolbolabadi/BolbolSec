@@ -1209,6 +1209,7 @@ Vulnerabilities
 - [CVE-2026-145153: LangChain4j Embedding Store Metadata Filter Injection Affects Five Vector Backends](high/cve-2026-145153-langchain4j-embedding-store-metadata-filter-inje-8136d0.md)
 - [CVE-2026-145173: radare2 RPRJ Files Enable OS Command Injection](high/cve-2026-145173-radare2-rprj-files-enable-os-command-injection-2f6c34.md)
 - [CVE-2026-145284: Local Privilege Escalation via SSRF in Windows DIAL Client](high/cve-2026-145284-local-privilege-escalation-via-ssrf-in-windows-d-397c17.md)
+- [CVE-2026-145285: Use-After-Free Vulnerability in Microsoft QWAVE Service Enables Local Privilege Escalation](high/cve-2026-145285-use-after-free-vulnerability-in-microsoft-qwave--93c0d4.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145305: Heap Overflow Enables Local Privilege Escalation in Windows Fax and Scan Service](high/cve-2026-145305-heap-overflow-enables-local-privilege-escalation-1d5f69.md)
 - [CVE-2026-145323: Remote Code Execution Vulnerability in Windows Redirected Drive Buffering](high/cve-2026-145323-remote-code-execution-vulnerability-in-windows-r-3173f7.md)
