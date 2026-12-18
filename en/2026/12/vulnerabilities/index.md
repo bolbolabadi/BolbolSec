@@ -341,6 +341,7 @@ Vulnerabilities
 - [CVE-2026-125611: Local Privilege Escalation Vulnerability in Windows Hyper-V](high/cve-2026-125611-local-privilege-escalation-vulnerability-in-wind-97bd1a.md)
 - [CVE-2026-125628: Type Confusion in Samba LDAP Server Enables Repeatable Denial of Service](high/cve-2026-125628-type-confusion-in-samba-ldap-server-enables-repe-3f5197.md)
 - [CVE-2026-125657: Depth-limit bypass via Relay node(id:) in ash_graphql enables denial of service](high/cve-2026-125657-depth-limit-bypass-via-relay-node-id-in-ash-grap-29a93f.md)
+- [CVE-2026-125684: Authenticated XXE and Broken Access Control in ManageEngine ADManager Plus GPO Migration Module](high/cve-2026-125684-authenticated-xxe-and-broken-access-control-in-m-4f87de.md)
 - [CVE-2026-125686: TeamViewer Audio Kernel Driver Flaw Enables Local Privilege Escalation](high/cve-2026-125686-teamviewer-audio-kernel-driver-flaw-enables-loca-897670.md)
 - [CVE-2026-125687: Local Privilege Escalation in TeamViewer Full Client and Host](high/cve-2026-125687-local-privilege-escalation-in-teamviewer-full-cl-4f8e35.md)
 - [CVE-2026-125688: TeamViewer Linux Heap Corruption Flaw Could Enable Code Execution](high/cve-2026-125688-teamviewer-linux-heap-corruption-flaw-could-enab-b92058.md)
