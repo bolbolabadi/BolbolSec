@@ -1246,6 +1246,7 @@
 - [CVE-2026-145189؛ دور زدن سطح‌بندی دسترسی در Wiki.js با تغییر حروف مسیر](high/cve-2026-145189-wiki-js-4ce9d8.md)
 - [CVE-2026-145238: یک نام منبع بدشکل، istiod را زمین می‌زند](high/cve-2026-145238-istiod-9a7724.md)
 - [CVE-2026-145240 در Istio: بای‌پس mTLS و AuthorizationPolicy در حالت TPROXY](high/cve-2026-145240-istio-mtls-authorizationpolicy-tproxy-f66d34.md)
+- [CVE-2026-145261؛ اجرای کد از راه شبکه در Windows Storage Port Driver](high/cve-2026-145261-windows-storage-port-driver-207965.md)
 - [CVE-2026-145263: آسیب‌پذیری Use-After-Free در درایور USB ویندوز مایکروسافت و خطر ارتقای امتیازات محلی](high/cve-2026-145263-use-after-free-usb-efcfa7.md)
 - [CVE-2026-145284؛ جعل درخواست سمت سرور در Windows DIAL Client](high/cve-2026-145284-windows-dial-client-138dc6.md)
 - [CVE-2026-145286؛ سرریز بافر در Windows Print Spooler با امکان ارتقای امتیازات محلی](high/cve-2026-145286-windows-print-spooler-e7bee8.md)
