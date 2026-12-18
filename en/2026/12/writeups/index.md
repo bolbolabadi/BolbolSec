@@ -23,6 +23,7 @@ Write-ups
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [Gargoyle Research Explores Transient Memory States Across Windows Architectures](informational/gargoyle-research-explores-transient-memory-states-across-window-0d97e0.md)
+- [High Precision, Low Recall: Semgrep’s Colosseum Study on AI Vulnerability Detection](informational/high-precision-low-recall-semgrep-s-colosseum-study-on-ai-vulner-a344e7.md)
 - [How a Researcher Built a Reproducible SQL Injection Lab to Benchmark ModSecurity + OWASP CRS 3.3.5](informational/how-a-researcher-built-a-reproducible-sql-injection-lab-to-bench-d55844.md)
 - [Iran’s State-Sponsored Cyber Capability: Strategic Context Without an Immediate Technical Alert](informational/iran-s-state-sponsored-cyber-capability-strategic-context-withou-872067.md)
 - [PortSwigger SQL Injection Walkthrough PoC: Informational Lab-Based Risk](informational/portswigger-sql-injection-walkthrough-poc-informational-lab-base-db7ab6.md)
