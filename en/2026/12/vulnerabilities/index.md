@@ -1013,6 +1013,7 @@ Vulnerabilities
 - [CVE-2026-141583: Heap-Based Buffer Overflow in Microsoft Office Outlook Enables Remote Code Execution](high/cve-2026-141583-heap-based-buffer-overflow-in-microsoft-office-o-e46505.md)
 - [CVE-2026-141584: Heap-Based Buffer Overflow in Microsoft Graphics Component](high/cve-2026-141584-heap-based-buffer-overflow-in-microsoft-graphics-697869.md)
 - [CVE-2026-141586: Network-Based Double-Free Vulnerability in Microsoft Office Excel](high/cve-2026-141586-network-based-double-free-vulnerability-in-micro-982a9d.md)
+- [CVE-2026-141595: Quadratic-Blowup DoS in libexpat's storeAtts() Threatens XML-Processing Stacks](high/cve-2026-141595-quadratic-blowup-dos-in-libexpat-s-storeatts-thr-31975c.md)
 - [CVE-2026-141618: MongoDB Server Certificate-Based Authorization Bypass](high/cve-2026-141618-mongodb-server-certificate-based-authorization-b-d911bb.md)
 - [CVE-2026-141618: MongoDB Server Certificate Roles Can Bypass Connection-Source Restrictions](high/cve-2026-141618-mongodb-server-certificate-roles-can-bypass-conn-b09ffc.md)
 - [CVE-2026-141621: Duplicate Top-Level Fields Can Cause Replica Divergence and Write Outages](high/cve-2026-141621-duplicate-top-level-fields-can-cause-replica-div-2c3d0a.md)
