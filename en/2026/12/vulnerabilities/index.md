@@ -455,6 +455,7 @@ Vulnerabilities
 - [CVE-2026-129198: Local Privilege Escalation in Windows Connected User Experiences and Telemetry](high/cve-2026-129198-local-privilege-escalation-in-windows-connected--bfdb06.md)
 - [CVE-2026-129199: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-129199-windows-hyper-v-use-after-free-enables-local-pri-2aacdb.md)
 - [CVE-2026-129200: Local Privilege Escalation in Windows CNG Key Isolation Service](high/cve-2026-129200-local-privilege-escalation-in-windows-cng-key-is-786fad.md)
+- [CVE-2026-129203: Authenticated Code Execution Risk in Microsoft Office SharePoint](high/cve-2026-129203-authenticated-code-execution-risk-in-microsoft-o-8652f1.md)
 - [CVE-2026-129204: Authenticated Deserialization Flaw Enables SharePoint Privilege Escalation](high/cve-2026-129204-authenticated-deserialization-flaw-enables-share-3ecb0c.md)
 - [CVE-2026-129205: Double-Free Vulnerability in Microsoft Office Word Enables Network-Based Code Execution](high/cve-2026-129205-double-free-vulnerability-in-microsoft-office-wo-cd9b3c.md)
 - [CVE-2026-129207: Stack-Based Buffer Overflow Reported in Microsoft Office Word](high/cve-2026-129207-stack-based-buffer-overflow-reported-in-microsof-3d89dd.md)
