@@ -767,6 +767,7 @@ Vulnerabilities
 - [CVE-2026-137717: Stack-Exhaustion DoS Flaw in MIT krb5 KDC Lets Unauthenticated Attackers Crash Authentication](high/cve-2026-137717-stack-exhaustion-dos-flaw-in-mit-krb5-kdc-lets-u-bdab27.md)
 - [CVE-2026-137844: Zimbra Cross-Account Flaw Enables Persistent Mailbox Credential Theft](high/cve-2026-137844-zimbra-cross-account-flaw-enables-persistent-mai-083c31.md)
 - [CVE-2026-137848: Zimbra Archiving Extension Lets a Delegated Admin Mint a Global Administrator](high/cve-2026-137848-zimbra-archiving-extension-lets-a-delegated-admi-ffd590.md)
+- [CVE-2026-137851: Zimbra ZCS Local Privilege Escalation via Symlink-Following chown](high/cve-2026-137851-zimbra-zcs-local-privilege-escalation-via-symlin-ac6f43.md)
 - [CVE-2026-137853: Local Privilege Escalation in Zimbra Collaboration Suite OnlyOffice Packaging](high/cve-2026-137853-local-privilege-escalation-in-zimbra-collaborati-22b702.md)
 - [CVE-2026-137856: GraphQL Resource Exhaustion Threatens Zimbra Mailbox Availability](high/cve-2026-137856-graphql-resource-exhaustion-threatens-zimbra-mai-bde99f.md)
 - [CVE-2026-137920: Stored XSS Flaw in Full Width Banner Slider Wp WordPress Plugin](high/cve-2026-137920-stored-xss-flaw-in-full-width-banner-slider-wp-w-14d714.md)
