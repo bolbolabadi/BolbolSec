@@ -719,6 +719,7 @@
 - [CVE-2026-136524؛ اجرای کد در GRUB2 با وجود فعال بودن Secure Boot](high/cve-2026-136524-grub2-secure-boot-a3d55d.md)
 - [CVE-2026-136546؛ اجرای اسکریپت ذخیره‌شده در افزونه WP-HTML-Compression](high/cve-2026-136546-wp-html-compression-7831b0.md)
 - [CVE-2026-136557؛ بررسی سرریز بافر heap در Windows EAPHost Service](high/cve-2026-136557-heap-windows-eaphost-service-4d520a.md)
+- [CVE-2026-136563؛ ارتقای امتیازات محلی در Microsoft Visual Studio](high/cve-2026-136563-microsoft-visual-studio-ed3b83.md)
 - [CVE-2026-136564؛ خطای use after free در Microsoft Visual Studio با خطر ارتقای امتیازات محلی](high/cve-2026-136564-use-after-free-microsoft-visual-studio-72069b.md)
 - [CVE-2026-136565: اشکال use after free در Microsoft Visual Studio و مسیر ارتقای امتیازات محلی](high/cve-2026-136565-use-after-free-microsoft-visual-studio-9c2126.md)
 - [CVE-2026-136568؛ پیچیدگی الگوریتمی ناکارآمد در ASP.NET Core و خطر انکار سرویس](high/cve-2026-136568-asp-net-core-b691c5.md)
