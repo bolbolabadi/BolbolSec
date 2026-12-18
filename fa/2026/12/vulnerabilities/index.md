@@ -1343,6 +1343,7 @@
 - [CVE-2026-21377؛ خرابی حافظه هنگام رمزگشایی ویدئو در برنامه مورد اعتماد](high/cve-2026-21377-65bd6f.md)
 - [CVE-2026-24230: آسیب‌پذیری deserialization در NVIDIA NeMo Automodel](high/cve-2026-24230-deserialization-nvidia-nemo-automodel-3ea952.md)
 - [CVE-2026-28592؛ دور زدن مجوز در `UriGrantsManagerService.java` و خطر ارتقای امتیازات محلی](high/cve-2026-28592-urigrantsmanagerservice-java-4a2c2a.md)
+- [CVE-2026-28601؛ خطای منطقی اعلان‌ها در google android و خطر ارتقای امتیازات محلی](high/cve-2026-28601-google-android-9e55bc.md)
 - [CVE-2026-28629؛ دور زدن مجوز در Android 17.0 و افزایش سطح دسترسی](high/cve-2026-28629-android-17-0-f94ed7.md)
 - [CVE-2026-28670: بررسی دور زدن مجوز و ارتقای امتیازات محلی](high/cve-2026-28670-fc2046.md)
 - [CVE-2026-45530؛ بررسی دور زدن سطح دسترسی در ParseManifest](high/cve-2026-45530-parsemanifest-6a08ac.md)
