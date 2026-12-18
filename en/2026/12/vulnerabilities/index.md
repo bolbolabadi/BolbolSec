@@ -1469,6 +1469,7 @@ Vulnerabilities
 - [CVE-2026-149098: ButterBase Cross-Tenant Authorization Bypass in control-api Integration Routes](high/cve-2026-149098-butterbase-cross-tenant-authorization-bypass-in--025f3d.md)
 - [CVE-2026-149133: Memory-Lifetime Flaw in Fortinet FortiOS 8.0 Enables Remote Denial of Service](high/cve-2026-149133-memory-lifetime-flaw-in-fortinet-fortios-8-0-ena-9cf242.md)
 - [CVE-2026-149135: Unauthenticated DoS Flaw Hits FortiManager and FortiAnalyzer](high/cve-2026-149135-unauthenticated-dos-flaw-hits-fortimanager-and-f-c19378.md)
+- [CVE-2026-149213: High-Severity CRLF Injection in Webmin and Usermin Enables Unauthenticated Root Command Execution](high/cve-2026-149213-high-severity-crlf-injection-in-webmin-and-userm-11821a.md)
 - [CVE-2026-149415: Improper Authorization in n8n Chroma Vector Store Node Exposes Host Chroma Cloud Account](high/cve-2026-149415-improper-authorization-in-n8n-chroma-vector-stor-67f321.md)
 - [CVE-2026-149451: NocoDB Cross-Tenant Attachment Disclosure and Deletion Vulnerability](high/cve-2026-149451-nocodb-cross-tenant-attachment-disclosure-and-de-0bbdd7.md)
 - [CVE-2026-149463: NocoDB Nested Link Endpoints Can Expose Restricted Data](high/cve-2026-149463-nocodb-nested-link-endpoints-can-expose-restrict-a80c75.md)
