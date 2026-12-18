@@ -981,6 +981,7 @@
 - [آسیب‌پذیری CVE-2026-142450 در Netty؛ انکار سرویس از راه دور با بمباران فریم‌های HTTP/2](high/cve-2026-142450-netty-http-2-eb8aaa.md)
 - [CVE-2026-142596؛ دور زدن sanitizeProjection و افشای فیلد‌های حساس در Mongoose](high/cve-2026-142596-sanitizeprojection-mongoose-932bc1.md)
 - [CVE-2026-142610؛ انکار سرویس در اعتبارسنجی عددی Laravel](high/cve-2026-142610-laravel-fef4e0.md)
+- [CVE-2026-142672؛ آسیب‌پذیری آزادسازی پس از استفاده در Windows NetBIOS](high/cve-2026-142672-windows-netbios-0235a6.md)
 - [CVE-2026-142695؛ دور زدن احراز هویت در Textpattern CMS و ضرورت ارتقا به 4.9.2](high/cve-2026-142695-textpattern-cms-4-9-2-25b554.md)
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [آسیب‌پذیری CVE-2026-142712؛ سرریز بافر هپ در Windows Failover Cluster مایکروسافت](high/cve-2026-142712-windows-failover-cluster-58e0b6.md)
