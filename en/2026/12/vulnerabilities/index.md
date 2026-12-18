@@ -1186,6 +1186,7 @@ Vulnerabilities
 - [CVE-2026-142761: High-Severity SQL Injection Flaw in Microsoft SQL Server Enables Privilege Escalation](high/cve-2026-142761-high-severity-sql-injection-flaw-in-microsoft-sq-4b68b9.md)
 - [CVE-2026-142762: Network-Triggerable Code Execution in Microsoft SQL Server](high/cve-2026-142762-network-triggerable-code-execution-in-microsoft--2138e5.md)
 - [CVE-2026-142763: Improper Input Validation Enables SQL Server Privilege Escalation](high/cve-2026-142763-improper-input-validation-enables-sql-server-pri-6a7375.md)
+- [CVE-2026-142764: SQL Injection Enables Authenticated Privilege Escalation in Microsoft SQL Server](high/cve-2026-142764-sql-injection-enables-authenticated-privilege-es-47ab04.md)
 - [CVE-2026-142780: Simple Donation For Woo Lite Allows Negative-Priced Cart Items](high/cve-2026-142780-simple-donation-for-woo-lite-allows-negative-pri-ea9115.md)
 - [CVE-2026-142801: Linux DRM MSM Use-After-Free in with_vm_locks()](high/cve-2026-142801-linux-drm-msm-use-after-free-in-with-vm-locks-954ee7.md)
 - [CVE-2026-142830: Linux Kernel NTFS $MFT Extension Flaw Causes Use-After-Free](high/cve-2026-142830-linux-kernel-ntfs-mft-extension-flaw-causes-use--62bdeb.md)
