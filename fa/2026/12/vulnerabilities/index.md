@@ -1116,6 +1116,7 @@
 - [CVE-2026-142763؛ ارتقای امتیازات در Microsoft SQL Server با CVSS 8.0](high/cve-2026-142763-microsoft-sql-server-cvss-8-0-af6d14.md)
 - [CVE-2026-142764؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142764-sql-microsoft-sql-server-4bc036.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
+- [CVE-2026-142801؛ اشکال use-after-free در مسیر گرافیکی drm/msm هسته Linux](high/cve-2026-142801-use-after-free-drm-msm-linux-d97c6f.md)
 - [CVE-2026-142830؛ اشاره‌گر کهنه در بازگردانی تخصیص NTFS هسته لینوکس](high/cve-2026-142830-ntfs-d546aa.md)
 - [CVE-2026-142839؛ خطر خرابی حافظه و کرش هسته در درایور hp-wmi لینوکس](high/cve-2026-142839-hp-wmi-cf9700.md)
 - [CVE-2026-142850؛ نوشتن خارج از محدوده در زیرسیستم crypto: nx هسته لینوکس](high/cve-2026-142850-crypto-nx-4b6f87.md)
