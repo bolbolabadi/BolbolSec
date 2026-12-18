@@ -811,6 +811,7 @@
 - [CVE-2026-139124: اجرای دوباره پایان درخواست بلوکی در هسته لینوکس با تغییر پرچم RQF_TIMED_OUT](high/cve-2026-139124-rqf-timed-out-371e60.md)
 - [CVE-2026-139131؛ اشاره به حافظه آزاد‌شده در هسته لینوکس هنگام شکست fork](high/cve-2026-139131-fork-ba7c5d.md)
 - [CVE-2026-139133؛ اشکال use-after-free در مسیر ارسال IPsec هسته لینوکس](high/cve-2026-139133-use-after-free-ipsec-0aeb68.md)
+- [CVE-2026-139144: اشکال چرخه عمر در blk-iolatency هسته Linux](high/cve-2026-139144-blk-iolatency-linux-c4641c.md)
 - [آسیب‌پذیری CVE-2026-139145 در هسته لینوکس؛ خطر استفاده پس از آزادسازی در blk-cgroup](high/cve-2026-139145-blk-cgroup-65b007.md)
 - [CVE-2026-139148؛ رقابت زمانی در blk-cgroup هسته لینوکس](high/cve-2026-139148-blk-cgroup-9920e0.md)
 - [CVE-2026-139149؛ نشت کنترل‌کننده NVMe و اختلال در سرویس هسته لینوکس](high/cve-2026-139149-nvme-dda9aa.md)
