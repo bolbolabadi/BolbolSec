@@ -1111,6 +1111,7 @@
 - [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
 - [CVE-2026-142750؛ ارتقای امتیازات محلی در Microsoft Visual Studio با CVSS 7.0](high/cve-2026-142750-microsoft-visual-studio-cvss-7-0-1deec0.md)
 - [CVE-2026-142751: آسیب‌پذیری Use After Free در Microsoft Visual Studio](high/cve-2026-142751-use-after-free-microsoft-visual-studio-60d37d.md)
+- [CVE-2026-142752 — آسیب‌پذیری Use-After-Free در Microsoft Visual Studio با امکان ارتقای امتیاز به‌صورت محلی](high/cve-2026-142752-use-after-free-microsoft-visual-studio-07ae0c.md)
 - [تحلیل CVE-2026-142753: آسیب‌پذیری use after free در Microsoft Visual Studio](high/cve-2026-142753-use-after-free-microsoft-visual-studio-dd654d.md)
 - [CVE-2026-142754؛ ارتقای امتیازات محلی در Microsoft Visual Studio با استفاده پس از آزادسازی حافظه](high/cve-2026-142754-microsoft-visual-studio-3463a1.md)
 - [CVE-2026-142755؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142755-sql-microsoft-sql-server-f50b86.md)
