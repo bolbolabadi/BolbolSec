@@ -2725,6 +2725,7 @@
 - [CVE-2026-145693: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در Microsoft Exchange Server 2016 و 2019 — بهره‌برداری فعال گزارش شد](critical/cve-2026-145693-microsoft-exchange-server-2016-2019-ff7b12.md)
 - [CVE-2026-145700: آسیب‌پذیری سرریز بافر در Microsoft Intune](critical/cve-2026-145700-microsoft-intune-bfcf77.md)
 - [CVE-2026-145705 (iis2bleed): از کرش http.sys تا اجرای کد از راه دور روی IIS](critical/cve-2026-145705-iis2bleed-http-sys-iis-ac07fa.md)
+- [CVE-2026-145783؛ دور زدن احراز هویت Kerberos در pgAdmin 4](critical/cve-2026-145783-kerberos-pgadmin-4-7ed287.md)
 - [CVE-2026-146629؛ افزونه Nav Menu Manager وردپرس را به ساخت حساب administrator وا می‌دارد](critical/cve-2026-146629-nav-menu-manager-administrator-5aa710.md)
 - [CVE-2026-147030: فرار از sandbox در Firefox و Thunderbird با یک نقص حیاتی در حافظه](critical/cve-2026-147030-sandbox-firefox-thunderbird-e196be.md)
 - [CVE-2026-147065: فرار از سندباکس در Firefox و Thunderbird منتشر شد](critical/cve-2026-147065-firefox-thunderbird-85afa2.md)
