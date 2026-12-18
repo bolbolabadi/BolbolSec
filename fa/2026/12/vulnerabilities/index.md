@@ -1319,6 +1319,7 @@
 - [CVE-2026-144407 — نا‌همخوانی پارسر و مرورگر در پاک‌سازی HTML در Vue I18n و خطر اسکریپت‌نویسی بین‌سایتی در سطح DOM](high/cve-2026-144407-html-vue-i18n-dom-775ab7.md)
 - [CVE-2026-144408: اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Vue I18n هنگام رندر سمت سرور](high/cve-2026-144408-vue-i18n-94647a.md)
 - [CVE-2026-144409: آسیب‌پذیری Prototype Pollution در vue-i18n و خطر آلودگی prototype](high/cve-2026-144409-prototype-pollution-vue-i18n-prototype-9cded0.md)
+- [بای‌پس سی‌است دسترسی ایستیو با یک تغییر کوچک در حروف متد — CVE-2026-144419](high/cve-2026-144419-0b7e8a.md)
 - [CVE-2026-144420 در Istio: crash-loop شدن istiod با ServiceEntry متعارض](high/cve-2026-144420-istio-crash-loop-istiod-serviceentry-a4a725.md)
 - [CVE-2026-144450؛ اجرای کد از راه دور با بارگذاری فایل کش مخرب در galpy](high/cve-2026-144450-galpy-c9bf65.md)
 - [CVE-2026-144458؛ سرریز بافر heap در بازگشایی فایل‌های چندبلوکی CERN ROOT](high/cve-2026-144458-heap-cern-root-49be74.md)
