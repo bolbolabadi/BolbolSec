@@ -2727,6 +2727,7 @@ Vulnerabilities
 - [CVE-2026-100051: Critical Out-of-Bounds Read in Linux Kernel RDS Handshake Processing](critical/cve-2026-100051-critical-out-of-bounds-read-in-linux-kernel-rds--516776.md)
 - [CVE-2026-100100: Critical Authentication Bypass in Linux Kernel NVMe over Fabrics Allows Unauthenticated Namespace Access](critical/cve-2026-100100-critical-authentication-bypass-in-linux-kernel-n-34f68f.md)
 - [CVE-2026-100284: Unauthenticated Root Command Injection in Western Digital My Cloud OS 3](critical/cve-2026-100284-unauthenticated-root-command-injection-in-wester-7e0b14.md)
+- [CVE-2026-103947: Nessus Plugin Archive Integrity Gap Opens a Code-Delivery Path Before 10.12.5](critical/cve-2026-103947-nessus-plugin-archive-integrity-gap-opens-a-code-d276d0.md)
 - [CVE-2026-104071: Unauthenticated File Inclusion in the ACS Plugin for SPIP Enables Arbitrary Code Execution](critical/cve-2026-104071-unauthenticated-file-inclusion-in-the-acs-plugin-3d9e54.md)
 - [CVE-2026-107439: Path Traversal Vulnerability Disclosed in Hitachi JP1/Integrated Management Managers](critical/cve-2026-107439-path-traversal-vulnerability-disclosed-in-hitach-eac58c.md)
 - [CVE-2026-108044: Critical VPN Client Routing Service Flaw Enables Unauthenticated Traffic Redirection on Windows](critical/cve-2026-108044-critical-vpn-client-routing-service-flaw-enables-2d2958.md)
