@@ -534,6 +534,7 @@ Vulnerabilities
 - [CVE-2026-130219: Remote Code Execution Risk in Microsoft Office Excel](high/cve-2026-130219-remote-code-execution-risk-in-microsoft-office-e-a95a4c.md)
 - [CVE-2026-130220: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-130220-heap-based-buffer-overflow-in-microsoft-office-e-156bd5.md)
 - [CVE-2026-130222: Microsoft Office Word Use-After-Free Vulnerability Enables Remote Code Execution](high/cve-2026-130222-microsoft-office-word-use-after-free-vulnerabili-ad3a71.md)
+- [CVE-2026-130223: Incorrect Privilege Assignment in Azure DevOps Server Rated 8.8 High](high/cve-2026-130223-incorrect-privilege-assignment-in-azure-devops-s-15b2ab.md)
 - [CVE-2026-130224: Heap Overflow in Microsoft Office Excel Enables Local Code Execution](high/cve-2026-130224-heap-overflow-in-microsoft-office-excel-enables--1d6ce4.md)
 - [CVE-2026-130225: Heap Buffer Overflow in Microsoft Office Word Poses High Risk](high/cve-2026-130225-heap-buffer-overflow-in-microsoft-office-word-po-6b5b30.md)
 - [CVE-2026-130227: High-Severity Heap Overflow Enables Remote Code Execution in Microsoft Office Word](high/cve-2026-130227-high-severity-heap-overflow-enables-remote-code--448cdb.md)
