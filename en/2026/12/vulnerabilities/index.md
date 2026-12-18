@@ -1237,6 +1237,7 @@ Vulnerabilities
 - [CVE-2026-145318: Local Privilege Escalation via Heap Overflow in Internet Explorer](high/cve-2026-145318-local-privilege-escalation-via-heap-overflow-in--c454c8.md)
 - [CVE-2026-145320: Local Privilege Escalation via Untrusted Pointer Dereference in Windows Portable Device MTP Driver](high/cve-2026-145320-local-privilege-escalation-via-untrusted-pointer-b83837.md)
 - [CVE-2026-145323: Remote Code Execution Vulnerability in Windows Redirected Drive Buffering](high/cve-2026-145323-remote-code-execution-vulnerability-in-windows-r-3173f7.md)
+- [CVE-2026-145324: Use-After-Free in Microsoft Windows Remote POS Driver Enables Adjacent-Network Code Execution](high/cve-2026-145324-use-after-free-in-microsoft-windows-remote-pos-d-e0080b.md)
 - [CVE-2026-145325: Use-After-Free in Windows LLTD Protocol Enables Local Privilege Escalation](high/cve-2026-145325-use-after-free-in-windows-lltd-protocol-enables--926d46.md)
 - [CVE-2026-145326: Improper Authorization in Windows Error Reporting Enables Local Privilege Escalation](high/cve-2026-145326-improper-authorization-in-windows-error-reportin-439490.md)
 - [CVE-2026-145330: Local Privilege Escalation in Microsoft Windows Hyper-V](high/cve-2026-145330-local-privilege-escalation-in-microsoft-windows--4a381f.md)
