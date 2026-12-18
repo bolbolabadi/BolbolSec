@@ -1058,6 +1058,7 @@ Vulnerabilities
 - [CVE-2026-142658: High-Scored PowerShell Input Validation Flaw Claims Network Code Execution — But the Public Record Is Thin](high/cve-2026-142658-high-scored-powershell-input-validation-flaw-cla-bc5d73.md)
 - [CVE-2026-142662: Race Condition in Windows MIDI Service Module Enables Local Privilege Escalation](high/cve-2026-142662-race-condition-in-windows-midi-service-module-en-2e66e1.md)
 - [CVE-2026-142664: Local Privilege Escalation via Use-After-Free in Windows Overlay Filter](high/cve-2026-142664-local-privilege-escalation-via-use-after-free-in-21d68e.md)
+- [CVE-2026-142671: Windows UDFS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142671-windows-udfs-use-after-free-enables-local-privil-cf4420.md)
 - [CVE-2026-142672: Use-After-Free in Windows NetBIOS Enables Local Privilege Escalation](high/cve-2026-142672-use-after-free-in-windows-netbios-enables-local--998cf2.md)
 - [CVE-2026-142674: Microsoft App-V Link-Following Privilege Escalation](high/cve-2026-142674-microsoft-app-v-link-following-privilege-escalat-55693b.md)
 - [CVE-2026-142675: Windows Kernel Use-After-Free Enables Local Privilege Escalation](high/cve-2026-142675-windows-kernel-use-after-free-enables-local-priv-3ce8b6.md)
