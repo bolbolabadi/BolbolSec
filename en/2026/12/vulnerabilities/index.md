@@ -922,6 +922,7 @@ Vulnerabilities
 - [CVE-2026-141311: Path Traversal Write in Zr.Admin.NET Lets Any Authenticated User Place Files Anywhere the Process Can Write](high/cve-2026-141311-path-traversal-write-in-zr-admin-net-lets-any-au-3ede08.md)
 - [CVE-2026-141336: Stored XSS in PHP Censor Webhook Endpoint Threatens Administrator Sessions](high/cve-2026-141336-stored-xss-in-php-censor-webhook-endpoint-threat-5e28d6.md)
 - [CVE-2026-141340: dRep OS Command Injection via Crafted Genome File Names in ANImf](high/cve-2026-141340-drep-os-command-injection-via-crafted-genome-fil-5e7c76.md)
+- [CVE-2026-141347: MongoDB Java Driver Deserialization Flaw Enables Class-Path-Dependent Exploitation](high/cve-2026-141347-mongodb-java-driver-deserialization-flaw-enables-8b5586.md)
 - [CVE-2026-141382: Incomplete Exim Fix Leaves Root-Running MTA Exposed to Heap Out-of-Bounds Write](high/cve-2026-141382-incomplete-exim-fix-leaves-root-running-mta-expo-54b554.md)
 - [CVE-2026-141428: Stored DOM-Based XSS in Essential Real Estate WordPress Plugin via property_map_address Parameter](high/cve-2026-141428-stored-dom-based-xss-in-essential-real-estate-wo-695257.md)
 - [CVE-2026-141565: Double-Free Flaw in Visual Studio Opens a Local Privilege Escalation Path](high/cve-2026-141565-double-free-flaw-in-visual-studio-opens-a-local--0ab63f.md)
