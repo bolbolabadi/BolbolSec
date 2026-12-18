@@ -776,6 +776,7 @@
 - [CVE-2026-139922: آسیب‌پذیری Use After Free در Microsoft QUIC با پیامد اجرای کد از راه دور](high/cve-2026-139922-use-after-free-microsoft-quic-a5ef40.md)
 - [CVE-2026-139924؛ سرریز بافر هیپ در Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-139924-visual-studio-8aa3c8.md)
 - [CVE-2026-139925؛ بررسی سرریز بافر پشته در Visual Studio و پیامد اجرای کد از راه دور](high/cve-2026-139925-visual-studio-154266.md)
+- [CVE-2026-139926؛ ارتقای محلی امتیازات در Visual Studio با سرریز بافر](high/cve-2026-139926-visual-studio-dab43d.md)
 - [CVE-2026-139927؛ ارتقای سطح دسترسی محلی در Visual Studio](high/cve-2026-139927-visual-studio-42f344.md)
 - [CVE-2026-139929؛ تزریق دستور سیستم‌عامل در Visual Studio Code با امکان اجرای کد محلی](high/cve-2026-139929-visual-studio-code-5f7b85.md)
 - [CVE-2026-139930؛ دور زدن محلی ویژگی امنیتی در Visual Studio Code](high/cve-2026-139930-visual-studio-code-3b710e.md)
