@@ -1768,6 +1768,7 @@ Vulnerabilities
 - [CVE-2026-99904: Linux Ceph Client Longname Buffer Overflow in ceph_fname_to_usr()](high/cve-2026-99904-linux-ceph-client-longname-buffer-overflow-in-cep-3aa2c4.md)
 - [CVE-2026-99932: Linux UFS Abort Path Can Complete a SCSI Command Twice](high/cve-2026-99932-linux-ufs-abort-path-can-complete-a-scsi-command--e6f6e6.md)
 - [CVE-2026-99935: Integer Wraparound in Linux Kernel libiscsi_tcp Enables Remote Kernel Crash via Malicious R2T PDU](high/cve-2026-99935-integer-wraparound-in-linux-kernel-libiscsi-tcp-e-32b003.md)
+- [CVE-2026-99950: Linux Kernel Race Condition Can Corrupt `ucounts` Lifetime Tracking](high/cve-2026-99950-linux-kernel-race-condition-can-corrupt-ucounts-l-56e7ca.md)
 - [CVE-2026-99958: Linux PPPoE Session Cleanup Flaw Enables Local Denial of Service](high/cve-2026-99958-linux-pppoe-session-cleanup-flaw-enables-local-de-5a4045.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
 - [CVE-2026-99982: GPU Reset Race in AMD KFD Driver Allows Stale-Translation Use-After-Free on MI300X](high/cve-2026-99982-gpu-reset-race-in-amd-kfd-driver-allows-stale-tra-67bc41.md)
