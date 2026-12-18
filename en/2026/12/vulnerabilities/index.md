@@ -664,6 +664,7 @@ Vulnerabilities
 - [CVE-2026-132828: Apache Camel Vertx HTTP Producer May Send HTTPS Traffic in Cleartext](high/cve-2026-132828-apache-camel-vertx-http-producer-may-send-https--e2793a.md)
 - [CVE-2026-132829: Apache Camel FTPS Certificate Validation Flaw Enables Server Impersonation](high/cve-2026-132829-apache-camel-ftps-certificate-validation-flaw-en-cc6c64.md)
 - [CVE-2026-132875: Stored XSS in Adobe Experience Manager Forms JEE Enables Cross-Privilege Abuse](high/cve-2026-132875-stored-xss-in-adobe-experience-manager-forms-jee-f0e558.md)
+- [CVE-2026-132876: Crafted File Opens the Door to Code Execution in Adobe Dreamweaver Desktop 21.8.2](high/cve-2026-132876-crafted-file-opens-the-door-to-code-execution-in-5e8c26.md)
 - [CVE-2026-133005: Unsafe Deserialization in Apache Camel Redis Aggregation Repository](high/cve-2026-133005-unsafe-deserialization-in-apache-camel-redis-agg-a80483.md)
 - [CVE-2026-133279: Unauthenticated Information Disclosure in Microsoft Skype for Business (CVSS 7.5)](high/cve-2026-133279-unauthenticated-information-disclosure-in-micros-bf6bc4.md)
 - [CVE-2026-133280: Skype for Business Deserialization Flaw Enables Network-Based Code Execution](high/cve-2026-133280-skype-for-business-deserialization-flaw-enables--8b523c.md)
