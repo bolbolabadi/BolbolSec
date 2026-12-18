@@ -1380,6 +1380,7 @@ Vulnerabilities
 - [CVE-2026-144370: Windows Hyper-V Race Condition Enables Local Code Execution](high/cve-2026-144370-windows-hyper-v-race-condition-enables-local-cod-f06da5.md)
 - [CVE-2026-144372: High-Severity Use-After-Free in Windows Hyper-V](high/cve-2026-144372-high-severity-use-after-free-in-windows-hyper-v-5f7acb.md)
 - [CVE-2026-144377: Local Privilege Escalation via Heap Overflow in Microsoft UxTheme Library](high/cve-2026-144377-local-privilege-escalation-via-heap-overflow-in--f64f94.md)
+- [CVE-2026-144378: Untrusted Search Path in Windows PowerShell Enables Local Privilege Escalation](high/cve-2026-144378-untrusted-search-path-in-windows-powershell-enab-95489c.md)
 - [CVE-2026-144407: Vue I18n Sanitizer Bypass Enables DOM XSS](high/cve-2026-144407-vue-i18n-sanitizer-bypass-enables-dom-xss-e8f5f3.md)
 - [CVE-2026-144408: Stored XSS via Incomplete HTML Attributes in Vue I18n's sanitizeTranslatedHtml()](high/cve-2026-144408-stored-xss-via-incomplete-html-attributes-in-vue-17cb45.md)
 - [CVE-2026-144409: Prototype Pollution Risk in intlify vue-i18n Locale APIs](high/cve-2026-144409-prototype-pollution-risk-in-intlify-vue-i18n-loc-c47167.md)
