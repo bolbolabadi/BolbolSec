@@ -817,6 +817,7 @@ Vulnerabilities
 - [CVE-2026-138707: Missing Authorization in JoomHelpdesk Huru Importer](high/cve-2026-138707-missing-authorization-in-joomhelpdesk-huru-impor-5db7fd.md)
 - [CVE-2026-138724 Enables Local Privilege Escalation in WatchGuard Endpoint Security](high/cve-2026-138724-enables-local-privilege-escalation-in-watchguard-a46079.md)
 - [CVE-2026-138813: Linux Kernel nvmet Memory Leak Enables Denial of Service via Out-of-Range NVMe Requests](high/cve-2026-138813-linux-kernel-nvmet-memory-leak-enables-denial-of-0657c5.md)
+- [CVE-2026-138814: Linux Kernel NVMe Authentication Bypass Enables Bidirectional DH-HMAC-CHAP Downgrade](high/cve-2026-138814-linux-kernel-nvme-authentication-bypass-enables--acce1f.md)
 - [CVE-2026-138821: Linux sh_mobile_lcdc NULL Pointer Dereference Can Disrupt Framebuffer Devices](high/cve-2026-138821-linux-sh-mobile-lcdc-null-pointer-dereference-ca-7a4f3e.md)
 - [CVE-2026-138839: Seccomp BPF Silently Bypassed on Linux m68k ColdFire and 68000 Builds](high/cve-2026-138839-seccomp-bpf-silently-bypassed-on-linux-m68k-cold-23978f.md)
 - [CVE-2026-138849: Unsafe Userspace Memory Lifecycle in Linux Kernel fastrpc Audio PD](high/cve-2026-138849-unsafe-userspace-memory-lifecycle-in-linux-kerne-d8b548.md)
