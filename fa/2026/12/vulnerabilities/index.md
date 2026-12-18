@@ -1289,6 +1289,7 @@
 - [CVE-2026-146837؛ بارگذاری کاتالوگ پیام از مسیر دلخواه در GNU C Library](high/cve-2026-146837-gnu-c-library-f0cb61.md)
 - [CVE-2026-146838؛ سرریز بافر در GNU C Library هنگام تبدیل کاراکتر CP1255](high/cve-2026-146838-gnu-c-library-cp1255-055432.md)
 - [CVE-2026-147027؛ آسیب‌پذیری Use-after-free در مؤلفه SVG مرورگر‌های موزیلا](high/cve-2026-147027-use-after-free-svg-44e602.md)
+- [CVE-2026-147032: آسیب‌پذیری Use-after-free در مؤلفه SVG فایرفاکس و تاندربرد](high/cve-2026-147032-use-after-free-svg-a4d6cb.md)
 - [CVE-2026-147033: آسیب‌پذیری use-after-free در موتور JavaScript محصولات Mozilla](high/cve-2026-147033-use-after-free-javascript-mozilla-222ecc.md)
 - [CVE-2026-147036؛ آسیب‌پذیری use-after-free در پردازش CSS مرورگر Firefox و Thunderbird](high/cve-2026-147036-use-after-free-css-firefox-thunderbird-2a13d4.md)
 - [CVE-2026-147038: آسیب‌پذیری use-after-free در Layout فایرفاکس و تاندربرد](high/cve-2026-147038-use-after-free-layout-6e6410.md)
