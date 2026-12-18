@@ -45,6 +45,7 @@ Vulnerabilities
 - [CVE-2026-111586: TeamViewer Linux File Transfer Path Traversal Escapes Selected Directory](high/cve-2026-111586-teamviewer-linux-file-transfer-path-traversal-es-002bf2.md)
 - [CVE-2026-112194: XML External Entity Resolution Remains Possible in Apache Camel Smooks](high/cve-2026-112194-xml-external-entity-resolution-remains-possible--79e047.md)
 - [CVE-2026-112253: Apache Camel XSLT Saxon XXE Vulnerability](high/cve-2026-112253-apache-camel-xslt-saxon-xxe-vulnerability-ba736c.md)
+- [CVE-2026-113959: High-Severity Out-of-Bounds Write in iOS, iPadOS, and macOS](high/cve-2026-113959-high-severity-out-of-bounds-write-in-ios-ipados--5c507d.md)
 - [CVE-2026-113962: High-Severity Out-of-Bounds Write in Apple Web Rendering Fixed Across iOS, iPadOS, macOS and visionOS 27.3](high/cve-2026-113962-high-severity-out-of-bounds-write-in-apple-web-r-26bc15.md)
 - [CVE-2026-113990: High-Severity File-Based Arbitrary Code Execution in Apple macOS Patched via Improved Access Restrictions](high/cve-2026-113990-high-severity-file-based-arbitrary-code-executio-dc1618.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
