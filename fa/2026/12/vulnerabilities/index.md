@@ -1296,6 +1296,7 @@
 - [آسیب‌پذیری CVE-2026-145327 در سرویس Windows Fax and Scan مایکروسافت؛ خواندن خارج از محدوده و افشای اطلاعات](high/cve-2026-145327-windows-fax-and-scan-11e828.md)
 - [CVE-2026-145328؛ بررسی سرریز بافر در Windows Secure Kernel Mode](high/cve-2026-145328-windows-secure-kernel-mode-480efd.md)
 - [CVE-2026-145331؛ سرریز بافر در Windows exFAT File System و خطر ارتقای امتیازات](high/cve-2026-145331-windows-exfat-file-system-3a0b7f.md)
+- [CVE-2026-145335؛ خطای integer overflow در Microsoft Remote Desktop Client با امکان اجرای کد از راه دور](high/cve-2026-145335-integer-overflow-microsoft-remote-desktop-client-00af76.md)
 - [CVE-2026-145347 در repmgr؛ تزریق فرمان سیستم‌عامل هنگام کلون و عضویت مجدد](high/cve-2026-145347-repmgr-a132ce.md)
 - [CVE-2026-145360؛ وقتی حالت Hub در bb-browser محافظت نمی‌شود](high/cve-2026-145360-hub-bb-browser-529380.md)
 - [CVE-2026-145364 در Istio؛ احتمال عبور ترافیک plaintext از مسیر‌های mTLS](high/cve-2026-145364-istio-plaintext-mtls-e492b3.md)
