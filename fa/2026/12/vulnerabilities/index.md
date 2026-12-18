@@ -2550,6 +2550,7 @@
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
 - [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
+- [CVE-2026-120164: نقص سطح‌بندی دسترسی در SAP Kyma API Gateway](critical/cve-2026-120164-sap-kyma-api-gateway-0c4bff.md)
 - [CVE-2026-120171؛ دسترسی ناخواسته به SAP Commerce Cloud با شدت بحرانی](critical/cve-2026-120171-sap-commerce-cloud-b62c76.md)
 - [CVE-2026-120172؛ خطر توقف indexserver و افشای داده در SAP HANA](critical/cve-2026-120172-indexserver-sap-hana-3c407c.md)
 - [CVE-2026-120353؛ اجرای کد از راه دور در دکوراتور‌های TaskFlow اپاچه ایرفلو](critical/cve-2026-120353-taskflow-0a9646.md)
