@@ -1668,6 +1668,7 @@
 - [CVE-2026-81143؛ نقص احراز هویت در Dell Secure Connect Gateway Virtual Edition](high/cve-2026-81143-dell-secure-connect-gateway-virtual-edition-e8ff7c.md)
 - [CVE-2026-81965: آسیب‌پذیری Use After Free در سرویس مدیریت ذخیره‌سازی ویندوز](high/cve-2026-81965-use-after-free-9c0853.md)
 - [CVE-2026-81966: ریس کاندیشن در سرویس ذخیره‌سازی ویندوز و مسیر ارتقای امتیازات محلی](high/cve-2026-81966-5aae1a.md)
+- [CVE-2026-81967؛ سرریز بافر در سرویس Windows Standards-Based Storage Management و ارتقای محلی امتیازات](high/cve-2026-81967-windows-standards-based-storage-management-a3bc44.md)
 - [CVE-2026-81968: نقص Use After Free در سرویس مدیریت ذخیره‌سازی ویندوز](high/cve-2026-81968-use-after-free-314028.md)
 - [CVE-2026-81970؛ آسیب‌پذیری use after free در Microsoft Windows Maps با امکان ارتقای امتیازات محلی](high/cve-2026-81970-use-after-free-microsoft-windows-maps-a16bee.md)
 - [CVE-2026-82687؛ پیام MMS می‌تواند موتور تحلیل ترافیک را از کار بیندازد](high/cve-2026-82687-mms-4b9b15.md)
