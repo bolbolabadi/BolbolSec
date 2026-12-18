@@ -95,6 +95,7 @@ Vulnerabilities
 - [CVE-2026-121325: Adobe Illustrator Out-of-Bounds Write Enables Malicious File Code Execution](high/cve-2026-121325-adobe-illustrator-out-of-bounds-write-enables-ma-168ec6.md)
 - [CVE-2026-121327: Adobe Illustrator Double-Free Vulnerability Enables User-Level Code Execution](high/cve-2026-121327-adobe-illustrator-double-free-vulnerability-enab-370c62.md)
 - [CVE-2026-121331: Adobe Illustrator Out-of-Bounds Write Enables User-Context Code Execution](high/cve-2026-121331-adobe-illustrator-out-of-bounds-write-enables-us-e9d169.md)
+- [CVE-2026-121788: OS Command Injection in Hitachi JP1/Integrated Management Manager Rated CVSS 8.2](high/cve-2026-121788-os-command-injection-in-hitachi-jp1-integrated-m-736e98.md)
 - [CVE-2026-121807: Phoenix Socket Transports Permit Unauthenticated Memory Exhaustion](high/cve-2026-121807-phoenix-socket-transports-permit-unauthenticated-0b8aca.md)
 - [CVE-2026-121834 Enables Local Command Execution in IBM AIX and VIOS](high/cve-2026-121834-enables-local-command-execution-in-ibm-aix-and-v-47d079.md)
 - [CVE-2026-121883: Apache Camel Netty ObjectDecoder Flaw Enables Exchange-State Tampering](high/cve-2026-121883-apache-camel-netty-objectdecoder-flaw-enables-ex-8d3d2c.md)
