@@ -342,6 +342,7 @@ Vulnerabilities
 - [CVE-2026-125687: Local Privilege Escalation in TeamViewer Full Client and Host](high/cve-2026-125687-local-privilege-escalation-in-teamviewer-full-cl-4f8e35.md)
 - [CVE-2026-125688: TeamViewer Linux Heap Corruption Flaw Could Enable Code Execution](high/cve-2026-125688-teamviewer-linux-heap-corruption-flaw-could-enab-b92058.md)
 - [CVE-2026-125689: High-Severity Out-of-Bounds Write in TeamViewer Full Client](high/cve-2026-125689-high-severity-out-of-bounds-write-in-teamviewer--a9cc96.md)
+- [CVE-2026-125736: Default Credential Exposes ManageEngine Applications Manager to Denial-of-Service](high/cve-2026-125736-default-credential-exposes-manageengine-applicat-8a7a0c.md)
 - [CVE-2026-125940: Use-After-Free in Valkey's RDB Hash Loader Enables Cross-ACL Heap Exploitation](high/cve-2026-125940-use-after-free-in-valkey-s-rdb-hash-loader-enabl-fbb1bf.md)
 - [CVE-2026-125941: Heap Overflow in Valkey's FUNCTION RESTORE Path Enables Cross-ACL Key Tampering and Server Crash](high/cve-2026-125941-heap-overflow-in-valkey-s-function-restore-path--2f8d99.md)
 - [CVE-2026-125944: Valkey Sentinel Trust Flaw Exposes Primary Passwords in Plaintext](high/cve-2026-125944-valkey-sentinel-trust-flaw-exposes-primary-passw-3c5e43.md)
