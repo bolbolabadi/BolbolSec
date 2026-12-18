@@ -1251,6 +1251,7 @@ Vulnerabilities
 - [CVE-2026-145325: Use-After-Free in Windows LLTD Protocol Enables Local Privilege Escalation](high/cve-2026-145325-use-after-free-in-windows-lltd-protocol-enables--926d46.md)
 - [CVE-2026-145326: Improper Authorization in Windows Error Reporting Enables Local Privilege Escalation](high/cve-2026-145326-improper-authorization-in-windows-error-reportin-439490.md)
 - [CVE-2026-145330: Local Privilege Escalation in Microsoft Windows Hyper-V](high/cve-2026-145330-local-privilege-escalation-in-microsoft-windows--4a381f.md)
+- [CVE-2026-145331: Windows exFAT Heap Overflow Enables Local Privilege Escalation](high/cve-2026-145331-windows-exfat-heap-overflow-enables-local-privil-e4d319.md)
 - [CVE-2026-145335: Microsoft Remote Desktop Client Integer Overflow Enables Remote Code Execution](high/cve-2026-145335-microsoft-remote-desktop-client-integer-overflow-5ff996.md)
 - [CVE-2026-145347: OS Command Injection in repmgr 4.0.0–5.5.1](high/cve-2026-145347-os-command-injection-in-repmgr-4-0-0-5-5-1-dd6e2e.md)
 - [CVE-2026-145360: bb-browser Hub Mode Exposes Unauthenticated Browser Control](high/cve-2026-145360-bb-browser-hub-mode-exposes-unauthenticated-brow-b72b7f.md)
