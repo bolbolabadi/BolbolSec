@@ -977,6 +977,7 @@
 - [CVE-2026-142150؛ تزریق SQL در CodeIgniter4 پیش از نسخه 4.7.6](high/cve-2026-142150-sql-codeigniter4-4-7-6-4827dd.md)
 - [CVE-2026-142153؛ خطر تزریق کد در CodeIgniter4 پیش از نسخه ۴.۷.۵](high/cve-2026-142153-codeigniter4-8a87e8.md)
 - [CVE-2026-142184؛ خطر انکار سرویس در Formidable با پردازش هدر‌های multipart](high/cve-2026-142184-formidable-multipart-a975ae.md)
+- [CVE-2026-142190؛ تزریق SQL در متد enu() کتابخانه Knex](high/cve-2026-142190-sql-enu-knex-4f154a.md)
 - [CVE-2026-142198؛ خطر خرابی سرویس در NCalc پیش از نسخه 7.6.0](high/cve-2026-142198-ncalc-7-6-0-ebd1c0.md)
 - [CVE-2026-142202؛ افشای و حذف فایل در PHPOffice PHPWord](high/cve-2026-142202-phpoffice-phpword-153004.md)
 - [CVE-2026-142320؛ حذف و دسترسی غیرمجاز به فایل‌ها در Palmr](high/cve-2026-142320-palmr-7263cf.md)
