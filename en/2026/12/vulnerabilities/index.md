@@ -1393,6 +1393,7 @@ Vulnerabilities
 - [CVE-2026-147109: Mozilla Firefox and Thunderbird Audio/Video Use-After-Free](high/cve-2026-147109-mozilla-firefox-and-thunderbird-audio-video-use--5b8119.md)
 - [CVE-2026-147118: Use-After-Free in Mozilla's CSS Engine Fixed Across Firefox and Thunderbird](high/cve-2026-147118-use-after-free-in-mozilla-s-css-engine-fixed-acr-dcd87c.md)
 - [CVE-2026-147137: Privilege Escalation in Mozilla Firefox and Thunderbird Request Handling](high/cve-2026-147137-privilege-escalation-in-mozilla-firefox-and-thun-132bc5.md)
+- [CVE-2026-147139: Mozilla Machine Learning Component Privilege Escalation](high/cve-2026-147139-mozilla-machine-learning-component-privilege-esc-7278bb.md)
 - [CVE-2026-147269: Uncontrolled Resource Consumption in InternLM LMDeploy via Image Size Limit Bypass](high/cve-2026-147269-uncontrolled-resource-consumption-in-internlm-lm-3dcc0a.md)
 - [CVE-2026-147279: Atom Custom Components API Authorization Bypass Exposes User Content](high/cve-2026-147279-atom-custom-components-api-authorization-bypass--187425.md)
 - [CVE-2026-147320: Stored XSS in Xylus Themes WP Event Aggregator](high/cve-2026-147320-stored-xss-in-xylus-themes-wp-event-aggregator-85ba32.md)
