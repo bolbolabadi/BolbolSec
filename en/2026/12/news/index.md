@@ -258,6 +258,7 @@ News
 - [CVE-2026-88713: SSRF in vexa.ai Vexa Exposes Deployment-Internal Hosts Below 0.12.27](low/cve-2026-88713-ssrf-in-vexa-ai-vexa-exposes-deployment-internal--a48bae.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
+- [MetLife Discloses Security Event Affecting U.S. Group Benefits Portals](low/metlife-discloses-security-event-affecting-u-s-group-benefits-po-dbf44d.md)
 - [Sweden’s ChatGPT and Claude Block Targets Shadow AI, Not the Models](low/sweden-s-chatgpt-and-claude-block-targets-shadow-ai-not-the-mode-e6bd6f.md)
 
 ## Informational
