@@ -30,6 +30,7 @@ Vulnerabilities
 - [CVE-2026-103566: Windows Hyper-V Stack Overflow Enables Local Privilege Escalation](high/cve-2026-103566-windows-hyper-v-stack-overflow-enables-local-pri-6ab4f7.md)
 - [CVE-2026-104156: Android Bluetooth Bonding Can Bypass User Consent](high/cve-2026-104156-android-bluetooth-bonding-can-bypass-user-consen-977c9a.md)
 - [CVE-2026-105519: Unauthenticated Remote Code Execution Flaw in Microsoft IIS via Path-Equivalence Error](high/cve-2026-105519-unauthenticated-remote-code-execution-flaw-in-mi-93af3a.md)
+- [CVE-2026-105555: Integer Underflow in Windows Maps Opens a Local Privilege-Escalation Path](high/cve-2026-105555-integer-underflow-in-windows-maps-opens-a-local--dce32e.md)
 - [CVE-2026-105730: Local Privilege Escalation Vulnerability in Windows Subsystem for Linux](high/cve-2026-105730-local-privilege-escalation-vulnerability-in-wind-7bac9e.md)
 - [CVE-2026-106473: Server-Side Request Forgery in Azure Data Explorer Plugin Exposes Access Tokens](high/cve-2026-106473-server-side-request-forgery-in-azure-data-explor-c900da.md)
 - [CVE-2026-106474: OpenSearch Plugin Resource Proxy Permits Unauthorized OpenSearch Requests](high/cve-2026-106474-opensearch-plugin-resource-proxy-permits-unautho-50b35c.md)
