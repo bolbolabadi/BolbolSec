@@ -65,6 +65,7 @@ Vulnerabilities
 - [CVE-2026-113962: High-Severity Out-of-Bounds Write in Apple Web Rendering Fixed Across iOS, iPadOS, macOS and visionOS 27.3](high/cve-2026-113962-high-severity-out-of-bounds-write-in-apple-web-r-26bc15.md)
 - [CVE-2026-113973: Out-of-Bounds Write in Apple 3D Model Processing](high/cve-2026-113973-out-of-bounds-write-in-apple-3d-model-processing-f31a11.md)
 - [CVE-2026-113990: High-Severity File-Based Arbitrary Code Execution in Apple macOS Patched via Improved Access Restrictions](high/cve-2026-113990-high-severity-file-based-arbitrary-code-executio-dc1618.md)
+- [CVE-2026-113992: Injection Flaw in macOS File Processing Patched in Golden Gate 27.3, Sequoia 15.8.4 and Tahoe 26.7.4](high/cve-2026-113992-injection-flaw-in-macos-file-processing-patched--b7769f.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-114759: Local Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Hitachi Advanced Data Binder](high/cve-2026-114759-local-out-of-bounds-write-flaw-affects-hitachi-a-f3ce8b.md)
 - [CVE-2026-115278: Apache Camel Vert.x Components Can Bypass Custom TLS Trust Policies](high/cve-2026-115278-apache-camel-vert-x-components-can-bypass-custom-4a2f68.md)
