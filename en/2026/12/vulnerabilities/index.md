@@ -886,6 +886,7 @@ Vulnerabilities
 - [CVE-2026-139585: Linux Kernel Iris Driver Use-After-Free Exposes Race-Condition Risk](high/cve-2026-139585-linux-kernel-iris-driver-use-after-free-exposes--77b169.md)
 - [CVE-2026-139589: Linux bnxt_re RDMA Bitmap Flaw Causes Out-of-Bounds Heap Access](high/cve-2026-139589-linux-bnxt-re-rdma-bitmap-flaw-causes-out-of-bou-737b03.md)
 - [CVE-2026-139598: Linux Kernel RDMA/hns Completion Queue Buffer Pinning Flaw](high/cve-2026-139598-linux-kernel-rdma-hns-completion-queue-buffer-pi-a7a945.md)
+- [CVE-2026-139610: Linux Kernel HFS/HFS+ B-Tree Teardown Race Enables Use-After-Free](high/cve-2026-139610-linux-kernel-hfs-hfs-b-tree-teardown-race-enable-aa0e2f.md)
 - [CVE-2026-139623: Linux eBPF Verifier Misadjusts Copied Relative Instructions](high/cve-2026-139623-linux-ebpf-verifier-misadjusts-copied-relative-i-7c7e8c.md)
 - [CVE-2026-139630: Linux Kernel accel/amdxdna Use-After-Free Exposes a Local Kernel Attack Surface](high/cve-2026-139630-linux-kernel-accel-amdxdna-use-after-free-expose-ead657.md)
 - [CVE-2026-139657: Linux Kernel GUP/PIN Reference-Count Asymmetry Enables Use-After-Free on NOMMU Builds](high/cve-2026-139657-linux-kernel-gup-pin-reference-count-asymmetry-e-fe2dc3.md)
