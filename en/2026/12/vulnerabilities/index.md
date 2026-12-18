@@ -1535,6 +1535,7 @@ Vulnerabilities
 - [CVE-2026-149956: Single-Packet DoS in aiortc decode_params() Stalls asyncio for Every WebRTC Connection](high/cve-2026-149956-single-packet-dos-in-aiortc-decode-params-stalls-2965ea.md)
 - [CVE-2026-149960: Cross-Tenant Account Takeover via Authorizer SCIM PATCH Endpoint](high/cve-2026-149960-cross-tenant-account-takeover-via-authorizer-sci-a5030e.md)
 - [CVE-2026-150135: Unauthenticated Remote Crash in Sudo sudo_logsrvd](high/cve-2026-150135-unauthenticated-remote-crash-in-sudo-sudo-logsrv-bc07a3.md)
+- [CVE-2026-150139: Integer Overflow in GStreamer's IIR Equalizer Plugins Enables Out-of-Bounds Write](high/cve-2026-150139-integer-overflow-in-gstreamer-s-iir-equalizer-pl-0474fc.md)
 - [CVE-2026-150287: Public Exploit Targets RTSP Denial of Service in Imou LC-TA4D](high/cve-2026-150287-public-exploit-targets-rtsp-denial-of-service-in-c8f410.md)
 - [CVE-2026-150325: Symlink-Following File Write in Incus Recursive Pull Operations](high/cve-2026-150325-symlink-following-file-write-in-incus-recursive--b1ea86.md)
 - [CVE-2026-150505: Cockpit CMS Unrestricted File Upload Enables Authenticated Code Execution](high/cve-2026-150505-cockpit-cms-unrestricted-file-upload-enables-aut-16e78a.md)
