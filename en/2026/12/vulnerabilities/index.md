@@ -2738,6 +2738,7 @@ Vulnerabilities
 - [CVE-2026-147880: Google Chrome Cast Flaw Enables Code Execution Outside the Sandbox](critical/cve-2026-147880-google-chrome-cast-flaw-enables-code-execution-o-af88b3.md)
 - [CVE-2026-147890: Use-After-Free in Google Chrome USB Component Enables Out-of-Sandbox Code Execution](critical/cve-2026-147890-use-after-free-in-google-chrome-usb-component-en-24edca.md)
 - [CVE-2026-147896: Use-After-Free in Google Chrome Media Enables Remote Sandbox Escape](critical/cve-2026-147896-use-after-free-in-google-chrome-media-enables-re-b60a9d.md)
+- [CVE-2026-147911: Chrome DNS Use-After-Free Enables Remote Code Execution Outside the Sandbox](critical/cve-2026-147911-chrome-dns-use-after-free-enables-remote-code-ex-482ec2.md)
 - [CVE-2026-147929: Chrome Printing-Path Flaw on Windows Could Enable Sandbox Escape](critical/cve-2026-147929-chrome-printing-path-flaw-on-windows-could-enabl-65668a.md)
 - [CVE-2026-147939: Remote Code Execution Outside the Chrome Sandbox](critical/cve-2026-147939-remote-code-execution-outside-the-chrome-sandbox-427365.md)
 - [CVE-2026-147941: Critical ANGLE Out-of-Bounds Write Patched in Google Chrome 159.0.8154.58](critical/cve-2026-147941-critical-angle-out-of-bounds-write-patched-in-go-781ddd.md)
