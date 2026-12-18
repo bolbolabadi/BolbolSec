@@ -1582,6 +1582,7 @@
 - [CVE-2026-66131؛ خرابی حافظه در عملیات اتصال شبکه](high/cve-2026-66131-bfa682.md)
 - [CVE-2026-66136؛ خواندن خارج از محدوده در درایور PMIC](high/cve-2026-66136-pmic-a6cf54.md)
 - [CVE-2026-67634؛ اجرای کد از راه دور در Microsoft SQL Server با حساب معتبر](high/cve-2026-67634-microsoft-sql-server-4943ed.md)
+- [CVE-2026-67640؛ سرریز بافر در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-67640-microsoft-sql-server-f9c1c7.md)
 - [CVE-2026-67647؛ سرریز بافر در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-67647-microsoft-sql-server-1ecfcd.md)
 - [CVE-2026-68599؛ خطر نوشتن خارج از محدوده در مؤلفه wlan](high/cve-2026-68599-wlan-a5deaf.md)
 - [CVE-2026-68602: ارتقای امتیازات محلی از راه وضعیت رقابتی در مؤلفه wlan](high/cve-2026-68602-wlan-170602.md)
