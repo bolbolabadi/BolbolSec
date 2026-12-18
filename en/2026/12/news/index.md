@@ -499,6 +499,7 @@ News
 - [UK Exercises Coordinated Response to Major Cyber Incidents](informational/uk-exercises-coordinated-response-to-major-cyber-incidents-c7c868.md)
 - [Ukraine Disrupts Deepfake-Enabled Fraud Call Centers Targeting Dating Scam and Government-Impersonation Victims](informational/ukraine-disrupts-deepfake-enabled-fraud-call-centers-targeting-d-8bfb12.md)
 - [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
+- [When Governance Guidance Enters the Vulnerability Feed: A Business Impact Analysis Template for ISO 27001 and ISO 22301](informational/when-governance-guidance-enters-the-vulnerability-feed-a-busines-98e600.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
 - [Windows 11 Boot Failures Linked to Legacy Optical-Drive Driver](informational/windows-11-boot-failures-linked-to-legacy-optical-drive-driver-1c37c4.md)
 - [Windows 11 December 2026 Update Fails to Install with 0x800f081f — Microsoft Investigates](informational/windows-11-december-2026-update-fails-to-install-with-0x800f081f-2657d1.md)
