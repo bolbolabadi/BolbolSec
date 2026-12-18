@@ -103,6 +103,7 @@
 - [CVE-2026-122200؛ سرریز بافر مبتنی بر heap در Windows Hyper-V](high/cve-2026-122200-heap-windows-hyper-v-2ce155.md)
 - [CVE-2026-122201؛ ارتقای امتیازات محلی در Windows Hyper-V با امتیاز CVSS 7.8](high/cve-2026-122201-windows-hyper-v-cvss-7-8-ef815e.md)
 - [CVE-2026-122202؛ اجرای کد از راه دور در Windows LSA](high/cve-2026-122202-windows-lsa-6cc761.md)
+- [CVE-2026-122203: آسیب‌پذیری Use After Free در Windows Hyper-V با امکان اجرای کد محلی](high/cve-2026-122203-use-after-free-windows-hyper-v-d7f73e.md)
 - [CVE-2026-122205؛ سرریز بافر در Microsoft Windows Codecs Library با امکان اجرای کد از راه دور](high/cve-2026-122205-microsoft-windows-codecs-library-2fde21.md)
 - [CVE-2026-122208؛ اجرای کد از راه دور در Windows Remote Desktop](high/cve-2026-122208-windows-remote-desktop-9a00bd.md)
 - [CVE-2026-122212؛ اجرای کد محلی از مسیر Use after free در Windows Hyper-V](high/cve-2026-122212-use-after-free-windows-hyper-v-b0cac9.md)
