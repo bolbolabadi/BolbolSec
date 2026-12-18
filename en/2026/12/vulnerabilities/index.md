@@ -646,6 +646,7 @@ Vulnerabilities
 - [CVE-2026-133286: .NET Algorithmic Complexity Flaw Enables Remote Denial of Service](high/cve-2026-133286-net-algorithmic-complexity-flaw-enables-remote-d-87418a.md)
 - [CVE-2026-133289: ASP.NET Core Remote DoS Risk Rooted in Algorithmic Complexity](high/cve-2026-133289-asp-net-core-remote-dos-risk-rooted-in-algorithm-6c7ccd.md)
 - [CVE-2026-133290: Authentication Spoofing in ASP.NET Core Enables Privilege Escalation](high/cve-2026-133290-authentication-spoofing-in-asp-net-core-enables--d62e12.md)
+- [CVE-2026-133292: Unauthenticated Denial-of-Service Risk in ASP.NET Core](high/cve-2026-133292-unauthenticated-denial-of-service-risk-in-asp-ne-142698.md)
 - [CVE-2026-133293: Use-After-Free in .NET Opens Pre-Authentication Remote Code Execution Path](high/cve-2026-133293-use-after-free-in-net-opens-pre-authentication-r-bf08f0.md)
 - [CVE-2026-133298: Unauthenticated Denial of Service Risk in ASP.NET Core](high/cve-2026-133298-unauthenticated-denial-of-service-risk-in-asp-ne-196d63.md)
 - [CVE-2026-133347: Critical PHP Object Injection Flaw Found in Joomla! Core File Cache](high/cve-2026-133347-critical-php-object-injection-flaw-found-in-joom-cc8152.md)
