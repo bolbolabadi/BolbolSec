@@ -1468,6 +1468,7 @@ Vulnerabilities
 - [CVE-2026-145701: Double-Free Flaw in Windows Network Connectivity Assistant Service Enables Local Privilege Escalation](high/cve-2026-145701-double-free-flaw-in-windows-network-connectivity-b32fdc.md)
 - [CVE-2026-145702: TOCTOU Race Condition in Microsoft Windows Storage Enables Local Privilege Escalation](high/cve-2026-145702-toctou-race-condition-in-microsoft-windows-stora-da6c2e.md)
 - [CVE-2026-145703: Link-Following Flaw in Microsoft Content Delivery Manager Allows Local Privilege Escalation](high/cve-2026-145703-link-following-flaw-in-microsoft-content-deliver-ad535c.md)
+- [CVE-2026-145704: Winlogon Link-Following Flaw Enables Local Privilege Escalation](high/cve-2026-145704-winlogon-link-following-flaw-enables-local-privi-b9b472.md)
 - [CVE-2026-145706: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-145706-heap-based-buffer-overflow-in-microsoft-office-e-813dd7.md)
 - [CVE-2026-145707: Local Privilege Escalation Vulnerability in Windows Push Notifications](high/cve-2026-145707-local-privilege-escalation-vulnerability-in-wind-801d57.md)
 - [CVE-2026-145709: Heap-Based Buffer Overflow Enables Adjacent-Network Code Execution in Windows Fax and Scan Service](high/cve-2026-145709-heap-based-buffer-overflow-enables-adjacent-netw-6968c1.md)
