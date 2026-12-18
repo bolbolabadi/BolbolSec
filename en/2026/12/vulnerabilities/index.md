@@ -804,6 +804,7 @@ Vulnerabilities
 - [CVE-2026-139763: Linux Kernel ath11k Driver Turns a WiFi Firmware Crash into a Full SoC Reboot on IPQ8074](high/cve-2026-139763-linux-kernel-ath11k-driver-turns-a-wifi-firmware-db94aa.md)
 - [CVE-2026-139770: Linux DLM Recovery Flaw Enables Out-of-Bounds Reads](high/cve-2026-139770-linux-dlm-recovery-flaw-enables-out-of-bounds-re-93f902.md)
 - [CVE-2026-139773: Linux Kernel Scheduler Flaw Lets Proxy-Exec Donor Tasks Be Stolen, Leaving Stale CFS State](high/cve-2026-139773-linux-kernel-scheduler-flaw-lets-proxy-exec-dono-5483ea.md)
+- [CVE-2026-139788: Linux Kernel CIPSO RCU Consistency Flaw](high/cve-2026-139788-linux-kernel-cipso-rcu-consistency-flaw-1511eb.md)
 - [CVE-2026-139792: Linux Kernel ALSA OSS Use-After-Free May Enable Local Privilege Escalation](high/cve-2026-139792-linux-kernel-alsa-oss-use-after-free-may-enable--273240.md)
 - [CVE-2026-139799: Linux Kernel shmem Writeback Race Can Trigger Use-After-Free](high/cve-2026-139799-linux-kernel-shmem-writeback-race-can-trigger-us-b9ac46.md)
 - [CVE-2026-139829: undici HTTP/2 Streaming DoS Can Crash Node.js Processes](high/cve-2026-139829-undici-http-2-streaming-dos-can-crash-node-js-pr-327fad.md)
