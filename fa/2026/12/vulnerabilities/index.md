@@ -1162,6 +1162,7 @@
 - [CVE-2026-143063؛ استفاده پس از آزاد‌شدن حافظه در Wi-Fi هسته لینوکس](high/cve-2026-143063-wi-fi-afc4ad.md)
 - [CVE-2026-143069؛ استفاده پس از آزادسازی در مسیر MLO هسته لینوکس](high/cve-2026-143069-mlo-a3e44f.md)
 - [CVE-2026-143072؛ خواندن خارج از محدوده در درایور وای‌فای nxpwifi هسته Linux](high/cve-2026-143072-nxpwifi-linux-545c6f.md)
+- [CVE-2026-143076؛ آزادسازی زودهنگام پروب در tracing/probes هسته Linux](high/cve-2026-143076-tracing-probes-linux-365c7d.md)
 - [CVE-2026-143077؛ اشاره‌گر معلق در LoongArch KVM هسته Linux](high/cve-2026-143077-loongarch-kvm-linux-eebc83.md)
 - [CVE-2026-143083؛ خرابی use-after-free در صف خروجی SCTP هسته لینوکس](high/cve-2026-143083-use-after-free-sctp-c0f7a0.md)
 - [CVE-2026-143085؛ اشکال هم‌زمانی در انتخاب وظایف sched_ext در هسته Linux](high/cve-2026-143085-sched-ext-linux-f74582.md)
