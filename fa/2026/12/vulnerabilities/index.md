@@ -867,6 +867,7 @@
 - [CVE-2026-139788: وقتی هسته لینوکس ساختار گزینه‌های CIPSO را در جای اشتباه دست‌کاری می‌کند](high/cve-2026-139788-cipso-aa886d.md)
 - [CVE-2026-139792: آسیب‌پذیری UAF در ALSA PCM هسته لینوکس و خطر ارتقای امتیازات](high/cve-2026-139792-uaf-alsa-pcm-5e2afe.md)
 - [CVE-2026-139799؛ رقابت زمانی در shmem و خطر دسترسی به حافظه آزاد‌شده در هسته Linux](high/cve-2026-139799-shmem-linux-6040d5.md)
+- [CVE-2026-139801؛ خطر ناسازگاری وضعیت MMU در مسیر KVM nSVM](high/cve-2026-139801-mmu-kvm-nsvm-1296a4.md)
 - [CVE-2026-139829: آسیب‌پذیری undici روی HTTP/2 که فرایند Node.js را می‌کشد](high/cve-2026-139829-undici-http-2-node-js-a490e1.md)
 - [CVE-2026-139877؛ تزریق SQL در mysql2 هنگام استفاده از NO_BACKSLASH_ESCAPES](high/cve-2026-139877-sql-mysql2-no-backslash-escapes-f42ca9.md)
 - [CVE-2026-139878؛ سرریز عددی در Cykooz fast_image_resize و خطر خرابی حافظه](high/cve-2026-139878-cykooz-fast-image-resize-6fc7df.md)
