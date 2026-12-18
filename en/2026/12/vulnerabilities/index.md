@@ -1268,6 +1268,7 @@ Vulnerabilities
 - [CVE-2026-145661: ARTEX Workspace API Exposes MITM CA Private Keys](high/cve-2026-145661-artex-workspace-api-exposes-mitm-ca-private-keys-136e56.md)
 - [CVE-2026-145702: TOCTOU Race Condition in Microsoft Windows Storage Enables Local Privilege Escalation](high/cve-2026-145702-toctou-race-condition-in-microsoft-windows-stora-da6c2e.md)
 - [CVE-2026-145703: Link-Following Flaw in Microsoft Content Delivery Manager Allows Local Privilege Escalation](high/cve-2026-145703-link-following-flaw-in-microsoft-content-deliver-ad535c.md)
+- [CVE-2026-145706: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-145706-heap-based-buffer-overflow-in-microsoft-office-e-813dd7.md)
 - [CVE-2026-145707: Local Privilege Escalation Vulnerability in Windows Push Notifications](high/cve-2026-145707-local-privilege-escalation-vulnerability-in-wind-801d57.md)
 - [CVE-2026-145737: Remote Stack Overflow in Solace Event Broker Message Engine](high/cve-2026-145737-remote-stack-overflow-in-solace-event-broker-mes-63adb7.md)
 - [CVE-2026-145782: pgAdmin 4 Path Traversal Lets Authenticated Users Escape Their Storage Directory](high/cve-2026-145782-pgadmin-4-path-traversal-lets-authenticated-user-72504e.md)
