@@ -480,6 +480,7 @@ News
 - [The CISO’s Expanding Mandate: From Risk Management to Cyber Resilience](informational/the-ciso-s-expanding-mandate-from-risk-management-to-cyber-resil-9da084.md)
 - [The First 48 Hours After a Vulnerability Report: A SaaS Startup Playbook](informational/the-first-48-hours-after-a-vulnerability-report-a-saas-startup-p-4699fd.md)
 - [The Human Weight of Cybersecurity Leadership: What Senior CISOs Say About Pressure, Trust and Preparedness](informational/the-human-weight-of-cybersecurity-leadership-what-senior-cisos-s-b6d795.md)
+- [U.S. Charges and Sanctions Target Internet Services Linked to Myanmar Scam Compound](informational/u-s-charges-and-sanctions-target-internet-services-linked-to-mya-c85ca7.md)
 - [UK Exercises Coordinated Response to Major Cyber Incidents](informational/uk-exercises-coordinated-response-to-major-cyber-incidents-c7c868.md)
 - [Ukraine Disrupts Deepfake-Enabled Fraud Call Centers Targeting Dating Scam and Government-Impersonation Victims](informational/ukraine-disrupts-deepfake-enabled-fraud-call-centers-targeting-d-8bfb12.md)
 - [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
