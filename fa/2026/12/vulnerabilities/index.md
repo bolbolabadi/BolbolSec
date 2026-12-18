@@ -1550,6 +1550,7 @@
 - [CVE-2026-81968: نقص Use After Free در سرویس مدیریت ذخیره‌سازی ویندوز](high/cve-2026-81968-use-after-free-314028.md)
 - [CVE-2026-81970؛ آسیب‌پذیری use after free در Microsoft Windows Maps با امکان ارتقای امتیازات محلی](high/cve-2026-81970-use-after-free-microsoft-windows-maps-a16bee.md)
 - [CVE-2026-82687؛ پیام MMS می‌تواند موتور تحلیل ترافیک را از کار بیندازد](high/cve-2026-82687-mms-4b9b15.md)
+- [آسیب‌پذیری CVE-2026-84002 در Microsoft Office Project؛ تزریق SQL برای ارتقای امتیازات](high/cve-2026-84002-microsoft-office-project-sql-c5677d.md)
 - [آسیب‌پذیری CVE-2026-84107 در IBM Guardium Data Protection؛ افشای اطلاعات حساس از فایل‌های لاگ](high/cve-2026-84107-ibm-guardium-data-protection-97961c.md)
 - [CVE-2026-85273؛ افشای کلید API در traceهای Braintrust](high/cve-2026-85273-api-trace-braintrust-3726b4.md)
 - [CVE-2026-85710؛ دور زدن کنترل دسترسی در middleware-if-unless نسخه 1.6.0](high/cve-2026-85710-middleware-if-unless-1-6-0-ffb798.md)
