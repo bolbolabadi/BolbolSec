@@ -24,6 +24,7 @@
 - [CVE-2026-103566؛ ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-103566-windows-hyper-v-e366b1.md)
 - [CVE-2026-104156؛ امکان ایجاد پیوند Bluetooth بدون رضایت کاربر در Android](high/cve-2026-104156-bluetooth-android-81795f.md)
 - [CVE-2026-105519: آسیب‌پذیری اجرای کد از راه دور در Microsoft IIS](high/cve-2026-105519-microsoft-iis-eb7f21.md)
+- [CVE-2026-105730: آسیب‌پذیری Use After Free در Windows Subsystem for Linux](high/cve-2026-105730-use-after-free-windows-subsystem-for-linux-2a38d3.md)
 - [CVE-2026-105843؛ تزریق پیکربندی در OpenShift Router و اختلال ingress کل خوشه](high/cve-2026-105843-openshift-router-ingress-acbc65.md)
 - [CVE-2026-105966؛ دور زدن سطح‌بندی دسترسی در WebSocket‌های Apache Camel](high/cve-2026-105966-websocket-apache-camel-9b26db.md)
 - [CVE-2026-106473: آسیب‌پذیری SSRF در پلاگین Azure Data Explorer با خطر نشت توکن Azure](high/cve-2026-106473-ssrf-azure-data-explorer-azure-a35bf5.md)
