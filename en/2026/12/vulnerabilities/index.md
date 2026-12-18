@@ -1533,6 +1533,7 @@ Vulnerabilities
 - [CVE-2026-147087: Privilege Escalation in Firefox and Thunderbird CanvasWebGL](high/cve-2026-147087-privilege-escalation-in-firefox-and-thunderbird--4a2185.md)
 - [CVE-2026-147090: Mozilla Firefox and Thunderbird New Tab Page Privilege Escalation](high/cve-2026-147090-mozilla-firefox-and-thunderbird-new-tab-page-pri-8f373e.md)
 - [CVE-2026-147092: High-Severity Privilege Escalation in Mozilla WebExtensions Hits Firefox and Thunderbird](high/cve-2026-147092-high-severity-privilege-escalation-in-mozilla-we-5838e7.md)
+- [CVE-2026-147094: Privilege Escalation Flaw Affects Firefox and Thunderbird](high/cve-2026-147094-privilege-escalation-flaw-affects-firefox-and-th-817055.md)
 - [CVE-2026-147095: Privilege Escalation via Use-After-Free in Firefox and Thunderbird](high/cve-2026-147095-privilege-escalation-via-use-after-free-in-firef-ec7d6f.md)
 - [CVE-2026-147109: Mozilla Firefox and Thunderbird Audio/Video Use-After-Free](high/cve-2026-147109-mozilla-firefox-and-thunderbird-audio-video-use--5b8119.md)
 - [CVE-2026-147116: Mozilla Firefox and Thunderbird JavaScript Engine Use-After-Free](high/cve-2026-147116-mozilla-firefox-and-thunderbird-javascript-engin-063b31.md)
