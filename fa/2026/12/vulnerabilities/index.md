@@ -2623,6 +2623,7 @@
 - [CVE-2026-147939: آسیب‌پذیری Use after free در Chromoting مرورگر Google Chrome](critical/cve-2026-147939-use-after-free-chromoting-google-chrome-5e785a.md)
 - [CVE-2026-147941؛ نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-147941-angle-google-chrome-88c2b6.md)
 - [CVE-2026-147945: نقص در ANGLE، فرار از sandbox مرورگر در Google Chrome](critical/cve-2026-147945-angle-sandbox-google-chrome-c269ec.md)
+- [CVE-2026-147950؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-147950-sandbox-google-chrome-37a99d.md)
 - [CVE-2026-147962: آسیب‌پذیری Use-After-Free در FileSystem کروم](critical/cve-2026-147962-use-after-free-filesystem-30370f.md)
 - [CVE-2026-147973؛ اجرای کد خارج از سندباکس در Google Chrome](critical/cve-2026-147973-google-chrome-95d8ba.md)
 - [CVE-2026-147982؛ خطر اجرای کد خارج از جعبه‌شنی در Google Chrome](critical/cve-2026-147982-google-chrome-fbe0b7.md)
