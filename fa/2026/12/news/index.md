@@ -61,6 +61,7 @@
 ## متوسط
 
 - [بررسی رخداد امنیتی 1Bill پس از شناسایی دسترسی غیرمجاز به سامانه‌های مشتریان](medium/1bill-c1ff12.md)
+- [آلودگی نسخه 4.38.2 از Mailbird؛ بدافزار از مسیر رسمی ویندوز توزیع شد](medium/4-38-2-mailbird-e655be.md)
 - [افشای اطلاعات در سیستم رأی‌گیری Anurag-cod4fun — بررسی CVE-2026-140586](medium/anurag-cod4fun-cve-2026-140586-b5a365.md)
 - [افشای اسرار در گزارش‌های Apache Camel با CVE-2026-129893](medium/apache-camel-cve-2026-129893-25557a.md)
 - [افشای کلید API در لاگ‌های IBM Langflow OSS با CVE-2026-128879](medium/api-ibm-langflow-oss-cve-2026-128879-d2e10f.md)
