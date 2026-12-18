@@ -450,6 +450,7 @@ Vulnerabilities
 - [CVE-2026-128877: Authenticated SSRF in IBM Langflow OSS Can Leak Secrets](high/cve-2026-128877-authenticated-ssrf-in-ibm-langflow-oss-can-leak--b8368d.md)
 - [CVE-2026-128967: Kong LDAP Cache Flaw Can Expose Credentials to Spoofed Servers](high/cve-2026-128967-kong-ldap-cache-flaw-can-expose-credentials-to-s-a4b506.md)
 - [CVE-2026-129191: Remote Code Execution Vulnerability in Microsoft Office Word](high/cve-2026-129191-remote-code-execution-vulnerability-in-microsoft-a4df55.md)
+- [CVE-2026-129194: Heap Overflow in Windows Mobile Broadband Opens a Local Privilege-Escalation Path](high/cve-2026-129194-heap-overflow-in-windows-mobile-broadband-opens--3e0d6c.md)
 - [CVE-2026-129197: Windows Hyper-V Local Code Execution Vulnerability Analyzed](high/cve-2026-129197-windows-hyper-v-local-code-execution-vulnerabili-85174c.md)
 - [CVE-2026-129198: Local Privilege Escalation in Windows Connected User Experiences and Telemetry](high/cve-2026-129198-local-privilege-escalation-in-windows-connected--bfdb06.md)
 - [CVE-2026-129199: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-129199-windows-hyper-v-use-after-free-enables-local-pri-2aacdb.md)
