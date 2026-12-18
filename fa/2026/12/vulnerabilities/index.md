@@ -1022,6 +1022,7 @@
 - [تحلیل CVE-2026-142753: آسیب‌پذیری use after free در Microsoft Visual Studio](high/cve-2026-142753-use-after-free-microsoft-visual-studio-dd654d.md)
 - [CVE-2026-142755؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142755-sql-microsoft-sql-server-f50b86.md)
 - [CVE-2026-142756؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142756-sql-microsoft-sql-server-c45285.md)
+- [CVE-2026-142758؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142758-sql-microsoft-sql-server-e938bf.md)
 - [آسیب‌پذیری CVE-2026-142761 در Microsoft SQL Server: تزریق SQL و افزایش سطح دسترسی](high/cve-2026-142761-microsoft-sql-server-sql-b7cdf5.md)
 - [CVE-2026-142762 — مسیر جست‌وجوی نامعتبر در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-142762-microsoft-sql-server-2a5053.md)
 - [CVE-2026-142763؛ ارتقای امتیازات در Microsoft SQL Server با CVSS 8.0](high/cve-2026-142763-microsoft-sql-server-cvss-8-0-af6d14.md)
