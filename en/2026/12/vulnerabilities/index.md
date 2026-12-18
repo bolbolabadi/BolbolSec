@@ -854,6 +854,7 @@ Vulnerabilities
 - [CVE-2026-139400: Linux Kernel NVMe Passthrough Check Bypass Enables Cross-Partition Access](high/cve-2026-139400-linux-kernel-nvme-passthrough-check-bypass-enabl-56b2ef.md)
 - [CVE-2026-139414: Race Condition in Linux Kernel RDMA/efa Driver Exposes Kernel Stack Data](high/cve-2026-139414-race-condition-in-linux-kernel-rdma-efa-driver-e-9bd6d3.md)
 - [CVE-2026-139585: Linux Kernel Iris Driver Use-After-Free Exposes Race-Condition Risk](high/cve-2026-139585-linux-kernel-iris-driver-use-after-free-exposes--77b169.md)
+- [CVE-2026-139589: Linux bnxt_re RDMA Bitmap Flaw Causes Out-of-Bounds Heap Access](high/cve-2026-139589-linux-bnxt-re-rdma-bitmap-flaw-causes-out-of-bou-737b03.md)
 - [CVE-2026-139598: Linux Kernel RDMA/hns Completion Queue Buffer Pinning Flaw](high/cve-2026-139598-linux-kernel-rdma-hns-completion-queue-buffer-pi-a7a945.md)
 - [CVE-2026-139623: Linux eBPF Verifier Misadjusts Copied Relative Instructions](high/cve-2026-139623-linux-ebpf-verifier-misadjusts-copied-relative-i-7c7e8c.md)
 - [CVE-2026-139630: Linux Kernel accel/amdxdna Use-After-Free Exposes a Local Kernel Attack Surface](high/cve-2026-139630-linux-kernel-accel-amdxdna-use-after-free-expose-ead657.md)
