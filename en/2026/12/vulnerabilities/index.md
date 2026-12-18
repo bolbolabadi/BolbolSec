@@ -1642,6 +1642,7 @@ Vulnerabilities
 - [CVE-2026-33928: Authenticated SQL Injection in Web Application Alert Filtering](high/cve-2026-33928-authenticated-sql-injection-in-web-application-al-ad3f1a.md)
 - [CVE-2026-40932: Persistent Denial of Service in EVerest OCPP 2.0.1 Charging Profiles](high/cve-2026-40932-persistent-denial-of-service-in-everest-ocpp-2-0--35320f.md)
 - [CVE-2026-41867: Salt virtualenv flaws enable authenticated arbitrary code execution](high/cve-2026-41867-salt-virtualenv-flaws-enable-authenticated-arbitr-994c42.md)
+- [CVE-2026-45477: Authenticated Remote Code Execution in Microsoft Identity Manager](high/cve-2026-45477-authenticated-remote-code-execution-in-microsoft--d6e88f.md)
 - [CVE-2026-45530: Local Privilege Escalation via Improper Manifest Validation](high/cve-2026-45530-local-privilege-escalation-via-improper-manifest--2d6244.md)
 - [CVE-2026-45590: Privilege Escalation via Unsafe Deserialization in Microsoft Identity Manager](high/cve-2026-45590-privilege-escalation-via-unsafe-deserialization-i-107d03.md)
 - [CVE-2026-47796: Authenticated Command Injection in Salt Network Functions](high/cve-2026-47796-authenticated-command-injection-in-salt-network-f-4014df.md)
