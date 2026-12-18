@@ -865,6 +865,7 @@
 - [CVE-2026-139377؛ اشاره‌گر آزاد‌شده در Bluetooth ISO لینوکس](high/cve-2026-139377-bluetooth-iso-ec3081.md)
 - [CVE-2026-139384: آسیب‌پذیری use-after-free در زیرسیستم ALSA: pcm هسته لینوکس](high/cve-2026-139384-use-after-free-alsa-pcm-609b5a.md)
 - [CVE-2026-139385؛ بررسی سرریز بافر هم‌زمانی در IPVS هسته لینوکس](high/cve-2026-139385-ipvs-31b479.md)
+- [CVE-2026-139388؛ اشکال آزادسازی منبع در ALSA هسته لینوکس](high/cve-2026-139388-alsa-45f8d2.md)
 - [CVE-2026-139389؛ خرابی کرنل Linux از راه فایل سهمیه محلی OCFS2](high/cve-2026-139389-linux-ocfs2-87c802.md)
 - [CVE-2026-139400: دور زدن محدودیت پارتیشن در هسته لینوکس با دستور‌های NVMe passthrough](high/cve-2026-139400-nvme-passthrough-e3bbfd.md)
 - [CVE-2026-139414: رقابت زمانی در درایور RDMA/efa هسته لینوکس](high/cve-2026-139414-rdma-efa-f815dc.md)
