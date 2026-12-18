@@ -658,6 +658,7 @@ Vulnerabilities
 - [CVE-2026-135308: Windows Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-135308-windows-kernel-heap-overflow-enables-local-privi-409f9d.md)
 - [CVE-2026-135315: Windows Storage Port Driver Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-135315-windows-storage-port-driver-out-of-bounds-read-e-1e77a0.md)
 - [CVE-2026-135322: Local Privilege Escalation Vulnerability in Windows RRAS](high/cve-2026-135322-local-privilege-escalation-vulnerability-in-wind-525610.md)
+- [CVE-2026-135327: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-135327-windows-hyper-v-use-after-free-enables-local-pri-fc1a18.md)
 - [CVE-2026-135336: High-Severity Excel Heap Overflow Enables Remote Code Execution](high/cve-2026-135336-high-severity-excel-heap-overflow-enables-remote-33526d.md)
 - [CVE-2026-135338: High-Severity Type Confusion Enables Remote Code Execution in Microsoft Office PowerPoint](high/cve-2026-135338-high-severity-type-confusion-enables-remote-code-23ea16.md)
 - [CVE-2026-135342: High-Severity Heap Overflow Enables Remote Code Execution in Microsoft Office Outlook](high/cve-2026-135342-high-severity-heap-overflow-enables-remote-code--325a60.md)
