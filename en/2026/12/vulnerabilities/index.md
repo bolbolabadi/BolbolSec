@@ -1497,6 +1497,7 @@ Vulnerabilities
 - [CVE-2026-147092: High-Severity Privilege Escalation in Mozilla WebExtensions Hits Firefox and Thunderbird](high/cve-2026-147092-high-severity-privilege-escalation-in-mozilla-we-5838e7.md)
 - [CVE-2026-147095: Privilege Escalation via Use-After-Free in Firefox and Thunderbird](high/cve-2026-147095-privilege-escalation-via-use-after-free-in-firef-ec7d6f.md)
 - [CVE-2026-147109: Mozilla Firefox and Thunderbird Audio/Video Use-After-Free](high/cve-2026-147109-mozilla-firefox-and-thunderbird-audio-video-use--5b8119.md)
+- [CVE-2026-147116: Mozilla Firefox and Thunderbird JavaScript Engine Use-After-Free](high/cve-2026-147116-mozilla-firefox-and-thunderbird-javascript-engin-063b31.md)
 - [CVE-2026-147118: Use-After-Free in Mozilla's CSS Engine Fixed Across Firefox and Thunderbird](high/cve-2026-147118-use-after-free-in-mozilla-s-css-engine-fixed-acr-dcd87c.md)
 - [CVE-2026-147137: Privilege Escalation in Mozilla Firefox and Thunderbird Request Handling](high/cve-2026-147137-privilege-escalation-in-mozilla-firefox-and-thun-132bc5.md)
 - [CVE-2026-147139: Mozilla Machine Learning Component Privilege Escalation](high/cve-2026-147139-mozilla-machine-learning-component-privilege-esc-7278bb.md)
