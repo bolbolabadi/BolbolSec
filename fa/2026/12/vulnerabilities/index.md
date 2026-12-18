@@ -75,6 +75,7 @@
 - [CVE-2026-120972؛ سوءاستفاده از نشست SMB در Samba روی Red Hat Enterprise Linux 10](high/cve-2026-120972-smb-samba-red-hat-enterprise-linux-10-22aa32.md)
 - [آسیب‌پذیری CVE-2026-121274 در Adobe Experience Manager Forms JEE؛ حمله CSRF با احتمال ارتقای امتیازات](high/cve-2026-121274-adobe-experience-manager-forms-jee-csrf-9b335a.md)
 - [CVE-2026-121315؛ اجرای کد از راه دور در Adobe Illustrator با گشودن فایل مخرب](high/cve-2026-121315-adobe-illustrator-ad4156.md)
+- [CVE-2026-121317: آسیب‌پذیری سرریز بافر در Adobe Illustrator که با یک فایل مخرب فعال می‌شود](high/cve-2026-121317-adobe-illustrator-0ffef5.md)
 - [CVE-2026-121325؛ نوشتن خارج از محدوده در Illustrator و خطر اجرای کد](high/cve-2026-121325-illustrator-55c90e.md)
 - [CVE-2026-121327؛ اجرای کد از راه دور در Illustrator با آزادسازی دوباره حافظه](high/cve-2026-121327-illustrator-ad063a.md)
 - [CVE-2026-121331؛ اجرای کد دلخواه در Adobe Illustrator هنگام باز کردن فایل مخرب](high/cve-2026-121331-adobe-illustrator-0d5557.md)
