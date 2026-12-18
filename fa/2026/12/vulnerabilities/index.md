@@ -1446,6 +1446,7 @@
 - [CVE-2026-147029؛ تحلیل آسیب‌پذیری use-after-free در مؤلفه Layout محصولات Mozilla](high/cve-2026-147029-use-after-free-layout-mozilla-78be44.md)
 - [CVE-2026-147032: آسیب‌پذیری Use-after-free در مؤلفه SVG فایرفاکس و تاندربرد](high/cve-2026-147032-use-after-free-svg-a4d6cb.md)
 - [CVE-2026-147033: آسیب‌پذیری use-after-free در موتور JavaScript محصولات Mozilla](high/cve-2026-147033-use-after-free-javascript-mozilla-222ecc.md)
+- [CVE-2026-147035؛ خطر استفاده پس از آزادسازی در Firefox و Thunderbird](high/cve-2026-147035-firefox-thunderbird-476ff2.md)
 - [CVE-2026-147036؛ آسیب‌پذیری use-after-free در پردازش CSS مرورگر Firefox و Thunderbird](high/cve-2026-147036-use-after-free-css-firefox-thunderbird-2a13d4.md)
 - [CVE-2026-147038: آسیب‌پذیری use-after-free در Layout فایرفاکس و تاندربرد](high/cve-2026-147038-use-after-free-layout-6e6410.md)
 - [CVE-2026-147039؛ آسیب‌پذیری Use-after-free در Service Workers مرورگر‌های Firefox و Thunderbird](high/cve-2026-147039-use-after-free-service-workers-firefox-thunderbi-9730f2.md)
