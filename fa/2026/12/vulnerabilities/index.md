@@ -1279,6 +1279,7 @@
 - [CVE-2026-147074؛ آسیب‌پذیری استفاده پس از آزادسازی در DOM محصولات Mozilla](high/cve-2026-147074-dom-mozilla-bb1e9e.md)
 - [CVE-2026-147075؛ تحلیل آسیب‌پذیری use-after-free در مؤلفه Networking مرورگر Firefox و کلاینت ایمیل Thunderbird](high/cve-2026-147075-use-after-free-networking-firefox-thunderbird-36f26c.md)
 - [CVE-2026-147076؛ آسیب‌پذیری use-after-free در مؤلفه Layout مرورگر‌های Mozilla](high/cve-2026-147076-use-after-free-layout-mozilla-c03fdd.md)
+- [CVE-2026-147079؛ استفاده پس از آزادسازی در Layout: Text and Fonts مرورگر و کلاینت ایمیل](high/cve-2026-147079-layout-text-and-fonts-d12293.md)
 - [CVE-2026-147083: آسیب‌پذیری use-after-free در موتور CSS مرورگر‌های Mozilla](high/cve-2026-147083-use-after-free-css-mozilla-f54fe8.md)
 - [CVE-2026-147086؛ خطر استفاده پس از آزادسازی در مؤلفه HTTP مرورگر Firefox و Thunderbird](high/cve-2026-147086-http-firefox-thunderbird-30cefb.md)
 - [CVE-2026-147090: ارتقای امتیازات در مؤلفه صفحه تب جدید Firefox و Thunderbird](high/cve-2026-147090-firefox-thunderbird-fd16ce.md)
