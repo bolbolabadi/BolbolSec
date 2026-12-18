@@ -671,6 +671,7 @@ Vulnerabilities
 - [CVE-2026-135198: SOLIDWORKS eDrawings EPRT Parsing Flaw Enables Arbitrary Code Execution](high/cve-2026-135198-solidworks-edrawings-eprt-parsing-flaw-enables-a-14b073.md)
 - [CVE-2026-135214: GStreamer JPEG 2000 RTP Depayloader Memory-Safety Flaw](high/cve-2026-135214-gstreamer-jpeg-2000-rtp-depayloader-memory-safet-7a6053.md)
 - [CVE-2026-135216: Crafted RTP Audio Can Crash GStreamer-Based Applications](high/cve-2026-135216-crafted-rtp-audio-can-crash-gstreamer-based-appl-f44889.md)
+- [CVE-2026-135217: GStreamer Adaptive Streaming Demuxers Permit Local File Disclosure](high/cve-2026-135217-gstreamer-adaptive-streaming-demuxers-permit-loc-04d843.md)
 - [CVE-2026-135284: Kotlin Multiplatform Path Traversal Poses High-Severity Build Risk](high/cve-2026-135284-kotlin-multiplatform-path-traversal-poses-high-s-9d64b1.md)
 - [CVE-2026-135303: Local Privilege Escalation Risk in Windows UPnP Device Host](high/cve-2026-135303-local-privilege-escalation-risk-in-windows-upnp--127351.md)
 - [CVE-2026-135304: Local Privilege Escalation via Windows iSCSI Heap Overflow](high/cve-2026-135304-local-privilege-escalation-via-windows-iscsi-hea-4821d0.md)
