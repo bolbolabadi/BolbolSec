@@ -207,6 +207,7 @@ News
 - [Origin Energy Takes 1Bill Customer Systems Offline After Confirmed Unauthorized Access](medium/origin-energy-takes-1bill-customer-systems-offline-after-confirm-6eff4b.md)
 - [Origin Energy Takes 1Bill Customer Systems Offline After Unauthorized Access](medium/origin-energy-takes-1bill-customer-systems-offline-after-unautho-0b7fea.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
+- [OtterCandy Campaign Uses Fake Git Projects and ClickFix Lures in Two-Track Developer Targeting Operation](medium/ottercandy-campaign-uses-fake-git-projects-and-clickfix-lures-in-92d55e.md)
 - [Perplexity Halves Automated Cloud-Credential Campaign After 48,000-Request Burst](medium/perplexity-halves-automated-cloud-credential-campaign-after-48-0-400c64.md)
 - [RadNet and DeepHealth Disclose Three Intrusions Affecting eRAD, Patient Data, and Clinical Services](medium/radnet-and-deephealth-disclose-three-intrusions-affecting-erad-p-163a46.md)
 - [Ransomware Victim Listings Surge 60% in 2026 as Payment Rates Fall, Orange Cyberdefense Reports](medium/ransomware-victim-listings-surge-60-in-2026-as-payment-rates-fal-6408c3.md)
