@@ -187,6 +187,7 @@
 - [CVE-2026-122745؛ بررسی ارتقای امتیازات محلی در Windows Shell](high/cve-2026-122745-windows-shell-df6835.md)
 - [CVE-2026-122754: خواندن خارج از محدوده در Windows Kernel و خطر ارتقای امتیازات محلی](high/cve-2026-122754-windows-kernel-591075.md)
 - [CVE-2026-122756؛ ارتقای امتیازات محلی از طریق سرریز عددی در Windows Kernel](high/cve-2026-122756-windows-kernel-907bbd.md)
+- [CVE-2026-122767؛ ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-122767-windows-hyper-v-e235e1.md)
 - [CVE-2026-122769؛ سرریز بافر heap در Windows Biometric Service و خطر ارتقای امتیازات محلی](high/cve-2026-122769-heap-windows-biometric-service-f2e298.md)
 - [CVE-2026-122770؛ بررسی ارتقای امتیازات محلی در Windows Connected User Experiences and Telemetry](high/cve-2026-122770-windows-connected-user-experiences-and-telemetry-37d4b8.md)
 - [CVE-2026-122771؛ ارتقای امتیازات محلی در Windows DHCP Client](high/cve-2026-122771-windows-dhcp-client-2b444d.md)
