@@ -782,6 +782,7 @@
 - [آسیب‌پذیری CVE-2026-139065 در هسته لینوکس؛ نقص اعتبارسنجی در درایور UDF](high/cve-2026-139065-udf-f31fb2.md)
 - [CVE-2026-139075؛ رقابت زمانی در Nouveau و دسترسی به حافظه آزاد‌شده](high/cve-2026-139075-nouveau-432277.md)
 - [CVE-2026-139076: آسیب‌پذیری use-after-free در درایور nouveau هسته لینوکس](high/cve-2026-139076-use-after-free-nouveau-7c3daf.md)
+- [CVE-2026-139082؛ نقص قفل‌گذاری در بلوتوث L2CAP هسته لینوکس](high/cve-2026-139082-l2cap-b99307.md)
 - [CVE-2026-139085: race condition در هسته لینوکس و زیرسامانه Bluetooth L2CAP](high/cve-2026-139085-race-condition-bluetooth-l2cap-fc49fe.md)
 - [CVE-2026-139098؛ خطای هم‌زمانی در پاک‌سازی سوکت TCP هسته Linux](high/cve-2026-139098-tcp-linux-ea0c5c.md)
 - [CVE-2026-139103: نشت بافر در درایور bnxt هسته لینوکس هنگام شکست تخصیص XDP](high/cve-2026-139103-bnxt-xdp-27dd0a.md)
