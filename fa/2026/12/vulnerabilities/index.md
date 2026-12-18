@@ -2116,6 +2116,7 @@
 - [CVE-2023-32243؛ بررسی یک رکورد ناقص و نامشخص](informational/cve-2023-32243-cdf78f.md)
 - [CVE-2024-12224: خطر جعل نام میزبان در کتابخانه idna](informational/cve-2024-12224-idna-1143eb.md)
 - [CVE-2024-31317؛ ابزار اصلاح بوت‌ایمیج Hisense Android TV و ارزیابی ریسک](informational/cve-2024-31317-hisense-android-tv-da6315.md)
+- [CVE-2025-49866: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در افزونه beautiful-and-responsive-cookie-consent نسخه ۴.۵.۴](informational/cve-2025-49866-beautiful-and-responsive-cookie-consent-7a0904.md)
 - [CVE-2026-100016؛ بررسی سرریز بافر در ALSA Compress هسته لینوکس](informational/cve-2026-100016-alsa-compress-175dfd.md)
 - [CVE-2026-100097: خرابی فایل quota و Deadlock در درایور f2fs لینوکس با بلوک‌های بزرگ‌تر از 4KB](informational/cve-2026-100097-quota-deadlock-f2fs-4kb-7eae18.md)
 - [CVE-2026-110929: شناسه‌ای تکراری که نباید پایه تصمیم امنیتی باشد](informational/cve-2026-110929-87b374.md)
