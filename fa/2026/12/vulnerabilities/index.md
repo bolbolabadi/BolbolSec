@@ -57,6 +57,7 @@
 - [CVE-2026-115990؛ اسکریپت‌نویسی بین‌سایتی در بازگشت ورود SAML در dotCMS](high/cve-2026-115990-saml-dotcms-8f4bec.md)
 - [CVE-2026-116711؛ اجرای کد محلی در Windows Hyper-V](high/cve-2026-116711-windows-hyper-v-f09d22.md)
 - [آسیب‌پذیری CVE-2026-116713 در Windows Hyper-V؛ ارتقای دسترسی محلی با سوءاستفاده از null pointer](high/cve-2026-116713-windows-hyper-v-null-pointer-6e36ef.md)
+- [آسیب‌پذیری CVE-2026-11705 در Arista EOS؛ خطر تغییر داده‌های سیستمی از راه دور](high/cve-2026-11705-arista-eos-175c72.md)
 - [CVE-2026-118062: آسیب‌پذیری پیمایش مسیر نسبی در Kibana و خطر حذف غیرمجاز منابع سازمانی](high/cve-2026-118062-kibana-cec779.md)
 - [CVE-2026-118155؛ ارتقای امتیازات در Microsoft Exchange Server با امتیاز CVSS 8.8](high/cve-2026-118155-microsoft-exchange-server-cvss-8-8-f4b14f.md)
 - [CVE-2026-118281؛ ارتقای امتیازات محلی در Windows Hyper-V](high/cve-2026-118281-windows-hyper-v-dedf0c.md)
