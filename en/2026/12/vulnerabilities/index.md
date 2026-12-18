@@ -49,6 +49,7 @@ Vulnerabilities
 - [CVE-2026-112253: Apache Camel XSLT Saxon XXE Vulnerability](high/cve-2026-112253-apache-camel-xslt-saxon-xxe-vulnerability-ba736c.md)
 - [CVE-2026-113959: High-Severity Out-of-Bounds Write in iOS, iPadOS, and macOS](high/cve-2026-113959-high-severity-out-of-bounds-write-in-ios-ipados--5c507d.md)
 - [CVE-2026-113962: High-Severity Out-of-Bounds Write in Apple Web Rendering Fixed Across iOS, iPadOS, macOS and visionOS 27.3](high/cve-2026-113962-high-severity-out-of-bounds-write-in-apple-web-r-26bc15.md)
+- [CVE-2026-113973: Out-of-Bounds Write in Apple 3D Model Processing](high/cve-2026-113973-out-of-bounds-write-in-apple-3d-model-processing-f31a11.md)
 - [CVE-2026-113990: High-Severity File-Based Arbitrary Code Execution in Apple macOS Patched via Improved Access Restrictions](high/cve-2026-113990-high-severity-file-based-arbitrary-code-executio-dc1618.md)
 - [CVE-2026-114753: Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Data Binder](high/cve-2026-114753-out-of-bounds-write-flaw-affects-hitachi-advance-1f86b2.md)
 - [CVE-2026-114759: Local Out-of-Bounds Write Flaw Affects Hitachi Advanced Database and Hitachi Advanced Data Binder](high/cve-2026-114759-local-out-of-bounds-write-flaw-affects-hitachi-a-f3ce8b.md)
