@@ -620,6 +620,7 @@ Vulnerabilities
 - [CVE-2026-133509: Out-of-Bounds Write in Adobe Acrobat for Edge Enables Arbitrary Code Execution](high/cve-2026-133509-out-of-bounds-write-in-adobe-acrobat-for-edge-en-f04db8.md)
 - [CVE-2026-133638: Apache Struts CSRF Protection Bypass via Execute and Wait](high/cve-2026-133638-apache-struts-csrf-protection-bypass-via-execute-3f743b.md)
 - [CVE-2026-133640: Amplification Flaw in Apache Struts Exposes Servers to Low-Volume DoS](high/cve-2026-133640-amplification-flaw-in-apache-struts-exposes-serv-557601.md)
+- [CVE-2026-133641: Apache Struts BigDecimal Amplification Flaw Enables Remote Denial of Service](high/cve-2026-133641-apache-struts-bigdecimal-amplification-flaw-enab-17e082.md)
 - [CVE-2026-133732: Apache OFBiz Product Feature Expression Injection Could Enable Server-Side Code Execution](high/cve-2026-133732-apache-ofbiz-product-feature-expression-injectio-aae435.md)
 - [CVE-2026-133950: LearnPress PHP Object Injection Stores a Payload That Visitors Trigger](high/cve-2026-133950-learnpress-php-object-injection-stores-a-payload-79a08a.md)
 - [CVE-2026-133998: Code Injection in MLflow LlamaIndex Model Loading](high/cve-2026-133998-code-injection-in-mlflow-llamaindex-model-loadin-34e92b.md)
