@@ -1000,6 +1000,7 @@
 - [CVE-2026-142744: آسیب‌پذیری ارجاع به اشاره‌گر نامعتبر در درایور ODBC مایکروسافت SQL Server](high/cve-2026-142744-odbc-sql-server-63e1f3.md)
 - [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
 - [تحلیل CVE-2026-142753: آسیب‌پذیری use after free در Microsoft Visual Studio](high/cve-2026-142753-use-after-free-microsoft-visual-studio-dd654d.md)
+- [CVE-2026-142756؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142756-sql-microsoft-sql-server-c45285.md)
 - [CVE-2026-142762 — مسیر جست‌وجوی نامعتبر در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-142762-microsoft-sql-server-2a5053.md)
 - [CVE-2026-142763؛ ارتقای امتیازات در Microsoft SQL Server با CVSS 8.0](high/cve-2026-142763-microsoft-sql-server-cvss-8-0-af6d14.md)
 - [CVE-2026-142764؛ تزریق SQL در Microsoft SQL Server و خطر ارتقای امتیازات](high/cve-2026-142764-sql-microsoft-sql-server-4bc036.md)
