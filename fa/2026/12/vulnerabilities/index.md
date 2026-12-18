@@ -25,6 +25,7 @@
 - [CVE-2026-105843؛ تزریق پیکربندی در OpenShift Router و اختلال ingress کل خوشه](high/cve-2026-105843-openshift-router-ingress-acbc65.md)
 - [CVE-2026-105966؛ دور زدن سطح‌بندی دسترسی در WebSocket‌های Apache Camel](high/cve-2026-105966-websocket-apache-camel-9b26db.md)
 - [CVE-2026-106473: آسیب‌پذیری SSRF در پلاگین Azure Data Explorer با خطر نشت توکن Azure](high/cve-2026-106473-ssrf-azure-data-explorer-azure-a35bf5.md)
+- [CVE-2026-106474: کنترل ناکافی دسترسی در resource proxy پلاگین OpenSearch](high/cve-2026-106474-resource-proxy-opensearch-8e066c.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [آسیب‌پذیری CVE-2026-106477 در پلاگین Azure Monitor Managed Service for Prometheus](high/cve-2026-106477-azure-monitor-managed-service-for-prometheus-2a0b75.md)
 - [CVE-2026-106481: وقتی resource proxy افزونه Wavefront به دری برای نشت داده تبدیل می‌شود](high/cve-2026-106481-resource-proxy-wavefront-9644ce.md)
