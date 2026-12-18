@@ -687,6 +687,7 @@ Vulnerabilities
 - [CVE-2026-135303: Local Privilege Escalation Risk in Windows UPnP Device Host](high/cve-2026-135303-local-privilege-escalation-risk-in-windows-upnp--127351.md)
 - [CVE-2026-135304: Local Privilege Escalation via Windows iSCSI Heap Overflow](high/cve-2026-135304-local-privilege-escalation-via-windows-iscsi-hea-4821d0.md)
 - [CVE-2026-135308: Windows Kernel Heap Overflow Enables Local Privilege Escalation](high/cve-2026-135308-windows-kernel-heap-overflow-enables-local-privi-409f9d.md)
+- [CVE-2026-135309: Out-of-Bounds Read in Windows Fax and Scan Service Enables Remote Denial of Service](high/cve-2026-135309-out-of-bounds-read-in-windows-fax-and-scan-servi-85aeaa.md)
 - [CVE-2026-135315: Windows Storage Port Driver Out-of-Bounds Read Enables Local Privilege Escalation](high/cve-2026-135315-windows-storage-port-driver-out-of-bounds-read-e-1e77a0.md)
 - [CVE-2026-135322: Local Privilege Escalation Vulnerability in Windows RRAS](high/cve-2026-135322-local-privilege-escalation-vulnerability-in-wind-525610.md)
 - [CVE-2026-135327: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-135327-windows-hyper-v-use-after-free-enables-local-pri-fc1a18.md)
