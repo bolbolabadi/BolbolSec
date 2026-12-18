@@ -1403,6 +1403,7 @@ Vulnerabilities
 - [CVE-2026-145703: Link-Following Flaw in Microsoft Content Delivery Manager Allows Local Privilege Escalation](high/cve-2026-145703-link-following-flaw-in-microsoft-content-deliver-ad535c.md)
 - [CVE-2026-145706: Heap-Based Buffer Overflow in Microsoft Office Excel Enables Remote Code Execution](high/cve-2026-145706-heap-based-buffer-overflow-in-microsoft-office-e-813dd7.md)
 - [CVE-2026-145707: Local Privilege Escalation Vulnerability in Windows Push Notifications](high/cve-2026-145707-local-privilege-escalation-vulnerability-in-wind-801d57.md)
+- [CVE-2026-145709: Heap-Based Buffer Overflow Enables Adjacent-Network Code Execution in Windows Fax and Scan Service](high/cve-2026-145709-heap-based-buffer-overflow-enables-adjacent-netw-6968c1.md)
 - [CVE-2026-145737: Remote Stack Overflow in Solace Event Broker Message Engine](high/cve-2026-145737-remote-stack-overflow-in-solace-event-broker-mes-63adb7.md)
 - [CVE-2026-145782: pgAdmin 4 Path Traversal Lets Authenticated Users Escape Their Storage Directory](high/cve-2026-145782-pgadmin-4-path-traversal-lets-authenticated-user-72504e.md)
 - [CVE-2026-145785: pgAdmin 4 Multi-Factor Authentication Bypass Exposes Administrative and Database Operations](high/cve-2026-145785-pgadmin-4-multi-factor-authentication-bypass-exp-a33dac.md)
