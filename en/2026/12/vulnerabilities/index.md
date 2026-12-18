@@ -1405,6 +1405,7 @@ Vulnerabilities
 - [CVE-2026-145238: Authenticated istiod Crash Creates an Istio Control-Plane Denial-of-Service Risk](high/cve-2026-145238-authenticated-istiod-crash-creates-an-istio-cont-d50ed7.md)
 - [CVE-2026-145240: Istio Sidecar TPROXY Mode Bypass Delivers Plaintext Past STRICT mTLS and AuthorizationPolicy](high/cve-2026-145240-istio-sidecar-tproxy-mode-bypass-delivers-plaint-0c73af.md)
 - [CVE-2026-145261: Network Code Execution Risk in Windows Storage Port Driver](high/cve-2026-145261-network-code-execution-risk-in-windows-storage-p-484b17.md)
+- [CVE-2026-145263: Use-After-Free in Windows USB Driver Enables Local Privilege Escalation](high/cve-2026-145263-use-after-free-in-windows-usb-driver-enables-loc-238d11.md)
 - [CVE-2026-145284: Local Privilege Escalation via SSRF in Windows DIAL Client](high/cve-2026-145284-local-privilege-escalation-via-ssrf-in-windows-d-397c17.md)
 - [CVE-2026-145285: Use-After-Free Vulnerability in Microsoft QWAVE Service Enables Local Privilege Escalation](high/cve-2026-145285-use-after-free-vulnerability-in-microsoft-qwave--93c0d4.md)
 - [CVE-2026-145286: Windows Print Spooler Heap Overflow Enables Local Privilege Escalation](high/cve-2026-145286-windows-print-spooler-heap-overflow-enables-loca-8e05fe.md)
