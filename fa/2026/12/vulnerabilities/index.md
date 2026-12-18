@@ -827,6 +827,7 @@
 - [CVE-2026-139358؛ ارجاع دلخواه به حافظه هسته از مسیر RDMA/rxe در هسته لینوکس](high/cve-2026-139358-rdma-rxe-746e12.md)
 - [CVE-2026-139359: آسیب‌پذیری use-after-free در زیرسیستم RDMA/rxe هسته لینوکس](high/cve-2026-139359-use-after-free-rdma-rxe-8b87a7.md)
 - [آسیب‌پذیری CVE-2026-139361 در هسته لینوکس؛ use-after-free در زیرسیستم ALSA PCM](high/cve-2026-139361-use-after-free-alsa-pcm-37cf1b.md)
+- [CVE-2026-139365؛ آزادسازی تکراری منابع در زیرسامانه gic-v3-its هسته Linux](high/cve-2026-139365-gic-v3-its-linux-5429fd.md)
 - [CVE-2026-139374؛ آزادسازی مضاعف در درایور Bluetooth هسته لینوکس](high/cve-2026-139374-bluetooth-3bfdf5.md)
 - [آسیب‌پذیری CVE-2026-139375 در هسته لینوکس؛ استفاده پس از آزادسازی در مسیر ثبت Bluetooth 6LoWPAN](high/cve-2026-139375-bluetooth-6lowpan-b77029.md)
 - [CVE-2026-139377؛ اشاره‌گر آزاد‌شده در Bluetooth ISO لینوکس](high/cve-2026-139377-bluetooth-iso-ec3081.md)
