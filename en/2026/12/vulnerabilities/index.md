@@ -855,6 +855,7 @@ Vulnerabilities
 - [CVE-2026-139348: Linux Kernel net/smc Use-After-Free Enables Kernel Memory Corruption](high/cve-2026-139348-linux-kernel-net-smc-use-after-free-enables-kern-3eeca1.md)
 - [CVE-2026-139354: Out-of-Bounds Read in Linux Kernel RDMA/rxe (Soft-RoCE) Driver](high/cve-2026-139354-out-of-bounds-read-in-linux-kernel-rdma-rxe-soft-675520.md)
 - [CVE-2026-139357: Linux RDMA/rxe ODP Flaw Enables Out-of-Bounds Kernel Access](high/cve-2026-139357-linux-rdma-rxe-odp-flaw-enables-out-of-bounds-ke-34dd58.md)
+- [CVE-2026-139358: Linux RDMA/rxe Kernel Address Dereference Enables Local DoS](high/cve-2026-139358-linux-rdma-rxe-kernel-address-dereference-enable-3d8ab3.md)
 - [CVE-2026-139359: Linux kernel RDMA/rxe use-after-free lets unprivileged users corrupt kernel memory via QP destruction](high/cve-2026-139359-linux-kernel-rdma-rxe-use-after-free-lets-unpriv-a3804b.md)
 - [CVE-2026-139361: Linux Kernel ALSA PCM Linked-Stream Race Enables Use-After-Free](high/cve-2026-139361-linux-kernel-alsa-pcm-linked-stream-race-enables-b3b7f9.md)
 - [CVE-2026-139365: Linux Kernel Arm GICv3 ITS Double-Free in its_vpe_teardown()](high/cve-2026-139365-linux-kernel-arm-gicv3-its-double-free-in-its-vp-02d139.md)
