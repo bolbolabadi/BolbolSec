@@ -374,6 +374,7 @@
 - [CVE-2026-128183؛ دست‌کاری از راه دور در Windows IIS با حساب معتبر](high/cve-2026-128183-windows-iis-a4bcce.md)
 - [CVE-2026-128185؛ آسیب‌پذیری type confusion در درایور UDFS ویندوز](high/cve-2026-128185-type-confusion-udfs-3b5545.md)
 - [CVE-2026-128243؛ سرریز بافر در Windows Biometric Service با امکان ارتقای امتیازات محلی](high/cve-2026-128243-windows-biometric-service-5e8985.md)
+- [CVE-2026-128247؛ ارتقای امتیازات محلی در Windows Storage Spaces Controller](high/cve-2026-128247-windows-storage-spaces-controller-f28eea.md)
 - [CVE-2026-128248: ارتقای امتیازات محلی با اشکال Use after free در Windows Storage Management Provider](high/cve-2026-128248-use-after-free-windows-storage-management-provid-f17d2f.md)
 - [CVE-2026-128256؛ سرریز بافر heap در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-heap-kernel-transaction-manager-4014cb.md)
 - [CVE-2026-128256؛ سرریز بافر در Kernel Transaction Manager و خطر ارتقای امتیازات محلی](high/cve-2026-128256-kernel-transaction-manager-92bd07.md)
