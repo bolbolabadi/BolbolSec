@@ -15,6 +15,7 @@
 - [CVE-2025-10502؛ سرریز بافر هیپ در ANGLE و خطر بهره‌برداری از راه دور در Google Chrome](high/cve-2025-10502-angle-google-chrome-9f8994.md)
 - [CVE-2026-100027؛ سرریز بافر در هسته ۳۲ بیتی لینوکس](high/cve-2026-100027-318c76.md)
 - [CVE-2026-100032؛ خطر استفاده از TLB قدیمی در هسته Linux معماری Alpha](high/cve-2026-100032-tlb-linux-alpha-4f3131.md)
+- [CVE-2026-100037؛ اشتباه در باطل‌سازی TLB در هسته Linux معماری Alpha](high/cve-2026-100037-tlb-linux-alpha-d3383d.md)
 - [CVE-2026-100053: آسیب‌پذیری هم‌زمانی در زیرسیستم ublk هسته لینوکس](high/cve-2026-100053-ublk-6af73a.md)
 - [CVE-2026-100098: نشت حافظه کرنل در مسیر ZNS سرویس‌دهنده NVMe لینوکس](high/cve-2026-100098-zns-nvme-b9afd5.md)
 - [CVE-2026-101353: نوشتن فایل دلخواه از راه اسناد LibreOffice](high/cve-2026-101353-libreoffice-92b010.md)
