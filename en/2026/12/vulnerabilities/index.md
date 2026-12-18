@@ -2660,6 +2660,7 @@ Vulnerabilities
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19216: Critical SQL Injection in DSM Central Management System Enables Arbitrary File Access](critical/cve-2026-19216-critical-sql-injection-in-dsm-central-management--9031d8.md)
+- [CVE-2026-44816: Critical Privilege Escalation Risk in Microsoft Identity Manager](critical/cve-2026-44816-critical-privilege-escalation-risk-in-microsoft-i-009f06.md)
 - [CVE-2026-57591: Authenticated Command Injection in HikCentral Professional ISAPI](critical/cve-2026-57591-authenticated-command-injection-in-hikcentral-pro-2bfe56.md)
 - [CVE-2026-58831: Critical Use-After-Free Flaw Raises Concern Over Remote Privilege Escalation](critical/cve-2026-58831-critical-use-after-free-flaw-raises-concern-over--162b75.md)
 - [CVE-2026-58888: Use-After-Free in bss.c Enables Remote Privilege Escalation in Wireless Stack](critical/cve-2026-58888-use-after-free-in-bss-c-enables-remote-privilege--7448d5.md)
