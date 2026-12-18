@@ -2448,6 +2448,7 @@
 - [CVE-2026-127227 در Keycloak؛ دور زدن احراز هویت و MFA با حساب broker‌شده](critical/cve-2026-127227-keycloak-mfa-broker-e8f079.md)
 - [CVE-2026-127468؛ تهدید بحرانی takeover در Oracle Forms](critical/cve-2026-127468-takeover-oracle-forms-16e916.md)
 - [CVE-2026-127470؛ آسیب‌پذیری بحرانی Oracle Forms و خطر در اختیار گرفتن سرویس](critical/cve-2026-127470-oracle-forms-977557.md)
+- [آسیب‌پذیری بحرانی CVE-2026-127566 در Oracle BI؛ دسترسی از راه دور بدون احراز هویت](critical/cve-2026-127566-oracle-bi-77775e.md)
 - [CVE-2026-127583؛ تهدید بحرانی در Oracle Hyperion Calculation Manager 11.2.26](critical/cve-2026-127583-oracle-hyperion-calculation-manager-11-2-26-57c1e9.md)
 - [CVE-2026-128173؛ اجرای کد از راه دور در Microsoft Exchange Online با شدت بحرانی](critical/cve-2026-128173-microsoft-exchange-online-3ca3e6.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
