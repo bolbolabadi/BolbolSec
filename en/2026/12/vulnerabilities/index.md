@@ -423,6 +423,7 @@ Vulnerabilities
 - [CVE-2026-129191: Remote Code Execution Vulnerability in Microsoft Office Word](high/cve-2026-129191-remote-code-execution-vulnerability-in-microsoft-a4df55.md)
 - [CVE-2026-129197: Windows Hyper-V Local Code Execution Vulnerability Analyzed](high/cve-2026-129197-windows-hyper-v-local-code-execution-vulnerabili-85174c.md)
 - [CVE-2026-129198: Local Privilege Escalation in Windows Connected User Experiences and Telemetry](high/cve-2026-129198-local-privilege-escalation-in-windows-connected--bfdb06.md)
+- [CVE-2026-129199: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-129199-windows-hyper-v-use-after-free-enables-local-pri-2aacdb.md)
 - [CVE-2026-129200: Local Privilege Escalation in Windows CNG Key Isolation Service](high/cve-2026-129200-local-privilege-escalation-in-windows-cng-key-is-786fad.md)
 - [CVE-2026-129204: Authenticated Deserialization Flaw Enables SharePoint Privilege Escalation](high/cve-2026-129204-authenticated-deserialization-flaw-enables-share-3ecb0c.md)
 - [CVE-2026-129205: Double-Free Vulnerability in Microsoft Office Word Enables Network-Based Code Execution](high/cve-2026-129205-double-free-vulnerability-in-microsoft-office-wo-cd9b3c.md)
