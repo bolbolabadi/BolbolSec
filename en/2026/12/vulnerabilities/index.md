@@ -1765,6 +1765,7 @@ Vulnerabilities
 - [CVE-2026-99896: Linux Ceph Client 32-Bit Readdir Overflow Enables Kernel Out-of-Bounds Writes](high/cve-2026-99896-linux-ceph-client-32-bit-readdir-overflow-enables-9e4446.md)
 - [CVE-2026-99902: Out-of-Bounds Read in Linux Kernel libceph via ceph_redirect_decode](high/cve-2026-99902-out-of-bounds-read-in-linux-kernel-libceph-via-ce-7e61ad.md)
 - [CVE-2026-99904: Linux Ceph Client Longname Buffer Overflow in ceph_fname_to_usr()](high/cve-2026-99904-linux-ceph-client-longname-buffer-overflow-in-cep-3aa2c4.md)
+- [CVE-2026-99932: Linux UFS Abort Path Can Complete a SCSI Command Twice](high/cve-2026-99932-linux-ufs-abort-path-can-complete-a-scsi-command--e6f6e6.md)
 - [CVE-2026-99935: Integer Wraparound in Linux Kernel libiscsi_tcp Enables Remote Kernel Crash via Malicious R2T PDU](high/cve-2026-99935-integer-wraparound-in-linux-kernel-libiscsi-tcp-e-32b003.md)
 - [CVE-2026-99958: Linux PPPoE Session Cleanup Flaw Enables Local Denial of Service](high/cve-2026-99958-linux-pppoe-session-cleanup-flaw-enables-local-de-5a4045.md)
 - [CVE-2026-99979: Linux Kernel IPv6 Interface Teardown Race Can Cause a Use-After-Free](high/cve-2026-99979-linux-kernel-ipv6-interface-teardown-race-can-cau-1d7d08.md)
