@@ -657,6 +657,7 @@ Vulnerabilities
 - [CVE-2026-134137: Type Confusion in SQL Server Enables Unauthenticated Remote Code Execution](high/cve-2026-134137-type-confusion-in-sql-server-enables-unauthentic-0eb1fc.md)
 - [CVE-2026-134139: Local SQL Injection in Microsoft SQL Server Enables Privilege Escalation](high/cve-2026-134139-local-sql-injection-in-microsoft-sql-server-enab-3da8e1.md)
 - [CVE-2026-134140: SQL Injection Enables Privilege Escalation in SQL Server](high/cve-2026-134140-sql-injection-enables-privilege-escalation-in-sq-57ad0c.md)
+- [CVE-2026-134144: Authenticated Remote Code Execution in Microsoft Dynamics 365 On-Premises](high/cve-2026-134144-authenticated-remote-code-execution-in-microsoft-cdf1d8.md)
 - [CVE-2026-134158: Windows RRAS Use-After-Free Enables Local Privilege Escalation](high/cve-2026-134158-windows-rras-use-after-free-enables-local-privil-63399d.md)
 - [CVE-2026-134943: Stored XSS Risk in Creative-Solutions GSpeech TTS](high/cve-2026-134943-stored-xss-risk-in-creative-solutions-gspeech-tt-948510.md)
 - [CVE-2026-135109: Samba SAMR Password-Change Flaw Enables Unauthenticated Denial of Service](high/cve-2026-135109-samba-samr-password-change-flaw-enables-unauthen-6fd3d4.md)
