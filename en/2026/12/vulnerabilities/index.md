@@ -1215,6 +1215,7 @@ Vulnerabilities
 - [CVE-2026-145285: Use-After-Free Vulnerability in Microsoft QWAVE Service Enables Local Privilege Escalation](high/cve-2026-145285-use-after-free-vulnerability-in-microsoft-qwave--93c0d4.md)
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145305: Heap Overflow Enables Local Privilege Escalation in Windows Fax and Scan Service](high/cve-2026-145305-heap-overflow-enables-local-privilege-escalation-1d5f69.md)
+- [CVE-2026-145312: Remote Code Execution Risk in Windows Fax Compose Form](high/cve-2026-145312-remote-code-execution-risk-in-windows-fax-compos-3e2550.md)
 - [CVE-2026-145320: Local Privilege Escalation via Untrusted Pointer Dereference in Windows Portable Device MTP Driver](high/cve-2026-145320-local-privilege-escalation-via-untrusted-pointer-b83837.md)
 - [CVE-2026-145323: Remote Code Execution Vulnerability in Windows Redirected Drive Buffering](high/cve-2026-145323-remote-code-execution-vulnerability-in-windows-r-3173f7.md)
 - [CVE-2026-145326: Improper Authorization in Windows Error Reporting Enables Local Privilege Escalation](high/cve-2026-145326-improper-authorization-in-windows-error-reportin-439490.md)
