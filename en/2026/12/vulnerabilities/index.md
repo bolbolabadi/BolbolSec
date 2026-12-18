@@ -2521,6 +2521,7 @@ Vulnerabilities
 - [CVE-2026-108122: FreeIPA Predictable NT Hash Lets Remote Attackers Bypass Samba Authentication on RHEL 10](critical/cve-2026-108122-freeipa-predictable-nt-hash-lets-remote-attacker-f4e56d.md)
 - [CVE-2026-110389: Critical Stack-Based Buffer Overflow in Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-critical-stack-based-buffer-overflow-in-hitachi--f8086d.md)
 - [CVE-2026-111057: Unauthenticated Terminal Access in Mercury 3.0.0–3.2.3](critical/cve-2026-111057-unauthenticated-terminal-access-in-mercury-3-0-0-8b3185.md)
+- [CVE-2026-113473: Critical Pre-Authentication SQL Injection Exposes Device Control Interfaces](critical/cve-2026-113473-critical-pre-authentication-sql-injection-expose-f99d67.md)
 - [CVE-2026-113880: Critical Pre-Authentication Kernel Write Flaw in illumos NFS](critical/cve-2026-113880-critical-pre-authentication-kernel-write-flaw-in-786d23.md)
 - [CVE-2026-114516: Etherpad Path Traversal Enables Unauthenticated Arbitrary File Read Below Version 2.3.0](critical/cve-2026-114516-etherpad-path-traversal-enables-unauthenticated--3463d8.md)
 - [CVE-2026-114748: Critical Out-of-Bounds Write Flaw Hits Hitachi Advanced Database and Data Binder](critical/cve-2026-114748-critical-out-of-bounds-write-flaw-hits-hitachi-a-9ee718.md)
