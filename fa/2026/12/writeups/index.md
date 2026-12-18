@@ -6,6 +6,7 @@
 
 - [CyberAv3ngers چگونه منطق ایمنی PLCهای اینترنت‌محور را دستکاری می‌کنند؟](high/cyberav3ngers-plc-a9b9a9.md)
 - [شبکه پنهان LapDogs؛ زیرساختی چندلایه برای حملات سایبری](high/lapdogs-9230e9.md)
+- [دور زدن فهرست پسوند‌ها در Tiny File Manager و رسیدن به اجرای کد از راه دور](high/tiny-file-manager-6b623b.md)
 
 ## متوسط
 
