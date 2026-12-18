@@ -1534,6 +1534,7 @@
 - [CVE-2026-16012؛ دور زدن کنترل‌های امنیتی در ABB Ability™ Edgenius](high/cve-2026-16012-abb-ability-edgenius-684726.md)
 - [CVE-2026-16549؛ کنترل دسترسی ناقص در DSM فایل‌های دلخواه را در اختیار کاربران می‌گذارد](high/cve-2026-16549-dsm-919810.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
+- [CVE-2026-19689: نقص محدودسازی مسیر در بستهٔ Central Management System از DSM](high/cve-2026-19689-central-management-system-dsm-0d47cb.md)
 - [CVE-2026-19690؛ خواندن فایل‌های دلخواه و نوشتن محدود در DSM](high/cve-2026-19690-dsm-e62c4b.md)
 - [CVE-2026-20961؛ نقص سطح‌بندی دسترسی در Microsoft Entra Connect Sync](high/cve-2026-20961-microsoft-entra-connect-sync-6ce881.md)
 - [CVE-2026-21377؛ خرابی حافظه هنگام رمزگشایی ویدئو در برنامه مورد اعتماد](high/cve-2026-21377-65bd6f.md)
