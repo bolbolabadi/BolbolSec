@@ -2818,6 +2818,7 @@ Vulnerabilities
 - [CVE-2026-152164: Critical Command Injection Exploited in D-Link AQUILA PRO AI M60](critical/cve-2026-152164-critical-command-injection-exploited-in-d-link-a-2106bf.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
+- [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
 - [CVE-2026-19216: Critical SQL Injection in DSM Central Management System Enables Arbitrary File Access](critical/cve-2026-19216-critical-sql-injection-in-dsm-central-management--9031d8.md)
 - [CVE-2026-21413: Critical Heap Buffer Overflow in LibRaw Lossless JPEG Decoding](critical/cve-2026-21413-critical-heap-buffer-overflow-in-libraw-lossless--82aad6.md)
 - [CVE-2026-44816: Critical Privilege Escalation Risk in Microsoft Identity Manager](critical/cve-2026-44816-critical-privilege-escalation-risk-in-microsoft-i-009f06.md)
