@@ -596,6 +596,7 @@
 - [CVE-2026-131833؛ سرریز بافر در پردازش فایل GGUF در llama.cpp](high/cve-2026-131833-gguf-llama-cpp-ff95f4.md)
 - [CVE-2026-131834 در llama.cpp؛ اجرای کد با یک فایل GGUF چندوجهی مخرب](high/cve-2026-131834-llama-cpp-gguf-a7068a.md)
 - [CVE-2026-131835؛ سرریز بافر heap در `llama.cpp` هنگام پردازش مدل‌های HunyuanVL](high/cve-2026-131835-heap-llama-cpp-hunyuanvl-78a55a.md)
+- [CVE-2026-131836؛ سرریز بافر heap در llama.cpp هنگام بارگذاری مدل MiniCPM-V](high/cve-2026-131836-heap-llama-cpp-minicpm-v-53e110.md)
 - [آسیب‌پذیری CVE-2026-131837 در llama.cpp؛ اجرای کد از راه دور با یک درخواست HTTP](high/cve-2026-131837-llama-cpp-http-ae48a8.md)
 - [CVE-2026-131913: یک بستن سادهٔ DNS-over-QUIC می‌تواند Unbound را از کار بیندازد](high/cve-2026-131913-dns-over-quic-unbound-e6ca3d.md)
 - [CVE-2026-132095؛ نشت توکن dotCMS می‌تواند به دسترسی خواندن و نوشتن WebDAV منجر شود](high/cve-2026-132095-dotcms-webdav-17ec6e.md)
