@@ -67,6 +67,7 @@ Vulnerabilities
 - [CVE-2026-11705: Crafted Packets Can Modify System Data on Arista EOS Devices](high/cve-2026-11705-crafted-packets-can-modify-system-data-on-arista--89ab7d.md)
 - [CVE-2026-118062: Kibana Fleet Download Source Path Traversal Lets Low-Privileged Users Trigger Unauthorized Workspace Deletion](high/cve-2026-118062-kibana-fleet-download-source-path-traversal-lets-133acf.md)
 - [CVE-2026-118155: Authorization Flaw Enables Privilege Escalation in Microsoft Exchange Server](high/cve-2026-118155-authorization-flaw-enables-privilege-escalation--7e6a42.md)
+- [CVE-2026-118284: Windows Hyper-V Use-After-Free Enables Local Code Execution](high/cve-2026-118284-windows-hyper-v-use-after-free-enables-local-cod-30e048.md)
 - [CVE-2026-118499: Kibana Fleet Output Path Traversal Enables Unauthorized Resource Deletion](high/cve-2026-118499-kibana-fleet-output-path-traversal-enables-unaut-1424b2.md)
 - [CVE-2026-119026: Apache Camel camel-oauth Improper Authentication Allows Cross-Client Token Replay](high/cve-2026-119026-apache-camel-camel-oauth-improper-authentication-b2c356.md)
 - [CVE-2026-119101: runc Checkpoint/Restore Flaw Can Break Container Isolation](high/cve-2026-119101-runc-checkpoint-restore-flaw-can-break-container-1c74d1.md)
