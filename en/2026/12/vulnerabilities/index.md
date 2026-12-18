@@ -2716,6 +2716,7 @@ Vulnerabilities
 - [CVE-2026-93646: Critical Authorization Flaw in Zimbra OnlyOffice Integration Enables Unauthenticated Remote Code Execution](critical/cve-2026-93646-critical-authorization-flaw-in-zimbra-onlyoffice--7240ef.md)
 - [CVE-2026-93648: Stored XSS in Zimbra Classic Web Client Lets Unauthenticated Senders Hijack Mailbox Sessions](critical/cve-2026-93648-stored-xss-in-zimbra-classic-web-client-lets-unau-9d853d.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
+- [CVE-2026-99858: Linux nvmet-rdma Integer Wrap Enables Remote Out-of-Bounds Write](critical/cve-2026-99858-linux-nvmet-rdma-integer-wrap-enables-remote-out--3ddfd6.md)
 - [CVE-2026-99891: Linux Kernel Ceph MDSMap Parser Flaw Enables Remote Kernel-Level Crash on 32-bit Clients](critical/cve-2026-99891-linux-kernel-ceph-mdsmap-parser-flaw-enables-remo-4f6903.md)
 - [CVE-2026-99894: Critical libceph Flaw Leaves CRUSH Weight Data in an Undefined State](critical/cve-2026-99894-critical-libceph-flaw-leaves-crush-weight-data-in-71b2d4.md)
 - [CVE-2026-99895: Linux libceph CRUSH Decoder Flaw Enables Out-of-Bounds Read During RBD Placement](critical/cve-2026-99895-linux-libceph-crush-decoder-flaw-enables-out-of-b-949bb9.md)
