@@ -840,6 +840,7 @@ Vulnerabilities
 - [CVE-2026-139375: Use-After-Free in Linux Kernel Bluetooth 6LoWPAN via Missed RCU Drain on Registration Failure](high/cve-2026-139375-use-after-free-in-linux-kernel-bluetooth-6lowpan-9b225e.md)
 - [CVE-2026-139377: Linux Bluetooth ISO Socket Use-After-Free Can Trigger Kernel Crash](high/cve-2026-139377-linux-bluetooth-iso-socket-use-after-free-can-tr-94de52.md)
 - [CVE-2026-139385: Linux Kernel IPVS Race Condition Enables Possible Heap Buffer Overflow](high/cve-2026-139385-linux-kernel-ipvs-race-condition-enables-possibl-ce720e.md)
+- [CVE-2026-139389: Linux Kernel ocfs2 Quota Validation Flaw Enables Kernel Panic](high/cve-2026-139389-linux-kernel-ocfs2-quota-validation-flaw-enables-62d01f.md)
 - [CVE-2026-139400: Linux Kernel NVMe Passthrough Check Bypass Enables Cross-Partition Access](high/cve-2026-139400-linux-kernel-nvme-passthrough-check-bypass-enabl-56b2ef.md)
 - [CVE-2026-139414: Race Condition in Linux Kernel RDMA/efa Driver Exposes Kernel Stack Data](high/cve-2026-139414-race-condition-in-linux-kernel-rdma-efa-driver-e-9bd6d3.md)
 - [CVE-2026-139585: Linux Kernel Iris Driver Use-After-Free Exposes Race-Condition Risk](high/cve-2026-139585-linux-kernel-iris-driver-use-after-free-exposes--77b169.md)
