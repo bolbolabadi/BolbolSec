@@ -496,3 +496,4 @@ News
 - [CVE-2026-140094: OpenShift TemplateInstance Group Forging Flaw Enables Cluster-Admin Privilege Escalation](critical/cve-2026-140094-openshift-templateinstance-group-forging-flaw-en-a329c7.md)
 - [Faye websocket-driver vulnerabilities expose WebSocket servers to message duplication and crashes](critical/faye-websocket-driver-vulnerabilities-expose-websocket-servers-t-928e2a.md)
 - [NemesIIS Exploitation Expands as Worm Targets Vulnerable IIS Servers](critical/nemesiis-exploitation-expands-as-worm-targets-vulnerable-iis-ser-7c5a7d.md)
+- [NHS Dumfries and Galloway Fined £102,900: Regulator Finds Two Decades of Patient Data Stolen via Basic Security Failures](critical/nhs-dumfries-and-galloway-fined-102-900-regulator-finds-two-deca-3e1972.md)
