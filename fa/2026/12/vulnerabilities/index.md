@@ -1329,6 +1329,7 @@
 - [CVE-2026-145305؛ سرریز بافر در Windows Fax and Scan Service](high/cve-2026-145305-windows-fax-and-scan-service-470943.md)
 - [CVE-2026-145308: آسیب‌پذیری Use-After-Free در Windows QoS Packet Scheduler مایکروسافت](high/cve-2026-145308-use-after-free-windows-qos-packet-scheduler-a69b72.md)
 - [آسیب‌پذیری CVE-2026-145309 در Windows Remote Access API؛ ارتقای امتیازات محلی با سرریز بافر هیپ](high/cve-2026-145309-windows-remote-access-api-9ea027.md)
+- [CVE-2026-145320؛ ارجاع اشاره‌گر نامعتبر و ارتقای امتیازات در درایور MTP ویندوز](high/cve-2026-145320-mtp-54c81b.md)
 - [CVE-2026-145325؛ ارتقای امتیازات محلی در Windows Link Layer Topology Discovery Protocol](high/cve-2026-145325-windows-link-layer-topology-discovery-protocol-b54f32.md)
 - [آسیب‌پذیری CVE-2026-145327 در سرویس Windows Fax and Scan مایکروسافت؛ خواندن خارج از محدوده و افشای اطلاعات](high/cve-2026-145327-windows-fax-and-scan-11e828.md)
 - [CVE-2026-145328؛ بررسی سرریز بافر در Windows Secure Kernel Mode](high/cve-2026-145328-windows-secure-kernel-mode-480efd.md)
