@@ -1365,6 +1365,7 @@ Vulnerabilities
 - [CVE-2026-145298: Link-Following Privilege Escalation Hits Windows Graphics Kernel](high/cve-2026-145298-link-following-privilege-escalation-hits-windows-d8f055.md)
 - [CVE-2026-145304: Local Privilege Escalation via Use-After-Free in Windows Smart Card](high/cve-2026-145304-local-privilege-escalation-via-use-after-free-in-63f3f9.md)
 - [CVE-2026-145305: Heap Overflow Enables Local Privilege Escalation in Windows Fax and Scan Service](high/cve-2026-145305-heap-overflow-enables-local-privilege-escalation-1d5f69.md)
+- [CVE-2026-145308: Local Privilege Escalation Flaw in Windows QoS Packet Scheduler](high/cve-2026-145308-local-privilege-escalation-flaw-in-windows-qos-p-d436bb.md)
 - [CVE-2026-145309: Heap Overflow in Windows Remote Access API Enables Local Privilege Escalation](high/cve-2026-145309-heap-overflow-in-windows-remote-access-api-enabl-5c9a3a.md)
 - [CVE-2026-145311: Local Privilege Escalation via Windows Remote POS Driver Race Condition](high/cve-2026-145311-local-privilege-escalation-via-windows-remote-po-7056f5.md)
 - [CVE-2026-145312: Remote Code Execution Risk in Windows Fax Compose Form](high/cve-2026-145312-remote-code-execution-risk-in-windows-fax-compos-3e2550.md)
