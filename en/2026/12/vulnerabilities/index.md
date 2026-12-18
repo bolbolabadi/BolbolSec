@@ -594,6 +594,7 @@ Vulnerabilities
 - [CVE-2026-132569: Unauthenticated Remote Code Execution Flaw Hits Microsoft Exchange Server](high/cve-2026-132569-unauthenticated-remote-code-execution-flaw-hits--da1bbc.md)
 - [CVE-2026-132577: Unauthenticated Denial-of-Service Risk in Microsoft Exchange Server](high/cve-2026-132577-unauthenticated-denial-of-service-risk-in-micros-586496.md)
 - [CVE-2026-132578: Improper Certificate Validation Enables Network Spoofing in Microsoft Exchange Server](high/cve-2026-132578-improper-certificate-validation-enables-network--9db594.md)
+- [CVE-2026-132586: Missing Authorization Enables Privilege Escalation in Skype for Business](high/cve-2026-132586-missing-authorization-enables-privilege-escalati-b3a222.md)
 - [CVE-2026-132828: Apache Camel Vertx HTTP Producer May Send HTTPS Traffic in Cleartext](high/cve-2026-132828-apache-camel-vertx-http-producer-may-send-https--e2793a.md)
 - [CVE-2026-132829: Apache Camel FTPS Certificate Validation Flaw Enables Server Impersonation](high/cve-2026-132829-apache-camel-ftps-certificate-validation-flaw-en-cc6c64.md)
 - [CVE-2026-132875: Stored XSS in Adobe Experience Manager Forms JEE Enables Cross-Privilege Abuse](high/cve-2026-132875-stored-xss-in-adobe-experience-manager-forms-jee-f0e558.md)
