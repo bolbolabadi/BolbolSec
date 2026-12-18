@@ -1221,6 +1221,7 @@ Vulnerabilities
 - [CVE-2026-142750: Local Privilege Escalation Vulnerability in Microsoft Visual Studio](high/cve-2026-142750-local-privilege-escalation-vulnerability-in-micr-305e57.md)
 - [CVE-2026-142751: Local Privilege Escalation via Use-After-Free in Microsoft Visual Studio](high/cve-2026-142751-local-privilege-escalation-via-use-after-free-in-57a8d6.md)
 - [CVE-2026-142752: Use-After-Free Flaw in Microsoft Visual Studio Enables Local Privilege Escalation](high/cve-2026-142752-use-after-free-flaw-in-microsoft-visual-studio-e-3faa81.md)
+- [CVE-2026-142753: Local Privilege Escalation in Microsoft Visual Studio](high/cve-2026-142753-local-privilege-escalation-in-microsoft-visual-s-56ae58.md)
 - [CVE-2026-142755: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-142755-sql-injection-enables-privilege-escalation-in-mi-0031bf.md)
 - [CVE-2026-142756: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-142756-sql-injection-enables-privilege-escalation-in-mi-26d896.md)
 - [CVE-2026-142758: SQL Injection Enables Privilege Escalation in Microsoft SQL Server](high/cve-2026-142758-sql-injection-enables-privilege-escalation-in-mi-ee1e2d.md)
