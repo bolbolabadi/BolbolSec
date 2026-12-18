@@ -986,6 +986,7 @@
 - [CVE-2026-142696؛ تزریق SQL در Textpattern CMS از مسیر File Download Tag](high/cve-2026-142696-sql-textpattern-cms-file-download-tag-b859b8.md)
 - [آسیب‌پذیری CVE-2026-142712؛ سرریز بافر هپ در Windows Failover Cluster مایکروسافت](high/cve-2026-142712-windows-failover-cluster-58e0b6.md)
 - [CVE-2026-142721: رقابت زمانی در درایور Windows Cloud Files و ارتقای امتیازات محلی](high/cve-2026-142721-windows-cloud-files-55e79f.md)
+- [CVE-2026-142744: آسیب‌پذیری ارجاع به اشاره‌گر نامعتبر در درایور ODBC مایکروسافت SQL Server](high/cve-2026-142744-odbc-sql-server-63e1f3.md)
 - [CVE-2026-142749؛ سرریز بافر heap در Microsoft Visual Studio و خطر ارتقای امتیازات محلی](high/cve-2026-142749-heap-microsoft-visual-studio-7dccd5.md)
 - [CVE-2026-142762 — مسیر جست‌وجوی نامعتبر در Microsoft SQL Server و خطر اجرای کد از راه دور](high/cve-2026-142762-microsoft-sql-server-2a5053.md)
 - [CVE-2026-142780: آسیب‌پذیری منطق کسب‌وکار در افزونه Simple Donation For Woo Lite](high/cve-2026-142780-simple-donation-for-woo-lite-f3f38f.md)
