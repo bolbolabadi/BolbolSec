@@ -2729,6 +2729,7 @@ Vulnerabilities
 - [CVE-2026-136562: Critical Pre-Authentication Heap Overflow Enables Remote Code Execution in Microsoft Office SharePoint](critical/cve-2026-136562-critical-pre-authentication-heap-overflow-enable-c073bc.md)
 - [CVE-2026-13660: Critical Missing Authorization Flaw in DSM Central Management System](critical/cve-2026-13660-critical-missing-authorization-flaw-in-dsm-centra-ed4598.md)
 - [CVE-2026-136666: WTW-NEKO Hard-Coded Credentials Grant Administrative Access](critical/cve-2026-136666-wtw-neko-hard-coded-credentials-grant-administra-0aeaa3.md)
+- [CVE-2026-137288: Critical Command Injection in HPE Networking Central On-Premises](critical/cve-2026-137288-critical-command-injection-in-hpe-networking-cen-8eb538.md)
 - [CVE-2026-137289: Critical Pre-Authentication Insecure Deserialization in HPE Networking Central On-Premises](critical/cve-2026-137289-critical-pre-authentication-insecure-deserializa-93c475.md)
 - [CVE-2026-137294: Hard-Coded Credentials in HPE Networking Central On-Premises Enable Unauthenticated Remote Access](critical/cve-2026-137294-hard-coded-credentials-in-hpe-networking-central-5e40cb.md)
 - [CVE-2026-137331: Critical vBulletin Type-Juggling Flaw Lets Guests Permanently Delete Posts, Private Messages, and Channels](critical/cve-2026-137331-critical-vbulletin-type-juggling-flaw-lets-guest-96ddfc.md)
