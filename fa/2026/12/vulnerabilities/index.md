@@ -2588,6 +2588,7 @@
 - [CVE-2026-125690؛ خطر بحرانی اجرای کد از راه دور در TeamViewer Remote، Tensor و ONE](critical/cve-2026-125690-teamviewer-remote-tensor-one-e4182b.md)
 - [CVE-2026-126260؛ جعل درخواست سمت سرور در FortiAnalyzer و FortiManager](critical/cve-2026-126260-fortianalyzer-fortimanager-eaa332.md)
 - [CVE-2026-127227 در Keycloak؛ دور زدن احراز هویت و MFA با حساب broker‌شده](critical/cve-2026-127227-keycloak-mfa-broker-e8f079.md)
+- [CVE-2026-127454؛ خطر بهره‌برداری بدون احراز هویت در Oracle Internet Directory](critical/cve-2026-127454-oracle-internet-directory-510286.md)
 - [CVE-2026-127468؛ تهدید بحرانی takeover در Oracle Forms](critical/cve-2026-127468-takeover-oracle-forms-16e916.md)
 - [CVE-2026-127470؛ آسیب‌پذیری بحرانی Oracle Forms و خطر در اختیار گرفتن سرویس](critical/cve-2026-127470-oracle-forms-977557.md)
 - [CVE-2026-127506؛ تصرف شبکه‌ای Oracle Text با امتیاز CVSS 9.9](critical/cve-2026-127506-oracle-text-cvss-9-9-ac83e8.md)
