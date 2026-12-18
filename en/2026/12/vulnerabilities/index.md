@@ -825,6 +825,7 @@ Vulnerabilities
 - [CVE-2026-137717: Stack-Exhaustion DoS Flaw in MIT krb5 KDC Lets Unauthenticated Attackers Crash Authentication](high/cve-2026-137717-stack-exhaustion-dos-flaw-in-mit-krb5-kdc-lets-u-bdab27.md)
 - [CVE-2026-137838: Stored XSS in Zimbra Conversation Printing Exposes Mailbox Sessions](high/cve-2026-137838-stored-xss-in-zimbra-conversation-printing-expos-2d79ad.md)
 - [CVE-2026-137844: Zimbra Cross-Account Flaw Enables Persistent Mailbox Credential Theft](high/cve-2026-137844-zimbra-cross-account-flaw-enables-persistent-mai-083c31.md)
+- [CVE-2026-137847: Predictable Recovery Codes in Zimbra Collaboration Suite Let Authenticated Users Reset Another Account's Password](high/cve-2026-137847-predictable-recovery-codes-in-zimbra-collaborati-a7271d.md)
 - [CVE-2026-137848: Zimbra Archiving Extension Lets a Delegated Admin Mint a Global Administrator](high/cve-2026-137848-zimbra-archiving-extension-lets-a-delegated-admi-ffd590.md)
 - [CVE-2026-137849: Missing Authorization in Zimbra Network HSM Extension Exposes Installation-Wide S3 Configuration](high/cve-2026-137849-missing-authorization-in-zimbra-network-hsm-exte-f15d58.md)
 - [CVE-2026-137851: Zimbra ZCS Local Privilege Escalation via Symlink-Following chown](high/cve-2026-137851-zimbra-zcs-local-privilege-escalation-via-symlin-ac6f43.md)
