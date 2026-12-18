@@ -1309,6 +1309,7 @@
 - [CVE-2026-16549؛ کنترل دسترسی ناقص در DSM فایل‌های دلخواه را در اختیار کاربران می‌گذارد](high/cve-2026-16549-dsm-919810.md)
 - [CVE-2026-16789؛ خطر آزادسازی اشتباه IP در Calico و جعل ترافیک پاد](high/cve-2026-16789-ip-calico-933ed4.md)
 - [CVE-2026-19690؛ خواندن فایل‌های دلخواه و نوشتن محدود در DSM](high/cve-2026-19690-dsm-e62c4b.md)
+- [CVE-2026-20961؛ نقص سطح‌بندی دسترسی در Microsoft Entra Connect Sync](high/cve-2026-20961-microsoft-entra-connect-sync-6ce881.md)
 - [CVE-2026-21377؛ خرابی حافظه هنگام رمزگشایی ویدئو در برنامه مورد اعتماد](high/cve-2026-21377-65bd6f.md)
 - [CVE-2026-24230: آسیب‌پذیری deserialization در NVIDIA NeMo Automodel](high/cve-2026-24230-deserialization-nvidia-nemo-automodel-3ea952.md)
 - [CVE-2026-28592؛ دور زدن مجوز در `UriGrantsManagerService.java` و خطر ارتقای امتیازات محلی](high/cve-2026-28592-urigrantsmanagerservice-java-4a2c2a.md)
