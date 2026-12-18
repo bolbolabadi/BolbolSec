@@ -2518,6 +2518,7 @@
 - [بن‌بست در درایور garmin_gps کرنل لینوکس؛ CVE-2026-142993 یک وصله پایداری است، نه یک حمله](informational/garmin-gps-cve-2026-142993-9e3b5e.md)
 - [GHSA-RG63-G45R-JC58؛ رکوردی اطلاعاتی با جزئیات فنی ناکافی](informational/ghsa-rg63-g45r-jc58-f935f4.md)
 - [ارزیابی اخطار امنیتی GHSA-VP89-2QRG-8FWC برای بسته gitlab-rails-ce](informational/ghsa-vp89-2qrg-8fwc-gitlab-rails-ce-9006bf.md)
+- [مایکروسافت وصله‌های اضطراری Hotpatch برای رفع مشکل راه‌اندازی ویندوز منتشر کرد](informational/hotpatch-68bf7b.md)
 - [نقص hyper-threading در پردازنده‌های اینتل؛ ریشه‌ای سخت‌افزاری با پیامد‌های نرم‌افزاری](informational/hyper-threading-e234b7.md)
 - [هماهنگی پیش از بحران؛ کلید تاب‌آوری زیرساخت‌های حیاتی دفاعی](informational/item-371b3a.md)
 - [اخطار امنیتی برای lede-17.01.3 و CVE-2019-12272؛ چرا فعلاً informational است؟](informational/lede-17-01-3-cve-2019-12272-informational-c08760.md)
