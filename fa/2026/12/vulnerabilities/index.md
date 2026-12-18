@@ -1435,6 +1435,7 @@
 - [CVE-2026-47797؛ تزریق فرمان شِل در Salt و خطر اجرای کد از راه دور روی salt-minion](high/cve-2026-47797-salt-salt-minion-526284.md)
 - [CVE-2026-47799؛ نوشتن فایل دلخواه در Salt از مسیر cache](high/cve-2026-47799-salt-cache-ab883a.md)
 - [CVE-2026-47805: آسیب‌پذیری مسیر در eauth که به جعل توکن و حذف فایل‌ها می‌انجامد](high/cve-2026-47805-eauth-b9ea02.md)
+- [CVE-2026-47808؛ نوشتن فایل کلید RSA خارج از مرز pki_dir در wheel.key.gen_keys](high/cve-2026-47808-rsa-pki-dir-wheel-key-gen-keys-ad6e71.md)
 - [CVE-2026-47815؛ جعل نقش master در SaltStack Salt و اجرای فرمان از راه دور](high/cve-2026-47815-master-saltstack-salt-a75e3c.md)
 - [CVE-2026-47817: ارتقای امتیازات در VMware SALT با یک مجوز ساده](high/cve-2026-47817-vmware-salt-0296fa.md)
 - [CVE-2026-47820: آسیب‌پذیری انکار سرویس در VMware SALT که سه شاخه اصلی را تهدید می‌کند](high/cve-2026-47820-vmware-salt-8c1180.md)
