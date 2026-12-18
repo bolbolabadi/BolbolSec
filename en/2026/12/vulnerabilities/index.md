@@ -2627,6 +2627,7 @@ Vulnerabilities
 - [CVE-2026-137836: Critical Stored XSS in Zimbra Collaboration Suite XML Sanitizer](critical/cve-2026-137836-critical-stored-xss-in-zimbra-collaboration-suit-b3af27.md)
 - [CVE-2026-137903: Critical SQL Injection Risk in MY ERP Versions Before 1.204](critical/cve-2026-137903-critical-sql-injection-risk-in-my-erp-versions-b-ef0916.md)
 - [CVE-2026-138540: Critical Object Injection in Gravity Wiz GP Populate Anything](critical/cve-2026-138540-critical-object-injection-in-gravity-wiz-gp-popu-1239e5.md)
+- [CVE-2026-139115: Linux RNBD Server Use-After-Free and Double-Free](critical/cve-2026-139115-linux-rnbd-server-use-after-free-and-double-free-2c360e.md)
 - [CVE-2026-139120: Linux Kernel blk-mq Queue Initialization Race Condition Enables Memory Corruption](critical/cve-2026-139120-linux-kernel-blk-mq-queue-initialization-race-co-0a230f.md)
 - [CVE-2026-139768: Critical Signed-to-Unsigned Confusion in Linux Kernel DLM Triggers Stack Buffer Overflow](critical/cve-2026-139768-critical-signed-to-unsigned-confusion-in-linux-k-ae865a.md)
 - [CVE-2026-140084: Authorization Bypass in Canonical LXD Resource-Creation Endpoints (5.21.0–5.21.9)](critical/cve-2026-140084-authorization-bypass-in-canonical-lxd-resource-c-92091a.md)
