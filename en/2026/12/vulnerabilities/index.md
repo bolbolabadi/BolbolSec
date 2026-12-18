@@ -1474,6 +1474,7 @@ Vulnerabilities
 - [CVE-2026-147070: High-Severity Privilege Escalation in Mozilla Safe Browsing](high/cve-2026-147070-high-severity-privilege-escalation-in-mozilla-sa-7e4728.md)
 - [CVE-2026-147071: Mozilla Firefox and Thunderbird DOM Navigation Privilege Escalation](high/cve-2026-147071-mozilla-firefox-and-thunderbird-dom-navigation-p-6d766e.md)
 - [CVE-2026-147072: Mozilla Firefox and Thunderbird JavaScript GC Use-After-Free](high/cve-2026-147072-mozilla-firefox-and-thunderbird-javascript-gc-us-41fa20.md)
+- [CVE-2026-147075: Use-After-Free in Mozilla's Networking Component Patched in Firefox and Thunderbird 162](high/cve-2026-147075-use-after-free-in-mozilla-s-networking-component-60a385.md)
 - [CVE-2026-147076: High-Severity Use-After-Free in Mozilla Firefox and Thunderbird Layout Component](high/cve-2026-147076-high-severity-use-after-free-in-mozilla-firefox--50f738.md)
 - [CVE-2026-147078: Mozilla Firefox and Thunderbird Layout Use-After-Free](high/cve-2026-147078-mozilla-firefox-and-thunderbird-layout-use-after-017a27.md)
 - [CVE-2026-147079: Mozilla Firefox and Thunderbird Use-After-Free Flaw in Text and Font Layout](high/cve-2026-147079-mozilla-firefox-and-thunderbird-use-after-free-f-8489f8.md)
