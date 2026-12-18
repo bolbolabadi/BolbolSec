@@ -1428,6 +1428,7 @@ Vulnerabilities
 - [CVE-2026-59055: Android Private Compute Core sandbox bypass enables local privilege escalation](high/cve-2026-59055-android-private-compute-core-sandbox-bypass-enabl-301a45.md)
 - [CVE-2026-59062: Logic Flaw in Android Cell Broadcast Handling Can Silently Suppress Emergency Alerts](high/cve-2026-59062-logic-flaw-in-android-cell-broadcast-handling-can-480efb.md)
 - [CVE-2026-59333: Spring Security IP Address Matching Flaw Can Bypass Access Controls](high/cve-2026-59333-spring-security-ip-address-matching-flaw-can-bypa-55e6b6.md)
+- [CVE-2026-59344: Metadata Filter Bypass in Spring AI CoherenceVectorStore Can Return Documents Beyond the Intended Scope](high/cve-2026-59344-metadata-filter-bypass-in-spring-ai-coherencevect-6f3bf5.md)
 - [CVE-2026-59374: Spring Framework DataBinder Restriction Bypass Targets Indexed Properties](high/cve-2026-59374-spring-framework-databinder-restriction-bypass-ta-fea90b.md)
 - [CVE-2026-59378: Spring Boot Authentication Bypass via Actuator–Jersey Path Overlap](high/cve-2026-59378-spring-boot-authentication-bypass-via-actuator-je-05252a.md)
 - [CVE-2026-59383: Spring JdbcMessageStore allow-list regression enables unrestricted Java deserialization](high/cve-2026-59383-spring-jdbcmessagestore-allow-list-regression-ena-687173.md)
