@@ -2763,6 +2763,7 @@ Vulnerabilities
 - [CVE-2026-126260: Critical SSRF Risk in FortiAnalyzer and FortiManager](critical/cve-2026-126260-critical-ssrf-risk-in-fortianalyzer-and-fortiman-4f5bc5.md)
 - [CVE-2026-127226: Govee Home Cloud API Password-Reset Endpoint Accepted Unlimited 4-Digit Code Guesses, Enabling Account Takeover](critical/cve-2026-127226-govee-home-cloud-api-password-reset-endpoint-acc-f98880.md)
 - [CVE-2026-127454: Critical Unauthenticated Oracle Internet Directory Takeover](critical/cve-2026-127454-critical-unauthenticated-oracle-internet-directo-aaf5f5.md)
+- [CVE-2026-127468 Enables Critical Oracle Forms Takeover](critical/cve-2026-127468-enables-critical-oracle-forms-takeover-a9fc9b.md)
 - [CVE-2026-127470: Critical Oracle Forms Vulnerability Enables Remote Takeover](critical/cve-2026-127470-critical-oracle-forms-vulnerability-enables-remo-128901.md)
 - [CVE-2026-127506: Critical Oracle Text Flaw Enables Network-Based Database Takeover](critical/cve-2026-127506-critical-oracle-text-flaw-enables-network-based--9c901f.md)
 - [CVE-2026-127566: Critical Unauthenticated Data Exposure in Oracle Business Intelligence Enterprise Edition](critical/cve-2026-127566-critical-unauthenticated-data-exposure-in-oracle-a02116.md)
