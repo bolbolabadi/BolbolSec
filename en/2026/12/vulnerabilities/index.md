@@ -846,6 +846,7 @@ Vulnerabilities
 - [CVE-2026-137950: Stored XSS Risk in Nks WP Responsive Tabs Plugin](high/cve-2026-137950-stored-xss-risk-in-nks-wp-responsive-tabs-plugin-25cce4.md)
 - [CVE-2026-137957: n8n Path Traversal Enables Unauthorized Downstream API Actions](high/cve-2026-137957-n8n-path-traversal-enables-unauthorized-downstre-3ecc06.md)
 - [CVE-2026-137959: Authorization Flaw in n8n Allows Workflow Activation With Other Users' Credentials](high/cve-2026-137959-authorization-flaw-in-n8n-allows-workflow-activa-38556c.md)
+- [CVE-2026-137974: Flawed Mount Source Validation in tuned's spindown-disk Script Enables Local Root on Red Hat Fast Datapath for RHEL 10](high/cve-2026-137974-flawed-mount-source-validation-in-tuned-s-spindo-399b87.md)
 - [CVE-2026-137977: Nmap use-after-free can disrupt DNS-enabled scans](high/cve-2026-137977-nmap-use-after-free-can-disrupt-dns-enabled-scan-d42c67.md)
 - [CVE-2026-137978: Use-after-free can disrupt Nmap DNS resolution](high/cve-2026-137978-use-after-free-can-disrupt-nmap-dns-resolution-3a03bb.md)
 - [CVE-2026-137980: undici Cache Stores Count Bytes, Not Objects — Chunked Responses Can Exhaust the Node.js Heap](high/cve-2026-137980-undici-cache-stores-count-bytes-not-objects-chun-d098ac.md)
