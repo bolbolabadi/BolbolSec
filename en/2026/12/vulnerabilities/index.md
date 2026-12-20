@@ -1790,6 +1790,7 @@ Vulnerabilities
 - [CVE-2026-66131: Use-After-Free in DNS-Resolved Address Handling During Socket Connect](high/cve-2026-66131-use-after-free-in-dns-resolved-address-handling-d-8079bb.md)
 - [CVE-2026-66136: PMIC driver block-read IOCTL flaw permits out-of-bounds memory reads](high/cve-2026-66136-pmic-driver-block-read-ioctl-flaw-permits-out-of--1fbe25.md)
 - [CVE-2026-67634: Heap Overflow Enables Authenticated Remote Code Execution in Microsoft SQL Server](high/cve-2026-67634-heap-overflow-enables-authenticated-remote-code-e-b11c3e.md)
+- [CVE-2026-67640: Stack-Based Buffer Overflow in Microsoft SQL Server Enables Authenticated Remote Code Execution](high/cve-2026-67640-stack-based-buffer-overflow-in-microsoft-sql-serv-44ca58.md)
 - [CVE-2026-67647: Authenticated Network Code Execution Flaw in Microsoft SQL Server](high/cve-2026-67647-authenticated-network-code-execution-flaw-in-micr-4b46ee.md)
 - [CVE-2026-68599: WLAN Out-of-Bounds Write Enables Adjacent Privilege Escalation](high/cve-2026-68599-wlan-out-of-bounds-write-enables-adjacent-privile-a7dcc2.md)
 - [CVE-2026-68602: Race Condition in WLAN Subsystem Enables Local Privilege Escalation](high/cve-2026-68602-race-condition-in-wlan-subsystem-enables-local-pr-faded5.md)
