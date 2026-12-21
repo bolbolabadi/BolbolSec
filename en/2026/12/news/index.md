@@ -475,6 +475,7 @@ News
 - [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
 - [OpenAI and Moonshot roll out graduated violence-prevention interventions in ChatGPT](informational/openai-and-moonshot-roll-out-graduated-violence-prevention-inter-61e468.md)
 - [OpenAI Announces GPT-6.2 Cyber for AI-Assisted Security Testing](informational/openai-announces-gpt-6-2-cyber-for-ai-assisted-security-testing-12cadf.md)
+- [OpenAI's 2026 Election Report: Scale of Civic Traffic and an Undocumented Image-Transformation Control](informational/openai-s-2026-election-report-scale-of-civic-traffic-and-an-undo-a97917.md)
 - [OpenJPEG 2.3.0 Memory-Exhaustion Denial of Service Highlights the Importance of Decoder Resource Controls](informational/openjpeg-2-3-0-memory-exhaustion-denial-of-service-highlights-th-ab7c61.md)
 - [OpenSSH 10.1 Highlights the Long-Term Risk of Classical SSH Key Exchange](informational/openssh-10-1-highlights-the-long-term-risk-of-classical-ssh-key--2d4a2c.md)
 - [Ornith-1.5-9B-GGUF Tops Hugging Face Model Downloads in 30-Day Snapshot](informational/ornith-1-5-9b-gguf-tops-hugging-face-model-downloads-in-30-day-s-40a260.md)
