@@ -278,6 +278,7 @@ Vulnerabilities
 - [CVE-2026-123399: Local Privilege Escalation in Windows Diagnostic Policy Service](high/cve-2026-123399-local-privilege-escalation-in-windows-diagnostic-8c11da.md)
 - [CVE-2026-123422: Forged Classification Labels Can Be Re-Signed by DCS for Windows](high/cve-2026-123422-forged-classification-labels-can-be-re-signed-by-03b935.md)
 - [CVE-2026-123428: Stored XSS in OpenEMR Portal Messaging Lets Patient Accounts Reach Into Staff Sessions](high/cve-2026-123428-stored-xss-in-openemr-portal-messaging-lets-pati-f65f32.md)
+- [CVE-2026-123451: Fortra DCS for Windows Lets a Local User Redirect AutoDiscovery and Leak Machine-Account Authentication](high/cve-2026-123451-fortra-dcs-for-windows-lets-a-local-user-redirec-1e85b2.md)
 - [CVE-2026-123780: OpenSSL ClientHello Memory Exhaustion Enables TLS and DTLS Denial of Service](high/cve-2026-123780-openssl-clienthello-memory-exhaustion-enables-tl-22365a.md)
 - [CVE-2026-123885: Spring Tools live information mode exposes Spring Boot apps to JMX remote code execution](high/cve-2026-123885-spring-tools-live-information-mode-exposes-sprin-0672a5.md)
 - [CVE-2026-124080: Heap Overflow in Windows SNMP Service Enables Network Code Execution](high/cve-2026-124080-heap-overflow-in-windows-snmp-service-enables-ne-1cb347.md)
