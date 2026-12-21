@@ -787,6 +787,7 @@ Vulnerabilities
 - [CVE-2026-136086: Stored XSS Risk in WpEvently Before 5.7.18](high/cve-2026-136086-stored-xss-risk-in-wpevently-before-5-7-18-2c7a41.md)
 - [CVE-2026-136104: PHP Object Injection in All-in-One WP Migration](high/cve-2026-136104-php-object-injection-in-all-in-one-wp-migration-c2a389.md)
 - [CVE-2026-136110: Reflected XSS Risk in WP Directory Kit](high/cve-2026-136110-reflected-xss-risk-in-wp-directory-kit-e8bfe6.md)
+- [CVE-2026-136125: Over-Privileged ClusterRole in OpenShift 4 Cluster Ingress Operator Opens Path to Cluster Admin](high/cve-2026-136125-over-privileged-clusterrole-in-openshift-4-clust-3e53ce.md)
 - [CVE-2026-136270: GNU C Library OUTPUT_CHARSET Flaw Enables Local Privilege Escalation](high/cve-2026-136270-gnu-c-library-output-charset-flaw-enables-local--912219.md)
 - [CVE-2026-13637: Stack-Based Buffer Overflow in Synology DSM Secure SignIn Service](high/cve-2026-13637-stack-based-buffer-overflow-in-synology-dsm-secur-d3e8af.md)
 - [CVE-2026-136458: Stored XSS in PPOM for WooCommerce](high/cve-2026-136458-stored-xss-in-ppom-for-woocommerce-fa8fe4.md)
