@@ -2831,6 +2831,7 @@
 - [CVE-2026-93646؛ اجرای فرمان از راه دور در Zimbra Collaboration Suite](critical/cve-2026-93646-zimbra-collaboration-suite-9ccfcd.md)
 - [CVE-2026-93648؛ اجرای کد در نشست کاربر Zimbra با اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](critical/cve-2026-93648-zimbra-db8b64.md)
 - [CVE-2026-96240؛ ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-96240-microsoft-identity-manager-0e83a4.md)
+- [CVE-2026-99858: نوشتن خارج از محدوده در مسیر nvmet-rdma هسته لینوکس](critical/cve-2026-99858-nvmet-rdma-57b662.md)
 - [CVE-2026-99891: اشاره‌گر نامعتبر در تجزیه‌گر Ceph هسته لینوکس روی کلاینت‌های ۳۲ بیتی](critical/cve-2026-99891-ceph-8e0654.md)
 - [CVE-2026-99894: نقص مقداردهی اولیه در libceph هسته لینوکس](critical/cve-2026-99894-libceph-1131bc.md)
 - [CVE-2026-99895: آسیب‌پذیری libceph در هسته لینوکس و خطر واقعی آن](critical/cve-2026-99895-libceph-7f98e9.md)
