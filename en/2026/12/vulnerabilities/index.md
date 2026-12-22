@@ -2704,6 +2704,7 @@ Vulnerabilities
 - [FFmpeg 8.0.x HLS Playlist Parser Denial-of-Service Vulnerability (OSV DHI-ZU2T-NRXE-4OIG-QFVD)](informational/ffmpeg-8-0-x-hls-playlist-parser-denial-of-service-vulnerability-089442.md)
 - [FileWatchTower (FWT): Sysmon-Based File Analysis for Windows Security Teams](informational/filewatchtower-fwt-sysmon-based-file-analysis-for-windows-securi-84598b.md)
 - [Form.io 2FA Bypass via Password Reset JWT Token Reuse](informational/form-io-2fa-bypass-via-password-reset-jwt-token-reuse-18bf07.md)
+- [GHSA-32J8-75H9-978F: Feed Record With No Linked Vulnerability — What the Entry Does and Does Not Say](informational/ghsa-32j8-75h9-978f-feed-record-with-no-linked-vulnerability-wha-fb145b.md)
 - [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
 - [GHSA-RGGM-JJMC-3394: A Wolfi kyverno Advisory Record That Arrives Without an Advisory](informational/ghsa-rggm-jjmc-3394-a-wolfi-kyverno-advisory-record-that-arrives-bd7733.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
