@@ -1469,6 +1469,7 @@
 - [CVE-2026-147056: استفاده پس از آزادسازی در Firefox و Thunderbird](high/cve-2026-147056-firefox-thunderbird-2c7c42.md)
 - [CVE-2026-147060؛ آسیب‌پذیری use-after-free در Graphics: WebRender](high/cve-2026-147060-use-after-free-graphics-webrender-173bc4.md)
 - [CVE-2026-147061؛ ارتقای امتیازات از راه دور در Firefox و Thunderbird](high/cve-2026-147061-firefox-thunderbird-e1243f.md)
+- [CVE-2026-147067؛ تحلیل آسیب‌پذیری use-after-free در JavaScript: GC](high/cve-2026-147067-use-after-free-javascript-gc-3dc24a.md)
 - [CVE-2026-147069؛ تحلیل آسیب‌پذیری Use-after-free در Firefox و Thunderbird](high/cve-2026-147069-use-after-free-firefox-thunderbird-45bd61.md)
 - [CVE-2026-147070؛ ارتقای امتیازات در Safe Browsing موزیلا](high/cve-2026-147070-safe-browsing-01696e.md)
 - [CVE-2026-147072؛ خطر آزادسازی نادرست حافظه در Firefox و Thunderbird](high/cve-2026-147072-firefox-thunderbird-914521.md)
