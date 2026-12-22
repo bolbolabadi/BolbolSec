@@ -2952,6 +2952,7 @@ Vulnerabilities
 - [CVE-2026-153054: LXD's Project Boundary Buckles Under Path Traversal, Symlink Following and Race Conditions](critical/cve-2026-153054-lxd-s-project-boundary-buckles-under-path-traver-628dbd.md)
 - [CVE-2026-154293: XStream RecordConverter Skips Type-Permission Whitelist, Opening a Path to Remote Code Execution](critical/cve-2026-154293-xstream-recordconverter-skips-type-permission-wh-472c16.md)
 - [CVE-2026-155242: Critical Use-After-Free in Chrome FileAPI Enables Code Execution Outside the Sandbox](critical/cve-2026-155242-critical-use-after-free-in-chrome-fileapi-enable-d51d87.md)
+- [CVE-2026-155716: Memory Corruption in HPE iLO 7 Firmware Update Manager Exposes Privileged Update Path](critical/cve-2026-155716-memory-corruption-in-hpe-ilo-7-firmware-update-m-8a2b4c.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
