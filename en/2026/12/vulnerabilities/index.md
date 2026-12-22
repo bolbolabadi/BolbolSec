@@ -2949,6 +2949,7 @@ Vulnerabilities
 - [CVE-2026-152163: Critical OS Command Injection in D-Link DIR-629 UPnP SSDP Service](critical/cve-2026-152163-critical-os-command-injection-in-d-link-dir-629--c86395.md)
 - [CVE-2026-152164: Critical Command Injection Exploited in D-Link AQUILA PRO AI M60](critical/cve-2026-152164-critical-command-injection-exploited-in-d-link-a-2106bf.md)
 - [CVE-2026-153033: LXD Migration rsync Receiver Exposes Host Block Devices to Container Creators](critical/cve-2026-153033-lxd-migration-rsync-receiver-exposes-host-block--f6d446.md)
+- [CVE-2026-153034: LXD xtables Firewall Teardown Flaw Turns Container Creation Rights Into Host Root](critical/cve-2026-153034-lxd-xtables-firewall-teardown-flaw-turns-contain-04b075.md)
 - [CVE-2026-153047: LXD OVN Authorization Flaw Lets Restricted Projects Escape Their Network Boundary](critical/cve-2026-153047-lxd-ovn-authorization-flaw-lets-restricted-proje-0c2495.md)
 - [CVE-2026-153051: LXD Disk Device and ID Mapping Flaws Allow Host Root Escalation](critical/cve-2026-153051-lxd-disk-device-and-id-mapping-flaws-allow-host--01760e.md)
 - [CVE-2026-153054: LXD's Project Boundary Buckles Under Path Traversal, Symlink Following and Race Conditions](critical/cve-2026-153054-lxd-s-project-boundary-buckles-under-path-traver-628dbd.md)
