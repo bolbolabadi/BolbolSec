@@ -318,6 +318,7 @@
 - [CVE-2026-125505؛ اشارهگر تهی در Microsoft Windows Search Component](high/cve-2026-125505-microsoft-windows-search-component-a99811.md)
 - [CVE-2026-125513: آسیب‌پذیری Type Confusion در Windows Management Instrumentation با امکان ارتقای امتیاز محلی](high/cve-2026-125513-type-confusion-windows-management-instrumentatio-9b99af.md)
 - [CVE-2026-125516؛ سرریز بافر Windows COM و خطر ارتقای سطح دسترسی محلی](high/cve-2026-125516-windows-com-1aa6bc.md)
+- [آسیب‌پذیری CVE-2026-125524 در Microsoft OneDrive؛ ارتقای امتیازات محلی از مسیر Link Following](high/cve-2026-125524-microsoft-onedrive-link-following-77bec4.md)
 - [CVE-2026-125526؛ تحلیل ارتقای امتیازات محلی در Windows Shell](high/cve-2026-125526-windows-shell-8d669a.md)
 - [CVE-2026-125527؛ سرریز بافر heap در Windows Win32K و خطر ارتقای امتیازات محلی](high/cve-2026-125527-heap-windows-win32k-4f0c24.md)
 - [CVE-2026-125529؛ سرریز بافر heap در Windows Management Instrumentation و خطر ارتقای امتیازات محلی](high/cve-2026-125529-heap-windows-management-instrumentation-54a16a.md)
