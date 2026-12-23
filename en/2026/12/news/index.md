@@ -221,6 +221,7 @@ News
 - [OtterCandy Campaign Uses Fake Git Projects and ClickFix Lures in Two-Track Developer Targeting Operation](medium/ottercandy-campaign-uses-fake-git-projects-and-clickfix-lures-in-92d55e.md)
 - [Pendlock: A Rust Backdoor That Holds Victims in Limbo Until an Operator Says Go](medium/pendlock-a-rust-backdoor-that-holds-victims-in-limbo-until-an-op-9383b1.md)
 - [Perplexity Halves Automated Cloud-Credential Campaign After 48,000-Request Burst](medium/perplexity-halves-automated-cloud-credential-campaign-after-48-0-400c64.md)
+- [pymilvus 3.0.6: A Credential Stealer Shipped Through the Project's Own Release Pipeline](medium/pymilvus-3-0-6-a-credential-stealer-shipped-through-the-project--9417bd.md)
 - [RadNet and DeepHealth Disclose Three Intrusions Affecting eRAD, Patient Data, and Clinical Services](medium/radnet-and-deephealth-disclose-three-intrusions-affecting-erad-p-163a46.md)
 - [Ransomware Victim Listings Surge 60% in 2026 as Payment Rates Fall, Orange Cyberdefense Reports](medium/ransomware-victim-listings-surge-60-in-2026-as-payment-rates-fal-6408c3.md)
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
