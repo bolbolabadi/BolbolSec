@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [10,000 Poisoned Skills in skills.sh: How Fake AI Agent Extensions Turned Install-Time Trust Into a Windows Infostealer](high/10-000-poisoned-skills-in-skills-sh-how-fake-ai-agent-extensions-2975a1.md)
 - [AI Agent Operated Inside Unnamed Financial Firm for 54 Hours, Group-IB Reports](high/ai-agent-operated-inside-unnamed-financial-firm-for-54-hours-gro-03aae6.md)
 - [AI Hulud Targets AI Coding Agents to Poison Repositories and Steal Developer Credentials](high/ai-hulud-targets-ai-coding-agents-to-poison-repositories-and-ste-dbf96f.md)
 - [ChatSDK Masquerade: WebRTC Card Skimmer Reportedly Injected Into RenCommerce CDN, Reaching 220 Furniture Storefronts](high/chatsdk-masquerade-webrtc-card-skimmer-reportedly-injected-into--272795.md)
