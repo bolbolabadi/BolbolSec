@@ -51,6 +51,7 @@ News
 - [Julia's CI Pipeline Reported Breached: AWS Keys and PyPI Tokens Stolen in Supply-Chain Credential Theft](high/julia-s-ci-pipeline-reported-breached-aws-keys-and-pypi-tokens-s-7a8b60.md)
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
 - [Latitude.sh Discloses Security Incident, Suspends Virtual Machines and Management Services](high/latitude-sh-discloses-security-incident-suspends-virtual-machine-ed1aa0.md)
+- [LeaderboardCoup: 10,000 Fake AI Coding Skills Turn skills.sh Into a Windows Infostealer Delivery Channel](high/leaderboardcoup-10-000-fake-ai-coding-skills-turn-skills-sh-into-2378bd.md)
 - [Malicious `microsoft-applicationinsights-common` Package Prompts Full-Compromise Response](high/malicious-microsoft-applicationinsights-common-package-prompts-f-335613.md)
 - [Microsoft Azure Storage Failure Cascades Across Cloud Services and Databases](high/microsoft-azure-storage-failure-cascades-across-cloud-services-a-54b310.md)
 - [Microsoft Reports Sub-Three-Hour Privileged Intrusions Using Agentic AI and Open-Source Offensive Tools](high/microsoft-reports-sub-three-hour-privileged-intrusions-using-age-d5e37d.md)
