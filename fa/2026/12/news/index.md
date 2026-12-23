@@ -511,6 +511,7 @@
 - [Semgrep Guardian؛ کنترل هوشمند کد تولید‌شده توسط عامل‌های کدنویسی](informational/semgrep-guardian-099c28.md)
 - [بازگشت Shai-Hulud؛ کرم زنجیرهٔ تأمین این‌بار سراغ عامل‌های کدنویسی هوش مصنوعی رفت](informational/shai-hulud-add03d.md)
 - [اتهام به متهم پرونده ShinyHunters: نقشه برای حذف فیزیکی پژوهشگر امنیتی گوگل و یک عضو پیشین گروه](informational/shinyhunters-8b40c5.md)
+- [Snipping Tool ویندوز ۱۱ یادداشت‌گذاری متنی گرفت؛ خبری که اخطار امنیتی نیست](informational/snipping-tool-5371a2.md)
 - [پنج سکوی SOC برای کوتاه‌کردن زمان پاسخ؛ این مقایسه چه می‌گوید و چه چیزی را نمی‌گوید](informational/soc-b47aaa.md)
 - [راهنمای انتخاب ابزار خودکارسازی SOC برای پاسخ سریع‌تر به رخداد](informational/soc-ca454e.md)
 - [دوره آموزشی امنیت ابری Techonquer: خبر شروع ثبت‌نام، نه یک آسیب‌پذیری](informational/techonquer-b1ee42.md)
