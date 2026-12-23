@@ -1459,6 +1459,7 @@ Vulnerabilities
 - [CVE-2026-144409: Prototype Pollution Risk in intlify vue-i18n Locale APIs](high/cve-2026-144409-prototype-pollution-risk-in-intlify-vue-i18n-loc-c47167.md)
 - [CVE-2026-144410: Emby Server authentication flaw enables administrator takeover and code execution](high/cve-2026-144410-emby-server-authentication-flaw-enables-administ-2ef155.md)
 - [CVE-2026-144417: JimuReport SQL Injection Exploitable Through Password-Less Shares](high/cve-2026-144417-jimureport-sql-injection-exploitable-through-pas-b528a1.md)
+- [CVE-2026-144419: Istio AuthorizationPolicy Bypass via HTTP/2 Method Casing](high/cve-2026-144419-istio-authorizationpolicy-bypass-via-http-2-meth-dbefdf.md)
 - [CVE-2026-144420: Istio Ambient Mode ServiceEntry Collision Crashes istiod](high/cve-2026-144420-istio-ambient-mode-serviceentry-collision-crashe-3bdbf2.md)
 - [CVE-2026-144450: Code Execution Risk in galpy Plot Caches](high/cve-2026-144450-code-execution-risk-in-galpy-plot-caches-b66eb2.md)
 - [CVE-2026-144458: Heap overflow in CERN ROOT multi-block decompression](high/cve-2026-144458-heap-overflow-in-cern-root-multi-block-decompres-15e960.md)
@@ -2342,6 +2343,7 @@ Vulnerabilities
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
 - [Stored XSS in Spina CMS Navigation Items Enables Privilege Escalation (CVE-2026-147290)](medium/stored-xss-in-spina-cms-navigation-items-enables-privilege-escal-023cb8.md)
 - [Stored XSS in Unlimited Elements For Elementor Plugin (CVE-2026-138487): What Site Owners Need to Know](medium/stored-xss-in-unlimited-elements-for-elementor-plugin-cve-2026-1-47590e.md)
+- [Veeam Flaws Reached CISA KEV 13 Days After Independent Reporting, Weekly CVE Tally Shows](medium/veeam-flaws-reached-cisa-kev-13-days-after-independent-reporting-2e4af6.md)
 - [Windows 11 Update Boot Loops Linked to Legacy PxHlpa64.sys Driver](medium/windows-11-update-boot-loops-linked-to-legacy-pxhlpa64-sys-drive-7d1db5.md)
 
 ## Low
