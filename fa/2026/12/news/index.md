@@ -296,6 +296,7 @@
 - [نشت داده در Australia Post؛ اطلاعات ۵ میلیون مشتری و ۳۳۵ هزار کارمند در معرض مهندسی اجتماعی](informational/australia-post-91ab9b.md)
 - [مدیریت وضعیت امنیتی Azure؛ مقایسه Defender for Cloud با سکوهای ثالث](informational/azure-defender-for-cloud-36e419.md)
 - [اختلال چندناحیه‌ای Azure؛ خرابی RDAgent و آسیب به سرویس‌های وابسته](informational/azure-rdagent-a67017.md)
+- [Braodo Stealer؛ گذرواژه‌های مرورگر از مسیر GitHub و فایل‌های فریبنده](informational/braodo-stealer-github-3d1418.md)
 - [کمپین CaptiveCrunch؛ تهدیدی برای کاربران وای‌فای هتل و سالن‌های کنفرانس](informational/captivecrunch-bbaff5.md)
 - [رکورد ناقص CGA-JP76-HPQ9-73PG؛ چرا نباید آن را یک آسیب‌پذیری جدی دانست؟](informational/cga-jp76-hpq9-73pg-b018fa.md)
 - [ورشکستگی Character.AI و مالکیت گفتگوهای خصوصی هوش مصنوعی](informational/character-ai-f74a2c.md)
