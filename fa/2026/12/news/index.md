@@ -281,6 +281,7 @@
 
 ## اطلاع‌رسانی
 
+- [چالش کدنویسی جعلی و نشت گزارش‌شده در 1Password؛ چه چیزی تأیید شده و چه چیزی نه](informational/1password-879d46.md)
 - [نفوذ به 1Password از درِ گیت‌هاب؛ رمز‌های شما امن ماند، ولی زنجیره تأمین نه](informational/1password-936743.md)
 - [قطع موقت سرویس‌های آنلاین AARP؛ نگرانی امنیتی هنوز شفاف نشده](informational/aarp-f43b9a.md)
 - [معرفی Agentic Investigations در Doppel؛ خودکارسازی تحقیقات URL مشکوک](informational/agentic-investigations-doppel-url-4985ce.md)
