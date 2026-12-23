@@ -1832,6 +1832,7 @@
 
 - [افشای اطلاعات در سیستم رأی‌گیری Anurag-cod4fun — بررسی CVE-2026-140586](medium/anurag-cod4fun-cve-2026-140586-b5a365.md)
 - [افشای اسرار در گزارش‌های Apache Camel با CVE-2026-129893](medium/apache-camel-cve-2026-129893-25557a.md)
+- [کلید پیش‌فرض API داخلی Dify: اکسپلویت عمومیِ بدون شناسه CVE راه دسترسی میان‌مستأجری را باز می‌کند](medium/api-dify-cve-c84446.md)
 - [افشای کلید API در لاگ‌های IBM Langflow OSS با CVE-2026-128879](medium/api-ibm-langflow-oss-cve-2026-128879-d2e10f.md)
 - [نشت داده‌های حساس در Arraytics Booktics — آسیب‌پذیری CVE-2026-134940](medium/arraytics-booktics-cve-2026-134940-a2d6c2.md)
 - [افشای اطلاعات محصولات در CRMEB 6.0.0 با CVE-2026-146605](medium/crmeb-6-0-0-cve-2026-146605-be45eb.md)
@@ -2601,6 +2602,7 @@
 - [دو مسیر قدیمی برای تسلط بر پایگاه داده: ارتقای امتیازات در Apache CouchDB و اجرای کد در OrientDB](critical/apache-couchdb-orientdb-858532.md)
 - [دو مسیر بحرانی در Bahmni Core: نوشتن فایل از راه دور و تزریق SQL](critical/bahmni-core-sql-3fa1c3.md)
 - [CVE-2017-17733؛ اجرای کد از راه دور در Maccms 8.x](critical/cve-2017-17733-maccms-8-x-613783.md)
+- [CVE-2017-9248: ابزار عمومی حمله، بازیابی کلید رمزنگاری Telerik را آسان‌تر کرده است](critical/cve-2017-9248-telerik-34cec8.md)
 - [CVE-2024-4058؛ اشتباه نوع در ANGLE و خطر خرابی heap در Google Chrome](critical/cve-2024-4058-angle-heap-google-chrome-64189d.md)
 - [CVE-2024-4558؛ خرابی حافظه در ANGLE و خطر اجرای کد از راه دور در Google Chrome](critical/cve-2024-4558-angle-google-chrome-146008.md)
 - [CVE-2025-10353: بارگذاری بدون محدودیت فایل در ماژول melis-cms-slider و اجرای کد از راه دور](critical/cve-2025-10353-melis-cms-slider-b883da.md)
