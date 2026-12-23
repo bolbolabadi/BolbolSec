@@ -2959,6 +2959,7 @@ Vulnerabilities
 - [CVE-2026-153034: LXD xtables Firewall Teardown Flaw Turns Container Creation Rights Into Host Root](critical/cve-2026-153034-lxd-xtables-firewall-teardown-flaw-turns-contain-04b075.md)
 - [CVE-2026-153047: LXD OVN Authorization Flaw Lets Restricted Projects Escape Their Network Boundary](critical/cve-2026-153047-lxd-ovn-authorization-flaw-lets-restricted-proje-0c2495.md)
 - [CVE-2026-153051: LXD Disk Device and ID Mapping Flaws Allow Host Root Escalation](critical/cve-2026-153051-lxd-disk-device-and-id-mapping-flaws-allow-host--01760e.md)
+- [CVE-2026-153053: LXD Project Isolation Collapses Under Crafted Requests and Certificates (CVSS 9.9)](critical/cve-2026-153053-lxd-project-isolation-collapses-under-crafted-re-a99d76.md)
 - [CVE-2026-153054: LXD's Project Boundary Buckles Under Path Traversal, Symlink Following and Race Conditions](critical/cve-2026-153054-lxd-s-project-boundary-buckles-under-path-traver-628dbd.md)
 - [CVE-2026-154293: XStream RecordConverter Skips Type-Permission Whitelist, Opening a Path to Remote Code Execution](critical/cve-2026-154293-xstream-recordconverter-skips-type-permission-wh-472c16.md)
 - [CVE-2026-155242: Critical Use-After-Free in Chrome FileAPI Enables Code Execution Outside the Sandbox](critical/cve-2026-155242-critical-use-after-free-in-chrome-fileapi-enable-d51d87.md)
