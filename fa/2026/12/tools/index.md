@@ -61,6 +61,7 @@
 - [PowerSploit؛ جعبه‌ابزار متروک PowerShell و ریسک‌های امنیتی آن](informational/powersploit-powershell-54cdb7.md)
 - [Process Inject Kit: پورت کد تزریق فرایند از Cobalt Strike به قالب BOF](informational/process-inject-kit-cobalt-strike-bof-792e9a.md)
 - [RedELK؛ ابزار پایش عملیات تیم قرمز با حساسیت بالای داده](informational/redelk-047ded.md)
+- [تحلیل فنی جعبه‌ابزار خروج غیرمجاز داده: رمزنگاری ترکیبی RSA-OAEP و AES-GCM، برداشت گذرواژه مرورگر و سرور جمع‌آورنده HTTP](informational/rsa-oaep-aes-gcm-http-5927ba.md)
 - [بررسی rtpnatscan و ابزار بهره‌برداری KIТPLOIT:TOOLS-GITHUB-KAPEJOD-RTPNATSCAN](informational/rtpnatscan-ki-ploit-tools-github-kapejod-rtpnatscan-ac451a.md)
 - [Scoring Engine: سکوی متن‌باز برای برگزاری رقابت‌های امنیتی تیم‌های قرمز، سفید و آبی](informational/scoring-engine-5f046a.md)
 - [بررسی امنیتی scrcpy v5.0.1؛ هشدار واقعی یا فقط معرفی ابزار؟](informational/scrcpy-v5-0-1-1de9ec.md)
