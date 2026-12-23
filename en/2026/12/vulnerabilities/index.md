@@ -2349,6 +2349,7 @@ Vulnerabilities
 ## Low
 
 - [Apache NiFi Process Group Flow Replacement Allows Parameter Provider Attachment Across Authorization Tiers (CVE-2026-107164)](low/apache-nifi-process-group-flow-replacement-allows-parameter-prov-6b8b79.md)
+- [Beneath the Head Unit UI: An Android IVI Background Activity Launch PoC Turns a ContentProvider Into a Launch Pad](low/beneath-the-head-unit-ui-an-android-ivi-background-activity-laun-a492f9.md)
 - [CVE-2026-103516: CSRF Enables Price-History Deletion in HuCommerce WooCommerce Plugin](low/cve-2026-103516-csrf-enables-price-history-deletion-in-hucommerc-e54449.md)
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
 - [CVE-2026-109906: Use-After-Free in SUSE-Specific grub2 Bootloader Patches](low/cve-2026-109906-use-after-free-in-suse-specific-grub2-bootloader-6a292b.md)
