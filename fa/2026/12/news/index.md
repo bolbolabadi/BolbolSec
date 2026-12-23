@@ -69,6 +69,7 @@
 - [افشای اطلاعات در سیستم رأی‌گیری Anurag-cod4fun — بررسی CVE-2026-140586](medium/anurag-cod4fun-cve-2026-140586-b5a365.md)
 - [افشای اسرار در گزارش‌های Apache Camel با CVE-2026-129893](medium/apache-camel-cve-2026-129893-25557a.md)
 - [افشای کلید API در لاگ‌های IBM Langflow OSS با CVE-2026-128879](medium/api-ibm-langflow-oss-cve-2026-128879-d2e10f.md)
+- [Ardian نفوذ به سامانه CRM را تأیید کرد؛ گروه WhiteArmor مدعی ۵۸۱ گیگابایت داده و ۱۰ میلیون دلار بیت‌کوین است](medium/ardian-crm-whitearmor-fe6e94.md)
 - [ARTEX و گسترش حمله‌های خودکار به بدهی فناوری سازمان‌ها](medium/artex-5bb7ef.md)
 - [نشت BreachForums: ۷۱۱٬۵۰۰ نشانی ایمیل، هش Argon2 و پیام‌های خصوصی در دست رقبا](medium/breachforums-argon2-78b473.md)
 - [آسیب‌پذیری CVE-2026-103652؛ تزریق LDAP در HAVELSAN Liman MYS پیش از نسخه 2.3.5 - 1132](medium/cve-2026-103652-ldap-havelsan-liman-mys-2-3-5-1132-effcb5.md)
