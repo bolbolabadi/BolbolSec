@@ -2815,6 +2815,7 @@
 - [CVE-2026-152163؛ تزریق فرمان از راه دور در D-Link DIR-629 1.03.B01](critical/cve-2026-152163-d-link-dir-629-1-03-b01-a9a470.md)
 - [CVE-2026-152164: آسیب‌پذیری تزریق فرمان در روتر D-Link AQUILA PRO AI M60](critical/cve-2026-152164-d-link-aquila-pro-ai-m60-09a4a1.md)
 - [CVE-2026-156255؛ پیمایش مسیر در رابط وب روتر Linksys Velop LN1100](critical/cve-2026-156255-linksys-velop-ln1100-2637f6.md)
+- [CVE-2026-156447: سرویس انتقال فایل دستگاه‌های Yealink محدوده مسیر را رعایت نمی‌کند](critical/cve-2026-156447-yealink-09d363.md)
 - [CVE-2026-158251: تزریق فرمان در Proxmox VE دست مدیر SDN را به root روی همهٔ گره‌های خوشه می‌رس‌اند](critical/cve-2026-158251-proxmox-ve-sdn-root-103e28.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-18919؛ تزریق SQL در DSM و خطر خواندن و نوشتن فایل](critical/cve-2026-18919-sql-dsm-44ce65.md)
