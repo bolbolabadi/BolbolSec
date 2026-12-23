@@ -2193,6 +2193,7 @@
 - [CVE-2026-99916: نشت داده‌های پنهان در مسیر truncate هسته لینوکس](medium/cve-2026-99916-truncate-2e0798.md)
 - [CVE-2026-99981؛ ناهماهنگی همگام‌سازی جدول صفحه در drm/amdgpu](medium/cve-2026-99981-drm-amdgpu-9b0f1d.md)
 - [آسیب‌پذیری CVE-۲۰۲۶-۱۴۴۶۲۴ در کتابخانه Remarkable؛ انکار سرویس با یک فایل Markdown بزرگ](medium/cve-remarkable-markdown-aba246.md)
+- [گزارش هفتگی CVE؛ ۵٬۲۱۷ آسیب‌پذیری تازه و علامت‌گذاری زودهنگام ایراد‌های Veeam، ۱۳ روز قبل از CISA KEV](medium/cve-veeam-cisa-kev-bb54ba.md)
 - [آسیب‌پذیری ارتقای امتیازات در Dell Secure Connect Gateway - Virtual Edition (CVE-2026-81223)](medium/dell-secure-connect-gateway-virtual-edition-cve-2026-81223-5aab44.md)
 - [هر کاربر لاگین‌شده dotCMS می‌تواند سرور را به هر URL دلخواه هدایت کند (CVE-2026-126117)](medium/dotcms-url-cve-2026-126117-3df415.md)
 - [آسیب‌پذیری ذخیره‌شده اسکریپت‌نویسی بین‌سایتی در ماژول Drupal Redirect Bulk — CVE-2026-142430](medium/drupal-redirect-bulk-cve-2026-142430-af34e7.md)
