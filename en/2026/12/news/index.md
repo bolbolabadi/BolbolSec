@@ -37,6 +37,7 @@ News
 - [CVE-2026-92352: Improper Validation in Unisoc T8100 and T9100 Modem Firmware Enables Transient 5G Denial of Service](high/cve-2026-92352-improper-validation-in-unisoc-t8100-and-t9100-mod-c36800.md)
 - [CyberStrikeAI-Linked Linux Breach Shows the New Speed of Intrusion](high/cyberstrikeai-linked-linux-breach-shows-the-new-speed-of-intrusi-ba2257.md)
 - [Czech Interior Ministry Cyberattack: PM Babiš Blames 'Systemic Failure' as Identity Services Remain Disrupted](high/czech-interior-ministry-cyberattack-pm-babis-blames-systemic-fai-605841.md)
+- [Demon Cookies: Fake Adobe Sign Lures and a Client-Side Device-Code Trick Against Microsoft 365](high/demon-cookies-fake-adobe-sign-lures-and-a-client-side-device-cod-cbf403.md)
 - [DEUTZ SerDia Update Channel Reportedly Used to Distribute Credential-Stealing Malware](high/deutz-serdia-update-channel-reportedly-used-to-distribute-creden-587295.md)
 - [Fake Adobe Update Emails Deploy Remote Access Trojans at Scale](high/fake-adobe-update-emails-deploy-remote-access-trojans-at-scale-0a8410.md)
 - [FCA Warns UK Financial Sector Is Unprepared for a Severe Cyber Crisis](high/fca-warns-uk-financial-sector-is-unprepared-for-a-severe-cyber-c-8ac313.md)
