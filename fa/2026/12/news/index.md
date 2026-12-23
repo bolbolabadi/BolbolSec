@@ -8,6 +8,7 @@
 - [خودگسترایی کرم سایبری از راه آسیب‌پذیری بحرانی ASP.NET در سرور‌های Microsoft IIS](high/asp-net-microsoft-iis-b55f59.md)
 - [قطعی گسترده Azure؛ اختلال ذخیره‌سازی ابری و بازیابی تدریجی سرویس‌ها](high/azure-112544.md)
 - [CAPTCHA جعلی و ClickFix؛ تله‌ای برای سرقت داده از ویندوز و مک](high/captcha-clickfix-8e0381.md)
+- [دو روز صفر ناشناخته در CatDV Server؛ کوانتوم بهره‌برداری واقعی را تأیید کرد](high/catdv-server-853a10.md)
 - [CJDoor؛ بدافزار لینوکسی پنهان‌شده در شبکه مش cjdns](high/cjdoor-cjdns-7290b4.md)
 - [CVE-2026-106476؛ سوءاستفاده از resource proxy در پلاگین Amazon Managed Service for Prometheus](high/cve-2026-106476-resource-proxy-amazon-managed-service-for-promet-a2aaed.md)
 - [CVE-2026-124827 در Django: پارامتر name در RasterField و خطر اجرای کد از راه دور](high/cve-2026-124827-django-name-rasterfield-49596f.md)
