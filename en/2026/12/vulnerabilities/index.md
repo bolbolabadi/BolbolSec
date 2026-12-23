@@ -2969,6 +2969,7 @@ Vulnerabilities
 - [CVE-2026-155706: Pre-Authentication Information Exposure in HPE Integrated Lights-Out (iLO) via IPMI-over-LAN](critical/cve-2026-155706-pre-authentication-information-exposure-in-hpe-i-eadfb5.md)
 - [CVE-2026-155716: Memory Corruption in HPE iLO 7 Firmware Update Manager Exposes Privileged Update Path](critical/cve-2026-155716-memory-corruption-in-hpe-ilo-7-firmware-update-m-8a2b4c.md)
 - [CVE-2026-156255: Public Exploit Code Exists for Path Traversal in Linksys Velop LN1100 Web CGI Handler](critical/cve-2026-156255-public-exploit-code-exists-for-path-traversal-in-1b16b6.md)
+- [CVE-2026-156447: Yealink Device File Transfer Service Fails to Enforce Path Scope (CVSS 9.6)](critical/cve-2026-156447-yealink-device-file-transfer-service-fails-to-en-d65e76.md)
 - [CVE-2026-158251: Proxmox VE SDN Subnet Field Turns Delegated Admin Into Cluster-Wide Root](critical/cve-2026-158251-proxmox-ve-sdn-subnet-field-turns-delegated-admi-97c37f.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
