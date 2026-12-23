@@ -68,6 +68,7 @@ News
 
 ## Medium
 
+- [100 Months for the Middleman: How a Financier Sold Russian-Backed SCADA Sabotage to the Highest Bidder](medium/100-months-for-the-middleman-how-a-financier-sold-russian-backed-f04849.md)
 - [19 Malicious Firefox Extensions Uncovered in Corporate Banking Credential Theft Campaign](medium/19-malicious-firefox-extensions-uncovered-in-corporate-banking-c-b915b1.md)
 - [Apache Camel CVE-2026-129893: Secrets Exposed in Logs](medium/apache-camel-cve-2026-129893-secrets-exposed-in-logs-323a5c.md)
 - [Ardian Confirms CRM Data Breach as 'WhiteArmor' Claims 581GB Theft and a $10M Bitcoin Demand](medium/ardian-confirms-crm-data-breach-as-whitearmor-claims-581gb-theft-f27039.md)
