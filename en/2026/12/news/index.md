@@ -447,6 +447,7 @@ News
 - [DoorDash Data Breach Report: AI-Driven Attack Claim Requires Primary-Source Verification](informational/doordash-data-breach-report-ai-driven-attack-claim-requires-prim-b7380c.md)
 - [Doppel Introduces Agentic Investigations for Suspicious URL Triage and Campaign Linkage](informational/doppel-introduces-agentic-investigations-for-suspicious-url-tria-e757f2.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
+- [Eurostar Confirms Supplier Application Breach Exposed Passenger Booking Data Days Before Christmas](informational/eurostar-confirms-supplier-application-breach-exposed-passenger--12f207.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
