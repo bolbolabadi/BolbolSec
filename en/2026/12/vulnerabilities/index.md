@@ -2968,6 +2968,7 @@ Vulnerabilities
 - [CVE-2026-155242: Critical Use-After-Free in Chrome FileAPI Enables Code Execution Outside the Sandbox](critical/cve-2026-155242-critical-use-after-free-in-chrome-fileapi-enable-d51d87.md)
 - [CVE-2026-155706: Pre-Authentication Information Exposure in HPE Integrated Lights-Out (iLO) via IPMI-over-LAN](critical/cve-2026-155706-pre-authentication-information-exposure-in-hpe-i-eadfb5.md)
 - [CVE-2026-155716: Memory Corruption in HPE iLO 7 Firmware Update Manager Exposes Privileged Update Path](critical/cve-2026-155716-memory-corruption-in-hpe-ilo-7-firmware-update-m-8a2b4c.md)
+- [CVE-2026-156255: Public Exploit Code Exists for Path Traversal in Linksys Velop LN1100 Web CGI Handler](critical/cve-2026-156255-public-exploit-code-exists-for-path-traversal-in-1b16b6.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
