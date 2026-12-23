@@ -68,6 +68,7 @@
 - [Securekit: هسته امنیتی اجرای ابزار در سامانه‌های عامل‌محور هوش مصنوعی](informational/securekit-680287.md)
 - [Semgrep Guardian؛ کنترل هوشمند کد تولید‌شده توسط عامل‌های کدنویسی](informational/semgrep-guardian-099c28.md)
 - [آشنایی با Semgrep Preflight: بازبینی هوشمند کد پیش از ادغام](informational/semgrep-preflight-57c330.md)
+- [SheetSploit؛ بررسی فنی ابزار کنسول C# برای سیل اتصال TCP](informational/sheetsploit-c-tcp-adc96e.md)
 - [راهنمای انتخاب ابزار خودکارسازی SOC برای پاسخ سریع‌تر به رخداد](informational/soc-ca454e.md)
 - [راهنمای کاربردی strace برای مشاهده فراخوانی‌های سیستمی در لینوکس](informational/strace-1e3e0e.md)
 - [Subfindr؛ ابزار GitHub برای کشف زیرساخت‌های زیر submeter](informational/subfindr-github-submeter-d212d3.md)
