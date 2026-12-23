@@ -300,6 +300,7 @@ News
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Anthropic Lattice Research Does Not Break ML-KEM or ML-DSA, but Reinforces the Case for Crypto Agility](informational/anthropic-lattice-research-does-not-break-ml-kem-or-ml-dsa-but-r-827590.md)
 - [Anthropic’s Theoretical Cryptography Research Sparks RSA-2048 False Alarm](informational/anthropic-s-theoretical-cryptography-research-sparks-rsa-2048-fa-2eafe7.md)
+- [Apple's On-Device Siri Agent Ambitions Surface Through a Job Listing, Not a Security Advisory](informational/apple-s-on-device-siri-agent-ambitions-surface-through-a-job-lis-aeee52.md)
 - [APT41 Reportedly Compromised At Least Six US State Government Networks](informational/apt41-reportedly-compromised-at-least-six-us-state-government-ne-edf56a.md)
 - [ARTE Breach Exposes 576,724 Accounts, Raising Credential Reuse Concerns](informational/arte-breach-exposes-576-724-accounts-raising-credential-reuse-co-e35625.md)
 - [Artex Prompt Injection Flaw Could Turn Websites Into a Command Channel](informational/artex-prompt-injection-flaw-could-turn-websites-into-a-command-c-c16ae3.md)
