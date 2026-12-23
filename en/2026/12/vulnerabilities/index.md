@@ -2345,6 +2345,7 @@ Vulnerabilities
 - [Stored XSS in Unlimited Elements For Elementor Plugin (CVE-2026-138487): What Site Owners Need to Know](medium/stored-xss-in-unlimited-elements-for-elementor-plugin-cve-2026-1-47590e.md)
 - [Veeam Flaws Reached CISA KEV 13 Days After Independent Reporting, Weekly CVE Tally Shows](medium/veeam-flaws-reached-cisa-kev-13-days-after-independent-reporting-2e4af6.md)
 - [Windows 11 Update Boot Loops Linked to Legacy PxHlpa64.sys Driver](medium/windows-11-update-boot-loops-linked-to-legacy-pxhlpa64-sys-drive-7d1db5.md)
+- [Wireshark 5.0.1 Closes 17 Vulnerabilities, Including an Untrusted-Code Path and a Windows NTLM Credential Leak](medium/wireshark-5-0-1-closes-17-vulnerabilities-including-an-untrusted-88e97b.md)
 
 ## Low
 
