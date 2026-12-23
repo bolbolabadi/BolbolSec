@@ -2323,6 +2323,7 @@ Vulnerabilities
 - [CVE-2026-99903: Linux Ceph Inline-Read Flaw Can Expose Kernel Heap Memory](medium/cve-2026-99903-linux-ceph-inline-read-flaw-can-expose-kernel-hea-905fdc.md)
 - [CVE-2026-99916: Linux Kernel Page-Cache Flaw Can Expose Stale File Data](medium/cve-2026-99916-linux-kernel-page-cache-flaw-can-expose-stale-fil-5054be.md)
 - [CVE-2026-99930: Linux Kernel Commit-Charge Leak on Failed MAP_FIXED mmap Lets Local Users Skew Global Accounting](medium/cve-2026-99930-linux-kernel-commit-charge-leak-on-failed-map-fix-01a231.md)
+- [Dify Inner API Default Key PoC Claims Cross-Tenant File Upload Without a CVE](medium/dify-inner-api-default-key-poc-claims-cross-tenant-file-upload-w-525853.md)
 - [DPDK vhost-crypto TOCTOU Flaw Enables Guest-Triggered Out-of-Bounds Write](medium/dpdk-vhost-crypto-toctou-flaw-enables-guest-triggered-out-of-bou-e82e7c.md)
 - [EUVD-2026-154656: EduSoho Homework Result IDOR Exposes Student Data](medium/euvd-2026-154656-edusoho-homework-result-idor-exposes-student-da-2ecb71.md)
 - [EUVD-2026-157574: Stored XSS in FunnelKit Payment Gateway for Stripe WooCommerce Plugin via `errormessage` Parameter](medium/euvd-2026-157574-stored-xss-in-funnelkit-payment-gateway-for-str-7c8cc7.md)
