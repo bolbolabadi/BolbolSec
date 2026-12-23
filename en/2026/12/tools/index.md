@@ -82,6 +82,7 @@ Tools
 - [When an 'Exploit' Listing Is Just a README: A Look at MasterParser v2.5](informational/when-an-exploit-listing-is-just-a-readme-a-look-at-masterparser--c09e57.md)
 - [Wifi-Dumper and Fern-Wifi-Cracker: Wireless Security Auditing Tools Compared](informational/wifi-dumper-and-fern-wifi-cracker-wireless-security-auditing-too-354ea2.md)
 - [wpCrack v1.0: A WordPress Password-Cracking Tool, Not a New Vulnerability](informational/wpcrack-v1-0-a-wordpress-password-cracking-tool-not-a-new-vulner-ba90b9.md)
+- [WSE2 Exfiltration Toolkit: Browser Credential Harvesting, RSA-OAEP Sealing and a Token-Gated Collector](informational/wse2-exfiltration-toolkit-browser-credential-harvesting-rsa-oaep-56a781.md)
 
 ## Critical
 
