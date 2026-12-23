@@ -29,6 +29,7 @@ Write-ups
 - [High Precision, Low Recall: Semgrep’s Colosseum Study on AI Vulnerability Detection](informational/high-precision-low-recall-semgrep-s-colosseum-study-on-ai-vulner-a344e7.md)
 - [How a Researcher Built a Reproducible SQL Injection Lab to Benchmark ModSecurity + OWASP CRS 3.3.5](informational/how-a-researcher-built-a-reproducible-sql-injection-lab-to-bench-d55844.md)
 - [Iran’s State-Sponsored Cyber Capability: Strategic Context Without an Immediate Technical Alert](informational/iran-s-state-sponsored-cyber-capability-strategic-context-withou-872067.md)
+- [Patch Latency as an Exposure Surface: Reading Picus Labs' 'Mitigate First' Claim](informational/patch-latency-as-an-exposure-surface-reading-picus-labs-mitigate-c6bac6.md)
 - [PortSwigger SQL Injection Walkthrough PoC: Informational Lab-Based Risk](informational/portswigger-sql-injection-walkthrough-poc-informational-lab-base-db7ab6.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Scopeward and the MCP Security Boundary: Orchestration Is Not the Same as Scope Enforcement](informational/scopeward-and-the-mcp-security-boundary-orchestration-is-not-the-6f9923.md)
