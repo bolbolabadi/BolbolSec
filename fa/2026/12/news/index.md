@@ -427,6 +427,7 @@
 - [بررسی فنی dex: صفحهٔ معرفی ابزار، نه آسیب‌پذیری تأیید‌شده](informational/dex-194b6e.md)
 - [آسیب‌پذیری double-free در درایور switchtec-dma با شناسه CVE-2026-139526](informational/double-free-switchtec-dma-cve-2026-139526-b10636.md)
 - [خواند خارج از محدوده در بارگذار ELF هسته لینوکس (CVE-2026-139063)](informational/elf-cve-2026-139063-92454f.md)
+- [Eurostar تأیید کرد: داده مسافران از مسیر یک نرم‌افزار تأمین‌کننده بیرون رفت](informational/eurostar-808db9.md)
 - [اعلان‌های جعلی از File Explorer: نقد ماژول ضدتقلب Hyperion در Roblox](informational/file-explorer-hyperion-roblox-b74471.md)
 - [مهاجرت پساکوانتومی در شبکه‌های سازمانی: تهدید «جمع کن، بعداً رمزگشایی کن» و رویکرد کنترل‌شده Fortinet](informational/fortinet-37f115.md)
 - [بن‌بست در درایور garmin_gps کرنل لینوکس؛ CVE-2026-142993 یک وصله پایداری است، نه یک حمله](informational/garmin-gps-cve-2026-142993-9e3b5e.md)
