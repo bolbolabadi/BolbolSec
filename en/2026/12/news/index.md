@@ -487,6 +487,7 @@ News
 - [OpenSSH 10.1 Highlights the Long-Term Risk of Classical SSH Key Exchange](informational/openssh-10-1-highlights-the-long-term-risk-of-classical-ssh-key--2d4a2c.md)
 - [Ornith-1.5-9B-GGUF Tops Hugging Face Model Downloads in 30-Day Snapshot](informational/ornith-1-5-9b-gguf-tops-hugging-face-model-downloads-in-30-day-s-40a260.md)
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
+- [Ottawa's New Cyber Resilience Push: What Canada's AI-Attack Warning Actually Says — and What It Doesn't](informational/ottawa-s-new-cyber-resilience-push-what-canada-s-ai-attack-warni-5101de.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [Port of Rotterdam Authority Confirms Employee Data Exposure After Cyberattack](informational/port-of-rotterdam-authority-confirms-employee-data-exposure-afte-cf81c9.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
