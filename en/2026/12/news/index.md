@@ -509,6 +509,7 @@ News
 - [The CISO’s Expanding Mandate: From Risk Management to Cyber Resilience](informational/the-ciso-s-expanding-mandate-from-risk-management-to-cyber-resil-9da084.md)
 - [The First 48 Hours After a Vulnerability Report: A SaaS Startup Playbook](informational/the-first-48-hours-after-a-vulnerability-report-a-saas-startup-p-4699fd.md)
 - [The Human Weight of Cybersecurity Leadership: What Senior CISOs Say About Pressure, Trust and Preparedness](informational/the-human-weight-of-cybersecurity-leadership-what-senior-cisos-s-b6d795.md)
+- [Tool Sprawl Isn't a Shopping Problem: Snapsec's Argument That the Gaps Between Security Tools Are Where Findings Go to Die](informational/tool-sprawl-isn-t-a-shopping-problem-snapsec-s-argument-that-the-062f48.md)
 - [TP-Link Systems Rebrands as Arqorem: Vendor Identity Churn Without a Vulnerability](informational/tp-link-systems-rebrands-as-arqorem-vendor-identity-churn-withou-fa55dd.md)
 - [U.S. Charges and Sanctions Target Internet Services Linked to Myanmar Scam Compound](informational/u-s-charges-and-sanctions-target-internet-services-linked-to-mya-c85ca7.md)
 - [UK Exercises Coordinated Response to Major Cyber Incidents](informational/uk-exercises-coordinated-response-to-major-cyber-incidents-c7c868.md)
