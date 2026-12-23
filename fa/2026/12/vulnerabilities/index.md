@@ -2603,7 +2603,6 @@
 
 ## Critical
 
-- [تزریق کد بحرانی در Adobe Experience Manager Forms؛ CVE-2026-119015 راه اجرای کد دلخواه را باز می‌کند](critical/adobe-experience-manager-forms-cve-2026-119015-cabce9.md)
 - [دو مسیر قدیمی برای تسلط بر پایگاه داده: ارتقای امتیازات در Apache CouchDB و اجرای کد در OrientDB](critical/apache-couchdb-orientdb-858532.md)
 - [دو مسیر بحرانی در Bahmni Core: نوشتن فایل از راه دور و تزریق SQL](critical/bahmni-core-sql-3fa1c3.md)
 - [CVE-2017-17733؛ اجرای کد از راه دور در Maccms 8.x](critical/cve-2017-17733-maccms-8-x-613783.md)
@@ -2633,7 +2632,6 @@
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
 - [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
-- [CVE-2026-119016: آسیب‌پذیری اجرای کد در Adobe Experience Manager Forms با امتیاز ۹.۹](critical/cve-2026-119016-adobe-experience-manager-forms-f1fbc5.md)
 - [CVE-2026-120164: نقص سطح‌بندی دسترسی در SAP Kyma API Gateway](critical/cve-2026-120164-sap-kyma-api-gateway-0c4bff.md)
 - [CVE-2026-120171؛ دسترسی ناخواسته به SAP Commerce Cloud با شدت بحرانی](critical/cve-2026-120171-sap-commerce-cloud-b62c76.md)
 - [CVE-2026-120172؛ خطر توقف indexserver و افشای داده در SAP HANA](critical/cve-2026-120172-indexserver-sap-hana-3c407c.md)
@@ -2813,7 +2811,6 @@
 - [CVE-2026-151973؛ اجرای کد از راه دور در net-snmp snmpd بر اثر غیبت کنترل دسترسی](critical/cve-2026-151973-net-snmp-snmpd-7c9ee0.md)
 - [CVE-2026-152163؛ تزریق فرمان از راه دور در D-Link DIR-629 1.03.B01](critical/cve-2026-152163-d-link-dir-629-1-03-b01-a9a470.md)
 - [CVE-2026-152164: آسیب‌پذیری تزریق فرمان در روتر D-Link AQUILA PRO AI M60](critical/cve-2026-152164-d-link-aquila-pro-ai-m60-09a4a1.md)
-- [CVE-2026-158251: تزریق فرمان در Proxmox VE دست مدیر SDN را به root روی همهٔ گره‌های خوشه می‌رس‌اند](critical/cve-2026-158251-proxmox-ve-sdn-root-103e28.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-18919؛ تزریق SQL در DSM و خطر خواندن و نوشتن فایل](critical/cve-2026-18919-sql-dsm-44ce65.md)
 - [CVE-2026-19214؛ تزریق SQL بحرانی در بسته Central Management System محصول DSM](critical/cve-2026-19214-sql-central-management-system-dsm-5f73ea.md)
