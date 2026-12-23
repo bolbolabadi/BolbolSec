@@ -2813,6 +2813,7 @@
 - [CVE-2026-151973؛ اجرای کد از راه دور در net-snmp snmpd بر اثر غیبت کنترل دسترسی](critical/cve-2026-151973-net-snmp-snmpd-7c9ee0.md)
 - [CVE-2026-152163؛ تزریق فرمان از راه دور در D-Link DIR-629 1.03.B01](critical/cve-2026-152163-d-link-dir-629-1-03-b01-a9a470.md)
 - [CVE-2026-152164: آسیب‌پذیری تزریق فرمان در روتر D-Link AQUILA PRO AI M60](critical/cve-2026-152164-d-link-aquila-pro-ai-m60-09a4a1.md)
+- [CVE-2026-158251: تزریق فرمان در Proxmox VE دست مدیر SDN را به root روی همهٔ گره‌های خوشه می‌رس‌اند](critical/cve-2026-158251-proxmox-ve-sdn-root-103e28.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-18919؛ تزریق SQL در DSM و خطر خواندن و نوشتن فایل](critical/cve-2026-18919-sql-dsm-44ce65.md)
 - [CVE-2026-19214؛ تزریق SQL بحرانی در بسته Central Management System محصول DSM](critical/cve-2026-19214-sql-central-management-system-dsm-5f73ea.md)
