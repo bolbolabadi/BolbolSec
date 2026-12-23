@@ -515,6 +515,7 @@
 - [پنج سکوی SOC برای کوتاه‌کردن زمان پاسخ؛ این مقایسه چه می‌گوید و چه چیزی را نمی‌گوید](informational/soc-b47aaa.md)
 - [راهنمای انتخاب ابزار خودکارسازی SOC برای پاسخ سریع‌تر به رخداد](informational/soc-ca454e.md)
 - [دوره آموزشی امنیت ابری Techonquer: خبر شروع ثبت‌نام، نه یک آسیب‌پذیری](informational/techonquer-b1ee42.md)
+- [TP-Link Systems حالا Arqorem است؛ نام مصرفی TP-Link اما عوض نمی‌شود](informational/tp-link-systems-arqorem-tp-link-c478f5.md)
 - [امنیت در عصر عامل‌های هوش مصنوعی: Zscaler کنترل‌ها را به هویت‌های AI می‌برد](informational/zscaler-ai-eabcc4.md)
 
 ## Critical
