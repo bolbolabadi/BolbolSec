@@ -70,6 +70,7 @@ Tools
 - [scrcpy v5.0.1 Lands With an Expanded Feature Set — and a Standing Warning About Where to Download It](informational/scrcpy-v5-0-1-lands-with-an-expanded-feature-set-and-a-standing--37e992.md)
 - [Securekit: Protocol-Agnostic Security for AI Tool Execution](informational/securekit-protocol-agnostic-security-for-ai-tool-execution-b9f8d6.md)
 - [Semgrep Preflight: AI-Driven Pre-Merge Code Review for Security and Logic Bugs](informational/semgrep-preflight-ai-driven-pre-merge-code-review-for-security-a-c2fafa.md)
+- [SheetSploit: Anatomy of a C# TCP Flood Tool Built for Game-Server Protocols](informational/sheetsploit-anatomy-of-a-c-tcp-flood-tool-built-for-game-server--9b2213.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Specula by TrustedSec: What the Available Tool Reference Confirms](informational/specula-by-trustedsec-what-the-available-tool-reference-confirms-600b77.md)
 - [Subfinder Deep Dive: ProjectDiscovery's Passive Subdomain Enumeration Tool](informational/subfinder-deep-dive-projectdiscovery-s-passive-subdomain-enumera-d31297.md)
