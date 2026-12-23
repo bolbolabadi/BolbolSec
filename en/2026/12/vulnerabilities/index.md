@@ -372,6 +372,7 @@ Vulnerabilities
 - [CVE-2026-125597: Windows Network Connectivity Assistant Service Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125597-windows-network-connectivity-assistant-service-u-0e5405.md)
 - [CVE-2026-125600: Windows TCP/IP Race Condition Enables Network-Based Privilege Escalation](high/cve-2026-125600-windows-tcp-ip-race-condition-enables-network-ba-494823.md)
 - [CVE-2026-125601: Windows Hyper-V Use-After-Free Enables Local Privilege Escalation](high/cve-2026-125601-windows-hyper-v-use-after-free-enables-local-pri-0130ba.md)
+- [CVE-2026-125602: High-Severity Remote Code Execution Flaw in Windows Routing and Remote Access Service (RRAS)](high/cve-2026-125602-high-severity-remote-code-execution-flaw-in-wind-e091c2.md)
 - [CVE-2026-125604: DNS Server Race Condition Enables Authorized Remote Code Execution](high/cve-2026-125604-dns-server-race-condition-enables-authorized-rem-f0bd46.md)
 - [CVE-2026-125608 Enables Local Privilege Escalation Through Windows Graphics Kernel](high/cve-2026-125608-enables-local-privilege-escalation-through-windo-8aed13.md)
 - [CVE-2026-125609: Use-After-Free in Windows Hyper-V Enables Local Code Execution](high/cve-2026-125609-use-after-free-in-windows-hyper-v-enables-local--76a78c.md)
