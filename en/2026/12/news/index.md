@@ -48,6 +48,7 @@ News
 - [HashiCorp GitHub Build Environment Breach Exposes Release-Signing Credentials Across Terraform, Vault and Packer](high/hashicorp-github-build-environment-breach-exposes-release-signin-9f47e2.md)
 - [Hostile Harbor Phishing Kit Automates 2,800 Microsoft 365 Account Takeovers](high/hostile-harbor-phishing-kit-automates-2-800-microsoft-365-accoun-fc5ca8.md)
 - [Ivanti Suspends All Cloud ITSM Environments to Contain a Security Incident](high/ivanti-suspends-all-cloud-itsm-environments-to-contain-a-securit-648956.md)
+- [Ivanti Takes Entire ITSM Cloud Estate Offline After AI-Assisted Intrusion Spreads Beyond Washington Data Center](high/ivanti-takes-entire-itsm-cloud-estate-offline-after-ai-assisted--f86422.md)
 - [Julia's CI Pipeline Reported Breached: AWS Keys and PyPI Tokens Stolen in Supply-Chain Credential Theft](high/julia-s-ci-pipeline-reported-breached-aws-keys-and-pypi-tokens-s-7a8b60.md)
 - [LapDogs ORB Network: Researchers Trace New Relay Infrastructure and Contract-Based Operations](high/lapdogs-orb-network-researchers-trace-new-relay-infrastructure-a-2f069d.md)
 - [Latitude.sh Discloses Security Incident, Suspends Virtual Machines and Management Services](high/latitude-sh-discloses-security-incident-suspends-virtual-machine-ed1aa0.md)
