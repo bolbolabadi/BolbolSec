@@ -47,6 +47,7 @@ News
 - [GL.iNet GoodCloud Compromise: Cloud-Side Permission Error Pushed Rogue Commands to Routers and KVMs](high/gl-inet-goodcloud-compromise-cloud-side-permission-error-pushed--2c4722.md)
 - [Global Affairs Canada Confirms NEXCOL Breach Affecting 125,000 Documents](high/global-affairs-canada-confirms-nexcol-breach-affecting-125-000-d-68723f.md)
 - [GreedyRat Botnet Monetizes 450,000 Compromised Android TV Boxes Through Proxyjacking and Cloud-Phone Rental](high/greedyrat-botnet-monetizes-450-000-compromised-android-tv-boxes--799946.md)
+- [Guitar Center’s Black Friday Breach: 4.3 Million Records, a Legacy Server and a Stolen Encryption Key](high/guitar-center-s-black-friday-breach-4-3-million-records-a-legacy-252d0d.md)
 - [HashiCorp GitHub Build Environment Breach Exposes Release-Signing Credentials Across Terraform, Vault and Packer](high/hashicorp-github-build-environment-breach-exposes-release-signin-9f47e2.md)
 - [Hostile Harbor Phishing Kit Automates 2,800 Microsoft 365 Account Takeovers](high/hostile-harbor-phishing-kit-automates-2-800-microsoft-365-accoun-fc5ca8.md)
 - [Ivanti Suspends All Cloud ITSM Environments to Contain a Security Incident](high/ivanti-suspends-all-cloud-itsm-environments-to-contain-a-securit-648956.md)
