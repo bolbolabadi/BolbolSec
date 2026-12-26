@@ -50,6 +50,7 @@ News
 - [Guitar Center’s Black Friday Breach: 4.3 Million Records, a Legacy Server and a Stolen Encryption Key](high/guitar-center-s-black-friday-breach-4-3-million-records-a-legacy-252d0d.md)
 - [HashiCorp GitHub Build Environment Breach Exposes Release-Signing Credentials Across Terraform, Vault and Packer](high/hashicorp-github-build-environment-breach-exposes-release-signin-9f47e2.md)
 - [Hostile Harbor Phishing Kit Automates 2,800 Microsoft 365 Account Takeovers](high/hostile-harbor-phishing-kit-automates-2-800-microsoft-365-accoun-fc5ca8.md)
+- [InstallFix: Fake AI Tool Installer Pages Outrank Vendors on Bing to Plant Infostealers on Developer Laptops](high/installfix-fake-ai-tool-installer-pages-outrank-vendors-on-bing--aff9e2.md)
 - [Ivanti Suspends All Cloud ITSM Environments to Contain a Security Incident](high/ivanti-suspends-all-cloud-itsm-environments-to-contain-a-securit-648956.md)
 - [Ivanti Takes Entire ITSM Cloud Estate Offline After AI-Assisted Intrusion Spreads Beyond Washington Data Center](high/ivanti-takes-entire-itsm-cloud-estate-offline-after-ai-assisted--f86422.md)
 - [Julia's CI Pipeline Reported Breached: AWS Keys and PyPI Tokens Stolen in Supply-Chain Credential Theft](high/julia-s-ci-pipeline-reported-breached-aws-keys-and-pypi-tokens-s-7a8b60.md)
