@@ -2711,6 +2711,7 @@ Vulnerabilities
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [EDPB Updates Guidance on Legitimate Interest Under the GDPR](informational/edpb-updates-guidance-on-legitimate-interest-under-the-gdpr-6bca36.md)
 - [effective-waffle: A New Threadpool-Based Sleep Encryption Reference for EDR Evasion Research](informational/effective-waffle-a-new-threadpool-based-sleep-encryption-referen-2bcce6.md)
+- [ek99235: A Local Android Kernel Root Payload for Android 13 / Kernel 5.15 Surfaces Publicly](informational/ek99235-a-local-android-kernel-root-payload-for-android-13-kerne-fce8cd.md)
 - [Empty OSV Bulletin CGA-4CMG-WFPW-59F7 Highlights Gaps in Vulnerability Metadata](informational/empty-osv-bulletin-cga-4cmg-wfpw-59f7-highlights-gaps-in-vulnera-53086f.md)
 - [EUVD-2026-153690: Spring Tools Live Information Mode Exposes JMX-Based Remote Code Execution](informational/euvd-2026-153690-spring-tools-live-information-mode-exposes-jmx--6dcb30.md)
 - [FBI Countershift: A 90-Day National Campaign Built Around Six Threat Shifts](informational/fbi-countershift-a-90-day-national-campaign-built-around-six-thr-be85b1.md)
