@@ -2881,6 +2881,7 @@ Vulnerabilities
 - [CVE-2026-141803: Out-of-Bounds Write in Chrome’s Dawn Component Enables Sandbox Escape](critical/cve-2026-141803-out-of-bounds-write-in-chrome-s-dawn-component-e-90885c.md)
 - [CVE-2026-141806: Chrome FileSystem Authorization Flaw Lets Crafted HTML Pages Escape the Sandbox](critical/cve-2026-141806-chrome-filesystem-authorization-flaw-lets-crafte-5fbeed.md)
 - [CVE-2026-141809: Critical Google Chrome GPU Flaw May Enable Out-of-Sandbox Code Execution](critical/cve-2026-141809-critical-google-chrome-gpu-flaw-may-enable-out-o-8050fe.md)
+- [CVE-2026-141823: A 9.6-Rated Use-After-Free in Chromium Accessibility — With the Patch Details Still Missing](critical/cve-2026-141823-a-9-6-rated-use-after-free-in-chromium-accessibi-1075bd.md)
 - [CVE-2026-141825: Critical Out-of-Bounds Write in Chrome's Tint Shader Compiler](critical/cve-2026-141825-critical-out-of-bounds-write-in-chrome-s-tint-sh-202ed5.md)
 - [CVE-2026-141830: Use-After-Free in Google Chrome Payments Opens Door to Sandbox Escape](critical/cve-2026-141830-use-after-free-in-google-chrome-payments-opens-d-5faa0c.md)
 - [CVE-2026-141837: PictureInPicture Use-After-Free Enables Chrome Sandbox Escape](critical/cve-2026-141837-pictureinpicture-use-after-free-enables-chrome-s-9d5f1b.md)
