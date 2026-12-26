@@ -891,6 +891,7 @@ Vulnerabilities
 - [CVE-2026-138854: Linux Kernel IOMMU/DMA Scatterlist Length Overflow Allows Orphaned Mappings](high/cve-2026-138854-linux-kernel-iommu-dma-scatterlist-length-overfl-430c55.md)
 - [CVE-2026-138870: Linux Kernel RISC-V CFI Shadow-Stack Bug Enables Kernel Memory Corruption](high/cve-2026-138870-linux-kernel-risc-v-cfi-shadow-stack-bug-enables-905265.md)
 - [CVE-2026-138872: Linux ext4 Online Resize Race Enables Out-of-Bounds Read](high/cve-2026-138872-linux-ext4-online-resize-race-enables-out-of-bou-087f09.md)
+- [CVE-2026-138875: Linux jbd2 Fast-Commit Cleanup Can Use an Uninitialised Buffer Head](high/cve-2026-138875-linux-jbd2-fast-commit-cleanup-can-use-an-uninit-944d2b.md)
 - [CVE-2026-138885: RCU Locking Flaw Found in Linux mt76 Wi-Fi Drivers](high/cve-2026-138885-rcu-locking-flaw-found-in-linux-mt76-wi-fi-drive-73c93d.md)
 - [CVE-2026-138887: Linux mt76 mt792x SDIO Use-After-Free During Memory Pressure](high/cve-2026-138887-linux-mt76-mt792x-sdio-use-after-free-during-mem-a55274.md)
 - [CVE-2026-138889: Linux Kernel ocfs2 Suballoc Slot Validation Flaw Enables Local Kernel Panic via Unprivileged Unlink](high/cve-2026-138889-linux-kernel-ocfs2-suballoc-slot-validation-flaw-5ce224.md)
