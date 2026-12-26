@@ -1542,6 +1542,7 @@
 - [CVE-2026-150139: سرریز عدد صحیح در پلاگین‌های equalizer از نوع IIR در GStreamer](high/cve-2026-150139-equalizer-iir-gstreamer-ebe3b0.md)
 - [CVE-2026-150287؛ مصرف منابع در RTSP دستگاه Imou LC-TA4D](high/cve-2026-150287-rtsp-imou-lc-ta4d-1b82b8.md)
 - [CVE-2026-150325؛ نوشتن فایل دلخواه در Incus هنگام دریافت بازگشتی فایل](high/cve-2026-150325-incus-3a0f64.md)
+- [CVE-2026-150333؛ دور زدن authorization در Incus و خطر بازیابی با دسترسی root](high/cve-2026-150333-authorization-incus-root-fc57f6.md)
 - [CVE-2026-150602: وقتی nvm فریب فایل .npmrc یک پروژه ناشناس را می‌خورد](high/cve-2026-150602-nvm-npmrc-83b027.md)
 - [CVE-2026-150603: آسیب‌پذیری رقابت زمانی در nvm که در نسخه ۰.۴۲.۰ برطرف شد](high/cve-2026-150603-nvm-8e4d7d.md)
 - [CVE-2026-150608؛ خطر اجرای کد نامطمئن هنگام نصب nvm-sh nvm](high/cve-2026-150608-nvm-sh-nvm-107c1c.md)
