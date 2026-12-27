@@ -2746,6 +2746,7 @@ Vulnerabilities
 - [Stored XSS in Enfold WordPress Theme (EUVD-2026-157575): Contributor-Level Accounts Can Inject Scripts via 'previewtext'](informational/stored-xss-in-enfold-wordpress-theme-euvd-2026-157575-contributo-294200.md)
 - [Three Qt and libcurl Defects Surface in the Vulners Feed: SVG Integer Overflow, XBM Buffer Over-Read, and Schannel Cache Mismatch](informational/three-qt-and-libcurl-defects-surface-in-the-vulners-feed-svg-int-05105d.md)
 - [ThreeOneOSFive / OGIOS Bundles iOS Kernel Exploit and Free Fire Modification Capabilities](informational/threeoneosfive-ogios-bundles-ios-kernel-exploit-and-free-fire-mo-7aedf2.md)
+- [wolfSSL Patches Three Client Certificate Bypasses Without CVE IDs — and CVE-Driven Tooling Will Never See Them](informational/wolfssl-patches-three-client-certificate-bypasses-without-cve-id-13ecdf.md)
 - [WPvivid Plugins Pro 2.2.53 and Earlier: Authenticated Arbitrary File Read](informational/wpvivid-plugins-pro-2-2-53-and-earlier-authenticated-arbitrary-f-aeccb7.md)
 
 ## Critical
