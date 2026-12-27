@@ -4,6 +4,7 @@
 
 ## بحرانی
 
+- [Adminer 6.3.4 وصله شد: اجرای کد از راه دور پیش از احراز هویت (GHSA-ppcf-545x-q33p)](high/adminer-6-3-4-ghsa-ppcf-545x-q33p-2b7335.md)
 - [آسیب‌پذیری تقویت‌کننده در Apache Struts (CVE-2026-133640): پیامد ناقص ماندن وصلهٔ قبلی](high/apache-struts-cve-2026-133640-5407ae.md)
 - [آسیب‌پذیری پیمایش مسیر در Armatiek XSLWeb با شناسه CVE-2026-139872](high/armatiek-xslweb-cve-2026-139872-c1ceb6.md)
 - [آسیب‌پذیری تزریق کد در CodeIgniter4 پیش از ۴٫۷٫۵ با شناسه‌ی CVE-2026-142154](high/codeigniter4-cve-2026-142154-b70b72.md)
