@@ -2826,6 +2826,7 @@ Vulnerabilities
 - [CVE-2026-135352: Critical Remote Code Execution Vulnerability in Microsoft QUIC](critical/cve-2026-135352-critical-remote-code-execution-vulnerability-in--51cbc0.md)
 - [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
 - [CVE-2026-135497: Critical Xiaomi Router Path Traversal Enables Administrative Takeover](critical/cve-2026-135497-critical-xiaomi-router-path-traversal-enables-ad-a23c90.md)
+- [CVE-2026-135582: Use-After-Free in Firefox and Thunderbird HTTP Stack Enables Sandbox Escape](critical/cve-2026-135582-use-after-free-in-firefox-and-thunderbird-http-s-ada8c0.md)
 - [CVE-2026-136411: BusyBox tftpd Absolute Path Traversal Gives Unauthenticated Attackers Root-Level File Read and Write](critical/cve-2026-136411-busybox-tftpd-absolute-path-traversal-gives-unau-c61b9f.md)
 - [CVE-2026-136558: Critical Authorization Flaw Enables Privilege Escalation in Microsoft Azure Kubernetes Service](critical/cve-2026-136558-critical-authorization-flaw-enables-privilege-es-d2f778.md)
 - [CVE-2026-136561: Critical Heap Overflow Enables Unauthenticated SharePoint Code Execution](critical/cve-2026-136561-critical-heap-overflow-enables-unauthenticated-s-abbce6.md)
