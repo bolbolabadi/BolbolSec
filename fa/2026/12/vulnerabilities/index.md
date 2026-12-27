@@ -2636,6 +2636,7 @@
 - [CVE-2026-113880؛ نوشتن دلخواه در هسته از راه سرور NFS در illumos](critical/cve-2026-113880-nfs-illumos-cedd91.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
+- [CVE-2026-114862: نقص بحرانی ۹.۱ در Oracle PeopleSoft PeopleTools بدون نیاز به احراز هویت](critical/cve-2026-114862-oracle-peoplesoft-peopletools-e6633d.md)
 - [CVE-2026-114952: نقص بحرانی در MySQL Server و MySQL Cluster با دسترسی بدون احراز هویت به داده‌ها](critical/cve-2026-114952-mysql-server-mysql-cluster-dc8cdf.md)
 - [آسیب‌پذیری CVE-2026-115689 در Apache Camel Netty HTTP؛ وقتی پیکربندی اشتراکی، احراز هویت را دور می‌زند](critical/cve-2026-115689-apache-camel-netty-http-4a32b6.md)
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
