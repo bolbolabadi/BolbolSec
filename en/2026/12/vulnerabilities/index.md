@@ -1702,6 +1702,7 @@ Vulnerabilities
 - [CVE-2026-151517: Axios Node.js HTTP Adapter Event-Loop Starvation Denial of Service](high/cve-2026-151517-axios-node-js-http-adapter-event-loop-starvation-1591f6.md)
 - [CVE-2026-151522: Axios Uncontrolled Recursion in utils.merge() Enables Remote Node.js Service Crashes](high/cve-2026-151522-axios-uncontrolled-recursion-in-utils-merge-enab-87a3d1.md)
 - [CVE-2026-151531: pnpm Lockfile Verification Bypass Enables CI/CD Script Execution](high/cve-2026-151531-pnpm-lockfile-verification-bypass-enables-ci-cd--a9e6b7.md)
+- [CVE-2026-151988: Unauthenticated Blind SQL Injection in Essential Addons for Elementor Exposes Every Elementor-Built Page](high/cve-2026-151988-unauthenticated-blind-sql-injection-in-essential-c3fdc2.md)
 - [CVE-2026-16012: Client-Side Security Enforcement Flaw in ABB Ability™ Edgenius](high/cve-2026-16012-client-side-security-enforcement-flaw-in-abb-abil-4340e3.md)
 - [CVE-2026-16549: Synology DSM Flaw Enables Unauthorized File Access and Service Disruption](high/cve-2026-16549-synology-dsm-flaw-enables-unauthorized-file-acces-092043.md)
 - [CVE-2026-16789: Calico CNI Plugin Releases IP Addresses Without Ownership Check](high/cve-2026-16789-calico-cni-plugin-releases-ip-addresses-without-o-fa05f5.md)
