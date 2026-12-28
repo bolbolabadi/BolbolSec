@@ -472,6 +472,7 @@ News
 - [Google's Gemini Titanium Puts a Frontier Security Model Behind a Vetted-Partner Gate](informational/google-s-gemini-titanium-puts-a-frontier-security-model-behind-a-35ed20.md)
 - [Google Separates Search AI Training From Search History](informational/google-separates-search-ai-training-from-search-history-8816fa.md)
 - [Google Wins NanoBanana.com Arbitration as Brand-Impersonation Risks Rise](informational/google-wins-nanobanana-com-arbitration-as-brand-impersonation-ri-e3be07.md)
+- [Green Dashboards, Failed Audits: The Five Beliefs That Sink a First Security Assessment](informational/green-dashboards-failed-audits-the-five-beliefs-that-sink-a-firs-ed460e.md)
 - [Hackers-for-Hire Group Reportedly Harvests Gulf Policy and Investment Data From UAE and Saudi Institutions](informational/hackers-for-hire-group-reportedly-harvests-gulf-policy-and-inves-195527.md)
 - [Holiday Shopping Scams Reach Record Scale as Fraudulent Stores Mimic Trusted Brands](informational/holiday-shopping-scams-reach-record-scale-as-fraudulent-stores-m-6366a3.md)
 - [Home Router DNS Tampering Campaign Hijacks Legitimate Web Traffic Across Affected Networks](informational/home-router-dns-tampering-campaign-hijacks-legitimate-web-traffi-d3b8c7.md)
