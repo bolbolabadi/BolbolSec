@@ -61,6 +61,7 @@ News
 - [Microsoft Azure Storage Failure Cascades Across Cloud Services and Databases](high/microsoft-azure-storage-failure-cascades-across-cloud-services-a-54b310.md)
 - [Microsoft Reports Sub-Three-Hour Privileged Intrusions Using Agentic AI and Open-Source Offensive Tools](high/microsoft-reports-sub-three-hour-privileged-intrusions-using-age-d5e37d.md)
 - [Nineteen Malicious Firefox Add-ons Target Banco do Brasil Corporate Banking Credentials](high/nineteen-malicious-firefox-add-ons-target-banco-do-brasil-corpor-7e0891.md)
+- [PaperCut Flags Active Exploitation of Unpatched Flaws in Internet-Facing NG and MF Print Servers](high/papercut-flags-active-exploitation-of-unpatched-flaws-in-interne-0f4032.md)
 - [PavokwiLoader: A Dual-Payload Malware Family Hijacking Browser Sessions and Stealing Credentials](high/pavokwiloader-a-dual-payload-malware-family-hijacking-browser-se-df946e.md)
 - [Protopterus: Targeted Windows Spyware Adds Audio Capture to Civil-Society Surveillance Toolkit](high/protopterus-targeted-windows-spyware-adds-audio-capture-to-civil-af1644.md)
 - [Quantum Confirms CatDV Server Incident: Two Undisclosed Flaws Used to Create Admin Accounts and Inject SQL](high/quantum-confirms-catdv-server-incident-two-undisclosed-flaws-use-ec7a3a.md)
