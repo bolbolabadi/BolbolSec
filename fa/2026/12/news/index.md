@@ -297,6 +297,7 @@
 - [قطع موقت سرویس‌های آنلاین AARP؛ نگرانی امنیتی هنوز شفاف نشده](informational/aarp-f43b9a.md)
 - [معرفی Agentic Investigations در Doppel؛ خودکارسازی تحقیقات URL مشکوک](informational/agentic-investigations-doppel-url-4985ce.md)
 - [در پشتی در بسته anacron؛ گوگل سرنخی از نفوذ به زنجیره تأمین Ubuntu و Debian رو کرد](informational/anacron-ubuntu-debian-b645d6.md)
+- [حمله Anubis به دفتر حقوقی DVMB؛ ادعای یک ترابایت داده و تحقیقات کیفری](informational/anubis-dvmb-d62b02.md)
 - [پیش از گسترش هارنس AppSec: هزینه‌های پنهان هوش مصنوعی و اهمیت بازبینی انسانی](informational/appsec-74f456.md)
 - [نفوذ APT41 در دست‌کم شش شبکه دولتی ایالتی آمریکا](informational/apt41-7bcc21.md)
 - [نشت داده ARTE؛ خطر اصلی برای حساب‌هایی با رمز‌های تکراری](informational/arte-bfab1b.md)
