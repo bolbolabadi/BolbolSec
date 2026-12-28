@@ -447,6 +447,7 @@
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [HttpDoom؛ ابزار شناسایی گسترده سرویس‌های HTTP و نکات کلیدی ارزیابی ریسک](informational/httpdoom-http-5c151d.md)
 - [گواهی‌های HTTPS مقاوم در برابر کوانتوم؛ Let’s Encrypt مسیر پیش‌رو را تسریع می‌کند](informational/https-let-s-encrypt-b713b3.md)
+- [۴۰ مخزن آلوده در Hugging Face: وقتی فایل مدل هوش مصنوعی پیش از اولین پاسخ، کد اجرا می‌کند](informational/hugging-face-a30580.md)
 - [طعمه‌های جعلی ابزار تقلب بازی در Hugging Face و GitHub؛ تهدیدی علیه کاربران](informational/hugging-face-github-fda617.md)
 - [IEC 62443-3-3؛ چارچوب امنیتی عملی برای سامانه‌های صنعتی و OT](informational/iec-62443-3-3-ot-4649a6.md)
 - [کدنویسی با هوش مصنوعی بدون مهندس: تجربه Isabella Wang در CodeRabbit با Codex](informational/isabella-wang-coderabbit-codex-1cf5c1.md)
