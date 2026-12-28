@@ -506,6 +506,7 @@
 - [شناسه OSV:CGA-2CJH-9FQQ-R92J؛ رکوردی بدون جزئیات فنی و فعلاً اطلاع‌رسانی](informational/osv-cga-2cjh-9fqq-r92j-022ab1.md)
 - [گواهی‌های P-256 و آینده TLS: چه چیزی در مارس ۲۰۲۷ تغییر می‌کند؟](informational/p-256-tls-589f93.md)
 - [نشت داده در Port of Rotterdam Authority؛ عملیات بندر بدون اختلال ماند](informational/port-of-rotterdam-authority-8c388c.md)
+- [Prime Market؛ بازارگاه دارک‌وبی که یک نوجوان با هوش مصنوعی ساخت و آخرش با کلاهبرداری خروج جمعش کرد](informational/prime-market-72c38a.md)
 - [آسیب‌پذیری prompt injection در Artex: وقتی محتوای وب‌سایت به فرمان اجرایی تبدیل می‌شود](informational/prompt-injection-artex-d41b49.md)
 - [شبکه باج‌افزار Qilin؛ از سرقت داده تا رمزگذاری زیرساخت مجازی‌سازی](informational/qilin-4cac36.md)
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
