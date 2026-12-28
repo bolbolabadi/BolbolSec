@@ -2786,6 +2786,7 @@ Vulnerabilities
 - [CVE-2026-114748: Critical Out-of-Bounds Write Flaw Hits Hitachi Advanced Database and Data Binder](critical/cve-2026-114748-critical-out-of-bounds-write-flaw-hits-hitachi-a-9ee718.md)
 - [CVE-2026-114822: Oracle RDBMS Takeover Begins With a Create Session Grant](critical/cve-2026-114822-oracle-rdbms-takeover-begins-with-a-create-sessi-bd4848.md)
 - [CVE-2026-114848: Oracle Text Flaw in Oracle Database Server Scores 9.9 With Only Create Session Required](critical/cve-2026-114848-oracle-text-flaw-in-oracle-database-server-score-a7ad65.md)
+- [CVE-2026-114850: Oracle APEX Flaw Rated 9.8 Allows Unauthenticated Takeover — With No Fix Named in the Record](critical/cve-2026-114850-oracle-apex-flaw-rated-9-8-allows-unauthenticate-fc4999.md)
 - [CVE-2026-115689: Apache Camel Authentication Bypass in `camel-netty-http`](critical/cve-2026-115689-apache-camel-authentication-bypass-in-camel-nett-6c9822.md)
 - [CVE-2026-116375: TLS 1.3 HelloRetryRequest Flaw Bypasses SNI-Based Client Authentication](critical/cve-2026-116375-tls-1-3-helloretryrequest-flaw-bypasses-sni-base-260556.md)
 - [CVE-2026-116625: Unauthenticated Remote Code Execution in WordPress LocateAndFilter](critical/cve-2026-116625-unauthenticated-remote-code-execution-in-wordpre-dd5d0a.md)
