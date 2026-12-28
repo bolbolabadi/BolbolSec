@@ -19,6 +19,7 @@
 
 - [معرفی و بررسی adit برای شناسایی و ممیزی Active Directory](informational/adit-active-directory-377c75.md)
 - [آشنایی با avscript: ابزار پژوهشی مفسر JavaScript آنتی‌ویروس Avast](informational/avscript-javascript-avast-2ca3a3.md)
+- [اسکریپت‌های BROM DA مدیاتک برای باز‌کردن قفل بوت‌لودر Redmi Pad 2؛ تحلیل فنی یک مجموعه ابزار](informational/brom-da-redmi-pad-2-1716f5.md)
 - [CertVerify: شناسایی فایل‌های اجرایی ویندوز با گواهی امضای نامعتبر](informational/certverify-45f6ad.md)
 - [Claude-BugHunter: بررسی ادعای اکسپلویت Claude و ریسک مصرف کنترل‌نشده](informational/claude-bughunter-claude-80df86.md)
 - [افزونه Claude Security به GitHub رسید؛ بازبینی خودکار درخواست‌های ادغام با Claude Code](informational/claude-security-github-claude-code-f774d5.md)
