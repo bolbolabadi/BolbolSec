@@ -2749,6 +2749,7 @@
 - [CVE-2026-141803؛ نوشتن خارج از محدوده در Dawn و خطر اجرای کد در Google Chrome](critical/cve-2026-141803-dawn-google-chrome-0fa0a4.md)
 - [CVE-2026-141806: نقص سطح‌بندی دسترسی در FileSystem کروم و خطر اجرای کد خارج از sandbox](critical/cve-2026-141806-filesystem-sandbox-243f57.md)
 - [CVE-2026-141809؛ اجرای کد خارج از sandbox در GPU کروم با شدت بحرانی](critical/cve-2026-141809-sandbox-gpu-cd6699.md)
+- [CVE-2026-141823: نقص «استفاده پس از آزادسازی» در مؤلفه دسترس‌پذیری Chromium](critical/cve-2026-141823-chromium-93eb06.md)
 - [CVE-2026-141825: آسیب‌پذیری نوشتن خارج از محدوده در موتور Tint کروم روی مک](critical/cve-2026-141825-tint-fffd92.md)
 - [CVE-2026-141830 در Google Chrome؛ اجرای کد از راه دور خارج از sandbox](critical/cve-2026-141830-google-chrome-sandbox-9e63b5.md)
 - [CVE-2026-141837: نقص حافظه‌ای در PictureInPicture کروم که باید جدی بگیرید](critical/cve-2026-141837-pictureinpicture-a0403f.md)
