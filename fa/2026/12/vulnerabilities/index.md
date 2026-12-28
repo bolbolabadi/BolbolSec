@@ -2236,6 +2236,7 @@
 
 - [پنج آسیب‌پذیری در 7-Zip ZS؛ CVE-2026-140112 و خطر احتمالی اجرای کد](low/7-zip-zs-cve-2026-140112-5f9a4b.md)
 - [blobswap؛ اثبات مفهومی فرار از سندباکس iOS با جعل bookmark و سرویس خصوصی VoiceShortcuts](low/blobswap-ios-bookmark-voiceshortcuts-81096f.md)
+- [CachedCrash؛ سرریز هیپ در ntdll ویندوز با حساب ۳۲بیتی RXact — اثبات مفهومی بدون CVE و بدون وصله](low/cachedcrash-ntdll-rxact-cve-d7b3fb.md)
 - [CVE-2026-103516؛ حذف غیرمجاز تاریخچه قیمت محصول در افزونه HuCommerce](low/cve-2026-103516-hucommerce-4bb3cd.md)
 - [CVE-2026-107143؛ اعتبارسنجی ضعیف مسیر فایل در عملکرد TCP/IP snapshot](low/cve-2026-107143-tcp-ip-snapshot-cc2c07.md)
 - [CVE-2026-107164: دور زدن سطح‌بندی دسترسی در Apache NiFi هنگام جایگزینی flow](low/cve-2026-107164-apache-nifi-flow-27cb1d.md)
