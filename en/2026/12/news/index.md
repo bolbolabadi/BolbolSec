@@ -452,6 +452,7 @@ News
 - [DeepSeek’s New Open-Weight Release Policy Signals a Shift Toward Capability-Based AI Security Gates](informational/deepseek-s-new-open-weight-release-policy-signals-a-shift-toward-a41bfc.md)
 - [Dell at Security Field Day 16: Why 29 Minutes to Breakout Reshapes the SecOps Playbook](informational/dell-at-security-field-day-16-why-29-minutes-to-breakout-reshape-9eaaad.md)
 - [Deutsche Telekom Brings Real-Time AI Translation into Mobile Calls](informational/deutsche-telekom-brings-real-time-ai-translation-into-mobile-cal-fed44e.md)
+- [Directly Responsible Agents: When Your Org Chart Becomes an Attack Surface](informational/directly-responsible-agents-when-your-org-chart-becomes-an-attac-862161.md)
 - [DoorDash Data Breach Report: AI-Driven Attack Claim Requires Primary-Source Verification](informational/doordash-data-breach-report-ai-driven-attack-claim-requires-prim-b7380c.md)
 - [Doppel Introduces Agentic Investigations for Suspicious URL Triage and Campaign Linkage](informational/doppel-introduces-agentic-investigations-for-suspicious-url-tria-e757f2.md)
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
