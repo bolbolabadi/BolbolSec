@@ -70,6 +70,7 @@ News
 - [React2Keys Campaign Scales Next.js Exploitation to Steal Cloud, AI, and CI/CD Credentials](high/react2keys-campaign-scales-next-js-exploitation-to-steal-cloud-a-451827.md)
 - [Title-Level Lead: Self-Spreading Worm Reportedly Targets Critical ASP.NET RCE on Microsoft IIS](high/title-level-lead-self-spreading-worm-reportedly-targets-critical-d7c5dd.md)
 - [Trojanized 'Authenticator' Apps on the Microsoft Store: A Signed-Path MFA Trap](high/trojanized-authenticator-apps-on-the-microsoft-store-a-signed-pa-9b40ca.md)
+- [TrojanPony: Counterfeit "Improved" AI Coding Skills Abuse a Signed Notepad++ Updater to Harvest Developer Credentials](high/trojanpony-counterfeit-improved-ai-coding-skills-abuse-a-signed--27930c.md)
 - [TZRat: Android Spyware Disguised as Chrome Targets Users in Romania and UAE](high/tzrat-android-spyware-disguised-as-chrome-targets-users-in-roman-97d450.md)
 - [UltraMob Spyware Used the Apple App Store and Phishing Sites to Target Italian Mobile Users](high/ultramob-spyware-used-the-apple-app-store-and-phishing-sites-to--94e70b.md)
 - [Woolworths Reports $180 Million Sales Impact After Second Cyberattack](high/woolworths-reports-180-million-sales-impact-after-second-cyberat-497f34.md)
