@@ -2818,6 +2818,7 @@ Vulnerabilities
 - [CVE-2026-130929: Chrome Chromoting Use-After-Free Carries a Sandbox-Escape Claim and a Severity Split](critical/cve-2026-130929-chrome-chromoting-use-after-free-carries-a-sandb-1a2f4b.md)
 - [CVE-2026-131057: Out-of-Bounds Read in ANGLE Brings a Sandbox-Escape Claim to Chrome on Android](critical/cve-2026-131057-out-of-bounds-read-in-angle-brings-a-sandbox-esc-8eb29e.md)
 - [CVE-2026-131061: Chrome 'Color' Buffer Overflow Enables Code Execution Outside the Sandbox](critical/cve-2026-131061-chrome-color-buffer-overflow-enables-code-execut-b9f278.md)
+- [CVE-2026-131088: Chrome WebAppInstalls Flaw Turns a Renderer Foothold Into a Sandbox Escape](critical/cve-2026-131088-chrome-webappinstalls-flaw-turns-a-renderer-foot-2570c7.md)
 - [CVE-2026-131524: Critical Unauthenticated RCE Flaw in Cisco ASA and FTD VPN Web Servers](critical/cve-2026-131524-critical-unauthenticated-rce-flaw-in-cisco-asa-a-e3c054.md)
 - [CVE-2026-131664: Critical Remote Code Execution Risk in Microsoft Exchange Online](critical/cve-2026-131664-critical-remote-code-execution-risk-in-microsoft-f9cf7a.md)
 - [CVE-2026-132092: Critical SQL Injection in Django ORM Lookups](critical/cve-2026-132092-critical-sql-injection-in-django-orm-lookups-47249e.md)
