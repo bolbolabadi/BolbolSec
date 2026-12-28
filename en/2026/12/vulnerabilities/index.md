@@ -2814,6 +2814,7 @@ Vulnerabilities
 - [CVE-2026-130134: Critical Remote Code Execution Flaw in Microsoft Office Visio via Type Conversion Error](critical/cve-2026-130134-critical-remote-code-execution-flaw-in-microsoft-9fb2ca.md)
 - [CVE-2026-130196: Critical Unauthenticated Remote Code Execution in Microsoft Office SharePoint](critical/cve-2026-130196-critical-unauthenticated-remote-code-execution-i-790ff8.md)
 - [CVE-2026-130929: Chrome Chromoting Use-After-Free Carries a Sandbox-Escape Claim and a Severity Split](critical/cve-2026-130929-chrome-chromoting-use-after-free-carries-a-sandb-1a2f4b.md)
+- [CVE-2026-131061: Chrome 'Color' Buffer Overflow Enables Code Execution Outside the Sandbox](critical/cve-2026-131061-chrome-color-buffer-overflow-enables-code-execut-b9f278.md)
 - [CVE-2026-131524: Critical Unauthenticated RCE Flaw in Cisco ASA and FTD VPN Web Servers](critical/cve-2026-131524-critical-unauthenticated-rce-flaw-in-cisco-asa-a-e3c054.md)
 - [CVE-2026-131664: Critical Remote Code Execution Risk in Microsoft Exchange Online](critical/cve-2026-131664-critical-remote-code-execution-risk-in-microsoft-f9cf7a.md)
 - [CVE-2026-132092: Critical SQL Injection in Django ORM Lookups](critical/cve-2026-132092-critical-sql-injection-in-django-orm-lookups-47249e.md)
