@@ -210,6 +210,7 @@ News
 - [CVE-2026-99903: Linux Ceph Inline-Read Flaw Can Expose Kernel Heap Memory](medium/cve-2026-99903-linux-ceph-inline-read-flaw-can-expose-kernel-hea-905fdc.md)
 - [CVE-2026-99916: Linux Kernel Page-Cache Flaw Can Expose Stale File Data](medium/cve-2026-99916-linux-kernel-page-cache-flaw-can-expose-stale-fil-5054be.md)
 - [DPDK vhost-crypto TOCTOU Flaw Enables Guest-Triggered Out-of-Bounds Write](medium/dpdk-vhost-crypto-toctou-flaw-enables-guest-triggered-out-of-bou-e82e7c.md)
+- [Eurostar Confirms Supplier Application Breach, With Passenger Booking Data Potentially Exposed](medium/eurostar-confirms-supplier-application-breach-with-passenger-boo-92827e.md)
 - [Exposed AI Coding Agents Used to Hijack Sessions and Harvest Credentials](medium/exposed-ai-coding-agents-used-to-hijack-sessions-and-harvest-cre-d429eb.md)
 - [Exposed ARTEX Deployment Reveals Criminal AI Attack Platform Targeting Gift Cards and LLM Access](medium/exposed-artex-deployment-reveals-criminal-ai-attack-platform-tar-c627cb.md)
 - [Inside the Predator Pipeline: How a US Cybersecurity Firm Allegedly Fed Zero-Day Exploits to Intellexa's Spyware](medium/inside-the-predator-pipeline-how-a-us-cybersecurity-firm-alleged-9d16b3.md)
