@@ -217,6 +217,7 @@ News
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
 - [Meta Service Disruption Hits WhatsApp, Instagram, and Facebook on December 14, 2026](medium/meta-service-disruption-hits-whatsapp-instagram-and-facebook-on--fd7f6c.md)
+- [New Zealand Police Says Attackers Pulled Data From a Vendor Platform in a Christmas Eve Intrusion](medium/new-zealand-police-says-attackers-pulled-data-from-a-vendor-plat-c3cb3a.md)
 - [Origin Energy Takes 1Bill Customer Systems Offline After Confirmed Unauthorized Access](medium/origin-energy-takes-1bill-customer-systems-offline-after-confirm-6eff4b.md)
 - [Origin Energy Takes 1Bill Customer Systems Offline After Unauthorized Access](medium/origin-energy-takes-1bill-customer-systems-offline-after-unautho-0b7fea.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
