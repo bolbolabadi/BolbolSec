@@ -2838,6 +2838,7 @@ Vulnerabilities
 - [CVE-2026-135510: Critical Sandbox Escape in Firefox and Thunderbird HTTP Handling, Fixed in 161](critical/cve-2026-135510-critical-sandbox-escape-in-firefox-and-thunderbi-058e91.md)
 - [CVE-2026-135521: A 9.6 Sandbox Escape in Firefox and Thunderbird's DOM Navigation Component](critical/cve-2026-135521-a-9-6-sandbox-escape-in-firefox-and-thunderbird--39eb81.md)
 - [CVE-2026-135582: Use-After-Free in Firefox and Thunderbird HTTP Stack Enables Sandbox Escape](critical/cve-2026-135582-use-after-free-in-firefox-and-thunderbird-http-s-ada8c0.md)
+- [CVE-2026-135597: Use-After-Free in DOM Navigation Opens a Sandbox Escape in Firefox and Thunderbird](critical/cve-2026-135597-use-after-free-in-dom-navigation-opens-a-sandbox-b91eea.md)
 - [CVE-2026-135803: Symfony Path Helper Mistakes Fake URI Schemes for Roots, Exposing a Traversal Gap in AssetMapper](critical/cve-2026-135803-symfony-path-helper-mistakes-fake-uri-schemes-fo-adfef1.md)
 - [CVE-2026-136411: BusyBox tftpd Absolute Path Traversal Gives Unauthenticated Attackers Root-Level File Read and Write](critical/cve-2026-136411-busybox-tftpd-absolute-path-traversal-gives-unau-c61b9f.md)
 - [CVE-2026-136558: Critical Authorization Flaw Enables Privilege Escalation in Microsoft Azure Kubernetes Service](critical/cve-2026-136558-critical-authorization-flaw-enables-privilege-es-d2f778.md)
