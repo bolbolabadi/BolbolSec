@@ -2687,6 +2687,7 @@
 - [CVE-2026-133354؛ عبور از مرز namespace در OpenShift OLM با کمک تجمیع نقش‌های RBAC](critical/cve-2026-133354-namespace-openshift-olm-rbac-e2532b.md)
 - [CVE-2026-133644 در Apache Struts؛ محدودیت متد HTTP روی اکشن پیشفرض اعمال نمی‌شود](critical/cve-2026-133644-apache-struts-http-893649.md)
 - [CVE-2026-133649؛ دور زدن محدودیت متد HTTP در Apache Struts 6.9.0](critical/cve-2026-133649-http-apache-struts-6-9-0-0d339a.md)
+- [اجرای کد بیرون از سندباکس در گوگل کروم؛ اخطار امنیتی CVE-2026-134401 با CVSS ۹.۶](critical/cve-2026-134401-cvss-45b223.md)
 - [CVE-2026-135332؛ سرریز بافر هَپ در Microsoft Defender با امکان اجرای کد از راه دور](critical/cve-2026-135332-microsoft-defender-8cbdeb.md)
 - [CVE-2026-135352؛ اجرای کد از راه شبکه در Microsoft QUIC با آسیب‌پذیری use after free](critical/cve-2026-135352-microsoft-quic-use-after-free-b35013.md)
 - [CVE-2026-135353؛ اجرای کد از راه دور با نوشتن خارج از محدوده در Windows OLE](critical/cve-2026-135353-windows-ole-75c11f.md)
