@@ -517,6 +517,7 @@ News
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
 - [Port of Rotterdam Authority Confirms Employee Data Exposure After Cyberattack](informational/port-of-rotterdam-authority-confirms-employee-data-exposure-afte-cf81c9.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
+- [Profiles, Not Advisories: What a Finnish CISO Roundup Does — and Doesn't — Tell Security Teams](informational/profiles-not-advisories-what-a-finnish-ciso-roundup-does-and-doe-c7d0a3.md)
 - [Propaganda Defacement Hits DTEK's Kyiv Outage Website During Ongoing Blackouts](informational/propaganda-defacement-hits-dtek-s-kyiv-outage-website-during-ong-0d76ea.md)
 - [Qilin Ransomware (ex-Agenda): Cross-Platform RaaS Operation Targets Windows, Linux and VMware ESXi](informational/qilin-ransomware-ex-agenda-cross-platform-raas-operation-targets-467079.md)
 - [Quantum-Safe Migration Turns Cryptographic Inventory into a Strategic Security Control](informational/quantum-safe-migration-turns-cryptographic-inventory-into-a-stra-4cedfd.md)
