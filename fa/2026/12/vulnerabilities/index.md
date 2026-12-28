@@ -2696,6 +2696,7 @@
 - [آسیب‌پذیری CVE-2026-135497 در روتر‌های قدیمی شیائومی؛ پیکربندی نادرستی که مهاجم را به root می‌رس‌اند](critical/cve-2026-135497-root-eb0726.md)
 - [CVE-2026-135510؛ فرار از جعبه شنی در Firefox و Thunderbird با شدت اعلام‌شده ۹.۶](critical/cve-2026-135510-firefox-thunderbird-7b51a8.md)
 - [CVE-2026-135513: فرار از محیط ایزوله در Firefox و Thunderbird با یک خطای حافظه](critical/cve-2026-135513-firefox-thunderbird-e1297c.md)
+- [CVE-2026-135578: خطای حافظه در فایرفاکس و تاندربرد، سندباکس را دور می‌زند](critical/cve-2026-135578-414661.md)
 - [CVE-2026-136558؛ ارتقای امتیازات در Microsoft Azure Kubernetes Service](critical/cve-2026-136558-microsoft-azure-kubernetes-service-fffe0d.md)
 - [CVE-2026-136561؛ خطر بحرانی سرریز بافر در Microsoft Office SharePoint](critical/cve-2026-136561-microsoft-office-sharepoint-665a1e.md)
 - [CVE-2026-136562؛ سرریز بافر heap در Microsoft Office SharePoint با خطر اجرای کد از راه دور](critical/cve-2026-136562-heap-microsoft-office-sharepoint-ba1102.md)
