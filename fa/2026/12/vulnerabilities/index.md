@@ -2925,6 +2925,7 @@
 - [CVE-2026-157310 در Proxmox VE؛ وقتی توالی گریز کنسول، حافظه فرایند root را خراب می‌کند](critical/cve-2026-157310-proxmox-ve-root-326923.md)
 - [CVE-2026-157311: نوشتن خارج از محدوده در spiceterm پروکسموکس؛ کنسول مهمان به حافظه روت می‌رسد](critical/cve-2026-157311-spiceterm-b51a3a.md)
 - [CVE-2026-157312: سرریز عدد صحیح در spiceterm پروکسمکس، از کنسول ماشین مجازی تا root روی میزبان](critical/cve-2026-157312-spiceterm-root-e58ce1.md)
+- [CVE-2026-157866: سرریز بافر در رمزگذار Tight کتابخانه LibVNCServer راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-157866-tight-libvncserver-1ed27e.md)
 - [CVE-2026-158251: تزریق فرمان در Proxmox VE دست مدیر SDN را به root روی همهٔ گره‌های خوشه می‌رس‌اند](critical/cve-2026-158251-proxmox-ve-sdn-root-103e28.md)
 - [CVE-2026-160619 در PaperCut NG و MF: واسازی داده نامطمئن که به اجرای کد از راه دور می‌رسد](critical/cve-2026-160619-papercut-ng-mf-756ac3.md)
 - [CVE-2026-160620 در PaperCut: حساب تازه‌ساخته با نام شبیه مدیر، سطح دسترسی مدیر می‌گیرد](critical/cve-2026-160620-papercut-e6ee57.md)
