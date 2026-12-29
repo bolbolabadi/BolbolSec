@@ -2671,6 +2671,7 @@
 - [CVE-2026-126260؛ جعل درخواست سمت سرور در FortiAnalyzer و FortiManager](critical/cve-2026-126260-fortianalyzer-fortimanager-eaa332.md)
 - [CVE-2026-126859: اجرای کد بیرون از سندباکس در گوگل کروم با دنبال‌کردن پیوند در FileSystem](critical/cve-2026-126859-filesystem-5c36fb.md)
 - [CVE-2026-126872: یک صفحه HTML ساختگی، سندباکس کروم را دور می‌زند](critical/cve-2026-126872-html-511647.md)
+- [CVE-2026-126885؛ درِ پشتی ServiceWorker در کروم: اجرای کد بیرون از سندباکس با یک صفحهٔ HTML](critical/cve-2026-126885-serviceworker-html-d4f92a.md)
 - [CVE-2026-126912؛ سرریز بافر در Skia کروم راه اجرای کد بیرون از سندباکس را باز می‌کرد](critical/cve-2026-126912-skia-e975f8.md)
 - [CVE-2026-127227 در Keycloak؛ دور زدن احراز هویت و MFA با حساب broker‌شده](critical/cve-2026-127227-keycloak-mfa-broker-e8f079.md)
 - [CVE-2026-127454؛ خطر بهره‌برداری بدون احراز هویت در Oracle Internet Directory](critical/cve-2026-127454-oracle-internet-directory-510286.md)
