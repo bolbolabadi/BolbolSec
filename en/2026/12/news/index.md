@@ -338,6 +338,7 @@ News
 - [AT&T as Surveillance-as-a-Service: Inside the ICE Contract Built on Hemisphere's Shadow](informational/at-t-as-surveillance-as-a-service-inside-the-ice-contract-built--7803e4.md)
 - [Australia Post Breach Exposes Data on 5 Million Customers and 335,000 Staff](informational/australia-post-breach-exposes-data-on-5-million-customers-and-33-e5dcb1.md)
 - [Azure CSPM Platforms in 2026: Defender for Cloud and the Layered Posture Question](informational/azure-cspm-platforms-in-2026-defender-for-cloud-and-the-layered--3e6216.md)
+- [Borrowed Perimeters: A University Firewall Fronted a WordPress Scan of 351,000+ Sites](informational/borrowed-perimeters-a-university-firewall-fronted-a-wordpress-sc-279e6e.md)
 - [Canada Reports AI-Driven Attack on Export-Licensing System: What Is Confirmed and What Remains Unknown](informational/canada-reports-ai-driven-attack-on-export-licensing-system-what--8c9113.md)
 - [CaptiveCrunch Campaign Abuses Hotel and Conference Wi-Fi Portals](informational/captivecrunch-campaign-abuses-hotel-and-conference-wi-fi-portals-2ecf45.md)
 - [CGA-2CJH-9FQQ-R92J: Empty OSV Bulletin Offers No Actionable Vulnerability Details](informational/cga-2cjh-9fqq-r92j-empty-osv-bulletin-offers-no-actionable-vulne-f858e4.md)
