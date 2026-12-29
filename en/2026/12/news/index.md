@@ -497,6 +497,7 @@ News
 - [JERA Reports Data Theft After Intrusion but Says Power Operations Remain Unaffected](informational/jera-reports-data-theft-after-intrusion-but-says-power-operation-0fc475.md)
 - [Jian'ou and Fujian’s River Systems: Geography, History, and No Security Impact](informational/jian-ou-and-fujian-s-river-systems-geography-history-and-no-secu-305364.md)
 - [Keychron's Official Download Page Served Malware: Keychron Assist and QMK Toolbox Trojanized for Five Days](informational/keychron-s-official-download-page-served-malware-keychron-assist-617a90.md)
+- [Krakow City Hall Pulls Its Systems Offline After December Cyberattack Cripples Municipal Services](informational/krakow-city-hall-pulls-its-systems-offline-after-december-cybera-43e61a.md)
 - [Kryptos Logic-Intellexa Ties Highlight the Reach of the Spyware Ecosystem](informational/kryptos-logic-intellexa-ties-highlight-the-reach-of-the-spyware--806cdd.md)
 - [Let’s Encrypt Prepares MTC Certificates as Chrome Plans ECDSA P-256 Distrust](informational/let-s-encrypt-prepares-mtc-certificates-as-chrome-plans-ecdsa-p--153b44.md)
 - [Let’s Encrypt’s Quantum-Safe Certificate Plan Signals a Broader TLS Migration](informational/let-s-encrypt-s-quantum-safe-certificate-plan-signals-a-broader--7e4fbc.md)
