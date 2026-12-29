@@ -291,6 +291,7 @@ News
 - [CVE-2026-59337: Full Prompts Exposed via WARN-Level Logs and Centralized Log Stores](low/cve-2026-59337-full-prompts-exposed-via-warn-level-logs-and-cent-4c2bbd.md)
 - [CVE-2026-59439: Spring Cloud Function Unbounded JSON Array Consumption](low/cve-2026-59439-spring-cloud-function-unbounded-json-array-consum-d818eb.md)
 - [CVE-2026-88713: SSRF in vexa.ai Vexa Exposes Deployment-Internal Hosts Below 0.12.27](low/cve-2026-88713-ssrf-in-vexa-ai-vexa-exposes-deployment-internal--a48bae.md)
+- [Hijacked Helpdesk: Attackers Used the Chaos Computer Club's Own Request Tracker to Send Fake Security Warnings to 40C3 Attendees](low/hijacked-helpdesk-attackers-used-the-chaos-computer-club-s-own-r-ed6889.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 - [MetLife Discloses Security Event Affecting U.S. Group Benefits Portals](low/metlife-discloses-security-event-affecting-u-s-group-benefits-po-dbf44d.md)
