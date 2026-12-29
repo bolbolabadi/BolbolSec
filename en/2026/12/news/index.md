@@ -593,6 +593,7 @@ News
 - [When the Bank Goes Dark: What Two Outages Reveal About Availability Risk — and Why Deposit Insurance Won't Help](informational/when-the-bank-goes-dark-what-two-outages-reveal-about-availabili-a3e88e.md)
 - [When the Countdown Hit Zero: Australia's December Extortion Wave, Breach by Breach](informational/when-the-countdown-hit-zero-australia-s-december-extortion-wave--86d9f4.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
+- [When the Vendor Holds the Keys: FSB Treason Case Puts Third-Party Access Under the Microscope](informational/when-the-vendor-holds-the-keys-fsb-treason-case-puts-third-party-3bc3dc.md)
 - [Windows 11 Boot Failures Linked to Legacy Optical-Drive Driver](informational/windows-11-boot-failures-linked-to-legacy-optical-drive-driver-1c37c4.md)
 - [Windows 11 December 2026 Update Fails to Install with 0x800f081f — Microsoft Investigates](informational/windows-11-december-2026-update-fails-to-install-with-0x800f081f-2657d1.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
