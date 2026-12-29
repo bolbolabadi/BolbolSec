@@ -2725,6 +2725,7 @@
 - [CVE-2026-131054: نوشتن خارج از محدوده در ANGLE کروم؛ اجرای کد بیرون از سندباکس](critical/cve-2026-131054-angle-08c1f3.md)
 - [CVE-2026-131057: خواندن خارج از محدوده در ANGLE کروم روی اندروید؛ خطای حافظه‌ای که می‌تواند سندباکس را بشکند](critical/cve-2026-131057-angle-b0072d.md)
 - [CVE-2026-131061: سرریز بافر در مؤلفه «Color» کروم اجازه اجرای کد بیرون از سندباکس می‌دهد](critical/cve-2026-131061-color-fe3904.md)
+- [CVE-2026-131077: نوشتن خارج از محدوده در Tint کروم، راهی برای اجرای کد بیرون از سندباکس](critical/cve-2026-131077-tint-ccd2ad.md)
 - [آسیب‌پذیری بحرانی CVE-2026-131524 در وب‌سرور VPN سیسکو؛ اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-131524-vpn-3db0e7.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
 - [CVE-2026-132092؛ تزریق SQL در Lookupهای range و in جنگو](critical/cve-2026-132092-sql-lookup-range-in-35ed92.md)
