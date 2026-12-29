@@ -1936,6 +1936,7 @@ Vulnerabilities
 
 ## Medium
 
+- [Apache ActiveMQ Reported to Allow Unauthenticated RCE on WebSocket-Enabled Brokers — With No CVE or Advisory Yet in Hand](medium/apache-activemq-reported-to-allow-unauthenticated-rce-on-websock-037c8c.md)
 - [Apache Camel CVE-2026-129893: Secrets Exposed in Logs](medium/apache-camel-cve-2026-129893-secrets-exposed-in-logs-323a5c.md)
 - [ASUS Config Manager for Intune Local BIOS Password Exposure Enables Firmware Tampering](medium/asus-config-manager-for-intune-local-bios-password-exposure-enab-584ac2.md)
 - [CVE-2023-23752: Joomla! Web-Service API Exposes Configuration Secrets to Unauthenticated Clients](medium/cve-2023-23752-joomla-web-service-api-exposes-configuration-secr-1b96a0.md)
