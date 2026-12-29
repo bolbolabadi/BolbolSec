@@ -2351,6 +2351,7 @@
 - [CVE-2023-32243؛ بررسی یک رکورد ناقص و نامشخص](informational/cve-2023-32243-cdf78f.md)
 - [CVE-2024-12224: خطر جعل نام میزبان در کتابخانه idna](informational/cve-2024-12224-idna-1143eb.md)
 - [CVE-2024-31317؛ ابزار اصلاح بوت‌ایمیج Hisense Android TV و ارزیابی ریسک](informational/cve-2024-31317-hisense-android-tv-da6315.md)
+- [CVE-2025-34073: اکسپلویت پایتونیِ «تزریق فرمان از راه دور» منتشر شد، ولی محصول درگیر هنوز نامعلوم است](informational/cve-2025-34073-291afd.md)
 - [CVE-2025-49866: آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در افزونه beautiful-and-responsive-cookie-consent نسخه ۴.۵.۴](informational/cve-2025-49866-beautiful-and-responsive-cookie-consent-7a0904.md)
 - [CVE-2025-62126: افشای اطلاعات حساس در افزونه وردپرسی Varnish/Nginx Proxy Caching تا نسخه 1.8.3](informational/cve-2025-62126-varnish-nginx-proxy-caching-1-8-3-9e85b1.md)
 - [CVE-2026-100016؛ بررسی سرریز بافر در ALSA Compress هسته لینوکس](informational/cve-2026-100016-alsa-compress-175dfd.md)
