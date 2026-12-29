@@ -2904,6 +2904,7 @@ Vulnerabilities
 - [CVE-2026-135508: Critical Use-After-Free Sandbox Escape Hits Firefox and Thunderbird Graphics Code](critical/cve-2026-135508-critical-use-after-free-sandbox-escape-hits-fire-7b4c1d.md)
 - [CVE-2026-135509: Critical-Rated Sandbox Escape in Firefox and Thunderbird WebRender](critical/cve-2026-135509-critical-rated-sandbox-escape-in-firefox-and-thu-166aea.md)
 - [CVE-2026-135510: Critical Sandbox Escape in Firefox and Thunderbird HTTP Handling, Fixed in 161](critical/cve-2026-135510-critical-sandbox-escape-in-firefox-and-thunderbi-058e91.md)
+- [CVE-2026-135513: Firefox and Thunderbird Patch a Sandbox-Escape Use-After-Free](critical/cve-2026-135513-firefox-and-thunderbird-patch-a-sandbox-escape-u-f32eb4.md)
 - [CVE-2026-135519: Critical Use-After-Free in Mozilla Networking Component Breaks the Sandbox](critical/cve-2026-135519-critical-use-after-free-in-mozilla-networking-co-e3a50a.md)
 - [CVE-2026-135520: CanvasWebGL Sandbox Escape Earns a 9.6 Critical Rating Across Firefox and Thunderbird](critical/cve-2026-135520-canvaswebgl-sandbox-escape-earns-a-9-6-critical--26ed32.md)
 - [CVE-2026-135521: A 9.6 Sandbox Escape in Firefox and Thunderbird's DOM Navigation Component](critical/cve-2026-135521-a-9-6-sandbox-escape-in-firefox-and-thunderbird--39eb81.md)
