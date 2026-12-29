@@ -94,6 +94,7 @@ News
 - [Bank of India Freezes Online Transfers and New Beneficiaries After Suspected Credential Compromise](medium/bank-of-india-freezes-online-transfers-and-new-beneficiaries-aft-466b51.md)
 - [BreachForums (bf[.]st) Database Exposure: 711,500 Email Addresses and Argon2 Hashes Surface in December 2026](medium/breachforums-bf-st-database-exposure-711-500-email-addresses-and-7f28a2.md)
 - [Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](medium/canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69.md)
+- [Christmas Intrusion: Attacker Steals Copies of Two Gemini 4 Models From Google Testing Environment](medium/christmas-intrusion-attacker-steals-copies-of-two-gemini-4-model-fa57d2.md)
 - [Cloud Credential Rotation Is Not Enough When OIDC Trust Remains](medium/cloud-credential-rotation-is-not-enough-when-oidc-trust-remains-2f876e.md)
 - [Coinbase Confirms Christmas Day Deposit-Processing Exploit as Loss Estimates Clash With 'Small Amount' Framing](medium/coinbase-confirms-christmas-day-deposit-processing-exploit-as-lo-95acd5.md)
 - [Coinbase Deposit-Processing Bug Allegedly Exploited to Drain Corporate Funds — Separating the Claim From the Evidence](medium/coinbase-deposit-processing-bug-allegedly-exploited-to-drain-cor-b8a8cf.md)
