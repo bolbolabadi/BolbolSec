@@ -2912,6 +2912,7 @@
 - [CVE-2026-151973؛ اجرای کد از راه دور در net-snmp snmpd بر اثر غیبت کنترل دسترسی](critical/cve-2026-151973-net-snmp-snmpd-7c9ee0.md)
 - [CVE-2026-152163؛ تزریق فرمان از راه دور در D-Link DIR-629 1.03.B01](critical/cve-2026-152163-d-link-dir-629-1-03-b01-a9a470.md)
 - [CVE-2026-152164: آسیب‌پذیری تزریق فرمان در روتر D-Link AQUILA PRO AI M60](critical/cve-2026-152164-d-link-aquila-pro-ai-m60-09a4a1.md)
+- [CVE-2026-155441؛ اشاره‌گر نامعتبر، kadmind را در Kerberos 5 از کار می‌اندازد](critical/cve-2026-155441-kadmind-kerberos-5-6d46c2.md)
 - [CVE-2026-156255؛ پیمایش مسیر در رابط وب روتر Linksys Velop LN1100](critical/cve-2026-156255-linksys-velop-ln1100-2637f6.md)
 - [CVE-2026-156447: سرویس انتقال فایل دستگاه‌های Yealink محدوده مسیر را رعایت نمی‌کند](critical/cve-2026-156447-yealink-09d363.md)
 - [CVE-2026-157310 در Proxmox VE؛ وقتی توالی گریز کنسول، حافظه فرایند root را خراب می‌کند](critical/cve-2026-157310-proxmox-ve-root-326923.md)
