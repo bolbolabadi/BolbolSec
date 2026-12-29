@@ -2873,6 +2873,7 @@
 - [CVE-2026-90958؛ دور زدن قفل حساب در FreeIPA از مسیر SMB/NTLM](critical/cve-2026-90958-freeipa-smb-ntlm-0c799c.md)
 - [CVE-2026-93646؛ اجرای فرمان از راه دور در Zimbra Collaboration Suite](critical/cve-2026-93646-zimbra-collaboration-suite-9ccfcd.md)
 - [CVE-2026-93648؛ اجرای کد در نشست کاربر Zimbra با اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](critical/cve-2026-93648-zimbra-db8b64.md)
+- [CVE-2026-95962؛ نقص استفاده پس از آزادسازی در VFP ویندوز ۱۰ نسخه ۱۸۰۹ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-95962-vfp-74b3b2.md)
 - [CVE-2026-96067؛ سرریز عدد صحیح در Microsoft Color Management ویندوز ۱۰ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-96067-microsoft-color-management-36e503.md)
 - [CVE-2026-96078؛ سرریز بافر در Microsoft Color Management ویندوز راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-96078-microsoft-color-management-2250f6.md)
 - [CVE-2026-96240؛ ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-96240-microsoft-identity-manager-0e83a4.md)
