@@ -2896,6 +2896,7 @@
 - [CVE-2026-80095: اسکریپت‌نویسی بین‌سایتی در Microsoft SharePoint که با یک حساب معتبر به ارتقای امتیازات می‌رسد](critical/cve-2026-80095-microsoft-sharepoint-1df474.md)
 - [CVE-2026-83824؛ اجرای کد PHP در IXP Manager و خطر compromise محیط برنامه](critical/cve-2026-83824-php-ixp-manager-compromise-909e38.md)
 - [CVE-2026-84981؛ اجرای کد از راه دور با سطح root در HestiaCP](critical/cve-2026-84981-root-hestiacp-5e8e8c.md)
+- [CVE-2026-85844؛ دور زدن احراز هویت در Kerberos ویندوز و ارتقای امتیازات از راه شبکه](critical/cve-2026-85844-kerberos-1cbb63.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
 - [CVE-2026-88218: آزادسازی دوگانه در Windows DNS راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-88218-windows-dns-9a7092.md)
 - [CVE-2026-88234: اجرای کد از راه دور بدون احراز هویت در iSCSI ویندوز سرور ۲۰۱۶](critical/cve-2026-88234-iscsi-e00619.md)
