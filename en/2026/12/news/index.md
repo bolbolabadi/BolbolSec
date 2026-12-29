@@ -518,6 +518,7 @@ News
 - [No, GPT-6.3 Astra Did Not Crack BitLocker — What a Viral Recovery Claim Actually Shows](informational/no-gpt-6-3-astra-did-not-crack-bitlocker-what-a-viral-recovery-c-18b71f.md)
 - [NVIDIA Tightens Export-Control Compliance for Neocloud Providers Worldwide](informational/nvidia-tightens-export-control-compliance-for-neocloud-providers-d4a75c.md)
 - [One Security Program, Multiple Rulebooks: Turning Compliance Obligations into Operations](informational/one-security-program-multiple-rulebooks-turning-compliance-oblig-409b9e.md)
+- [One-Time Passwords Explained: What an OTP Primer Says About MFA — and Why It Isn't a Vulnerability Report](informational/one-time-passwords-explained-what-an-otp-primer-says-about-mfa-a-c34a09.md)
 - [OpenAI and Moonshot roll out graduated violence-prevention interventions in ChatGPT](informational/openai-and-moonshot-roll-out-graduated-violence-prevention-inter-61e468.md)
 - [OpenAI Announces GPT-6.2 Cyber for AI-Assisted Security Testing](informational/openai-announces-gpt-6-2-cyber-for-ai-assisted-security-testing-12cadf.md)
 - [OpenAI's 2026 Election Report: Scale of Civic Traffic and an Undocumented Image-Transformation Control](informational/openai-s-2026-election-report-scale-of-civic-traffic-and-an-undo-a97917.md)
