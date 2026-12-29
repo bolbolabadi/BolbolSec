@@ -49,6 +49,7 @@ Tools
 - [LDAPFragger: Cobalt Strike C2 Through Active Directory LDAP Attributes](informational/ldapfragger-cobalt-strike-c2-through-active-directory-ldap-attri-cfbc9b.md)
 - [License-Bypass Patcher for a Shell-Packaged Mobile Game Launcher: A Case Study in Client-Side Authorization Failure](informational/license-bypass-patcher-for-a-shell-packaged-mobile-game-launcher-60a65e.md)
 - [llm-guard-service: Defensive LLM Security Tool, Not a Disclosed Exploit](informational/llm-guard-service-defensive-llm-security-tool-not-a-disclosed-ex-809957.md)
+- [mi-r3-8021x: Turning a Xiaomi Mi Router 3 into a Custom 802.1X Supplicant Gateway](informational/mi-r3-8021x-turning-a-xiaomi-mi-router-3-into-a-custom-802-1x-su-f3bce7.md)
 - [Modo: An Open-Source AI IDE with Spec-Driven Development and Agent Automation](informational/modo-an-open-source-ai-ide-with-spec-driven-development-and-agen-61c54a.md)
 - [Mr.SIP Exposes the Operational Risks of Dual-Use SIP Security Tooling](informational/mr-sip-exposes-the-operational-risks-of-dual-use-sip-security-to-da7d14.md)
 - [NCC Group Threat Intelligence Alerts: A Signal Source, Not a Standalone Exploit Advisory](informational/ncc-group-threat-intelligence-alerts-a-signal-source-not-a-stand-d6fb0b.md)
