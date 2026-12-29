@@ -221,6 +221,7 @@
 - [بانک هند آنلاین‌بانک را موقتاً بست؛ پای اطلاعات ورود مشتریان در میان است](medium/item-e80794.md)
 - [افشای JWT در لاگ dotCMS؛ CVE-2026-115978](medium/jwt-dotcms-cve-2026-115978-538500.md)
 - [آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی در kekingcn kkFileView با شناسه CVE-2026-143857](medium/kekingcn-kkfileview-cve-2026-143857-696caa.md)
+- [نفوذ به سرویس تحلیل ابری KFC Japan؛ اطلاعات تا ۱۷.۴۵ میلیون عضو اپ در دست بررسی است](medium/kfc-japan-889f1b.md)
 - [افشای داده در Kibana با CVE-2026-139865؛ دسترسی Streams از مرز مجوز عبور می‌کند](medium/kibana-cve-2026-139865-streams-d56507.md)
 - [وقتی خروجی پشتیبان‌گیری MariaDB خودش تبدیل به سلاح می‌شود](medium/mariadb-c66b58.md)
 - [کرش MP4Box با یک فایل مخرب؛ بررسی آسیب‌پذیری CVE-2026-140121 در GPAC](medium/mp4box-cve-2026-140121-gpac-434e87.md)
