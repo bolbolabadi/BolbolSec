@@ -2467,6 +2467,7 @@ Vulnerabilities
 - [Linux NVMe Multipath ANA Buffer Race Can Panic Hosts, With No CVE or Patch Yet](low/linux-nvme-multipath-ana-buffer-race-can-panic-hosts-with-no-cve-1c375c.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 - [Stored XSS in ERP WordPress Plugin (EUVD-2026-157579): What Operators Need to Know](low/stored-xss-in-erp-wordpress-plugin-euvd-2026-157579-what-operato-eac7a2.md)
+- [Unbounded Status Loops in Linux USB and HID Drivers Let a Stubborn Peripheral Wedge a Kernel Thread](low/unbounded-status-loops-in-linux-usb-and-hid-drivers-let-a-stubbo-3d6b4f.md)
 - [VivoFire and the 44-Byte Overflow: Locked-Bootloader Bypass on vivo Y35m 5G](low/vivofire-and-the-44-byte-overflow-locked-bootloader-bypass-on-vi-5ef3b1.md)
 
 ## Informational
