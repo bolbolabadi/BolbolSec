@@ -2343,6 +2343,7 @@ Vulnerabilities
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
 - [Oracle VirtualBox 7.2.24 Lands as Security Maintenance Release — What Administrators Should Do Now](medium/oracle-virtualbox-7-2-24-lands-as-security-maintenance-release-w-778674.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
+- [PaperCut Ships NG/MF 26.0.8 and 25.0.15 to Close a Seven-CVE Exploit Chain — Without Naming the CVEs](medium/papercut-ships-ng-mf-26-0-8-and-25-0-15-to-close-a-seven-cve-exp-0ccf1f.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
 - [Rclone B2 Backend Leaked Account Tokens Through Redirects Until 1.75.2](medium/rclone-b2-backend-leaked-account-tokens-through-redirects-until--f248b6.md)
 - [Reported 24-Year-Old Oracle Database Flaw (Oracle24Shell) Allegedly Enables Pre-Authentication Server Command Execution](medium/reported-24-year-old-oracle-database-flaw-oracle24shell-allegedl-aebb8b.md)
