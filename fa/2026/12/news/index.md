@@ -6,6 +6,7 @@
 
 - [در پشتی در نُه نسخه AdalFlow روی PyPI؛ اطلاعات ورود قربانی می‌گیرد](high/adalflow-pypi-68b649.md)
 - [جعل به‌روزرسانی Adobe؛ توزیع RAT با کمک ایمیل‌های فیشینگ](high/adobe-rat-3841d2.md)
+- [«ARTEX» به Orlando Health رسید؛ بیمارستان‌ها به کاغذ و خودکار برگشتند](high/artex-orlando-health-30e07a.md)
 - [خودگسترایی کرم سایبری از راه آسیب‌پذیری بحرانی ASP.NET در سرور‌های Microsoft IIS](high/asp-net-microsoft-iis-b55f59.md)
 - [قطعی گسترده Azure؛ اختلال ذخیره‌سازی ابری و بازیابی تدریجی سرویس‌ها](high/azure-112544.md)
 - [CAPTCHA جعلی و ClickFix؛ تله‌ای برای سرقت داده از ویندوز و مک](high/captcha-clickfix-8e0381.md)
