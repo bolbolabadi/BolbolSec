@@ -2685,6 +2685,7 @@
 - [CVE-2026-127583؛ تهدید بحرانی در Oracle Hyperion Calculation Manager 11.2.26](critical/cve-2026-127583-oracle-hyperion-calculation-manager-11-2-26-57c1e9.md)
 - [CVE-2026-128173؛ اجرای کد از راه دور در Microsoft Exchange Online با شدت بحرانی](critical/cve-2026-128173-microsoft-exchange-online-3ca3e6.md)
 - [CVE-2026-129115؛ JSON::XS در Perl حافظه پشته آزاد‌شده را می‌خواند](critical/cve-2026-129115-json-xs-perl-e06ca2.md)
+- [CVE-2026-129483: دور زدن احراز هویت در Cyrus SASL با یک مقدار ساختگی در SRP](critical/cve-2026-129483-cyrus-sasl-srp-626fc1.md)
 - [CVE-2026-129842؛ تزریق SQL بحرانی در windesk.fm و راهکار کاهش](critical/cve-2026-129842-sql-windesk-fm-10fde8.md)
 - [CVE-2026-130098: آسیب‌پذیری بحرانی Visio با اجرای کد از راه دور](critical/cve-2026-130098-visio-eb0c5a.md)
 - [CVE-2026-130134؛ اجرای کد از راه دور در Microsoft Office Visio](critical/cve-2026-130134-microsoft-office-visio-b37c7f.md)
