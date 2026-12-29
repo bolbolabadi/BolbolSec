@@ -2713,6 +2713,7 @@ Vulnerabilities
 - [CVE-2026-81157: Robo Gallery Authorization Bypass Exposes Private Content](informational/cve-2026-81157-robo-gallery-authorization-bypass-exposes-private-a99b4b.md)
 - [CVE-2026-81170: A Reserved Identifier Without Technical Disclosure](informational/cve-2026-81170-a-reserved-identifier-without-technical-disclosur-7902e1.md)
 - [CVE-2026-90852: What the Microsoft Security Record Does — and Does Not — Tell Us](informational/cve-2026-90852-what-the-microsoft-security-record-does-and-does--2c5b9d.md)
+- [CVE-2026-98260, an OPPO Pad 4 Pro, and a Sploitus 'Exploit' That Contains No Exploit](informational/cve-2026-98260-an-oppo-pad-4-pro-and-a-sploitus-exploit-that-con-7fd5e7.md)
 - [CVE-2026-99823: Linux Kernel Closes AMD Zen5 TSA and TSA_FILL Mitigation Gap in x86/bugs](informational/cve-2026-99823-linux-kernel-closes-amd-zen5-tsa-and-tsa-fill-mit-627343.md)
 - [CVE-2026-99867: Linux Kernel drm/amdkfd SMI Event Filter Bypassed Process Boundaries](informational/cve-2026-99867-linux-kernel-drm-amdkfd-smi-event-filter-bypassed-bc9803.md)
 - [CVE-2026-99884: Linux Kernel Multicast Routing Paths Leak Uninitialized Memory](informational/cve-2026-99884-linux-kernel-multicast-routing-paths-leak-uniniti-b9ef42.md)
