@@ -498,6 +498,7 @@ News
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
 - [India’s 2027 SIM-Binding Rule Targets Persistent Messaging-Account Abuse](informational/india-s-2027-sim-binding-rule-targets-persistent-messaging-accou-77cd62.md)
 - [Inside the 'Native' Pipeline: Nisos Documents U.S. Facilitators for DPRK IT-Worker Cells](informational/inside-the-native-pipeline-nisos-documents-u-s-facilitators-for--b4ec84.md)
+- [INTERPOL-Led Fraud Sweep Freezes $142 Million and Names 5,760 Suspects — What the Headline Says, and What It Doesn't](informational/interpol-led-fraud-sweep-freezes-142-million-and-names-5-760-sus-63eb73.md)
 - [Iran’s State-Sponsored Cyber Capability: Strategic Context Without an Immediate Technical Alert](informational/iran-s-state-sponsored-cyber-capability-strategic-context-withou-872067.md)
 - [iStat Menus 7 Drops to Lifetime-License Pricing on BundleHunt: A Promotional Note, Not a Security Advisory](informational/istat-menus-7-drops-to-lifetime-license-pricing-on-bundlehunt-a--a935c5.md)
 - [JERA Reports Data Theft After Intrusion but Says Power Operations Remain Unaffected](informational/jera-reports-data-theft-after-intrusion-but-says-power-operation-0fc475.md)
