@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## High
 
+- [Adminer Pre-Auth RCE (GHSA-ppcf-545x-q33p): A NUL Byte in the Login Form Turns Into Code Execution](high/adminer-pre-auth-rce-ghsa-ppcf-545x-q33p-a-nul-byte-in-the-login-0dd9f6.md)
 - [Apache HTTP Server HTTP/2 Flaw Raises RCE Concerns in Reverse-DNS Deployments](high/apache-http-server-http-2-flaw-raises-rce-concerns-in-reverse-dn-d89501.md)
 - [Code Injection Flaw in CodeIgniter4 View Parser Conditional Tags (CVE-2026-142154)](high/code-injection-flaw-in-codeigniter4-view-parser-conditional-tags-c67dc6.md)
 - [CVE-2021-24112: High-Severity Remote Code Execution Flaw in .NET Core Rated 8.1](high/cve-2021-24112-high-severity-remote-code-execution-flaw-in-net-c-c22867.md)
