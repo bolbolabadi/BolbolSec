@@ -2707,6 +2707,7 @@
 - [CVE-2026-130910: نقص مکانیزم حفاظتی در ANGLE کروم اندروید راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-130910-angle-a5a4aa.md)
 - [CVE-2026-130926: نقص Sync در گوگل کروم و راه فرار از سندباکس](critical/cve-2026-130926-sync-966d6a.md)
 - [CVE-2026-130929: خطای حافظه در Chromoting کروم راه اجرای کد بیرون از سندباکس را باز می‌کرد](critical/cve-2026-130929-chromoting-92206f.md)
+- [CVE-2026-130963؛ نقص حافظه WebView در Chrome اندروید و خطر اجرای کد بیرون سندباکس](critical/cve-2026-130963-webview-chrome-d90a9d.md)
 - [CVE-2026-131061: سرریز بافر در مؤلفه «Color» کروم اجازه اجرای کد بیرون از سندباکس می‌دهد](critical/cve-2026-131061-color-fe3904.md)
 - [آسیب‌پذیری بحرانی CVE-2026-131524 در وب‌سرور VPN سیسکو؛ اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-131524-vpn-3db0e7.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
