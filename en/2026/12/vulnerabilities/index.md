@@ -2825,6 +2825,7 @@ Vulnerabilities
 - [CVE-2026-127506: Critical Oracle Text Flaw Enables Network-Based Database Takeover](critical/cve-2026-127506-critical-oracle-text-flaw-enables-network-based--9c901f.md)
 - [CVE-2026-127566: Critical Unauthenticated Data Exposure in Oracle Business Intelligence Enterprise Edition](critical/cve-2026-127566-critical-unauthenticated-data-exposure-in-oracle-a02116.md)
 - [CVE-2026-128173: Critical Heap-Based Buffer Overflow in Microsoft Exchange Online Enables Pre-Auth Remote Code Execution](critical/cve-2026-128173-critical-heap-based-buffer-overflow-in-microsoft-6a322d.md)
+- [CVE-2026-129115: JSON::XS Stack Pointer Goes Stale in Perl allow_tags Encoding](critical/cve-2026-129115-json-xs-stack-pointer-goes-stale-in-perl-allow-t-efeec3.md)
 - [CVE-2026-129842: Critical SQL Injection Exposure in windesk.fm](critical/cve-2026-129842-critical-sql-injection-exposure-in-windesk-fm-61c800.md)
 - [CVE-2026-130098: Critical Remote Code Execution Vulnerability in Microsoft Office Visio](critical/cve-2026-130098-critical-remote-code-execution-vulnerability-in--a17d96.md)
 - [CVE-2026-130134: Critical Remote Code Execution Flaw in Microsoft Office Visio via Type Conversion Error](critical/cve-2026-130134-critical-remote-code-execution-flaw-in-microsoft-9fb2ca.md)
