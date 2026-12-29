@@ -3088,6 +3088,7 @@ Vulnerabilities
 - [CVE-2026-156255: Public Exploit Code Exists for Path Traversal in Linksys Velop LN1100 Web CGI Handler](critical/cve-2026-156255-public-exploit-code-exists-for-path-traversal-in-1b16b6.md)
 - [CVE-2026-156447: Yealink Device File Transfer Service Fails to Enforce Path Scope (CVSS 9.6)](critical/cve-2026-156447-yealink-device-file-transfer-service-fails-to-en-d65e76.md)
 - [CVE-2026-157310: Heap Out-of-Bounds Write in Proxmox VE vncterm Lets Console Input Reach a Root Host Process](critical/cve-2026-157310-heap-out-of-bounds-write-in-proxmox-ve-vncterm-l-a211e2.md)
+- [CVE-2026-157311: Heap Out-of-Bounds Write in Proxmox VE's spiceterm Console Parser Puts a Root-Owned Host Process Within Reach of Guest Output](critical/cve-2026-157311-heap-out-of-bounds-write-in-proxmox-ve-s-spicete-67e080.md)
 - [CVE-2026-157312: Proxmox VE spiceterm Integer Overflow Converts VM.Console Rights Into Host Root](critical/cve-2026-157312-proxmox-ve-spiceterm-integer-overflow-converts-v-91f2d9.md)
 - [CVE-2026-158251: Proxmox VE SDN Subnet Field Turns Delegated Admin Into Cluster-Wide Root](critical/cve-2026-158251-proxmox-ve-sdn-subnet-field-turns-delegated-admi-97c37f.md)
 - [CVE-2026-160619: PaperCut NG/MF Deserialization Flaw Chains to Application-Server Code Execution](critical/cve-2026-160619-papercut-ng-mf-deserialization-flaw-chains-to-ap-96ae4f.md)
