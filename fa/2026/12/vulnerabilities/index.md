@@ -2618,6 +2618,7 @@
 - [سه اخطار امنیتی تازه در Qt و libcurl؛ خطر برای پردازش تصویر و اتصال‌های ویندوز](informational/qt-libcurl-22fd10.md)
 - [نقض خواندن یک‌باره secret در OTS با رقابت هم‌زمان Redis](informational/secret-ots-redis-2ed224.md)
 - [بررسی امنیتی Skydive: صفحه «Exploit Code» بدون شواهد کافی برای بهره‌برداری](informational/skydive-exploit-code-69efb4.md)
+- [یک اثبات مفهوم برای SQLite: اجرای فرمان از دل افزونهٔ بارگذاری‌شدنی](informational/sqlite-a0011b.md)
 - [ThreeOneOSFive و OGIOS: ابزار jailbreak و دستکاری Free Fire روی iOS](informational/threeoneosfive-ogios-jailbreak-free-fire-ios-71913e.md)
 - [هشدار مایکروسافت درباره فریز و کاهش سرعت ویندوز ۱۱ در دستگاه‌های بدون TPM 2.0 پس از وصله‌های امنیتی نوامبر ۲۰۲۶](informational/tpm-2-0-0df18a.md)
 - [خواندن دلخواه فایل در WPvivid Plugins Pro؛ تهدیدی واقعی برای حساب‌های کم‌اعتبار](informational/wpvivid-plugins-pro-9038c0.md)
