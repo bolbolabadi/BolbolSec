@@ -53,6 +53,7 @@ Tools
 - [MediaTek BROM DA Unlock Tooling for Redmi Pad 2: Hybrid LK and RPMB State Forging](informational/mediatek-brom-da-unlock-tooling-for-redmi-pad-2-hybrid-lk-and-rp-0f2d8a.md)
 - [mi-r3-8021x: Turning a Xiaomi Mi Router 3 into a Custom 802.1X Supplicant Gateway](informational/mi-r3-8021x-turning-a-xiaomi-mi-router-3-into-a-custom-802-1x-su-f3bce7.md)
 - [Modo: An Open-Source AI IDE with Spec-Driven Development and Agent Automation](informational/modo-an-open-source-ai-ide-with-spec-driven-development-and-agen-61c54a.md)
+- [MopMonk Security LLM: Inside Tophant's 58% ExploitGym Claim for DeepSeek](informational/mopmonk-security-llm-inside-tophant-s-58-exploitgym-claim-for-de-e9609b.md)
 - [Mr.SIP Exposes the Operational Risks of Dual-Use SIP Security Tooling](informational/mr-sip-exposes-the-operational-risks-of-dual-use-sip-security-to-da7d14.md)
 - [NCC Group Threat Intelligence Alerts: A Signal Source, Not a Standalone Exploit Advisory](informational/ncc-group-threat-intelligence-alerts-a-signal-source-not-a-stand-d6fb0b.md)
 - [NCC Ransomware Simulator: Open-Source Testing and Reporting Utility](informational/ncc-ransomware-simulator-open-source-testing-and-reporting-utili-80ceb2.md)
