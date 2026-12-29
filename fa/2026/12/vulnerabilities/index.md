@@ -2234,6 +2234,7 @@
 - [سرریز بافر در vgmstream: تحلیل CVE-2026-144894 و راهکار‌های کاهش ریسک](medium/vgmstream-cve-2026-144894-cd305e.md)
 - [نشست‌های مرده در WhatsUp Gold: آسیب‌پذیری CVE-2026-124056 و راز رمز‌های بازنشانی‌شده](medium/whatsup-gold-cve-2026-124056-84131f.md)
 - [افشای اطلاعات در Youzan ZanProxy با شناسه CVE-2026-144913](medium/youzan-zanproxy-cve-2026-144913-932fa9.md)
+- [نشتی داده در Zabbix با دور زدن سی‌است TLS-PSK؛ ادعایی که هنوز شناسه CVE ندارد](medium/zabbix-tls-psk-cve-76f0dc.md)
 
 ## کم
 
