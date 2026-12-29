@@ -571,6 +571,7 @@ News
 - [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
 - [US Indictment Ties Two French Nationals to ShinyHunters and BreachForums v2](informational/us-indictment-ties-two-french-nationals-to-shinyhunters-and-brea-212c8f.md)
 - [When a 141.8% Loader Surge Isn't the Whole Story: Reading ANY.RUN's 2026 Threat Report Like an Analyst](informational/when-a-141-8-loader-surge-isn-t-the-whole-story-reading-any-run--13dbc6.md)
+- [When a Plating Line Lands in a Vulnerability Feed: Anatomy of a Security-Intel False Positive](informational/when-a-plating-line-lands-in-a-vulnerability-feed-anatomy-of-a-s-3edf29.md)
 - [When Governance Guidance Enters the Vulnerability Feed: A Business Impact Analysis Template for ISO 27001 and ISO 22301](informational/when-governance-guidance-enters-the-vulnerability-feed-a-busines-98e600.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
 - [Windows 11 Boot Failures Linked to Legacy Optical-Drive Driver](informational/windows-11-boot-failures-linked-to-legacy-optical-drive-driver-1c37c4.md)
