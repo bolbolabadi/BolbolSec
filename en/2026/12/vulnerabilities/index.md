@@ -3044,6 +3044,7 @@ Vulnerabilities
 - [CVE-2026-93646: Critical Authorization Flaw in Zimbra OnlyOffice Integration Enables Unauthenticated Remote Code Execution](critical/cve-2026-93646-critical-authorization-flaw-in-zimbra-onlyoffice--7240ef.md)
 - [CVE-2026-93648: Stored XSS in Zimbra Classic Web Client Lets Unauthenticated Senders Hijack Mailbox Sessions](critical/cve-2026-93648-stored-xss-in-zimbra-classic-web-client-lets-unau-9d853d.md)
 - [CVE-2026-95882: Critical Stack Overflow in Windows DirectMusic Exposes Pre-Auth Code Execution Path](critical/cve-2026-95882-critical-stack-overflow-in-windows-directmusic-ex-032ceb.md)
+- [CVE-2026-95901: 9.8-Rated Double Free in Windows DirectMusic Exposes a Network-Reachable Code Execution Path](critical/cve-2026-95901-9-8-rated-double-free-in-windows-directmusic-expo-50063d.md)
 - [CVE-2026-95962: Critical Use-After-Free in Windows Virtual Filtering Platform Enables Network Code Execution](critical/cve-2026-95962-critical-use-after-free-in-windows-virtual-filter-d1752f.md)
 - [CVE-2026-96067: Integer Overflow in Microsoft Color Management Puts Windows 10 1607 in the Remote Code Execution Frame](critical/cve-2026-96067-integer-overflow-in-microsoft-color-management-pu-18d91e.md)
 - [CVE-2026-96078: A 9.8 Heap Overflow in Microsoft Color Management, Mapped to Windows 10 1607](critical/cve-2026-96078-a-9-8-heap-overflow-in-microsoft-color-management-3269ae.md)
