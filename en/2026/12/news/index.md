@@ -231,6 +231,7 @@ News
 - [RadNet and DeepHealth Disclose Three Intrusions Affecting eRAD, Patient Data, and Clinical Services](medium/radnet-and-deephealth-disclose-three-intrusions-affecting-erad-p-163a46.md)
 - [Ransomware Victim Listings Surge 60% in 2026 as Payment Rates Fall, Orange Cyberdefense Reports](medium/ransomware-victim-listings-surge-60-in-2026-as-payment-rates-fal-6408c3.md)
 - [Rolex Australia Confirms Data Breach: Contact Records Copied From Systems Run by Rolex SA, Customers Warned of Impersonation Risk](medium/rolex-australia-confirms-data-breach-contact-records-copied-from-0eea12.md)
+- [Springer Nature Offline Since Christmas Eve: Cyberattack Cuts Access to Hundreds of Scientific Journals](medium/springer-nature-offline-since-christmas-eve-cyberattack-cuts-acc-dce848.md)
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
 - [Trojan Pony Campaign Weaponizes Fake Claude Code Skills in 487 GitHub Repositories](medium/trojan-pony-campaign-weaponizes-fake-claude-code-skills-in-487-g-424166.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
