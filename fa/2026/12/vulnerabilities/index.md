@@ -1776,6 +1776,7 @@
 - [ارتقای سطح دسترسی از راه دور در IIS با خواندن خارج از محدوده؛ CVE-2026-128254](high/iis-cve-2026-128254-bd382b.md)
 - [اجرای کد از راه دور بدون احراز هویت در Kingdee EAS V8.6.0؛ زنجیره اکسپلویت عمومی منتشر شد](high/kingdee-eas-v8-6-0-1b85ad.md)
 - [نشت حافظه هسته Linux از مسیر md؛ تحلیل CVE-2026-138991](high/linux-md-cve-2026-138991-e5c0ba.md)
+- [اجرای کد از راه دور روی روتر Mercusys MR80X از مسیر TDDPv2؛ شناسه CVE هنوز صادر نشده](high/mercusys-mr80x-tddpv2-cve-ec057a.md)
 - [ارتقای امتیازات در Microsoft Identity Manager با CVE-2026-45590](high/microsoft-identity-manager-cve-2026-45590-13961b.md)
 - [سرریز بافر در Microsoft Office Access؛ بررسی CVE-2026-130128](high/microsoft-office-access-cve-2026-130128-7e839c.md)
 - [سرریز بافر پشته‌ای در Microsoft Office Excel با شناسه CVE-2026-130124: بررسی فنی و راهکار‌های کاهش](high/microsoft-office-excel-cve-2026-130124-6d3a59.md)
