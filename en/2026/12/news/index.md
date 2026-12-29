@@ -70,6 +70,7 @@ News
 - [Quest Diagnostics Confirms Quanum Lab Services Manager Breach Exposed Data of 2.45 Million Patients](high/quest-diagnostics-confirms-quanum-lab-services-manager-breach-ex-2a7c3a.md)
 - [Ransomware Activity Hits Record November as Healthcare Exposure and Extortion Pressure Rise](high/ransomware-activity-hits-record-november-as-healthcare-exposure--a014ee.md)
 - [React2Keys Campaign Scales Next.js Exploitation to Steal Cloud, AI, and CI/CD Credentials](high/react2keys-campaign-scales-next-js-exploitation-to-steal-cloud-a-451827.md)
+- [Rekoobe Resurfaces: New Tiny SHell-Derived Linux Backdoor Caught During Incident Response](high/rekoobe-resurfaces-new-tiny-shell-derived-linux-backdoor-caught--07d564.md)
 - [Title-Level Lead: Self-Spreading Worm Reportedly Targets Critical ASP.NET RCE on Microsoft IIS](high/title-level-lead-self-spreading-worm-reportedly-targets-critical-d7c5dd.md)
 - [Trojanized 'Authenticator' Apps on the Microsoft Store: A Signed-Path MFA Trap](high/trojanized-authenticator-apps-on-the-microsoft-store-a-signed-pa-9b40ca.md)
 - [TrojanPony: Counterfeit "Improved" AI Coding Skills Abuse a Signed Notepad++ Updater to Harvest Developer Credentials](high/trojanpony-counterfeit-improved-ai-coding-skills-abuse-a-signed--27930c.md)
