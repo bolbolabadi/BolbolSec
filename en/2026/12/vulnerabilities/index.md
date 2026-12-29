@@ -2708,6 +2708,7 @@ Vulnerabilities
 - [CVE-2026-149322: A Withdrawn CVE ID With No Underlying Vulnerability](informational/cve-2026-149322-a-withdrawn-cve-id-with-no-underlying-vulnerabil-c41bb8.md)
 - [CVE-2026-159353: ngzxing IntellectKindergarten_Managamenet_System Alert Lands Without a Single Technical Detail](informational/cve-2026-159353-ngzxing-intellectkindergarten-managamenet-system-e61d19.md)
 - [CVE-2026-159630: A libp2p Kademlia DHT Alert That Arrives Without an Advisory](informational/cve-2026-159630-a-libp2p-kademlia-dht-alert-that-arrives-without-870ec3.md)
+- [CVE-2026-159646: When a Huginn CVE Alert Is Just a Placeholder](informational/cve-2026-159646-when-a-huginn-cve-alert-is-just-a-placeholder-20f59d.md)
 - [CVE-2026-160494 in mistral.rs: An Alert Without an Advisory](informational/cve-2026-160494-in-mistral-rs-an-alert-without-an-advisory-62f484.md)
 - [CVE-2026-160839: madong-admin Alert Lands With an Identifier but No Technical Substance](informational/cve-2026-160839-madong-admin-alert-lands-with-an-identifier-but--1e5e85.md)
 - [CVE-2026-160881: A Nanoclaw Alert With No Technical Substance Behind It](informational/cve-2026-160881-a-nanoclaw-alert-with-no-technical-substance-beh-0e8017.md)
