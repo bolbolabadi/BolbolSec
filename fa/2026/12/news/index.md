@@ -228,6 +228,7 @@
 - [چرخه بی‌پایان بوت ویندوز ۱۱ پس از به‌روزرسانی؛ بررسی درایور قدیمی PxHlpa64.sys](medium/pxhlpa64-sys-18104e.md)
 - [شب کریسمس PyPI: بستهٔ pymilvus یک دزد اطلاعات ورود داشت، ولی با باگ خودش زمین خورد](medium/pypi-pymilvus-58a2e5.md)
 - [۱۰۰ ماه زندان برای همدست گروه Sector16؛ از دستکاری SCADA در بخش انرژی تا کلاهبرداری هتل](medium/sector16-scada-b2aa7a.md)
+- [وقتی سکوی علم از دسترس خارج می‌شود: حمله سایبری به Springer Nature](medium/springer-nature-8d9a5a.md)
 - [تزریق SQL از راه دور در itsourcecode Stock Management System 1.0 — CVE-2026-140272](medium/sql-itsourcecode-stock-management-system-1-0-cve-2026-140272-91e00d.md)
 - [آسیب‌پذیری SSRF در ModStartCMS پیش از ۱۰.۲.۰؛ شناسه CVE-2026-142698](medium/ssrf-modstartcms-cve-2026-142698-f90ca1.md)
 - [StormBamboo با سوءاستفاده از فاجعه سیل، تبتی‌ها را با Sliver C2 هدف گرفت](medium/stormbamboo-sliver-c2-50d8a5.md)
