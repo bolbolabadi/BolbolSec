@@ -2681,6 +2681,7 @@
 - [CVE-2026-120172؛ خطر توقف indexserver و افشای داده در SAP HANA](critical/cve-2026-120172-indexserver-sap-hana-3c407c.md)
 - [CVE-2026-120353؛ اجرای کد از راه دور در دکوراتور‌های TaskFlow اپاچه ایرفلو](critical/cve-2026-120353-taskflow-0a9646.md)
 - [CVE-2026-120665؛ اشکال اعتبارسنجی گواهی در کلاینت‌های ECH کتابخانه OpenSSL](critical/cve-2026-120665-ech-openssl-070b36.md)
+- [CVE-2026-120779 در Visual Studio Code؛ اجرای کد از راه دور روی شبکه](critical/cve-2026-120779-visual-studio-code-b3404b.md)
 - [CVE-2026-121278: مسیرگذری در Adobe Experience Manager که تا اجرای کد پیش می‌رود](critical/cve-2026-121278-adobe-experience-manager-35b255.md)
 - [CVE-2026-121566: آسیب‌پذیری اجرای کد از راه دور در افزونه Gravity Forms برای وردپرس](critical/cve-2026-121566-gravity-forms-331948.md)
 - [CVE-2026-121827: اجرای کد از راه دور در سوکت مدیریتی ZohoCorp ManageEngine Applications Manager](critical/cve-2026-121827-zohocorp-manageengine-applications-manager-0c7e1f.md)
