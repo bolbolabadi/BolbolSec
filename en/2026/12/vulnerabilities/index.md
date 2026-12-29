@@ -2862,6 +2862,7 @@ Vulnerabilities
 - [CVE-2026-131020: Use-After-Free in Chrome for Android WebView Claims Code Execution Outside the Sandbox — While Two Severity Records Disagree](critical/cve-2026-131020-use-after-free-in-chrome-for-android-webview-cla-76f509.md)
 - [CVE-2026-131025: Out-of-Bounds Read in Chrome's ANGLE Layer Carries a Sandbox-Escape Worst Case](critical/cve-2026-131025-out-of-bounds-read-in-chrome-s-angle-layer-carri-c132e8.md)
 - [CVE-2026-131031: Critical GPU Out-of-Bounds Write in Google Chrome Reaches Past the Sandbox](critical/cve-2026-131031-critical-gpu-out-of-bounds-write-in-google-chrom-073cda.md)
+- [CVE-2026-131037: Chromoting Sandbox Escape in Google Chrome Draws Two Contradictory Severity Verdicts](critical/cve-2026-131037-chromoting-sandbox-escape-in-google-chrome-draws-6371fa.md)
 - [CVE-2026-131043: Use-After-Free in Chrome's HID Layer Turns a Crafted Extension into a Sandbox Escape](critical/cve-2026-131043-use-after-free-in-chrome-s-hid-layer-turns-a-cra-93caf0.md)
 - [CVE-2026-131057: Out-of-Bounds Read in ANGLE Brings a Sandbox-Escape Claim to Chrome on Android](critical/cve-2026-131057-out-of-bounds-read-in-angle-brings-a-sandbox-esc-8eb29e.md)
 - [CVE-2026-131061: Chrome 'Color' Buffer Overflow Enables Code Execution Outside the Sandbox](critical/cve-2026-131061-chrome-color-buffer-overflow-enables-code-execut-b9f278.md)
