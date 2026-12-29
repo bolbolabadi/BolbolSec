@@ -532,6 +532,7 @@
 - [کلاستر «ronin» در فهرست اکسپلویت‌ها: معرفی یک جعبه‌ابزار امنیتی، نه گزارش یک آسیب‌پذیری](informational/ronin-fc0d92.md)
 - [شایعه شکست RSA-2048؛ پژوهش نظری Anthropic و ریسک ارتباطات امنیتی](informational/rsa-2048-anthropic-180d73.md)
 - [پاسخ ۴۸ ساعته به گزارش آسیب‌پذیری در شرکت‌های نوپای SaaS](informational/saas-868262.md)
+- [نقطهٔ کوری که مهاجم‌ها زودتر پیدا می‌کنند: تحلیل ترکیب نرم‌افزار (SCA) چیست؟](informational/sca-cfab85.md)
 - [وقتی امنیت با هوش مصنوعی علیه خودش بازی می‌کند؛ تهدید scannerها و MCP Serverها](informational/scanner-mcp-server-ac6246.md)
 - [نقض خواندن یک‌باره secret در OTS با رقابت هم‌زمان Redis](informational/secret-ots-redis-2ed224.md)
 - [Semgrep Guardian؛ کنترل هوشمند کد تولید‌شده توسط عامل‌های کدنویسی](informational/semgrep-guardian-099c28.md)
