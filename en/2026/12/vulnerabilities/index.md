@@ -2796,6 +2796,7 @@ Vulnerabilities
 - [CVE-2017-9248: Public Telerik DialogHandler Exploit Tool Turns Weak Parameter Crypto Into Remote Code Execution](critical/cve-2017-9248-public-telerik-dialoghandler-exploit-tool-turns-we-a88c9d.md)
 - [CVE-2024-4058: Critical ANGLE Type Confusion Poses Heap Corruption Risk in Google Chrome](critical/cve-2024-4058-critical-angle-type-confusion-poses-heap-corruptio-e9d81e.md)
 - [CVE-2024-4558: Critical Use-After-Free in Google Chrome ANGLE](critical/cve-2024-4558-critical-use-after-free-in-google-chrome-angle-e42954.md)
+- [CVE-2025-22457: Unauthenticated Stack Buffer Overflow in Ivanti Connect Secure, Policy Secure and ZTA Gateways](critical/cve-2025-22457-unauthenticated-stack-buffer-overflow-in-ivanti-c-942ec5.md)
 - [CVE-2025-24893: Unauthenticated RCE Flaws XWiki Platform’s SolrSearch RSS Endpoint](critical/cve-2025-24893-unauthenticated-rce-flaws-xwiki-platform-s-solrse-54679c.md)
 - [CVE-2025-25257: Critical Unauthenticated SQL Injection in Fortinet FortiWeb](critical/cve-2025-25257-critical-unauthenticated-sql-injection-in-fortine-05e53f.md)
 - [CVE-2025-47539: Critical Unauthenticated Admin Creation Flaw in WordPress Eventin Plugin](critical/cve-2025-47539-critical-unauthenticated-admin-creation-flaw-in-w-e31d0b.md)
