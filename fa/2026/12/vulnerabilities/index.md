@@ -2663,6 +2663,7 @@
 - [CVE-2026-113880؛ نوشتن دلخواه در هسته از راه سرور NFS در illumos](critical/cve-2026-113880-nfs-illumos-cedd91.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
+- [CVE-2026-114819: حفرهٔ بحرانی در Oracle Text با نمرهٔ ۹.۹ — مهاجم با امتیاز کم وارد می‌شود](critical/cve-2026-114819-oracle-text-2b3d34.md)
 - [CVE-2026-114822: آسیب‌پذیری بحرانی در Oracle Database Server؛ یک نشست ساده تا تسخیر پایگاه داده](critical/cve-2026-114822-oracle-database-server-bb125f.md)
 - [CVE-2026-114850: نقص بحرانی در Oracle APEX که بدون ورود، پلتفرم را تصاحب می‌کند](critical/cve-2026-114850-oracle-apex-26c062.md)
 - [CVE-2026-114856: آسیب‌پذیری بحرانی ۹.۶ در Oracle REST Data Services؛ از شبکه و بدون احراز هویت](critical/cve-2026-114856-oracle-rest-data-services-bdc397.md)
