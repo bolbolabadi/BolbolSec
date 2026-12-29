@@ -2870,6 +2870,7 @@
 - [CVE-2026-19214؛ تزریق SQL بحرانی در بسته Central Management System محصول DSM](critical/cve-2026-19214-sql-central-management-system-dsm-5f73ea.md)
 - [CVE-2026-19215؛ تزریق SQL در DSM و خطر خواندن، نوشتن فایل‌های دلخواه](critical/cve-2026-19215-sql-dsm-7e9174.md)
 - [CVE-2026-19216: تزریق SQL در بسته Central Management System سامانه DSM](critical/cve-2026-19216-sql-central-management-system-dsm-078d2f.md)
+- [CVE-2026-19732: تزریق فرمان در Station Launcher پلتفرم 3DEXPERIENCE راه اجرای کد روی سرور را باز می‌کند](critical/cve-2026-19732-station-launcher-3dexperience-3d7937.md)
 - [CVE-2026-21413 — سرریز بافر heap در تابع lossless_jpeg_load_raw کتابخانه LibRaw](critical/cve-2026-21413-heap-lossless-jpeg-load-raw-libraw-9cebb0.md)
 - [CVE-2026-44816؛ خطر ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-44816-microsoft-identity-manager-15df7c.md)
 - [CVE-2026-45493: آسیب‌پذیری Deserialization در Microsoft Identity Manager](critical/cve-2026-45493-deserialization-microsoft-identity-manager-808ac1.md)
