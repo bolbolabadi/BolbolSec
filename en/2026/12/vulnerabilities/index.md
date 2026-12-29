@@ -2966,6 +2966,7 @@ Vulnerabilities
 - [CVE-2026-141692: Critical Out-of-Bounds Write in ANGLE Enables Chrome Sandbox Escape](critical/cve-2026-141692-critical-out-of-bounds-write-in-angle-enables-ch-253fb1.md)
 - [CVE-2026-141700: Linux Chrome Use-After-Free Enables Sandbox Escape](critical/cve-2026-141700-linux-chrome-use-after-free-enables-sandbox-esca-e342dd.md)
 - [CVE-2026-141701: Critical Chrome Chromoting Use-After-Free Enables Remote Sandbox Escape](critical/cve-2026-141701-critical-chrome-chromoting-use-after-free-enable-f73849.md)
+- [CVE-2026-141702: Chromium PageInfo Use-After-Free Has a Critical Score and an Unresolved Product Scope](critical/cve-2026-141702-chromium-pageinfo-use-after-free-has-a-critical--692e6b.md)
 - [CVE-2026-141707: Critical Chrome Use-After-Free Enables Sandbox Escape](critical/cve-2026-141707-critical-chrome-use-after-free-enables-sandbox-e-b36be9.md)
 - [CVE-2026-141710: Chrome SurfaceCapture Use-After-Free Enables Windows Sandbox Escape](critical/cve-2026-141710-chrome-surfacecapture-use-after-free-enables-win-5ffc3a.md)
 - [CVE-2026-141711: Critical Chrome Navigation Use-After-Free Enables Sandbox Escape](critical/cve-2026-141711-critical-chrome-navigation-use-after-free-enable-0a1093.md)
