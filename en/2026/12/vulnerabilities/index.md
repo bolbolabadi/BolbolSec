@@ -3011,6 +3011,7 @@ Vulnerabilities
 - [CVE-2026-156255: Public Exploit Code Exists for Path Traversal in Linksys Velop LN1100 Web CGI Handler](critical/cve-2026-156255-public-exploit-code-exists-for-path-traversal-in-1b16b6.md)
 - [CVE-2026-156447: Yealink Device File Transfer Service Fails to Enforce Path Scope (CVSS 9.6)](critical/cve-2026-156447-yealink-device-file-transfer-service-fails-to-en-d65e76.md)
 - [CVE-2026-158251: Proxmox VE SDN Subnet Field Turns Delegated Admin Into Cluster-Wide Root](critical/cve-2026-158251-proxmox-ve-sdn-subnet-field-turns-delegated-admi-97c37f.md)
+- [CVE-2026-160619: PaperCut NG/MF Deserialization Flaw Chains to Application-Server Code Execution](critical/cve-2026-160619-papercut-ng-mf-deserialization-flaw-chains-to-ap-96ae4f.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
