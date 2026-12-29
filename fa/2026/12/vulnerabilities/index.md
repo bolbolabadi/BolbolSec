@@ -2599,6 +2599,7 @@
 - [اخطار امنیتی برای lede-17.01.3 و CVE-2019-12272؛ چرا فعلاً informational است؟](informational/lede-17-01-3-cve-2019-12272-informational-c08760.md)
 - [آسیب‌پذیری Local PHP File Inclusion در افزونه WordPress Access Governance for WordPress (AAM)](informational/local-php-file-inclusion-wordpress-access-governance-for-wordpre-780d49.md)
 - [Maat؛ ابزاری برای تحلیل دودویی، بدون شواهد آسیب‌پذیری تأیید‌شده](informational/maat-8f7c82.md)
+- [ابزار نصب macOS روی OPPO Pad 4 Pro و سایه CVE-2026-98260؛ متنی که اخطار امنیتی نیست](informational/macos-oppo-pad-4-pro-cve-2026-98260-de38ce.md)
 - [فراخوان NSA برای تسریع رمزنگاری پساکوانتومی؛ تهدیدی آینده‌نگر با پیامد‌های خرید سخت‌افزاری](informational/nsa-bacde9.md)
 - [OceanLens؛ یک ادعای بهره‌برداری تأییدنشده که هنوز آسیب‌پذیری نیست](informational/oceanlens-a1b32e.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
