@@ -2759,6 +2759,7 @@ Vulnerabilities
 - [Microsoft's December 2026 Patch Tuesday: 1,329 CVEs Addressed, One Exchange Flaw Already Exploited](informational/microsoft-s-december-2026-patch-tuesday-1-329-cves-addressed-one-00e752.md)
 - [Microsoft Ships Out-of-Band Hotpatches to Fix Windows Boot Failures After December 2026 Hotpatch Rollout](informational/microsoft-ships-out-of-band-hotpatches-to-fix-windows-boot-failu-1c84ce.md)
 - [Microsoft Warns of Freezes and High CPU on TPM-Less Windows 11 Systems After November 2026 Updates](informational/microsoft-warns-of-freezes-and-high-cpu-on-tpm-less-windows-11-s-4799b5.md)
+- [No CVE, No Exploit: The WeFlow 6.3.2 wcdb_api.dll Patch Scripts Describe a Lapsed Licensing Endpoint, Not a Vulnerability](informational/no-cve-no-exploit-the-weflow-6-3-2-wcdb-api-dll-patch-scripts-de-0a5587.md)
 - [No CVE, Plenty of Exposure: PrankShow Ships an Unauthenticated Control Portal on TCP 5225](informational/no-cve-plenty-of-exposure-prankshow-ships-an-unauthenticated-con-6b778d.md)
 - [NSA Calls for Faster Post-Quantum Cryptography Migration After AI-Assisted Research](informational/nsa-calls-for-faster-post-quantum-cryptography-migration-after-a-f718e9.md)
 - [OceanLens v2.6.0: Exploit Repository Entry Contains No Substantiated Vulnerability](informational/oceanlens-v2-6-0-exploit-repository-entry-contains-no-substantia-71fd30.md)
