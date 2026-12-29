@@ -2462,6 +2462,7 @@ Vulnerabilities
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [Linux Kernel CVE-2026-139409: Missing IRQ Validation in comedi dt2814 Driver Enables Kernel Use-After-Free](low/linux-kernel-cve-2026-139409-missing-irq-validation-in-comedi-dt-0a0369.md)
 - [Linux Kernel DWC2 Gadget Driver: 32,704-Byte Phantom Capacity Ends in Out-of-Bounds Write](low/linux-kernel-dwc2-gadget-driver-32-704-byte-phantom-capacity-end-11dd01.md)
+- [Linux NVMe Multipath ANA Buffer Race Can Panic Hosts, With No CVE or Patch Yet](low/linux-nvme-multipath-ana-buffer-race-can-panic-hosts-with-no-cve-1c375c.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 - [Stored XSS in ERP WordPress Plugin (EUVD-2026-157579): What Operators Need to Know](low/stored-xss-in-erp-wordpress-plugin-euvd-2026-157579-what-operato-eac7a2.md)
 - [VivoFire and the 44-Byte Overflow: Locked-Bootloader Bypass on vivo Y35m 5G](low/vivofire-and-the-44-byte-overflow-locked-bootloader-bypass-on-vi-5ef3b1.md)
