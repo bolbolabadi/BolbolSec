@@ -2680,6 +2680,7 @@
 - [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
 - [CVE-2026-119016: آسیب‌پذیری اجرای کد در Adobe Experience Manager Forms با امتیاز ۹.۹](critical/cve-2026-119016-adobe-experience-manager-forms-f1fbc5.md)
 - [CVE-2026-119990؛ Azure OpenAI کارکردی دارد که بدون احراز هویت کار می‌کند](critical/cve-2026-119990-azure-openai-c4121b.md)
+- [CVE-2026-120002؛ کاربر مجاز در Microsoft Office SharePoint می‌تواند امتیاز بیشتری بگیرد](critical/cve-2026-120002-microsoft-office-sharepoint-7efabe.md)
 - [CVE-2026-120164: نقص سطح‌بندی دسترسی در SAP Kyma API Gateway](critical/cve-2026-120164-sap-kyma-api-gateway-0c4bff.md)
 - [CVE-2026-120171؛ دسترسی ناخواسته به SAP Commerce Cloud با شدت بحرانی](critical/cve-2026-120171-sap-commerce-cloud-b62c76.md)
 - [CVE-2026-120172؛ خطر توقف indexserver و افشای داده در SAP HANA](critical/cve-2026-120172-indexserver-sap-hana-3c407c.md)
