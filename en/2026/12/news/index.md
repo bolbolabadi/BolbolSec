@@ -320,6 +320,7 @@ News
 - [1Password GitHub Account Compromise Highlights the Path from Private Code to Backend Access](informational/1password-github-account-compromise-highlights-the-path-from-pri-fa17e6.md)
 - [2026 Threat Trends Setting the SOC Agenda for 2027: Trusted-Tool Abuse, Conditional Supply-Chain Payloads, and AI-Agent Risk Surfaces](informational/2026-threat-trends-setting-the-soc-agenda-for-2027-trusted-tool--dc7a8b.md)
 - [A Fake Coding Test, a Developer's Laptop, and a Reported Path Into 1Password](informational/a-fake-coding-test-a-developer-s-laptop-and-a-reported-path-into-c0aefd.md)
+- [A Security Article in the Threat Feed: Why an Authentication Methods Explainer Rated Informational, Not Actionable](informational/a-security-article-in-the-threat-feed-why-an-authentication-meth-094a7d.md)
 - [A SOC MTTR Platform Listicle Is Not Threat Intelligence — Reading the Roundup Correctly](informational/a-soc-mttr-platform-listicle-is-not-threat-intelligence-reading--76097c.md)
 - [A Vendor List Is Not a Threat Report: Reading the 2026 Enterprise Identity Platform Rankings](informational/a-vendor-list-is-not-a-threat-report-reading-the-2026-enterprise-e2bf43.md)
 - [AARP Takes Systems Offline Over Unspecified AI-Related Security Concerns](informational/aarp-takes-systems-offline-over-unspecified-ai-related-security--bd7daf.md)
