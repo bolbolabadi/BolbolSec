@@ -1,7 +1,7 @@
 # BolbolSec — نسخه فارسی بایگانی
 
 - [2026.12.writeups](2026/12/writeups/index.md) — 24
-- [2026.12.vulnerabilities](2026/12/vulnerabilities/index.md) — 2965
+- [2026.12.vulnerabilities](2026/12/vulnerabilities/index.md) — 2966
 - [2026.12.tools](2026/12/tools/index.md) — 72
 - [2026.12.news](2026/12/news/index.md) — 570
 - [2026.11.writeups](2026/11/writeups/index.md) — 35
