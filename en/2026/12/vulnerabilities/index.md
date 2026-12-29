@@ -2706,6 +2706,7 @@ Vulnerabilities
 - [CVE-2026-147343: MISP anonymous endpoints allow unbounded data storage](informational/cve-2026-147343-misp-anonymous-endpoints-allow-unbounded-data-st-8e2527.md)
 - [CVE-2026-148977: Stored XSS Vulnerability in Drupal Webform](informational/cve-2026-148977-stored-xss-vulnerability-in-drupal-webform-19e5b9.md)
 - [CVE-2026-149322: A Withdrawn CVE ID With No Underlying Vulnerability](informational/cve-2026-149322-a-withdrawn-cve-id-with-no-underlying-vulnerabil-c41bb8.md)
+- [CVE-2026-159353: ngzxing IntellectKindergarten_Managamenet_System Alert Lands Without a Single Technical Detail](informational/cve-2026-159353-ngzxing-intellectkindergarten-managamenet-system-e61d19.md)
 - [CVE-2026-159630: A libp2p Kademlia DHT Alert That Arrives Without an Advisory](informational/cve-2026-159630-a-libp2p-kademlia-dht-alert-that-arrives-without-870ec3.md)
 - [CVE-2026-160494 in mistral.rs: An Alert Without an Advisory](informational/cve-2026-160494-in-mistral-rs-an-alert-without-an-advisory-62f484.md)
 - [CVE-2026-160839: madong-admin Alert Lands With an Identifier but No Technical Substance](informational/cve-2026-160839-madong-admin-alert-lands-with-an-identifier-but--1e5e85.md)
