@@ -2851,6 +2851,7 @@ Vulnerabilities
 - [CVE-2026-130098: Critical Remote Code Execution Vulnerability in Microsoft Office Visio](critical/cve-2026-130098-critical-remote-code-execution-vulnerability-in--a17d96.md)
 - [CVE-2026-130134: Critical Remote Code Execution Flaw in Microsoft Office Visio via Type Conversion Error](critical/cve-2026-130134-critical-remote-code-execution-flaw-in-microsoft-9fb2ca.md)
 - [CVE-2026-130196: Critical Unauthenticated Remote Code Execution in Microsoft Office SharePoint](critical/cve-2026-130196-critical-unauthenticated-remote-code-execution-i-790ff8.md)
+- [CVE-2026-130910: ANGLE Flaw in Chrome for Android Could Break the Sandbox](critical/cve-2026-130910-angle-flaw-in-chrome-for-android-could-break-the-018970.md)
 - [CVE-2026-130929: Chrome Chromoting Use-After-Free Carries a Sandbox-Escape Claim and a Severity Split](critical/cve-2026-130929-chrome-chromoting-use-after-free-carries-a-sandb-1a2f4b.md)
 - [CVE-2026-131020: Use-After-Free in Chrome for Android WebView Claims Code Execution Outside the Sandbox — While Two Severity Records Disagree](critical/cve-2026-131020-use-after-free-in-chrome-for-android-webview-cla-76f509.md)
 - [CVE-2026-131031: Critical GPU Out-of-Bounds Write in Google Chrome Reaches Past the Sandbox](critical/cve-2026-131031-critical-gpu-out-of-bounds-write-in-google-chrom-073cda.md)
