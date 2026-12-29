@@ -2901,6 +2901,7 @@ Vulnerabilities
 - [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
 - [CVE-2026-135497: Critical Xiaomi Router Path Traversal Enables Administrative Takeover](critical/cve-2026-135497-critical-xiaomi-router-path-traversal-enables-ad-a23c90.md)
 - [CVE-2026-135501: Critical Sandbox Escape in Firefox and Thunderbird Traced to a cubeb Use-After-Free](critical/cve-2026-135501-critical-sandbox-escape-in-firefox-and-thunderbi-e81dc2.md)
+- [CVE-2026-135506: Critical 9.6 Sandbox Escape in Firefox and Thunderbird Text Rendering](critical/cve-2026-135506-critical-9-6-sandbox-escape-in-firefox-and-thund-55a135.md)
 - [CVE-2026-135508: Critical Use-After-Free Sandbox Escape Hits Firefox and Thunderbird Graphics Code](critical/cve-2026-135508-critical-use-after-free-sandbox-escape-hits-fire-7b4c1d.md)
 - [CVE-2026-135509: Critical-Rated Sandbox Escape in Firefox and Thunderbird WebRender](critical/cve-2026-135509-critical-rated-sandbox-escape-in-firefox-and-thu-166aea.md)
 - [CVE-2026-135510: Critical Sandbox Escape in Firefox and Thunderbird HTTP Handling, Fixed in 161](critical/cve-2026-135510-critical-sandbox-escape-in-firefox-and-thunderbi-058e91.md)
