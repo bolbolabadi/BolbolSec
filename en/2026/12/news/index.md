@@ -242,6 +242,7 @@ News
 - [Trojan Pony Campaign Weaponizes Fake Claude Code Skills in 487 GitHub Repositories](medium/trojan-pony-campaign-weaponizes-fake-claude-code-skills-in-487-g-424166.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
 - [University of Arizona Cuts All ID-Gated Systems — Including Microsoft 365 — After Christmas Eve Cyberattack](medium/university-of-arizona-cuts-all-id-gated-systems-including-micros-f430c3.md)
+- [WebRTC Skimmer Reportedly Lifted Card Data From 32,000+ Supré Shoppers — and the Reporting Leaves Big Gaps](medium/webrtc-skimmer-reportedly-lifted-card-data-from-32-000-supre-sho-df762c.md)
 - [Windows 11 Update Boot Loops Linked to Legacy PxHlpa64.sys Driver](medium/windows-11-update-boot-loops-linked-to-legacy-pxhlpa64-sys-drive-7d1db5.md)
 
 ## Low
