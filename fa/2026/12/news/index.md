@@ -80,6 +80,7 @@
 - [Ardian نفوذ به سامانه CRM را تأیید کرد؛ گروه WhiteArmor مدعی ۵۸۱ گیگابایت داده و ۱۰ میلیون دلار بیت‌کوین است](medium/ardian-crm-whitearmor-fe6e94.md)
 - [ARTEX و گسترش حمله‌های خودکار به بدهی فناوری سازمان‌ها](medium/artex-5bb7ef.md)
 - [عامل‌های هوش مصنوعی با چارچوب ARTEX به ۵۱ سازمان دولتی آمریکا حمله کردند](medium/artex-76fbac.md)
+- [BLINDINGCAN بازنویسی شد؛ لازاروس سراغ گذرواژه‌های Chrome و Edge رفت](medium/blindingcan-chrome-edge-f5e16e.md)
 - [نشت BreachForums: ۷۱۱٬۵۰۰ نشانی ایمیل، هش Argon2 و پیام‌های خصوصی در دست رقبا](medium/breachforums-argon2-78b473.md)
 - [اشکال در پردازش واریز Coinbase؛ گزارش‌ها از برداشت وجوه شرکتی خبر می‌دهند](medium/coinbase-687731.md)
 - [آسیب‌پذیری CVE-2026-103652؛ تزریق LDAP در HAVELSAN Liman MYS پیش از نسخه 2.3.5 - 1132](medium/cve-2026-103652-ldap-havelsan-liman-mys-2-3-5-1132-effcb5.md)
