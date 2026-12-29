@@ -247,6 +247,7 @@ News
 
 ## Low
 
+- [Agentic AI Frameworks Aren't Replacing the Hacker Toolkit — They're Wrapping It](low/agentic-ai-frameworks-aren-t-replacing-the-hacker-toolkit-they-r-122122.md)
 - [Apache NiFi Process Group Flow Replacement Allows Parameter Provider Attachment Across Authorization Tiers (CVE-2026-107164)](low/apache-nifi-process-group-flow-replacement-allows-parameter-prov-6b8b79.md)
 - [CVE-2026-103516: CSRF Enables Price-History Deletion in HuCommerce WooCommerce Plugin](low/cve-2026-103516-csrf-enables-price-history-deletion-in-hucommerc-e54449.md)
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
