@@ -2893,6 +2893,7 @@
 - [CVE-2026-59411؛ خطر غیرفعال‌شدن امنیت وب در Spring Boot روی Cloud Foundry](critical/cve-2026-59411-spring-boot-cloud-foundry-4ce30a.md)
 - [CVE-2026-59414؛ خطای تطبیق مسیر می‌تواند قواعد امنیتی را دور بزند](critical/cve-2026-59414-2a7f2a.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
+- [CVE-2026-80095: اسکریپت‌نویسی بین‌سایتی در Microsoft SharePoint که با یک حساب معتبر به ارتقای امتیازات می‌رسد](critical/cve-2026-80095-microsoft-sharepoint-1df474.md)
 - [CVE-2026-83824؛ اجرای کد PHP در IXP Manager و خطر compromise محیط برنامه](critical/cve-2026-83824-php-ixp-manager-compromise-909e38.md)
 - [CVE-2026-84981؛ اجرای کد از راه دور با سطح root در HestiaCP](critical/cve-2026-84981-root-hestiacp-5e8e8c.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
