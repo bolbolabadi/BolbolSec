@@ -21,6 +21,7 @@ Write-ups
 - [Anthropic’s Lattice-Cryptography Research Raises a Theoretical Threat, Not an RSA Break](informational/anthropic-s-lattice-cryptography-research-raises-a-theoretical-t-eb985b.md)
 - [Choosing the Right FIDO2 Authenticator for Banking Workforces: Security Keys, Device-Bound Platform Authenticators and Synced Passkeys](informational/choosing-the-right-fido2-authenticator-for-banking-workforces-se-fa4d2f.md)
 - [Citizen Developer Security and the Expanding Credential Layer: What a Promotional Page Reveals About an Emerging Research Agenda](informational/citizen-developer-security-and-the-expanding-credential-layer-wh-32b1bd.md)
+- [CTEM Is a Program, Not a Product: Reading Picus Security's ASM/EASM/CAASM Taxonomy With a Skeptical Eye](informational/ctem-is-a-program-not-a-product-reading-picus-security-s-asm-eas-63db62.md)
 - [Does Prompt Order Change How Well LLMs Explain Hard Topics? A Look at the ELI5 Ordering Experiment](informational/does-prompt-order-change-how-well-llms-explain-hard-topics-a-loo-8ba753.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [From Periodic Patching to Continuous Validation: What Really Changes Between VM, RBVM, and CTEM](informational/from-periodic-patching-to-continuous-validation-what-really-chan-bcff22.md)
