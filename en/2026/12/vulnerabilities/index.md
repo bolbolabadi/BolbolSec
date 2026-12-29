@@ -2916,6 +2916,7 @@ Vulnerabilities
 - [CVE-2026-135547: Critical Sandbox Escape in Firefox and Thunderbird's DOM Networking Code](critical/cve-2026-135547-critical-sandbox-escape-in-firefox-and-thunderbi-69629e.md)
 - [CVE-2026-135571: Critical Sandbox Escape in Firefox and Thunderbird Traced to Panning and Zooming Use-After-Free](critical/cve-2026-135571-critical-sandbox-escape-in-firefox-and-thunderbi-1cb1a6.md)
 - [CVE-2026-135582: Use-After-Free in Firefox and Thunderbird HTTP Stack Enables Sandbox Escape](critical/cve-2026-135582-use-after-free-in-firefox-and-thunderbird-http-s-ada8c0.md)
+- [CVE-2026-135596: Critical WebRender Sandbox Escape Patched in Firefox 161 and Thunderbird 161](critical/cve-2026-135596-critical-webrender-sandbox-escape-patched-in-fir-05a880.md)
 - [CVE-2026-135597: Use-After-Free in DOM Navigation Opens a Sandbox Escape in Firefox and Thunderbird](critical/cve-2026-135597-use-after-free-in-dom-navigation-opens-a-sandbox-b91eea.md)
 - [CVE-2026-135599: Critical Sandbox Escape via Use-After-Free in Mozilla's GTK Widget Layer](critical/cve-2026-135599-critical-sandbox-escape-via-use-after-free-in-mo-f7b8f0.md)
 - [CVE-2026-135803: Symfony Path Helper Mistakes Fake URI Schemes for Roots, Exposing a Traversal Gap in AssetMapper](critical/cve-2026-135803-symfony-path-helper-mistakes-fake-uri-schemes-fo-adfef1.md)
