@@ -2756,6 +2756,7 @@ Vulnerabilities
 - [OpenSSH 10.1 Highlights the Long-Term Risk of Classical SSH Key Exchange](informational/openssh-10-1-highlights-the-long-term-risk-of-classical-ssh-key--2d4a2c.md)
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
+- [Root Issues CVE-2026-85091 Fix for zlib in Alpine 3.18 — Advisory Confirms the Patch, Not the Flaw](informational/root-issues-cve-2026-85091-fix-for-zlib-in-alpine-3-18-advisory--90a8f1.md)
 - [Seven tar CVEs Patch the npm Archive Supply Chain: CVE-2026-24842 and Six Related Flaws](informational/seven-tar-cves-patch-the-npm-archive-supply-chain-cve-2026-24842-f40b8f.md)
 - [Skydive Exploit Listing Lacks Evidence of an Actual Vulnerability](informational/skydive-exploit-listing-lacks-evidence-of-an-actual-vulnerabilit-0e79d1.md)
 - [SQLite Loadable-Extension PoC Turns Initialization Into a Command-Execution Path (No CVE Assigned)](informational/sqlite-loadable-extension-poc-turns-initialization-into-a-comman-62bde1.md)
