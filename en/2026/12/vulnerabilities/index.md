@@ -2686,6 +2686,7 @@ Vulnerabilities
 - [CVE-2026-148977: Stored XSS Vulnerability in Drupal Webform](informational/cve-2026-148977-stored-xss-vulnerability-in-drupal-webform-19e5b9.md)
 - [CVE-2026-149322: A Withdrawn CVE ID With No Underlying Vulnerability](informational/cve-2026-149322-a-withdrawn-cve-id-with-no-underlying-vulnerabil-c41bb8.md)
 - [CVE-2026-159630: A libp2p Kademlia DHT Alert That Arrives Without an Advisory](informational/cve-2026-159630-a-libp2p-kademlia-dht-alert-that-arrives-without-870ec3.md)
+- [CVE-2026-160839: madong-admin Alert Lands With an Identifier but No Technical Substance](informational/cve-2026-160839-madong-admin-alert-lands-with-an-identifier-but--1e5e85.md)
 - [CVE-2026-160881: A Nanoclaw Alert With No Technical Substance Behind It](informational/cve-2026-160881-a-nanoclaw-alert-with-no-technical-substance-beh-0e8017.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
