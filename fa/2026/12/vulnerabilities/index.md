@@ -2664,6 +2664,7 @@
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
 - [CVE-2026-114822: آسیب‌پذیری بحرانی در Oracle Database Server؛ یک نشست ساده تا تسخیر پایگاه داده](critical/cve-2026-114822-oracle-database-server-bb125f.md)
+- [CVE-2026-114850: نقص بحرانی در Oracle APEX که بدون ورود، پلتفرم را تصاحب می‌کند](critical/cve-2026-114850-oracle-apex-26c062.md)
 - [CVE-2026-114856: آسیب‌پذیری بحرانی ۹.۶ در Oracle REST Data Services؛ از شبکه و بدون احراز هویت](critical/cve-2026-114856-oracle-rest-data-services-bdc397.md)
 - [CVE-2026-114862: نقص بحرانی ۹.۱ در Oracle PeopleSoft PeopleTools بدون نیاز به احراز هویت](critical/cve-2026-114862-oracle-peoplesoft-peopletools-e6633d.md)
 - [CVE-2026-114880: پیوست‌های Oracle E-Business Suite بدون احراز هویت در معرض تصاحب کامل](critical/cve-2026-114880-oracle-e-business-suite-fb8ea5.md)
