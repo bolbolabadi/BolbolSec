@@ -234,6 +234,7 @@ News
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
 - [Trojan Pony Campaign Weaponizes Fake Claude Code Skills in 487 GitHub Repositories](medium/trojan-pony-campaign-weaponizes-fake-claude-code-skills-in-487-g-424166.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
+- [University of Arizona Cuts All ID-Gated Systems — Including Microsoft 365 — After Christmas Eve Cyberattack](medium/university-of-arizona-cuts-all-id-gated-systems-including-micros-f430c3.md)
 - [Windows 11 Update Boot Loops Linked to Legacy PxHlpa64.sys Driver](medium/windows-11-update-boot-loops-linked-to-legacy-pxhlpa64-sys-drive-7d1db5.md)
 
 ## Low
@@ -291,6 +292,7 @@ News
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 - [MetLife Discloses Security Event Affecting U.S. Group Benefits Portals](low/metlife-discloses-security-event-affecting-u-s-group-benefits-po-dbf44d.md)
 - [Sweden’s ChatGPT and Claude Block Targets Shadow AI, Not the Models](low/sweden-s-chatgpt-and-claude-block-targets-shadow-ai-not-the-mode-e6bd6f.md)
+- [Umber Finch Unplugged: Anthropic Pulls an Undocumented System Scanner From Claude Desktop](low/umber-finch-unplugged-anthropic-pulls-an-undocumented-system-sca-53e4b5.md)
 
 ## Informational
 
@@ -456,6 +458,7 @@ News
 - [Cyberattacks Disrupt Court Operations in Illinois and Prompt Precautionary Shutdown in Alabama](informational/cyberattacks-disrupt-court-operations-in-illinois-and-prompt-pre-71e66f.md)
 - [DeepSeek’s New Open-Weight Release Policy Signals a Shift Toward Capability-Based AI Security Gates](informational/deepseek-s-new-open-weight-release-policy-signals-a-shift-toward-a41bfc.md)
 - [Dell at Security Field Day 16: Why 29 Minutes to Breakout Reshapes the SecOps Playbook](informational/dell-at-security-field-day-16-why-29-minutes-to-breakout-reshape-9eaaad.md)
+- [Dependency Risk Isn't a Scanner Problem: Reading Between the Lines of a Generic SCA Primer](informational/dependency-risk-isn-t-a-scanner-problem-reading-between-the-line-5f71ae.md)
 - [Deutsche Telekom Brings Real-Time AI Translation into Mobile Calls](informational/deutsche-telekom-brings-real-time-ai-translation-into-mobile-cal-fed44e.md)
 - [Directly Responsible Agents: When Your Org Chart Becomes an Attack Surface](informational/directly-responsible-agents-when-your-org-chart-becomes-an-attac-862161.md)
 - [DoorDash Data Breach Report: AI-Driven Attack Claim Requires Primary-Source Verification](informational/doordash-data-breach-report-ai-driven-attack-claim-requires-prim-b7380c.md)
