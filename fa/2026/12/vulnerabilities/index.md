@@ -2682,6 +2682,7 @@
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
 - [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
+- [CVE-2026-118740؛ حفره سطح‌بندی دسترسی در Microsoft Aspire که قابلیت امنیتی را دور می‌زند](critical/cve-2026-118740-microsoft-aspire-8ba673.md)
 - [CVE-2026-119016: آسیب‌پذیری اجرای کد در Adobe Experience Manager Forms با امتیاز ۹.۹](critical/cve-2026-119016-adobe-experience-manager-forms-f1fbc5.md)
 - [CVE-2026-119958: نوشتن خارج از محدوده در Windows LDAP و خطر اجرای کد از راه دور](critical/cve-2026-119958-windows-ldap-ede35f.md)
 - [CVE-2026-119990؛ Azure OpenAI کارکردی دارد که بدون احراز هویت کار می‌کند](critical/cve-2026-119990-azure-openai-c4121b.md)
