@@ -2815,6 +2815,7 @@ Vulnerabilities
 - [CVE-2026-126859: Chrome FileSystem Link Following Leads to Sandbox Escape](critical/cve-2026-126859-chrome-filesystem-link-following-leads-to-sandbo-5fccd0.md)
 - [CVE-2026-126872: Chrome FileSystem Authorization Flaw Opens a Path Out of the Sandbox](critical/cve-2026-126872-chrome-filesystem-authorization-flaw-opens-a-pat-76d7f0.md)
 - [CVE-2026-126885: Chrome ServiceWorker Use-After-Free Allows Code Execution Outside the Sandbox](critical/cve-2026-126885-chrome-serviceworker-use-after-free-allows-code--3ac8ca.md)
+- [CVE-2026-126912: Skia Buffer Overflow in Google Chrome Opens a Path to Out-of-Sandbox Code Execution](critical/cve-2026-126912-skia-buffer-overflow-in-google-chrome-opens-a-pa-7e6c73.md)
 - [CVE-2026-127226: Govee Home Cloud API Password-Reset Endpoint Accepted Unlimited 4-Digit Code Guesses, Enabling Account Takeover](critical/cve-2026-127226-govee-home-cloud-api-password-reset-endpoint-acc-f98880.md)
 - [CVE-2026-127454: Critical Unauthenticated Oracle Internet Directory Takeover](critical/cve-2026-127454-critical-unauthenticated-oracle-internet-directo-aaf5f5.md)
 - [CVE-2026-127468 Enables Critical Oracle Forms Takeover](critical/cve-2026-127468-enables-critical-oracle-forms-takeover-a9fc9b.md)
