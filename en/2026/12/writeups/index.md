@@ -34,6 +34,7 @@ Write-ups
 - [Patch Latency as an Exposure Surface: Reading Picus Labs' 'Mitigate First' Claim](informational/patch-latency-as-an-exposure-surface-reading-picus-labs-mitigate-c6bac6.md)
 - [PortSwigger SQL Injection Walkthrough PoC: Informational Lab-Based Risk](informational/portswigger-sql-injection-walkthrough-poc-informational-lab-base-db7ab6.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
+- [Prompt Injection Isn't a Bug You Can Patch: Inside Picus Security's Framework for Validating LLM and Agent Controls](informational/prompt-injection-isn-t-a-bug-you-can-patch-inside-picus-security-8023ec.md)
 - [Scopeward and the MCP Security Boundary: Orchestration Is Not the Same as Scope Enforcement](informational/scopeward-and-the-mcp-security-boundary-orchestration-is-not-the-6f9923.md)
 - [WorkBuddy Credential Refresh Script Bridges Windows and Android Authentication](informational/workbuddy-credential-refresh-script-bridges-windows-and-android--391c03.md)
 
