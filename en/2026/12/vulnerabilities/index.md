@@ -1920,6 +1920,7 @@ Vulnerabilities
 - [EUVD-2026-157580: Administrator Account Takeover in ERP WooCommerce CRM Plugin](high/euvd-2026-157580-administrator-account-takeover-in-erp-woocommer-79a905.md)
 - [Halo Pulls Its Entire Hosted HaloPSA Platform Offline After a No-Login Exploit Goes Public](high/halo-pulls-its-entire-hosted-halopsa-platform-offline-after-a-no-fe263f.md)
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
+- [Kingdee EAS: Two Unauthenticated Request Chains That End in Command Execution](high/kingdee-eas-two-unauthenticated-request-chains-that-end-in-comma-bc4d82.md)
 - [Linux Kernel DLM NULL Pointer Dereference Enables Remote Kernel Crash via Crafted RCOM_LOOKUP (CVE-2026-139769)](high/linux-kernel-dlm-null-pointer-dereference-enables-remote-kernel--548139.md)
 - [Linux Kernel iomap Flaw (CVE-2026-99845): Integer Underflow Lets Large Writes Overrun Integrity Buffers](high/linux-kernel-iomap-flaw-cve-2026-99845-integer-underflow-lets-la-6f8409.md)
 - [Linux Kernel SMB Client Use-After-Free (CVE-2026-143506): Server-Controlled Response Length Corrupts Write Collector State](high/linux-kernel-smb-client-use-after-free-cve-2026-143506-server-co-0ebff4.md)
