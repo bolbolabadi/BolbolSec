@@ -2671,6 +2671,7 @@
 - [CVE-2026-114862: نقص بحرانی ۹.۱ در Oracle PeopleSoft PeopleTools بدون نیاز به احراز هویت](critical/cve-2026-114862-oracle-peoplesoft-peopletools-e6633d.md)
 - [CVE-2026-114880: پیوست‌های Oracle E-Business Suite بدون احراز هویت در معرض تصاحب کامل](critical/cve-2026-114880-oracle-e-business-suite-fb8ea5.md)
 - [CVE-2026-114881: پیوست‌های Oracle E-Business Suite بدون احراز هویت در تیررس مهاجم‌ها](critical/cve-2026-114881-oracle-e-business-suite-9d4174.md)
+- [CVE-2026-114924: آسیب‌پذیری بحرانی در Oracle E-Business Suite با امکان تصاحب مؤلفه بدون احراز هویت](critical/cve-2026-114924-oracle-e-business-suite-944408.md)
 - [CVE-2026-114925: تصاحب Oracle Applications Framework بدون احراز هویت، با امتیاز ۹.۸](critical/cve-2026-114925-oracle-applications-framework-02c89c.md)
 - [CVE-2026-114952: نقص بحرانی در MySQL Server و MySQL Cluster با دسترسی بدون احراز هویت به داده‌ها](critical/cve-2026-114952-mysql-server-mysql-cluster-dc8cdf.md)
 - [آسیب‌پذیری CVE-2026-115689 در Apache Camel Netty HTTP؛ وقتی پیکربندی اشتراکی، احراز هویت را دور می‌زند](critical/cve-2026-115689-apache-camel-netty-http-4a32b6.md)
