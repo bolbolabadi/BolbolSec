@@ -317,6 +317,7 @@
 - [نفوذ به 1Password از درِ گیت‌هاب؛ رمز‌های شما امن ماند، ولی زنجیره تأمین نه](informational/1password-936743.md)
 - [قطع موقت سرویس‌های آنلاین AARP؛ نگرانی امنیتی هنوز شفاف نشده](informational/aarp-f43b9a.md)
 - [معرفی Agentic Investigations در Doppel؛ خودکارسازی تحقیقات URL مشکوک](informational/agentic-investigations-doppel-url-4985ce.md)
+- [وقتی کلید ابری می‌شود کلید همه‌چیز: هشدار AhnLab درباره سرقت اعتبارنامه‌های ابری و کمک مشکوک هوش مصنوعی](informational/ahnlab-1f43af.md)
 - [در پشتی یک‌ساله در Anacron و فیشینگِ ماندگار در تقویم؛ پنج درسی که این هفته هیچ CVE نداشت](informational/anacron-cve-209fe8.md)
 - [در پشتی در بسته anacron؛ گوگل سرنخی از نفوذ به زنجیره تأمین Ubuntu و Debian رو کرد](informational/anacron-ubuntu-debian-b645d6.md)
 - [حمله Anubis به دفتر حقوقی DVMB؛ ادعای یک ترابایت داده و تحقیقات کیفری](informational/anubis-dvmb-d62b02.md)
