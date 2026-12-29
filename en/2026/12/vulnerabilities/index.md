@@ -3033,6 +3033,7 @@ Vulnerabilities
 - [CVE-2026-95962: Critical Use-After-Free in Windows Virtual Filtering Platform Enables Network Code Execution](critical/cve-2026-95962-critical-use-after-free-in-windows-virtual-filter-d1752f.md)
 - [CVE-2026-96067: Integer Overflow in Microsoft Color Management Puts Windows 10 1607 in the Remote Code Execution Frame](critical/cve-2026-96067-integer-overflow-in-microsoft-color-management-pu-18d91e.md)
 - [CVE-2026-96078: A 9.8 Heap Overflow in Microsoft Color Management, Mapped to Windows 10 1607](critical/cve-2026-96078-a-9-8-heap-overflow-in-microsoft-color-management-3269ae.md)
+- [CVE-2026-96157: Heap Overflow in Windows Media Foundation Carries a 9.8 Score and an Empty Remediation Column](critical/cve-2026-96157-heap-overflow-in-windows-media-foundation-carries-9d173f.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [CVE-2026-99858: Linux nvmet-rdma Integer Wrap Enables Remote Out-of-Bounds Write](critical/cve-2026-99858-linux-nvmet-rdma-integer-wrap-enables-remote-out--3ddfd6.md)
 - [CVE-2026-99891: Linux Kernel Ceph MDSMap Parser Flaw Enables Remote Kernel-Level Crash on 32-bit Clients](critical/cve-2026-99891-linux-kernel-ceph-mdsmap-parser-flaw-enables-remo-4f6903.md)
