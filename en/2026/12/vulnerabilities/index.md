@@ -2989,6 +2989,7 @@ Vulnerabilities
 - [CVE-2026-141830: Use-After-Free in Google Chrome Payments Opens Door to Sandbox Escape](critical/cve-2026-141830-use-after-free-in-google-chrome-payments-opens-d-5faa0c.md)
 - [CVE-2026-141837: PictureInPicture Use-After-Free Enables Chrome Sandbox Escape](critical/cve-2026-141837-pictureinpicture-use-after-free-enables-chrome-s-9d5f1b.md)
 - [CVE-2026-141840: Use-After-Free in Chrome's Auth Component Enables Sandbox Escape](critical/cve-2026-141840-use-after-free-in-chrome-s-auth-component-enable-a633cc.md)
+- [CVE-2026-141842: A 9.6 Critical Authorization Flaw in Chromium's FileSystem Component — With the Details Still Missing](critical/cve-2026-141842-a-9-6-critical-authorization-flaw-in-chromium-s--0f6d03.md)
 - [CVE-2026-141847: Critical Chrome Use-After-Free Enables Potential Sandbox Escape](critical/cve-2026-141847-critical-chrome-use-after-free-enables-potential-45cbfe.md)
 - [CVE-2026-141857: Critical Use-After-Free in Chrome Web Authentication Threatens Sandbox Escape](critical/cve-2026-141857-critical-use-after-free-in-chrome-web-authentica-a3270e.md)
 - [CVE-2026-141859: Google Chrome FedCM Use-After-Free Enables Arbitrary Code Execution Outside the Sandbox](critical/cve-2026-141859-google-chrome-fedcm-use-after-free-enables-arbit-47b626.md)
