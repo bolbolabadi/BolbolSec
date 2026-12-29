@@ -65,6 +65,7 @@ Tools
 - [PatrowlHears “Exploit Code” Listing Contains No Verifiable Vulnerability Evidence](informational/patrowlhears-exploit-code-listing-contains-no-verifiable-vulnera-c763e7.md)
 - [PowerSploit Returns to the Threat Landscape as Unsupported Offensive Tooling](informational/powersploit-returns-to-the-threat-landscape-as-unsupported-offen-0d7fb6.md)
 - [Process Inject Kit Extends Cobalt Strike Process-Injection Customization](informational/process-inject-kit-extends-cobalt-strike-process-injection-custo-172f9d.md)
+- [PS4 14.05 WebKit Exploit Bundle with GoldHEN: Anatomy of a Self-Hosted Console Loader](informational/ps4-14-05-webkit-exploit-bundle-with-goldhen-anatomy-of-a-self-h-ea71bb.md)
 - [Recon-Scan Review: Passive Reconnaissance and Reporting for Web Security Teams](informational/recon-scan-review-passive-reconnaissance-and-reporting-for-web-s-0e7ebb.md)
 - [RedELK Documentation Cataloged as Exploit Code, but No Vulnerability Is Identified](informational/redelk-documentation-cataloged-as-exploit-code-but-no-vulnerabil-89fa3a.md)
 - [rtpnatscan: An Introduction to an RTP-over-NAT Scanning Tool Linked in the Sploitus Catalog](informational/rtpnatscan-an-introduction-to-an-rtp-over-nat-scanning-tool-link-95c130.md)
