@@ -1929,6 +1929,7 @@ Vulnerabilities
 - [Linux Kernel sun6i-dma Use-After-Free (CVE-2026-139742): Error-Path Bug Threatens Allwinner SoC Stability and Local Privilege Boundaries](high/linux-kernel-sun6i-dma-use-after-free-cve-2026-139742-error-path-072244.md)
 - [lwIP OOSeq Window-Trim Flaw (CVE-2026-147166) Knocks Embedded Network Stacks Offline](high/lwip-ooseq-window-trim-flaw-cve-2026-147166-knocks-embedded-netw-c81e3f.md)
 - [mailcow Ships Emergency Release 2026-12b to Close Unauthenticated File-Read Flaw in Bundled SOGo](high/mailcow-ships-emergency-release-2026-12b-to-close-unauthenticate-5c34f9.md)
+- [MERCUSYS MR80X v2.20 TDDPv2 Flaw: Unauthenticated Root Command Injection Built on a Predictable DES Key (CVE Pending)](high/mercusys-mr80x-v2-20-tddpv2-flaw-unauthenticated-root-command-in-7e6565.md)
 - [MongoDB Python Driver Vulnerabilities CVE-2026-135146 and CVE-2026-135898 Highlight TLS and Native BSON Risks](high/mongodb-python-driver-vulnerabilities-cve-2026-135146-and-cve-20-029f1d.md)
 - [Path Traversal in MONAI Bundle Downloader Allows Arbitrary File Overwrites (CVE-2026-145083)](high/path-traversal-in-monai-bundle-downloader-allows-arbitrary-file--3bf924.md)
 - [phpcms 2008 Template Cache Injection Enables Remote Code Execution](high/phpcms-2008-template-cache-injection-enables-remote-code-executi-f5875d.md)
