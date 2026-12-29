@@ -227,6 +227,7 @@ News
 - [Inside the Predator Pipeline: How a US Cybersecurity Firm Allegedly Fed Zero-Day Exploits to Intellexa's Spyware](medium/inside-the-predator-pipeline-how-a-us-cybersecurity-firm-alleged-9d16b3.md)
 - [Japan's Mynaportal Attack: Two Linked Application Systems Suspended After Unauthorized Access, Roughly 300,000 People Potentially Affected](medium/japan-s-mynaportal-attack-two-linked-application-systems-suspend-65ca84.md)
 - [KFC Japan Reviews Data on Up to 17.45 Million App Members After Intrusion Into a Vendor's Cloud Analytics Service](medium/kfc-japan-reviews-data-on-up-to-17-45-million-app-members-after--99061b.md)
+- [Lazarus Rebuilds BLINDINGCAN and Bolts On Chrome and Edge Password Theft](medium/lazarus-rebuilds-blindingcan-and-bolts-on-chrome-and-edge-passwo-20d8ee.md)
 - [Mailbird 4.38.2 Supply Chain Attack Exposes Windows Users to Malware](medium/mailbird-4-38-2-supply-chain-attack-exposes-windows-users-to-mal-b6f712.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
