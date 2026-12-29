@@ -451,6 +451,7 @@
 - [Eurostar تأیید کرد: داده مسافران از مسیر یک نرم‌افزار تأمین‌کننده بیرون رفت](informational/eurostar-808db9.md)
 - [FBI یک شرکت قلابی بلاکچین را به کره شمالی چسباند؛ سرنخ پرونده ۶.۳ میلیارد دلاری Binance](informational/fbi-binance-f16eec.md)
 - [اعلان‌های جعلی از File Explorer: نقد ماژول ضدتقلب Hyperion در Roblox](informational/file-explorer-hyperion-roblox-b74471.md)
+- [نام Focus Partners در فهرست قربانیان MIMORI؛ ادعایی که هنوز اثبات نشده](informational/focus-partners-mimori-c5c6c0.md)
 - [مهاجرت پساکوانتومی در شبکه‌های سازمانی: تهدید «جمع کن، بعداً رمزگشایی کن» و رویکرد کنترل‌شده Fortinet](informational/fortinet-37f115.md)
 - [بن‌بست در درایور garmin_gps کرنل لینوکس؛ CVE-2026-142993 یک وصله پایداری است، نه یک حمله](informational/garmin-gps-cve-2026-142993-9e3b5e.md)
 - [مدل‌های GGUF پرطرفدارتر شدند؛ این رتبه‌بندی چه چیزی درباره امنیت می‌گوید؟](informational/gguf-c4e834.md)
