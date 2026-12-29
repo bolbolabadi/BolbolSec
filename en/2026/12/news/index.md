@@ -242,6 +242,7 @@ News
 - [Rolex Australia Confirms Data Breach: Contact Records Copied From Systems Run by Rolex SA, Customers Warned of Impersonation Risk](medium/rolex-australia-confirms-data-breach-contact-records-copied-from-0eea12.md)
 - [Springer Nature Offline Since Christmas Eve: Cyberattack Cuts Access to Hundreds of Scientific Journals](medium/springer-nature-offline-since-christmas-eve-cyberattack-cuts-acc-dce848.md)
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
+- [The Cabal: Teenage Operators, Stolen AI Tokens and the ARTEX Agentic Framework Behind Five Enterprise Extortion Claims](medium/the-cabal-teenage-operators-stolen-ai-tokens-and-the-artex-agent-062ca9.md)
 - [Trojan Pony Campaign Weaponizes Fake Claude Code Skills in 487 GitHub Repositories](medium/trojan-pony-campaign-weaponizes-fake-claude-code-skills-in-487-g-424166.md)
 - [Turnitin Breach Exposes Account Data Across Four Academic-Integrity Platforms](medium/turnitin-breach-exposes-account-data-across-four-academic-integr-ab2759.md)
 - [University of Arizona Cuts All ID-Gated Systems — Including Microsoft 365 — After Christmas Eve Cyberattack](medium/university-of-arizona-cuts-all-id-gated-systems-including-micros-f430c3.md)
