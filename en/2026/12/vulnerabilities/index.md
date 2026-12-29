@@ -2785,6 +2785,7 @@ Vulnerabilities
 - [Three Qt and libcurl Defects Surface in the Vulners Feed: SVG Integer Overflow, XBM Buffer Over-Read, and Schannel Cache Mismatch](informational/three-qt-and-libcurl-defects-surface-in-the-vulners-feed-svg-int-05105d.md)
 - [ThreeOneOSFive / OGIOS Bundles iOS Kernel Exploit and Free Fire Modification Capabilities](informational/threeoneosfive-ogios-bundles-ios-kernel-exploit-and-free-fire-mo-7aedf2.md)
 - [Unattributed 'Conflux RCE Callback Payload Script' Exploit Listing Appears on Sploitus With No CVE or Vendor Advisory](informational/unattributed-conflux-rce-callback-payload-script-exploit-listing-8f149d.md)
+- [Unscored, Not Harmless: pagescms CVE-2026-159691 and CVE-2026-159689 Alerts Lack Technical Detail](informational/unscored-not-harmless-pagescms-cve-2026-159691-and-cve-2026-1596-77c5e7.md)
 - [wolfSSL Patches Three Client Certificate Bypasses Without CVE IDs — and CVE-Driven Tooling Will Never See Them](informational/wolfssl-patches-three-client-certificate-bypasses-without-cve-id-13ecdf.md)
 - [WPvivid Plugins Pro 2.2.53 and Earlier: Authenticated Arbitrary File Read](informational/wpvivid-plugins-pro-2-2-53-and-earlier-authenticated-arbitrary-f-aeccb7.md)
 
