@@ -2459,6 +2459,7 @@ Vulnerabilities
 - [Linux Kernel DWC2 Gadget Driver: 32,704-Byte Phantom Capacity Ends in Out-of-Bounds Write](low/linux-kernel-dwc2-gadget-driver-32-704-byte-phantom-capacity-end-11dd01.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 - [Stored XSS in ERP WordPress Plugin (EUVD-2026-157579): What Operators Need to Know](low/stored-xss-in-erp-wordpress-plugin-euvd-2026-157579-what-operato-eac7a2.md)
+- [VivoFire and the 44-Byte Overflow: Locked-Bootloader Bypass on vivo Y35m 5G](low/vivofire-and-the-44-byte-overflow-locked-bootloader-bypass-on-vi-5ef3b1.md)
 
 ## Informational
 
@@ -3039,6 +3040,7 @@ Vulnerabilities
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
 - [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
+- [CVE-2026-88234: Critical Windows Server 2016 iSCSI RCE With Sparse Public Detail](critical/cve-2026-88234-critical-windows-server-2016-iscsi-rce-with-spars-03a26f.md)
 - [CVE-2026-90625: Critical Arbitrary File Creation Flaw in Apache OpenOffice HSQLDB Module](critical/cve-2026-90625-critical-arbitrary-file-creation-flaw-in-apache-o-851f90.md)
 - [CVE-2026-90958: FreeIPA SMB/NTLM Authentication Bypasses Account Lockout](critical/cve-2026-90958-freeipa-smb-ntlm-authentication-bypasses-account--1a4936.md)
 - [CVE-2026-91728: Integer Overflow in Google Chrome V8 Enables Sandboxed Code Execution](critical/cve-2026-91728-integer-overflow-in-google-chrome-v8-enables-sand-7a9998.md)
