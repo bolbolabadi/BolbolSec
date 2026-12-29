@@ -1434,6 +1434,7 @@
 - [آسیب‌پذیری CVE-2026-145704 در Winlogon ویندوز؛ ارتقای امتیازات محلی از مسیر اشتباه پیوند](high/cve-2026-145704-winlogon-2f7cd0.md)
 - [CVE-2026-145707؛ تحلیل آسیب‌پذیری ارتقای امتیازات در Windows Push Notifications](high/cve-2026-145707-windows-push-notifications-6b8959.md)
 - [CVE-2026-145709؛ سرریز بافر روی heap در Windows Fax and Scan Service](high/cve-2026-145709-heap-windows-fax-and-scan-service-e7666e.md)
+- [CVE-2026-145759: فریم‌های دست‌کاری‌شده CONTINUATION فرایند HAProxy را زمین می‌زنند](high/cve-2026-145759-continuation-haproxy-6fe954.md)
 - [CVE-2026-145782؛ کنترل مسیر ذخیره‌سازی در pgAdmin 4](high/cve-2026-145782-pgadmin-4-de6b2e.md)
 - [CVE-2026-145785: عبور از عامل دوم احراز هویت در pgAdmin 4](high/cve-2026-145785-pgadmin-4-d76579.md)
 - [CVE-2026-145793: دور زدن احراز هویت دو مرحله‌ای در pgAdmin 4 و امکان ایجاد در پشتی پنهان](high/cve-2026-145793-pgadmin-4-ecbbe6.md)
