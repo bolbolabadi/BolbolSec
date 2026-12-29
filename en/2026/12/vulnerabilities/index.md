@@ -3040,6 +3040,7 @@ Vulnerabilities
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
 - [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
+- [CVE-2026-88218: Windows DNS Double Free Opens Unauthenticated RCE Path](critical/cve-2026-88218-windows-dns-double-free-opens-unauthenticated-rce-2b5ed0.md)
 - [CVE-2026-88234: Critical Windows Server 2016 iSCSI RCE With Sparse Public Detail](critical/cve-2026-88234-critical-windows-server-2016-iscsi-rce-with-spars-03a26f.md)
 - [CVE-2026-88243: Windows DHCP Server Out-of-Bounds Read Carries a Network Code-Execution Claim](critical/cve-2026-88243-windows-dhcp-server-out-of-bounds-read-carries-a--282a04.md)
 - [CVE-2026-90625: Critical Arbitrary File Creation Flaw in Apache OpenOffice HSQLDB Module](critical/cve-2026-90625-critical-arbitrary-file-creation-flaw-in-apache-o-851f90.md)
