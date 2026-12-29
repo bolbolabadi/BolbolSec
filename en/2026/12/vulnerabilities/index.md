@@ -3075,6 +3075,7 @@ Vulnerabilities
 - [CVE-2026-153054: LXD's Project Boundary Buckles Under Path Traversal, Symlink Following and Race Conditions](critical/cve-2026-153054-lxd-s-project-boundary-buckles-under-path-traver-628dbd.md)
 - [CVE-2026-154293: XStream RecordConverter Skips Type-Permission Whitelist, Opening a Path to Remote Code Execution](critical/cve-2026-154293-xstream-recordconverter-skips-type-permission-wh-472c16.md)
 - [CVE-2026-155242: Critical Use-After-Free in Chrome FileAPI Enables Code Execution Outside the Sandbox](critical/cve-2026-155242-critical-use-after-free-in-chrome-fileapi-enable-d51d87.md)
+- [CVE-2026-155441: Invalid-Pointer Free in MIT Kerberos 5 kadmind Turns a Password Change Into a Crash Risk](critical/cve-2026-155441-invalid-pointer-free-in-mit-kerberos-5-kadmind-t-d4f35f.md)
 - [CVE-2026-155706: Pre-Authentication Information Exposure in HPE Integrated Lights-Out (iLO) via IPMI-over-LAN](critical/cve-2026-155706-pre-authentication-information-exposure-in-hpe-i-eadfb5.md)
 - [CVE-2026-155716: Memory Corruption in HPE iLO 7 Firmware Update Manager Exposes Privileged Update Path](critical/cve-2026-155716-memory-corruption-in-hpe-ilo-7-firmware-update-m-8a2b4c.md)
 - [CVE-2026-156255: Public Exploit Code Exists for Path Traversal in Linksys Velop LN1100 Web CGI Handler](critical/cve-2026-156255-public-exploit-code-exists-for-path-traversal-in-1b16b6.md)
