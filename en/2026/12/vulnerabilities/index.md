@@ -2865,6 +2865,7 @@ Vulnerabilities
 - [CVE-2026-131031: Critical GPU Out-of-Bounds Write in Google Chrome Reaches Past the Sandbox](critical/cve-2026-131031-critical-gpu-out-of-bounds-write-in-google-chrom-073cda.md)
 - [CVE-2026-131037: Chromoting Sandbox Escape in Google Chrome Draws Two Contradictory Severity Verdicts](critical/cve-2026-131037-chromoting-sandbox-escape-in-google-chrome-draws-6371fa.md)
 - [CVE-2026-131043: Use-After-Free in Chrome's HID Layer Turns a Crafted Extension into a Sandbox Escape](critical/cve-2026-131043-use-after-free-in-chrome-s-hid-layer-turns-a-cra-93caf0.md)
+- [CVE-2026-131054: Critical Out-of-Bounds Write in Chrome's ANGLE Opens Path to Code Execution Outside the Sandbox](critical/cve-2026-131054-critical-out-of-bounds-write-in-chrome-s-angle-o-a9e57d.md)
 - [CVE-2026-131057: Out-of-Bounds Read in ANGLE Brings a Sandbox-Escape Claim to Chrome on Android](critical/cve-2026-131057-out-of-bounds-read-in-angle-brings-a-sandbox-esc-8eb29e.md)
 - [CVE-2026-131061: Chrome 'Color' Buffer Overflow Enables Code Execution Outside the Sandbox](critical/cve-2026-131061-chrome-color-buffer-overflow-enables-code-execut-b9f278.md)
 - [CVE-2026-131088: Chrome WebAppInstalls Flaw Turns a Renderer Foothold Into a Sandbox Escape](critical/cve-2026-131088-chrome-webappinstalls-flaw-turns-a-renderer-foot-2570c7.md)
