@@ -2814,6 +2814,7 @@ Vulnerabilities
 - [CVE-2026-113880: Critical Pre-Authentication Kernel Write Flaw in illumos NFS](critical/cve-2026-113880-critical-pre-authentication-kernel-write-flaw-in-786d23.md)
 - [CVE-2026-114516: Etherpad Path Traversal Enables Unauthenticated Arbitrary File Read Below Version 2.3.0](critical/cve-2026-114516-etherpad-path-traversal-enables-unauthenticated--3463d8.md)
 - [CVE-2026-114748: Critical Out-of-Bounds Write Flaw Hits Hitachi Advanced Database and Data Binder](critical/cve-2026-114748-critical-out-of-bounds-write-flaw-hits-hitachi-a-9ee718.md)
+- [CVE-2026-114819: Critical Oracle Text Flaw in Oracle Database Server Scores 9.9](critical/cve-2026-114819-critical-oracle-text-flaw-in-oracle-database-ser-6ad3de.md)
 - [CVE-2026-114822: Oracle RDBMS Takeover Begins With a Create Session Grant](critical/cve-2026-114822-oracle-rdbms-takeover-begins-with-a-create-sessi-bd4848.md)
 - [CVE-2026-114848: Oracle Text Flaw in Oracle Database Server Scores 9.9 With Only Create Session Required](critical/cve-2026-114848-oracle-text-flaw-in-oracle-database-server-score-a7ad65.md)
 - [CVE-2026-114850: Oracle APEX Flaw Rated 9.8 Allows Unauthenticated Takeover — With No Fix Named in the Record](critical/cve-2026-114850-oracle-apex-flaw-rated-9-8-allows-unauthenticate-fc4999.md)
