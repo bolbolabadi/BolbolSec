@@ -46,6 +46,7 @@
 - [سوءاستفاده از نرم‌افزار مدیریت دوربین GeoVision برای استقرار XMRig روی ویندوز](high/geovision-xmrig-eda08b.md)
 - [نفوذ به GoodCloud و ارسال فرمان به روتر‌ها و KVMهای GL.iNet](high/goodcloud-kvm-gl-inet-860ca7.md)
 - [GreedyRat؛ تبدیل ۴۵۰ هزار جعبه Android TV به شبکه پروکسی مسکونی](high/greedyrat-android-tv-cba1be.md)
+- [جمعه سیاه گران برای Guitar Center: سرقت اطلاعات کارت ۴.۳ میلیون مشتری از یک سرور قدیمی](high/guitar-center-8459c2.md)
 - [نقض امنیتی زیرساخت انتشار HashiCorp: خطر جعل نسخه‌های Terraform و Vault](high/hashicorp-terraform-vault-f1e9f8.md)
 - [باج‌افزار در اوج: رکورد تازه در نوامبر ۲۰۲۶ و هشدار جدی برای بخش سلامت](high/item-0c4a81.md)
 - [عامل هوش مصنوعی در شبکه مالی: دسترسی به ۱۵٫۶ میلیون رکورد طی ۵۴ ساعت](high/item-536c16.md)
