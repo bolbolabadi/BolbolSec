@@ -318,6 +318,7 @@
 - [حمله Anubis به دفتر حقوقی DVMB؛ ادعای یک ترابایت داده و تحقیقات کیفری](informational/anubis-dvmb-d62b02.md)
 - [پیش از گسترش هارنس AppSec: هزینه‌های پنهان هوش مصنوعی و اهمیت بازبینی انسانی](informational/appsec-74f456.md)
 - [نفوذ APT41 در دست‌کم شش شبکه دولتی ایالتی آمریکا](informational/apt41-7bcc21.md)
+- [۹ سال زندان و ضبط ۱۷۶ میلیون یورو؛ سرانجام مدیر Archetyp Market](informational/archetyp-market-feb779.md)
 - [نشت داده ARTE؛ خطر اصلی برای حساب‌هایی با رمز‌های تکراری](informational/arte-bfab1b.md)
 - [پس از برچیده‌شدن ARTEX، کنسول‌های تازه چه معنایی برای امنیت دارند؟](informational/artex-1eb84c.md)
 - [اسکن ASV یا آزمون نفوذ؟ دو ابزار جدا برای امنیت محیط پرداخت](informational/asv-2eed15.md)
