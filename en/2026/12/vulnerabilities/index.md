@@ -2812,6 +2812,7 @@ Vulnerabilities
 - [CVE-2026-126260: Critical SSRF Risk in FortiAnalyzer and FortiManager](critical/cve-2026-126260-critical-ssrf-risk-in-fortianalyzer-and-fortiman-4f5bc5.md)
 - [CVE-2026-126859: Chrome FileSystem Link Following Leads to Sandbox Escape](critical/cve-2026-126859-chrome-filesystem-link-following-leads-to-sandbo-5fccd0.md)
 - [CVE-2026-126872: Chrome FileSystem Authorization Flaw Opens a Path Out of the Sandbox](critical/cve-2026-126872-chrome-filesystem-authorization-flaw-opens-a-pat-76d7f0.md)
+- [CVE-2026-126885: Chrome ServiceWorker Use-After-Free Allows Code Execution Outside the Sandbox](critical/cve-2026-126885-chrome-serviceworker-use-after-free-allows-code--3ac8ca.md)
 - [CVE-2026-127226: Govee Home Cloud API Password-Reset Endpoint Accepted Unlimited 4-Digit Code Guesses, Enabling Account Takeover](critical/cve-2026-127226-govee-home-cloud-api-password-reset-endpoint-acc-f98880.md)
 - [CVE-2026-127454: Critical Unauthenticated Oracle Internet Directory Takeover](critical/cve-2026-127454-critical-unauthenticated-oracle-internet-directo-aaf5f5.md)
 - [CVE-2026-127468 Enables Critical Oracle Forms Takeover](critical/cve-2026-127468-enables-critical-oracle-forms-takeover-a9fc9b.md)
