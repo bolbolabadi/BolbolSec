@@ -2843,6 +2843,7 @@ Vulnerabilities
 - [CVE-2026-116375: TLS 1.3 HelloRetryRequest Flaw Bypasses SNI-Based Client Authentication](critical/cve-2026-116375-tls-1-3-helloretryrequest-flaw-bypasses-sni-base-260556.md)
 - [CVE-2026-116625: Unauthenticated Remote Code Execution in WordPress LocateAndFilter](critical/cve-2026-116625-unauthenticated-remote-code-execution-in-wordpre-dd5d0a.md)
 - [CVE-2026-116692: Unauthenticated RCE in MLflow Through Third-Party Scorer Prefix Bypass](critical/cve-2026-116692-unauthenticated-rce-in-mlflow-through-third-part-3bc6c9.md)
+- [CVE-2026-116945: Critical Heap Overflow in Microsoft SQL Server 2017 Opens a Network Path to Code Execution](critical/cve-2026-116945-critical-heap-overflow-in-microsoft-sql-server-2-9ec8f9.md)
 - [CVE-2026-118158: Critical Use-After-Free Vulnerability in Microsoft Exchange Server](critical/cve-2026-118158-critical-use-after-free-vulnerability-in-microso-f35fa2.md)
 - [CVE-2026-118740: Microsoft Aspire Authorization Bypass Scored 9.1 Critical on a Sparse NVD Record](critical/cve-2026-118740-microsoft-aspire-authorization-bypass-scored-9-1-10e254.md)
 - [CVE-2026-119015: Adobe Experience Manager Forms Code Injection Flaw Scores 9.9 Critical](critical/cve-2026-119015-adobe-experience-manager-forms-code-injection-fl-9f1756.md)
