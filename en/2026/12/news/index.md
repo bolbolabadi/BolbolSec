@@ -231,6 +231,7 @@ News
 - [pymilvus 3.0.6: A Credential Stealer Shipped Through the Project's Own Release Pipeline](medium/pymilvus-3-0-6-a-credential-stealer-shipped-through-the-project--9417bd.md)
 - [RadNet and DeepHealth Disclose Three Intrusions Affecting eRAD, Patient Data, and Clinical Services](medium/radnet-and-deephealth-disclose-three-intrusions-affecting-erad-p-163a46.md)
 - [Ransomware Victim Listings Surge 60% in 2026 as Payment Rates Fall, Orange Cyberdefense Reports](medium/ransomware-victim-listings-surge-60-in-2026-as-payment-rates-fal-6408c3.md)
+- [Report: Intruder Reached Mistral AI's Vibe Sandboxes, Customer Code and Secrets Exposure Described as Unresolved](medium/report-intruder-reached-mistral-ai-s-vibe-sandboxes-customer-cod-4b521e.md)
 - [Rolex Australia Confirms Data Breach: Contact Records Copied From Systems Run by Rolex SA, Customers Warned of Impersonation Risk](medium/rolex-australia-confirms-data-breach-contact-records-copied-from-0eea12.md)
 - [Springer Nature Offline Since Christmas Eve: Cyberattack Cuts Access to Hundreds of Scientific Journals](medium/springer-nature-offline-since-christmas-eve-cyberattack-cuts-acc-dce848.md)
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
