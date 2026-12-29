@@ -89,6 +89,7 @@ News
 - [ARTEX and Its Forks Are Turning Technical Debt into an Automated Attack Surface](medium/artex-and-its-forks-are-turning-technical-debt-into-an-automated-7aa47d.md)
 - [AU10TIX Breach Exposes Coinbase Customer KYC Records — Identity Data, Not Exchange Systems](medium/au10tix-breach-exposes-coinbase-customer-kyc-records-identity-da-d516b9.md)
 - [Autonomous AI Agents Reportedly Ran the ARTEX Pen-Testing Framework Against 51 U.S. Organizations](medium/autonomous-ai-agents-reportedly-ran-the-artex-pen-testing-framew-e2731c.md)
+- [Bank of India Freezes Online Transfers and New Beneficiaries After Suspected Credential Compromise](medium/bank-of-india-freezes-online-transfers-and-new-beneficiaries-aft-466b51.md)
 - [BreachForums (bf[.]st) Database Exposure: 711,500 Email Addresses and Argon2 Hashes Surface in December 2026](medium/breachforums-bf-st-database-exposure-711-500-email-addresses-and-7f28a2.md)
 - [Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](medium/canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69.md)
 - [Cloud Credential Rotation Is Not Enough When OIDC Trust Remains](medium/cloud-credential-rotation-is-not-enough-when-oidc-trust-remains-2f876e.md)
