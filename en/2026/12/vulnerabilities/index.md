@@ -2819,6 +2819,7 @@ Vulnerabilities
 - [CVE-2026-114850: Oracle APEX Flaw Rated 9.8 Allows Unauthenticated Takeover — With No Fix Named in the Record](critical/cve-2026-114850-oracle-apex-flaw-rated-9-8-allows-unauthenticate-fc4999.md)
 - [CVE-2026-114856: Unauthenticated Takeover Path in Oracle REST Data Services Scores 9.6](critical/cve-2026-114856-unauthenticated-takeover-path-in-oracle-rest-dat-5b23ef.md)
 - [CVE-2026-114862: Unauthenticated 9.1-Rated Flaw in Oracle PeopleSoft PeopleTools Weblogic Component](critical/cve-2026-114862-unauthenticated-9-1-rated-flaw-in-oracle-peoples-692782.md)
+- [CVE-2026-114880: Pre-Auth Takeover Flaw in Oracle E-Business Suite Attachments Scores CVSS 9.8](critical/cve-2026-114880-pre-auth-takeover-flaw-in-oracle-e-business-suit-f52e6f.md)
 - [CVE-2026-115689: Apache Camel Authentication Bypass in `camel-netty-http`](critical/cve-2026-115689-apache-camel-authentication-bypass-in-camel-nett-6c9822.md)
 - [CVE-2026-116375: TLS 1.3 HelloRetryRequest Flaw Bypasses SNI-Based Client Authentication](critical/cve-2026-116375-tls-1-3-helloretryrequest-flaw-bypasses-sni-base-260556.md)
 - [CVE-2026-116625: Unauthenticated Remote Code Execution in WordPress LocateAndFilter](critical/cve-2026-116625-unauthenticated-remote-code-execution-in-wordpre-dd5d0a.md)
