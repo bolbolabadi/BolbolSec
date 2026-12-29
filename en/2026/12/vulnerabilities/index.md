@@ -2910,6 +2910,7 @@ Vulnerabilities
 - [CVE-2026-135520: CanvasWebGL Sandbox Escape Earns a 9.6 Critical Rating Across Firefox and Thunderbird](critical/cve-2026-135520-canvaswebgl-sandbox-escape-earns-a-9-6-critical--26ed32.md)
 - [CVE-2026-135521: A 9.6 Sandbox Escape in Firefox and Thunderbird's DOM Navigation Component](critical/cve-2026-135521-a-9-6-sandbox-escape-in-firefox-and-thunderbird--39eb81.md)
 - [CVE-2026-135525: Use-After-Free in WebRender Opens a Sandbox Escape Path in Firefox and Thunderbird](critical/cve-2026-135525-use-after-free-in-webrender-opens-a-sandbox-esca-1167d3.md)
+- [CVE-2026-135529: Sandbox Escape in Firefox and Thunderbird Text Rendering, Fixed in Firefox 161 and ESR 153.8](critical/cve-2026-135529-sandbox-escape-in-firefox-and-thunderbird-text-r-998205.md)
 - [CVE-2026-135582: Use-After-Free in Firefox and Thunderbird HTTP Stack Enables Sandbox Escape](critical/cve-2026-135582-use-after-free-in-firefox-and-thunderbird-http-s-ada8c0.md)
 - [CVE-2026-135597: Use-After-Free in DOM Navigation Opens a Sandbox Escape in Firefox and Thunderbird](critical/cve-2026-135597-use-after-free-in-dom-navigation-opens-a-sandbox-b91eea.md)
 - [CVE-2026-135803: Symfony Path Helper Mistakes Fake URI Schemes for Roots, Exposing a Traversal Gap in AssetMapper](critical/cve-2026-135803-symfony-path-helper-mistakes-fake-uri-schemes-fo-adfef1.md)
