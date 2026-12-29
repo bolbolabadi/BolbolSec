@@ -3034,6 +3034,7 @@ Vulnerabilities
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
 - [CVE-2026-19216: Critical SQL Injection in DSM Central Management System Enables Arbitrary File Access](critical/cve-2026-19216-critical-sql-injection-in-dsm-central-management--9031d8.md)
+- [CVE-2026-19732: OS Command Injection in 3DEXPERIENCE Station Launcher App Puts Servers at Risk](critical/cve-2026-19732-os-command-injection-in-3dexperience-station-laun-6a514e.md)
 - [CVE-2026-21413: Critical Heap Buffer Overflow in LibRaw Lossless JPEG Decoding](critical/cve-2026-21413-critical-heap-buffer-overflow-in-libraw-lossless--82aad6.md)
 - [CVE-2026-44816: Critical Privilege Escalation Risk in Microsoft Identity Manager](critical/cve-2026-44816-critical-privilege-escalation-risk-in-microsoft-i-009f06.md)
 - [CVE-2026-45493: Critical Deserialization RCE in Microsoft Identity Manager](critical/cve-2026-45493-critical-deserialization-rce-in-microsoft-identit-303a02.md)
