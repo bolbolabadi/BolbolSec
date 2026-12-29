@@ -2500,6 +2500,7 @@ Vulnerabilities
 - [CVE-2024-31317: Hidden-API Bypass Surfaced in Public Android TV Boot Image Patching Toolkit](informational/cve-2024-31317-hidden-api-bypass-surfaced-in-public-android-tv-b-d0d0b4.md)
 - [CVE-2025-34073: A CVSS 10 Command Injection Claim Arrives Without a Vulnerability Record](informational/cve-2025-34073-a-cvss-10-command-injection-claim-arrives-without-813758.md)
 - [CVE-2025-49866: Proof-of-Concept Scripts Demonstrate XSS in beautiful-and-responsive-cookie-consent 4.5.4](informational/cve-2025-49866-proof-of-concept-scripts-demonstrate-xss-in-beaut-3181de.md)
+- [CVE-2025-62126: Information Exposure in WordPress Varnish/Nginx Proxy Caching Plugin (≤ 1.8.3)](informational/cve-2025-62126-information-exposure-in-wordpress-varnish-nginx-p-b7f2da.md)
 - [CVE-2025-63729: Exploit Listing Points to Syrotech SY-GPON-1110, but Technical Detail Is Absent](informational/cve-2025-63729-exploit-listing-points-to-syrotech-sy-gpon-1110-b-2e4c0d.md)
 - [CVE-2026-100016: Linux Kernel ALSA Compress Offload Flaw Lets a Local User Overflow a Kernel Heap Buffer on Gapless Track Transitions](informational/cve-2026-100016-linux-kernel-alsa-compress-offload-flaw-lets-a-l-eb9234.md)
 - [CVE-2026-100097: f2fs Inline Quota File Bug Could Corrupt or Stall Linux Kernel Mounts](informational/cve-2026-100097-f2fs-inline-quota-file-bug-could-corrupt-or-stal-62402d.md)
