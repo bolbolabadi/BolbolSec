@@ -2341,6 +2341,7 @@ Vulnerabilities
 - [EUVD-2026-157578: Authorization Bypass in FunnelKit Plugin Exposes WordPress WooCommerce Opt-In Contact Data](medium/euvd-2026-157578-authorization-bypass-in-funnelkit-plugin-expose-7c3fe2.md)
 - [Google’s 2027 Chrome Trust Change: Sites Using P-256 Intermediate Certificates Need to Prepare](medium/google-s-2027-chrome-trust-change-sites-using-p-256-intermediate-a836f7.md)
 - [Jenkins Git client Plugin exposes repository credentials during Git LFS pulls — CVE-2026-148491](medium/jenkins-git-client-plugin-exposes-repository-credentials-during--b9485e.md)
+- [Linux Bluetooth SMP Flaw Allows Silent Secure Connections Downgrade to Legacy Just Works](medium/linux-bluetooth-smp-flaw-allows-silent-secure-connections-downgr-8fa175.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
 - [Oracle VirtualBox 7.2.24 Lands as Security Maintenance Release — What Administrators Should Do Now](medium/oracle-virtualbox-7-2-24-lands-as-security-maintenance-release-w-778674.md)
