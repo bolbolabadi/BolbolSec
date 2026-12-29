@@ -2707,6 +2707,7 @@ Vulnerabilities
 - [CVE-2026-160839: madong-admin Alert Lands With an Identifier but No Technical Substance](informational/cve-2026-160839-madong-admin-alert-lands-with-an-identifier-but--1e5e85.md)
 - [CVE-2026-160881: A Nanoclaw Alert With No Technical Substance Behind It](informational/cve-2026-160881-a-nanoclaw-alert-with-no-technical-substance-beh-0e8017.md)
 - [CVE-2026-28610: Android Clipboard Permission Bypass Enables Local Information Disclosure](informational/cve-2026-28610-android-clipboard-permission-bypass-enables-local-d4ea25.md)
+- [CVE-2026-34976… and Two Unnamed Flaws: A Threat-Intel Record With Nothing to Score](informational/cve-2026-34976-and-two-unnamed-flaws-a-threat-intel-record-with--ff8fed.md)
 - [CVE-2026-58816: Improper Input Validation Enables Local Telephony Denial of Service](informational/cve-2026-58816-improper-input-validation-enables-local-telephony-54df41.md)
 - [CVE-2026-58830: Local Out-of-Bounds Write Could Enable Privilege Escalation](informational/cve-2026-58830-local-out-of-bounds-write-could-enable-privilege--3f802f.md)
 - [CVE-2026-58855: Confused-Deputy Permission Bypass in RemoteViews.java](informational/cve-2026-58855-confused-deputy-permission-bypass-in-remoteviews--1d1115.md)
