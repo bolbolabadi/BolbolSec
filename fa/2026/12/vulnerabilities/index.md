@@ -2754,6 +2754,7 @@
 - [آسیب‌پذیری CVE-2026-135497 در روتر‌های قدیمی شیائومی؛ پیکربندی نادرستی که مهاجم را به root می‌رس‌اند](critical/cve-2026-135497-root-eb0726.md)
 - [CVE-2026-135501: فرار از سندباکس در Firefox و Thunderbird با یک باگ حافظه در مؤلفه صدا و تصویر](critical/cve-2026-135501-firefox-thunderbird-ec3f90.md)
 - [CVE-2026-135508: فرار از جعبه شنی فایرفاکس و تاندربردر با یک باگ حافظه در مؤلفه Graphics](critical/cve-2026-135508-graphics-570e36.md)
+- [CVE-2026-135509: باگ حافظه در WebRender، راه فرار از جعبه شنی فایرفاکس را باز می‌کند](critical/cve-2026-135509-webrender-f94603.md)
 - [CVE-2026-135510؛ فرار از جعبه شنی در Firefox و Thunderbird با شدت اعلام‌شده ۹.۶](critical/cve-2026-135510-firefox-thunderbird-7b51a8.md)
 - [CVE-2026-135513: فرار از محیط ایزوله در Firefox و Thunderbird با یک خطای حافظه](critical/cve-2026-135513-firefox-thunderbird-e1297c.md)
 - [CVE-2026-135519: گریز از سندباکس فایرفاکس و تاندربرد با یک باگ حافظه در Networking](critical/cve-2026-135519-networking-d35aca.md)
