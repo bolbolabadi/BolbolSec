@@ -2895,6 +2895,7 @@ Vulnerabilities
 - [CVE-2026-133354: Critical OpenShift OLMv0 Privilege Escalation via RBAC Aggregation](critical/cve-2026-133354-critical-openshift-olmv0-privilege-escalation-vi-5988bf.md)
 - [CVE-2026-133644: Apache Struts HTTP Method Restriction Bypass Exposes Actions to Unauthorized Invocation](critical/cve-2026-133644-apache-struts-http-method-restriction-bypass-exp-75f47e.md)
 - [CVE-2026-133649: Apache Struts 6.9.0 Incorrect Authorization Bypass](critical/cve-2026-133649-apache-struts-6-9-0-incorrect-authorization-bypa-d8c17c.md)
+- [CVE-2026-134401: Critical Google Chrome Variations Flaw Could Allow Sandbox Escape via Crafted HTML](critical/cve-2026-134401-critical-google-chrome-variations-flaw-could-all-1cb230.md)
 - [CVE-2026-135332: Critical Heap-Based Buffer Overflow in Microsoft Defender Enables Unauthenticated Remote Code Execution](critical/cve-2026-135332-critical-heap-based-buffer-overflow-in-microsoft-406f9f.md)
 - [CVE-2026-135352: Critical Remote Code Execution Vulnerability in Microsoft QUIC](critical/cve-2026-135352-critical-remote-code-execution-vulnerability-in--51cbc0.md)
 - [CVE-2026-135353: Critical Remote Code Execution Risk Identified in Windows OLE](critical/cve-2026-135353-critical-remote-code-execution-risk-identified-i-e66177.md)
