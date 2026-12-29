@@ -566,6 +566,7 @@ News
 - [Ronin Ruby Security Toolkit Reference Is Informational, Not a Vulnerability](informational/ronin-ruby-security-toolkit-reference-is-informational-not-a-vul-055757.md)
 - [Security Platform Rankings for 2027: What the Shortlists Actually Tell Security Leaders](informational/security-platform-rankings-for-2027-what-the-shortlists-actually-8cbe94.md)
 - [Signal or Noise? Reading the Techevonquer Cloud Security Engineer Program Announcement](informational/signal-or-noise-reading-the-techevonquer-cloud-security-engineer-08db78.md)
+- [Signed but Not Safe: Microsoft Closes the Attestation-Signing Loophole for Windows Drivers](informational/signed-but-not-safe-microsoft-closes-the-attestation-signing-loo-d537ac.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
 - [The 8.1× Gap: OpenAI Data Shows Enterprise AI Agent Use Surged in 2026 While Adoption Inequality Widened](informational/the-8-1x-gap-openai-data-shows-enterprise-ai-agent-use-surged-in-a3e9a0.md)
