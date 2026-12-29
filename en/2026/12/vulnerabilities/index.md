@@ -2849,6 +2849,7 @@ Vulnerabilities
 - [CVE-2026-121827: Critical RCE in ManageEngine Applications Manager Management Socket (CVSS 9.8)](critical/cve-2026-121827-critical-rce-in-manageengine-applications-manage-08d2d2.md)
 - [CVE-2026-121835: Critical OS Command Injection in IBM AIX and VIOS Allows Remote Arbitrary Command Execution](critical/cve-2026-121835-critical-os-command-injection-in-ibm-aix-and-vio-7033f4.md)
 - [CVE-2026-122851: Critical Windows DNS Heap Overflow Enables Remote Privilege Escalation](critical/cve-2026-122851-critical-windows-dns-heap-overflow-enables-remot-48fa2a.md)
+- [CVE-2026-123167: SolarWinds Serv-U Privilege Escalation Widens Domain Admin File Access](critical/cve-2026-123167-solarwinds-serv-u-privilege-escalation-widens-do-a6c14c.md)
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Administrator Account Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--323397.md)
 - [CVE-2026-124997: WP Remote Users Sync Password-Sync Flaw Enables Cross-Site Administrator Takeover](critical/cve-2026-124997-wp-remote-users-sync-password-sync-flaw-enables--4e5beb.md)
 - [CVE-2026-125570: Critical Remote Code Execution Risk in OpenSSH for Windows](critical/cve-2026-125570-critical-remote-code-execution-risk-in-openssh-f-89c882.md)
