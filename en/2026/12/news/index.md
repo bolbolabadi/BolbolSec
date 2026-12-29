@@ -581,6 +581,7 @@ News
 - [When a 141.8% Loader Surge Isn't the Whole Story: Reading ANY.RUN's 2026 Threat Report Like an Analyst](informational/when-a-141-8-loader-surge-isn-t-the-whole-story-reading-any-run--13dbc6.md)
 - [When a Plating Line Lands in a Vulnerability Feed: Anatomy of a Security-Intel False Positive](informational/when-a-plating-line-lands-in-a-vulnerability-feed-anatomy-of-a-s-3edf29.md)
 - [When Governance Guidance Enters the Vulnerability Feed: A Business Impact Analysis Template for ISO 27001 and ISO 22301](informational/when-governance-guidance-enters-the-vulnerability-feed-a-busines-98e600.md)
+- [When the Countdown Hit Zero: Australia's December Extortion Wave, Breach by Breach](informational/when-the-countdown-hit-zero-australia-s-december-extortion-wave--86d9f4.md)
 - [When the Outage Comes from Inside the Change Window: November as a Resilience Case Study](informational/when-the-outage-comes-from-inside-the-change-window-november-as--4b039f.md)
 - [Windows 11 Boot Failures Linked to Legacy Optical-Drive Driver](informational/windows-11-boot-failures-linked-to-legacy-optical-drive-driver-1c37c4.md)
 - [Windows 11 December 2026 Update Fails to Install with 0x800f081f — Microsoft Investigates](informational/windows-11-december-2026-update-fails-to-install-with-0x800f081f-2657d1.md)
