@@ -5,6 +5,7 @@ Vulnerabilities
 ## High
 
 - [Adminer 6.3.4 Patches Pre-Authentication Remote Code Execution in PostgreSQL DSN Handling (GHSA-ppcf-545x-q33p)](high/adminer-6-3-4-patches-pre-authentication-remote-code-execution-i-0e90fa.md)
+- [Adminer Patches a Pre-Auth RCE Flaw, Yet the Official Docker Image Still Ships a Vulnerable Build](high/adminer-patches-a-pre-auth-rce-flaw-yet-the-official-docker-imag-cbccf3.md)
 - [Adminer Pre-Auth RCE (GHSA-ppcf-545x-q33p): A NUL Byte in the Login Form Turns Into Code Execution](high/adminer-pre-auth-rce-ghsa-ppcf-545x-q33p-a-nul-byte-in-the-login-0dd9f6.md)
 - [Apache HTTP Server HTTP/2 Flaw Raises RCE Concerns in Reverse-DNS Deployments](high/apache-http-server-http-2-flaw-raises-rce-concerns-in-reverse-dn-d89501.md)
 - [Code Injection Flaw in CodeIgniter4 View Parser Conditional Tags (CVE-2026-142154)](high/code-injection-flaw-in-codeigniter4-view-parser-conditional-tags-c67dc6.md)
