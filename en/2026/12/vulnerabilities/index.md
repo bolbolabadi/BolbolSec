@@ -3059,6 +3059,7 @@ Vulnerabilities
 - [CVE-2026-80095: Critical SharePoint Server XSS Flaw Enables Network Privilege Escalation](critical/cve-2026-80095-critical-sharepoint-server-xss-flaw-enables-netwo-d85643.md)
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
 - [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
+- [CVE-2026-85844: Unauthenticated Kerberos Authentication Bypass in Windows 10 1607 Carries a CVSS Score of 9.8](critical/cve-2026-85844-unauthenticated-kerberos-authentication-bypass-in-74d0a2.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
 - [CVE-2026-88218: Windows DNS Double Free Opens Unauthenticated RCE Path](critical/cve-2026-88218-windows-dns-double-free-opens-unauthenticated-rce-2b5ed0.md)
 - [CVE-2026-88234: Critical Windows Server 2016 iSCSI RCE With Sparse Public Detail](critical/cve-2026-88234-critical-windows-server-2016-iscsi-rce-with-spars-03a26f.md)
