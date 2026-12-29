@@ -69,6 +69,7 @@
 - [بدافزار اندرویدی TZRat؛ نظارت مخفیانه بر گوشی‌ها در رومانی و امارات](high/tzrat-09ea6c.md)
 - [UltraMob؛ جاسوسی تجاری گوشی با پوشش رسمی App Store](high/ultramob-app-store-5a5b7f.md)
 - [دو حمله سایبری به Woolworths؛ اختلال فروش آنلاین و دسترسی به داده ۱۴ میلیون مشتری](high/woolworths-0094dd.md)
+- [یک احراز هویت خاموش‌شده، ۷ میلیون دلار آب خورد: پرونده نشت داده ۵٫۸ میلیون بیمار در Yale New Haven Health](high/yale-new-haven-health-e4de88.md)
 
 ## متوسط
 
