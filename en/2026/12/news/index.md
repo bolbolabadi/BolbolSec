@@ -300,6 +300,7 @@ News
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 - [MetLife Discloses Security Event Affecting U.S. Group Benefits Portals](low/metlife-discloses-security-event-affecting-u-s-group-benefits-po-dbf44d.md)
+- [Nexi Confirms Breach: Card Data and CVVs Stolen Across Roughly 42,000 Transactions](low/nexi-confirms-breach-card-data-and-cvvs-stolen-across-roughly-42-1d872e.md)
 - [Sweden’s ChatGPT and Claude Block Targets Shadow AI, Not the Models](low/sweden-s-chatgpt-and-claude-block-targets-shadow-ai-not-the-mode-e6bd6f.md)
 - [Umber Finch Unplugged: Anthropic Pulls an Undocumented System Scanner From Claude Desktop](low/umber-finch-unplugged-anthropic-pulls-an-undocumented-system-sca-53e4b5.md)
 
