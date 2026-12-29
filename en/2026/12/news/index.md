@@ -531,6 +531,7 @@ News
 - [MIXI Extends AI-Assisted Development from Mobile Game Testing to Physical Devices](informational/mixi-extends-ai-assisted-development-from-mobile-game-testing-to-34b013.md)
 - [MongoDB and Liquibase Secure Bring Governance to AI-Era Database Changes](informational/mongodb-and-liquibase-secure-bring-governance-to-ai-era-database-8d71b8.md)
 - [Nine Years and €176 Million: Archetyp Market's Administrator Faces the Bill for Five Years of Darknet Trade](informational/nine-years-and-176-million-archetyp-market-s-administrator-faces-de2825.md)
+- [No CVE, No Product, No Risk: Why an AI-Essay on 'Two Kinds of Taste' Is a Clean Null Result for Threat Analysis](informational/no-cve-no-product-no-risk-why-an-ai-essay-on-two-kinds-of-taste--f649fe.md)
 - [No CVE, No Product, No Story: When a GRC Course Advertisement Enters a Vulnerability Feed](informational/no-cve-no-product-no-story-when-a-grc-course-advertisement-enter-5f3542.md)
 - [No, GPT-6.3 Astra Did Not Crack BitLocker — What a Viral Recovery Claim Actually Shows](informational/no-gpt-6-3-astra-did-not-crack-bitlocker-what-a-viral-recovery-c-18b71f.md)
 - [NVIDIA Tightens Export-Control Compliance for Neocloud Providers Worldwide](informational/nvidia-tightens-export-control-compliance-for-neocloud-providers-d4a75c.md)
