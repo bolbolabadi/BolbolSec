@@ -2464,6 +2464,7 @@ Vulnerabilities
 - [Linux Kernel CVE-2026-139409: Missing IRQ Validation in comedi dt2814 Driver Enables Kernel Use-After-Free](low/linux-kernel-cve-2026-139409-missing-irq-validation-in-comedi-dt-0a0369.md)
 - [Linux Kernel DWC2 Gadget Driver: 32,704-Byte Phantom Capacity Ends in Out-of-Bounds Write](low/linux-kernel-dwc2-gadget-driver-32-704-byte-phantom-capacity-end-11dd01.md)
 - [Linux Kernel iwlwifi Firmware-Debug Size Overflow: A Debug TLV That Can Turn Into vmalloc Memory Corruption](low/linux-kernel-iwlwifi-firmware-debug-size-overflow-a-debug-tlv-th-af1d3c.md)
+- [Linux Kernel Korina Ethernet Driver Frees Its Media-Check Timer Asynchronously on Close (No CVE Assigned)](low/linux-kernel-korina-ethernet-driver-frees-its-media-check-timer--4e8919.md)
 - [Linux NVMe Multipath ANA Buffer Race Can Panic Hosts, With No CVE or Patch Yet](low/linux-nvme-multipath-ana-buffer-race-can-panic-hosts-with-no-cve-1c375c.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
 - [Stored XSS in ERP WordPress Plugin (EUVD-2026-157579): What Operators Need to Know](low/stored-xss-in-erp-wordpress-plugin-euvd-2026-157579-what-operato-eac7a2.md)
