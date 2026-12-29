@@ -17,6 +17,7 @@
 
 ## اطلاع‌رسانی
 
+- [وصله‌کاری ایستا روی باینری aarch64: تحلیل کیت وصله‌ای که احراز هویت کارت‌کلید اسکریپت 白小茂荒野 2.6 را دور می‌زند](informational/aarch64-2-6-38d4f1.md)
 - [معرفی و بررسی adit برای شناسایی و ممیزی Active Directory](informational/adit-active-directory-377c75.md)
 - [آشنایی با avscript: ابزار پژوهشی مفسر JavaScript آنتی‌ویروس Avast](informational/avscript-javascript-avast-2ca3a3.md)
 - [blind-sqli-extractor؛ ابزار خط فرمان برای استخراج داده با تزریق SQL کور در آزمایشگاه‌های PortSwigger](informational/blind-sqli-extractor-sql-portswigger-7c716a.md)
