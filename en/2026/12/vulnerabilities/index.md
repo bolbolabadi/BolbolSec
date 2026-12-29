@@ -2370,6 +2370,7 @@ Vulnerabilities
 - [Beneath the Head Unit UI: An Android IVI Background Activity Launch PoC Turns a ContentProvider Into a Launch Pad](low/beneath-the-head-unit-ui-an-android-ivi-background-activity-laun-a492f9.md)
 - [blobswap PoC Demonstrates a Forged-Bookmark Route to iOS Sandbox Extensions via VoiceShortcuts XPC](low/blobswap-poc-demonstrates-a-forged-bookmark-route-to-ios-sandbox-524085.md)
 - [CESNET libyang ly_out_reset Flaw Can Leave Prior Client Output Behind (OSV:DHI-CTTM-XZS2-YK5Z-OVE6)](low/cesnet-libyang-ly-out-reset-flaw-can-leave-prior-client-output-b-27a95c.md)
+- [CVE-2025-34141: Reflected XSS in ETQ Reliance CG's SQLConverterServlet](low/cve-2025-34141-reflected-xss-in-etq-reliance-cg-s-sqlconverterse-5425d1.md)
 - [CVE-2026-103516: CSRF Enables Price-History Deletion in HuCommerce WooCommerce Plugin](low/cve-2026-103516-csrf-enables-price-history-deletion-in-hucommerc-e54449.md)
 - [CVE-2026-107143: Authenticated Path Traversal in TCP/IP Snapshot Trigger Affects SICK Industrial Devices](low/cve-2026-107143-authenticated-path-traversal-in-tcp-ip-snapshot--720ac6.md)
 - [CVE-2026-109906: Use-After-Free in SUSE-Specific grub2 Bootloader Patches](low/cve-2026-109906-use-after-free-in-suse-specific-grub2-bootloader-6a292b.md)
