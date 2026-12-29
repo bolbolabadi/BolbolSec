@@ -2343,6 +2343,7 @@
 - [بولتن خالی CGA-F8Q8-5MH4-8WX9؛ چرا نباید آن را تهدید فعال دانست؟](informational/cga-f8q8-5mh4-8wx9-c3158a.md)
 - [رکورد ناقص CGA-JP76-HPQ9-73PG؛ چرا نباید آن را یک آسیب‌پذیری جدی دانست؟](informational/cga-jp76-hpq9-73pg-b018fa.md)
 - [هشدار CISA درباره شتاب‌گیری نفوذ‌ها با کمک عامل‌های هوش مصنوعی](informational/cisa-6e3fb4.md)
+- [اکسپلویت اثبات‌مفهوم «Conflux RCE» بدون شناسه CVE؛ چه چیزی تأیید شده و چه چیزی نه](informational/conflux-rce-cve-6594b0.md)
 - [CVE-2002-20001 — حمله D(HE)at: فشار توافق کلید DHE/ECDHE و انکار سرویس در TLS و SSH](informational/cve-2002-20001-d-he-at-dhe-ecdhe-tls-ssh-0e4857.md)
 - [CVE-2017-16562 در افزونه UserPro وردپرس: دور زدن احراز هویت از راه دور](informational/cve-2017-16562-userpro-88cdbf.md)
 - [CVE-2017-8917 در Joomla: تحلیل یک اکسپلویت عمومی با امتیاز CVSS 9.8](informational/cve-2017-8917-joomla-cvss-9-8-d529cb.md)
