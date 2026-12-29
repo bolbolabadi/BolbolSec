@@ -472,6 +472,7 @@
 - [پایان پشتیبانی سه ابزار قدیمی Gmail در ژانویه ۲۰۲۷](informational/gmail-adbec8.md)
 - [تغییر شرایط استفاده از Google Antigravity؛ چه چیزی مجاز است و چه چیزی نیست؟](informational/google-antigravity-ccf41f.md)
 - [GPT-6.2 Cyber و Daybreak: هوش مصنوعی در مسیر وصله امنیتی خودکار](informational/gpt-6-2-cyber-daybreak-eb770c.md)
+- [آگهی یک دوره GRC، اخطار امنیتی نیست؛ چرا این خبر در سبد تحلیل آسیب‌پذیری جا نمی‌گیرد](informational/grc-cf0844.md)
 - [شبکه ربات GreedyRat چگونه Android TVهای ربوده‌شده را به درآمدزایی تبدیل می‌کند؟](informational/greedyrat-android-tv-018b5e.md)
 - [HttpDoom؛ ابزار شناسایی گسترده سرویس‌های HTTP و نکات کلیدی ارزیابی ریسک](informational/httpdoom-http-5c151d.md)
 - [گواهی‌های HTTPS مقاوم در برابر کوانتوم؛ Let’s Encrypt مسیر پیش‌رو را تسریع می‌کند](informational/https-let-s-encrypt-b713b3.md)
