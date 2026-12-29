@@ -2761,6 +2761,7 @@
 - [CVE-2026-135519: گریز از سندباکس فایرفاکس و تاندربرد با یک باگ حافظه در Networking](critical/cve-2026-135519-networking-d35aca.md)
 - [CVE-2026-135525؛ فرار از محیط ایزوله در Firefox و Thunderbird با یک باگ حافظه در WebRender](critical/cve-2026-135525-firefox-thunderbird-webrender-a22c67.md)
 - [CVE-2026-135529: فرار از سندباکس در مؤلفه Graphics: Text فایرفاکس و تاندربیرد وصله شد](critical/cve-2026-135529-graphics-text-3d6863.md)
+- [CVE-2026-135530: فرار از سندباکس در Firefox و Thunderbird؛ نسخه‌های وصله‌شده اعلام شد](critical/cve-2026-135530-firefox-thunderbird-93e01e.md)
 - [CVE-2026-135578: خطای حافظه در فایرفاکس و تاندربرد، سندباکس را دور می‌زند](critical/cve-2026-135578-414661.md)
 - [CVE-2026-135803: یک ناهمخوانی مسیر در Symfony که بررسی پوشه پایه را دور می‌زند](critical/cve-2026-135803-symfony-fa4db1.md)
 - [CVE-2026-136558؛ ارتقای امتیازات در Microsoft Azure Kubernetes Service](critical/cve-2026-136558-microsoft-azure-kubernetes-service-fffe0d.md)
