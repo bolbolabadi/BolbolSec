@@ -2716,6 +2716,7 @@
 - [CVE-2026-131020؛ نقص use-after-free در WebView کروم اندروید و امکان اجرای کد خارج از سندباکس](critical/cve-2026-131020-use-after-free-webview-01ac5c.md)
 - [CVE-2026-131025: آسیب‌پذیری ANGLE در گوگل کروم می‌تواند سندباکس مرورگر را دور بزند](critical/cve-2026-131025-angle-65e8c8.md)
 - [CVE-2026-131031: خطای GPU در Chrome و خطر اجرای کد بیرون از سندباکس](critical/cve-2026-131031-gpu-chrome-a7422c.md)
+- [CVE-2026-131037؛ نقصی در Chromoting کروم که می‌تواند سندباکس را دور بزند](critical/cve-2026-131037-chromoting-345741.md)
 - [CVE-2026-131061: سرریز بافر در مؤلفه «Color» کروم اجازه اجرای کد بیرون از سندباکس می‌دهد](critical/cve-2026-131061-color-fe3904.md)
 - [آسیب‌پذیری بحرانی CVE-2026-131524 در وب‌سرور VPN سیسکو؛ اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-131524-vpn-3db0e7.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
