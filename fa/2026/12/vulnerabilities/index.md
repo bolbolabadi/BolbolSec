@@ -2619,6 +2619,7 @@
 - [خواندن دلخواه فایل در WPvivid Plugins Pro؛ تهدیدی واقعی برای حساب‌های کم‌اعتبار](informational/wpvivid-plugins-pro-9038c0.md)
 - [آسیب‌پذیری xdg-email و خطر پیوست پنهان در نشانی‌های mailto](informational/xdg-email-mailto-aacc36.md)
 - [نشت بافر zerocopy در درایور tun لینوکس: CVE-2026-143734 و قفل‌شدن دائمی vhost-net](informational/zerocopy-tun-cve-2026-143734-vhost-net-86e315.md)
+- [zlib در Root:Alpine:3.18 وصله شد؛ CVE-2026-85091 هنوز جزئیات فنی ندارد](informational/zlib-root-alpine-3-18-cve-2026-85091-c8bbb0.md)
 
 ## Critical
 
