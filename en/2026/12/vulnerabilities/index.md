@@ -2365,6 +2365,7 @@ Vulnerabilities
 - [Veeam Flaws Reached CISA KEV 13 Days After Independent Reporting, Weekly CVE Tally Shows](medium/veeam-flaws-reached-cisa-kev-13-days-after-independent-reporting-2e4af6.md)
 - [Windows 11 Update Boot Loops Linked to Legacy PxHlpa64.sys Driver](medium/windows-11-update-boot-loops-linked-to-legacy-pxhlpa64-sys-drive-7d1db5.md)
 - [Wireshark 5.0.1 Closes 17 Vulnerabilities, Including an Untrusted-Code Path and a Windows NTLM Credential Leak](medium/wireshark-5-0-1-closes-17-vulnerabilities-including-an-untrusted-88e97b.md)
+- [ZITADEL Login V2 Let Sessions Skip Required Password Changes (DHI-OB76-OWB6-ARR5-222A)](medium/zitadel-login-v2-let-sessions-skip-required-password-changes-dhi-f3642c.md)
 
 ## Low
 
