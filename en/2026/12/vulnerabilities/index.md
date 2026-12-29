@@ -2913,6 +2913,7 @@ Vulnerabilities
 - [CVE-2026-135525: Use-After-Free in WebRender Opens a Sandbox Escape Path in Firefox and Thunderbird](critical/cve-2026-135525-use-after-free-in-webrender-opens-a-sandbox-esca-1167d3.md)
 - [CVE-2026-135529: Sandbox Escape in Firefox and Thunderbird Text Rendering, Fixed in Firefox 161 and ESR 153.8](critical/cve-2026-135529-sandbox-escape-in-firefox-and-thunderbird-text-r-998205.md)
 - [CVE-2026-135530: Critical Sandbox Escape in Firefox and Thunderbird HTTP Stack Fixed Across Five Builds](critical/cve-2026-135530-critical-sandbox-escape-in-firefox-and-thunderbi-327a6e.md)
+- [CVE-2026-135547: Critical Sandbox Escape in Firefox and Thunderbird's DOM Networking Code](critical/cve-2026-135547-critical-sandbox-escape-in-firefox-and-thunderbi-69629e.md)
 - [CVE-2026-135571: Critical Sandbox Escape in Firefox and Thunderbird Traced to Panning and Zooming Use-After-Free](critical/cve-2026-135571-critical-sandbox-escape-in-firefox-and-thunderbi-1cb1a6.md)
 - [CVE-2026-135582: Use-After-Free in Firefox and Thunderbird HTTP Stack Enables Sandbox Escape](critical/cve-2026-135582-use-after-free-in-firefox-and-thunderbird-http-s-ada8c0.md)
 - [CVE-2026-135597: Use-After-Free in DOM Navigation Opens a Sandbox Escape in Firefox and Thunderbird](critical/cve-2026-135597-use-after-free-in-dom-navigation-opens-a-sandbox-b91eea.md)
