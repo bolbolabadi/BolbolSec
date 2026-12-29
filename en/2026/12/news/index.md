@@ -526,6 +526,7 @@ News
 - [OTS Redis Backend Breaks One-Time Secret Semantics Under Concurrent Reads](informational/ots-redis-backend-breaks-one-time-secret-semantics-under-concurr-5f1aa8.md)
 - [Ottawa's New Cyber Resilience Push: What Canada's AI-Attack Warning Actually Says — and What It Doesn't](informational/ottawa-s-new-cyber-resilience-push-what-canada-s-ai-attack-warni-5101de.md)
 - [Out-of-Bounds Write in hostapd's Multi-Link Association Path Tracked as CVE-2026-49929](informational/out-of-bounds-write-in-hostapd-s-multi-link-association-path-tra-97051a.md)
+- [Payday's Hidden Security Chain: What Four Payroll Security Chiefs Reveal About Accountability](informational/payday-s-hidden-security-chain-what-four-payroll-security-chiefs-1a0849.md)
 - [Port of Rotterdam Authority Confirms Employee Data Exposure After Cyberattack](informational/port-of-rotterdam-authority-confirms-employee-data-exposure-afte-cf81c9.md)
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Profiles, Not Advisories: What a Finnish CISO Roundup Does — and Doesn't — Tell Security Teams](informational/profiles-not-advisories-what-a-finnish-ciso-roundup-does-and-doe-c7d0a3.md)
