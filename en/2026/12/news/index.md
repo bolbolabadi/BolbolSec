@@ -492,6 +492,7 @@ News
 - [DPDK VDUSE Handler Vulnerable to Use-After-Unmap During IOTLB Invalidation](informational/dpdk-vduse-handler-vulnerable-to-use-after-unmap-during-iotlb-in-b0e15b.md)
 - [Eurostar Confirms Supplier Application Breach Exposed Passenger Booking Data Days Before Christmas](informational/eurostar-confirms-supplier-application-breach-exposed-passenger--12f207.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
+- [Exploited-Vulnerability Lists Doubled in 2026 — and WordPress Plugins Drove Most of It](informational/exploited-vulnerability-lists-doubled-in-2026-and-wordpress-plug-9c1a64.md)
 - [French Law Firm Darrois Villey Maillot Brochier Confirms Cyberattack After Anubis Claims Nearly a Terabyte of Stolen Data](informational/french-law-firm-darrois-villey-maillot-brochier-confirms-cyberat-fe4bf1.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
