@@ -2825,6 +2825,7 @@ Vulnerabilities
 - [CVE-2026-114881: Unauthenticated Oracle E-Business Suite Attachments Flaw Scores 9.1](critical/cve-2026-114881-unauthenticated-oracle-e-business-suite-attachme-b29c86.md)
 - [CVE-2026-114924: Unauthenticated Takeover Flaw in Oracle E-Business Suite Core Scores 9.8](critical/cve-2026-114924-unauthenticated-takeover-flaw-in-oracle-e-busine-05c363.md)
 - [CVE-2026-114925: Unauthenticated 9.8-Rated Flaw in Oracle E-Business Suite REST Services](critical/cve-2026-114925-unauthenticated-9-8-rated-flaw-in-oracle-e-busin-9bd7d4.md)
+- [CVE-2026-114952: Oracle MySQL and MySQL Cluster Hit by 9.1-Rated Unauthenticated Client Programs Flaw](critical/cve-2026-114952-oracle-mysql-and-mysql-cluster-hit-by-9-1-rated--9729a5.md)
 - [CVE-2026-115689: Apache Camel Authentication Bypass in `camel-netty-http`](critical/cve-2026-115689-apache-camel-authentication-bypass-in-camel-nett-6c9822.md)
 - [CVE-2026-116375: TLS 1.3 HelloRetryRequest Flaw Bypasses SNI-Based Client Authentication](critical/cve-2026-116375-tls-1-3-helloretryrequest-flaw-bypasses-sni-base-260556.md)
 - [CVE-2026-116625: Unauthenticated Remote Code Execution in WordPress LocateAndFilter](critical/cve-2026-116625-unauthenticated-remote-code-execution-in-wordpre-dd5d0a.md)
