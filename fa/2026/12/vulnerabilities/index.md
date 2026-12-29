@@ -2624,6 +2624,7 @@
 - [تزریق کد بحرانی در Adobe Experience Manager Forms؛ CVE-2026-119015 راه اجرای کد دلخواه را باز می‌کند](critical/adobe-experience-manager-forms-cve-2026-119015-cabce9.md)
 - [دو مسیر قدیمی برای تسلط بر پایگاه داده: ارتقای امتیازات در Apache CouchDB و اجرای کد در OrientDB](critical/apache-couchdb-orientdb-858532.md)
 - [دو مسیر بحرانی در Bahmni Core: نوشتن فایل از راه دور و تزریق SQL](critical/bahmni-core-sql-3fa1c3.md)
+- [سرریز عدد صحیح در Ceph هستهٔ لینوکس؛ CVE-2026-99304 و خواندن حافظهٔ هسته با یک پیام اسنپ‌شات](critical/ceph-cve-2026-99304-07bdc9.md)
 - [CVE-2017-17733؛ اجرای کد از راه دور در Maccms 8.x](critical/cve-2017-17733-maccms-8-x-613783.md)
 - [CVE-2017-9248: ابزار عمومی حمله، بازیابی کلید رمزنگاری Telerik را آسان‌تر کرده است](critical/cve-2017-9248-telerik-34cec8.md)
 - [CVE-2024-4058؛ اشتباه نوع در ANGLE و خطر خرابی heap در Google Chrome](critical/cve-2024-4058-angle-heap-google-chrome-64189d.md)
