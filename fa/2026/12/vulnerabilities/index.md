@@ -2704,6 +2704,7 @@
 - [CVE-2026-130098: آسیب‌پذیری بحرانی Visio با اجرای کد از راه دور](critical/cve-2026-130098-visio-eb0c5a.md)
 - [CVE-2026-130134؛ اجرای کد از راه دور در Microsoft Office Visio](critical/cve-2026-130134-microsoft-office-visio-b37c7f.md)
 - [CVE-2026-130196؛ سریال‌زدایی خطرناک در Microsoft Office SharePoint](critical/cve-2026-130196-microsoft-office-sharepoint-ea97fb.md)
+- [CVE-2026-130910: نقص مکانیزم حفاظتی در ANGLE کروم اندروید راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-130910-angle-a5a4aa.md)
 - [CVE-2026-131061: سرریز بافر در مؤلفه «Color» کروم اجازه اجرای کد بیرون از سندباکس می‌دهد](critical/cve-2026-131061-color-fe3904.md)
 - [آسیب‌پذیری بحرانی CVE-2026-131524 در وب‌سرور VPN سیسکو؛ اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-131524-vpn-3db0e7.md)
 - [CVE-2026-131664؛ سرریز بافر مبتنی بر heap در Microsoft Exchange Online](critical/cve-2026-131664-heap-microsoft-exchange-online-b264fe.md)
