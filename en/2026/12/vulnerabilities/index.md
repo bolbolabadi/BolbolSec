@@ -2345,6 +2345,7 @@ Vulnerabilities
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
 - [PaperCut Ships NG/MF 26.0.8 and 25.0.15 to Close a Seven-CVE Exploit Chain — Without Naming the CVEs](medium/papercut-ships-ng-mf-26-0-8-and-25-0-15-to-close-a-seven-cve-exp-0ccf1f.md)
 - [psqlODBC Diagnostic Logging weaknesses: local hard-link, FIFO, and home-path risks (CVE-2026-138404, CVE-2026-136513)](medium/psqlodbc-diagnostic-logging-weaknesses-local-hard-link-fifo-and--d89975.md)
+- [Public PS4 14.05 WebKit-to-Kernel Chain Ships Reliability Fixes — No CVE, No Vendor Advisory](medium/public-ps4-14-05-webkit-to-kernel-chain-ships-reliability-fixes--059910.md)
 - [Rclone B2 Backend Leaked Account Tokens Through Redirects Until 1.75.2](medium/rclone-b2-backend-leaked-account-tokens-through-redirects-until--f248b6.md)
 - [Reported 24-Year-Old Oracle Database Flaw (Oracle24Shell) Allegedly Enables Pre-Authentication Server Command Execution](medium/reported-24-year-old-oracle-database-flaw-oracle24shell-allegedl-aebb8b.md)
 - [Stored XSS Flaw Disclosed in GamiPress WordPress Plugin (CVE-2026-138521) — Upgrade to 8.2.0 to Mitigate](medium/stored-xss-flaw-disclosed-in-gamipress-wordpress-plugin-cve-2026-836e1a.md)
