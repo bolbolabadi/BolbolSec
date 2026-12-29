@@ -78,6 +78,7 @@
 - [افشای کلید API در لاگ‌های IBM Langflow OSS با CVE-2026-128879](medium/api-ibm-langflow-oss-cve-2026-128879-d2e10f.md)
 - [Ardian نفوذ به سامانه CRM را تأیید کرد؛ گروه WhiteArmor مدعی ۵۸۱ گیگابایت داده و ۱۰ میلیون دلار بیت‌کوین است](medium/ardian-crm-whitearmor-fe6e94.md)
 - [ARTEX و گسترش حمله‌های خودکار به بدهی فناوری سازمان‌ها](medium/artex-5bb7ef.md)
+- [عامل‌های هوش مصنوعی با چارچوب ARTEX به ۵۱ سازمان دولتی آمریکا حمله کردند](medium/artex-76fbac.md)
 - [نشت BreachForums: ۷۱۱٬۵۰۰ نشانی ایمیل، هش Argon2 و پیام‌های خصوصی در دست رقبا](medium/breachforums-argon2-78b473.md)
 - [آسیب‌پذیری CVE-2026-103652؛ تزریق LDAP در HAVELSAN Liman MYS پیش از نسخه 2.3.5 - 1132](medium/cve-2026-103652-ldap-havelsan-liman-mys-2-3-5-1132-effcb5.md)
 - [CVE-2026-106479؛ افزونه Splunk plugin به‌عنوان واسط غیرمقصود Splunk REST API](medium/cve-2026-106479-splunk-plugin-splunk-rest-api-0a482a.md)
