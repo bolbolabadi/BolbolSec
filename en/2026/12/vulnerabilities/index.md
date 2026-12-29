@@ -2349,6 +2349,7 @@ Vulnerabilities
 - [Linux Bluetooth SMP Flaw Allows Silent Secure Connections Downgrade to Legacy Just Works](medium/linux-bluetooth-smp-flaw-allows-silent-secure-connections-downgr-8fa175.md)
 - [MariaDB CVE-2026-86047: Improper Quoting Enables SQL Injection During Export and Restore](medium/mariadb-cve-2026-86047-improper-quoting-enables-sql-injection-du-6c7e79.md)
 - [MariaDB Service Account Misconfiguration Could Enable Local Privilege Escalation](medium/mariadb-service-account-misconfiguration-could-enable-local-priv-e93bd7.md)
+- [NuVo P200 Rooting Kit: When a USB Port Becomes a Permanent Backdoor](medium/nuvo-p200-rooting-kit-when-a-usb-port-becomes-a-permanent-backdo-026f01.md)
 - [Oracle VirtualBox 7.2.24 Lands as Security Maintenance Release — What Administrators Should Do Now](medium/oracle-virtualbox-7-2-24-lands-as-security-maintenance-release-w-778674.md)
 - [OTS Expire Override Lets Unread Secrets Persist Indefinitely](medium/ots-expire-override-lets-unread-secrets-persist-indefinitely-7bcb7e.md)
 - [PaperCut Ships NG/MF 26.0.8 and 25.0.15 to Close a Seven-CVE Exploit Chain — Without Naming the CVEs](medium/papercut-ships-ng-mf-26-0-8-and-25-0-15-to-close-a-seven-cve-exp-0ccf1f.md)
