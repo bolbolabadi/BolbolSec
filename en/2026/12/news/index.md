@@ -580,6 +580,7 @@ News
 - [Windows 11 Boot Failures Linked to Legacy Optical-Drive Driver](informational/windows-11-boot-failures-linked-to-legacy-optical-drive-driver-1c37c4.md)
 - [Windows 11 December 2026 Update Fails to Install with 0x800f081f — Microsoft Investigates](informational/windows-11-december-2026-update-fails-to-install-with-0x800f081f-2657d1.md)
 - [Xerox UK Printer QR Labels Repurposed After Legacy Arena Group Domain Expires](informational/xerox-uk-printer-qr-labels-repurposed-after-legacy-arena-group-d-17c603.md)
+- [Year in Review: 2026's Biggest-Breach Roundup Is a Trend Briefing, Not a Threat Feed](informational/year-in-review-2026-s-biggest-breach-roundup-is-a-trend-briefing-3927f2.md)
 - [Zscaler Expands Zero-Trust Platform to Cover AI Agents, Models, and Audio Threats](informational/zscaler-expands-zero-trust-platform-to-cover-ai-agents-models-an-fcbf90.md)
 
 ## Critical
