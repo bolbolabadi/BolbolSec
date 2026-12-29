@@ -509,6 +509,7 @@ News
 - [MetLife Confirms Data Exposure in Cyberattack on U.S. Group Benefits Portals](informational/metlife-confirms-data-exposure-in-cyberattack-on-u-s-group-benef-711fe6.md)
 - [Microsoft Azure Storage Outage Disrupts Workloads Across Multiple Regions](informational/microsoft-azure-storage-outage-disrupts-workloads-across-multipl-fa456d.md)
 - [Microsoft Copilot’s Outlook Contact Limits Highlight Consumer-Service Continuity Concerns](informational/microsoft-copilot-s-outlook-contact-limits-highlight-consumer-se-187954.md)
+- [MIMORI Ransomware Leak-Site Post Names Focus Partners — With a Verification Warning Attached](informational/mimori-ransomware-leak-site-post-names-focus-partners-with-a-ver-0e5c40.md)
 - [Misrouted Intelligence: A Song Dynasty Genealogy Essay Lands in the Vulnerability Pipeline](informational/misrouted-intelligence-a-song-dynasty-genealogy-essay-lands-in-t-29ceaf.md)
 - [MIXI Extends AI-Assisted Development from Mobile Game Testing to Physical Devices](informational/mixi-extends-ai-assisted-development-from-mobile-game-testing-to-34b013.md)
 - [MongoDB and Liquibase Secure Bring Governance to AI-Era Database Changes](informational/mongodb-and-liquibase-secure-bring-governance-to-ai-era-database-8d71b8.md)
