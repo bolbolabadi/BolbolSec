@@ -2224,6 +2224,7 @@
 - [چرخه بی‌پایان بوت ویندوز ۱۱ پس از به‌روزرسانی؛ بررسی درایور قدیمی PxHlpa64.sys](medium/pxhlpa64-sys-18104e.md)
 - [rclone و نشت توکن B2؛ وقتی یک redirect ساده، اعتبارنامه‌ات را لو می‌دهد](medium/rclone-b2-redirect-b9361d.md)
 - [افشای گذرواژه Redis در لاگ ممیزی Mattermost — بررسی CVE-2026-147478](medium/redis-mattermost-cve-2026-147478-a0e24d.md)
+- [تنزل بی‌صدای جفت‌شدن بلوتوث در هسته لینوکس: وقتی Secure Connections مخفیانه به Just Works قدیمی برمی‌گردد](medium/secure-connections-just-works-34f93f.md)
 - [تزریق SQL از راه دور در itsourcecode Stock Management System 1.0 — CVE-2026-140272](medium/sql-itsourcecode-stock-management-system-1-0-cve-2026-140272-91e00d.md)
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
 - [آسیب‌پذیری SSRF در ModStartCMS پیش از ۱۰.۲.۰؛ شناسه CVE-2026-142698](medium/ssrf-modstartcms-cve-2026-142698-f90ca1.md)
