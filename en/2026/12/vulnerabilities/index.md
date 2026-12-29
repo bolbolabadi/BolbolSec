@@ -2351,6 +2351,7 @@ Vulnerabilities
 - [Stored XSS in Hugo highlight functionality: CVE-2026-140394](medium/stored-xss-in-hugo-highlight-functionality-cve-2026-140394-f33133.md)
 - [Stored XSS in Spina CMS Navigation Items Enables Privilege Escalation (CVE-2026-147290)](medium/stored-xss-in-spina-cms-navigation-items-enables-privilege-escal-023cb8.md)
 - [Stored XSS in Unlimited Elements For Elementor Plugin (CVE-2026-138487): What Site Owners Need to Know](medium/stored-xss-in-unlimited-elements-for-elementor-plugin-cve-2026-1-47590e.md)
+- [Systancia Publishes Two CyberElements Records: Gate 8.9.1 and Cleanroom 4.6.1 Flaws Reported to Chain Into Root Code Execution](medium/systancia-publishes-two-cyberelements-records-gate-8-9-1-and-cle-e09144.md)
 - [Veeam Flaws Reached CISA KEV 13 Days After Independent Reporting, Weekly CVE Tally Shows](medium/veeam-flaws-reached-cisa-kev-13-days-after-independent-reporting-2e4af6.md)
 - [Windows 11 Update Boot Loops Linked to Legacy PxHlpa64.sys Driver](medium/windows-11-update-boot-loops-linked-to-legacy-pxhlpa64-sys-drive-7d1db5.md)
 - [Wireshark 5.0.1 Closes 17 Vulnerabilities, Including an Untrusted-Code Path and a Windows NTLM Credential Leak](medium/wireshark-5-0-1-closes-17-vulnerabilities-including-an-untrusted-88e97b.md)
