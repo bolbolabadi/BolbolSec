@@ -2329,6 +2329,7 @@
 - [CVE-2026-81222؛ ضعف اعتبارسنجی گواهی در Dell Secure Connect Gateway - Virtual Edition](low/cve-2026-81222-dell-secure-connect-gateway-virtual-edition-fa8a6a.md)
 - [CVE-2026-81229؛ افشای اطلاعات حساس در لاگ‌های Dell Secure Connect Gateway](low/cve-2026-81229-dell-secure-connect-gateway-64fa0b.md)
 - [CVE-2026-88713: آسیب‌پذیری SSRF در Vexa پیش از نسخه 0.12.27](low/cve-2026-88713-ssrf-vexa-0-12-27-97a081.md)
+- [سرریز بافر در درایور وای‌فای اینتل هسته لینوکس؛ نقصی بدون شناسه CVE که کلید ورودش فایل فریم‌ور است](low/cve-631d0d.md)
 - [افشای اطلاعات ویراستاران در dotCMS با CVE-2026-126096](low/dotcms-cve-2026-126096-09089d.md)
 - [سرریز بافر هیپ در ImageMagick؛ تحلیل CVE-2026-140359](low/imagemagick-cve-2026-140359-b2009b.md)
 - [کد اثبات مفهوم راه‌اندازی فعالیت در پس‌زمینه روی اندروید IVI؛ بدون CVE و بدون وصله امنیتی](low/ivi-cve-bd3484.md)
