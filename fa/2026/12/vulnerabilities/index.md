@@ -2851,6 +2851,7 @@
 - [CVE-2026-157312: سرریز عدد صحیح در spiceterm پروکسمکس، از کنسول ماشین مجازی تا root روی میزبان](critical/cve-2026-157312-spiceterm-root-e58ce1.md)
 - [CVE-2026-158251: تزریق فرمان در Proxmox VE دست مدیر SDN را به root روی همهٔ گره‌های خوشه می‌رس‌اند](critical/cve-2026-158251-proxmox-ve-sdn-root-103e28.md)
 - [CVE-2026-160619 در PaperCut NG و MF: واسازی داده نامطمئن که به اجرای کد از راه دور می‌رسد](critical/cve-2026-160619-papercut-ng-mf-756ac3.md)
+- [CVE-2026-160620 در PaperCut: حساب تازه‌ساخته با نام شبیه مدیر، سطح دسترسی مدیر می‌گیرد](critical/cve-2026-160620-papercut-e6ee57.md)
 - [CVE-2026-18543: آسیب‌پذیری بحرانی XSS ذخیره‌شده در ویجت داشبورد GoAnywhere MFT](critical/cve-2026-18543-xss-goanywhere-mft-f40e83.md)
 - [CVE-2026-18919؛ تزریق SQL در DSM و خطر خواندن و نوشتن فایل](critical/cve-2026-18919-sql-dsm-44ce65.md)
 - [CVE-2026-19214؛ تزریق SQL بحرانی در بسته Central Management System محصول DSM](critical/cve-2026-19214-sql-central-management-system-dsm-5f73ea.md)
