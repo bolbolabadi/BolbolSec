@@ -2854,6 +2854,7 @@ Vulnerabilities
 - [CVE-2026-120353: Critical Double-Rendering Flaw Enables Worker Command Execution in Apache Airflow Providers](critical/cve-2026-120353-critical-double-rendering-flaw-enables-worker-co-03e02d.md)
 - [CVE-2026-120665: OpenSSL ECH Client Certificate Validation Flaw Enables Server Impersonation](critical/cve-2026-120665-openssl-ech-client-certificate-validation-flaw-e-98ff70.md)
 - [CVE-2026-120779: Critical Code-Injection Flaw in Microsoft Visual Studio Code Rated 9.6](critical/cve-2026-120779-critical-code-injection-flaw-in-microsoft-visual-8b2c9b.md)
+- [CVE-2026-121278: Critical Path Traversal in Adobe Experience Manager Opens a Route to Arbitrary Code Execution (CVSS 9.9)](critical/cve-2026-121278-critical-path-traversal-in-adobe-experience-mana-9b6933.md)
 - [CVE-2026-121566: Gravity Forms WordPress Plugin RCE via copy_post_image — Critical Chain Exploitable by Unauthenticated Attackers](critical/cve-2026-121566-gravity-forms-wordpress-plugin-rce-via-copy-post-5f1846.md)
 - [CVE-2026-121827: Critical RCE in ManageEngine Applications Manager Management Socket (CVSS 9.8)](critical/cve-2026-121827-critical-rce-in-manageengine-applications-manage-08d2d2.md)
 - [CVE-2026-121835: Critical OS Command Injection in IBM AIX and VIOS Allows Remote Arbitrary Command Execution](critical/cve-2026-121835-critical-os-command-injection-in-ibm-aix-and-vio-7033f4.md)
