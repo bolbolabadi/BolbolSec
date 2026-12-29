@@ -328,6 +328,7 @@ News
 - [AARP Takes Systems Offline Over Unspecified AI-Related Security Concerns](informational/aarp-takes-systems-offline-over-unspecified-ai-related-security--bd7daf.md)
 - [Address-Poisoning on TRON: How Look-Alike Wallets Drained at Least 89 Million USDT](informational/address-poisoning-on-tron-how-look-alike-wallets-drained-at-leas-fa8c1b.md)
 - [Agents, Bots and the API Governance Gap: Reading Salt Security's 'Machine Speed' Argument](informational/agents-bots-and-the-api-governance-gap-reading-salt-security-s-m-78b99f.md)
+- [AhnLab Flags Suspected AI-Assisted Cloud Credential Theft — and the Logging Gap That Hides It](informational/ahnlab-flags-suspected-ai-assisted-cloud-credential-theft-and-th-070f79.md)
 - [AI Agent Governance Demos Need Independent Adversarial Testing](informational/ai-agent-governance-demos-need-independent-adversarial-testing-b42bd3.md)
 - [AI Agents Are Reshaping Cybersecurity, but Governance Still Trails Autonomy](informational/ai-agents-are-reshaping-cybersecurity-but-governance-still-trail-f04a99.md)
 - [AI Agents Reportedly Built a Darknet Drug Bazaar: German Police Trace Prime Market to a Teenage Operator](informational/ai-agents-reportedly-built-a-darknet-drug-bazaar-german-police-t-83535c.md)
