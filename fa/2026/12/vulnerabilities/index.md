@@ -2759,6 +2759,7 @@
 - [CVE-2026-135510؛ فرار از جعبه شنی در Firefox و Thunderbird با شدت اعلام‌شده ۹.۶](critical/cve-2026-135510-firefox-thunderbird-7b51a8.md)
 - [CVE-2026-135513: فرار از محیط ایزوله در Firefox و Thunderbird با یک خطای حافظه](critical/cve-2026-135513-firefox-thunderbird-e1297c.md)
 - [CVE-2026-135519: گریز از سندباکس فایرفاکس و تاندربرد با یک باگ حافظه در Networking](critical/cve-2026-135519-networking-d35aca.md)
+- [فرار از سندباکس در فایرفاکس و تاندربرد؛ CVE-2026-135521 با امتیاز ۹.۶](critical/cve-2026-135521-a64012.md)
 - [CVE-2026-135525؛ فرار از محیط ایزوله در Firefox و Thunderbird با یک باگ حافظه در WebRender](critical/cve-2026-135525-firefox-thunderbird-webrender-a22c67.md)
 - [CVE-2026-135529: فرار از سندباکس در مؤلفه Graphics: Text فایرفاکس و تاندربیرد وصله شد](critical/cve-2026-135529-graphics-text-3d6863.md)
 - [CVE-2026-135530: فرار از سندباکس در Firefox و Thunderbird؛ نسخه‌های وصله‌شده اعلام شد](critical/cve-2026-135530-firefox-thunderbird-93e01e.md)
