@@ -2227,6 +2227,7 @@
 - [آسیب‌پذیری تزریق SQL بدون احراز هویت در افزونه JoomMedia جوملا (CVE-2026-136358)](medium/sql-joommedia-cve-2026-136358-fd4dc9.md)
 - [آسیب‌پذیری SSRF در ModStartCMS پیش از ۱۰.۲.۰؛ شناسه CVE-2026-142698](medium/ssrf-modstartcms-cve-2026-142698-f90ca1.md)
 - [آسیب‌پذیری SSRF در pyLoad با شناسه CVE-2026-145664؛ پروب سرویس‌های داخلی از مسیر XDCC](medium/ssrf-pyload-cve-2026-145664-xdcc-dd9e6c.md)
+- [زنجیره دو آسیب‌پذیری در Systancia؛ از CyberElements Gate و Cleanroom تا ادعای اجرای کد با دسترسی root](medium/systancia-cyberelements-gate-cleanroom-root-3bb614.md)
 - [دور زدن کنترل دسترسی در افزونه TCA API تایپو۳ (CVE-2026-138237)](medium/tca-api-cve-2026-138237-ccf9a0.md)
 - [سرریز بافر در vgmstream: تحلیل CVE-2026-144894 و راهکار‌های کاهش ریسک](medium/vgmstream-cve-2026-144894-cd305e.md)
 - [نشست‌های مرده در WhatsUp Gold: آسیب‌پذیری CVE-2026-124056 و راز رمز‌های بازنشانی‌شده](medium/whatsup-gold-cve-2026-124056-84131f.md)
