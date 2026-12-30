@@ -461,6 +461,7 @@
 - [CVE-2026-86567؛ اشاره‌گر‌های ناسازگار vring در مسیر VDUSE کتابخانه DPDK](informational/cve-2026-86567-vring-vduse-dpdk-8a5e5d.md)
 - [CVE-2026-99867: نشت متادیتای فرآیند‌ها از مسیر رویداد‌های SMI در درایور amdkfd](informational/cve-2026-99867-smi-amdkfd-e65722.md)
 - [CVE-2026-99924؛ بررسی نگاشت نامعتبر RAM در هستهٔ Linux](informational/cve-2026-99924-ram-linux-71f98c.md)
+- [هوش مصنوعی سطح حمله را بزرگ می‌کند؛ ولی هنوز پای هیچ CVE در میان نیست](informational/cve-eaffb6.md)
 - [سی‌است جدید DeepSeek و ریسک انتشار مدل‌های open-weight](informational/deepseek-open-weight-ca9e57.md)
 - [آیا ترجمه زنده در شبکه Deutsche Telekom ریسک امنیتی دارد؟](informational/deutsche-telekom-7df42c.md)
 - [بررسی فنی dex: صفحهٔ معرفی ابزار، نه آسیب‌پذیری تأیید‌شده](informational/dex-194b6e.md)
