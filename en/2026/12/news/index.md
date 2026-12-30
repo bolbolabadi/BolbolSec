@@ -342,6 +342,7 @@ News
 - [AI-Assisted Intrusion Campaign Breaches ISP Linux Systems and Exposes Subscriber Records](informational/ai-assisted-intrusion-campaign-breaches-isp-linux-systems-and-ex-76da76.md)
 - [AI Frontier Models Press Post-Quantum Cryptography Into the Spotlight: What the CISA–NSA Warning Actually Changes](informational/ai-frontier-models-press-post-quantum-cryptography-into-the-spot-7849c8.md)
 - [AI Security Requires Business Questions, Not Technology Assumptions](informational/ai-security-requires-business-questions-not-technology-assumptio-1625f7.md)
+- [AI Security Testing Is Not a Binary: Why Automation and Human Attackers Both Belong in Scope](informational/ai-security-testing-is-not-a-binary-why-automation-and-human-att-bcff5f.md)
 - [AI Security Tooling Faces New Trust Boundaries: Prompt Injection, Autonomous Attackers, and MCP Testing Gaps](informational/ai-security-tooling-faces-new-trust-boundaries-prompt-injection--93b5a0.md)
 - [AI Slop, Vibe Coding, and the Vocabulary Problem: A 2027 Terminology Post That Isn't Threat Intelligence](informational/ai-slop-vibe-coding-and-the-vocabulary-problem-a-2027-terminolog-be8892.md)
 - [Alleged Murder-for-Hire Plot Tied to ShinyHunters Lands in Rotterdam Court — and It Is Not a Vulnerability Story](informational/alleged-murder-for-hire-plot-tied-to-shinyhunters-lands-in-rotte-f51a52.md)
