@@ -516,6 +516,7 @@ News
 - [HttpDoom Expands the Scale of HTTP Attack-Surface Discovery](informational/httpdoom-expands-the-scale-of-http-attack-surface-discovery-8fdf2d.md)
 - [Hugging Face and GitHub Reportedly Used to Seed More Than 5,000 Fake Game-Cheat Malware Lures](informational/hugging-face-and-github-reportedly-used-to-seed-more-than-5-000--063c86.md)
 - [ICO Tracks Record Year for Cyber-Driven Data Breaches as Q3 Sets a New High](informational/ico-tracks-record-year-for-cyber-driven-data-breaches-as-q3-sets-d969b8.md)
+- [Identity Intelligence Buyer's Guide, Not Breach Report: What an ITDR Vendor Roundup Actually Tells a SOC](informational/identity-intelligence-buyer-s-guide-not-breach-report-what-an-it-700f72.md)
 - [IEC 62443-3-3 Explained: How the Standard Converts OT Security Intent into System Requirements](informational/iec-62443-3-3-explained-how-the-standard-converts-ot-security-in-c022b1.md)
 - [India’s 2027 SIM-Binding Rule Targets Persistent Messaging-Account Abuse](informational/india-s-2027-sim-binding-rule-targets-persistent-messaging-accou-77cd62.md)
 - [Inside the 'Native' Pipeline: Nisos Documents U.S. Facilitators for DPRK IT-Worker Cells](informational/inside-the-native-pipeline-nisos-documents-u-s-facilitators-for--b4ec84.md)
