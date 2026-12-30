@@ -2865,6 +2865,7 @@ Vulnerabilities
 - [CVE-2026-118740: Microsoft Aspire Authorization Bypass Scored 9.1 Critical on a Sparse NVD Record](critical/cve-2026-118740-microsoft-aspire-authorization-bypass-scored-9-1-10e254.md)
 - [CVE-2026-119015: Adobe Experience Manager Forms Code Injection Flaw Scores 9.9 Critical](critical/cve-2026-119015-adobe-experience-manager-forms-code-injection-fl-9f1756.md)
 - [CVE-2026-119016: Adobe Experience Manager Forms Deserialization Flaw Turns a Low-Privilege Account into Remote Code Execution](critical/cve-2026-119016-adobe-experience-manager-forms-deserialization-f-a6ddc4.md)
+- [CVE-2026-119261: Skia Buffer Overflow in Google Chrome Delivers a Sandbox-Escape Primitive](critical/cve-2026-119261-skia-buffer-overflow-in-google-chrome-delivers-a-6cb00d.md)
 - [CVE-2026-119958: Unauthenticated Out-of-Bounds Write in Windows LDAP Scored 9.8 Critical](critical/cve-2026-119958-unauthenticated-out-of-bounds-write-in-windows-l-ba9b19.md)
 - [CVE-2026-119990: Unauthenticated Privilege Escalation Flaw in Microsoft Azure OpenAI Rated Critical (CVSS 9.8)](critical/cve-2026-119990-unauthenticated-privilege-escalation-flaw-in-mic-adaee5.md)
 - [CVE-2026-120002: Critical Authorization Flaw in Microsoft SharePoint Allows Network Privilege Escalation](critical/cve-2026-120002-critical-authorization-flaw-in-microsoft-sharepo-1f6dfa.md)
