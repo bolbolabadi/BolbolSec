@@ -3201,6 +3201,7 @@ Vulnerabilities
 - [CVE-2026-96096: Heap Overflow in Windows Media Player Carries a 9.8 Score on Windows 10 1607](critical/cve-2026-96096-heap-overflow-in-windows-media-player-carries-a-9-29ac4f.md)
 - [CVE-2026-96113: Unauthenticated RCE in Microsoft DNS Server Carries a 9.8 Score — and a Lot of Open Questions](critical/cve-2026-96113-unauthenticated-rce-in-microsoft-dns-server-carri-6196f3.md)
 - [CVE-2026-96157: Heap Overflow in Windows Media Foundation Carries a 9.8 Score and an Empty Remediation Column](critical/cve-2026-96157-heap-overflow-in-windows-media-foundation-carries-9d173f.md)
+- [CVE-2026-96219: Critical LSASS Out-of-Bounds Write in Windows 10 1809 Allows Remote Code Execution](critical/cve-2026-96219-critical-lsass-out-of-bounds-write-in-windows-10--a3fb84.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [CVE-2026-96252: Critical AD FS Signature Verification Flaw Enables Network Spoofing](critical/cve-2026-96252-critical-ad-fs-signature-verification-flaw-enable-770b6e.md)
 - [CVE-2026-96320: A 9.8-Scored Heap Overflow in Windows DHCP Server, Published With Almost No Supporting Detail](critical/cve-2026-96320-a-9-8-scored-heap-overflow-in-windows-dhcp-server-1c8a32.md)
