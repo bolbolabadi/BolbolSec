@@ -305,6 +305,7 @@
 - [CVE-2026-59439؛ کنترل‌نشدن اندازه آرایه JSON در Spring Cloud Function](low/cve-2026-59439-json-spring-cloud-function-c9260f.md)
 - [CVE-2026-88713: آسیب‌پذیری SSRF در Vexa پیش از نسخه 0.12.27](low/cve-2026-88713-ssrf-vexa-0-12-27-97a081.md)
 - [افشای اطلاعات ویراستاران در dotCMS با CVE-2026-126096](low/dotcms-cve-2026-126096-09089d.md)
+- [گوگل تأیید کرد: کد دو مدل Gemini 4 در حملهٔ کریسمس به سرقت رفت](low/gemini-4-0196cc.md)
 - [سرریز بافر هیپ در ImageMagick؛ تحلیل CVE-2026-140359](low/imagemagick-cve-2026-140359-b2009b.md)
 - [۹۷.۹ درصد یا شیر یا خط؟ آنچه هوش مصنوعی از گریه نوزاد می‌فهمد و آنچه نمی‌فهمد](low/item-d3cff5.md)
 - [آسیب‌پذیری MariaDB و خطر ارتقای امتیازات از مسیر parser نماها](low/mariadb-parser-56ea95.md)
