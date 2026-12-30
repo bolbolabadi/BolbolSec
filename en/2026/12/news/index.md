@@ -582,6 +582,7 @@ News
 - [The CISO’s Expanding Mandate: From Risk Management to Cyber Resilience](informational/the-ciso-s-expanding-mandate-from-risk-management-to-cyber-resil-9da084.md)
 - [The First 48 Hours After a Vulnerability Report: A SaaS Startup Playbook](informational/the-first-48-hours-after-a-vulnerability-report-a-saas-startup-p-4699fd.md)
 - [The Human Weight of Cybersecurity Leadership: What Senior CISOs Say About Pressure, Trust and Preparedness](informational/the-human-weight-of-cybersecurity-leadership-what-senior-cisos-s-b6d795.md)
+- [The Paradox of Prevention: What Y2K Still Teaches About the Post-Quantum Transition](informational/the-paradox-of-prevention-what-y2k-still-teaches-about-the-post--b04b43.md)
 - [Three Provinces, Three CISOs: What a Prairie Security Leadership Roll Call Does — and Doesn't — Tell Defenders](informational/three-provinces-three-cisos-what-a-prairie-security-leadership-r-b3caa7.md)
 - [Tool Sprawl Isn't a Shopping Problem: Snapsec's Argument That the Gaps Between Security Tools Are Where Findings Go to Die](informational/tool-sprawl-isn-t-a-shopping-problem-snapsec-s-argument-that-the-062f48.md)
 - [TP-Link Systems Rebrands as Arqorem: Vendor Identity Churn Without a Vulnerability](informational/tp-link-systems-rebrands-as-arqorem-vendor-identity-churn-withou-fa55dd.md)
