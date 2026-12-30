@@ -2861,6 +2861,7 @@ Vulnerabilities
 - [CVE-2026-116945: Critical Heap Overflow in Microsoft SQL Server 2017 Opens a Network Path to Code Execution](critical/cve-2026-116945-critical-heap-overflow-in-microsoft-sql-server-2-9ec8f9.md)
 - [CVE-2026-118158: Critical Use-After-Free Vulnerability in Microsoft Exchange Server](critical/cve-2026-118158-critical-use-after-free-vulnerability-in-microso-f35fa2.md)
 - [CVE-2026-118342: Use-After-Free in Chrome's Editing Component Puts Renderer Code Execution on the Table](critical/cve-2026-118342-use-after-free-in-chrome-s-editing-component-put-345131.md)
+- [CVE-2026-118355: Use-After-Free in Chrome's 'Command' Component Enables In-Sandbox Code Execution](critical/cve-2026-118355-use-after-free-in-chrome-s-command-component-ena-4a8029.md)
 - [CVE-2026-118740: Microsoft Aspire Authorization Bypass Scored 9.1 Critical on a Sparse NVD Record](critical/cve-2026-118740-microsoft-aspire-authorization-bypass-scored-9-1-10e254.md)
 - [CVE-2026-119015: Adobe Experience Manager Forms Code Injection Flaw Scores 9.9 Critical](critical/cve-2026-119015-adobe-experience-manager-forms-code-injection-fl-9f1756.md)
 - [CVE-2026-119016: Adobe Experience Manager Forms Deserialization Flaw Turns a Low-Privilege Account into Remote Code Execution](critical/cve-2026-119016-adobe-experience-manager-forms-deserialization-f-a6ddc4.md)
