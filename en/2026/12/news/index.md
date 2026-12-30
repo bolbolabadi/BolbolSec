@@ -342,6 +342,7 @@ News
 - [AI Slop, Vibe Coding, and the Vocabulary Problem: A 2027 Terminology Post That Isn't Threat Intelligence](informational/ai-slop-vibe-coding-and-the-vocabulary-problem-a-2027-terminolog-be8892.md)
 - [Alleged Murder-for-Hire Plot Tied to ShinyHunters Lands in Rotterdam Court — and It Is Not a Vulnerability Story](informational/alleged-murder-for-hire-plot-tied-to-shinyhunters-lands-in-rotte-f51a52.md)
 - [American Bar Association Turns Attention to AI-Driven Cyber Threats as Sector-Wide Concern Grows](informational/american-bar-association-turns-attention-to-ai-driven-cyber-thre-c6bc97.md)
+- [An Awards List Is Not Threat Intelligence: Reading the 2026 Network Edge Security Roundup](informational/an-awards-list-is-not-threat-intelligence-reading-the-2026-netwo-f52bb9.md)
 - [Anatomy of an Empty OSV Bulletin: CGA-JP76-HPQ9-73PG Offers No Vulnerability Signal](informational/anatomy-of-an-empty-osv-bulletin-cga-jp76-hpq9-73pg-offers-no-vu-a55974.md)
 - [Annual Favorites Highlight Consumer Goods, Not Security Risks](informational/annual-favorites-highlight-consumer-goods-not-security-risks-2443c2.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
