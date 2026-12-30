@@ -3195,6 +3195,7 @@ Vulnerabilities
 - [CVE-2026-96078: A 9.8 Heap Overflow in Microsoft Color Management, Mapped to Windows 10 1607](critical/cve-2026-96078-a-9-8-heap-overflow-in-microsoft-color-management-3269ae.md)
 - [CVE-2026-96157: Heap Overflow in Windows Media Foundation Carries a 9.8 Score and an Empty Remediation Column](critical/cve-2026-96157-heap-overflow-in-windows-media-foundation-carries-9d173f.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
+- [CVE-2026-96924: Unauthenticated Code Execution in Windows OLE Rated 9.8 — With Patch and Exploit Details Still Missing](critical/cve-2026-96924-unauthenticated-code-execution-in-windows-ole-rat-3e2e6f.md)
 - [CVE-2026-96934: Pre-Auth Use-After-Free in Windows DHCP Server Carries a 9.8 CVSS Score](critical/cve-2026-96934-pre-auth-use-after-free-in-windows-dhcp-server-ca-59d33e.md)
 - [CVE-2026-97016: Heap Overflow in Microsoft Outlook Opens Network Code Execution Path](critical/cve-2026-97016-heap-overflow-in-microsoft-outlook-opens-network--5c4267.md)
 - [CVE-2026-97749: Outlook Double Free Opens a Remote Code Execution Path](critical/cve-2026-97749-outlook-double-free-opens-a-remote-code-execution-3979d9.md)
