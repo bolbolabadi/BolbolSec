@@ -2669,6 +2669,7 @@
 - [CVE-2026-113473؛ تزریق SQL در اعتبارسنجی نشست WebSocket](critical/cve-2026-113473-sql-websocket-eba5b1.md)
 - [CVE-2026-113880؛ نوشتن دلخواه در هسته از راه سرور NFS در illumos](critical/cve-2026-113880-nfs-illumos-cedd91.md)
 - [CVE-2026-114146: نقص سطح‌بندی دسترسی در ASP.NET Core راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-114146-asp-net-core-e9475f.md)
+- [CVE-2026-114162: نقص سطح‌بندی دسترسی در Microsoft Graph راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-114162-microsoft-graph-7330aa.md)
 - [CVE-2026-114516؛ خواندن فایل‌های دلخواه در Etherpad بدون احراز هویت](critical/cve-2026-114516-etherpad-c9a0ce.md)
 - [CVE-2026-114748؛ نوشتن خارج از محدوده حافظه در محصولات Hitachi](critical/cve-2026-114748-hitachi-5127b7.md)
 - [CVE-2026-114819: حفرهٔ بحرانی در Oracle Text با نمرهٔ ۹.۹ — مهاجم با امتیاز کم وارد می‌شود](critical/cve-2026-114819-oracle-text-2b3d34.md)
