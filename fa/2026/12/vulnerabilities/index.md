@@ -3019,6 +3019,7 @@
 - [CVE-2026-95962؛ نقص استفاده پس از آزادسازی در VFP ویندوز ۱۰ نسخه ۱۸۰۹ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-95962-vfp-74b3b2.md)
 - [CVE-2026-96067؛ سرریز عدد صحیح در Microsoft Color Management ویندوز ۱۰ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-96067-microsoft-color-management-36e503.md)
 - [CVE-2026-96078؛ سرریز بافر در Microsoft Color Management ویندوز راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-96078-microsoft-color-management-2250f6.md)
+- [CVE-2026-96113: سرریز بافر در DNS ویندوز ۱۰ و خطر اجرای کد از راه دور](critical/cve-2026-96113-dns-4c6781.md)
 - [CVE-2026-96157: سرریز بافر در Windows Media Foundation و خطر اجرای کد از راه دور](critical/cve-2026-96157-windows-media-foundation-40f6d1.md)
 - [CVE-2026-96240؛ ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-96240-microsoft-identity-manager-0e83a4.md)
 - [CVE-2026-96252: جعل هویت در AD FS با بررسی نادرست امضای رمزنگاری](critical/cve-2026-96252-ad-fs-e82fa7.md)
