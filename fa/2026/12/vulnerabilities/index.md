@@ -2669,6 +2669,7 @@
 - [CVE-2026-109454: اسکریپت‌نویسی بین‌سایتی در Microsoft SharePoint Server با امتیاز ۹.۰ ولی بدون شواهد بهره‌برداری](critical/cve-2026-109454-microsoft-sharepoint-server-067742.md)
 - [CVE-2026-109467؛ نقص احراز هویت در Azure DevOps و خطر اجرای کد از راه دور](critical/cve-2026-109467-azure-devops-66c609.md)
 - [CVE-2026-109484: ارتقای امتیازات بدون احراز هویت در Azure App Service با امتیاز بحرانی ۱۰](critical/cve-2026-109484-azure-app-service-c641b2.md)
+- [CVE-2026-110063: ارتقای امتیازات از راه دور در VM Inspector مایکروسافت با CVSS 10](critical/cve-2026-110063-vm-inspector-cvss-10-299805.md)
 - [CVE-2026-110389 — سرریز بافر بحرانی در Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-hitachi-jp1-snmp-system-observer-bfed10.md)
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
 - [CVE-2026-112967: سرریز بافر در سرویس شبکه Xbox Live ویندوز ۱۰ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-112967-xbox-live-64e377.md)
