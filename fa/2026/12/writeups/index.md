@@ -36,6 +36,7 @@
 - [مهاجرت به رمزنگاری پساکوانتومی: از کشف دارایی تا گذار عملی](informational/item-24dd17.md)
 - [آزمون امنیتی هوش مصنوعی؛ چرا باید کنترل‌های اطراف مدل را بسنجیم، نه خود مدل را](informational/item-b72a04.md)
 - [از تولید متن تا اجرای فرمان: آنچه مقالهٔ Picus Security درباره آزمون امنیتی سرور‌های MCP نشان می‌دهد](informational/picus-security-mcp-75f8d2.md)
+- [میزبان اکسپلویت PS4 برای ۱۱ نسخه فریم‌ور: مرورگر کنسول، درِ ورود به هسته](informational/ps4-02dd2e.md)
 - [شایعه شکستن RSA-2048 واقعیت دارد؟ پژوهش Anthropic و اهمیت چابکی رمزنگاری](informational/rsa-2048-anthropic-fe43c4.md)
 - [رکورد جدید سایت sploitus درباره تزریق SQL؛ محتوای آموزشی است، نه تهدید عملیاتی](informational/sploitus-sql-324d5a.md)
 - [انتقال اطلاعات ورود WorkBuddy به DSH Go؛ ابزاری برای دور زدن حفاظت محلی](informational/workbuddy-dsh-go-41c14e.md)
