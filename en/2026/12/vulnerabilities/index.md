@@ -2830,6 +2830,7 @@ Vulnerabilities
 - [CVE-2026-109484: A CVSS 10 Special Element Injection in Azure App Service Enables Network Privilege Escalation](critical/cve-2026-109484-a-cvss-10-special-element-injection-in-azure-app-73d09e.md)
 - [CVE-2026-110389: Critical Stack-Based Buffer Overflow in Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-critical-stack-based-buffer-overflow-in-hitachi--f8086d.md)
 - [CVE-2026-111057: Unauthenticated Terminal Access in Mercury 3.0.0–3.2.3](critical/cve-2026-111057-unauthenticated-terminal-access-in-mercury-3-0-0-8b3185.md)
+- [CVE-2026-112967: Heap Overflow in Windows Xbox Live Networking Service Opens a Remote Code Execution Path](critical/cve-2026-112967-heap-overflow-in-windows-xbox-live-networking-se-d4ed54.md)
 - [CVE-2026-113473: Critical Pre-Authentication SQL Injection Exposes Device Control Interfaces](critical/cve-2026-113473-critical-pre-authentication-sql-injection-expose-f99d67.md)
 - [CVE-2026-113880: Critical Pre-Authentication Kernel Write Flaw in illumos NFS](critical/cve-2026-113880-critical-pre-authentication-kernel-write-flaw-in-786d23.md)
 - [CVE-2026-114146: Incorrect Authorization in Microsoft ASP.NET Core Opens a Post-Authentication Privilege Boundary](critical/cve-2026-114146-incorrect-authorization-in-microsoft-asp-net-cor-51d23b.md)
