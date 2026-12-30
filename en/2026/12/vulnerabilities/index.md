@@ -2863,6 +2863,7 @@ Vulnerabilities
 - [CVE-2026-118332: Chrome Compositing Use-After-Free Is a Sandbox Escape, Not a Standalone RCE](critical/cve-2026-118332-chrome-compositing-use-after-free-is-a-sandbox-e-94777c.md)
 - [CVE-2026-118333: Buffer Overflow in Chrome's Video Component Enables In-Sandbox Code Execution](critical/cve-2026-118333-buffer-overflow-in-chrome-s-video-component-enab-1ebd73.md)
 - [CVE-2026-118337: Use-After-Free in Google Chrome Forms Enables In-Sandbox Code Execution](critical/cve-2026-118337-use-after-free-in-google-chrome-forms-enables-in-b76280.md)
+- [CVE-2026-118340: Integer Overflow in Chrome's Skia Engine Opens a Path to Cross-Origin Data Theft](critical/cve-2026-118340-integer-overflow-in-chrome-s-skia-engine-opens-a-3ad9d7.md)
 - [CVE-2026-118342: Use-After-Free in Chrome's Editing Component Puts Renderer Code Execution on the Table](critical/cve-2026-118342-use-after-free-in-chrome-s-editing-component-put-345131.md)
 - [CVE-2026-118355: Use-After-Free in Chrome's 'Command' Component Enables In-Sandbox Code Execution](critical/cve-2026-118355-use-after-free-in-chrome-s-command-component-ena-4a8029.md)
 - [CVE-2026-118740: Microsoft Aspire Authorization Bypass Scored 9.1 Critical on a Sparse NVD Record](critical/cve-2026-118740-microsoft-aspire-authorization-bypass-scored-9-1-10e254.md)
