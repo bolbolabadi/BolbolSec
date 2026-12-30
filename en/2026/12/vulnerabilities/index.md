@@ -3184,6 +3184,7 @@ Vulnerabilities
 - [CVE-2026-85844: Unauthenticated Kerberos Authentication Bypass in Windows 10 1607 Carries a CVSS Score of 9.8](critical/cve-2026-85844-unauthenticated-kerberos-authentication-bypass-in-74d0a2.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
 - [CVE-2026-88156: Critical Outlook Stack Overflow Enables Remote Code Execution](critical/cve-2026-88156-critical-outlook-stack-overflow-enables-remote-co-8bf5be.md)
+- [CVE-2026-88178: Critical Use-After-Free in Microsoft PowerPoint Code Execution](critical/cve-2026-88178-critical-use-after-free-in-microsoft-powerpoint-c-322733.md)
 - [CVE-2026-88218: Windows DNS Double Free Opens Unauthenticated RCE Path](critical/cve-2026-88218-windows-dns-double-free-opens-unauthenticated-rce-2b5ed0.md)
 - [CVE-2026-88234: Critical Windows Server 2016 iSCSI RCE With Sparse Public Detail](critical/cve-2026-88234-critical-windows-server-2016-iscsi-rce-with-spars-03a26f.md)
 - [CVE-2026-88243: Windows DHCP Server Out-of-Bounds Read Carries a Network Code-Execution Claim](critical/cve-2026-88243-windows-dhcp-server-out-of-bounds-read-carries-a--282a04.md)
