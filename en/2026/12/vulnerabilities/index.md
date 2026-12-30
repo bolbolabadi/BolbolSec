@@ -2839,6 +2839,7 @@ Vulnerabilities
 - [CVE-2026-109467: Improper Authentication in Azure DevOps Charts a Network Path to Code Execution](critical/cve-2026-109467-improper-authentication-in-azure-devops-charts-a-36bd62.md)
 - [CVE-2026-109484: A CVSS 10 Special Element Injection in Azure App Service Enables Network Privilege Escalation](critical/cve-2026-109484-a-cvss-10-special-element-injection-in-azure-app-73d09e.md)
 - [CVE-2026-110063: A CVSS 10.0 Link-Following Defect in Azure VM Inspector Opens a Network Path to Privilege Escalation](critical/cve-2026-110063-a-cvss-10-0-link-following-defect-in-azure-vm-in-7c57c9.md)
+- [CVE-2026-110136: Use-After-Free in Chrome's PDF Component Enables Sandbox-Escaping Code Execution](critical/cve-2026-110136-use-after-free-in-chrome-s-pdf-component-enables-b18e54.md)
 - [CVE-2026-110142: Chrome FileSystem Use-After-Free and the Unresolved Sandbox-Impact Claim](critical/cve-2026-110142-chrome-filesystem-use-after-free-and-the-unresol-6c932e.md)
 - [CVE-2026-110149: Chrome Use-After-Free in the Browser Process Puts Code Execution Beyond the Sandbox](critical/cve-2026-110149-chrome-use-after-free-in-the-browser-process-put-140f88.md)
 - [CVE-2026-110152: Critical ANGLE Buffer Overflow in Chrome for Android Opens a Path Beyond the Sandbox](critical/cve-2026-110152-critical-angle-buffer-overflow-in-chrome-for-and-d5d033.md)
