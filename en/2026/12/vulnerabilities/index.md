@@ -2832,6 +2832,7 @@ Vulnerabilities
 - [CVE-2026-109454: Authenticated Cross-Site Scripting in Microsoft SharePoint Server Carries a CVSS 9 and a Critical Rating](critical/cve-2026-109454-authenticated-cross-site-scripting-in-microsoft--33f2fe.md)
 - [CVE-2026-109467: Improper Authentication in Azure DevOps Charts a Network Path to Code Execution](critical/cve-2026-109467-improper-authentication-in-azure-devops-charts-a-36bd62.md)
 - [CVE-2026-109484: A CVSS 10 Special Element Injection in Azure App Service Enables Network Privilege Escalation](critical/cve-2026-109484-a-cvss-10-special-element-injection-in-azure-app-73d09e.md)
+- [CVE-2026-110063: A CVSS 10.0 Link-Following Defect in Azure VM Inspector Opens a Network Path to Privilege Escalation](critical/cve-2026-110063-a-cvss-10-0-link-following-defect-in-azure-vm-in-7c57c9.md)
 - [CVE-2026-110389: Critical Stack-Based Buffer Overflow in Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-critical-stack-based-buffer-overflow-in-hitachi--f8086d.md)
 - [CVE-2026-111057: Unauthenticated Terminal Access in Mercury 3.0.0–3.2.3](critical/cve-2026-111057-unauthenticated-terminal-access-in-mercury-3-0-0-8b3185.md)
 - [CVE-2026-112967: Heap Overflow in Windows Xbox Live Networking Service Opens a Remote Code Execution Path](critical/cve-2026-112967-heap-overflow-in-windows-xbox-live-networking-se-d4ed54.md)
