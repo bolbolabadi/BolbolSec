@@ -311,6 +311,7 @@
 - [۹۷.۹ درصد یا شیر یا خط؟ آنچه هوش مصنوعی از گریه نوزاد می‌فهمد و آنچه نمی‌فهمد](low/item-d3cff5.md)
 - [آسیب‌پذیری MariaDB و خطر ارتقای امتیازات از مسیر parser نماها](low/mariadb-parser-56ea95.md)
 - [خواندن خارج از محدوده در درایور prodikeys هسته لینوکس — CVE-2026-139809](low/prodikeys-cve-2026-139809-f21233.md)
+- [Umber Finch؛ کدی که در Claude Desktop بی‌صدا اثر انگشت دستگاه را برمی‌داشت](low/umber-finch-claude-desktop-fdebb0.md)
 - [در پشتی VShell روی دستگاه‌های لبه Tenda و DCN؛ ادعایی که هنوز تأیید نشده](low/vshell-tenda-dcn-6f224a.md)
 
 ## اطلاع‌رسانی
