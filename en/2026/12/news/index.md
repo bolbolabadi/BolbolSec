@@ -320,6 +320,7 @@ News
 - [MetLife Discloses Security Event Affecting U.S. Group Benefits Portals](low/metlife-discloses-security-event-affecting-u-s-group-benefits-po-dbf44d.md)
 - [Nexi Confirms Breach: Card Data and CVVs Stolen Across Roughly 42,000 Transactions](low/nexi-confirms-breach-card-data-and-cvvs-stolen-across-roughly-42-1d872e.md)
 - [Sweden’s ChatGPT and Claude Block Targets Shadow AI, Not the Models](low/sweden-s-chatgpt-and-claude-block-targets-shadow-ai-not-the-mode-e6bd6f.md)
+- [Umber Finch: The Undisclosed Device Fingerprinting Module Inside Claude Desktop](low/umber-finch-the-undisclosed-device-fingerprinting-module-inside--6547f1.md)
 - [Umber Finch Unplugged: Anthropic Pulls an Undocumented System Scanner From Claude Desktop](low/umber-finch-unplugged-anthropic-pulls-an-undocumented-system-sca-53e4b5.md)
 
 ## Informational
