@@ -227,6 +227,7 @@ News
 - [Eurostar Confirms Supplier Application Breach, With Passenger Booking Data Potentially Exposed](medium/eurostar-confirms-supplier-application-breach-with-passenger-boo-92827e.md)
 - [Exposed AI Coding Agents Used to Hijack Sessions and Harvest Credentials](medium/exposed-ai-coding-agents-used-to-hijack-sessions-and-harvest-cre-d429eb.md)
 - [Exposed ARTEX Deployment Reveals Criminal AI Attack Platform Targeting Gift Cards and LLM Access](medium/exposed-artex-deployment-reveals-criminal-ai-attack-platform-tar-c627cb.md)
+- [Google Confirms Break-In at Gemini 4 Testing Environment, Model Code Copied](medium/google-confirms-break-in-at-gemini-4-testing-environment-model-c-ff0a9f.md)
 - [Inside the Predator Pipeline: How a US Cybersecurity Firm Allegedly Fed Zero-Day Exploits to Intellexa's Spyware](medium/inside-the-predator-pipeline-how-a-us-cybersecurity-firm-alleged-9d16b3.md)
 - [Japan's Mynaportal Attack: Two Linked Application Systems Suspended After Unauthorized Access, Roughly 300,000 People Potentially Affected](medium/japan-s-mynaportal-attack-two-linked-application-systems-suspend-65ca84.md)
 - [KFC Japan Reviews Data on Up to 17.45 Million App Members After Intrusion Into a Vendor's Cloud Analytics Service](medium/kfc-japan-reviews-data-on-up-to-17-45-million-app-members-after--99061b.md)
