@@ -564,6 +564,7 @@
 - [برچسب‌های QR چاپگر Xerox در بریتانیا به دامنه‌ای خارج از کنترل Xerox می‌رسند](informational/qr-xerox-xerox-7f0a57.md)
 - [در پشتی تازه Rekoobe روی لینوکس؛ وقتی SELinux هم ابزار پنهان‌کاری می‌شود](informational/rekoobe-selinux-9aeb9c.md)
 - [زنجیره اکسپلویت Relapse برای PlayStation 5؛ از خرابی حافظه WebKit تا کنترل هسته](informational/relapse-playstation-5-webkit-877bae.md)
+- [ادعای قربانی RHYSIDA برای Greater Miami Convention & Visitors Bureau؛ فهرستی که خودش هشدار می‌دهد](informational/rhysida-greater-miami-convention-visitors-bureau-f0bc5f.md)
 - [Romacs و آینده ویرایشگر‌های هوشمند؛ عملکرد بالا با سطح حمله‌ای قابل‌توجه](informational/romacs-871b27.md)
 - [کلاستر «ronin» در فهرست اکسپلویت‌ها: معرفی یک جعبه‌ابزار امنیتی، نه گزارش یک آسیب‌پذیری](informational/ronin-fc0d92.md)
 - [شایعه شکست RSA-2048؛ پژوهش نظری Anthropic و ریسک ارتباطات امنیتی](informational/rsa-2048-anthropic-180d73.md)
