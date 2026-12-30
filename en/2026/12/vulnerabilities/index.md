@@ -2769,6 +2769,7 @@ Vulnerabilities
 - [Form.io 2FA Bypass via Password Reset JWT Token Reuse](informational/form-io-2fa-bypass-via-password-reset-jwt-token-reuse-18bf07.md)
 - [GHSA-32J8-75H9-978F: Feed Record With No Linked Vulnerability — What the Entry Does and Does Not Say](informational/ghsa-32j8-75h9-978f-feed-record-with-no-linked-vulnerability-wha-fb145b.md)
 - [GHSA-49PP-H3PG-V763 Appears in Chainguard and Wolfi Package Trackers With No Linked Vulnerability Record](informational/ghsa-49pp-h3pg-v763-appears-in-chainguard-and-wolfi-package-trac-cf8604.md)
+- [GHSA-FJHJ-HVGG-J937 Surfaces in Chainguard and Wolfi Feeds With No Advisory Body: An Identifier Without Substance](informational/ghsa-fjhj-hvgg-j937-surfaces-in-chainguard-and-wolfi-feeds-with--b72447.md)
 - [GHSA-RG63-G45R-JC58: Metadata-Only Advisory Entry Provides No Actionable Vulnerability Details](informational/ghsa-rg63-g45r-jc58-metadata-only-advisory-entry-provides-no-act-1bbf97.md)
 - [GHSA-RGGM-JJMC-3394: A Wolfi kyverno Advisory Record That Arrives Without an Advisory](informational/ghsa-rggm-jjmc-3394-a-wolfi-kyverno-advisory-record-that-arrives-bd7733.md)
 - [GHSA-VP89-2QRG-8FWC: Limited Evidence Limits GitLab Risk Assessment](informational/ghsa-vp89-2qrg-8fwc-limited-evidence-limits-gitlab-risk-assessme-17c261.md)
