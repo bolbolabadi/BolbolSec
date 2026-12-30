@@ -2346,6 +2346,7 @@ Vulnerabilities
 - [EUVD-2026-157574: Stored XSS in FunnelKit Payment Gateway for Stripe WooCommerce Plugin via `errormessage` Parameter](medium/euvd-2026-157574-stored-xss-in-funnelkit-payment-gateway-for-str-7c8cc7.md)
 - [EUVD-2026-157576: Stored XSS Exploitable Through GPTranslate REST Endpoint](medium/euvd-2026-157576-stored-xss-exploitable-through-gptranslate-rest-f6d54e.md)
 - [EUVD-2026-157578: Authorization Bypass in FunnelKit Plugin Exposes WordPress WooCommerce Opt-In Contact Data](medium/euvd-2026-157578-authorization-bypass-in-funnelkit-plugin-expose-7c3fe2.md)
+- [GhostLock Port Turns the iQOO Z1 Into a uid=0 Shell — No CVE, No Patch, Locked Bootloader Intact](medium/ghostlock-port-turns-the-iqoo-z1-into-a-uid-0-shell-no-cve-no-pa-19d29c.md)
 - [Google’s 2027 Chrome Trust Change: Sites Using P-256 Intermediate Certificates Need to Prepare](medium/google-s-2027-chrome-trust-change-sites-using-p-256-intermediate-a836f7.md)
 - [Jenkins Git client Plugin exposes repository credentials during Git LFS pulls — CVE-2026-148491](medium/jenkins-git-client-plugin-exposes-repository-credentials-during--b9485e.md)
 - [Linux Bluetooth SMP Flaw Allows Silent Secure Connections Downgrade to Legacy Just Works](medium/linux-bluetooth-smp-flaw-allows-silent-secure-connections-downgr-8fa175.md)
