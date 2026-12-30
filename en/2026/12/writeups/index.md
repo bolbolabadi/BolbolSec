@@ -12,6 +12,7 @@ Write-ups
 
 - [AI-Assisted Exploitation Reshapes the Economics of Known-Vulnerability Attacks](medium/ai-assisted-exploitation-reshapes-the-economics-of-known-vulnera-f42194.md)
 - [Autonomous Offensive Frameworks Are Accelerating the Attack Lifecycle](medium/autonomous-offensive-frameworks-are-accelerating-the-attack-life-0c96d0.md)
+- [Chaining Two Flaws to Own a Starlink Dish: TU Wien’s $100,000 SpaceX Bounty](medium/chaining-two-flaws-to-own-a-starlink-dish-tu-wien-s-100-000-spac-a1a0bd.md)
 
 ## Low
 
