@@ -2664,6 +2664,7 @@
 - [CVE-2026-108044: آسیب‌پذیری بحرانی در سرویس مسیریابی کلاینت VPN که جدول مسیر ویندوز را هدف می‌گیرد](critical/cve-2026-108044-vpn-b66d09.md)
 - [آسیب‌پذیری CVE-2026-108122 در FreeIPA؛ وقتی NT hash صفر، در را به روی مهاجم باز می‌کند](critical/cve-2026-108122-freeipa-nt-hash-518776.md)
 - [CVE-2026-108183: آسیب‌پذیری بحرانی در IBM i با اجرای فرمان دلخواه از راه دور](critical/cve-2026-108183-ibm-i-ab2e10.md)
+- [CVE-2026-109454: اسکریپت‌نویسی بین‌سایتی در Microsoft SharePoint Server با امتیاز ۹.۰ ولی بدون شواهد بهره‌برداری](critical/cve-2026-109454-microsoft-sharepoint-server-067742.md)
 - [CVE-2026-109484: ارتقای امتیازات بدون احراز هویت در Azure App Service با امتیاز بحرانی ۱۰](critical/cve-2026-109484-azure-app-service-c641b2.md)
 - [CVE-2026-110389 — سرریز بافر بحرانی در Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-hitachi-jp1-snmp-system-observer-bfed10.md)
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
