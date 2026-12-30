@@ -3006,6 +3006,7 @@
 - [CVE-2026-83938؛ نبود احراز هویت در Azure Kubernetes Configuration Service و خطر ارتقای امتیازات](critical/cve-2026-83938-azure-kubernetes-configuration-service-e19816.md)
 - [CVE-2026-84981؛ اجرای کد از راه دور با سطح root در HestiaCP](critical/cve-2026-84981-root-hestiacp-5e8e8c.md)
 - [CVE-2026-85844؛ دور زدن احراز هویت در Kerberos ویندوز و ارتقای امتیازات از راه شبکه](critical/cve-2026-85844-kerberos-1cbb63.md)
+- [CVE-2026-85928: سرریز بافر در درایور مدیریت حجم ویندوز ۱۰ — اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-85928-ab77c5.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
 - [CVE-2026-88092: قاچاق درخواست HTTP در ASP.NET Core 11.0 با امتیاز ۹٫۴](critical/cve-2026-88092-http-asp-net-core-11-0-c00004.md)
 - [CVE-2026-88102 — اجرای کد از راه دور بدون احراز هویت در Windows Failover Cluster](critical/cve-2026-88102-windows-failover-cluster-2cc989.md)
