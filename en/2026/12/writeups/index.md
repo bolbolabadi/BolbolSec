@@ -15,6 +15,7 @@ Write-ups
 
 ## Informational
 
+- [A Reflected XSS on an ibm[.]com Domain: Reading the Signal Inside a Metadata-Only HackerOne Disclosure](informational/a-reflected-xss-on-an-ibm-com-domain-reading-the-signal-inside-a-57e2ed.md)
 - [ABC University Enrollment POC: Architecture Review, Not a Confirmed Exploit](informational/abc-university-enrollment-poc-architecture-review-not-a-confirme-fe084f.md)
 - [AI Red Teaming and Penetration Testing: Two Tests for Two Different Failure Modes](informational/ai-red-teaming-and-penetration-testing-two-tests-for-two-differe-59117d.md)
 - [Anthropic's AI-Assisted Quantum Cryptanalysis: Theoretical Result, No Practical Threat to ML-KEM and ML-DSA](informational/anthropic-s-ai-assisted-quantum-cryptanalysis-theoretical-result-c50f6f.md)
