@@ -17,6 +17,7 @@
 
 - [پروژه دانشگاهی ABC University؛ اشتباه‌گیری Proof of Concept با اکسپلویت](informational/abc-university-proof-of-concept-9cc0b2.md)
 - [شبیهسازی ۱۵ مهاجم ایرانی؛ AttackIQ پوشش دفاعی سازمان‌ها را گسترش می‌دهد](informational/attackiq-3c485f.md)
+- [یک صفحه مخرب، یک حساب Basecamp؛ گزارشی که فعلاً فقط تیترش را می‌دانیم](informational/basecamp-9290bd.md)
 - [پژوهش Colosseum: مدل‌های هوش مصنوعی در کشف آسیب‌پذیری دقیق‌اند، اما کم‌پوشش](informational/colosseum-80984b.md)
 - [ابزار کشف، برنامه نیست: مرز CTEM با ASM و EASM و CAASM کجاست؟](informational/ctem-asm-easm-caasm-6fda6b.md)
 - [از مدیریت آسیب‌پذیری تا CTEM: مسیر واقعی کاهش ریسک در سازمان](informational/ctem-f3bc48.md)
