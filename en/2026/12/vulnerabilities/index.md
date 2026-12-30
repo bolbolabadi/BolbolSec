@@ -2833,6 +2833,7 @@ Vulnerabilities
 - [CVE-2026-113473: Critical Pre-Authentication SQL Injection Exposes Device Control Interfaces](critical/cve-2026-113473-critical-pre-authentication-sql-injection-expose-f99d67.md)
 - [CVE-2026-113880: Critical Pre-Authentication Kernel Write Flaw in illumos NFS](critical/cve-2026-113880-critical-pre-authentication-kernel-write-flaw-in-786d23.md)
 - [CVE-2026-114146: Incorrect Authorization in Microsoft ASP.NET Core Opens a Post-Authentication Privilege Boundary](critical/cve-2026-114146-incorrect-authorization-in-microsoft-asp-net-cor-51d23b.md)
+- [CVE-2026-114162: Incorrect Authorization in Microsoft Graph Exposes a Cloud-Wide Privilege Escalation Path](critical/cve-2026-114162-incorrect-authorization-in-microsoft-graph-expos-20807c.md)
 - [CVE-2026-114516: Etherpad Path Traversal Enables Unauthenticated Arbitrary File Read Below Version 2.3.0](critical/cve-2026-114516-etherpad-path-traversal-enables-unauthenticated--3463d8.md)
 - [CVE-2026-114748: Critical Out-of-Bounds Write Flaw Hits Hitachi Advanced Database and Data Binder](critical/cve-2026-114748-critical-out-of-bounds-write-flaw-hits-hitachi-a-9ee718.md)
 - [CVE-2026-114819: Critical Oracle Text Flaw in Oracle Database Server Scores 9.9](critical/cve-2026-114819-critical-oracle-text-flaw-in-oracle-database-ser-6ad3de.md)
