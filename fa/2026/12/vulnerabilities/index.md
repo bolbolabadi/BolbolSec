@@ -3017,6 +3017,7 @@
 - [CVE-2026-96157: سرریز بافر در Windows Media Foundation و خطر اجرای کد از راه دور](critical/cve-2026-96157-windows-media-foundation-40f6d1.md)
 - [CVE-2026-96240؛ ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-96240-microsoft-identity-manager-0e83a4.md)
 - [CVE-2026-97785: نقص احراز هویت در Microsoft Entra Application Proxy](critical/cve-2026-97785-microsoft-entra-application-proxy-9ca7f2.md)
+- [CVE-2026-97805: آسیب‌پذیری درایور مدیریت پارتیشن ویندوز ۱۰؛ پتانسیل بحرانی، شواهد محدود](critical/cve-2026-97805-dad84b.md)
 - [CVE-2026-97815: سرریز بافر در Windows Error Reporting راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-97815-windows-error-reporting-42926a.md)
 - [CVE-2026-97816: خطای حافظه در OpenSSH ویندوز، راهی برای اجرای کد از راه دور](critical/cve-2026-97816-openssh-650a92.md)
 - [CVE-2026-99306: نقشه جعلی مانیتور Ceph هسته لینوکس را به خواندن خارج از محدوده می‌کش‌اند](critical/cve-2026-99306-ceph-e4a349.md)
