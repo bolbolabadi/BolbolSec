@@ -3194,6 +3194,7 @@ Vulnerabilities
 - [CVE-2026-96157: Heap Overflow in Windows Media Foundation Carries a 9.8 Score and an Empty Remediation Column](critical/cve-2026-96157-heap-overflow-in-windows-media-foundation-carries-9d173f.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [CVE-2026-97785: A CVSS 10.0 Authentication Bypass Lands on Microsoft Entra Application Proxy](critical/cve-2026-97785-a-cvss-10-0-authentication-bypass-lands-on-micros-1535cf.md)
+- [CVE-2026-97814: Critical Heap Overflow in Windows Text Shaping Scored 9.8 for Network Code Execution](critical/cve-2026-97814-critical-heap-overflow-in-windows-text-shaping-sc-3196dd.md)
 - [CVE-2026-99304: Integer Overflow in Linux Kernel Ceph Snap Trace Parsing Turns a Bounds Check Into an Out-of-Bounds Read](critical/cve-2026-99304-integer-overflow-in-linux-kernel-ceph-snap-trace--72412e.md)
 - [CVE-2026-99306: Linux Kernel Ceph Client Trusts an Unbounded MDS Rank Count in Monitor-Supplied mdsmaps](critical/cve-2026-99306-linux-kernel-ceph-client-trusts-an-unbounded-mds--dae51c.md)
 - [CVE-2026-99310: Race-Driven Use-After-Free in Linux nfsd Exposes NFSv4 Servers](critical/cve-2026-99310-race-driven-use-after-free-in-linux-nfsd-exposes--ba1194.md)
