@@ -3199,6 +3199,7 @@ Vulnerabilities
 - [CVE-2026-96067: Integer Overflow in Microsoft Color Management Puts Windows 10 1607 in the Remote Code Execution Frame](critical/cve-2026-96067-integer-overflow-in-microsoft-color-management-pu-18d91e.md)
 - [CVE-2026-96078: A 9.8 Heap Overflow in Microsoft Color Management, Mapped to Windows 10 1607](critical/cve-2026-96078-a-9-8-heap-overflow-in-microsoft-color-management-3269ae.md)
 - [CVE-2026-96096: Heap Overflow in Windows Media Player Carries a 9.8 Score on Windows 10 1607](critical/cve-2026-96096-heap-overflow-in-windows-media-player-carries-a-9-29ac4f.md)
+- [CVE-2026-96113: Unauthenticated RCE in Microsoft DNS Server Carries a 9.8 Score — and a Lot of Open Questions](critical/cve-2026-96113-unauthenticated-rce-in-microsoft-dns-server-carri-6196f3.md)
 - [CVE-2026-96157: Heap Overflow in Windows Media Foundation Carries a 9.8 Score and an Empty Remediation Column](critical/cve-2026-96157-heap-overflow-in-windows-media-foundation-carries-9d173f.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [CVE-2026-96252: Critical AD FS Signature Verification Flaw Enables Network Spoofing](critical/cve-2026-96252-critical-ad-fs-signature-verification-flaw-enable-770b6e.md)
