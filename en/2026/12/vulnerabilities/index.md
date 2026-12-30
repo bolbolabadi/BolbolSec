@@ -2861,6 +2861,7 @@ Vulnerabilities
 - [CVE-2026-116945: Critical Heap Overflow in Microsoft SQL Server 2017 Opens a Network Path to Code Execution](critical/cve-2026-116945-critical-heap-overflow-in-microsoft-sql-server-2-9ec8f9.md)
 - [CVE-2026-118158: Critical Use-After-Free Vulnerability in Microsoft Exchange Server](critical/cve-2026-118158-critical-use-after-free-vulnerability-in-microso-f35fa2.md)
 - [CVE-2026-118312: Chrome's Paint Component Leaks Cross-Origin Data, Fixed in 156.0.8078.73](critical/cve-2026-118312-chrome-s-paint-component-leaks-cross-origin-data-0ab67f.md)
+- [CVE-2026-118316: Chrome V8 Use-After-Free Opens In-Sandbox Code Execution Path](critical/cve-2026-118316-chrome-v8-use-after-free-opens-in-sandbox-code-e-55d732.md)
 - [CVE-2026-118332: Chrome Compositing Use-After-Free Is a Sandbox Escape, Not a Standalone RCE](critical/cve-2026-118332-chrome-compositing-use-after-free-is-a-sandbox-e-94777c.md)
 - [CVE-2026-118333: Buffer Overflow in Chrome's Video Component Enables In-Sandbox Code Execution](critical/cve-2026-118333-buffer-overflow-in-chrome-s-video-component-enab-1ebd73.md)
 - [CVE-2026-118337: Use-After-Free in Google Chrome Forms Enables In-Sandbox Code Execution](critical/cve-2026-118337-use-after-free-in-google-chrome-forms-enables-in-b76280.md)
