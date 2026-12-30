@@ -2698,6 +2698,7 @@
 - [CVE-2026-116928؛ نوشتن خارج از محدوده در مؤلفه جست‌وجوی ویندوز با امتیاز بحرانی 9.8](critical/cve-2026-116928-9-8-ffcba2.md)
 - [CVE-2026-116945؛ سرریز بافر در Microsoft SQL Server 2017 راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-116945-microsoft-sql-server-2017-b48097.md)
 - [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
+- [CVE-2026-118305: سردرگمی نوع در Turbolev کروم راه اجرای کد داخل سندباکس را باز می‌کند](critical/cve-2026-118305-turbolev-b56c16.md)
 - [CVE-2026-118316: اجرای کد داخل سندباکس Chrome از مسیر V8](critical/cve-2026-118316-chrome-v8-0be724.md)
 - [CVE-2026-118321: فرار از سندباکس کروم روی اندروید با نقص use-after-free در Core](critical/cve-2026-118321-use-after-free-core-1b8655.md)
 - [CVE-2026-118332: حفره use after free در کروم می‌تواند سندباکس را دور بزند](critical/cve-2026-118332-use-after-free-842f7f.md)
