@@ -2856,6 +2856,7 @@ Vulnerabilities
 - [CVE-2026-116375: TLS 1.3 HelloRetryRequest Flaw Bypasses SNI-Based Client Authentication](critical/cve-2026-116375-tls-1-3-helloretryrequest-flaw-bypasses-sni-base-260556.md)
 - [CVE-2026-116625: Unauthenticated Remote Code Execution in WordPress LocateAndFilter](critical/cve-2026-116625-unauthenticated-remote-code-execution-in-wordpre-dd5d0a.md)
 - [CVE-2026-116692: Unauthenticated RCE in MLflow Through Third-Party Scorer Prefix Bypass](critical/cve-2026-116692-unauthenticated-rce-in-mlflow-through-third-part-3bc6c9.md)
+- [CVE-2026-116779: FreeSWITCH SIP MESSAGE Handler Turns a Chat Protocol Selector Into Remote Command Execution](critical/cve-2026-116779-freeswitch-sip-message-handler-turns-a-chat-prot-caaa3b.md)
 - [CVE-2026-116928: Critical-Scored Out-of-Bounds Write in Windows Search Component](critical/cve-2026-116928-critical-scored-out-of-bounds-write-in-windows-s-c612b7.md)
 - [CVE-2026-116945: Critical Heap Overflow in Microsoft SQL Server 2017 Opens a Network Path to Code Execution](critical/cve-2026-116945-critical-heap-overflow-in-microsoft-sql-server-2-9ec8f9.md)
 - [CVE-2026-118158: Critical Use-After-Free Vulnerability in Microsoft Exchange Server](critical/cve-2026-118158-critical-use-after-free-vulnerability-in-microso-f35fa2.md)
