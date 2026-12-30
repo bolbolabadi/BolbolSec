@@ -2665,6 +2665,7 @@
 - [CVE-2026-100100؛ دور زدن احراز هویت NVMe/TCP در زیرسیستم nvmet هسته لینوکس](critical/cve-2026-100100-nvme-tcp-nvmet-33a154.md)
 - [CVE-2026-100284؛ تزریق دستور ریشه‌ای بدون احراز هویت در Western Digital My Cloud OS 3](critical/cve-2026-100284-western-digital-my-cloud-os-3-de0472.md)
 - [CVE-2026-102238: اجرای کد از راه دور در Visual Studio Code با نقص پیمایش مسیر](critical/cve-2026-102238-visual-studio-code-b4c45a.md)
+- [CVE-2026-103161: انتقال متن‌آشکار داده در SA REST API محصول HCL BigFix Server Automation با امتیاز ۹.۱](critical/cve-2026-103161-sa-rest-api-hcl-bigfix-server-automation-ff1962.md)
 - [CVE-2026-104071؛ افشای فایل و اجرای کد از راه دور در افزونه ACS برای SPIP](critical/cve-2026-104071-acs-spip-c29fd6.md)
 - [CVE-2026-107439؛ آسیب‌پذیری Path Traversal در Hitachi JP1/Integrated Management](critical/cve-2026-107439-path-traversal-hitachi-jp1-integrated-management-342d99.md)
 - [CVE-2026-108044: آسیب‌پذیری بحرانی در سرویس مسیریابی کلاینت VPN که جدول مسیر ویندوز را هدف می‌گیرد](critical/cve-2026-108044-vpn-b66d09.md)
