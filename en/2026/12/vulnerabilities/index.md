@@ -2840,6 +2840,7 @@ Vulnerabilities
 - [CVE-2026-110063: A CVSS 10.0 Link-Following Defect in Azure VM Inspector Opens a Network Path to Privilege Escalation](critical/cve-2026-110063-a-cvss-10-0-link-following-defect-in-azure-vm-in-7c57c9.md)
 - [CVE-2026-110142: Chrome FileSystem Use-After-Free and the Unresolved Sandbox-Impact Claim](critical/cve-2026-110142-chrome-filesystem-use-after-free-and-the-unresol-6c932e.md)
 - [CVE-2026-110149: Chrome Use-After-Free in the Browser Process Puts Code Execution Beyond the Sandbox](critical/cve-2026-110149-chrome-use-after-free-in-the-browser-process-put-140f88.md)
+- [CVE-2026-110152: Critical ANGLE Buffer Overflow in Chrome for Android Opens a Path Beyond the Sandbox](critical/cve-2026-110152-critical-angle-buffer-overflow-in-chrome-for-and-d5d033.md)
 - [CVE-2026-110159: Authorization Failure in Chrome's Updater Yields a Local Sandbox Escape](critical/cve-2026-110159-authorization-failure-in-chrome-s-updater-yields-973698.md)
 - [CVE-2026-110161: Critical Use-After-Free in Google Chrome Network Component Enables Sandbox Escape](critical/cve-2026-110161-critical-use-after-free-in-google-chrome-network-ae3420.md)
 - [CVE-2026-110165: Critical Use-After-Free in Chrome for Android Opens a Path Beyond the Sandbox](critical/cve-2026-110165-critical-use-after-free-in-chrome-for-android-op-a18c20.md)
