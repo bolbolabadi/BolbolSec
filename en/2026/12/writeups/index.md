@@ -13,6 +13,10 @@ Write-ups
 - [AI-Assisted Exploitation Reshapes the Economics of Known-Vulnerability Attacks](medium/ai-assisted-exploitation-reshapes-the-economics-of-known-vulnera-f42194.md)
 - [Autonomous Offensive Frameworks Are Accelerating the Attack Lifecycle](medium/autonomous-offensive-frameworks-are-accelerating-the-attack-life-0c96d0.md)
 
+## Low
+
+- [OpenMage Widget Type Field Left Unvalidated: How a Widgets-Only Admin Role Could Reach the Entire Newsletter List](low/openmage-widget-type-field-left-unvalidated-how-a-widgets-only-a-072af5.md)
+
 ## Informational
 
 - [A Reflected XSS on an ibm[.]com Domain: Reading the Signal Inside a Metadata-Only HackerOne Disclosure](informational/a-reflected-xss-on-an-ibm-com-domain-reading-the-signal-inside-a-57e2ed.md)
