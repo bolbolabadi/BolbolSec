@@ -39,6 +39,7 @@
 - [میزبان اکسپلویت PS4 برای ۱۱ نسخه فریم‌ور: مرورگر کنسول، درِ ورود به هسته](informational/ps4-02dd2e.md)
 - [شایعه شکستن RSA-2048 واقعیت دارد؟ پژوهش Anthropic و اهمیت چابکی رمزنگاری](informational/rsa-2048-anthropic-fe43c4.md)
 - [رکورد جدید سایت sploitus درباره تزریق SQL؛ محتوای آموزشی است، نه تهدید عملیاتی](informational/sploitus-sql-324d5a.md)
+- [تزریق SQL: چرا جدا کردن داده از دستور، هنوز ستون اصلی دفاع است](informational/sql-02f000.md)
 - [انتقال اطلاعات ورود WorkBuddy به DSH Go؛ ابزاری برای دور زدن حفاظت محلی](informational/workbuddy-dsh-go-41c14e.md)
 - [XSS بازتابی روی یکی از دامنه‌های ibm[.]com؛ افشای عمومی که جزئیات فنی‌اش پشت خلاصه ماند](informational/xss-ibm-com-d89f4a.md)
 
