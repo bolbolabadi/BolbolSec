@@ -2476,6 +2476,7 @@ Vulnerabilities
 - [CVE-2026-81229: Sensitive Information Exposure in Dell Secure Connect Gateway Logs](low/cve-2026-81229-sensitive-information-exposure-in-dell-secure-con-59ba6d.md)
 - [CVE-2026-88713: SSRF in vexa.ai Vexa Exposes Deployment-Internal Hosts Below 0.12.27](low/cve-2026-88713-ssrf-in-vexa-ai-vexa-exposes-deployment-internal--a48bae.md)
 - [Directorist WordPress Plugin Authorization Bypass (EUVD-2026-156320) Enables Unauthenticated Subscriber Account Creation](low/directorist-wordpress-plugin-authorization-bypass-euvd-2026-1563-67554c.md)
+- [EUVD-2026-170562: Dataease SQLBot 1.10.4 Leaks Embedded Application Data Through the `appId` Argument](low/euvd-2026-170562-dataease-sqlbot-1-10-4-leaks-embedded-applicati-97a28b.md)
 - [EUVD-2026-170566: Path Traversal in Foxit PDF Editor for Android Opens App Storage to Co-Resident Malicious Apps](low/euvd-2026-170566-path-traversal-in-foxit-pdf-editor-for-android--8139a5.md)
 - [Google Gemini Leaked Private Chat Titles to Signed-Out Browsers Through a Notification Feed Flaw](low/google-gemini-leaked-private-chat-titles-to-signed-out-browsers--3d765c.md)
 - [ImageMagick ShearRotateImage Heap Overflow (CVE-2026-140359): API-Only Bug, Low Real-World Impact](low/imagemagick-shearrotateimage-heap-overflow-cve-2026-140359-api-o-36874d.md)
