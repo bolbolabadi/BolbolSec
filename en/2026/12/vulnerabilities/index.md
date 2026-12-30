@@ -1945,6 +1945,7 @@ Vulnerabilities
 - [Apache ActiveMQ Reported to Allow Unauthenticated RCE on WebSocket-Enabled Brokers — With No CVE or Advisory Yet in Hand](medium/apache-activemq-reported-to-allow-unauthenticated-rce-on-websock-037c8c.md)
 - [Apache Camel CVE-2026-129893: Secrets Exposed in Logs](medium/apache-camel-cve-2026-129893-secrets-exposed-in-logs-323a5c.md)
 - [ASUS Config Manager for Intune Local BIOS Password Exposure Enables Firmware Tampering](medium/asus-config-manager-for-intune-local-bios-password-exposure-enab-584ac2.md)
+- [Cacti Unauthenticated Admin Account Creation: Public PoC Surfaces for GHSA-qpc4-4j9q-wc9g](medium/cacti-unauthenticated-admin-account-creation-public-poc-surfaces-126c44.md)
 - [CVE-2023-23752: Joomla! Web-Service API Exposes Configuration Secrets to Unauthenticated Clients](medium/cve-2023-23752-joomla-web-service-api-exposes-configuration-secr-1b96a0.md)
 - [CVE-2026-100057: Linux Kernel ERSPAN Transmit Path Deadlock](medium/cve-2026-100057-linux-kernel-erspan-transmit-path-deadlock-9dfb59.md)
 - [CVE-2026-100167: GitLab Authorization Flaw Could Expose Cross-Group Customer Relations Contacts](medium/cve-2026-100167-gitlab-authorization-flaw-could-expose-cross-gro-8611e4.md)
