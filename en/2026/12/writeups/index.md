@@ -20,6 +20,7 @@ Write-ups
 
 ## Informational
 
+- [A Loader Without a Paper: What the PS4 Multi-Firmware Kernel Exploit Host Actually Discloses](informational/a-loader-without-a-paper-what-the-ps4-multi-firmware-kernel-expl-91c185.md)
 - [A Reflected XSS on an ibm[.]com Domain: Reading the Signal Inside a Metadata-Only HackerOne Disclosure](informational/a-reflected-xss-on-an-ibm-com-domain-reading-the-signal-inside-a-57e2ed.md)
 - [ABC University Enrollment POC: Architecture Review, Not a Confirmed Exploit](informational/abc-university-enrollment-poc-architecture-review-not-a-confirme-fe084f.md)
 - [AI Red Teaming and Penetration Testing: Two Tests for Two Different Failure Modes](informational/ai-red-teaming-and-penetration-testing-two-tests-for-two-differe-59117d.md)
