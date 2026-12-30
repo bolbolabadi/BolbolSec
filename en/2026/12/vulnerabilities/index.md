@@ -3184,6 +3184,7 @@ Vulnerabilities
 - [CVE-2026-83938: CVSS 10 Authentication Bypass in Azure Kubernetes Configuration Service — With an Unresolved Product Attribution Problem](critical/cve-2026-83938-cvss-10-authentication-bypass-in-azure-kubernetes-bbe68c.md)
 - [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
 - [CVE-2026-85844: Unauthenticated Kerberos Authentication Bypass in Windows 10 1607 Carries a CVSS Score of 9.8](critical/cve-2026-85844-unauthenticated-kerberos-authentication-bypass-in-74d0a2.md)
+- [CVE-2026-85928: Heap Overflow in Windows Volume Manager Driver Enables Network Code Execution](critical/cve-2026-85928-heap-overflow-in-windows-volume-manager-driver-en-7b9464.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
 - [CVE-2026-88092: Critical HTTP Request Smuggling Flaw in Microsoft ASP.NET Core 11.0](critical/cve-2026-88092-critical-http-request-smuggling-flaw-in-microsoft-d9ae03.md)
 - [CVE-2026-88102: Unauthenticated Use-After-Free in Windows Failover Cluster Carries a 9.8](critical/cve-2026-88102-unauthenticated-use-after-free-in-windows-failove-b1241f.md)
