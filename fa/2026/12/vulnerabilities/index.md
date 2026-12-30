@@ -3007,6 +3007,7 @@
 - [CVE-2026-84981؛ اجرای کد از راه دور با سطح root در HestiaCP](critical/cve-2026-84981-root-hestiacp-5e8e8c.md)
 - [CVE-2026-85844؛ دور زدن احراز هویت در Kerberos ویندوز و ارتقای امتیازات از راه شبکه](critical/cve-2026-85844-kerberos-1cbb63.md)
 - [CVE-2026-87904؛ اجرای کد با سطح SYSTEM در Veeam Backup & Replication](critical/cve-2026-87904-system-veeam-backup-replication-6cae3f.md)
+- [CVE-2026-88156: سرریز بافر پشته در Outlook مایکروسافت، اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-88156-outlook-554a90.md)
 - [CVE-2026-88178: آسیب‌پذیری use-after-free در PowerPoint مایکروسافت ۳۶۵ امکان اجرای کد از راه دور می‌دهد](critical/cve-2026-88178-use-after-free-powerpoint-eed52e.md)
 - [CVE-2026-88218: آزادسازی دوگانه در Windows DNS راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-88218-windows-dns-9a7092.md)
 - [CVE-2026-88234: اجرای کد از راه دور بدون احراز هویت در iSCSI ویندوز سرور ۲۰۱۶](critical/cve-2026-88234-iscsi-e00619.md)
