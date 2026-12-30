@@ -576,6 +576,7 @@
 - [اتهام به متهم پرونده ShinyHunters: نقشه برای حذف فیزیکی پژوهشگر امنیتی گوگل و یک عضو پیشین گروه](informational/shinyhunters-8b40c5.md)
 - [دو متهم ShinyHunters در آمریکا به دادگاه کشیده شدند؛ پای BreachForums هم به پرونده باز شد](informational/shinyhunters-breachforums-e596ea.md)
 - [Snipping Tool ویندوز ۱۱ یادداشت‌گذاری متنی گرفت؛ خبری که اخطار امنیتی نیست](informational/snipping-tool-5371a2.md)
+- [ابزار‌های هوشمندی هویت برای تیم‌های SOC؛ راهنمای انتخاب ابزار، نه اخطار امنیتی](informational/soc-396731.md)
 - [پنج سکوی SOC برای کوتاه‌کردن زمان پاسخ؛ این مقایسه چه می‌گوید و چه چیزی را نمی‌گوید](informational/soc-b47aaa.md)
 - [راهنمای انتخاب ابزار خودکارسازی SOC برای پاسخ سریع‌تر به رخداد](informational/soc-ca454e.md)
 - [برای هر فراخوان یک کلید: راهنمای SSOJet برای انتخاب روش احراز هویت](informational/ssojet-520dd2.md)
