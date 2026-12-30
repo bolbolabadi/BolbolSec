@@ -2212,6 +2212,7 @@
 - [افشای اطلاعات حساس در مولفه Elasticsearchِ Apache Camel؛ CVE-2026-111556](medium/elasticsearch-apache-camel-cve-2026-111556-b83679.md)
 - [ارتقای امتیازات محلی در سرویس Fortemedia APO Control: تحلیل CVE-2026-87066](medium/fortemedia-apo-control-cve-2026-87066-95823d.md)
 - [آسیب‌پذیری کنترل دسترسی ناقص در Frontend Admin by DynamiApps](medium/frontend-admin-by-dynamiapps-bf5e5e.md)
+- [سیدی تصویربرداری که به بیمار می‌دهید می‌تواند کد اجرا کند؛ سه کیت با شناسه‌های GCVE-128-2026-0002 تا GCVE-128-2026-0004](medium/gcve-128-2026-0002-gcve-128-2026-0004-60d410.md)
 - [سرریز بافر پشت‌های در سرویس HNAP دوربین D-Link DCS-935L؛ ادعای اجرای کد از راه دور بدون CVE و بدون وصله امنیتی](medium/hnap-d-link-dcs-935l-cve-66e192.md)
 - [آسیب‌پذیری اسکریپت‌نویسی بین‌سایتی ذخیره‌شده در Hugo با شناسه CVE-2026-140394](medium/hugo-cve-2026-140394-be3b86.md)
 - [افشای JWT در لاگ dotCMS؛ CVE-2026-115978](medium/jwt-dotcms-cve-2026-115978-538500.md)
