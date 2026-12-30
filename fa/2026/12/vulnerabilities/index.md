@@ -2699,6 +2699,7 @@
 - [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
 - [CVE-2026-118316: اجرای کد داخل سندباکس Chrome از مسیر V8](critical/cve-2026-118316-chrome-v8-0be724.md)
 - [CVE-2026-118321: فرار از سندباکس کروم روی اندروید با نقص use-after-free در Core](critical/cve-2026-118321-use-after-free-core-1b8655.md)
+- [CVE-2026-118332: حفره use after free در کروم می‌تواند سندباکس را دور بزند](critical/cve-2026-118332-use-after-free-842f7f.md)
 - [CVE-2026-118333: سرریز بافر در بخش ویدیوی Google Chrome امکان اجرای کد داخل سندباکس را می‌دهد](critical/cve-2026-118333-google-chrome-d6f91d.md)
 - [CVE-2026-118337: آزادسازی حافظه در بخش Forms کروم؛ اجرای کد دلخواه داخل سندباکس](critical/cve-2026-118337-forms-ec79a8.md)
 - [CVE-2026-118340؛ سرریز عدد صحیح در Skia کروم راه افشای داده‌های میان‌مبدأ را باز می‌کند](critical/cve-2026-118340-skia-285afa.md)
