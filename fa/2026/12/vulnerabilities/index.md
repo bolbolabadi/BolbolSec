@@ -3020,6 +3020,7 @@
 - [CVE-2026-95962؛ نقص استفاده پس از آزادسازی در VFP ویندوز ۱۰ نسخه ۱۸۰۹ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-95962-vfp-74b3b2.md)
 - [CVE-2026-96067؛ سرریز عدد صحیح در Microsoft Color Management ویندوز ۱۰ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-96067-microsoft-color-management-36e503.md)
 - [CVE-2026-96078؛ سرریز بافر در Microsoft Color Management ویندوز راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-96078-microsoft-color-management-2250f6.md)
+- [CVE-2026-96096؛ سرریز بافر Windows Media Player و خطر اجرای کد از راه دور](critical/cve-2026-96096-windows-media-player-fe269a.md)
 - [CVE-2026-96113: سرریز بافر در DNS ویندوز ۱۰ و خطر اجرای کد از راه دور](critical/cve-2026-96113-dns-4c6781.md)
 - [CVE-2026-96157: سرریز بافر در Windows Media Foundation و خطر اجرای کد از راه دور](critical/cve-2026-96157-windows-media-foundation-40f6d1.md)
 - [CVE-2026-96219: نقص نوشتن خارج از محدوده در LSASS ویندوز ۱۰ نسخه ۱۸۰۹ امکان اجرای کد از راه دور می‌دهد](critical/cve-2026-96219-lsass-a098f6.md)
