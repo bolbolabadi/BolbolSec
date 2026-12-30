@@ -2635,6 +2635,7 @@
 - [یک اثبات مفهوم برای SQLite: اجرای فرمان از دل افزونهٔ بارگذاری‌شدنی](informational/sqlite-a0011b.md)
 - [ThreeOneOSFive و OGIOS: ابزار jailbreak و دستکاری Free Fire روی iOS](informational/threeoneosfive-ogios-jailbreak-free-fire-ios-71913e.md)
 - [هشدار مایکروسافت درباره فریز و کاهش سرعت ویندوز ۱۱ در دستگاه‌های بدون TPM 2.0 پس از وصله‌های امنیتی نوامبر ۲۰۲۶](informational/tpm-2-0-0df18a.md)
+- [«Void Reader»؛ اثبات مفهومی که ادعا می‌کند مسیر ویندوز را صفر می‌کند و کاربر عادی را به SYSTEM می‌رس‌اند](informational/void-reader-system-02e507.md)
 - [WeFlow 6.3.2 و پچ باینری wcdb_api.dll: ابزاری که قفل محلی برنامه را دور می‌زند](informational/weflow-6-3-2-wcdb-api-dll-490743.md)
 - [سه دور زدن گواهی کلاینت در wolfSSL وصله شد؛ بدون شناسه CVE و بدون مسیر ردیابی](informational/wolfssl-cve-a7916e.md)
 - [خواندن دلخواه فایل در WPvivid Plugins Pro؛ تهدیدی واقعی برای حساب‌های کم‌اعتبار](informational/wpvivid-plugins-pro-9038c0.md)
