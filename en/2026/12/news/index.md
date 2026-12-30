@@ -600,6 +600,7 @@ News
 - [US CISO Pay Rises with Scale, Mobility, and AI Security Ownership](informational/us-ciso-pay-rises-with-scale-mobility-and-ai-security-ownership-ef85b6.md)
 - [US Indictment Ties Two French Nationals to ShinyHunters and BreachForums v2](informational/us-indictment-ties-two-french-nationals-to-shinyhunters-and-brea-212c8f.md)
 - [When a 141.8% Loader Surge Isn't the Whole Story: Reading ANY.RUN's 2026 Threat Report Like an Analyst](informational/when-a-141-8-loader-surge-isn-t-the-whole-story-reading-any-run--13dbc6.md)
+- [When a Global AI Playbook Meets a Fragmented Region: The APAC Governance Gap](informational/when-a-global-ai-playbook-meets-a-fragmented-region-the-apac-gov-923b3b.md)
 - [When a Plating Line Lands in a Vulnerability Feed: Anatomy of a Security-Intel False Positive](informational/when-a-plating-line-lands-in-a-vulnerability-feed-anatomy-of-a-s-3edf29.md)
 - [When Governance Guidance Enters the Vulnerability Feed: A Business Impact Analysis Template for ISO 27001 and ISO 22301](informational/when-governance-guidance-enters-the-vulnerability-feed-a-busines-98e600.md)
 - [When 'Permission Denied (publickey)' Is Not a Vulnerability: Reading an SSH Troubleshooting Guide as Security Hygiene](informational/when-permission-denied-publickey-is-not-a-vulnerability-reading--ed15fd.md)
