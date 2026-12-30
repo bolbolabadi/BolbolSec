@@ -3197,6 +3197,7 @@ Vulnerabilities
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [CVE-2026-96934: Pre-Auth Use-After-Free in Windows DHCP Server Carries a 9.8 CVSS Score](critical/cve-2026-96934-pre-auth-use-after-free-in-windows-dhcp-server-ca-59d33e.md)
 - [CVE-2026-97016: Heap Overflow in Microsoft Outlook Opens Network Code Execution Path](critical/cve-2026-97016-heap-overflow-in-microsoft-outlook-opens-network--5c4267.md)
+- [CVE-2026-97749: Outlook Double Free Opens a Remote Code Execution Path](critical/cve-2026-97749-outlook-double-free-opens-a-remote-code-execution-3979d9.md)
 - [CVE-2026-97785: A CVSS 10.0 Authentication Bypass Lands on Microsoft Entra Application Proxy](critical/cve-2026-97785-a-cvss-10-0-authentication-bypass-lands-on-micros-1535cf.md)
 - [CVE-2026-97805: Critical Out-of-Bounds Read in the Windows Partition Management Driver Comes With an Unverified RCE Claim](critical/cve-2026-97805-critical-out-of-bounds-read-in-the-windows-partit-fd1556.md)
 - [CVE-2026-97814: Critical Heap Overflow in Windows Text Shaping Scored 9.8 for Network Code Execution](critical/cve-2026-97814-critical-heap-overflow-in-windows-text-shaping-sc-3196dd.md)
