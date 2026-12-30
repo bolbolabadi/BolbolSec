@@ -3196,6 +3196,7 @@ Vulnerabilities
 - [CVE-2026-96157: Heap Overflow in Windows Media Foundation Carries a 9.8 Score and an Empty Remediation Column](critical/cve-2026-96157-heap-overflow-in-windows-media-foundation-carries-9d173f.md)
 - [CVE-2026-96240: Privilege Escalation Flaw in Microsoft Identity Manager Raises Stakes for Identity Infrastructure](critical/cve-2026-96240-privilege-escalation-flaw-in-microsoft-identity-m-8d0c3e.md)
 - [CVE-2026-96864: Critical Double Free in Microsoft Failover Cluster Virtual Driver Opens a Network Path to Code Execution](critical/cve-2026-96864-critical-double-free-in-microsoft-failover-cluste-f944c4.md)
+- [CVE-2026-96909: Windows BitLocker Heap Overflow Rated 9.8 for Unauthenticated Remote Code Execution](critical/cve-2026-96909-windows-bitlocker-heap-overflow-rated-9-8-for-una-81e94f.md)
 - [CVE-2026-96924: Unauthenticated Code Execution in Windows OLE Rated 9.8 — With Patch and Exploit Details Still Missing](critical/cve-2026-96924-unauthenticated-code-execution-in-windows-ole-rat-3e2e6f.md)
 - [CVE-2026-96934: Pre-Auth Use-After-Free in Windows DHCP Server Carries a 9.8 CVSS Score](critical/cve-2026-96934-pre-auth-use-after-free-in-windows-dhcp-server-ca-59d33e.md)
 - [CVE-2026-97016: Heap Overflow in Microsoft Outlook Opens Network Code Execution Path](critical/cve-2026-97016-heap-overflow-in-microsoft-outlook-opens-network--5c4267.md)
