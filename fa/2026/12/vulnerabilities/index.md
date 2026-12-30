@@ -2674,6 +2674,7 @@
 - [CVE-2026-110063: ارتقای امتیازات از راه دور در VM Inspector مایکروسافت با CVSS 10](critical/cve-2026-110063-vm-inspector-cvss-10-299805.md)
 - [CVE-2026-110142: نقص use after free در گوگل کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-110142-use-after-free-4d0231.md)
 - [CVE-2026-110149: نقص بحرانی در Google Chrome راه اجرای کد بیرون از جعبه شنی را باز می‌کند](critical/cve-2026-110149-google-chrome-62ae0b.md)
+- [CVE-2026-110152: سرریز بافر در ANGLE کروم اندروید راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-110152-angle-6241eb.md)
 - [آسیب‌پذیری CVE-2026-110159 در گوگل کروم: سطح‌بندی دسترسی نادرست در Updater و اجرای کد بیرون از سندباکس](critical/cve-2026-110159-updater-459e73.md)
 - [CVE-2026-110161: اجرای کد خارج از سندباکس در گوگل کروم با یک نقص use after free در مؤلفه Network](critical/cve-2026-110161-use-after-free-network-2574db.md)
 - [CVE-2026-110165: خطای حافظه در Chrome اندروید که می‌تواند سندباکس را دور بزند](critical/cve-2026-110165-chrome-dce7bb.md)
