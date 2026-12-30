@@ -2701,6 +2701,7 @@
 - [CVE-2026-118740؛ حفره سطح‌بندی دسترسی در Microsoft Aspire که قابلیت امنیتی را دور می‌زند](critical/cve-2026-118740-microsoft-aspire-8ba673.md)
 - [CVE-2026-119016: آسیب‌پذیری اجرای کد در Adobe Experience Manager Forms با امتیاز ۹.۹](critical/cve-2026-119016-adobe-experience-manager-forms-f1fbc5.md)
 - [CVE-2026-119261: سرریز بافر در Skia کروم و فرار از سندباکس با یک شرط](critical/cve-2026-119261-skia-be1499.md)
+- [CVE-2026-119263: نقص use after free در گوگل کروم امکان اجرای کد داخل سندباکس را می‌دهد](critical/cve-2026-119263-use-after-free-933e21.md)
 - [CVE-2026-119958: نوشتن خارج از محدوده در Windows LDAP و خطر اجرای کد از راه دور](critical/cve-2026-119958-windows-ldap-ede35f.md)
 - [CVE-2026-119990؛ Azure OpenAI کارکردی دارد که بدون احراز هویت کار می‌کند](critical/cve-2026-119990-azure-openai-c4121b.md)
 - [CVE-2026-120002؛ کاربر مجاز در Microsoft Office SharePoint می‌تواند امتیاز بیشتری بگیرد](critical/cve-2026-120002-microsoft-office-sharepoint-7efabe.md)
