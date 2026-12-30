@@ -2340,6 +2340,7 @@
 - [CVE-2026-81229؛ افشای اطلاعات حساس در لاگ‌های Dell Secure Connect Gateway](low/cve-2026-81229-dell-secure-connect-gateway-64fa0b.md)
 - [CVE-2026-88713: آسیب‌پذیری SSRF در Vexa پیش از نسخه 0.12.27](low/cve-2026-88713-ssrf-vexa-0-12-27-97a081.md)
 - [سرریز بافر در درایور وای‌فای اینتل هسته لینوکس؛ نقصی بدون شناسه CVE که کلید ورودش فایل فریم‌ور است](low/cve-631d0d.md)
+- [افشای اطلاعات در Dataease SQLBot 1.10.4 با شناسه EUVD-2026-170562؛ اکسپلویت عمومی منتشر شد و وصله‌ای نیامد](low/dataease-sqlbot-1-10-4-euvd-2026-170562-b21061.md)
 - [افشای اطلاعات ویراستاران در dotCMS با CVE-2026-126096](low/dotcms-cve-2026-126096-09089d.md)
 - [Feitai FileAccess؛ اثبات مفهومی که پیمایش مسیر در API بارگذاری فایل را نشان می‌دهد](low/feitai-fileaccess-api-62b968.md)
 - [سرریز بافر هیپ در ImageMagick؛ تحلیل CVE-2026-140359](low/imagemagick-cve-2026-140359-b2009b.md)
