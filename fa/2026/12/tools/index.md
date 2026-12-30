@@ -46,6 +46,7 @@
 - [ابزار Krakatau: دیس‌اسمبلر، اسمبلر و دیکامپایلر اختصاصی بایت‌کد Java](informational/krakatau-java-92599d.md)
 - [زنجیره ابزار lara روی iPadOS 27.0.1؛ پورت M1 iPad، وصله PTOV و وضعیت تأیید](informational/lara-ipados-27-0-1-m1-ipad-ptov-dc9913.md)
 - [راهنمای فنی LDAPFragger: کانال C2 مبتنی بر LDAP در Active Directory](informational/ldapfragger-c2-ldap-active-directory-fb3964.md)
+- [اسکنر و اکسپلویت زنجیره گجت Livewire Paginator؛ تحلیل فنی و آنچه این ابزار واقعاً انجام می‌دهد](informational/livewire-paginator-09336a.md)
 - [آزمون سرخ خودکار برای برنامه‌های هوش مصنوعی؛ راهنمای ارزیابی مستمر امنیت LLM و عامل‌ها](informational/llm-030187.md)
 - [llm-guard-service یک ابزار دفاعی است، نه یک آسیب‌پذیری تأیید‌شده](informational/llm-guard-service-2db79f.md)
 - [افشای گذرواژه LUKS در فایل‌های نصب Ubuntu Server 20.04](informational/luks-ubuntu-server-20-04-a3dc16.md)
