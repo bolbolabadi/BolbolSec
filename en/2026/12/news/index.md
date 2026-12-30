@@ -348,6 +348,7 @@ News
 - [Annual Favorites Highlight Consumer Goods, Not Security Risks](informational/annual-favorites-highlight-consumer-goods-not-security-risks-2443c2.md)
 - [Anthropic Extends Claude Security Plugin to GitHub Actions: AI Review Joins the Pull Request Gate](informational/anthropic-extends-claude-security-plugin-to-github-actions-ai-re-e51aba.md)
 - [Anthropic Lattice Research Does Not Break ML-KEM or ML-DSA, but Reinforces the Case for Crypto Agility](informational/anthropic-lattice-research-does-not-break-ml-kem-or-ml-dsa-but-r-827590.md)
+- [Anthropic Removes Hidden Fingerprinting Code From Claude Clients — A Privacy Story, Not a CVE](informational/anthropic-removes-hidden-fingerprinting-code-from-claude-clients-f2bfae.md)
 - [Anthropic’s Theoretical Cryptography Research Sparks RSA-2048 False Alarm](informational/anthropic-s-theoretical-cryptography-research-sparks-rsa-2048-fa-2eafe7.md)
 - [Apple's On-Device Siri Agent Ambitions Surface Through a Job Listing, Not a Security Advisory](informational/apple-s-on-device-siri-agent-ambitions-surface-through-a-job-lis-aeee52.md)
 - [APT41 Reportedly Compromised At Least Six US State Government Networks](informational/apt41-reportedly-compromised-at-least-six-us-state-government-ne-edf56a.md)
