@@ -3018,6 +3018,7 @@
 - [CVE-2026-96157: سرریز بافر در Windows Media Foundation و خطر اجرای کد از راه دور](critical/cve-2026-96157-windows-media-foundation-40f6d1.md)
 - [CVE-2026-96240؛ ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-96240-microsoft-identity-manager-0e83a4.md)
 - [CVE-2026-97016؛ سرریز بافر در Outlook مایکروسافت راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-97016-outlook-f45f39.md)
+- [CVE-2026-97749: نقص double free در Outlook راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-97749-double-free-outlook-2de0c3.md)
 - [CVE-2026-97785: نقص احراز هویت در Microsoft Entra Application Proxy](critical/cve-2026-97785-microsoft-entra-application-proxy-9ca7f2.md)
 - [CVE-2026-97805: آسیب‌پذیری درایور مدیریت پارتیشن ویندوز ۱۰؛ پتانسیل بحرانی، شواهد محدود](critical/cve-2026-97805-dad84b.md)
 - [CVE-2026-97814: سرریز بافر در Windows Text Shaping؛ اجرای کد از راه دور با امتیاز ۹.۸](critical/cve-2026-97814-windows-text-shaping-855b89.md)
