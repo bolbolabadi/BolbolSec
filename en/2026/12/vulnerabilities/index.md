@@ -2874,6 +2874,7 @@ Vulnerabilities
 - [CVE-2026-118306: Critical-Rated Use-After-Free in Chrome's FileSystem Component Breaks the Sandbox](critical/cve-2026-118306-critical-rated-use-after-free-in-chrome-s-filesy-20d0af.md)
 - [CVE-2026-118308: Use-After-Free in Chrome SVG Rendering Enables Sandboxed Code Execution](critical/cve-2026-118308-use-after-free-in-chrome-svg-rendering-enables-s-ad898a.md)
 - [CVE-2026-118309: UI Reference Resolution Flaw in Chrome for Android Leaks Sensitive Data](critical/cve-2026-118309-ui-reference-resolution-flaw-in-chrome-for-andro-f802c6.md)
+- [CVE-2026-118310: Use-After-Free in Chrome's Views Layer Exposes Windows Users to Out-of-Sandbox Code Execution](critical/cve-2026-118310-use-after-free-in-chrome-s-views-layer-exposes-w-b360e0.md)
 - [CVE-2026-118312: Chrome's Paint Component Leaks Cross-Origin Data, Fixed in 156.0.8078.73](critical/cve-2026-118312-chrome-s-paint-component-leaks-cross-origin-data-0ab67f.md)
 - [CVE-2026-118316: Chrome V8 Use-After-Free Opens In-Sandbox Code Execution Path](critical/cve-2026-118316-chrome-v8-use-after-free-opens-in-sandbox-code-e-55d732.md)
 - [CVE-2026-118321: Use-After-Free in Chrome for Android Offers a Route Out of the Renderer Sandbox](critical/cve-2026-118321-use-after-free-in-chrome-for-android-offers-a-ro-9d5623.md)
