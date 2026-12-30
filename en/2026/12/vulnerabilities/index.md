@@ -3157,6 +3157,7 @@ Vulnerabilities
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
 - [CVE-2026-80095: Critical SharePoint Server XSS Flaw Enables Network Privilege Escalation](critical/cve-2026-80095-critical-sharepoint-server-xss-flaw-enables-netwo-d85643.md)
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
+- [CVE-2026-83938: CVSS 10 Authentication Bypass in Azure Kubernetes Configuration Service — With an Unresolved Product Attribution Problem](critical/cve-2026-83938-cvss-10-authentication-bypass-in-azure-kubernetes-bbe68c.md)
 - [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
 - [CVE-2026-85844: Unauthenticated Kerberos Authentication Bypass in Windows 10 1607 Carries a CVSS Score of 9.8](critical/cve-2026-85844-unauthenticated-kerberos-authentication-bypass-in-74d0a2.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
