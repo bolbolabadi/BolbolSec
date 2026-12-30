@@ -2700,6 +2700,7 @@
 - [CVE-2026-119958: نوشتن خارج از محدوده در Windows LDAP و خطر اجرای کد از راه دور](critical/cve-2026-119958-windows-ldap-ede35f.md)
 - [CVE-2026-119990؛ Azure OpenAI کارکردی دارد که بدون احراز هویت کار می‌کند](critical/cve-2026-119990-azure-openai-c4121b.md)
 - [CVE-2026-120002؛ کاربر مجاز در Microsoft Office SharePoint می‌تواند امتیاز بیشتری بگیرد](critical/cve-2026-120002-microsoft-office-sharepoint-7efabe.md)
+- [CVE-2026-120017: دور زدن احراز هویت در SAP NetWeaver AS ABAP با امتیاز ۱۰ از ۱۰](critical/cve-2026-120017-sap-netweaver-as-abap-a7ba4e.md)
 - [CVE-2026-120164: نقص سطح‌بندی دسترسی در SAP Kyma API Gateway](critical/cve-2026-120164-sap-kyma-api-gateway-0c4bff.md)
 - [CVE-2026-120171؛ دسترسی ناخواسته به SAP Commerce Cloud با شدت بحرانی](critical/cve-2026-120171-sap-commerce-cloud-b62c76.md)
 - [CVE-2026-120172؛ خطر توقف indexserver و افشای داده در SAP HANA](critical/cve-2026-120172-indexserver-sap-hana-3c407c.md)
