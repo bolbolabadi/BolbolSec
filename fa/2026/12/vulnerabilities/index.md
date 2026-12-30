@@ -2666,6 +2666,7 @@
 - [CVE-2026-109484: ارتقای امتیازات بدون احراز هویت در Azure App Service با امتیاز بحرانی ۱۰](critical/cve-2026-109484-azure-app-service-c641b2.md)
 - [CVE-2026-110389 — سرریز بافر بحرانی در Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-hitachi-jp1-snmp-system-observer-bfed10.md)
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
+- [CVE-2026-112967: سرریز بافر در سرویس شبکه Xbox Live ویندوز ۱۰ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-112967-xbox-live-64e377.md)
 - [CVE-2026-113473؛ تزریق SQL در اعتبارسنجی نشست WebSocket](critical/cve-2026-113473-sql-websocket-eba5b1.md)
 - [CVE-2026-113880؛ نوشتن دلخواه در هسته از راه سرور NFS در illumos](critical/cve-2026-113880-nfs-illumos-cedd91.md)
 - [CVE-2026-114146: نقص سطح‌بندی دسترسی در ASP.NET Core راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-114146-asp-net-core-e9475f.md)
