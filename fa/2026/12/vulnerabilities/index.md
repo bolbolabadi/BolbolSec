@@ -3018,6 +3018,7 @@
 - [CVE-2026-96157: سرریز بافر در Windows Media Foundation و خطر اجرای کد از راه دور](critical/cve-2026-96157-windows-media-foundation-40f6d1.md)
 - [CVE-2026-96240؛ ارتقای امتیازات در Microsoft Identity Manager](critical/cve-2026-96240-microsoft-identity-manager-0e83a4.md)
 - [CVE-2026-96924: اجرای کد از راه دور در Windows OLE با امتیاز ۹.۸](critical/cve-2026-96924-windows-ole-54d70c.md)
+- [CVE-2026-96934: اجرای کد از راه دور بدون احراز هویت در سرویس DHCP ویندوز](critical/cve-2026-96934-dhcp-5e4520.md)
 - [CVE-2026-97016؛ سرریز بافر در Outlook مایکروسافت راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-97016-outlook-f45f39.md)
 - [CVE-2026-97749: نقص double free در Outlook راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-97749-double-free-outlook-2de0c3.md)
 - [CVE-2026-97785: نقص احراز هویت در Microsoft Entra Application Proxy](critical/cve-2026-97785-microsoft-entra-application-proxy-9ca7f2.md)
