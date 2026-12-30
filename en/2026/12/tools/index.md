@@ -80,6 +80,7 @@ Tools
 - [SheetSploit: Anatomy of a C# TCP Flood Tool Built for Game-Server Protocols](informational/sheetsploit-anatomy-of-a-c-tcp-flood-tool-built-for-game-server--9b2213.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Specula by TrustedSec: What the Available Tool Reference Confirms](informational/specula-by-trustedsec-what-the-available-tool-reference-confirms-600b77.md)
+- [strongSwan on Ubuntu 24.04: Building a Site-to-Site IPsec VPN With swanctl](informational/strongswan-on-ubuntu-24-04-building-a-site-to-site-ipsec-vpn-wit-5a8479.md)
 - [Subfinder Deep Dive: ProjectDiscovery's Passive Subdomain Enumeration Tool](informational/subfinder-deep-dive-projectdiscovery-s-passive-subdomain-enumera-d31297.md)
 - [Subfindr Tool Review: Repository Evidence and Security Assessment](informational/subfindr-tool-review-repository-evidence-and-security-assessment-95e8ae.md)
 - [subjack: DNS Takeover Scanner for CNAME, NS, MX, SPF and AXFR Exposures](informational/subjack-dns-takeover-scanner-for-cname-ns-mx-spf-and-axfr-exposu-9b2bca.md)
