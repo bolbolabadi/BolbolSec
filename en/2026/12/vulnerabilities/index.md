@@ -3198,6 +3198,7 @@ Vulnerabilities
 - [CVE-2026-97805: Critical Out-of-Bounds Read in the Windows Partition Management Driver Comes With an Unverified RCE Claim](critical/cve-2026-97805-critical-out-of-bounds-read-in-the-windows-partit-fd1556.md)
 - [CVE-2026-97814: Critical Heap Overflow in Windows Text Shaping Scored 9.8 for Network Code Execution](critical/cve-2026-97814-critical-heap-overflow-in-windows-text-shaping-sc-3196dd.md)
 - [CVE-2026-97815: Heap Overflow in Windows Error Reporting Opens a Remote Code Execution Path](critical/cve-2026-97815-heap-overflow-in-windows-error-reporting-opens-a--9b6ba1.md)
+- [CVE-2026-97816: Critical Use-After-Free in OpenSSH for Windows Opens a Network Path to Code Execution](critical/cve-2026-97816-critical-use-after-free-in-openssh-for-windows-op-05a6e0.md)
 - [CVE-2026-99304: Integer Overflow in Linux Kernel Ceph Snap Trace Parsing Turns a Bounds Check Into an Out-of-Bounds Read](critical/cve-2026-99304-integer-overflow-in-linux-kernel-ceph-snap-trace--72412e.md)
 - [CVE-2026-99306: Linux Kernel Ceph Client Trusts an Unbounded MDS Rank Count in Monitor-Supplied mdsmaps](critical/cve-2026-99306-linux-kernel-ceph-client-trusts-an-unbounded-mds--dae51c.md)
 - [CVE-2026-99310: Race-Driven Use-After-Free in Linux nfsd Exposes NFSv4 Servers](critical/cve-2026-99310-race-driven-use-after-free-in-linux-nfsd-exposes--ba1194.md)
