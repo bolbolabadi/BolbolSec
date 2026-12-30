@@ -81,6 +81,7 @@
 - [بررسی tracy برای کشف اسکریپت‌نویسی بین‌سایتی در وب‌اپلیکیشن‌ها](informational/tracy-4c8de3.md)
 - [راهنمای عملی Trivy v0.77.0 برای اسکن آسیب‌پذیری، secret و پیکربندی نادرست](informational/trivy-v0-77-0-secret-21de2a.md)
 - [بررسی TrustedSec Specula: ابزار GitHub با اطلاعات فنی محدود](informational/trustedsec-specula-github-b7a045.md)
+- [راه‌اندازی VPN سایت‌به‌سایت با strongSwan و IPsec روی Ubuntu؛ راهنمای کامل swanctl](informational/vpn-strongswan-ipsec-ubuntu-swanctl-d09ecb.md)
 - [ماژول اکسپلویت Web Worker برای PS4 فریم‌ور 14.05: نقد فنی و راهنمای میزبانی صفحه](informational/web-worker-ps4-14-05-41ff27.md)
 - [ابزار wpCrack v1.0: شکستن هش‌های WordPress و پیامد‌های آن برای حساب‌ها](informational/wpcrack-v1-0-wordpress-dd40cd.md)
 
