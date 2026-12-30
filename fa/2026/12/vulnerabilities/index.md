@@ -2699,6 +2699,7 @@
 - [CVE-2026-118158؛ خطر بالقوه اجرای کد از راه دور در Microsoft Exchange Server](critical/cve-2026-118158-microsoft-exchange-server-52ff5c.md)
 - [CVE-2026-118333: سرریز بافر در بخش ویدیوی Google Chrome امکان اجرای کد داخل سندباکس را می‌دهد](critical/cve-2026-118333-google-chrome-d6f91d.md)
 - [CVE-2026-118337: آزادسازی حافظه در بخش Forms کروم؛ اجرای کد دلخواه داخل سندباکس](critical/cve-2026-118337-forms-ec79a8.md)
+- [CVE-2026-118340؛ سرریز عدد صحیح در Skia کروم راه افشای داده‌های میان‌مبدأ را باز می‌کند](critical/cve-2026-118340-skia-285afa.md)
 - [CVE-2026-118355: آسیب‌پذیری use-after-free در Google Chrome امکان اجرای کد درون سندباکس را می‌دهد](critical/cve-2026-118355-use-after-free-google-chrome-32bcb1.md)
 - [CVE-2026-118740؛ حفره سطح‌بندی دسترسی در Microsoft Aspire که قابلیت امنیتی را دور می‌زند](critical/cve-2026-118740-microsoft-aspire-8ba673.md)
 - [CVE-2026-119016: آسیب‌پذیری اجرای کد در Adobe Experience Manager Forms با امتیاز ۹.۹](critical/cve-2026-119016-adobe-experience-manager-forms-f1fbc5.md)
