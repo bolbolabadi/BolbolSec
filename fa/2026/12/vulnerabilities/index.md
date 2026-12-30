@@ -2690,6 +2690,7 @@
 - [CVE-2026-114925: تصاحب Oracle Applications Framework بدون احراز هویت، با امتیاز ۹.۸](critical/cve-2026-114925-oracle-applications-framework-02c89c.md)
 - [CVE-2026-114952: نقص بحرانی در MySQL Server و MySQL Cluster با دسترسی بدون احراز هویت به داده‌ها](critical/cve-2026-114952-mysql-server-mysql-cluster-dc8cdf.md)
 - [آسیب‌پذیری CVE-2026-115689 در Apache Camel Netty HTTP؛ وقتی پیکربندی اشتراکی، احراز هویت را دور می‌زند](critical/cve-2026-115689-apache-camel-netty-http-4a32b6.md)
+- [CVE-2026-115731: اجرای کد از راه دور روی Puppet Server از مسیر گزارش‌های دستکاری‌شده](critical/cve-2026-115731-puppet-server-a52d04.md)
 - [CVE-2026-116375: دور زدن احراز هویت کلاینت مبتنی بر SNI در TLS 1.3](critical/cve-2026-116375-sni-tls-1-3-d7c673.md)
 - [CVE-2026-116692 در MLflow؛ اجرای کد از راه دور در سرویس‌های scorer](critical/cve-2026-116692-mlflow-scorer-821650.md)
 - [CVE-2026-116779: یک «+» در پیام SIP، FreeSWITCH را به اجرای فرمان می‌رس‌اند](critical/cve-2026-116779-sip-freeswitch-d6a280.md)
