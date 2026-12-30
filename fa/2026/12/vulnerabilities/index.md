@@ -2227,6 +2227,7 @@
 - [زنجیره بهره‌برداری وب‌کیت PS4 روی فریم‌ور 14.05؛ نسخه‌ای سریع‌تر و پایدارتر از یک ابزار جیلبریک عمومی](medium/ps4-14-05-3a4712.md)
 - [آسیب‌پذیری‌های تازه درایور psqlODBC؛ نشت داده و دستکاری فایل گزارش از مسیر محلی](medium/psqlodbc-9d96e8.md)
 - [چرخه بی‌پایان بوت ویندوز ۱۱ پس از به‌روزرسانی؛ بررسی درایور قدیمی PxHlpa64.sys](medium/pxhlpa64-sys-18104e.md)
+- [نقص فرار از ماشین مجازی در QEMU؛ ارائه‌دهنده VPS می‌گوید ری‌استارت کافی نیست](medium/qemu-vps-61c144.md)
 - [rclone و نشت توکن B2؛ وقتی یک redirect ساده، اعتبارنامه‌ات را لو می‌دهد](medium/rclone-b2-redirect-b9361d.md)
 - [افشای گذرواژه Redis در لاگ ممیزی Mattermost — بررسی CVE-2026-147478](medium/redis-mattermost-cve-2026-147478-a0e24d.md)
 - [تنزل بی‌صدای جفت‌شدن بلوتوث در هسته لینوکس: وقتی Secure Connections مخفیانه به Just Works قدیمی برمی‌گردد](medium/secure-connections-just-works-34f93f.md)
