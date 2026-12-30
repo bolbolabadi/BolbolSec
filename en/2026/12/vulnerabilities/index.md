@@ -2865,6 +2865,7 @@ Vulnerabilities
 - [CVE-2026-119958: Unauthenticated Out-of-Bounds Write in Windows LDAP Scored 9.8 Critical](critical/cve-2026-119958-unauthenticated-out-of-bounds-write-in-windows-l-ba9b19.md)
 - [CVE-2026-119990: Unauthenticated Privilege Escalation Flaw in Microsoft Azure OpenAI Rated Critical (CVSS 9.8)](critical/cve-2026-119990-unauthenticated-privilege-escalation-flaw-in-mic-adaee5.md)
 - [CVE-2026-120002: Critical Authorization Flaw in Microsoft SharePoint Allows Network Privilege Escalation](critical/cve-2026-120002-critical-authorization-flaw-in-microsoft-sharepo-1f6dfa.md)
+- [CVE-2026-120017: SAP NetWeaver AS ABAP Hit by Unauthenticated Authentication Bypass With a Perfect 10.0 CVSS](critical/cve-2026-120017-sap-netweaver-as-abap-hit-by-unauthenticated-aut-4363d4.md)
 - [CVE-2026-120164: Critical Authorization Bypass in SAP Kyma API Gateway Exposes Protected Functionality](critical/cve-2026-120164-critical-authorization-bypass-in-sap-kyma-api-ga-1f63e7.md)
 - [CVE-2026-120172: Critical Unauthenticated Memory Corruption Flaw in SAP HANA Exposed via SQL Port](critical/cve-2026-120172-critical-unauthenticated-memory-corruption-flaw--922388.md)
 - [CVE-2026-120353: Critical Double-Rendering Flaw Enables Worker Command Execution in Apache Airflow Providers](critical/cve-2026-120353-critical-double-rendering-flaw-enables-worker-co-03e02d.md)
