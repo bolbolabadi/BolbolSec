@@ -2615,6 +2615,7 @@
 - [دور زدن محدودیت درایو M.2 نسل چهار در PS5 جیلبریک‌شده؛ ابزاری که فقط با میان‌افزار ۱۳.۴۰ و فقط در لینوکس جواب می‌دهد](informational/m-2-ps5-88ab0a.md)
 - [Maat؛ ابزاری برای تحلیل دودویی، بدون شواهد آسیب‌پذیری تأیید‌شده](informational/maat-8f7c82.md)
 - [ابزار نصب macOS روی OPPO Pad 4 Pro و سایه CVE-2026-98260؛ متنی که اخطار امنیتی نیست](informational/macos-oppo-pad-4-pro-cve-2026-98260-de38ce.md)
+- [NemesIIS زیر سایه هشدار مشترک اروپا؛ آنچه تأیید شده و آنچه هنوز نه](informational/nemesiis-93b6ed.md)
 - [فراخوان NSA برای تسریع رمزنگاری پساکوانتومی؛ تهدیدی آینده‌نگر با پیامد‌های خرید سخت‌افزاری](informational/nsa-bacde9.md)
 - [OceanLens؛ یک ادعای بهره‌برداری تأییدنشده که هنوز آسیب‌پذیری نیست](informational/oceanlens-a1b32e.md)
 - [OpenJPEG 2.3.0 در معرض تخصیص بیش از حد حافظه و انکار سرویس](informational/openjpeg-2-3-0-c68dcd.md)
