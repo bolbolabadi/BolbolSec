@@ -2645,6 +2645,7 @@
 
 - [تزریق کد بحرانی در Adobe Experience Manager Forms؛ CVE-2026-119015 راه اجرای کد دلخواه را باز می‌کند](critical/adobe-experience-manager-forms-cve-2026-119015-cabce9.md)
 - [دو مسیر قدیمی برای تسلط بر پایگاه داده: ارتقای امتیازات در Apache CouchDB و اجرای کد در OrientDB](critical/apache-couchdb-orientdb-858532.md)
+- [تزریق فرمان در Azure Pipelines مایکروسافت؛ آسیب‌پذیری CVE-2026-105014 با CVSS 9.1](critical/azure-pipelines-cve-2026-105014-cvss-9-1-481274.md)
 - [دو مسیر بحرانی در Bahmni Core: نوشتن فایل از راه دور و تزریق SQL](critical/bahmni-core-sql-3fa1c3.md)
 - [فرار از جعبه شنی در CanvasWebGL؛ CVE-2026-135520 با امتیاز ۹.۶ فایرفاکس و تاندربرد را هدف می‌گیرد](critical/canvaswebgl-cve-2026-135520-ae6888.md)
 - [سرریز عدد صحیح در Ceph هستهٔ لینوکس؛ CVE-2026-99304 و خواندن حافظهٔ هسته با یک پیام اسنپ‌شات](critical/ceph-cve-2026-99304-07bdc9.md)
