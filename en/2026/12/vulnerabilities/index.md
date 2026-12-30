@@ -3152,6 +3152,7 @@ Vulnerabilities
 - [CVE-2026-160620: PaperCut NG/MF Resolves Admin Rights From a Normalized Username](critical/cve-2026-160620-papercut-ng-mf-resolves-admin-rights-from-a-norm-e02899.md)
 - [CVE-2026-162279: Ruby debug Skips Cookie Checks for DAP and CDP, Exposing Code Execution](critical/cve-2026-162279-ruby-debug-skips-cookie-checks-for-dap-and-cdp-e-2fe6bc.md)
 - [CVE-2026-162280: Ruby debug Cookie Bypass Turns an Exposed Remote Debugger Into Remote Code Execution](critical/cve-2026-162280-ruby-debug-cookie-bypass-turns-an-exposed-remote-65cb34.md)
+- [CVE-2026-162357: Session Isolation Failure in UniFi OS Enables Network Authentication Bypass](critical/cve-2026-162357-session-isolation-failure-in-unifi-os-enables-ne-c12cdb.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
