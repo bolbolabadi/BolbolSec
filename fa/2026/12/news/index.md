@@ -584,6 +584,7 @@
 - [برای هر فراخوان یک کلید: راهنمای SSOJet برای انتخاب روش احراز هویت](informational/ssojet-520dd2.md)
 - [دوره آموزشی امنیت ابری Techonquer: خبر شروع ثبت‌نام، نه یک آسیب‌پذیری](informational/techonquer-b1ee42.md)
 - [TP-Link Systems حالا Arqorem است؛ نام مصرفی TP-Link اما عوض نمی‌شود](informational/tp-link-systems-arqorem-tp-link-c478f5.md)
+- [وقتی هیچ‌چیز نمی‌ترکد؛ درس Y2K برای گذار پساـکوانتومی](informational/y2k-881a36.md)
 - [امنیت در عصر عامل‌های هوش مصنوعی: Zscaler کنترل‌ها را به هویت‌های AI می‌برد](informational/zscaler-ai-eabcc4.md)
 
 ## Critical
