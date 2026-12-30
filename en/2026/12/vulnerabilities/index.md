@@ -1920,6 +1920,7 @@ Vulnerabilities
 - [EUVD-2026-154717: Publicly Exploitable Stack Overflow Reported in BlackVue K970X Plus 1.003](high/euvd-2026-154717-publicly-exploitable-stack-overflow-reported-in-d1a18b.md)
 - [EUVD-2026-157577: Stored XSS in Event Tickets Manager for WooCommerce Plugin Exposes Admin Sessions](high/euvd-2026-157577-stored-xss-in-event-tickets-manager-for-woocomm-7217a1.md)
 - [EUVD-2026-157580: Administrator Account Takeover in ERP WooCommerce CRM Plugin](high/euvd-2026-157580-administrator-account-takeover-in-erp-woocommer-79a905.md)
+- [EUVD-2026-170570: Unauthenticated Bypass in Xinhu RockOA Login Handler Ships With a Public Exploit](high/euvd-2026-170570-unauthenticated-bypass-in-xinhu-rockoa-login-ha-b1dbd7.md)
 - [Halo Pulls Its Entire Hosted HaloPSA Platform Offline After a No-Login Exploit Goes Public](high/halo-pulls-its-entire-hosted-halopsa-platform-offline-after-a-no-fe263f.md)
 - [Halo2Shell: Public Unauthenticated Exploit Chain Targets HaloPSA While Core Details Stay Unconfirmed](high/halo2shell-public-unauthenticated-exploit-chain-targets-halopsa--875ef3.md)
 - [Header Rotation Defeats Reset Rate Limits: CVE-2026-146607 Targets iFlytek SkillHub](high/header-rotation-defeats-reset-rate-limits-cve-2026-146607-target-7efc38.md)
