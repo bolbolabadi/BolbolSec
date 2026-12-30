@@ -3183,6 +3183,7 @@ Vulnerabilities
 - [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
 - [CVE-2026-85844: Unauthenticated Kerberos Authentication Bypass in Windows 10 1607 Carries a CVSS Score of 9.8](critical/cve-2026-85844-unauthenticated-kerberos-authentication-bypass-in-74d0a2.md)
 - [CVE-2026-87904: Veeam SSH Flaw Opens a Path to SYSTEM-Level Code Execution](critical/cve-2026-87904-veeam-ssh-flaw-opens-a-path-to-system-level-code--c0490c.md)
+- [CVE-2026-88092: Critical HTTP Request Smuggling Flaw in Microsoft ASP.NET Core 11.0](critical/cve-2026-88092-critical-http-request-smuggling-flaw-in-microsoft-d9ae03.md)
 - [CVE-2026-88156: Critical Outlook Stack Overflow Enables Remote Code Execution](critical/cve-2026-88156-critical-outlook-stack-overflow-enables-remote-co-8bf5be.md)
 - [CVE-2026-88178: Critical Use-After-Free in Microsoft PowerPoint Code Execution](critical/cve-2026-88178-critical-use-after-free-in-microsoft-powerpoint-c-322733.md)
 - [CVE-2026-88218: Windows DNS Double Free Opens Unauthenticated RCE Path](critical/cve-2026-88218-windows-dns-double-free-opens-unauthenticated-rce-2b5ed0.md)
