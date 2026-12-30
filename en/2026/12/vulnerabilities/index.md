@@ -2862,6 +2862,7 @@ Vulnerabilities
 - [CVE-2026-116928: Critical-Scored Out-of-Bounds Write in Windows Search Component](critical/cve-2026-116928-critical-scored-out-of-bounds-write-in-windows-s-c612b7.md)
 - [CVE-2026-116945: Critical Heap Overflow in Microsoft SQL Server 2017 Opens a Network Path to Code Execution](critical/cve-2026-116945-critical-heap-overflow-in-microsoft-sql-server-2-9ec8f9.md)
 - [CVE-2026-118158: Critical Use-After-Free Vulnerability in Microsoft Exchange Server](critical/cve-2026-118158-critical-use-after-free-vulnerability-in-microso-f35fa2.md)
+- [CVE-2026-118305: Type Confusion in Chrome's Turbolev Component Allows In-Sandbox Code Execution](critical/cve-2026-118305-type-confusion-in-chrome-s-turbolev-component-al-9fe8ef.md)
 - [CVE-2026-118312: Chrome's Paint Component Leaks Cross-Origin Data, Fixed in 156.0.8078.73](critical/cve-2026-118312-chrome-s-paint-component-leaks-cross-origin-data-0ab67f.md)
 - [CVE-2026-118316: Chrome V8 Use-After-Free Opens In-Sandbox Code Execution Path](critical/cve-2026-118316-chrome-v8-use-after-free-opens-in-sandbox-code-e-55d732.md)
 - [CVE-2026-118321: Use-After-Free in Chrome for Android Offers a Route Out of the Renderer Sandbox](critical/cve-2026-118321-use-after-free-in-chrome-for-android-offers-a-ro-9d5623.md)
