@@ -2670,6 +2670,7 @@
 - [CVE-2026-109467؛ نقص احراز هویت در Azure DevOps و خطر اجرای کد از راه دور](critical/cve-2026-109467-azure-devops-66c609.md)
 - [CVE-2026-109484: ارتقای امتیازات بدون احراز هویت در Azure App Service با امتیاز بحرانی ۱۰](critical/cve-2026-109484-azure-app-service-c641b2.md)
 - [CVE-2026-110063: ارتقای امتیازات از راه دور در VM Inspector مایکروسافت با CVSS 10](critical/cve-2026-110063-vm-inspector-cvss-10-299805.md)
+- [آسیب‌پذیری CVE-2026-110159 در گوگل کروم: سطح‌بندی دسترسی نادرست در Updater و اجرای کد بیرون از سندباکس](critical/cve-2026-110159-updater-459e73.md)
 - [CVE-2026-110165: خطای حافظه در Chrome اندروید که می‌تواند سندباکس را دور بزند](critical/cve-2026-110165-chrome-dce7bb.md)
 - [CVE-2026-110389 — سرریز بافر بحرانی در Hitachi JP1/SNMP System Observer](critical/cve-2026-110389-hitachi-jp1-snmp-system-observer-bfed10.md)
 - [CVE-2026-111057: دسترسی بدون احراز هویت به پایانه Mercury](critical/cve-2026-111057-mercury-a44f6c.md)
