@@ -2674,6 +2674,7 @@
 - [CVE-2026-105008؛ جعل هویت در Windows Schannel با امتیاز ۹ و جزئیات ناقص](critical/cve-2026-105008-windows-schannel-dc7bb9.md)
 - [CVE-2026-105016؛ سرریز heap در Microsoft QUIC با امتیاز ۹.۸ و ابهام در نگاشت محصول](critical/cve-2026-105016-heap-microsoft-quic-e7ba0f.md)
 - [CVE-2026-106234: خطای use after free در Network کروم و اجرای احتمالی کد بیرون از سندباکس با یک افزونهٔ ساختگی](critical/cve-2026-106234-use-after-free-network-c9c659.md)
+- [CVE-2026-106237: نشت اطلاعات در Chrome و دور زدن جداسازی سایت](critical/cve-2026-106237-chrome-555e8a.md)
 - [CVE-2026-106239؛ سرریز عدد صحیح در WebGL کروم اندروید راه اجرای کد بیرون از جعبه امنیتی را باز می‌کند](critical/cve-2026-106239-webgl-66a848.md)
 - [CVE-2026-106281: خطای use-after-free در Tint مرورگر کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-106281-use-after-free-tint-883a34.md)
 - [CVE-2026-106294: پاک‌سازی ناقص در Chromoting کروم روی مک، راه دور زدن محدودیت‌های سیستم را باز می‌کند](critical/cve-2026-106294-chromoting-fe0601.md)
