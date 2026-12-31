@@ -2669,6 +2669,7 @@
 - [CVE-2026-100284؛ تزریق دستور ریشه‌ای بدون احراز هویت در Western Digital My Cloud OS 3](critical/cve-2026-100284-western-digital-my-cloud-os-3-de0472.md)
 - [CVE-2026-102210: سرریز بافر هپ در Windows Text Shaping ویندوز ۱۰ 1809 و خطر اجرای کد از راه دور](critical/cve-2026-102210-windows-text-shaping-1809-81be54.md)
 - [CVE-2026-102238: اجرای کد از راه دور در Visual Studio Code با نقص پیمایش مسیر](critical/cve-2026-102238-visual-studio-code-b4c45a.md)
+- [CVE-2026-102322: اجرای کد از راه دور در گوگل کروم با یک صفحه HTML ساختگی](critical/cve-2026-102322-html-a766dc.md)
 - [CVE-2026-103161: انتقال متن‌آشکار داده در SA REST API محصول HCL BigFix Server Automation با امتیاز ۹.۱](critical/cve-2026-103161-sa-rest-api-hcl-bigfix-server-automation-ff1962.md)
 - [CVE-2026-104071؛ افشای فایل و اجرای کد از راه دور در افزونه ACS برای SPIP](critical/cve-2026-104071-acs-spip-c29fd6.md)
 - [CVE-2026-105008؛ جعل هویت در Windows Schannel با امتیاز ۹ و جزئیات ناقص](critical/cve-2026-105008-windows-schannel-dc7bb9.md)
