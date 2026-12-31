@@ -3183,6 +3183,7 @@ Vulnerabilities
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
 - [CVE-2026-80095: Critical SharePoint Server XSS Flaw Enables Network Privilege Escalation](critical/cve-2026-80095-critical-sharepoint-server-xss-flaw-enables-netwo-d85643.md)
 - [CVE-2026-83748: Critical Heap Overflow in Windows Error Reporting Claims Network Code Execution](critical/cve-2026-83748-critical-heap-overflow-in-windows-error-reporting-aab4b6.md)
+- [CVE-2026-83770: Critical Heap Overflow in Windows Text Shaping Exposes Unauthenticated Remote Code Execution (CVSS 9.8)](critical/cve-2026-83770-critical-heap-overflow-in-windows-text-shaping-ex-0f5c41.md)
 - [CVE-2026-83780: Critical Use-After-Free in the Windows CCFFilter Driver Enables Unauthenticated Network Code Execution](critical/cve-2026-83780-critical-use-after-free-in-the-windows-ccffilter--336011.md)
 - [CVE-2026-83782: Critical Heap Overflow in Windows Shell Enables Remote Code Execution](critical/cve-2026-83782-critical-heap-overflow-in-windows-shell-enables-r-081807.md)
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
