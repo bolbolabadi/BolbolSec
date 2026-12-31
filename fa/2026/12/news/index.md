@@ -606,6 +606,7 @@
 - [دوره آموزشی امنیت ابری Techonquer: خبر شروع ثبت‌نام، نه یک آسیب‌پذیری](informational/techonquer-b1ee42.md)
 - [آنthropic ماژول پنهان انگشت‌نگاری را از Claude Desktop برداشت؛ کد مشابه در اندروید و iOS هم غیرفعال شد](informational/thropic-claude-desktop-ios-55c3ea.md)
 - [TP-Link Systems حالا Arqorem است؛ نام مصرفی TP-Link اما عوض نمی‌شود](informational/tp-link-systems-arqorem-tp-link-c478f5.md)
+- [دیباگ سریال روی تلویزیون سامسونگ UE55MU6655U؛ وقتی پورت سرویس قفل را باز می‌کند](informational/ue55mu6655u-cf972d.md)
 - [وقتی هیچ‌چیز نمی‌ترکد؛ درس Y2K برای گذار پساـکوانتومی](informational/y2k-881a36.md)
 - [امنیت در عصر عامل‌های هوش مصنوعی: Zscaler کنترل‌ها را به هویت‌های AI می‌برد](informational/zscaler-ai-eabcc4.md)
 
