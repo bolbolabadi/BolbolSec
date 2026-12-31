@@ -3232,6 +3232,7 @@ Vulnerabilities
 - [CVE-2026-96924: Unauthenticated Code Execution in Windows OLE Rated 9.8 — With Patch and Exploit Details Still Missing](critical/cve-2026-96924-unauthenticated-code-execution-in-windows-ole-rat-3e2e6f.md)
 - [CVE-2026-96934: Pre-Auth Use-After-Free in Windows DHCP Server Carries a 9.8 CVSS Score](critical/cve-2026-96934-pre-auth-use-after-free-in-windows-dhcp-server-ca-59d33e.md)
 - [CVE-2026-97016: Heap Overflow in Microsoft Outlook Opens Network Code Execution Path](critical/cve-2026-97016-heap-overflow-in-microsoft-outlook-opens-network--5c4267.md)
+- [CVE-2026-97229: GitLab CI/CD Regex Flaw Enables Unauthenticated Code Execution](critical/cve-2026-97229-gitlab-ci-cd-regex-flaw-enables-unauthenticated-c-7be754.md)
 - [CVE-2026-97749: Outlook Double Free Opens a Remote Code Execution Path](critical/cve-2026-97749-outlook-double-free-opens-a-remote-code-execution-3979d9.md)
 - [CVE-2026-97785: A CVSS 10.0 Authentication Bypass Lands on Microsoft Entra Application Proxy](critical/cve-2026-97785-a-cvss-10-0-authentication-bypass-lands-on-micros-1535cf.md)
 - [CVE-2026-97805: Critical Out-of-Bounds Read in the Windows Partition Management Driver Comes With an Unverified RCE Claim](critical/cve-2026-97805-critical-out-of-bounds-read-in-the-windows-partit-fd1556.md)
