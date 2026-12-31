@@ -2832,6 +2832,7 @@ Vulnerabilities
 - [CVE-2026-100100: Critical Authentication Bypass in Linux Kernel NVMe over Fabrics Allows Unauthenticated Namespace Access](critical/cve-2026-100100-critical-authentication-bypass-in-linux-kernel-n-34f68f.md)
 - [CVE-2026-100202: Unauthenticated Use-After-Free in Windows Message Queuing Queue Manager Rated 9.8](critical/cve-2026-100202-unauthenticated-use-after-free-in-windows-messag-e34407.md)
 - [CVE-2026-100219: Critical Use-After-Free in Microsoft QUIC Lands With a 9.8 Score and Little Else](critical/cve-2026-100219-critical-use-after-free-in-microsoft-quic-lands--ba1a9e.md)
+- [CVE-2026-100222: Critical Heap Overflow in Microsoft Network Policy Server Exposes Unauthenticated Remote Code Execution](critical/cve-2026-100222-critical-heap-overflow-in-microsoft-network-poli-22b08f.md)
 - [CVE-2026-100284: Unauthenticated Root Command Injection in Western Digital My Cloud OS 3](critical/cve-2026-100284-unauthenticated-root-command-injection-in-wester-7e0b14.md)
 - [CVE-2026-102238: Path Traversal in Visual Studio Code Puts Network-Reachable Code Execution on the Table](critical/cve-2026-102238-path-traversal-in-visual-studio-code-puts-networ-86db3b.md)
 - [CVE-2026-103161: HCL BigFix Server Automation SA REST API Sends Sensitive Data in Cleartext (CVSS 9.1)](critical/cve-2026-103161-hcl-bigfix-server-automation-sa-rest-api-sends-s-25c98e.md)
