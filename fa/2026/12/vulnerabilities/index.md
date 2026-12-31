@@ -3054,5 +3054,6 @@
 - [فرار از جعبه شنی در Graphics: Text — CVE-2026-135506 در Firefox و Thunderbird رفع شد](critical/graphics-text-cve-2026-135506-firefox-thunderbird-3928ba.md)
 - [ارتقای امتیازات بدون مجوز در Microsoft Azure API Management با CVE-2026-139934](critical/microsoft-azure-api-management-cve-2026-139934-11c4e0.md)
 - [جعل هویت شبک‌های در Microsoft Teams SDK با CVE-2026-139933](critical/microsoft-teams-sdk-cve-2026-139933-8c3e3d.md)
+- [PaperCut NG و MF زیر حمله روز صفر: CVE-2026-160619 و CVE-2026-160620](critical/papercut-ng-mf-cve-2026-160619-cve-2026-160620-202baf.md)
 - [سرریز عدد صحیح در V8 کروم: CVE-2026-91728 اجرای کد از راه دور با یک صفحه HTML](critical/v8-cve-2026-91728-html-96e9c2.md)
 - [بررسی خانواده آسیب‌پذیری‌های websocket-driver در Faye؛ از تکرار پیام تا انکار سرویس](critical/websocket-driver-faye-ffbb24.md)
