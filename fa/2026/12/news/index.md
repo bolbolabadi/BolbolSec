@@ -498,6 +498,7 @@
 - [۴۰ مخزن آلوده در Hugging Face: وقتی فایل مدل هوش مصنوعی پیش از اولین پاسخ، کد اجرا می‌کند](informational/hugging-face-a30580.md)
 - [طعمه‌های جعلی ابزار تقلب بازی در Hugging Face و GitHub؛ تهدیدی علیه کاربران](informational/hugging-face-github-fda617.md)
 - [IEC 62443-3-3؛ چارچوب امنیتی عملی برای سامانه‌های صنعتی و OT](informational/iec-62443-3-3-ot-4649a6.md)
+- [iptables روی سرور لینوکس: فایروالی که خودت می‌چینی و تله‌ای که می‌تواند SSH را ببندد](informational/iptables-ssh-d51a59.md)
 - [کدنویسی با هوش مصنوعی بدون مهندس: تجربه Isabella Wang در CodeRabbit با Codex](informational/isabella-wang-coderabbit-codex-1cf5c1.md)
 - [حمله به سرور‌های یک ISP با کمک CyberStrikeAI؛ هوش مصنوعی سرعت نفوذ را بالا برد](informational/isp-cyberstrikeai-70e25e.md)
 - [iStat Menus 7؛ ابزار پایش macOS با پیشنهاد خرید تخفیف‌دار](informational/istat-menus-7-macos-4b16b0.md)
