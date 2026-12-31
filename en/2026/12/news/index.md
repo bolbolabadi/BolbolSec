@@ -97,6 +97,7 @@ News
 - [Autonomous AI Agents Reportedly Ran the ARTEX Pen-Testing Framework Against 51 U.S. Organizations](medium/autonomous-ai-agents-reportedly-ran-the-artex-pen-testing-framew-e2731c.md)
 - [Bank of India Freezes Online Transfers and New Beneficiaries After Suspected Credential Compromise](medium/bank-of-india-freezes-online-transfers-and-new-beneficiaries-aft-466b51.md)
 - [BreachForums (bf[.]st) Database Exposure: 711,500 Email Addresses and Argon2 Hashes Surface in December 2026](medium/breachforums-bf-st-database-exposure-711-500-email-addresses-and-7f28a2.md)
+- [Brunello Cucinelli Confirms Stolen Corporate Data and a December 30 Ransom Demand](medium/brunello-cucinelli-confirms-stolen-corporate-data-and-a-december-fb01c8.md)
 - [Canada Detects Suspected AI-Enabled Intrusions in Federal Networks: NEXCOL Breach and Precautionary Service Outages](medium/canada-detects-suspected-ai-enabled-intrusions-in-federal-networ-59bd69.md)
 - [Christmas Intrusion: Attacker Steals Copies of Two Gemini 4 Models From Google Testing Environment](medium/christmas-intrusion-attacker-steals-copies-of-two-gemini-4-model-fa57d2.md)
 - [Cloud Credential Rotation Is Not Enough When OIDC Trust Remains](medium/cloud-credential-rotation-is-not-enough-when-oidc-trust-remains-2f876e.md)
