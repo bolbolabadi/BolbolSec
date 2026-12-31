@@ -2830,6 +2830,7 @@ Vulnerabilities
 - [CVE-2025-55182 (React2Shell): Pre-Auth RCE in React Server Components Exposes Next.js App Router](critical/cve-2025-55182-react2shell-pre-auth-rce-in-react-server-componen-119f48.md)
 - [CVE-2026-100051: Critical Out-of-Bounds Read in Linux Kernel RDS Handshake Processing](critical/cve-2026-100051-critical-out-of-bounds-read-in-linux-kernel-rds--516776.md)
 - [CVE-2026-100100: Critical Authentication Bypass in Linux Kernel NVMe over Fabrics Allows Unauthenticated Namespace Access](critical/cve-2026-100100-critical-authentication-bypass-in-linux-kernel-n-34f68f.md)
+- [CVE-2026-100219: Critical Use-After-Free in Microsoft QUIC Lands With a 9.8 Score and Little Else](critical/cve-2026-100219-critical-use-after-free-in-microsoft-quic-lands--ba1a9e.md)
 - [CVE-2026-100284: Unauthenticated Root Command Injection in Western Digital My Cloud OS 3](critical/cve-2026-100284-unauthenticated-root-command-injection-in-wester-7e0b14.md)
 - [CVE-2026-102238: Path Traversal in Visual Studio Code Puts Network-Reachable Code Execution on the Table](critical/cve-2026-102238-path-traversal-in-visual-studio-code-puts-networ-86db3b.md)
 - [CVE-2026-103161: HCL BigFix Server Automation SA REST API Sends Sensitive Data in Cleartext (CVSS 9.1)](critical/cve-2026-103161-hcl-bigfix-server-automation-sa-rest-api-sends-s-25c98e.md)
