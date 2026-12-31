@@ -3179,6 +3179,7 @@ Vulnerabilities
 - [CVE-2026-59367: Spring LDAP Test Server Exposes Administrative Directory Access](critical/cve-2026-59367-spring-ldap-test-server-exposes-administrative-di-bd8a19.md)
 - [CVE-2026-59411: Spring Boot Actuator Security Disabled on Cloud Foundry](critical/cve-2026-59411-spring-boot-actuator-security-disabled-on-cloud-f-054ec3.md)
 - [CVE-2026-59414: Trailing-Slash Mismatch Can Bypass Path Security Rules](critical/cve-2026-59414-trailing-slash-mismatch-can-bypass-path-security--ebf2e4.md)
+- [CVE-2026-69634: Windows iSCSI Heap Overflow Carries a 9.8 CVSS Score](critical/cve-2026-69634-windows-iscsi-heap-overflow-carries-a-9-8-cvss-sc-ffbb3c.md)
 - [CVE-2026-70242: Critical Heap Overflow in Microsoft Outlook Enables Network Code Execution](critical/cve-2026-70242-critical-heap-overflow-in-microsoft-outlook-enabl-f2632c.md)
 - [CVE-2026-70279: Unauthenticated XSS in Microsoft Exchange Server 2016/2019](critical/cve-2026-70279-unauthenticated-xss-in-microsoft-exchange-server--d683f7.md)
 - [CVE-2026-76519: Crafted Email Attachments Can Yield Root on Cisco Secure Email Gateway](critical/cve-2026-76519-crafted-email-attachments-can-yield-root-on-cisco-2c70a3.md)
