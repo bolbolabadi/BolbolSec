@@ -608,6 +608,7 @@
 
 - [CVE-2026-124997؛ تصاحب حساب Administrator در افزونه frogerme WP Remote Users Sync](critical/cve-2026-124997-administrator-frogerme-wp-remote-users-sync-f5f51d.md)
 - [CVE-2026-140094؛ ارتقای امتیازات بحرانی در OpenShift از مسیر TemplateInstance](critical/cve-2026-140094-openshift-templateinstance-19311b.md)
+- [CVE-2026-83517: سرریز بافر در Windows Media Foundation راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-83517-windows-media-foundation-f22432.md)
 - [نفوذ خودکار به ۸۱ سرور دولتی آمریکا با بهره‌برداری از NemesIIS](critical/nemesiis-a58b08.md)
 - [نفوذ به ۸۱ سرور دولتی آمریکا در کمتر از ۱۳ ساعت؛ بهره‌برداری از آسیب‌پذیری NemesIIS با کمک هوش مصنوعی](critical/nemesiis-d9f27b.md)
 - [افشای گسترده داده بیماران NHS Dumfries and Galloway پس از نفوذ با حساب معتبر](critical/nhs-dumfries-and-galloway-b55b23.md)
