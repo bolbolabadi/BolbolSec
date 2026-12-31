@@ -2841,6 +2841,7 @@ Vulnerabilities
 - [CVE-2026-104071: Unauthenticated File Inclusion in the ACS Plugin for SPIP Enables Arbitrary Code Execution](critical/cve-2026-104071-unauthenticated-file-inclusion-in-the-acs-plugin-3d9e54.md)
 - [CVE-2026-105014: Critical Command Injection in Microsoft Azure Pipelines Puts CI/CD Execution at Risk](critical/cve-2026-105014-critical-command-injection-in-microsoft-azure-pi-f221a6.md)
 - [CVE-2026-105016: Microsoft QUIC Heap Overflow Carries 9.8 CVSS and Remote Code Execution Risk](critical/cve-2026-105016-microsoft-quic-heap-overflow-carries-9-8-cvss-an-4b2837.md)
+- [CVE-2026-106195: Chromoting Authorization Bypass in Chrome for macOS Arrives With a Split Severity Verdict](critical/cve-2026-106195-chromoting-authorization-bypass-in-chrome-for-ma-038ddf.md)
 - [CVE-2026-106237: Chrome Permissions Flaw Lets a Crafted HTML Page Break Site Isolation](critical/cve-2026-106237-chrome-permissions-flaw-lets-a-crafted-html-page-446dc3.md)
 - [CVE-2026-106239: WebGL Integer Overflow in Chrome for Android Raises Sandbox-Escape Concerns](critical/cve-2026-106239-webgl-integer-overflow-in-chrome-for-android-rai-a87d08.md)
 - [CVE-2026-106281: Use-After-Free in Chrome's Tint Component Opens a Path to Out-of-Sandbox Code Execution](critical/cve-2026-106281-use-after-free-in-chrome-s-tint-component-opens--adb4d2.md)
