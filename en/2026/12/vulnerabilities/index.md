@@ -2840,6 +2840,7 @@ Vulnerabilities
 - [CVE-2026-103161: HCL BigFix Server Automation SA REST API Sends Sensitive Data in Cleartext (CVSS 9.1)](critical/cve-2026-103161-hcl-bigfix-server-automation-sa-rest-api-sends-s-25c98e.md)
 - [CVE-2026-103947: Nessus Plugin Archive Integrity Gap Opens a Code-Delivery Path Before 10.12.5](critical/cve-2026-103947-nessus-plugin-archive-integrity-gap-opens-a-code-d276d0.md)
 - [CVE-2026-104071: Unauthenticated File Inclusion in the ACS Plugin for SPIP Enables Arbitrary Code Execution](critical/cve-2026-104071-unauthenticated-file-inclusion-in-the-acs-plugin-3d9e54.md)
+- [CVE-2026-104286: Unauthenticated Path Traversal in Fortinet FortiMail Opens Arbitrary File Write (CVSS 9.8)](critical/cve-2026-104286-unauthenticated-path-traversal-in-fortinet-forti-7af4fc.md)
 - [CVE-2026-105014: Critical Command Injection in Microsoft Azure Pipelines Puts CI/CD Execution at Risk](critical/cve-2026-105014-critical-command-injection-in-microsoft-azure-pi-f221a6.md)
 - [CVE-2026-105016: Microsoft QUIC Heap Overflow Carries 9.8 CVSS and Remote Code Execution Risk](critical/cve-2026-105016-microsoft-quic-heap-overflow-carries-9-8-cvss-an-4b2837.md)
 - [CVE-2026-106195: Chromoting Authorization Bypass in Chrome for macOS Arrives With a Split Severity Verdict](critical/cve-2026-106195-chromoting-authorization-bypass-in-chrome-for-ma-038ddf.md)
