@@ -2844,6 +2844,7 @@ Vulnerabilities
 - [CVE-2026-105016: Microsoft QUIC Heap Overflow Carries 9.8 CVSS and Remote Code Execution Risk](critical/cve-2026-105016-microsoft-quic-heap-overflow-carries-9-8-cvss-an-4b2837.md)
 - [CVE-2026-106195: Chromoting Authorization Bypass in Chrome for macOS Arrives With a Split Severity Verdict](critical/cve-2026-106195-chromoting-authorization-bypass-in-chrome-for-ma-038ddf.md)
 - [CVE-2026-106197: Critical Use-After-Free in Google Chrome Browser Component Allows Code Execution Outside the Sandbox](critical/cve-2026-106197-critical-use-after-free-in-google-chrome-browser-c70572.md)
+- [CVE-2026-106227: Use-After-Free in Google Chrome Core Enables Code Execution Outside the Sandbox](critical/cve-2026-106227-use-after-free-in-google-chrome-core-enables-cod-d2bd67.md)
 - [CVE-2026-106237: Chrome Permissions Flaw Lets a Crafted HTML Page Break Site Isolation](critical/cve-2026-106237-chrome-permissions-flaw-lets-a-crafted-html-page-446dc3.md)
 - [CVE-2026-106239: WebGL Integer Overflow in Chrome for Android Raises Sandbox-Escape Concerns](critical/cve-2026-106239-webgl-integer-overflow-in-chrome-for-android-rai-a87d08.md)
 - [CVE-2026-106281: Use-After-Free in Chrome's Tint Component Opens a Path to Out-of-Sandbox Code Execution](critical/cve-2026-106281-use-after-free-in-chrome-s-tint-component-opens--adb4d2.md)
