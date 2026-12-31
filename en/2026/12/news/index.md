@@ -45,6 +45,7 @@ News
 - [European Banks Pull Online Services as Confirmed Breaches and Outages Hit Six Countries](high/european-banks-pull-online-services-as-confirmed-breaches-and-ou-e25bfc.md)
 - [Fake Adobe Update Emails Deploy Remote Access Trojans at Scale](high/fake-adobe-update-emails-deploy-remote-access-trojans-at-scale-0a8410.md)
 - [FCA Warns UK Financial Sector Is Unprepared for a Severe Cyber Crisis](high/fca-warns-uk-financial-sector-is-unprepared-for-a-severe-cyber-c-8ac313.md)
+- [France Pulls Tax and Licence Services Offline as Cyberattacks Reach 'Unprecedented' Scale](high/france-pulls-tax-and-licence-services-offline-as-cyberattacks-re-158755.md)
 - [From Defacement to Logic Tampering: TGR-STA-1128 Reshapes CyberAv3ngers ICS Attacks Against Exposed Plant Gear](high/from-defacement-to-logic-tampering-tgr-sta-1128-reshapes-cyberav-5a59c5.md)
 - [GeoVision Camera Software Exploitation Leads to XMRig Deployment on Windows Systems](high/geovision-camera-software-exploitation-leads-to-xmrig-deployment-20c828.md)
 - [GL.iNet GoodCloud Compromise: Cloud-Side Permission Error Pushed Rogue Commands to Routers and KVMs](high/gl-inet-goodcloud-compromise-cloud-side-permission-error-pushed--2c4722.md)
