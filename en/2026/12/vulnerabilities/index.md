@@ -2843,6 +2843,7 @@ Vulnerabilities
 - [CVE-2026-105016: Microsoft QUIC Heap Overflow Carries 9.8 CVSS and Remote Code Execution Risk](critical/cve-2026-105016-microsoft-quic-heap-overflow-carries-9-8-cvss-an-4b2837.md)
 - [CVE-2026-106294: Incomplete Cleanup in Chrome's Chromoting on macOS Leaves an Access-Restriction Bypass Path](critical/cve-2026-106294-incomplete-cleanup-in-chrome-s-chromoting-on-mac-c0e031.md)
 - [CVE-2026-106329: Chrome FileSystem Authorization Flaw Described as a Route Past the Sandbox](critical/cve-2026-106329-chrome-filesystem-authorization-flaw-described-a-9b585b.md)
+- [CVE-2026-106358: Chrome Navigation Use-After-Free Opens Path to Sandbox-Escaping RCE](critical/cve-2026-106358-chrome-navigation-use-after-free-opens-path-to-s-e34653.md)
 - [CVE-2026-106382: Critical Use-After-Free in Chrome's Chromecast Component Opens a Sandbox Escape Path](critical/cve-2026-106382-critical-use-after-free-in-chrome-s-chromecast-c-b2b75c.md)
 - [CVE-2026-106401: Chrome Media Out-of-Bounds Write With a Split Severity Score](critical/cve-2026-106401-chrome-media-out-of-bounds-write-with-a-split-se-1688c3.md)
 - [CVE-2026-107439: Path Traversal Vulnerability Disclosed in Hitachi JP1/Integrated Management Managers](critical/cve-2026-107439-path-traversal-vulnerability-disclosed-in-hitach-eac58c.md)
