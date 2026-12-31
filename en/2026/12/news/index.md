@@ -583,6 +583,7 @@ News
 - [Security Platform Rankings for 2027: What the Shortlists Actually Tell Security Leaders](informational/security-platform-rankings-for-2027-what-the-shortlists-actually-8cbe94.md)
 - [Signal or Noise? Reading the Techevonquer Cloud Security Engineer Program Announcement](informational/signal-or-noise-reading-the-techevonquer-cloud-security-engineer-08db78.md)
 - [Signed but Not Safe: Microsoft Closes the Attestation-Signing Loophole for Windows Drivers](informational/signed-but-not-safe-microsoft-closes-the-attestation-signing-loo-d537ac.md)
+- [Singapore's December Cyber Wave: Action for AIDS Discloses Ransom Demand as Breach Claim Stays Unverified](informational/singapore-s-december-cyber-wave-action-for-aids-discloses-ransom-622a3f.md)
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Sony Opens PlayStation Data to AI Training — Quietly, and Without an Opt-Out](informational/sony-opens-playstation-data-to-ai-training-quietly-and-without-a-5b6b0f.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
