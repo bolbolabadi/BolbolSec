@@ -592,6 +592,7 @@ News
 - [SOC Automation Landscape 2026: A Comparative Look at XSOAR, Splunk SOAR, Microsoft Sentinel, and Swimlane Turbine](informational/soc-automation-landscape-2026-a-comparative-look-at-xsoar-splunk-36c4d8.md)
 - [Sony Opens PlayStation Data to AI Training — Quietly, and Without an Opt-Out](informational/sony-opens-playstation-data-to-ai-training-quietly-and-without-a-5b6b0f.md)
 - [Teaching Semgrep Guardian Your Codebase: A Practical 15-Minute Onboarding Walkthrough](informational/teaching-semgrep-guardian-your-codebase-a-practical-15-minute-on-dc5084.md)
+- [Ten Coding Agents, Four Unproven Threats: What a 2027 Buyer's Guide Really Tells Security Teams](informational/ten-coding-agents-four-unproven-threats-what-a-2027-buyer-s-guid-e1da2a.md)
 - [Test Environments, Real Risk: Google’s Gemini 4 Code Theft and the AI Breach Cluster Around Anthropic and Mistral](informational/test-environments-real-risk-google-s-gemini-4-code-theft-and-the-5ad85d.md)
 - [The 8.1× Gap: OpenAI Data Shows Enterprise AI Agent Use Surged in 2026 While Adoption Inequality Widened](informational/the-8-1x-gap-openai-data-shows-enterprise-ai-agent-use-surged-in-a3e9a0.md)
 - [The Agent Experience Playbook: Dev-Tool Marketing That Reads Like Supply-Chain Terrain](informational/the-agent-experience-playbook-dev-tool-marketing-that-reads-like-aabe82.md)
