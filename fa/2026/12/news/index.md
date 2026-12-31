@@ -323,6 +323,7 @@
 - [چالش کدنویسی جعلی و نشت گزارش‌شده در 1Password؛ چه چیزی تأیید شده و چه چیزی نه](informational/1password-879d46.md)
 - [نفوذ به 1Password از درِ گیت‌هاب؛ رمز‌های شما امن ماند، ولی زنجیره تأمین نه](informational/1password-936743.md)
 - [قطع موقت سرویس‌های آنلاین AARP؛ نگرانی امنیتی هنوز شفاف نشده](informational/aarp-f43b9a.md)
+- [سنگاپور زیر موج حمله‌های سایبری؛ Action for AIDS از درخواست باج خبر داد](informational/action-for-aids-52cc4b.md)
 - [معرفی Agentic Investigations در Doppel؛ خودکارسازی تحقیقات URL مشکوک](informational/agentic-investigations-doppel-url-4985ce.md)
 - [وقتی کلید ابری می‌شود کلید همه‌چیز: هشدار AhnLab درباره سرقت اعتبارنامه‌های ابری و کمک مشکوک هوش مصنوعی](informational/ahnlab-1f43af.md)
 - [در پشتی یک‌ساله در Anacron و فیشینگِ ماندگار در تقویم؛ پنج درسی که این هفته هیچ CVE نداشت](informational/anacron-cve-209fe8.md)
