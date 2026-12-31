@@ -3003,6 +3003,7 @@
 - [CVE-2026-76519: نوشتن فایل و اجرای فرمان root با یک پیوست ایمیل در Cisco Secure Email Gateway](critical/cve-2026-76519-root-cisco-secure-email-gateway-b0b925.md)
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
 - [CVE-2026-80095: اسکریپت‌نویسی بین‌سایتی در Microsoft SharePoint که با یک حساب معتبر به ارتقای امتیازات می‌رسد](critical/cve-2026-80095-microsoft-sharepoint-1df474.md)
+- [CVE-2026-83748؛ سرریز بافر هیپ در Windows Error Reporting راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-83748-windows-error-reporting-c57314.md)
 - [CVE-2026-83780؛ اجرای کد از راه دور در Windows CCFFilter Driver روی microsoft windows_10_1607](critical/cve-2026-83780-windows-ccffilter-driver-microsoft-windows-10-160-54dad5.md)
 - [CVE-2026-83782؛ سرریز بافر هپ در Windows Shell و امکان اجرای کد از راه دور](critical/cve-2026-83782-windows-shell-18d373.md)
 - [CVE-2026-83824؛ اجرای کد PHP در IXP Manager و خطر compromise محیط برنامه](critical/cve-2026-83824-php-ixp-manager-compromise-909e38.md)
