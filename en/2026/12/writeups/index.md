@@ -43,6 +43,8 @@ Write-ups
 - [Post-Quantum Cryptography in 2026: Mapping the Migration Vendor Landscape](informational/post-quantum-cryptography-in-2026-mapping-the-migration-vendor-l-28849c.md)
 - [Prompt Injection Isn't a Bug You Can Patch: Inside Picus Security's Framework for Validating LLM and Agent Controls](informational/prompt-injection-isn-t-a-bug-you-can-patch-inside-picus-security-8023ec.md)
 - [Scopeward and the MCP Security Boundary: Orchestration Is Not the Same as Scope Enforcement](informational/scopeward-and-the-mcp-security-boundary-orchestration-is-not-the-6f9923.md)
+- [The Control Plane Is the New Lateral Movement: Reading a Multi-Cloud Detection Primer](informational/the-control-plane-is-the-new-lateral-movement-reading-a-multi-cl-3c7304.md)
+- [Where Parameterization Stops: A Research Note on SQL Injection Prevention Guidance](informational/where-parameterization-stops-a-research-note-on-sql-injection-pr-2c0848.md)
 - [WorkBuddy Credential Refresh Script Bridges Windows and Android Authentication](informational/workbuddy-credential-refresh-script-bridges-windows-and-android--391c03.md)
 
 ## Critical
