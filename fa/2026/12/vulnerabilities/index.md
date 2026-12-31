@@ -3000,6 +3000,7 @@
 - [CVE-2026-59367: انتشار شبکه‌ای سرور LDAP آزمایشی با اعتبارنامه مدیر ثابت](critical/cve-2026-59367-ldap-0daab9.md)
 - [CVE-2026-59411؛ خطر غیرفعال‌شدن امنیت وب در Spring Boot روی Cloud Foundry](critical/cve-2026-59411-spring-boot-cloud-foundry-4ce30a.md)
 - [CVE-2026-59414؛ خطای تطبیق مسیر می‌تواند قواعد امنیتی را دور بزند](critical/cve-2026-59414-2a7f2a.md)
+- [CVE-2026-70242: سرریز بافر در Outlook و خطر اجرای کد از راه دور](critical/cve-2026-70242-outlook-e60424.md)
 - [CVE-2026-70279: اسکریپت‌نویسی بین‌سایتی در Microsoft Exchange Server با امتیاز ۹.۳](critical/cve-2026-70279-microsoft-exchange-server-a37ca3.md)
 - [CVE-2026-70291؛ سرریز بافر در Microsoft Office Outlook و خطر اجرای کد از راه دور](critical/cve-2026-70291-microsoft-office-outlook-2f1c28.md)
 - [CVE-2026-76519: نوشتن فایل و اجرای فرمان root با یک پیوست ایمیل در Cisco Secure Email Gateway](critical/cve-2026-76519-root-cisco-secure-email-gateway-b0b925.md)
