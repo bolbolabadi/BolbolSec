@@ -3233,6 +3233,7 @@ Vulnerabilities
 - [CVE-2026-91728: Integer Overflow in Google Chrome V8 Enables Sandboxed Code Execution](critical/cve-2026-91728-integer-overflow-in-google-chrome-v8-enables-sand-7a9998.md)
 - [CVE-2026-93646: Critical Authorization Flaw in Zimbra OnlyOffice Integration Enables Unauthenticated Remote Code Execution](critical/cve-2026-93646-critical-authorization-flaw-in-zimbra-onlyoffice--7240ef.md)
 - [CVE-2026-93648: Stored XSS in Zimbra Classic Web Client Lets Unauthenticated Senders Hijack Mailbox Sessions](critical/cve-2026-93648-stored-xss-in-zimbra-classic-web-client-lets-unau-9d853d.md)
+- [CVE-2026-95349: Critical WebGL Buffer Overflow in Chrome for Android Allows Code Execution Outside the Sandbox](critical/cve-2026-95349-critical-webgl-buffer-overflow-in-chrome-for-andr-58e241.md)
 - [CVE-2026-95882: Critical Stack Overflow in Windows DirectMusic Exposes Pre-Auth Code Execution Path](critical/cve-2026-95882-critical-stack-overflow-in-windows-directmusic-ex-032ceb.md)
 - [CVE-2026-95901: 9.8-Rated Double Free in Windows DirectMusic Exposes a Network-Reachable Code Execution Path](critical/cve-2026-95901-9-8-rated-double-free-in-windows-directmusic-expo-50063d.md)
 - [CVE-2026-95962: Critical Use-After-Free in Windows Virtual Filtering Platform Enables Network Code Execution](critical/cve-2026-95962-critical-use-after-free-in-windows-virtual-filter-d1752f.md)
