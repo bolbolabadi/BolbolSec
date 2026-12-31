@@ -3230,5 +3230,6 @@ Vulnerabilities
 - [CVE-2026-99894: Critical libceph Flaw Leaves CRUSH Weight Data in an Undefined State](critical/cve-2026-99894-critical-libceph-flaw-leaves-crush-weight-data-in-71b2d4.md)
 - [CVE-2026-99895: Linux libceph CRUSH Decoder Flaw Enables Out-of-Bounds Read During RBD Placement](critical/cve-2026-99895-linux-libceph-crush-decoder-flaw-enables-out-of-b-949bb9.md)
 - [Faye websocket-driver vulnerabilities expose WebSocket servers to message duplication and crashes](critical/faye-websocket-driver-vulnerabilities-expose-websocket-servers-t-928e2a.md)
+- [PaperCut NG/MF Zero-Days Exploited in the Wild: CVE-2026-160619 and CVE-2026-160620 Anchor a Four-Flaw RCE Chain](critical/papercut-ng-mf-zero-days-exploited-in-the-wild-cve-2026-160619-a-66189e.md)
 - [Two Critical Database Flaws: CouchDB Role Escalation and OrientDB Server-Side Code Execution](critical/two-critical-database-flaws-couchdb-role-escalation-and-orientdb-367897.md)
 - [Two Sibling Flaws in Bahmni Core Expose Patient Data and File System to Attack](critical/two-sibling-flaws-in-bahmni-core-expose-patient-data-and-file-sy-130128.md)
