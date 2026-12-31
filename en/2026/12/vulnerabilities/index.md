@@ -2486,6 +2486,7 @@ Vulnerabilities
 - [Linux Kernel Korina Ethernet Driver Frees Its Media-Check Timer Asynchronously on Close (No CVE Assigned)](low/linux-kernel-korina-ethernet-driver-frees-its-media-check-timer--4e8919.md)
 - [Linux NVMe Multipath ANA Buffer Race Can Panic Hosts, With No CVE or Patch Yet](low/linux-nvme-multipath-ana-buffer-race-can-panic-hosts-with-no-cve-1c375c.md)
 - [MariaDB View Parser Flaw Allows Crafted Usernames to Gain Elevated Privileges](low/mariadb-view-parser-flaw-allows-crafted-usernames-to-gain-elevat-52282d.md)
+- [NSA, CISA and NIST Name Four Cryptographic Algorithm Families to Prioritize for Post-Quantum Migration](low/nsa-cisa-and-nist-name-four-cryptographic-algorithm-families-to--37efe2.md)
 - [Sploitus Listing Mislabeled as a Xiaomi Router Exploit Actually Ships a ZTT RX6000 Flashing Toolkit — With an Unverified OpenWrt /ubus RCE Note](low/sploitus-listing-mislabeled-as-a-xiaomi-router-exploit-actually--75a4b6.md)
 - [Stored XSS in ERP WordPress Plugin (EUVD-2026-157579): What Operators Need to Know](low/stored-xss-in-erp-wordpress-plugin-euvd-2026-157579-what-operato-eac7a2.md)
 - [Unbounded Status Loops in Linux USB and HID Drivers Let a Stubborn Peripheral Wedge a Kernel Thread](low/unbounded-status-loops-in-linux-usb-and-hid-drivers-let-a-stubbo-3d6b4f.md)
