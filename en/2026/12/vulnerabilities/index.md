@@ -2841,6 +2841,7 @@ Vulnerabilities
 - [CVE-2026-104071: Unauthenticated File Inclusion in the ACS Plugin for SPIP Enables Arbitrary Code Execution](critical/cve-2026-104071-unauthenticated-file-inclusion-in-the-acs-plugin-3d9e54.md)
 - [CVE-2026-105014: Critical Command Injection in Microsoft Azure Pipelines Puts CI/CD Execution at Risk](critical/cve-2026-105014-critical-command-injection-in-microsoft-azure-pi-f221a6.md)
 - [CVE-2026-105016: Microsoft QUIC Heap Overflow Carries 9.8 CVSS and Remote Code Execution Risk](critical/cve-2026-105016-microsoft-quic-heap-overflow-carries-9-8-cvss-an-4b2837.md)
+- [CVE-2026-106237: Chrome Permissions Flaw Lets a Crafted HTML Page Break Site Isolation](critical/cve-2026-106237-chrome-permissions-flaw-lets-a-crafted-html-page-446dc3.md)
 - [CVE-2026-106281: Use-After-Free in Chrome's Tint Component Opens a Path to Out-of-Sandbox Code Execution](critical/cve-2026-106281-use-after-free-in-chrome-s-tint-component-opens--adb4d2.md)
 - [CVE-2026-106294: Incomplete Cleanup in Chrome's Chromoting on macOS Leaves an Access-Restriction Bypass Path](critical/cve-2026-106294-incomplete-cleanup-in-chrome-s-chromoting-on-mac-c0e031.md)
 - [CVE-2026-106329: Chrome FileSystem Authorization Flaw Described as a Route Past the Sandbox](critical/cve-2026-106329-chrome-filesystem-authorization-flaw-described-a-9b585b.md)
