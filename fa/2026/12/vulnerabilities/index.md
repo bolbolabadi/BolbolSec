@@ -3004,6 +3004,7 @@
 - [CVE-2026-76812: آسیب‌پذیری SSRF در ondata ckan-mcp-server و خطر سرقت اطلاعات ابری](critical/cve-2026-76812-ssrf-ondata-ckan-mcp-server-270a24.md)
 - [CVE-2026-80095: اسکریپت‌نویسی بین‌سایتی در Microsoft SharePoint که با یک حساب معتبر به ارتقای امتیازات می‌رسد](critical/cve-2026-80095-microsoft-sharepoint-1df474.md)
 - [CVE-2026-83824؛ اجرای کد PHP در IXP Manager و خطر compromise محیط برنامه](critical/cve-2026-83824-php-ixp-manager-compromise-909e38.md)
+- [CVE-2026-83869: زیرریزش عدد صحیح در سرویس DNS محصول microsoft windows_10_1607، اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-83869-dns-microsoft-windows-10-1607-7d3891.md)
 - [CVE-2026-83938؛ نبود احراز هویت در Azure Kubernetes Configuration Service و خطر ارتقای امتیازات](critical/cve-2026-83938-azure-kubernetes-configuration-service-e19816.md)
 - [CVE-2026-84981؛ اجرای کد از راه دور با سطح root در HestiaCP](critical/cve-2026-84981-root-hestiacp-5e8e8c.md)
 - [CVE-2026-85844؛ دور زدن احراز هویت در Kerberos ویندوز و ارتقای امتیازات از راه شبکه](critical/cve-2026-85844-kerberos-1cbb63.md)
