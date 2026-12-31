@@ -3183,6 +3183,7 @@ Vulnerabilities
 - [CVE-2026-76812: Critical SSRF and Cloud Credential Theft in CKAN MCP Server](critical/cve-2026-76812-critical-ssrf-and-cloud-credential-theft-in-ckan--b3366a.md)
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
 - [CVE-2026-80095: Critical SharePoint Server XSS Flaw Enables Network Privilege Escalation](critical/cve-2026-80095-critical-sharepoint-server-xss-flaw-enables-netwo-d85643.md)
+- [CVE-2026-83519: Critical Heap Overflow in Windows Error Reporting Enables Remote Code Execution on Windows 10 1607](critical/cve-2026-83519-critical-heap-overflow-in-windows-error-reporting-08e4a4.md)
 - [CVE-2026-83578: Unauthenticated Remote Code Execution Claimed in Windows PowerShell via Integer Underflow](critical/cve-2026-83578-unauthenticated-remote-code-execution-claimed-in--f689a7.md)
 - [CVE-2026-83693: Heap Overflow in Windows Error Reporting Rated 9.8 Critical, But Scope and Patch Details Remain Unconfirmed](critical/cve-2026-83693-heap-overflow-in-windows-error-reporting-rated-9--14e920.md)
 - [CVE-2026-83748: Critical Heap Overflow in Windows Error Reporting Claims Network Code Execution](critical/cve-2026-83748-critical-heap-overflow-in-windows-error-reporting-aab4b6.md)
