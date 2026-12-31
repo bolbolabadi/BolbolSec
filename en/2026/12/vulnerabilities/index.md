@@ -2840,6 +2840,7 @@ Vulnerabilities
 - [CVE-2026-103947: Nessus Plugin Archive Integrity Gap Opens a Code-Delivery Path Before 10.12.5](critical/cve-2026-103947-nessus-plugin-archive-integrity-gap-opens-a-code-d276d0.md)
 - [CVE-2026-104071: Unauthenticated File Inclusion in the ACS Plugin for SPIP Enables Arbitrary Code Execution](critical/cve-2026-104071-unauthenticated-file-inclusion-in-the-acs-plugin-3d9e54.md)
 - [CVE-2026-105014: Critical Command Injection in Microsoft Azure Pipelines Puts CI/CD Execution at Risk](critical/cve-2026-105014-critical-command-injection-in-microsoft-azure-pi-f221a6.md)
+- [CVE-2026-105016: Microsoft QUIC Heap Overflow Carries 9.8 CVSS and Remote Code Execution Risk](critical/cve-2026-105016-microsoft-quic-heap-overflow-carries-9-8-cvss-an-4b2837.md)
 - [CVE-2026-106382: Critical Use-After-Free in Chrome's Chromecast Component Opens a Sandbox Escape Path](critical/cve-2026-106382-critical-use-after-free-in-chrome-s-chromecast-c-b2b75c.md)
 - [CVE-2026-106401: Chrome Media Out-of-Bounds Write With a Split Severity Score](critical/cve-2026-106401-chrome-media-out-of-bounds-write-with-a-split-se-1688c3.md)
 - [CVE-2026-107439: Path Traversal Vulnerability Disclosed in Hitachi JP1/Integrated Management Managers](critical/cve-2026-107439-path-traversal-vulnerability-disclosed-in-hitach-eac58c.md)
