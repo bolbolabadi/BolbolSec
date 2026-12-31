@@ -3160,6 +3160,7 @@ Vulnerabilities
 - [CVE-2026-162355: Critical UniFi OS File-Path Flaw Ties a Simple Read to External Directory Account Tampering](critical/cve-2026-162355-critical-unifi-os-file-path-flaw-ties-a-simple-r-35040d.md)
 - [CVE-2026-162356: Missing Authorization in UniFi OS Exposes Directory-Linked Accounts (CVSS 9.6)](critical/cve-2026-162356-missing-authorization-in-unifi-os-exposes-direct-e3aa82.md)
 - [CVE-2026-162357: Session Isolation Failure in UniFi OS Enables Network Authentication Bypass](critical/cve-2026-162357-session-isolation-failure-in-unifi-os-enables-ne-c12cdb.md)
+- [CVE-2026-162896: oauth2-proxy's Skip-Auth Exemption Logic Lets Unauthenticated Requests Reach Protected Backends](critical/cve-2026-162896-oauth2-proxy-s-skip-auth-exemption-logic-lets-un-e54cbf.md)
 - [CVE-2026-18919: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-18919-critical-sql-injection-in-synology-dsm-central-ma-d46a43.md)
 - [CVE-2026-19214: Critical SQL Injection in Synology DSM Central Management System](critical/cve-2026-19214-critical-sql-injection-in-synology-dsm-central-ma-73c4a2.md)
 - [CVE-2026-19215: Critical SQL Injection in DSM Central Management System](critical/cve-2026-19215-critical-sql-injection-in-dsm-central-management--0f693e.md)
