@@ -3183,6 +3183,7 @@ Vulnerabilities
 - [CVE-2026-80095: Critical SharePoint Server XSS Flaw Enables Network Privilege Escalation](critical/cve-2026-80095-critical-sharepoint-server-xss-flaw-enables-netwo-d85643.md)
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
 - [CVE-2026-83869: Unauthenticated RCE in Windows DNS Server via Integer Underflow](critical/cve-2026-83869-unauthenticated-rce-in-windows-dns-server-via-int-dba664.md)
+- [CVE-2026-83910: Out-of-Bounds Write in Microsoft RPC Runtime Carries a 9.8 CVSS Score](critical/cve-2026-83910-out-of-bounds-write-in-microsoft-rpc-runtime-carr-01ccf4.md)
 - [CVE-2026-83938: CVSS 10 Authentication Bypass in Azure Kubernetes Configuration Service — With an Unresolved Product Attribution Problem](critical/cve-2026-83938-cvss-10-authentication-bypass-in-azure-kubernetes-bbe68c.md)
 - [CVE-2026-84981: Hestia Control Panel Root RCE via Unsafe Configuration Re-Evaluation](critical/cve-2026-84981-hestia-control-panel-root-rce-via-unsafe-configur-bb5d54.md)
 - [CVE-2026-85844: Unauthenticated Kerberos Authentication Bypass in Windows 10 1607 Carries a CVSS Score of 9.8](critical/cve-2026-85844-unauthenticated-kerberos-authentication-bypass-in-74d0a2.md)
