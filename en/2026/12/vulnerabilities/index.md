@@ -2836,6 +2836,7 @@ Vulnerabilities
 - [CVE-2026-100284: Unauthenticated Root Command Injection in Western Digital My Cloud OS 3](critical/cve-2026-100284-unauthenticated-root-command-injection-in-wester-7e0b14.md)
 - [CVE-2026-102210: Critical Heap-Based Buffer Overflow in Windows Text Shaping Enables Network Code Execution on Windows 10 1809](critical/cve-2026-102210-critical-heap-based-buffer-overflow-in-windows-t-ebe37c.md)
 - [CVE-2026-102238: Path Traversal in Visual Studio Code Puts Network-Reachable Code Execution on the Table](critical/cve-2026-102238-path-traversal-in-visual-studio-code-puts-networ-86db3b.md)
+- [CVE-2026-102322: Chrome SiteIsolation Authorization Flaw Enables Arbitrary Code Execution](critical/cve-2026-102322-chrome-siteisolation-authorization-flaw-enables--049320.md)
 - [CVE-2026-103161: HCL BigFix Server Automation SA REST API Sends Sensitive Data in Cleartext (CVSS 9.1)](critical/cve-2026-103161-hcl-bigfix-server-automation-sa-rest-api-sends-s-25c98e.md)
 - [CVE-2026-103947: Nessus Plugin Archive Integrity Gap Opens a Code-Delivery Path Before 10.12.5](critical/cve-2026-103947-nessus-plugin-archive-integrity-gap-opens-a-code-d276d0.md)
 - [CVE-2026-104071: Unauthenticated File Inclusion in the ACS Plugin for SPIP Enables Arbitrary Code Execution](critical/cve-2026-104071-unauthenticated-file-inclusion-in-the-acs-plugin-3d9e54.md)
