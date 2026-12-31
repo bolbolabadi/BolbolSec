@@ -3182,6 +3182,7 @@ Vulnerabilities
 - [CVE-2026-77526: FacturaScripts Path Traversal Enables Arbitrary File Write and Remote Code Execution](critical/cve-2026-77526-facturascripts-path-traversal-enables-arbitrary-f-65d44a.md)
 - [CVE-2026-80095: Critical SharePoint Server XSS Flaw Enables Network Privilege Escalation](critical/cve-2026-80095-critical-sharepoint-server-xss-flaw-enables-netwo-d85643.md)
 - [CVE-2026-83780: Critical Use-After-Free in the Windows CCFFilter Driver Enables Unauthenticated Network Code Execution](critical/cve-2026-83780-critical-use-after-free-in-the-windows-ccffilter--336011.md)
+- [CVE-2026-83782: Critical Heap Overflow in Windows Shell Enables Remote Code Execution](critical/cve-2026-83782-critical-heap-overflow-in-windows-shell-enables-r-081807.md)
 - [CVE-2026-83824: Critical Server-Side Code Execution in IXP Manager](critical/cve-2026-83824-critical-server-side-code-execution-in-ixp-manage-e1f615.md)
 - [CVE-2026-83869: Unauthenticated RCE in Windows DNS Server via Integer Underflow](critical/cve-2026-83869-unauthenticated-rce-in-windows-dns-server-via-int-dba664.md)
 - [CVE-2026-83910: Out-of-Bounds Write in Microsoft RPC Runtime Carries a 9.8 CVSS Score](critical/cve-2026-83910-out-of-bounds-write-in-microsoft-rpc-runtime-carr-01ccf4.md)
