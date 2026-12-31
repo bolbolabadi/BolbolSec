@@ -507,6 +507,7 @@ News
 - [Eurostar Confirms Supplier Application Breach Exposed Passenger Booking Data Days Before Christmas](informational/eurostar-confirms-supplier-application-breach-exposed-passenger--12f207.md)
 - [Exegol CTF Research Documentation Offers Reproducible Security Insights](informational/exegol-ctf-research-documentation-offers-reproducible-security-i-e32fdd.md)
 - [Exploited-Vulnerability Lists Doubled in 2026 — and WordPress Plugins Drove Most of It](informational/exploited-vulnerability-lists-doubled-in-2026-and-wordpress-plug-9c1a64.md)
+- [Exposed GoPhish Console at 172[.]198[.]162[.]160:3333 Surfaces in a Single-Source Detection Alert](informational/exposed-gophish-console-at-172-198-162-160-3333-surfaces-in-a-si-5847d3.md)
 - [FedRAMP's Real Failure Point Is Architecture, Not Hardening — and the 2026–2027 Rule Clock Is Ticking](informational/fedramp-s-real-failure-point-is-architecture-not-hardening-and-t-c469a0.md)
 - [French Law Firm Darrois Villey Maillot Brochier Confirms Cyberattack After Anubis Claims Nearly a Terabyte of Stolen Data](informational/french-law-firm-darrois-villey-maillot-brochier-confirms-cyberat-fe4bf1.md)
 - [Frontier Models Now Crack a Hardened Cyber Range: What AISI's Zero Energy Test Actually Proves](informational/frontier-models-now-crack-a-hardened-cyber-range-what-aisi-s-zer-7a9e7a.md)
