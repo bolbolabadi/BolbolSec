@@ -2672,6 +2672,7 @@
 - [CVE-2026-102322: اجرای کد از راه دور در گوگل کروم با یک صفحه HTML ساختگی](critical/cve-2026-102322-html-a766dc.md)
 - [CVE-2026-103161: انتقال متن‌آشکار داده در SA REST API محصول HCL BigFix Server Automation با امتیاز ۹.۱](critical/cve-2026-103161-sa-rest-api-hcl-bigfix-server-automation-ff1962.md)
 - [CVE-2026-104071؛ افشای فایل و اجرای کد از راه دور در افزونه ACS برای SPIP](critical/cve-2026-104071-acs-spip-c29fd6.md)
+- [آسیب‌پذیری CVE-2026-104286 در FortiMail: نوشتن فایل دلخواه بدون احراز هویت](critical/cve-2026-104286-fortimail-90ce86.md)
 - [CVE-2026-105008؛ جعل هویت در Windows Schannel با امتیاز ۹ و جزئیات ناقص](critical/cve-2026-105008-windows-schannel-dc7bb9.md)
 - [CVE-2026-105016؛ سرریز heap در Microsoft QUIC با امتیاز ۹.۸ و ابهام در نگاشت محصول](critical/cve-2026-105016-heap-microsoft-quic-e7ba0f.md)
 - [CVE-2026-106195: دور زدن محدودیت دسترسی در Chromoting کروم روی مک](critical/cve-2026-106195-chromoting-fc79f1.md)
