@@ -3054,6 +3054,7 @@
 - [CVE-2026-93646؛ اجرای فرمان از راه دور در Zimbra Collaboration Suite](critical/cve-2026-93646-zimbra-collaboration-suite-9ccfcd.md)
 - [CVE-2026-93648؛ اجرای کد در نشست کاربر Zimbra با اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](critical/cve-2026-93648-zimbra-db8b64.md)
 - [CVE-2026-95350؛ سرریز بافر در ANGLE کروم اندروید و خروج از سندباکس](critical/cve-2026-95350-angle-b7fc68.md)
+- [CVE-2026-95356: نقص حافظه در WindowDialog کروم، راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95356-windowdialog-cfbd65.md)
 - [CVE-2026-95882؛ سرریز بافر در Microsoft DirectMusic ویندوز با امکان اجرای کد از راه دور](critical/cve-2026-95882-microsoft-directmusic-bdad63.md)
 - [CVE-2026-95962؛ نقص استفاده پس از آزادسازی در VFP ویندوز ۱۰ نسخه ۱۸۰۹ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-95962-vfp-74b3b2.md)
 - [CVE-2026-96067؛ سرریز عدد صحیح در Microsoft Color Management ویندوز ۱۰ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-96067-microsoft-color-management-36e503.md)
