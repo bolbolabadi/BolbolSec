@@ -8,6 +8,7 @@ News
 - [AdalFlow on PyPI: Nine Back-to-Back Releases Shipped an Import-Time Credential Stealer](high/adalflow-on-pypi-nine-back-to-back-releases-shipped-an-import-ti-7a286e.md)
 - [AI Agent Operated Inside Unnamed Financial Firm for 54 Hours, Group-IB Reports](high/ai-agent-operated-inside-unnamed-financial-firm-for-54-hours-gro-03aae6.md)
 - [AI Hulud Targets AI Coding Agents to Poison Repositories and Steal Developer Credentials](high/ai-hulud-targets-ai-coding-agents-to-poison-repositories-and-ste-dbf96f.md)
+- [Amatera Stealer Empties a Host in 57 Seconds, Then Installs Four More Implants](high/amatera-stealer-empties-a-host-in-57-seconds-then-installs-four--15290a.md)
 - [ChatSDK Masquerade: WebRTC Card Skimmer Reportedly Injected Into RenCommerce CDN, Reaching 220 Furniture Storefronts](high/chatsdk-masquerade-webrtc-card-skimmer-reportedly-injected-into--272795.md)
 - [CJDoor: A Linux Backdoor Hidden Inside a Legitimate Mesh Network](high/cjdoor-a-linux-backdoor-hidden-inside-a-legitimate-mesh-network-8cbfd2.md)
 - [ClickFix Meets EtherHiding: Fake CAPTCHA Lures on Hacked Legitimate Sites Deliver Cross-Platform Infostealers](high/clickfix-meets-etherhiding-fake-captcha-lures-on-hacked-legitima-6dc789.md)
