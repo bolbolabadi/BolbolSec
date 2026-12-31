@@ -99,6 +99,7 @@ News
 - [Cloud Credential Rotation Is Not Enough When OIDC Trust Remains](medium/cloud-credential-rotation-is-not-enough-when-oidc-trust-remains-2f876e.md)
 - [Coinbase Confirms Christmas Day Deposit-Processing Exploit as Loss Estimates Clash With 'Small Amount' Framing](medium/coinbase-confirms-christmas-day-deposit-processing-exploit-as-lo-95acd5.md)
 - [Coinbase Deposit-Processing Bug Allegedly Exploited to Drain Corporate Funds — Separating the Claim From the Evidence](medium/coinbase-deposit-processing-bug-allegedly-exploited-to-drain-cor-b8a8cf.md)
+- [Coinbase Loses $87.5 Million in Corporate Funds to Solana Deposit Logic Exploit on Christmas Day](medium/coinbase-loses-87-5-million-in-corporate-funds-to-solana-deposit-a6b7e5.md)
 - [CVE-2026-106479: Splunk Plugin Query Users Can Enumerate REST API Objects](medium/cve-2026-106479-splunk-plugin-query-users-can-enumerate-rest-api-bfb555.md)
 - [CVE-2026-107140: Unauthenticated REST API Access Exposes Device and Operational Data](medium/cve-2026-107140-unauthenticated-rest-api-access-exposes-device-a-885066.md)
 - [CVE-2026-109101: Buffer Overflow in Zyxel GS1200-5v3 Configuration Restoration](medium/cve-2026-109101-buffer-overflow-in-zyxel-gs1200-5v3-configuratio-42eaae.md)
