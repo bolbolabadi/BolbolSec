@@ -2674,6 +2674,7 @@
 - [CVE-2026-104071؛ افشای فایل و اجرای کد از راه دور در افزونه ACS برای SPIP](critical/cve-2026-104071-acs-spip-c29fd6.md)
 - [CVE-2026-105008؛ جعل هویت در Windows Schannel با امتیاز ۹ و جزئیات ناقص](critical/cve-2026-105008-windows-schannel-dc7bb9.md)
 - [CVE-2026-105016؛ سرریز heap در Microsoft QUIC با امتیاز ۹.۸ و ابهام در نگاشت محصول](critical/cve-2026-105016-heap-microsoft-quic-e7ba0f.md)
+- [CVE-2026-106197: نقص بحرانی در گوگل کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-106197-7afe5b.md)
 - [CVE-2026-106211؛ حفره use after free در TabStrip کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-106211-use-after-free-tabstrip-2a2901.md)
 - [CVE-2026-106227: اجرای کد بیرون از سندباکس در Google Chrome؛ آنچه می‌دانیم و آنچه نمی‌دانیم](critical/cve-2026-106227-google-chrome-6020ed.md)
 - [CVE-2026-106234: خطای use after free در Network کروم و اجرای احتمالی کد بیرون از سندباکس با یک افزونهٔ ساختگی](critical/cve-2026-106234-use-after-free-network-c9c659.md)
