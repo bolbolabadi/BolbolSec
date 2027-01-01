@@ -14,6 +14,10 @@ News
 - [Xchanging Italy Breach Cascades into Nearly 30 Italian Financial Firms — What the Record Actually Shows](medium/xchanging-italy-breach-cascades-into-nearly-30-italian-financial-b394f0.md)
 - [Xchanging Italy Breach Exposes Customer Data Across 30 Financial Firms — What Is Confirmed, What Is Not](medium/xchanging-italy-breach-exposes-customer-data-across-30-financial-9f8e98.md)
 
+## Low
+
+- [Claude Desktop macOS Privacy Report Raises Questions About Third-Party Telemetry](low/claude-desktop-macos-privacy-report-raises-questions-about-third-a410a4.md)
+
 ## Informational
 
 - [AI-Assisted Attacks Take State Unemployment Portals Offline in at Least Seven States](informational/ai-assisted-attacks-take-state-unemployment-portals-offline-in-a-0558a2.md)
