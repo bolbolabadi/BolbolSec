@@ -2,6 +2,10 @@
 
 News
 
+## Medium
+
+- [Xchanging Italy Breach Cascades into Nearly 30 Italian Financial Firms — What the Record Actually Shows](medium/xchanging-italy-breach-cascades-into-nearly-30-italian-financial-b394f0.md)
+
 ## Informational
 
 - [AI-Assisted Attacks Take State Unemployment Portals Offline in at Least Seven States](informational/ai-assisted-attacks-take-state-unemployment-portals-offline-in-a-0558a2.md)
