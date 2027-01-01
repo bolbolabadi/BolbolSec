@@ -25,3 +25,4 @@ News
 - [Quote-to-Cash Is a Stress Test, Not a Sandbox: Why Agentic AI Security Needs a Safer First Classroom](informational/quote-to-cash-is-a-stress-test-not-a-sandbox-why-agentic-ai-secu-a4af13.md)
 - [Silver Linings Without a CVE: What Dark Reading's 2026 Optimism Retrospective Actually Tells Defenders](informational/silver-linings-without-a-cve-what-dark-reading-s-2026-optimism-r-7359f3.md)
 - [Two Hotkeys, One Trust Boundary: What a Personal Clipboard-to-AI Launcher Reveals About Agent Input](informational/two-hotkeys-one-trust-boundary-what-a-personal-clipboard-to-ai-l-182920.md)
+- [Unverified INCRANSOM Listing Names DFD Russell Medical: A Ransomware Claim Treated as Intelligence, Not Confirmation](informational/unverified-incransom-listing-names-dfd-russell-medical-a-ransomw-90390b.md)
