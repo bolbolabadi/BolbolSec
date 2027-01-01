@@ -15,3 +15,4 @@
 
 - [DarkSword و Coruna: وقتی سایت خبری معتبر، آیفون قدیمی شما را هدف می‌گیرد](informational/darksword-coruna-262461.md)
 - [حمله‌های مبتنی بر هوش مصنوعی به سامانه‌های بیمه بیکاری آمریکا؛ ۱۷ ایالت درگیر و ۷ ایالت آفلاین شدند](informational/item-f713fd.md)
+- [Quote-to-Cash بدترین کلاس درس امنیت هوش مصنوعی عاملمحور است](informational/quote-to-cash-784dfe.md)
