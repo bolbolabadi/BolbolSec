@@ -22,6 +22,7 @@
 - [ادعای تازه‌ی INCRANSOM درباره DFD Russell Medical؛ منبع خودش به صحت ماجرا شک دارد](informational/incransom-dfd-russell-medical-59ca7f.md)
 - [قفل سیم‌کارت رایگان شد؛ ولی خودت باید روشنش کنی](informational/item-03443f.md)
 - [دو میان‌بر ساده که کلیپ‌بورد شما را مستقیم به هوش مصنوعی می‌رسانند](informational/item-38c38f.md)
+- [موج حملات هوش مصنوعی در دسامبر ۲۰۲۶: آنچه واقعاً تأیید شده است](informational/item-996c27.md)
 - [حمله‌های مبتنی بر هوش مصنوعی به سامانه‌های بیمه بیکاری آمریکا؛ ۱۷ ایالت درگیر و ۷ ایالت آفلاین شدند](informational/item-f713fd.md)
 - [قفل، نه دزدگیر؛ چرا خرید Koi Security توسط Palo Alto یک بحث تازه درباره سطح حمله باز می‌کند](informational/koi-security-palo-alto-06cb78.md)
 - [Quote-to-Cash بدترین کلاس درس امنیت هوش مصنوعی عاملمحور است](informational/quote-to-cash-784dfe.md)
