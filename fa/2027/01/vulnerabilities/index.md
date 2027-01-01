@@ -63,6 +63,7 @@
 - [CVE-2026-88771: اجرای فرمان بدون احراز هویت در Citrix NetScaler ADC و Gateway](critical/cve-2026-88771-citrix-netscaler-adc-gateway-dc5094.md)
 - [CVE-2026-94127؛ اجرای کد از راه دور بدون احراز هویت در F5 BIG-IP APM](critical/cve-2026-94127-f5-big-ip-apm-918e41.md)
 - [CVE-2026-95277: نقص حافظه در Google Chrome و خطر اجرای کد بیرون از sandbox](critical/cve-2026-95277-google-chrome-sandbox-c4ce9e.md)
+- [CVE-2026-95281: سرریز بافر در ANGLE کروم اندروید راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95281-angle-a18a11.md)
 - [CVE-2026-95299: نقص استفاده پس از آزادسازی در GPU کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95299-gpu-a9bf80.md)
 - [CVE-2026-95310: خطای use after free در AdFilter کروم اجازهٔ اجرای کد بیرون از sandbox می‌دهد](critical/cve-2026-95310-use-after-free-adfilter-sandbox-decd54.md)
 - [CVE-2026-95311: خطای حافظه در فونت‌های کروم و خطر اجرای کد بیرون از سندباکس](critical/cve-2026-95311-ba60d3.md)
