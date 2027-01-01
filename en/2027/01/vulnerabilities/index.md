@@ -88,6 +88,7 @@ Vulnerabilities
 - [CVE-2026-83941: Missing Authorization in Microsoft Entra ID Opens a Path to Privilege Escalation](critical/cve-2026-83941-missing-authorization-in-microsoft-entra-id-opens-e99b93.md)
 - [CVE-2026-83944: CVSS 10.0 Access Control Flaw in Microsoft Azure Logic Apps](critical/cve-2026-83944-cvss-10-0-access-control-flaw-in-microsoft-azure--3ea395.md)
 - [CVE-2026-85042: Google Chrome DevTools Use-After-Free Enables Sandbox Escape](critical/cve-2026-85042-google-chrome-devtools-use-after-free-enables-san-380abc.md)
+- [CVE-2026-85043: Chrome Network Flaw Enables Remote Access-Restriction Bypass](critical/cve-2026-85043-chrome-network-flaw-enables-remote-access-restric-ca8bcb.md)
 - [CVE-2026-85102: Pre-Auth RCE in Check Point Quantum Security Gateway Traced to Broken Certificate Trust in VPN Negotiation](critical/cve-2026-85102-pre-auth-rce-in-check-point-quantum-security-gate-894f7a.md)
 - [CVE-2026-85706: GitLab CE/EE Exposes Arbitrary File Reads to Unauthenticated Attackers (CVSS 10)](critical/cve-2026-85706-gitlab-ce-ee-exposes-arbitrary-file-reads-to-unau-853378.md)
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
