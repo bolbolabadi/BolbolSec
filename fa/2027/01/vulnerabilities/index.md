@@ -178,6 +178,7 @@
 - [CVE-2026-87654: سرریز بافر در ANGLE کروم و اجرای کد بیرون از سندباکس](critical/cve-2026-87654-angle-23d4e9.md)
 - [CVE-2026-87701: تزریق در Azure Cosmos DB راه ارتقای امتیازات روی شبکه را باز می‌کند](critical/cve-2026-87701-azure-cosmos-db-54f11b.md)
 - [CVE-2026-88771: اجرای فرمان بدون احراز هویت در Citrix NetScaler ADC و Gateway](critical/cve-2026-88771-citrix-netscaler-adc-gateway-dc5094.md)
+- [CVE-2026-9082: تزریق SQL بحرانی در هسته Drupal؛ شاخه‌های ۸، ۱۰ و ۱۱ درگیرند](critical/cve-2026-9082-sql-drupal-23209d.md)
 - [CVE-2026-94127؛ اجرای کد از راه دور بدون احراز هویت در F5 BIG-IP APM](critical/cve-2026-94127-f5-big-ip-apm-918e41.md)
 - [CVE-2026-95277: نقص حافظه در Google Chrome و خطر اجرای کد بیرون از sandbox](critical/cve-2026-95277-google-chrome-sandbox-c4ce9e.md)
 - [CVE-2026-95281: سرریز بافر در ANGLE کروم اندروید راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95281-angle-a18a11.md)
