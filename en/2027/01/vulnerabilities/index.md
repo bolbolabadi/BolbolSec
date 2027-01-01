@@ -5,6 +5,7 @@ Vulnerabilities
 ## Low
 
 - [CIM2/IceFloe: a Classroom-Control Attack Kit Built on JiYu's Own Deployment Plane (No CVE, No Patch)](low/cim2-icefloe-a-classroom-control-attack-kit-built-on-jiyu-s-own--45799a.md)
+- [TimerHijack PoC Rewrites Windows Thread Pool Timer Callbacks to Run Payloads Without Creating Threads](low/timerhijack-poc-rewrites-windows-thread-pool-timer-callbacks-to--290bde.md)
 
 ## Critical
 
