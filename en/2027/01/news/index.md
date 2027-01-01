@@ -2,6 +2,10 @@
 
 News
 
+## High
+
+- [Google Ads, Fake Drama Sites and Version-Routed iOS Exploit Kits: Inside the P7 iPhone Data Stealer](high/google-ads-fake-drama-sites-and-version-routed-ios-exploit-kits--fd1b4c.md)
+
 ## Medium
 
 - [Flashpoint 2026 Review: State-Aligned Threats and Critical Infrastructure Risk in 2027](medium/flashpoint-2026-review-state-aligned-threats-and-critical-infras-3a0293.md)
