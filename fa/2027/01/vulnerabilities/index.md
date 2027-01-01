@@ -91,6 +91,7 @@
 - [CVE-2026-84333؛ اجرای کد خارج از سندباکس Chrome در اندروید](critical/cve-2026-84333-chrome-dfc949.md)
 - [CVE-2026-84352: خطر اجرای کد خارج از sandbox در Google Chrome اندروید](critical/cve-2026-84352-sandbox-google-chrome-35609b.md)
 - [CVE-2026-84353: آسیب‌پذیری use after free در Shared Tab Groups کروم اندروید](critical/cve-2026-84353-use-after-free-shared-tab-groups-4b3380.md)
+- [CVE-2026-84354؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-84354-sandbox-google-chrome-c71c79.md)
 - [CVE-2026-85042: فرار از sandbox در DevTools گوگل کروم](critical/cve-2026-85042-sandbox-devtools-b40a0c.md)
 - [CVE-2026-85043؛ دور زدن محدودیت‌های دسترسی در Google Chrome](critical/cve-2026-85043-google-chrome-714a99.md)
 - [CVE-2026-85102: نقص اعتبارسنجی گواهی در Check Point Quantum Security Gateway و راهی برای اجرای کد از راه دور](critical/cve-2026-85102-check-point-quantum-security-gateway-5653c9.md)
