@@ -5,6 +5,7 @@ Vulnerabilities
 ## Critical
 
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
+- [CVE-2026-70200: A Perfect 10.0 Path Traversal in Azure Logic Apps — With Most of the Details Still Missing](critical/cve-2026-70200-a-perfect-10-0-path-traversal-in-azure-logic-apps-49b314.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
 - [CVE-2026-87650: Out-of-Bounds Read in Chrome WebGL, Fixed in 153.0.8010.36](critical/cve-2026-87650-out-of-bounds-read-in-chrome-webgl-fixed-in-153-0-1f5642.md)
 - [CVE-2026-87654: ANGLE Buffer Overflow in Google Chrome on Windows Allows Code Execution Outside the Sandbox](critical/cve-2026-87654-angle-buffer-overflow-in-google-chrome-on-windows-a5f098.md)
