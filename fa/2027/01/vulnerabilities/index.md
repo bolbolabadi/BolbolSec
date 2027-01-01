@@ -25,6 +25,7 @@
 - [CVE-2026-62874: ضعف تأیید اصالت داده در Azure Billing راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-62874-azure-billing-d3970b.md)
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
 - [CVE-2026-69399: واسط ناخواسته در Azure Arc راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-69399-azure-arc-40b0be.md)
+- [CVE-2026-69579: اجرای کد از راه دور بدون احراز هویت در سرویس صف‌پیام ویندوز](critical/cve-2026-69579-eee3f9.md)
 - [CVE-2026-69641: یک بررسی دسترسی جاافتاده در Exchange Server امتیاز کاربر را بالا می‌برد](critical/cve-2026-69641-exchange-server-8cf7d0.md)
 - [CVE-2026-69715؛ خواندن خارج از محدوده در Windows Direct Show و خطر اجرای کد از راه دور](critical/cve-2026-69715-windows-direct-show-b4868d.md)
 - [CVE-2026-69730: اجرای کد از راه دور در Windows DNS با نقص «استفاده پس از آزادسازی»](critical/cve-2026-69730-windows-dns-898880.md)
