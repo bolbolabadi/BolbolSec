@@ -14,6 +14,7 @@ Vulnerabilities
 ## Critical
 
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
+- [CVE-2026-68791: A CVSS 10 Authorization Flaw in Azure Machine Learning Lets Unauthorized Users Pull Data Over the Network](critical/cve-2026-68791-a-cvss-10-authorization-flaw-in-azure-machine-lea-3ffd29.md)
 - [CVE-2026-69399: Critical Azure Arc Privilege Escalation via an Unintended Proxy (CVSS 9.9)](critical/cve-2026-69399-critical-azure-arc-privilege-escalation-via-an-un-f5e453.md)
 - [CVE-2026-70009: Critical Path Traversal in Microsoft Azure Arc Exposes a Network Route to Privilege Escalation](critical/cve-2026-70009-critical-path-traversal-in-microsoft-azure-arc-ex-ed03b8.md)
 - [CVE-2026-70200: A Perfect 10.0 Path Traversal in Azure Logic Apps — With Most of the Details Still Missing](critical/cve-2026-70200-a-perfect-10-0-path-traversal-in-azure-logic-apps-49b314.md)
