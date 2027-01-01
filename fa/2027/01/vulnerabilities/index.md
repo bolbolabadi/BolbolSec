@@ -7,6 +7,7 @@
 - [CVE-2026-85885: تزریق فرمان در Microsoft 365 Copilot راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85885-microsoft-365-copilot-d99d0b.md)
 - [CVE-2026-87650: نقص خواندن خارج از محدوده در WebGL کروم می‌تواند از sandbox بیرون بزند](critical/cve-2026-87650-webgl-sandbox-73cdb5.md)
 - [CVE-2026-87654: سرریز بافر در ANGLE کروم و اجرای کد بیرون از سندباکس](critical/cve-2026-87654-angle-23d4e9.md)
+- [CVE-2026-95277: نقص حافظه در Google Chrome و خطر اجرای کد بیرون از sandbox](critical/cve-2026-95277-google-chrome-sandbox-c4ce9e.md)
 - [CVE-2026-95299: نقص استفاده پس از آزادسازی در GPU کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95299-gpu-a9bf80.md)
 - [CVE-2026-95310: خطای use after free در AdFilter کروم اجازهٔ اجرای کد بیرون از sandbox می‌دهد](critical/cve-2026-95310-use-after-free-adfilter-sandbox-decd54.md)
 - [CVE-2026-95311: خطای حافظه در فونت‌های کروم و خطر اجرای کد بیرون از سندباکس](critical/cve-2026-95311-ba60d3.md)
