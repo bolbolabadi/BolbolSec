@@ -30,6 +30,7 @@ Vulnerabilities
 - [CVE-2026-73025: Critical Windows iSCSI Authentication Bypass Lands Without a Confirmed Patch](critical/cve-2026-73025-critical-windows-iscsi-authentication-bypass-land-82c07a.md)
 - [CVE-2026-76460: Unauthenticated Authentication Bypass in Cisco ISE's API Scores a Maximum CVSS 10](critical/cve-2026-76460-unauthenticated-authentication-bypass-in-cisco-is-59fc9a.md)
 - [CVE-2026-76461: Critical Root-Level Command Execution in Cisco AsyncOS Email Parsing](critical/cve-2026-76461-critical-root-level-command-execution-in-cisco-as-2e55ed.md)
+- [CVE-2026-77493: Double Free in Microsoft Graphics Component Puts Windows 10 1607 at Risk of Network Code Execution](critical/cve-2026-77493-double-free-in-microsoft-graphics-component-puts--3e4117.md)
 - [CVE-2026-77903: Spoofing-Based Authentication Bypass in Microsoft Dataverse Carries a Critical 9 Rating](critical/cve-2026-77903-spoofing-based-authentication-bypass-in-microsoft-bdd58b.md)
 - [CVE-2026-78445: Pre-Auth Use-After-Free in Windows NFS ONCRPC XDR Driver Scores 9.8](critical/cve-2026-78445-pre-auth-use-after-free-in-windows-nfs-oncrpc-xdr-79999c.md)
 - [CVE-2026-78509: Heap Overflow in Microsoft Outlook Opens a Network Code-Execution Path](critical/cve-2026-78509-heap-overflow-in-microsoft-outlook-opens-a-networ-1f6f08.md)
