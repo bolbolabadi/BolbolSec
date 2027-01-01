@@ -22,6 +22,7 @@ Vulnerabilities
 - [CVE-2026-76461: Critical Root-Level Command Execution in Cisco AsyncOS Email Parsing](critical/cve-2026-76461-critical-root-level-command-execution-in-cisco-as-2e55ed.md)
 - [CVE-2026-83944: CVSS 10.0 Access Control Flaw in Microsoft Azure Logic Apps](critical/cve-2026-83944-cvss-10-0-access-control-flaw-in-microsoft-azure--3ea395.md)
 - [CVE-2026-85102: Pre-Auth RCE in Check Point Quantum Security Gateway Traced to Broken Certificate Trust in VPN Negotiation](critical/cve-2026-85102-pre-auth-rce-in-check-point-quantum-security-gate-894f7a.md)
+- [CVE-2026-85706: GitLab CE/EE Exposes Arbitrary File Reads to Unauthenticated Attackers (CVSS 10)](critical/cve-2026-85706-gitlab-ce-ee-exposes-arbitrary-file-reads-to-unau-853378.md)
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
 - [CVE-2026-87634: Chrome WebPackaging Use-After-Free Lands With a Critical/Low Severity Split](critical/cve-2026-87634-chrome-webpackaging-use-after-free-lands-with-a-c-94fb51.md)
