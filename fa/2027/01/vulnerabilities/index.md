@@ -13,6 +13,7 @@
 
 ## اطلاع‌رسانی
 
+- [ده وصله امنیتی هم‌زمان برای clamav در Root:Debian:11 منتشر شد؛ جزئیات فنی هنوز روی میز نیست](informational/clamav-root-debian-11-33fa0e.md)
 - [CVE-2026-162191؛ اخطار امنیتی AngularAndSpring که هنوز هیچ جزئیات فنی ندارد](informational/cve-2026-162191-angularandspring-d58ba5.md)
 - [CVE-2026-82030: اخطار امنیتی InvoiceNinja بدون شرح فنی — چه می‌دانیم و چه چیزی هنوز معلوم نیست](informational/cve-2026-82030-invoiceninja-e5a3c0.md)
 - [NSA و CISA: گذار به رمزنگاری پساکوانتومی دیگر نباید معطل بم‌اند](informational/nsa-cisa-71d2c6.md)
