@@ -11,6 +11,10 @@
 
 - [برونلو کوچینلی تأیید کرد: داده‌های شرکتی دزدیده شد و مهاجم‌ها باج خواستند](medium/item-48b62c.md)
 
+## کم
+
+- [نام API Healthcare (Symplr) در فهرست قربانیان WASP؛ ادعایی که هنوز تأیید نشده است](low/api-healthcare-symplr-wasp-33a441.md)
+
 ## اطلاع‌رسانی
 
 - [DarkSword و Coruna: وقتی سایت خبری معتبر، آیفون قدیمی شما را هدف می‌گیرد](informational/darksword-coruna-262461.md)
