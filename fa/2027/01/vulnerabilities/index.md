@@ -28,6 +28,7 @@
 - [CVE-2026-69641: یک بررسی دسترسی جاافتاده در Exchange Server امتیاز کاربر را بالا می‌برد](critical/cve-2026-69641-exchange-server-8cf7d0.md)
 - [CVE-2026-69715؛ خواندن خارج از محدوده در Windows Direct Show و خطر اجرای کد از راه دور](critical/cve-2026-69715-windows-direct-show-b4868d.md)
 - [CVE-2026-69730: اجرای کد از راه دور در Windows DNS با نقص «استفاده پس از آزادسازی»](critical/cve-2026-69730-windows-dns-898880.md)
+- [CVE-2026-69768: سرریز بافر در RNDIS ویندوز راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-69768-rndis-a2cb46.md)
 - [CVE-2026-69819: نوشتن خارج از محدوده در RPC ویندوز ۱۰ وrisk اجرای کد از راه دور بدون احراز هویت](critical/cve-2026-69819-rpc-risk-ce4120.md)
 - [CVE-2026-69824: سرریز عدد صحیح در Microsoft Standard XPS مسیر اجرای کد از راه دور را باز می‌کند](critical/cve-2026-69824-microsoft-standard-xps-92584a.md)
 - [CVE-2026-69829؛ سرریز بافر در Windows Shell ویندوز ۱۰ ۱۶۰۷ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-69829-windows-shell-3379ef.md)
