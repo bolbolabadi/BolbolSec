@@ -79,6 +79,7 @@
 - [CVE-2026-78445؛ نقص use after free در درایور NFS ویندوز امکان اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78445-use-after-free-nfs-8bb963.md)
 - [CVE-2026-78509؛ سرریز بافر هیپ در Microsoft Outlook راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78509-microsoft-outlook-e4dbd2.md)
 - [CVE-2026-79257؛ اجرای کد از راه دور در Google Chrome](critical/cve-2026-79257-google-chrome-a445a6.md)
+- [CVE-2026-79275 در google chrome؛ اجرای کد دلخواه بیرون از sandbox با یک صفحه HTML](critical/cve-2026-79275-google-chrome-sandbox-html-51ad4f.md)
 - [CVE-2026-79290؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-79290-sandbox-google-chrome-0f8464.md)
 - [CVE-2026-80098 در Microsoft Copilot Studio؛ نقص تأیید امضا و خطر ارتقای سطح دسترسی از راه دور](critical/cve-2026-80098-microsoft-copilot-studio-e7f6b3.md)
 - [CVE-2026-81376؛ دور زدن سازوکار امنیتی در Visual Studio Code با نمره ۹.۶](critical/cve-2026-81376-visual-studio-code-b68f0d.md)
