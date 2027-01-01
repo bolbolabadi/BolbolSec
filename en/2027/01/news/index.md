@@ -4,6 +4,7 @@ News
 
 ## Medium
 
+- [Flashpoint 2026 Review: State-Aligned Threats and Critical Infrastructure Risk in 2027](medium/flashpoint-2026-review-state-aligned-threats-and-critical-infras-3a0293.md)
 - [State-Aligned Hacktivists Target Water and Power OT — but 2026 Claims Still Outrun Evidence](medium/state-aligned-hacktivists-target-water-and-power-ot-but-2026-cla-0ce3da.md)
 - [Xchanging Italy Breach Cascades into Nearly 30 Italian Financial Firms — What the Record Actually Shows](medium/xchanging-italy-breach-cascades-into-nearly-30-italian-financial-b394f0.md)
 - [Xchanging Italy Breach Exposes Customer Data Across 30 Financial Firms — What Is Confirmed, What Is Not](medium/xchanging-italy-breach-exposes-customer-data-across-30-financial-9f8e98.md)
