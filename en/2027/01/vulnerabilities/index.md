@@ -85,6 +85,7 @@ Vulnerabilities
 - [CVE-2026-78445: Pre-Auth Use-After-Free in Windows NFS ONCRPC XDR Driver Scores 9.8](critical/cve-2026-78445-pre-auth-use-after-free-in-windows-nfs-oncrpc-xdr-79999c.md)
 - [CVE-2026-78509: Heap Overflow in Microsoft Outlook Opens a Network Code-Execution Path](critical/cve-2026-78509-heap-overflow-in-microsoft-outlook-opens-a-networ-1f6f08.md)
 - [CVE-2026-79128: Chrome for macOS Use-After-Free May Enable Sandbox Escape](critical/cve-2026-79128-chrome-for-macos-use-after-free-may-enable-sandbo-b99eea.md)
+- [CVE-2026-79130: Critical ANGLE Buffer Overflow Poses Remote Chrome Risk](critical/cve-2026-79130-critical-angle-buffer-overflow-poses-remote-chrom-c86607.md)
 - [CVE-2026-79140: Chrome for macOS Use-After-Free Can Enable Sandbox Escape](critical/cve-2026-79140-chrome-for-macos-use-after-free-can-enable-sandbo-ee2ab8.md)
 - [CVE-2026-79148: Google Chrome DevTools Off-by-One Error Exposes Sandboxed Memory Through Crafted Extensions](critical/cve-2026-79148-google-chrome-devtools-off-by-one-error-exposes-s-b9282e.md)
 - [CVE-2026-79149: Chrome ANGLE Use-After-Free Enables Sandbox Escape](critical/cve-2026-79149-chrome-angle-use-after-free-enables-sandbox-escap-fafd43.md)
