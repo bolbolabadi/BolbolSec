@@ -27,6 +27,7 @@ Vulnerabilities
 - [CVE-2026-69843: CVSS 10.0 Authentication Bypass in Microsoft Fabric](critical/cve-2026-69843-cvss-10-0-authentication-bypass-in-microsoft-fabr-26dffb.md)
 - [CVE-2026-70009: Critical Path Traversal in Microsoft Azure Arc Exposes a Network Route to Privilege Escalation](critical/cve-2026-70009-critical-path-traversal-in-microsoft-azure-arc-ex-ed03b8.md)
 - [CVE-2026-70200: A Perfect 10.0 Path Traversal in Azure Logic Apps — With Most of the Details Still Missing](critical/cve-2026-70200-a-perfect-10-0-path-traversal-in-azure-logic-apps-49b314.md)
+- [CVE-2026-73010: Unauthenticated Code Execution in Windows Failover Cluster Rated 9.8 Critical](critical/cve-2026-73010-unauthenticated-code-execution-in-windows-failove-53b3a0.md)
 - [CVE-2026-73025: Critical Windows iSCSI Authentication Bypass Lands Without a Confirmed Patch](critical/cve-2026-73025-critical-windows-iscsi-authentication-bypass-land-82c07a.md)
 - [CVE-2026-76460: Unauthenticated Authentication Bypass in Cisco ISE's API Scores a Maximum CVSS 10](critical/cve-2026-76460-unauthenticated-authentication-bypass-in-cisco-is-59fc9a.md)
 - [CVE-2026-76461: Critical Root-Level Command Execution in Cisco AsyncOS Email Parsing](critical/cve-2026-76461-critical-root-level-command-execution-in-cisco-as-2e55ed.md)
