@@ -4,6 +4,7 @@ Vulnerabilities
 
 ## Critical
 
+- [CVE-2026-95284: Critical ANGLE Buffer Overflow in Chrome for Android Opens a Path Outside the Sandbox](critical/cve-2026-95284-critical-angle-buffer-overflow-in-chrome-for-andr-b95887.md)
 - [CVE-2026-95318: Sandbox-Escaping Buffer Overflow in Chrome's Video Component, Fixed in 154.0.8037.57](critical/cve-2026-95318-sandbox-escaping-buffer-overflow-in-chrome-s-vide-1f7527.md)
 - [CVE-2026-95325: Use-After-Free in Chrome's ANGLE Layer Comes With a Sandbox-Escape Claim and a Severity Conflict](critical/cve-2026-95325-use-after-free-in-chrome-s-angle-layer-comes-with-886c14.md)
 - [CVE-2026-95329: Critical WebGL Out-of-Bounds Write in Chrome for Android Carries Sandbox-Escape Impact](critical/cve-2026-95329-critical-webgl-out-of-bounds-write-in-chrome-for--caf516.md)
