@@ -88,6 +88,8 @@ Vulnerabilities
 - [CVE-2026-78985: Incorrect Reference Resolution in Chrome's FileSystem Component Enables Sandbox Escape](critical/cve-2026-78985-incorrect-reference-resolution-in-chrome-s-filesy-ab757c.md)
 - [CVE-2026-78989: Chrome for Windows ANGLE Out-of-Bounds Read Could Enable Sandbox Escape](critical/cve-2026-78989-chrome-for-windows-angle-out-of-bounds-read-could-e17b45.md)
 - [CVE-2026-79012: Critical Chrome Safe Browsing Use-After-Free Enables macOS Sandbox Escape](critical/cve-2026-79012-critical-chrome-safe-browsing-use-after-free-enab-c64f5c.md)
+- [CVE-2026-79019: Critical ANGLE Out-of-Bounds Write Flaws Google Chrome on Windows](critical/cve-2026-79019-critical-angle-out-of-bounds-write-flaws-google-c-dfec62.md)
+- [CVE-2026-79026: Chrome Extensions Use-After-Free Enables Potential Sandbox Escape](critical/cve-2026-79026-chrome-extensions-use-after-free-enables-potentia-91e8ce.md)
 - [CVE-2026-79043: Chrome ANGLE Out-of-Bounds Write Enables Potential Sandbox Escape](critical/cve-2026-79043-chrome-angle-out-of-bounds-write-enables-potentia-4419aa.md)
 - [CVE-2026-79047: Chrome Views Use-After-Free Enables Sandbox Escape](critical/cve-2026-79047-chrome-views-use-after-free-enables-sandbox-escap-30cf8b.md)
 - [CVE-2026-79058: Google Chrome Passwords UI Spoofing Flaw](critical/cve-2026-79058-google-chrome-passwords-ui-spoofing-flaw-ed0558.md)
