@@ -66,6 +66,7 @@ Vulnerabilities
 - [CVE-2026-94127: Unauthenticated RCE in F5 BIG-IP APM OAuth Authorization Server Deployments](critical/cve-2026-94127-unauthenticated-rce-in-f5-big-ip-apm-oauth-author-313e24.md)
 - [CVE-2026-95277: Use-After-Free in Chrome's Views Layer Opens a Route to Code Execution Outside the Sandbox](critical/cve-2026-95277-use-after-free-in-chrome-s-views-layer-opens-a-ro-b068b6.md)
 - [CVE-2026-95281: Critical ANGLE Buffer Overflow in Chrome for Android Enables Code Execution Outside the Sandbox](critical/cve-2026-95281-critical-angle-buffer-overflow-in-chrome-for-andr-d6f504.md)
+- [CVE-2026-95283: Buffer Overflow in Chrome for Android's Tint Component Carries Sandbox-Escape Impact](critical/cve-2026-95283-buffer-overflow-in-chrome-for-android-s-tint-comp-67d713.md)
 - [CVE-2026-95284: Critical ANGLE Buffer Overflow in Chrome for Android Opens a Path Outside the Sandbox](critical/cve-2026-95284-critical-angle-buffer-overflow-in-chrome-for-andr-b95887.md)
 - [CVE-2026-95299: Use-After-Free in Chrome's GPU Stack Opens a Path Outside the Sandbox](critical/cve-2026-95299-use-after-free-in-chrome-s-gpu-stack-opens-a-path-6d1636.md)
 - [CVE-2026-95310: Critical Use-After-Free in Chrome's AdFilter Opens a Sandbox Escape](critical/cve-2026-95310-critical-use-after-free-in-chrome-s-adfilter-open-b92169.md)
