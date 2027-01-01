@@ -91,6 +91,7 @@ Vulnerabilities
 - [CVE-2026-83944: CVSS 10.0 Access Control Flaw in Microsoft Azure Logic Apps](critical/cve-2026-83944-cvss-10-0-access-control-flaw-in-microsoft-azure--3ea395.md)
 - [CVE-2026-84324: Remote Code Execution Risk in Google Chrome Proxy](critical/cve-2026-84324-remote-code-execution-risk-in-google-chrome-proxy-39746d.md)
 - [CVE-2026-84325: Chrome DataTransfer Flaw Enables System Access Restriction Bypass](critical/cve-2026-84325-chrome-datatransfer-flaw-enables-system-access-re-4aeaa7.md)
+- [CVE-2026-84333: Chrome for Android Use-After-Free Enables Sandbox Escape](critical/cve-2026-84333-chrome-for-android-use-after-free-enables-sandbox-74f3ee.md)
 - [CVE-2026-84352: Critical WebGL Use-After-Free in Google Chrome on Android](critical/cve-2026-84352-critical-webgl-use-after-free-in-google-chrome-on-778f44.md)
 - [CVE-2026-84354: Google Chrome FileSystem Authorization Flaw Enables Sandbox Escape](critical/cve-2026-84354-google-chrome-filesystem-authorization-flaw-enabl-389e0a.md)
 - [CVE-2026-85042: Google Chrome DevTools Use-After-Free Enables Sandbox Escape](critical/cve-2026-85042-google-chrome-devtools-use-after-free-enables-san-380abc.md)
