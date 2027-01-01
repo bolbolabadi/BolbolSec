@@ -29,6 +29,7 @@
 - [CVE-2026-69579: اجرای کد از راه دور بدون احراز هویت در سرویس صف‌پیام ویندوز](critical/cve-2026-69579-eee3f9.md)
 - [CVE-2026-69586؛ سرریز عدد صحیح در Microsoft Windows PDF و خطر اجرای کد از راه دور](critical/cve-2026-69586-microsoft-windows-pdf-926b12.md)
 - [CVE-2026-69590: اجرای کد از راه دور در سرویس RRAS ویندوز با امتیاز ۹.۸](critical/cve-2026-69590-rras-a89be1.md)
+- [CVE-2026-69595؛ اجرای کد از راه دور بدون احراز هویت در درایور NFS ویندوز سرور ۲۰۱۲ R2](critical/cve-2026-69595-nfs-r2-1c2f69.md)
 - [CVE-2026-69641: یک بررسی دسترسی جاافتاده در Exchange Server امتیاز کاربر را بالا می‌برد](critical/cve-2026-69641-exchange-server-8cf7d0.md)
 - [CVE-2026-69715؛ خواندن خارج از محدوده در Windows Direct Show و خطر اجرای کد از راه دور](critical/cve-2026-69715-windows-direct-show-b4868d.md)
 - [CVE-2026-69730: اجرای کد از راه دور در Windows DNS با نقص «استفاده پس از آزادسازی»](critical/cve-2026-69730-windows-dns-898880.md)
