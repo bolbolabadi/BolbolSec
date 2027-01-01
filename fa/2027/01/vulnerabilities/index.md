@@ -32,6 +32,7 @@
 - [CVE-2026-72982؛ سرریز بافر در Netlogon ویندوز و امکان اجرای کد از راه دور](critical/cve-2026-72982-netlogon-ddd64a.md)
 - [CVE-2026-72983: اجرای کد از راه دور در سرویس اشتراک اتصال اینترنت ویندوز](critical/cve-2026-72983-efd724.md)
 - [CVE-2026-73009: نقص use-after-free در SSTP ویندوز مسیر اجرای کد از راه دور را باز می‌کند](critical/cve-2026-73009-use-after-free-sstp-b940d7.md)
+- [CVE-2026-73010: اجرای کد از راه دور در Windows Failover Cluster با یک نقص حافظه](critical/cve-2026-73010-windows-failover-cluster-733fc1.md)
 - [CVE-2026-73025: ضعف احراز هویت در iSCSI ویندوز؛ امتیاز ۹.۸ اما بدون شواهد بهره‌برداری](critical/cve-2026-73025-iscsi-68aa1f.md)
 - [CVE-2026-76460: دور زدن احراز هویت در Cisco ISE با نمره کامل ۱۰](critical/cve-2026-76460-cisco-ise-29d8cb.md)
 - [CVE-2026-76461: اجرای دستور با دسترسی root در Cisco AsyncOS از راه یک ایمیل ساختگی](critical/cve-2026-76461-root-cisco-asyncos-92a248.md)
