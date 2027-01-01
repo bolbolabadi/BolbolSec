@@ -84,6 +84,7 @@ Vulnerabilities
 - [CVE-2026-77903: Spoofing-Based Authentication Bypass in Microsoft Dataverse Carries a Critical 9 Rating](critical/cve-2026-77903-spoofing-based-authentication-bypass-in-microsoft-bdd58b.md)
 - [CVE-2026-78445: Pre-Auth Use-After-Free in Windows NFS ONCRPC XDR Driver Scores 9.8](critical/cve-2026-78445-pre-auth-use-after-free-in-windows-nfs-oncrpc-xdr-79999c.md)
 - [CVE-2026-78509: Heap Overflow in Microsoft Outlook Opens a Network Code-Execution Path](critical/cve-2026-78509-heap-overflow-in-microsoft-outlook-opens-a-networ-1f6f08.md)
+- [CVE-2026-79149: Chrome ANGLE Use-After-Free Enables Sandbox Escape](critical/cve-2026-79149-chrome-angle-use-after-free-enables-sandbox-escap-fafd43.md)
 - [CVE-2026-79189: Chrome ANGLE Out-of-Bounds Write Enables Sandbox Escape](critical/cve-2026-79189-chrome-angle-out-of-bounds-write-enables-sandbox--a82683.md)
 - [CVE-2026-79200: Critical Chrome Aura Use-After-Free Enables Sandbox Escape](critical/cve-2026-79200-critical-chrome-aura-use-after-free-enables-sandb-32058d.md)
 - [CVE-2026-79257: Google Chrome Views Use-After-Free Enables Code Execution Outside the Sandbox](critical/cve-2026-79257-google-chrome-views-use-after-free-enables-code-e-885266.md)
