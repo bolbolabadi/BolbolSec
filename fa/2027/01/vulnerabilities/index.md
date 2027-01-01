@@ -29,6 +29,7 @@
 - [CVE-2026-76460: دور زدن احراز هویت در Cisco ISE با نمره کامل ۱۰](critical/cve-2026-76460-cisco-ise-29d8cb.md)
 - [CVE-2026-76461: اجرای دستور با دسترسی root در Cisco AsyncOS از راه یک ایمیل ساختگی](critical/cve-2026-76461-root-cisco-asyncos-92a248.md)
 - [CVE-2026-77903: احراز هویت‌گریزی با جعل هویت در Microsoft Dataverse امتیازات را بالا می‌برد](critical/cve-2026-77903-microsoft-dataverse-6c91d5.md)
+- [CVE-2026-83941؛ خلأ سطح‌بندی دسترسی در Microsoft Entra ID راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-83941-microsoft-entra-id-a3d90a.md)
 - [CVE-2026-83944: نقص کنترل دسترسی در Azure Logic Apps با CVSS ۱۰](critical/cve-2026-83944-azure-logic-apps-cvss-862551.md)
 - [CVE-2026-85102: نقص اعتبارسنجی گواهی در Check Point Quantum Security Gateway و راهی برای اجرای کد از راه دور](critical/cve-2026-85102-check-point-quantum-security-gateway-5653c9.md)
 - [CVE-2026-85706؛ خواندن فایل دلخواه روی سرور GitLab بدون احراز هویت](critical/cve-2026-85706-gitlab-c0cb33.md)
