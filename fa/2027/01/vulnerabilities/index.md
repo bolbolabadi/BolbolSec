@@ -2,6 +2,10 @@
 
 آسیب‌پذیری‌ها
 
+## اطلاع‌رسانی
+
+- [CVE-2026-162191؛ اخطار امنیتی AngularAndSpring که هنوز هیچ جزئیات فنی ندارد](informational/cve-2026-162191-angularandspring-d58ba5.md)
+
 ## Critical
 
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
