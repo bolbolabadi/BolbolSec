@@ -7,6 +7,10 @@ Vulnerabilities
 - [CIM2/IceFloe: a Classroom-Control Attack Kit Built on JiYu's Own Deployment Plane (No CVE, No Patch)](low/cim2-icefloe-a-classroom-control-attack-kit-built-on-jiyu-s-own--45799a.md)
 - [TimerHijack PoC Rewrites Windows Thread Pool Timer Callbacks to Run Payloads Without Creating Threads](low/timerhijack-poc-rewrites-windows-thread-pool-timer-callbacks-to--290bde.md)
 
+## Informational
+
+- [qcom-unlock Toolkit Claims CVE-2026-24088 Fastboot Injection to Defeat Xiaomi Bootloader Locks](informational/qcom-unlock-toolkit-claims-cve-2026-24088-fastboot-injection-to--b780b4.md)
+
 ## Critical
 
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
