@@ -8,6 +8,7 @@ Vulnerabilities
 
 ## Medium
 
+- [CVE-2021-0920: The AF_UNIX SCM_RIGHTS Race and the Research Kit Testing It](medium/cve-2021-0920-the-af-unix-scm-rights-race-and-the-research-kit-t-009be5.md)
 - [No CVE, No Vendor Patch: MediaTek Helio G99 DA1 Heap Overflow Chain Bypasses SLA](medium/no-cve-no-vendor-patch-mediatek-helio-g99-da1-heap-overflow-chai-223791.md)
 
 ## Low
