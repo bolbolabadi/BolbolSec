@@ -85,6 +85,7 @@ Vulnerabilities
 - [CVE-2026-78445: Pre-Auth Use-After-Free in Windows NFS ONCRPC XDR Driver Scores 9.8](critical/cve-2026-78445-pre-auth-use-after-free-in-windows-nfs-oncrpc-xdr-79999c.md)
 - [CVE-2026-78509: Heap Overflow in Microsoft Outlook Opens a Network Code-Execution Path](critical/cve-2026-78509-heap-overflow-in-microsoft-outlook-opens-a-networ-1f6f08.md)
 - [CVE-2026-79058: Google Chrome Passwords UI Spoofing Flaw](critical/cve-2026-79058-google-chrome-passwords-ui-spoofing-flaw-ed0558.md)
+- [CVE-2026-79064: Chrome macOS Use-After-Free Flaw Enables Sandbox Escape](critical/cve-2026-79064-chrome-macos-use-after-free-flaw-enables-sandbox--5cfe1e.md)
 - [CVE-2026-79078: Chrome FedCM Use-After-Free Enables Sandbox Escape](critical/cve-2026-79078-chrome-fedcm-use-after-free-enables-sandbox-escap-eeb8d6.md)
 - [CVE-2026-79090: Improper Privilege Management in Google Chrome Actor](critical/cve-2026-79090-improper-privilege-management-in-google-chrome-ac-c25e77.md)
 - [CVE-2026-79091: Google Chrome Bluetooth Flaw Puts macOS Sandbox at Risk](critical/cve-2026-79091-google-chrome-bluetooth-flaw-puts-macos-sandbox-a-2632e9.md)
