@@ -33,6 +33,7 @@ Vulnerabilities
 - [CVE-2026-162950: Public Exploit Code Targets a Buffer Overflow in the Tenda AC15 Wireless-Repeater Handler](critical/cve-2026-162950-public-exploit-code-targets-a-buffer-overflow-in-d2fa56.md)
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
 - [CVE-2026-68791: A CVSS 10 Authorization Flaw in Azure Machine Learning Lets Unauthorized Users Pull Data Over the Network](critical/cve-2026-68791-a-cvss-10-authorization-flaw-in-azure-machine-lea-3ffd29.md)
+- [CVE-2026-69356: Critical-Scored XSS in Microsoft Exchange Server 2016 and 2019 Turns Mail Sessions Into a Spoofing Surface](critical/cve-2026-69356-critical-scored-xss-in-microsoft-exchange-server--148410.md)
 - [CVE-2026-69399: Critical Azure Arc Privilege Escalation via an Unintended Proxy (CVSS 9.9)](critical/cve-2026-69399-critical-azure-arc-privilege-escalation-via-an-un-f5e453.md)
 - [CVE-2026-69408: Critical Windows Media Foundation RCE via Integer Overflow](critical/cve-2026-69408-critical-windows-media-foundation-rce-via-integer-757744.md)
 - [CVE-2026-69431: Heap Overflow in the Windows Telnet Client Opens a Network Path to Code Execution](critical/cve-2026-69431-heap-overflow-in-the-windows-telnet-client-opens--bbb1aa.md)
