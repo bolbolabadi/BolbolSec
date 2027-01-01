@@ -33,6 +33,7 @@ Vulnerabilities
 
 ## Critical
 
+- [CVE-2026-0300: Critical PAN-OS Captive Portal Buffer Overflow Enables Root-Level Code Execution](critical/cve-2026-0300-critical-pan-os-captive-portal-buffer-overflow-ena-8671a9.md)
 - [CVE-2026-156503: TranslatePress Chain Exposes WordPress Password Resets and Enables Admin Takeover](critical/cve-2026-156503-translatepress-chain-exposes-wordpress-password--4e6516.md)
 - [CVE-2026-162950: Public Exploit Code Targets a Buffer Overflow in the Tenda AC15 Wireless-Repeater Handler](critical/cve-2026-162950-public-exploit-code-targets-a-buffer-overflow-in-d2fa56.md)
 - [CVE-2026-19175: Google Chrome Payments Use-After-Free Raises Sandbox-Escape Risk](critical/cve-2026-19175-google-chrome-payments-use-after-free-raises-sand-a7427e.md)
