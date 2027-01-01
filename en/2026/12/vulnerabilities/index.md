@@ -3235,6 +3235,7 @@ Vulnerabilities
 - [CVE-2026-93648: Stored XSS in Zimbra Classic Web Client Lets Unauthenticated Senders Hijack Mailbox Sessions](critical/cve-2026-93648-stored-xss-in-zimbra-classic-web-client-lets-unau-9d853d.md)
 - [CVE-2026-95331: Out-of-Bounds Write in Chrome's ANGLE Layer Opens a Path Beyond the Sandbox](critical/cve-2026-95331-out-of-bounds-write-in-chrome-s-angle-layer-opens-12fc68.md)
 - [CVE-2026-95339: Critical Chrome ServiceWorker Use-After-Free Enables Sandbox Escape](critical/cve-2026-95339-critical-chrome-serviceworker-use-after-free-enab-bcf894.md)
+- [CVE-2026-95347: Use-After-Free in Chrome's macOS Updater Exposes Out-of-Sandbox Code Execution](critical/cve-2026-95347-use-after-free-in-chrome-s-macos-updater-exposes--8d09c0.md)
 - [CVE-2026-95349: Critical WebGL Buffer Overflow in Chrome for Android Allows Code Execution Outside the Sandbox](critical/cve-2026-95349-critical-webgl-buffer-overflow-in-chrome-for-andr-58e241.md)
 - [CVE-2026-95882: Critical Stack Overflow in Windows DirectMusic Exposes Pre-Auth Code Execution Path](critical/cve-2026-95882-critical-stack-overflow-in-windows-directmusic-ex-032ceb.md)
 - [CVE-2026-95901: 9.8-Rated Double Free in Windows DirectMusic Exposes a Network-Reachable Code Execution Path](critical/cve-2026-95901-9-8-rated-double-free-in-windows-directmusic-expo-50063d.md)
