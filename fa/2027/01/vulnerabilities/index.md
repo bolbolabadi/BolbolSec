@@ -79,6 +79,7 @@
 - [CVE-2026-77903: احراز هویت‌گریزی با جعل هویت در Microsoft Dataverse امتیازات را بالا می‌برد](critical/cve-2026-77903-microsoft-dataverse-6c91d5.md)
 - [CVE-2026-78445؛ نقص use after free در درایور NFS ویندوز امکان اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78445-use-after-free-nfs-8bb963.md)
 - [CVE-2026-78509؛ سرریز بافر هیپ در Microsoft Outlook راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78509-microsoft-outlook-e4dbd2.md)
+- [CVE-2026-79090؛ دور زدن محدودیت دسترسی سیستمی در Google Chrome](critical/cve-2026-79090-google-chrome-33f474.md)
 - [CVE-2026-79111: نقص اعتبارسنجی ورودی در Dawn و فرار از سندبند Chrome](critical/cve-2026-79111-dawn-chrome-fa3a0e.md)
 - [CVE-2026-79128؛ اجرای کد خارج از sandbox در Google Chrome روی macOS](critical/cve-2026-79128-sandbox-google-chrome-macos-8fd924.md)
 - [CVE-2026-79130؛ سرریز بافر ANGLE در Google Chrome و خطر اجرای کد خارج از سندباکس](critical/cve-2026-79130-angle-google-chrome-ad35cd.md)
