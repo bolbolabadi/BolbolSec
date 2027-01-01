@@ -31,6 +31,7 @@
 - [CVE-2026-162950: سرریز بافر در روتر Tenda AC15 و اکسپلویت عمومی که منتشر شده](critical/cve-2026-162950-tenda-ac15-307116.md)
 - [CVE-2026-19175؛ آسیب‌پذیری use after free در Payments مرورگر Google Chrome](critical/cve-2026-19175-use-after-free-payments-google-chrome-f30c89.md)
 - [CVE-2026-19490: آسیب‌پذیری بحرانی در Citrix NetScaler ADC و NetScaler Gateway](critical/cve-2026-19490-citrix-netscaler-adc-netscaler-gateway-1e9112.md)
+- [CVE-2026-24858: عبور از احراز هویت در محصولات فورتینت با سوءاستفاده از FortiCloud SSO](critical/cve-2026-24858-forticloud-sso-db6448.md)
 - [CVE-2026-50522: اجرای کد از راه دور در SharePoint با نمره ۹.۸ و بدون نیاز به ورود](critical/cve-2026-50522-sharepoint-f75a5f.md)
 - [CVE-2026-55040؛ ضعف احراز هویت در Microsoft Office SharePoint](critical/cve-2026-55040-microsoft-office-sharepoint-4e3b89.md)
 - [CVE-2026-58644: اجرای کد از راه دور بدون احراز هویت در SharePoint 2016 و 2019](critical/cve-2026-58644-sharepoint-2016-2019-d97233.md)
