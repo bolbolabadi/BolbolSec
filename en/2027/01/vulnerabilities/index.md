@@ -2,6 +2,10 @@
 
 Vulnerabilities
 
+## High
+
+- [CVE-2026-143204 and Android Kernel Exploit Chains Enable Local Root on Targeted Devices](high/cve-2026-143204-and-android-kernel-exploit-chains-enable-local-r-9c917d.md)
+
 ## Medium
 
 - [No CVE, No Vendor Patch: MediaTek Helio G99 DA1 Heap Overflow Chain Bypasses SLA](medium/no-cve-no-vendor-patch-mediatek-helio-g99-da1-heap-overflow-chai-223791.md)
