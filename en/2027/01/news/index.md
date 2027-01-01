@@ -25,6 +25,7 @@ News
 ## Informational
 
 - [AI-Assisted Attacks Take State Unemployment Portals Offline in at Least Seven States](informational/ai-assisted-attacks-take-state-unemployment-portals-offline-in-a-0558a2.md)
+- [AI Risk Appetite: Turning Board Intent Into Repeatable Decisions](informational/ai-risk-appetite-turning-board-intent-into-repeatable-decisions-d6d0d2.md)
 - [DarkSword and Coruna: iOS Exploit Kits Reportedly Ride Trusted News Sites to Older iPhones](informational/darksword-and-coruna-ios-exploit-kits-reportedly-ride-trusted-ne-c7366b.md)
 - [December 2026 AI-Assisted Attack Wave: Confirmed Intrusions, Uncertain Technical Scope](informational/december-2026-ai-assisted-attack-wave-confirmed-intrusions-uncer-5862c3.md)
 - [OpenAI’s Restricted Cyber Model Strategy Signals a New AI Capability Governance Era](informational/openai-s-restricted-cyber-model-strategy-signals-a-new-ai-capabi-686261.md)
