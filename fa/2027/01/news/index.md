@@ -14,6 +14,7 @@
 ## اطلاع‌رسانی
 
 - [DarkSword و Coruna: وقتی سایت خبری معتبر، آیفون قدیمی شما را هدف می‌گیرد](informational/darksword-coruna-262461.md)
+- [قفل سیم‌کارت رایگان شد؛ ولی خودت باید روشنش کنی](informational/item-03443f.md)
 - [حمله‌های مبتنی بر هوش مصنوعی به سامانه‌های بیمه بیکاری آمریکا؛ ۱۷ ایالت درگیر و ۷ ایالت آفلاین شدند](informational/item-f713fd.md)
 - [قفل، نه دزدگیر؛ چرا خرید Koi Security توسط Palo Alto یک بحث تازه درباره سطح حمله باز می‌کند](informational/koi-security-palo-alto-06cb78.md)
 - [Quote-to-Cash بدترین کلاس درس امنیت هوش مصنوعی عاملمحور است](informational/quote-to-cash-784dfe.md)
