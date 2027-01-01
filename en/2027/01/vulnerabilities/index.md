@@ -5,6 +5,7 @@ Vulnerabilities
 ## Critical
 
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
+- [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
 - [CVE-2026-95284: Critical ANGLE Buffer Overflow in Chrome for Android Opens a Path Outside the Sandbox](critical/cve-2026-95284-critical-angle-buffer-overflow-in-chrome-for-andr-b95887.md)
 - [CVE-2026-95299: Use-After-Free in Chrome's GPU Stack Opens a Path Outside the Sandbox](critical/cve-2026-95299-use-after-free-in-chrome-s-gpu-stack-opens-a-path-6d1636.md)
 - [CVE-2026-95310: Critical Use-After-Free in Chrome's AdFilter Opens a Sandbox Escape](critical/cve-2026-95310-critical-use-after-free-in-chrome-s-adfilter-open-b92169.md)
