@@ -15,6 +15,7 @@
 - [CVE-2026-85878؛ خطای سطح‌بندی دسترسی در Azure Database for PostgreSQL راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85878-azure-database-for-postgresql-fe53a2.md)
 - [CVE-2026-85885: تزریق فرمان در Microsoft 365 Copilot راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85885-microsoft-365-copilot-d99d0b.md)
 - [CVE-2026-87609: اجرای کد بیرون از سندباکس در Chrome روی iOS با یک باگ حافظه](critical/cve-2026-87609-chrome-ios-181284.md)
+- [CVE-2026-87613: نقص ارجاع‌دهی در افزونه‌های Chrome و امکان فرار از سندباکس](critical/cve-2026-87613-chrome-5e52d9.md)
 - [CVE-2026-87637: اجرای کد بیرون از محیط ایزوله در افزونه‌های Chrome روی Mac](critical/cve-2026-87637-chrome-mac-892db6.md)
 - [CVE-2026-87638: نوشتن خارج از محدوده حافظه در Media کروم و شکاف درجه‌بندی شدت](critical/cve-2026-87638-media-b5c666.md)
 - [CVE-2026-87650: نقص خواندن خارج از محدوده در WebGL کروم می‌تواند از sandbox بیرون بزند](critical/cve-2026-87650-webgl-sandbox-73cdb5.md)
