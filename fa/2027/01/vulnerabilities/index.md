@@ -15,6 +15,7 @@
 
 - [CVE-2026-162191؛ اخطار امنیتی AngularAndSpring که هنوز هیچ جزئیات فنی ندارد](informational/cve-2026-162191-angularandspring-d58ba5.md)
 - [CVE-2026-82030: اخطار امنیتی InvoiceNinja بدون شرح فنی — چه می‌دانیم و چه چیزی هنوز معلوم نیست](informational/cve-2026-82030-invoiceninja-e5a3c0.md)
+- [PS5 WebKit Autoloader؛ ابزاری که زنجیره اکسپلویت WebKit روی کنسول پلی‌استیشن ۵ را خودکار می‌کند](informational/ps5-webkit-autoloader-webkit-fda1e0.md)
 - [qcom-unlock و CVE-2026-24088: ابزاری برای دور زدن قفل بوت‌لودر گوشی‌های شیائومی](informational/qcom-unlock-cve-2026-24088-0da6cc.md)
 
 ## Critical
