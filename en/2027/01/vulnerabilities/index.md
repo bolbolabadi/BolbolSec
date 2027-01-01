@@ -19,6 +19,7 @@ Vulnerabilities
 - [CVE-2026-70009: Critical Path Traversal in Microsoft Azure Arc Exposes a Network Route to Privilege Escalation](critical/cve-2026-70009-critical-path-traversal-in-microsoft-azure-arc-ex-ed03b8.md)
 - [CVE-2026-70200: A Perfect 10.0 Path Traversal in Azure Logic Apps — With Most of the Details Still Missing](critical/cve-2026-70200-a-perfect-10-0-path-traversal-in-azure-logic-apps-49b314.md)
 - [CVE-2026-76460: Unauthenticated Authentication Bypass in Cisco ISE's API Scores a Maximum CVSS 10](critical/cve-2026-76460-unauthenticated-authentication-bypass-in-cisco-is-59fc9a.md)
+- [CVE-2026-76461: Critical Root-Level Command Execution in Cisco AsyncOS Email Parsing](critical/cve-2026-76461-critical-root-level-command-execution-in-cisco-as-2e55ed.md)
 - [CVE-2026-83944: CVSS 10.0 Access Control Flaw in Microsoft Azure Logic Apps](critical/cve-2026-83944-cvss-10-0-access-control-flaw-in-microsoft-azure--3ea395.md)
 - [CVE-2026-85102: Pre-Auth RCE in Check Point Quantum Security Gateway Traced to Broken Certificate Trust in VPN Negotiation](critical/cve-2026-85102-pre-auth-rce-in-check-point-quantum-security-gate-894f7a.md)
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
