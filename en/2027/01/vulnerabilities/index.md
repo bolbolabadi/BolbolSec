@@ -30,6 +30,7 @@ Vulnerabilities
 - [CVE-2026-76460: Unauthenticated Authentication Bypass in Cisco ISE's API Scores a Maximum CVSS 10](critical/cve-2026-76460-unauthenticated-authentication-bypass-in-cisco-is-59fc9a.md)
 - [CVE-2026-76461: Critical Root-Level Command Execution in Cisco AsyncOS Email Parsing](critical/cve-2026-76461-critical-root-level-command-execution-in-cisco-as-2e55ed.md)
 - [CVE-2026-77903: Spoofing-Based Authentication Bypass in Microsoft Dataverse Carries a Critical 9 Rating](critical/cve-2026-77903-spoofing-based-authentication-bypass-in-microsoft-bdd58b.md)
+- [CVE-2026-78445: Pre-Auth Use-After-Free in Windows NFS ONCRPC XDR Driver Scores 9.8](critical/cve-2026-78445-pre-auth-use-after-free-in-windows-nfs-oncrpc-xdr-79999c.md)
 - [CVE-2026-78509: Heap Overflow in Microsoft Outlook Opens a Network Code-Execution Path](critical/cve-2026-78509-heap-overflow-in-microsoft-outlook-opens-a-networ-1f6f08.md)
 - [CVE-2026-81376: Visual Studio Code Security-Feature Bypass Carries Critical 9.6 Score](critical/cve-2026-81376-visual-studio-code-security-feature-bypass-carrie-c05a4d.md)
 - [CVE-2026-83941: Missing Authorization in Microsoft Entra ID Opens a Path to Privilege Escalation](critical/cve-2026-83941-missing-authorization-in-microsoft-entra-id-opens-e99b93.md)
