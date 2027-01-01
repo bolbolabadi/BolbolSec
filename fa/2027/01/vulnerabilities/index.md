@@ -4,6 +4,7 @@
 
 ## Critical
 
+- [CVE-2026-70009: پیمایش مسیر در Azure Arc راه ارتقای امتیازات را برای مهاجم بدون احراز هویت باز می‌کند](critical/cve-2026-70009-azure-arc-dcb089.md)
 - [CVE-2026-70200: پیمایش مسیر در Azure Logic Apps راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-70200-azure-logic-apps-4ec9ca.md)
 - [CVE-2026-83944: نقص کنترل دسترسی در Azure Logic Apps با CVSS ۱۰](critical/cve-2026-83944-azure-logic-apps-cvss-862551.md)
 - [CVE-2026-85878؛ خطای سطح‌بندی دسترسی در Azure Database for PostgreSQL راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85878-azure-database-for-postgresql-fe53a2.md)
