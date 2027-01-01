@@ -27,6 +27,7 @@ News
 - [AI-Assisted Attacks Take State Unemployment Portals Offline in at Least Seven States](informational/ai-assisted-attacks-take-state-unemployment-portals-offline-in-a-0558a2.md)
 - [DarkSword and Coruna: iOS Exploit Kits Reportedly Ride Trusted News Sites to Older iPhones](informational/darksword-and-coruna-ios-exploit-kits-reportedly-ride-trusted-ne-c7366b.md)
 - [December 2026 AI-Assisted Attack Wave: Confirmed Intrusions, Uncertain Technical Scope](informational/december-2026-ai-assisted-attack-wave-confirmed-intrusions-uncer-5862c3.md)
+- [OpenAI’s Restricted Cyber Model Strategy Signals a New AI Capability Governance Era](informational/openai-s-restricted-cyber-model-strategy-signals-a-new-ai-capabi-686261.md)
 - [OSIRIS Ransomware Listing Names Carrington Colleges Group — With a Verification Warning Attached](informational/osiris-ransomware-listing-names-carrington-colleges-group-with-a-adac99.md)
 - [Quote-to-Cash Is a Stress Test, Not a Sandbox: Why Agentic AI Security Needs a Safer First Classroom](informational/quote-to-cash-is-a-stress-test-not-a-sandbox-why-agentic-ai-secu-a4af13.md)
 - [Reported: ProjectDiscovery AI Agents Pushed Credential-Stealing Code Into Nuclei Templates](informational/reported-projectdiscovery-ai-agents-pushed-credential-stealing-c-36cafa.md)
