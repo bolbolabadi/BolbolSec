@@ -5,6 +5,7 @@ News
 ## Medium
 
 - [Xchanging Italy Breach Cascades into Nearly 30 Italian Financial Firms — What the Record Actually Shows](medium/xchanging-italy-breach-cascades-into-nearly-30-italian-financial-b394f0.md)
+- [Xchanging Italy Breach Exposes Customer Data Across 30 Financial Firms — What Is Confirmed, What Is Not](medium/xchanging-italy-breach-exposes-customer-data-across-30-financial-9f8e98.md)
 
 ## Informational
 
