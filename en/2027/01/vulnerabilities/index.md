@@ -37,6 +37,7 @@ Vulnerabilities
 - [CVE-2026-69399: Critical Azure Arc Privilege Escalation via an Unintended Proxy (CVSS 9.9)](critical/cve-2026-69399-critical-azure-arc-privilege-escalation-via-an-un-f5e453.md)
 - [CVE-2026-69408: Critical Windows Media Foundation RCE via Integer Overflow](critical/cve-2026-69408-critical-windows-media-foundation-rce-via-integer-757744.md)
 - [CVE-2026-69431: Heap Overflow in the Windows Telnet Client Opens a Network Path to Code Execution](critical/cve-2026-69431-heap-overflow-in-the-windows-telnet-client-opens--bbb1aa.md)
+- [CVE-2026-69463: Critical Heap-Based Buffer Overflow in Windows NTFS Enables Remote Code Execution](critical/cve-2026-69463-critical-heap-based-buffer-overflow-in-windows-nt-2eaab2.md)
 - [CVE-2026-69491: Critical Remote Code Execution Flaw in Microsoft DirectMusic](critical/cve-2026-69491-critical-remote-code-execution-flaw-in-microsoft--df2fe8.md)
 - [CVE-2026-69496: Critical Network-Exploitable Heap Overflow in Windows Compressed Folder](critical/cve-2026-69496-critical-network-exploitable-heap-overflow-in-win-7b94b0.md)
 - [CVE-2026-69525: Critical Use-After-Free in Windows Remote Desktop Services](critical/cve-2026-69525-critical-use-after-free-in-windows-remote-desktop-230b33.md)
