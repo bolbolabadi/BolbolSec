@@ -36,6 +36,7 @@
 - [CVE-2026-62878؛ سرریز بافر در Windows DNS با امکان اجرای کد از راه دور](critical/cve-2026-62878-windows-dns-755200.md)
 - [CVE-2026-62893؛ اجرای کد از راه دور در Windows Deployment Services](critical/cve-2026-62893-windows-deployment-services-1838dd.md)
 - [CVE-2026-62916 — دور زدن احراز هویت در Microsoft Entra ID و ارتقای امتیازات](critical/cve-2026-62916-microsoft-entra-id-13c0db.md)
+- [CVE-2026-65400: دور زدن احراز هویت در Screen Sharing مک‌آکاس با امتیاز ۹.۸](critical/cve-2026-65400-screen-sharing-428845.md)
 - [CVE-2026-65669: مسیر تزریق در SQL Server و خطر ارتقای امتیازات از راه شبکه](critical/cve-2026-65669-sql-server-52b6d3.md)
 - [CVE-2026-67378؛ اجرای کد از راه دور در Microsoft SQL Server 2019](critical/cve-2026-67378-microsoft-sql-server-2019-53eb2c.md)
 - [CVE-2026-67631؛ سرریز بافر شبکه‌ای در Microsoft SQL Server 2017](critical/cve-2026-67631-microsoft-sql-server-2017-125c4b.md)
