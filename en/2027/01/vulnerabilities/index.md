@@ -71,6 +71,7 @@ Vulnerabilities
 - [CVE-2026-95299: Use-After-Free in Chrome's GPU Stack Opens a Path Outside the Sandbox](critical/cve-2026-95299-use-after-free-in-chrome-s-gpu-stack-opens-a-path-6d1636.md)
 - [CVE-2026-95310: Critical Use-After-Free in Chrome's AdFilter Opens a Sandbox Escape](critical/cve-2026-95310-critical-use-after-free-in-chrome-s-adfilter-open-b92169.md)
 - [CVE-2026-95311: Chrome Fonts Memory-Freeing Flaw Fixed in 154.0.8037.57, But Severity Ratings Collide](critical/cve-2026-95311-chrome-fonts-memory-freeing-flaw-fixed-in-154-0-8-8f58b9.md)
+- [CVE-2026-95313: Critical Use-After-Free in Chrome Fullscreen Exposes Sandbox Boundary](critical/cve-2026-95313-critical-use-after-free-in-chrome-fullscreen-expo-36dbf1.md)
 - [CVE-2026-95318: Sandbox-Escaping Buffer Overflow in Chrome's Video Component, Fixed in 154.0.8037.57](critical/cve-2026-95318-sandbox-escaping-buffer-overflow-in-chrome-s-vide-1f7527.md)
 - [CVE-2026-95325: Use-After-Free in Chrome's ANGLE Layer Comes With a Sandbox-Escape Claim and a Severity Conflict](critical/cve-2026-95325-use-after-free-in-chrome-s-angle-layer-comes-with-886c14.md)
 - [CVE-2026-95329: Critical WebGL Out-of-Bounds Write in Chrome for Android Carries Sandbox-Escape Impact](critical/cve-2026-95329-critical-webgl-out-of-bounds-write-in-chrome-for--caf516.md)
