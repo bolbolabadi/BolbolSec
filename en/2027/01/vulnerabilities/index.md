@@ -85,6 +85,7 @@ Vulnerabilities
 - [CVE-2026-78445: Pre-Auth Use-After-Free in Windows NFS ONCRPC XDR Driver Scores 9.8](critical/cve-2026-78445-pre-auth-use-after-free-in-windows-nfs-oncrpc-xdr-79999c.md)
 - [CVE-2026-78509: Heap Overflow in Microsoft Outlook Opens a Network Code-Execution Path](critical/cve-2026-78509-heap-overflow-in-microsoft-outlook-opens-a-networ-1f6f08.md)
 - [CVE-2026-81376: Visual Studio Code Security-Feature Bypass Carries Critical 9.6 Score](critical/cve-2026-81376-visual-studio-code-security-feature-bypass-carrie-c05a4d.md)
+- [CVE-2026-83711: Critical Authorization Bypass in Microsoft Azure Active Directory B2C](critical/cve-2026-83711-critical-authorization-bypass-in-microsoft-azure--e1c4c5.md)
 - [CVE-2026-83941: Missing Authorization in Microsoft Entra ID Opens a Path to Privilege Escalation](critical/cve-2026-83941-missing-authorization-in-microsoft-entra-id-opens-e99b93.md)
 - [CVE-2026-83944: CVSS 10.0 Access Control Flaw in Microsoft Azure Logic Apps](critical/cve-2026-83944-cvss-10-0-access-control-flaw-in-microsoft-azure--3ea395.md)
 - [CVE-2026-84354: Google Chrome FileSystem Authorization Flaw Enables Sandbox Escape](critical/cve-2026-84354-google-chrome-filesystem-authorization-flaw-enabl-389e0a.md)
