@@ -86,6 +86,7 @@ Vulnerabilities
 - [CVE-2026-85706: GitLab CE/EE Exposes Arbitrary File Reads to Unauthenticated Attackers (CVSS 10)](critical/cve-2026-85706-gitlab-ce-ee-exposes-arbitrary-file-reads-to-unau-853378.md)
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
+- [CVE-2026-86060: Critical Unauthenticated Privilege Escalation in MikroTik RouterOS SSH Login Path](critical/cve-2026-86060-critical-unauthenticated-privilege-escalation-in--299981.md)
 - [CVE-2026-87448: Chrome DevTools Use-After-Free Opens a Sandbox Escape Path — With Conflicting Severity Signals](critical/cve-2026-87448-chrome-devtools-use-after-free-opens-a-sandbox-es-dc83d3.md)
 - [CVE-2026-87455: Chrome Aura Use-After-Free Could Reach Outside the Sandbox](critical/cve-2026-87455-chrome-aura-use-after-free-could-reach-outside-th-e25f65.md)
 - [CVE-2026-87470: Chrome macOS Tint Flaw Raises a Sandbox-Escape Question and a Severity Split](critical/cve-2026-87470-chrome-macos-tint-flaw-raises-a-sandbox-escape-qu-b0054d.md)
