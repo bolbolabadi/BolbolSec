@@ -2,6 +2,10 @@
 
 Vulnerabilities
 
+## Medium
+
+- [No CVE, No Vendor Patch: MediaTek Helio G99 DA1 Heap Overflow Chain Bypasses SLA](medium/no-cve-no-vendor-patch-mediatek-helio-g99-da1-heap-overflow-chai-223791.md)
+
 ## Low
 
 - [CIM2/IceFloe: a Classroom-Control Attack Kit Built on JiYu's Own Deployment Plane (No CVE, No Patch)](low/cim2-icefloe-a-classroom-control-attack-kit-built-on-jiyu-s-own--45799a.md)
