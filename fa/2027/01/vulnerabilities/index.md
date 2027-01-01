@@ -31,6 +31,7 @@
 - [CVE-2026-62874: ضعف تأیید اصالت داده در Azure Billing راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-62874-azure-billing-d3970b.md)
 - [CVE-2026-62916 — دور زدن احراز هویت در Microsoft Entra ID و ارتقای امتیازات](critical/cve-2026-62916-microsoft-entra-id-13c0db.md)
 - [CVE-2026-67378؛ اجرای کد از راه دور در Microsoft SQL Server 2019](critical/cve-2026-67378-microsoft-sql-server-2019-53eb2c.md)
+- [CVE-2026-67631؛ سرریز بافر شبکه‌ای در Microsoft SQL Server 2017](critical/cve-2026-67631-microsoft-sql-server-2017-125c4b.md)
 - [CVE-2026-67643؛ خطر اجرای کد از راه دور در Microsoft SQL Server 2022](critical/cve-2026-67643-microsoft-sql-server-2022-689d2e.md)
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
 - [CVE-2026-68839؛ سرریز بافر در Windows USB Mass Storage Class Driver](critical/cve-2026-68839-windows-usb-mass-storage-class-driver-06d9c7.md)
