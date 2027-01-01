@@ -39,6 +39,7 @@ Vulnerabilities
 - [CVE-2026-87455: Chrome Aura Use-After-Free Could Reach Outside the Sandbox](critical/cve-2026-87455-chrome-aura-use-after-free-could-reach-outside-th-e25f65.md)
 - [CVE-2026-87470: Chrome macOS Tint Flaw Raises a Sandbox-Escape Question and a Severity Split](critical/cve-2026-87470-chrome-macos-tint-flaw-raises-a-sandbox-escape-qu-b0054d.md)
 - [CVE-2026-87474: Use-After-Free in Chrome's Payments Component Reaches Outside the Sandbox](critical/cve-2026-87474-use-after-free-in-chrome-s-payments-component-rea-4e5c25.md)
+- [CVE-2026-87492: Chrome DevTools Authorization Flaw Could Break the Sandbox](critical/cve-2026-87492-chrome-devtools-authorization-flaw-could-break-th-6e989f.md)
 - [CVE-2026-87494: Use-After-Free in Chrome's Browser Process Yields a Windows Sandbox Escape](critical/cve-2026-87494-use-after-free-in-chrome-s-browser-process-yields-15a77e.md)
 - [CVE-2026-87500: Unchecked Array Index in Chrome's ANGLE Opens a Path Beyond the Sandbox](critical/cve-2026-87500-unchecked-array-index-in-chrome-s-angle-opens-a-p-0519ed.md)
 - [CVE-2026-87504: Use-After-Free in Google Chrome Core Enables Sandbox Escape via Crafted Extensions](critical/cve-2026-87504-use-after-free-in-google-chrome-core-enables-sand-a05909.md)
