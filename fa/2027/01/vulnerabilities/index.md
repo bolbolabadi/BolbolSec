@@ -4,6 +4,7 @@
 
 ## Critical
 
+- [CVE-2026-70200: پیمایش مسیر در Azure Logic Apps راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-70200-azure-logic-apps-4ec9ca.md)
 - [CVE-2026-85885: تزریق فرمان در Microsoft 365 Copilot راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85885-microsoft-365-copilot-d99d0b.md)
 - [CVE-2026-87650: نقص خواندن خارج از محدوده در WebGL کروم می‌تواند از sandbox بیرون بزند](critical/cve-2026-87650-webgl-sandbox-73cdb5.md)
 - [CVE-2026-87654: سرریز بافر در ANGLE کروم و اجرای کد بیرون از سندباکس](critical/cve-2026-87654-angle-23d4e9.md)
