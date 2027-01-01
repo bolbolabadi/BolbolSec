@@ -71,6 +71,7 @@ Vulnerabilities
 - [CVE-2026-70009: Critical Path Traversal in Microsoft Azure Arc Exposes a Network Route to Privilege Escalation](critical/cve-2026-70009-critical-path-traversal-in-microsoft-azure-arc-ex-ed03b8.md)
 - [CVE-2026-70200: A Perfect 10.0 Path Traversal in Azure Logic Apps — With Most of the Details Still Missing](critical/cve-2026-70200-a-perfect-10-0-path-traversal-in-azure-logic-apps-49b314.md)
 - [CVE-2026-70296: Critical Windows Imaging Component Flaw Enables Unauthenticated Remote Code Execution](critical/cve-2026-70296-critical-windows-imaging-component-flaw-enables-u-fde5bc.md)
+- [CVE-2026-70352: Critical Missing Authentication Flaw in Azure AI Language Authoring](critical/cve-2026-70352-critical-missing-authentication-flaw-in-azure-ai--ff18c1.md)
 - [CVE-2026-72979: Critical Use-After-Free in Windows DHCP Server Exposes Unauthenticated Remote Code Execution](critical/cve-2026-72979-critical-use-after-free-in-windows-dhcp-server-ex-942539.md)
 - [CVE-2026-72982: Windows Netlogon Stack Overflow Rated Critical at CVSS 9.8 for Unauthenticated RCE](critical/cve-2026-72982-windows-netlogon-stack-overflow-rated-critical-at-045c99.md)
 - [CVE-2026-72983: Critical-Rated Use-After-Free in Windows ICS Raises Remote Code Execution Concerns](critical/cve-2026-72983-critical-rated-use-after-free-in-windows-ics-rais-a3b1ad.md)
