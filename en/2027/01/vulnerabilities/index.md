@@ -15,6 +15,7 @@ Vulnerabilities
 
 - [CVE-2026-162191: A Sparse Aggregator Alert Ties Angular2Guy's AngularAndSpring Project to an Unscored Flaw](informational/cve-2026-162191-a-sparse-aggregator-alert-ties-angular2guy-s-ang-ac40ef.md)
 - [CVE-2026-82030 in Invoice Ninja: An Identifier Without a Vulnerability Record](informational/cve-2026-82030-in-invoice-ninja-an-identifier-without-a-vulnerab-f1a519.md)
+- [PS5 WebKit Autoloader Ships a Browser Exploit Chain for Firmware 3.00–13.60 — With No CVE, No Advisory and No Score](informational/ps5-webkit-autoloader-ships-a-browser-exploit-chain-for-firmware-841522.md)
 - [qcom-unlock Toolkit Claims CVE-2026-24088 Fastboot Injection to Defeat Xiaomi Bootloader Locks](informational/qcom-unlock-toolkit-claims-cve-2026-24088-fastboot-injection-to--b780b4.md)
 
 ## Critical
@@ -33,6 +34,7 @@ Vulnerabilities
 - [CVE-2026-85706: GitLab CE/EE Exposes Arbitrary File Reads to Unauthenticated Attackers (CVSS 10)](critical/cve-2026-85706-gitlab-ce-ee-exposes-arbitrary-file-reads-to-unau-853378.md)
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
+- [CVE-2026-87448: Chrome DevTools Use-After-Free Opens a Sandbox Escape Path — With Conflicting Severity Signals](critical/cve-2026-87448-chrome-devtools-use-after-free-opens-a-sandbox-es-dc83d3.md)
 - [CVE-2026-87494: Use-After-Free in Chrome's Browser Process Yields a Windows Sandbox Escape](critical/cve-2026-87494-use-after-free-in-chrome-s-browser-process-yields-15a77e.md)
 - [CVE-2026-87500: Unchecked Array Index in Chrome's ANGLE Opens a Path Beyond the Sandbox](critical/cve-2026-87500-unchecked-array-index-in-chrome-s-angle-opens-a-p-0519ed.md)
 - [CVE-2026-87504: Use-After-Free in Google Chrome Core Enables Sandbox Escape via Crafted Extensions](critical/cve-2026-87504-use-after-free-in-google-chrome-core-enables-sand-a05909.md)
