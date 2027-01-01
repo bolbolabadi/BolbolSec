@@ -3091,4 +3091,5 @@
 - [جعل هویت شبک‌های در Microsoft Teams SDK با CVE-2026-139933](critical/microsoft-teams-sdk-cve-2026-139933-8c3e3d.md)
 - [PaperCut NG و MF زیر حمله روز صفر: CVE-2026-160619 و CVE-2026-160620](critical/papercut-ng-mf-cve-2026-160619-cve-2026-160620-202baf.md)
 - [سرریز عدد صحیح در V8 کروم: CVE-2026-91728 اجرای کد از راه دور با یک صفحه HTML](critical/v8-cve-2026-91728-html-96e9c2.md)
+- [سرریز بافر WebGL در Google Chrome اندروید: CVE-2026-95349 و خطر اجرای کد بیرون از سندباکس](critical/webgl-google-chrome-cve-2026-95349-b8bed6.md)
 - [بررسی خانواده آسیب‌پذیری‌های websocket-driver در Faye؛ از تکرار پیام تا انکار سرویس](critical/websocket-driver-faye-ffbb24.md)
