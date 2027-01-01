@@ -35,6 +35,7 @@ Vulnerabilities
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
 - [CVE-2026-87448: Chrome DevTools Use-After-Free Opens a Sandbox Escape Path — With Conflicting Severity Signals](critical/cve-2026-87448-chrome-devtools-use-after-free-opens-a-sandbox-es-dc83d3.md)
+- [CVE-2026-87455: Chrome Aura Use-After-Free Could Reach Outside the Sandbox](critical/cve-2026-87455-chrome-aura-use-after-free-could-reach-outside-th-e25f65.md)
 - [CVE-2026-87494: Use-After-Free in Chrome's Browser Process Yields a Windows Sandbox Escape](critical/cve-2026-87494-use-after-free-in-chrome-s-browser-process-yields-15a77e.md)
 - [CVE-2026-87500: Unchecked Array Index in Chrome's ANGLE Opens a Path Beyond the Sandbox](critical/cve-2026-87500-unchecked-array-index-in-chrome-s-angle-opens-a-p-0519ed.md)
 - [CVE-2026-87504: Use-After-Free in Google Chrome Core Enables Sandbox Escape via Crafted Extensions](critical/cve-2026-87504-use-after-free-in-google-chrome-core-enables-sand-a05909.md)
