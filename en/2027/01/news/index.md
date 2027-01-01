@@ -29,3 +29,4 @@ News
 - [Silver Linings Without a CVE: What Dark Reading's 2026 Optimism Retrospective Actually Tells Defenders](informational/silver-linings-without-a-cve-what-dark-reading-s-2026-optimism-r-7359f3.md)
 - [Two Hotkeys, One Trust Boundary: What a Personal Clipboard-to-AI Launcher Reveals About Agent Input](informational/two-hotkeys-one-trust-boundary-what-a-personal-clipboard-to-ai-l-182920.md)
 - [Unverified INCRANSOM Listing Names DFD Russell Medical: A Ransomware Claim Treated as Intelligence, Not Confirmation](informational/unverified-incransom-listing-names-dfd-russell-medical-a-ransomw-90390b.md)
+- [Zapier Discloses Unauthorized Looker Access to Customer Data and Configuration Records](informational/zapier-discloses-unauthorized-looker-access-to-customer-data-and-da8ca0.md)
