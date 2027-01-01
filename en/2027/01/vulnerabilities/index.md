@@ -5,6 +5,7 @@ Vulnerabilities
 ## High
 
 - [CVE-2026-143204 and Android Kernel Exploit Chains Enable Local Root on Targeted Devices](high/cve-2026-143204-and-android-kernel-exploit-chains-enable-local-r-9c917d.md)
+- [Mythware v6.0 2021 豪华版 TeacherMain.exe Unauthenticated RCE Research](high/mythware-v6-0-2021-teachermain-exe-unauthenticated-rce-research-bd3fb2.md)
 
 ## Medium
 
