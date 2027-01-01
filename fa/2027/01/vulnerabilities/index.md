@@ -80,6 +80,7 @@
 - [CVE-2026-78445؛ نقص use after free در درایور NFS ویندوز امکان اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78445-use-after-free-nfs-8bb963.md)
 - [CVE-2026-78509؛ سرریز بافر هیپ در Microsoft Outlook راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78509-microsoft-outlook-e4dbd2.md)
 - [CVE-2026-79150؛ اجرای کد خارج از sandbox در Google Chrome روی Mac](critical/cve-2026-79150-sandbox-google-chrome-mac-fcb0ba.md)
+- [CVE-2026-79188؛ نوشتن خارج از محدوده در ANGLE و خطر اجرای کد خارج از sandbox مرورگر](critical/cve-2026-79188-angle-sandbox-75ce3f.md)
 - [CVE-2026-79189؛ نقد امنیتی Chrome و خطر اجرای کد خارج از sandbox](critical/cve-2026-79189-chrome-sandbox-18a08c.md)
 - [CVE-2026-79200؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-79200-sandbox-google-chrome-412fd0.md)
 - [CVE-2026-79257؛ اجرای کد از راه دور در Google Chrome](critical/cve-2026-79257-google-chrome-a445a6.md)
