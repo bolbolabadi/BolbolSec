@@ -27,6 +27,7 @@
 - [CVE-2026-162950: سرریز بافر در روتر Tenda AC15 و اکسپلویت عمومی که منتشر شده](critical/cve-2026-162950-tenda-ac15-307116.md)
 - [CVE-2026-62874: ضعف تأیید اصالت داده در Azure Billing راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-62874-azure-billing-d3970b.md)
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
+- [CVE-2026-69356: اسکریپت‌نویسی بین‌سایتی در Exchange Server 2016 و 2019؛ امتیاز ۹.۳ بدون شاهد بهره‌برداری](critical/cve-2026-69356-exchange-server-2016-2019-91cde1.md)
 - [CVE-2026-69399: واسط ناخواسته در Azure Arc راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-69399-azure-arc-40b0be.md)
 - [CVE-2026-69408؛ اجرای کد از راه دور در Microsoft Windows Media Foundation نسخه r2](critical/cve-2026-69408-microsoft-windows-media-foundation-r2-1a1759.md)
 - [CVE-2026-69431: سرریز بافر در سرویس‌گیرنده Telnet ویندوز ۱۰ و امکان اجرای کد از راه دور](critical/cve-2026-69431-telnet-415e40.md)
