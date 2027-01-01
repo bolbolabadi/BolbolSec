@@ -27,6 +27,7 @@ Vulnerabilities
 - [CVE-2026-69824: Integer Underflow in Microsoft Standard XPS Opens a Network Path to Code Execution on Windows 10 1607](critical/cve-2026-69824-integer-underflow-in-microsoft-standard-xps-opens-aaa334.md)
 - [CVE-2026-69829: Critical Windows Shell Heap Overflow Raises Remote Code-Execution Risk](critical/cve-2026-69829-critical-windows-shell-heap-overflow-raises-remot-bcf124.md)
 - [CVE-2026-69843: CVSS 10.0 Authentication Bypass in Microsoft Fabric](critical/cve-2026-69843-cvss-10-0-authentication-bypass-in-microsoft-fabr-26dffb.md)
+- [CVE-2026-69845: Critical Remote Code Execution Flaw in Windows DHCP Server](critical/cve-2026-69845-critical-remote-code-execution-flaw-in-windows-dh-a7f193.md)
 - [CVE-2026-70009: Critical Path Traversal in Microsoft Azure Arc Exposes a Network Route to Privilege Escalation](critical/cve-2026-70009-critical-path-traversal-in-microsoft-azure-arc-ex-ed03b8.md)
 - [CVE-2026-70200: A Perfect 10.0 Path Traversal in Azure Logic Apps — With Most of the Details Still Missing](critical/cve-2026-70200-a-perfect-10-0-path-traversal-in-azure-logic-apps-49b314.md)
 - [CVE-2026-70296: Critical Windows Imaging Component Flaw Enables Unauthenticated Remote Code Execution](critical/cve-2026-70296-critical-windows-imaging-component-flaw-enables-u-fde5bc.md)
