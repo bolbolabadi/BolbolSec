@@ -83,6 +83,7 @@
 - [CVE-2026-78985 در Google Chrome؛ خطر اجرای کد خارج از sandbox](critical/cve-2026-78985-google-chrome-sandbox-cd1e06.md)
 - [CVE-2026-78989؛ اجرای کد خارج از sandbox در Google Chrome روی ویندوز](critical/cve-2026-78989-sandbox-google-chrome-f07eb0.md)
 - [CVE-2026-79012: اجرای کد دلخواه در Safe Browsing گوگل کروم روی macOS](critical/cve-2026-79012-safe-browsing-macos-1520eb.md)
+- [CVE-2026-79019: نوشتن خارج از محدوده در ANGLE و فرار از sandbox در Google Chrome](critical/cve-2026-79019-angle-sandbox-google-chrome-447bab.md)
 - [CVE-2026-79043: نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-79043-angle-google-chrome-2071bf.md)
 - [CVE-2026-79047؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-79047-sandbox-google-chrome-21328d.md)
 - [CVE-2026-79052؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-79052-sandbox-google-chrome-d27d9f.md)
