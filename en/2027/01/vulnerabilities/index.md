@@ -38,6 +38,7 @@ Vulnerabilities
 - [CVE-2026-19175: Google Chrome Payments Use-After-Free Raises Sandbox-Escape Risk](critical/cve-2026-19175-google-chrome-payments-use-after-free-raises-sand-a7427e.md)
 - [CVE-2026-19490: CVSS 9.8 Critical Flaw in Citrix NetScaler ADC and Gateway Ships With Almost No Technical Detail](critical/cve-2026-19490-cvss-9-8-critical-flaw-in-citrix-netscaler-adc-an-cafe8c.md)
 - [CVE-2026-24858: Fortinet FortiCloud SSO Bypass Lets One Account Reach Another's Devices](critical/cve-2026-24858-fortinet-forticloud-sso-bypass-lets-one-account-r-a01481.md)
+- [CVE-2026-41225: Critical iControl REST RCE in f5 big-ip_access_policy_manager](critical/cve-2026-41225-critical-icontrol-rest-rce-in-f5-big-ip-access-po-638357.md)
 - [CVE-2026-50522: SharePoint Server 2016 and 2019 Hit by 9.8-Rated Unauthenticated Deserialization RCE](critical/cve-2026-50522-sharepoint-server-2016-and-2019-hit-by-9-8-rated--56a677.md)
 - [CVE-2026-55040: Authentication Bypass in Microsoft SharePoint Server 2016 and 2019](critical/cve-2026-55040-authentication-bypass-in-microsoft-sharepoint-ser-0cc86c.md)
 - [CVE-2026-58644: Critical Pre-Auth Deserialization RCE in SharePoint Server 2016 and 2019](critical/cve-2026-58644-critical-pre-auth-deserialization-rce-in-sharepoi-39fa7e.md)
