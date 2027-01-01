@@ -39,6 +39,7 @@ Vulnerabilities
 - [CVE-2026-69431: Heap Overflow in the Windows Telnet Client Opens a Network Path to Code Execution](critical/cve-2026-69431-heap-overflow-in-the-windows-telnet-client-opens--bbb1aa.md)
 - [CVE-2026-69463: Critical Heap-Based Buffer Overflow in Windows NTFS Enables Remote Code Execution](critical/cve-2026-69463-critical-heap-based-buffer-overflow-in-windows-nt-2eaab2.md)
 - [CVE-2026-69491: Critical Remote Code Execution Flaw in Microsoft DirectMusic](critical/cve-2026-69491-critical-remote-code-execution-flaw-in-microsoft--df2fe8.md)
+- [CVE-2026-69493: Critical-Scored Windows Event Logging Flaw Raises Remote Code Execution Risk](critical/cve-2026-69493-critical-scored-windows-event-logging-flaw-raises-91446b.md)
 - [CVE-2026-69496: Critical Network-Exploitable Heap Overflow in Windows Compressed Folder](critical/cve-2026-69496-critical-network-exploitable-heap-overflow-in-win-7b94b0.md)
 - [CVE-2026-69525: Critical Use-After-Free in Windows Remote Desktop Services](critical/cve-2026-69525-critical-use-after-free-in-windows-remote-desktop-230b33.md)
 - [CVE-2026-69579: Critical Use-After-Free in Windows Message Queuing Enables Remote Code Execution](critical/cve-2026-69579-critical-use-after-free-in-windows-message-queuin-c2f957.md)
