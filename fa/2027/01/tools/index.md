@@ -8,3 +8,4 @@
 - [زنجیره‌ساخت ویندوز برای بوت macOS روی iPad: بررسی ابزار macOSOniPad Windows Toolchain](informational/macos-ipad-macosonipad-windows-toolchain-060ad2.md)
 - [nstat در لینوکس: راهنمای کامل خواندن شمارنده‌های شبکه و عیب‌یابی سریع](informational/nstat-d767f7.md)
 - [PortALL؛ ویزارد وب محلی برای باز‌کردن قفل PlayStation Portal — معرفی، نصب و تحلیل فنی](informational/portall-playstation-portal-df8c8c.md)
+- [STProbe: ابزار آزمون path traversal در content provider شیائومی روی اندروید](informational/stprobe-path-traversal-content-provider-11cbd2.md)
