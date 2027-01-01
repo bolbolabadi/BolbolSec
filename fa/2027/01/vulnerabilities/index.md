@@ -5,3 +5,4 @@
 ## Critical
 
 - [CVE-2026-95318: سرریز بافر در Video کروم و خطر اجرای کد خارج از sandbox](critical/cve-2026-95318-video-sandbox-61aaa6.md)
+- [CVE-2026-95325؛ use-after-free در ANGLE و ادعای اجرای کد بیرون از سندباکس در Google Chrome](critical/cve-2026-95325-use-after-free-angle-google-chrome-65c5b3.md)
