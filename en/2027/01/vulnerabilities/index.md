@@ -5,3 +5,4 @@ Vulnerabilities
 ## Critical
 
 - [CVE-2026-95318: Sandbox-Escaping Buffer Overflow in Chrome's Video Component, Fixed in 154.0.8037.57](critical/cve-2026-95318-sandbox-escaping-buffer-overflow-in-chrome-s-vide-1f7527.md)
+- [CVE-2026-95325: Use-After-Free in Chrome's ANGLE Layer Comes With a Sandbox-Escape Claim and a Severity Conflict](critical/cve-2026-95325-use-after-free-in-chrome-s-angle-layer-comes-with-886c14.md)
