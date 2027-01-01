@@ -27,6 +27,7 @@ Vulnerabilities
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
 - [CVE-2026-68791: A CVSS 10 Authorization Flaw in Azure Machine Learning Lets Unauthorized Users Pull Data Over the Network](critical/cve-2026-68791-a-cvss-10-authorization-flaw-in-azure-machine-lea-3ffd29.md)
 - [CVE-2026-69399: Critical Azure Arc Privilege Escalation via an Unintended Proxy (CVSS 9.9)](critical/cve-2026-69399-critical-azure-arc-privilege-escalation-via-an-un-f5e453.md)
+- [CVE-2026-69579: Critical Use-After-Free in Windows Message Queuing Enables Remote Code Execution](critical/cve-2026-69579-critical-use-after-free-in-windows-message-queuin-c2f957.md)
 - [CVE-2026-69641: Missing Authorization in Microsoft Exchange Server Turns a Valid Mailbox Into a Path to Higher Privileges](critical/cve-2026-69641-missing-authorization-in-microsoft-exchange-serve-b1b35f.md)
 - [CVE-2026-69715: A 9.8-Rated Out-of-Bounds Read in Windows DirectShow, Scoped to Windows 10 1607](critical/cve-2026-69715-a-9-8-rated-out-of-bounds-read-in-windows-directs-8b15bf.md)
 - [CVE-2026-69730: Windows DNS Use-After-Free Flaw Enables Unauthenticated Remote Code Execution](critical/cve-2026-69730-windows-dns-use-after-free-flaw-enables-unauthent-2c629d.md)
