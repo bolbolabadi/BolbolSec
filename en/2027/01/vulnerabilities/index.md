@@ -46,6 +46,7 @@ Vulnerabilities
 - [CVE-2026-87512: Use-After-Free in Chrome's ANGLE Layer Enables Sandbox-Escaping Code Execution on Windows](critical/cve-2026-87512-use-after-free-in-chrome-s-angle-layer-enables-sa-b173b8.md)
 - [CVE-2026-87526: Use-After-Free in Chrome's Password Manager Component Opens a Path Beyond the Sandbox](critical/cve-2026-87526-use-after-free-in-chrome-s-password-manager-compo-7d700f.md)
 - [CVE-2026-87527: Critical WebGL Buffer Overflow in Chrome Described as Reaching Outside the Sandbox](critical/cve-2026-87527-critical-webgl-buffer-overflow-in-chrome-describe-d3ba1a.md)
+- [CVE-2026-87528: Rust Type Confusion in Chrome for Windows Carries Sandbox-Escape Potential](critical/cve-2026-87528-rust-type-confusion-in-chrome-for-windows-carries-ce9c1c.md)
 - [CVE-2026-87529: Google Chrome Media Flaw Raises Sandbox-Escape Questions Amid Split Severity Scores](critical/cve-2026-87529-google-chrome-media-flaw-raises-sandbox-escape-qu-a0eea2.md)
 - [CVE-2026-87544: Authorization Flaw in Chrome Extensions Lets Crafted Pages Reach Privileged Surfaces](critical/cve-2026-87544-authorization-flaw-in-chrome-extensions-lets-craf-d36511.md)
 - [CVE-2026-87547: Chrome FileSystem Flaw Carries a Sandbox-Escape Description and Two Conflicting Severity Scores](critical/cve-2026-87547-chrome-filesystem-flaw-carries-a-sandbox-escape-d-af651c.md)
