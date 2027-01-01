@@ -4,6 +4,7 @@ Tools
 
 ## Informational
 
+- [docker_group_abuse.py: Docker Group Privilege Escalation Automation Deep Dive](informational/docker-group-abuse-py-docker-group-privilege-escalation-automati-78a669.md)
 - [nstat Command Guide: Reading Linux Kernel Network Counters Without Packet Capture](informational/nstat-command-guide-reading-linux-kernel-network-counters-withou-de933f.md)
 - [PortALL: The Guided Python Web Wizard Behind the PlayStation Portal Unlock Chain](informational/portall-the-guided-python-web-wizard-behind-the-playstation-port-516584.md)
 - [PRS-T2 Root & APK Install Toolkit: USB Rooting and APK Installation on Sony's E-Reader](informational/prs-t2-root-apk-install-toolkit-usb-rooting-and-apk-installation-28739f.md)
