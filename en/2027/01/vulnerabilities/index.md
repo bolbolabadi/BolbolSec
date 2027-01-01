@@ -31,6 +31,7 @@ Vulnerabilities
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
 - [CVE-2026-68791: A CVSS 10 Authorization Flaw in Azure Machine Learning Lets Unauthorized Users Pull Data Over the Network](critical/cve-2026-68791-a-cvss-10-authorization-flaw-in-azure-machine-lea-3ffd29.md)
 - [CVE-2026-69399: Critical Azure Arc Privilege Escalation via an Unintended Proxy (CVSS 9.9)](critical/cve-2026-69399-critical-azure-arc-privilege-escalation-via-an-un-f5e453.md)
+- [CVE-2026-69496: Critical Network-Exploitable Heap Overflow in Windows Compressed Folder](critical/cve-2026-69496-critical-network-exploitable-heap-overflow-in-win-7b94b0.md)
 - [CVE-2026-69525: Critical Use-After-Free in Windows Remote Desktop Services](critical/cve-2026-69525-critical-use-after-free-in-windows-remote-desktop-230b33.md)
 - [CVE-2026-69579: Critical Use-After-Free in Windows Message Queuing Enables Remote Code Execution](critical/cve-2026-69579-critical-use-after-free-in-windows-message-queuin-c2f957.md)
 - [CVE-2026-69586: Integer Overflow in Microsoft Windows PDF Handling Exposes Remote Code Execution Path](critical/cve-2026-69586-integer-overflow-in-microsoft-windows-pdf-handlin-e272b7.md)
