@@ -81,6 +81,7 @@
 - [CVE-2026-83941؛ خلأ سطح‌بندی دسترسی در Microsoft Entra ID راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-83941-microsoft-entra-id-a3d90a.md)
 - [CVE-2026-83944: نقص کنترل دسترسی در Azure Logic Apps با CVSS ۱۰](critical/cve-2026-83944-azure-logic-apps-cvss-862551.md)
 - [CVE-2026-85042: فرار از sandbox در DevTools گوگل کروم](critical/cve-2026-85042-sandbox-devtools-b40a0c.md)
+- [CVE-2026-85043؛ دور زدن محدودیت‌های دسترسی در Google Chrome](critical/cve-2026-85043-google-chrome-714a99.md)
 - [CVE-2026-85102: نقص اعتبارسنجی گواهی در Check Point Quantum Security Gateway و راهی برای اجرای کد از راه دور](critical/cve-2026-85102-check-point-quantum-security-gateway-5653c9.md)
 - [CVE-2026-85706؛ خواندن فایل دلخواه روی سرور GitLab بدون احراز هویت](critical/cve-2026-85706-gitlab-c0cb33.md)
 - [CVE-2026-85878؛ خطای سطح‌بندی دسترسی در Azure Database for PostgreSQL راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85878-azure-database-for-postgresql-fe53a2.md)
