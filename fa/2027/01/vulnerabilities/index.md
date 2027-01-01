@@ -33,6 +33,7 @@
 - [CVE-2026-69431: سرریز بافر در سرویس‌گیرنده Telnet ویندوز ۱۰ و امکان اجرای کد از راه دور](critical/cve-2026-69431-telnet-415e40.md)
 - [CVE-2026-69463؛ سرریز بافر heap در NTFS ویندوز و اجرای کد از راه دور با CVSS 9.8](critical/cve-2026-69463-heap-ntfs-cvss-9-8-0398d2.md)
 - [CVE-2026-69491؛ سرریز بافر در Microsoft DirectMusic و خطر اجرای کد از راه دور](critical/cve-2026-69491-microsoft-directmusic-8644de.md)
+- [CVE-2026-69493؛ اجرای کد از راه دور در Windows Event Logging Service](critical/cve-2026-69493-windows-event-logging-service-52f7ea.md)
 - [CVE-2026-69496؛ سرریز بافر شبکه‌ای در Windows Compressed Folder](critical/cve-2026-69496-windows-compressed-folder-03bb53.md)
 - [CVE-2026-69525: اجرای کد از راه دور بدون احراز هویت در Windows Remote Desktop Services](critical/cve-2026-69525-windows-remote-desktop-services-7398fd.md)
 - [CVE-2026-69579: اجرای کد از راه دور بدون احراز هویت در سرویس صف‌پیام ویندوز](critical/cve-2026-69579-eee3f9.md)
