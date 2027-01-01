@@ -77,6 +77,7 @@
 - [CVE-2026-77903: احراز هویت‌گریزی با جعل هویت در Microsoft Dataverse امتیازات را بالا می‌برد](critical/cve-2026-77903-microsoft-dataverse-6c91d5.md)
 - [CVE-2026-78445؛ نقص use after free در درایور NFS ویندوز امکان اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78445-use-after-free-nfs-8bb963.md)
 - [CVE-2026-78509؛ سرریز بافر هیپ در Microsoft Outlook راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-78509-microsoft-outlook-e4dbd2.md)
+- [CVE-2026-80098 در Microsoft Copilot Studio؛ نقص تأیید امضا و خطر ارتقای سطح دسترسی از راه دور](critical/cve-2026-80098-microsoft-copilot-studio-e7f6b3.md)
 - [CVE-2026-81376؛ دور زدن سازوکار امنیتی در Visual Studio Code با نمره ۹.۶](critical/cve-2026-81376-visual-studio-code-b68f0d.md)
 - [CVE-2026-83711؛ دور زدن سطح‌بندی دسترسی در Microsoft Azure Active Directory B2C](critical/cve-2026-83711-microsoft-azure-active-directory-b2c-a6fffb.md)
 - [CVE-2026-83941؛ خلأ سطح‌بندی دسترسی در Microsoft Entra ID راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-83941-microsoft-entra-id-a3d90a.md)
