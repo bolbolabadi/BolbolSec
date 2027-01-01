@@ -29,6 +29,7 @@
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
 - [CVE-2026-69399: واسط ناخواسته در Azure Arc راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-69399-azure-arc-40b0be.md)
 - [CVE-2026-69408؛ اجرای کد از راه دور در Microsoft Windows Media Foundation نسخه r2](critical/cve-2026-69408-microsoft-windows-media-foundation-r2-1a1759.md)
+- [CVE-2026-69431: سرریز بافر در سرویس‌گیرنده Telnet ویندوز ۱۰ و امکان اجرای کد از راه دور](critical/cve-2026-69431-telnet-415e40.md)
 - [CVE-2026-69491؛ سرریز بافر در Microsoft DirectMusic و خطر اجرای کد از راه دور](critical/cve-2026-69491-microsoft-directmusic-8644de.md)
 - [CVE-2026-69496؛ سرریز بافر شبکه‌ای در Windows Compressed Folder](critical/cve-2026-69496-windows-compressed-folder-03bb53.md)
 - [CVE-2026-69525: اجرای کد از راه دور بدون احراز هویت در Windows Remote Desktop Services](critical/cve-2026-69525-windows-remote-desktop-services-7398fd.md)
