@@ -11,3 +11,4 @@ News
 
 - [AI-Assisted Attacks Take State Unemployment Portals Offline in at Least Seven States](informational/ai-assisted-attacks-take-state-unemployment-portals-offline-in-a-0558a2.md)
 - [DarkSword and Coruna: iOS Exploit Kits Reportedly Ride Trusted News Sites to Older iPhones](informational/darksword-and-coruna-ios-exploit-kits-reportedly-ride-trusted-ne-c7366b.md)
+- [Quote-to-Cash Is a Stress Test, Not a Sandbox: Why Agentic AI Security Needs a Safer First Classroom](informational/quote-to-cash-is-a-stress-test-not-a-sandbox-why-agentic-ai-secu-a4af13.md)
