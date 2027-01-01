@@ -36,6 +36,7 @@ Vulnerabilities
 - [CVE-2026-87581: Use-After-Free in Chrome Payments Opens a Sandbox-Escape Path](critical/cve-2026-87581-use-after-free-in-chrome-payments-opens-a-sandbox-841994.md)
 - [CVE-2026-87609: Use-After-Free in Chrome for iOS Opens a Route to Code Execution Outside the Sandbox](critical/cve-2026-87609-use-after-free-in-chrome-for-ios-opens-a-route-to-bdf4ae.md)
 - [CVE-2026-87613: A Chrome Extensions Reference Resolution Flaw With Two Very Different Severity Scores](critical/cve-2026-87613-a-chrome-extensions-reference-resolution-flaw-wit-a2cb82.md)
+- [CVE-2026-87621: Out-of-Bounds Write in Chrome's ANGLE Layer Lets a Crafted Page Reach Beyond the Sandbox on Windows](critical/cve-2026-87621-out-of-bounds-write-in-chrome-s-angle-layer-lets--329134.md)
 - [CVE-2026-87634: Chrome WebPackaging Use-After-Free Lands With a Critical/Low Severity Split](critical/cve-2026-87634-chrome-webpackaging-use-after-free-lands-with-a-c-94fb51.md)
 - [CVE-2026-87637: Use-After-Free in Chrome Extensions on macOS Opens a Sandbox-Escape Path](critical/cve-2026-87637-use-after-free-in-chrome-extensions-on-macos-open-e51224.md)
 - [CVE-2026-87638: An Out-of-Bounds Write in Chrome's Media Stack, and a Severity Score That Doesn't Add Up](critical/cve-2026-87638-an-out-of-bounds-write-in-chrome-s-media-stack-an-9b22aa.md)
