@@ -19,6 +19,7 @@ Vulnerabilities
 - [Google Sets January 2027 for Post-Quantum TLS on Android 12+: X25519MLKEM768 Becomes the Preferred Key Exchange](informational/google-sets-january-2027-for-post-quantum-tls-on-android-12-x255-13359d.md)
 - [PS5 WebKit Autoloader Ships a Browser Exploit Chain for Firmware 3.00–13.60 — With No CVE, No Advisory and No Score](informational/ps5-webkit-autoloader-ships-a-browser-exploit-chain-for-firmware-841522.md)
 - [qcom-unlock Toolkit Claims CVE-2026-24088 Fastboot Injection to Defeat Xiaomi Bootloader Locks](informational/qcom-unlock-toolkit-claims-cve-2026-24088-fastboot-injection-to--b780b4.md)
+- [Root’s clamav Update Marks 10 CVEs as Fixed on Root:Debian:11](informational/root-s-clamav-update-marks-10-cves-as-fixed-on-root-debian-11-923bdf.md)
 
 ## Critical
 
