@@ -46,6 +46,7 @@ Vulnerabilities
 - [CVE-2026-41225: Critical iControl REST RCE in f5 big-ip_access_policy_manager](critical/cve-2026-41225-critical-icontrol-rest-rce-in-f5-big-ip-access-po-638357.md)
 - [CVE-2026-41940: Critical Authentication Bypass in cPanel and WHM Login Flow](critical/cve-2026-41940-critical-authentication-bypass-in-cpanel-and-whm--e361a8.md)
 - [CVE-2026-42208: Unauthenticated SQL Injection in LiteLLM's API Key Check Exposes Gateway Credentials (CVSS 9.8)](critical/cve-2026-42208-unauthenticated-sql-injection-in-litellm-s-api-ke-6e272f.md)
+- [CVE-2026-48282: Critical Adobe ColdFusion Path Traversal Enables Arbitrary Code Execution](critical/cve-2026-48282-critical-adobe-coldfusion-path-traversal-enables--0bab7f.md)
 - [CVE-2026-48356: Adobe Commerce File Upload Flaw (CVSS 9.3) Opens a Path to Arbitrary Code Execution](critical/cve-2026-48356-adobe-commerce-file-upload-flaw-cvss-9-3-opens-a--dda5cf.md)
 - [CVE-2026-50522: SharePoint Server 2016 and 2019 Hit by 9.8-Rated Unauthenticated Deserialization RCE](critical/cve-2026-50522-sharepoint-server-2016-and-2019-hit-by-9-8-rated--56a677.md)
 - [CVE-2026-55040: Authentication Bypass in Microsoft SharePoint Server 2016 and 2019](critical/cve-2026-55040-authentication-bypass-in-microsoft-sharepoint-ser-0cc86c.md)
