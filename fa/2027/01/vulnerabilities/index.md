@@ -12,6 +12,7 @@
 - [CVE-2026-162950: سرریز بافر در روتر Tenda AC15 و اکسپلویت عمومی که منتشر شده](critical/cve-2026-162950-tenda-ac15-307116.md)
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
 - [CVE-2026-69399: واسط ناخواسته در Azure Arc راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-69399-azure-arc-40b0be.md)
+- [CVE-2026-69843؛ عبور از احراز هویت در Microsoft Fabric با امتیاز بحرانی ۱۰](critical/cve-2026-69843-microsoft-fabric-88c765.md)
 - [CVE-2026-70009: پیمایش مسیر در Azure Arc راه ارتقای امتیازات را برای مهاجم بدون احراز هویت باز می‌کند](critical/cve-2026-70009-azure-arc-dcb089.md)
 - [CVE-2026-70200: پیمایش مسیر در Azure Logic Apps راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-70200-azure-logic-apps-4ec9ca.md)
 - [CVE-2026-76460: دور زدن احراز هویت در Cisco ISE با نمره کامل ۱۰](critical/cve-2026-76460-cisco-ise-29d8cb.md)
