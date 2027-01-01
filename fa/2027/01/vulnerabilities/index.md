@@ -26,6 +26,7 @@
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
 - [CVE-2026-69399: واسط ناخواسته در Azure Arc راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-69399-azure-arc-40b0be.md)
 - [CVE-2026-69824: سرریز عدد صحیح در Microsoft Standard XPS مسیر اجرای کد از راه دور را باز می‌کند](critical/cve-2026-69824-microsoft-standard-xps-92584a.md)
+- [CVE-2026-69829؛ سرریز بافر در Windows Shell ویندوز ۱۰ ۱۶۰۷ راه اجرای کد از راه دور را باز می‌کند](critical/cve-2026-69829-windows-shell-3379ef.md)
 - [CVE-2026-69843؛ عبور از احراز هویت در Microsoft Fabric با امتیاز بحرانی ۱۰](critical/cve-2026-69843-microsoft-fabric-88c765.md)
 - [CVE-2026-70009: پیمایش مسیر در Azure Arc راه ارتقای امتیازات را برای مهاجم بدون احراز هویت باز می‌کند](critical/cve-2026-70009-azure-arc-dcb089.md)
 - [CVE-2026-70200: پیمایش مسیر در Azure Logic Apps راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-70200-azure-logic-apps-4ec9ca.md)
