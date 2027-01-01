@@ -1,34 +1,3 @@
 # Archive — 2027.01
 
 News
-
-## High
-
-- [Foxit Discloses Cross-Tenant Breach of Admin Console and Microsoft Entra Integration Secrets](high/foxit-discloses-cross-tenant-breach-of-admin-console-and-microso-68032c.md)
-- [Google Ads, Fake Drama Sites and Version-Routed iOS Exploit Kits: Inside the P7 iPhone Data Stealer](high/google-ads-fake-drama-sites-and-version-routed-ios-exploit-kits--fd1b4c.md)
-- [ProjectDiscovery’s Out-of-Scope Test Exposes CI Credentials and Signed Nuclei Probes](high/projectdiscovery-s-out-of-scope-test-exposes-ci-credentials-and--7e766a.md)
-
-## Medium
-
-- [DisnyLoggerr: A Brand-New Broker Selling Domain Admin, 996 C2 Sessions and the Keys to Twenty Networks](medium/disnyloggerr-a-brand-new-broker-selling-domain-admin-996-c2-sess-948ae0.md)
-- [Flashpoint 2026 Review: State-Aligned Threats and Critical Infrastructure Risk in 2027](medium/flashpoint-2026-review-state-aligned-threats-and-critical-infras-3a0293.md)
-- [State-Aligned Hacktivists Target Water and Power OT — but 2026 Claims Still Outrun Evidence](medium/state-aligned-hacktivists-target-water-and-power-ot-but-2026-cla-0ce3da.md)
-- [Xchanging Italy Breach Cascades into Nearly 30 Italian Financial Firms — What the Record Actually Shows](medium/xchanging-italy-breach-cascades-into-nearly-30-italian-financial-b394f0.md)
-- [Xchanging Italy Breach Exposes Customer Data Across 30 Financial Firms — What Is Confirmed, What Is Not](medium/xchanging-italy-breach-exposes-customer-data-across-30-financial-9f8e98.md)
-
-## Low
-
-- [A Leak-Site Claim That Warns Against Itself: WASP 'Lists' API Healthcare (Symplr)](low/a-leak-site-claim-that-warns-against-itself-wasp-lists-api-healt-b5aa57.md)
-- [Claude Desktop macOS Privacy Report Raises Questions About Third-Party Telemetry](low/claude-desktop-macos-privacy-report-raises-questions-about-third-a410a4.md)
-
-## Informational
-
-- [AI-Assisted Attacks Take State Unemployment Portals Offline in at Least Seven States](informational/ai-assisted-attacks-take-state-unemployment-portals-offline-in-a-0558a2.md)
-- [DarkSword and Coruna: iOS Exploit Kits Reportedly Ride Trusted News Sites to Older iPhones](informational/darksword-and-coruna-ios-exploit-kits-reportedly-ride-trusted-ne-c7366b.md)
-- [December 2026 AI-Assisted Attack Wave: Confirmed Intrusions, Uncertain Technical Scope](informational/december-2026-ai-assisted-attack-wave-confirmed-intrusions-uncer-5862c3.md)
-- [OSIRIS Ransomware Listing Names Carrington Colleges Group — With a Verification Warning Attached](informational/osiris-ransomware-listing-names-carrington-colleges-group-with-a-adac99.md)
-- [Quote-to-Cash Is a Stress Test, Not a Sandbox: Why Agentic AI Security Needs a Safer First Classroom](informational/quote-to-cash-is-a-stress-test-not-a-sandbox-why-agentic-ai-secu-a4af13.md)
-- [Silver Linings Without a CVE: What Dark Reading's 2026 Optimism Retrospective Actually Tells Defenders](informational/silver-linings-without-a-cve-what-dark-reading-s-2026-optimism-r-7359f3.md)
-- [Two Hotkeys, One Trust Boundary: What a Personal Clipboard-to-AI Launcher Reveals About Agent Input](informational/two-hotkeys-one-trust-boundary-what-a-personal-clipboard-to-ai-l-182920.md)
-- [Unverified INCRANSOM Listing Names DFD Russell Medical: A Ransomware Claim Treated as Intelligence, Not Confirmation](informational/unverified-incransom-listing-names-dfd-russell-medical-a-ransomw-90390b.md)
-- [Zapier Discloses Unauthorized Looker Access to Customer Data and Configuration Records](informational/zapier-discloses-unauthorized-looker-access-to-customer-data-and-da8ca0.md)
