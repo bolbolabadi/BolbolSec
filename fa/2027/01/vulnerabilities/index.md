@@ -69,6 +69,7 @@
 - [CVE-2026-95299: نقص استفاده پس از آزادسازی در GPU کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95299-gpu-a9bf80.md)
 - [CVE-2026-95310: خطای use after free در AdFilter کروم اجازهٔ اجرای کد بیرون از sandbox می‌دهد](critical/cve-2026-95310-use-after-free-adfilter-sandbox-decd54.md)
 - [CVE-2026-95311: خطای حافظه در فونت‌های کروم و خطر اجرای کد بیرون از سندباکس](critical/cve-2026-95311-ba60d3.md)
+- [CVE-2026-95313: نقص حافظه در حالت تمام‌صفحه کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95313-53a011.md)
 - [CVE-2026-95318: سرریز بافر در Video کروم و خطر اجرای کد خارج از sandbox](critical/cve-2026-95318-video-sandbox-61aaa6.md)
 - [CVE-2026-95325؛ use-after-free در ANGLE و ادعای اجرای کد بیرون از سندباکس در Google Chrome](critical/cve-2026-95325-use-after-free-angle-google-chrome-65c5b3.md)
 - [CVE-2026-95329: نوشتن خارج از محدوده در WebGL کروم اندروید، اجرای کد بیرون از جعبه شنی](critical/cve-2026-95329-webgl-fc0f54.md)
