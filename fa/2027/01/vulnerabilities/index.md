@@ -28,6 +28,7 @@
 - [CVE-2026-69843؛ عبور از احراز هویت در Microsoft Fabric با امتیاز بحرانی ۱۰](critical/cve-2026-69843-microsoft-fabric-88c765.md)
 - [CVE-2026-70009: پیمایش مسیر در Azure Arc راه ارتقای امتیازات را برای مهاجم بدون احراز هویت باز می‌کند](critical/cve-2026-70009-azure-arc-dcb089.md)
 - [CVE-2026-70200: پیمایش مسیر در Azure Logic Apps راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-70200-azure-logic-apps-4ec9ca.md)
+- [CVE-2026-73025: ضعف احراز هویت در iSCSI ویندوز؛ امتیاز ۹.۸ اما بدون شواهد بهره‌برداری](critical/cve-2026-73025-iscsi-68aa1f.md)
 - [CVE-2026-76460: دور زدن احراز هویت در Cisco ISE با نمره کامل ۱۰](critical/cve-2026-76460-cisco-ise-29d8cb.md)
 - [CVE-2026-76461: اجرای دستور با دسترسی root در Cisco AsyncOS از راه یک ایمیل ساختگی](critical/cve-2026-76461-root-cisco-asyncos-92a248.md)
 - [CVE-2026-77903: احراز هویت‌گریزی با جعل هویت در Microsoft Dataverse امتیازات را بالا می‌برد](critical/cve-2026-77903-microsoft-dataverse-6c91d5.md)
