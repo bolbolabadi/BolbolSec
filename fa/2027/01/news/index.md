@@ -1,30 +1,3 @@
 # بایگانی — 2027.01
 
 اخبار
-
-## بحرانی
-
-- [آماترا: ۲٫۴۵ مگابایت داده در ۵۷ ثانیه بیرون رفت، بعد چهار بدافزار دیگر نصب شد](high/item-4d93b5.md)
-- [فرانسه شیر فلکه را بست: خاموشی سامانه مالیاتی و توقف گواهینامه در موج بی‌سابقه نفوذ](high/item-9cd0a3.md)
-- [نشت اطلاعات محرمانه در آزمون امنیتی ProjectDiscovery؛ انتشار موقت قالب‌های امضا‌شده در Nuclei](high/projectdiscovery-nuclei-d896c6.md)
-- [نشت داده در Zapier: حساب کارمند، دسترسی گسترده و خطر دوباره‌فعال‌شدن اطلاعات محرمانه](high/zapier-3afe52.md)
-
-## متوسط
-
-- [برونلو کوچینلی تأیید کرد: داده‌های شرکتی دزدیده شد و مهاجم‌ها باج خواستند](medium/item-48b62c.md)
-
-## کم
-
-- [نام API Healthcare (Symplr) در فهرست قربانیان WASP؛ ادعایی که هنوز تأیید نشده است](low/api-healthcare-symplr-wasp-33a441.md)
-
-## اطلاع‌رسانی
-
-- [Carrington Colleges Group در فهرست OSIRIS؛ ادعای قربانی‌شدن، تأییدنشده](informational/carrington-colleges-group-osiris-e8bc7e.md)
-- [DarkSword و Coruna: وقتی سایت خبری معتبر، آیفون قدیمی شما را هدف می‌گیرد](informational/darksword-coruna-262461.md)
-- [ادعای تازه‌ی INCRANSOM درباره DFD Russell Medical؛ منبع خودش به صحت ماجرا شک دارد](informational/incransom-dfd-russell-medical-59ca7f.md)
-- [قفل سیم‌کارت رایگان شد؛ ولی خودت باید روشنش کنی](informational/item-03443f.md)
-- [دو میان‌بر ساده که کلیپ‌بورد شما را مستقیم به هوش مصنوعی می‌رسانند](informational/item-38c38f.md)
-- [موج حملات هوش مصنوعی در دسامبر ۲۰۲۶: آنچه واقعاً تأیید شده است](informational/item-996c27.md)
-- [حمله‌های مبتنی بر هوش مصنوعی به سامانه‌های بیمه بیکاری آمریکا؛ ۱۷ ایالت درگیر و ۷ ایالت آفلاین شدند](informational/item-f713fd.md)
-- [قفل، نه دزدگیر؛ چرا خرید Koi Security توسط Palo Alto یک بحث تازه درباره سطح حمله باز می‌کند](informational/koi-security-palo-alto-06cb78.md)
-- [Quote-to-Cash بدترین کلاس درس امنیت هوش مصنوعی عاملمحور است](informational/quote-to-cash-784dfe.md)
