@@ -33,6 +33,7 @@
 - [CVE-2026-19490: آسیب‌پذیری بحرانی در Citrix NetScaler ADC و NetScaler Gateway](critical/cve-2026-19490-citrix-netscaler-adc-netscaler-gateway-1e9112.md)
 - [CVE-2026-50522: اجرای کد از راه دور در SharePoint با نمره ۹.۸ و بدون نیاز به ورود](critical/cve-2026-50522-sharepoint-f75a5f.md)
 - [CVE-2026-55040؛ ضعف احراز هویت در Microsoft Office SharePoint](critical/cve-2026-55040-microsoft-office-sharepoint-4e3b89.md)
+- [CVE-2026-58644: اجرای کد از راه دور بدون احراز هویت در SharePoint 2016 و 2019](critical/cve-2026-58644-sharepoint-2016-2019-d97233.md)
 - [CVE-2026-60004: اجرای کد از راه دور در Gitea از مسیر API دیف‌پچ و Git hook](critical/cve-2026-60004-gitea-api-git-hook-8d113c.md)
 - [CVE-2026-62874: ضعف تأیید اصالت داده در Azure Billing راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-62874-azure-billing-d3970b.md)
 - [CVE-2026-62878؛ سرریز بافر در Windows DNS با امکان اجرای کد از راه دور](critical/cve-2026-62878-windows-dns-755200.md)
