@@ -39,6 +39,7 @@ Vulnerabilities
 - [CVE-2026-19490: CVSS 9.8 Critical Flaw in Citrix NetScaler ADC and Gateway Ships With Almost No Technical Detail](critical/cve-2026-19490-cvss-9-8-critical-flaw-in-citrix-netscaler-adc-an-cafe8c.md)
 - [CVE-2026-24858: Fortinet FortiCloud SSO Bypass Lets One Account Reach Another's Devices](critical/cve-2026-24858-fortinet-forticloud-sso-bypass-lets-one-account-r-a01481.md)
 - [CVE-2026-34908: UniFi OS Improper Access Control Lands a Maximum CVSS Score of 10](critical/cve-2026-34908-unifi-os-improper-access-control-lands-a-maximum--d4f26f.md)
+- [CVE-2026-34909: Maximum-Severity Path Traversal in UniFi OS Opens a Route to Account Compromise](critical/cve-2026-34909-maximum-severity-path-traversal-in-unifi-os-opens-85bd2e.md)
 - [CVE-2026-41225: Critical iControl REST RCE in f5 big-ip_access_policy_manager](critical/cve-2026-41225-critical-icontrol-rest-rce-in-f5-big-ip-access-po-638357.md)
 - [CVE-2026-41940: Critical Authentication Bypass in cPanel and WHM Login Flow](critical/cve-2026-41940-critical-authentication-bypass-in-cpanel-and-whm--e361a8.md)
 - [CVE-2026-50522: SharePoint Server 2016 and 2019 Hit by 9.8-Rated Unauthenticated Deserialization RCE](critical/cve-2026-50522-sharepoint-server-2016-and-2019-hit-by-9-8-rated--56a677.md)
