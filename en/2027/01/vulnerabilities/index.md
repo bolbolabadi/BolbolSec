@@ -33,6 +33,7 @@ Vulnerabilities
 - [CVE-2026-85706: GitLab CE/EE Exposes Arbitrary File Reads to Unauthenticated Attackers (CVSS 10)](critical/cve-2026-85706-gitlab-ce-ee-exposes-arbitrary-file-reads-to-unau-853378.md)
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
+- [CVE-2026-87529: Google Chrome Media Flaw Raises Sandbox-Escape Questions Amid Split Severity Scores](critical/cve-2026-87529-google-chrome-media-flaw-raises-sandbox-escape-qu-a0eea2.md)
 - [CVE-2026-87547: Chrome FileSystem Flaw Carries a Sandbox-Escape Description and Two Conflicting Severity Scores](critical/cve-2026-87547-chrome-filesystem-flaw-carries-a-sandbox-escape-d-af651c.md)
 - [CVE-2026-87558: Use-After-Free in Chrome's Payments Component on macOS Breaches the Sandbox](critical/cve-2026-87558-use-after-free-in-chrome-s-payments-component-on--5bd56d.md)
 - [CVE-2026-87581: Use-After-Free in Chrome Payments Opens a Sandbox-Escape Path](critical/cve-2026-87581-use-after-free-in-chrome-payments-opens-a-sandbox-841994.md)
