@@ -37,6 +37,7 @@
 - [CVE-2026-87650: نقص خواندن خارج از محدوده در WebGL کروم می‌تواند از sandbox بیرون بزند](critical/cve-2026-87650-webgl-sandbox-73cdb5.md)
 - [CVE-2026-87654: سرریز بافر در ANGLE کروم و اجرای کد بیرون از سندباکس](critical/cve-2026-87654-angle-23d4e9.md)
 - [CVE-2026-87701: تزریق در Azure Cosmos DB راه ارتقای امتیازات روی شبکه را باز می‌کند](critical/cve-2026-87701-azure-cosmos-db-54f11b.md)
+- [CVE-2026-88771: اجرای فرمان بدون احراز هویت در Citrix NetScaler ADC و Gateway](critical/cve-2026-88771-citrix-netscaler-adc-gateway-dc5094.md)
 - [CVE-2026-95277: نقص حافظه در Google Chrome و خطر اجرای کد بیرون از sandbox](critical/cve-2026-95277-google-chrome-sandbox-c4ce9e.md)
 - [CVE-2026-95299: نقص استفاده پس از آزادسازی در GPU کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95299-gpu-a9bf80.md)
 - [CVE-2026-95310: خطای use after free در AdFilter کروم اجازهٔ اجرای کد بیرون از sandbox می‌دهد](critical/cve-2026-95310-use-after-free-adfilter-sandbox-decd54.md)
