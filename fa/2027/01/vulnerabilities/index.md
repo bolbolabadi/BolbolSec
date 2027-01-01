@@ -32,6 +32,7 @@
 - [CVE-2026-19175؛ آسیب‌پذیری use after free در Payments مرورگر Google Chrome](critical/cve-2026-19175-use-after-free-payments-google-chrome-f30c89.md)
 - [CVE-2026-19490: آسیب‌پذیری بحرانی در Citrix NetScaler ADC و NetScaler Gateway](critical/cve-2026-19490-citrix-netscaler-adc-netscaler-gateway-1e9112.md)
 - [CVE-2026-24858: عبور از احراز هویت در محصولات فورتینت با سوءاستفاده از FortiCloud SSO](critical/cve-2026-24858-forticloud-sso-db6448.md)
+- [CVE-2026-34909؛ پیمایش مسیر در UniFi OS با امتیاز ۱۰ و امکان رسیدن به حساب زیرین](critical/cve-2026-34909-unifi-os-af54c1.md)
 - [CVE-2026-41225: اجرای دستور دلخواه در F5 BIG-IP APM از مسیر iControl REST](critical/cve-2026-41225-f5-big-ip-apm-icontrol-rest-444923.md)
 - [CVE-2026-41940: دور زدن احراز هویت در cPanel و WHM با شدت بحرانی](critical/cve-2026-41940-cpanel-whm-4be1bc.md)
 - [CVE-2026-50522: اجرای کد از راه دور در SharePoint با نمره ۹.۸ و بدون نیاز به ورود](critical/cve-2026-50522-sharepoint-f75a5f.md)
