@@ -3054,6 +3054,7 @@
 - [CVE-2026-93646؛ اجرای فرمان از راه دور در Zimbra Collaboration Suite](critical/cve-2026-93646-zimbra-collaboration-suite-9ccfcd.md)
 - [CVE-2026-93648؛ اجرای کد در نشست کاربر Zimbra با اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](critical/cve-2026-93648-zimbra-db8b64.md)
 - [CVE-2026-95331؛ نوشتن خارج از محدوده در ANGLE کروم و راه اجرای کد بیرون از سندباکس](critical/cve-2026-95331-angle-49b2bb.md)
+- [CVE-2026-95339؛ آسیب‌پذیری بحرانی Google Chrome امکان اجرای کد خارج از سندباکس را باز می‌کند](critical/cve-2026-95339-google-chrome-899e5c.md)
 - [CVE-2026-95347؛ use-after-free در به‌روزرسان Chrome روی macOS و امکان اجرای کد بیرون از سندباکس](critical/cve-2026-95347-use-after-free-chrome-macos-d4d3b0.md)
 - [CVE-2026-95350؛ سرریز بافر در ANGLE کروم اندروید و خروج از سندباکس](critical/cve-2026-95350-angle-b7fc68.md)
 - [CVE-2026-95356: نقص حافظه در WindowDialog کروم، راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-95356-windowdialog-cfbd65.md)
