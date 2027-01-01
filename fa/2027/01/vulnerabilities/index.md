@@ -2,6 +2,10 @@
 
 آسیب‌پذیری‌ها
 
+## متوسط
+
+- [سرریز هیپ در Download Agent تراشه‌های MediaTek؛ از بازنویسی گره XML تا دور زدن SLA](medium/download-agent-mediatek-xml-sla-44dfa7.md)
+
 ## اطلاع‌رسانی
 
 - [CVE-2026-162191؛ اخطار امنیتی AngularAndSpring که هنوز هیچ جزئیات فنی ندارد](informational/cve-2026-162191-angularandspring-d58ba5.md)
