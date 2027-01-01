@@ -85,6 +85,7 @@
 - [CVE-2026-79128؛ اجرای کد خارج از sandbox در Google Chrome روی macOS](critical/cve-2026-79128-sandbox-google-chrome-macos-8fd924.md)
 - [CVE-2026-79130؛ سرریز بافر ANGLE در Google Chrome و خطر اجرای کد خارج از سندباکس](critical/cve-2026-79130-angle-google-chrome-ad35cd.md)
 - [CVE-2026-79131: نوشتن خارج از محدوده در ANGLE و فرار از sandbox مرورگر Chrome](critical/cve-2026-79131-angle-sandbox-chrome-fe4762.md)
+- [CVE-2026-79138؛ اجرای کد خارج از sandbox در Google Chrome روی Windows](critical/cve-2026-79138-sandbox-google-chrome-windows-a354a9.md)
 - [CVE-2026-79148؛ خواندن حافظه sandbox در DevTools Google Chrome](critical/cve-2026-79148-sandbox-devtools-google-chrome-03c714.md)
 - [CVE-2026-79149: اشکال استفاده پس از آزادسازی در ANGLE و فرار از sandbox در Google Chrome](critical/cve-2026-79149-angle-sandbox-google-chrome-8d8dad.md)
 - [CVE-2026-79150؛ اجرای کد خارج از sandbox در Google Chrome روی Mac](critical/cve-2026-79150-sandbox-google-chrome-mac-fcb0ba.md)
