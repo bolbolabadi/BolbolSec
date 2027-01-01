@@ -12,5 +12,6 @@ Write-ups
 
 ## Informational
 
+- [1Panel License-Bypass Kit Shows the Limits of Local License Enforcement](informational/1panel-license-bypass-kit-shows-the-limits-of-local-license-enfo-fd4745.md)
 - [Inside WhatsApp for Mac’s 198-Field Conversation Analytics Record](informational/inside-whatsapp-for-mac-s-198-field-conversation-analytics-recor-956dc8.md)
 - [You, But Not You: A Basecamp Disclosure Where a Crafted Email Reply Appears to Be Written by the Person Opening It](informational/you-but-not-you-a-basecamp-disclosure-where-a-crafted-email-repl-0c6c42.md)
