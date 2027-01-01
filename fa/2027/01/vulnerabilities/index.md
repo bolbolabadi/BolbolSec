@@ -88,6 +88,7 @@
 - [CVE-2026-79043: نوشتن خارج از محدوده در ANGLE و خطر اجرای کد در Google Chrome](critical/cve-2026-79043-angle-google-chrome-2071bf.md)
 - [CVE-2026-79047؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-79047-sandbox-google-chrome-21328d.md)
 - [CVE-2026-79052؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-79052-sandbox-google-chrome-d27d9f.md)
+- [CVE-2026-79056؛ تحلیل آسیب‌پذیری Use after free در ServiceWorker مرورگر Google Chrome](critical/cve-2026-79056-use-after-free-serviceworker-google-chrome-94645a.md)
 - [CVE-2026-79064؛ اجرای کد خارج از sandbox در Google Chrome روی Mac](critical/cve-2026-79064-sandbox-google-chrome-mac-f7bfb4.md)
 - [CVE-2026-79078؛ اجرای کد خارج از sandbox در Google Chrome از راه صفحه HTML](critical/cve-2026-79078-sandbox-google-chrome-html-a5ca42.md)
 - [CVE-2026-79090؛ دور زدن محدودیت دسترسی سیستمی در Google Chrome](critical/cve-2026-79090-google-chrome-33f474.md)
