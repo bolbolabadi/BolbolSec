@@ -29,6 +29,7 @@ Vulnerabilities
 - [CVE-2026-69399: Critical Azure Arc Privilege Escalation via an Unintended Proxy (CVSS 9.9)](critical/cve-2026-69399-critical-azure-arc-privilege-escalation-via-an-un-f5e453.md)
 - [CVE-2026-69579: Critical Use-After-Free in Windows Message Queuing Enables Remote Code Execution](critical/cve-2026-69579-critical-use-after-free-in-windows-message-queuin-c2f957.md)
 - [CVE-2026-69586: Integer Overflow in Microsoft Windows PDF Handling Exposes Remote Code Execution Path](critical/cve-2026-69586-integer-overflow-in-microsoft-windows-pdf-handlin-e272b7.md)
+- [CVE-2026-69590: A CVSS 9.8 RCE in Windows RRAS, With Exposure Still the Open Question](critical/cve-2026-69590-a-cvss-9-8-rce-in-windows-rras-with-exposure-stil-34e341.md)
 - [CVE-2026-69641: Missing Authorization in Microsoft Exchange Server Turns a Valid Mailbox Into a Path to Higher Privileges](critical/cve-2026-69641-missing-authorization-in-microsoft-exchange-serve-b1b35f.md)
 - [CVE-2026-69715: A 9.8-Rated Out-of-Bounds Read in Windows DirectShow, Scoped to Windows 10 1607](critical/cve-2026-69715-a-9-8-rated-out-of-bounds-read-in-windows-directs-8b15bf.md)
 - [CVE-2026-69730: Windows DNS Use-After-Free Flaw Enables Unauthenticated Remote Code Execution](critical/cve-2026-69730-windows-dns-use-after-free-flaw-enables-unauthent-2c629d.md)
