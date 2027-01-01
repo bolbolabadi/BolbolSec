@@ -4,6 +4,7 @@ Write-ups
 
 ## Medium
 
+- [Approval Prompt Phishing: Why Human Oversight Fails When AI Agents Write the Request](medium/approval-prompt-phishing-why-human-oversight-fails-when-ai-agent-1e7a16.md)
 - [Command Injection in AWS Hardened EKS AMIs: David Spielmann's HackerOne RCE Report](medium/command-injection-in-aws-hardened-eks-amis-david-spielmann-s-hac-289fb1.md)
 
 ## Low
