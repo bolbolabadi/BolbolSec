@@ -48,6 +48,7 @@ Vulnerabilities
 - [CVE-2026-87650: Out-of-Bounds Read in Chrome WebGL, Fixed in 153.0.8010.36](critical/cve-2026-87650-out-of-bounds-read-in-chrome-webgl-fixed-in-153-0-1f5642.md)
 - [CVE-2026-87654: ANGLE Buffer Overflow in Google Chrome on Windows Allows Code Execution Outside the Sandbox](critical/cve-2026-87654-angle-buffer-overflow-in-google-chrome-on-windows-a5f098.md)
 - [CVE-2026-87701: Critical Injection Flaw in Azure Cosmos DB Opens a Post-Authentication Path to Privilege Elevation](critical/cve-2026-87701-critical-injection-flaw-in-azure-cosmos-db-opens--bd9aa8.md)
+- [CVE-2026-88771: Unauthenticated Command Execution in Citrix NetScaler ADC and Gateway (CVSS 9.8)](critical/cve-2026-88771-unauthenticated-command-execution-in-citrix-netsc-9aa251.md)
 - [CVE-2026-95277: Use-After-Free in Chrome's Views Layer Opens a Route to Code Execution Outside the Sandbox](critical/cve-2026-95277-use-after-free-in-chrome-s-views-layer-opens-a-ro-b068b6.md)
 - [CVE-2026-95284: Critical ANGLE Buffer Overflow in Chrome for Android Opens a Path Outside the Sandbox](critical/cve-2026-95284-critical-angle-buffer-overflow-in-chrome-for-andr-b95887.md)
 - [CVE-2026-95299: Use-After-Free in Chrome's GPU Stack Opens a Path Outside the Sandbox](critical/cve-2026-95299-use-after-free-in-chrome-s-gpu-stack-opens-a-path-6d1636.md)
