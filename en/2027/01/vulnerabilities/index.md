@@ -26,6 +26,7 @@ Vulnerabilities
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
 - [CVE-2026-87547: Chrome FileSystem Flaw Carries a Sandbox-Escape Description and Two Conflicting Severity Scores](critical/cve-2026-87547-chrome-filesystem-flaw-carries-a-sandbox-escape-d-af651c.md)
+- [CVE-2026-87558: Use-After-Free in Chrome's Payments Component on macOS Breaches the Sandbox](critical/cve-2026-87558-use-after-free-in-chrome-s-payments-component-on--5bd56d.md)
 - [CVE-2026-87609: Use-After-Free in Chrome for iOS Opens a Route to Code Execution Outside the Sandbox](critical/cve-2026-87609-use-after-free-in-chrome-for-ios-opens-a-route-to-bdf4ae.md)
 - [CVE-2026-87634: Chrome WebPackaging Use-After-Free Lands With a Critical/Low Severity Split](critical/cve-2026-87634-chrome-webpackaging-use-after-free-lands-with-a-c-94fb51.md)
 - [CVE-2026-87637: Use-After-Free in Chrome Extensions on macOS Opens a Sandbox-Escape Path](critical/cve-2026-87637-use-after-free-in-chrome-extensions-on-macos-open-e51224.md)
