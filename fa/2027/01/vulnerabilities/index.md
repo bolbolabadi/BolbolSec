@@ -33,6 +33,7 @@
 - [CVE-2026-19490: آسیب‌پذیری بحرانی در Citrix NetScaler ADC و NetScaler Gateway](critical/cve-2026-19490-citrix-netscaler-adc-netscaler-gateway-1e9112.md)
 - [CVE-2026-24858: عبور از احراز هویت در محصولات فورتینت با سوءاستفاده از FortiCloud SSO](critical/cve-2026-24858-forticloud-sso-db6448.md)
 - [CVE-2026-41225: اجرای دستور دلخواه در F5 BIG-IP APM از مسیر iControl REST](critical/cve-2026-41225-f5-big-ip-apm-icontrol-rest-444923.md)
+- [CVE-2026-41940: دور زدن احراز هویت در cPanel و WHM با شدت بحرانی](critical/cve-2026-41940-cpanel-whm-4be1bc.md)
 - [CVE-2026-50522: اجرای کد از راه دور در SharePoint با نمره ۹.۸ و بدون نیاز به ورود](critical/cve-2026-50522-sharepoint-f75a5f.md)
 - [CVE-2026-55040؛ ضعف احراز هویت در Microsoft Office SharePoint](critical/cve-2026-55040-microsoft-office-sharepoint-4e3b89.md)
 - [CVE-2026-58644: اجرای کد از راه دور بدون احراز هویت در SharePoint 2016 و 2019](critical/cve-2026-58644-sharepoint-2016-2019-d97233.md)
