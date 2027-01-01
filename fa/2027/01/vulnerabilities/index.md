@@ -30,6 +30,7 @@
 - [CVE-2026-162950: سرریز بافر در روتر Tenda AC15 و اکسپلویت عمومی که منتشر شده](critical/cve-2026-162950-tenda-ac15-307116.md)
 - [CVE-2026-19175؛ آسیب‌پذیری use after free در Payments مرورگر Google Chrome](critical/cve-2026-19175-use-after-free-payments-google-chrome-f30c89.md)
 - [CVE-2026-19490: آسیب‌پذیری بحرانی در Citrix NetScaler ADC و NetScaler Gateway](critical/cve-2026-19490-citrix-netscaler-adc-netscaler-gateway-1e9112.md)
+- [CVE-2026-55040؛ ضعف احراز هویت در Microsoft Office SharePoint](critical/cve-2026-55040-microsoft-office-sharepoint-4e3b89.md)
 - [CVE-2026-60004: اجرای کد از راه دور در Gitea از مسیر API دیف‌پچ و Git hook](critical/cve-2026-60004-gitea-api-git-hook-8d113c.md)
 - [CVE-2026-62874: ضعف تأیید اصالت داده در Azure Billing راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-62874-azure-billing-d3970b.md)
 - [CVE-2026-62878؛ سرریز بافر در Windows DNS با امکان اجرای کد از راه دور](critical/cve-2026-62878-windows-dns-755200.md)
