@@ -4,6 +4,7 @@ News
 
 ## High
 
+- [Foxit Discloses Cross-Tenant Breach of Admin Console and Microsoft Entra Integration Secrets](high/foxit-discloses-cross-tenant-breach-of-admin-console-and-microso-68032c.md)
 - [Google Ads, Fake Drama Sites and Version-Routed iOS Exploit Kits: Inside the P7 iPhone Data Stealer](high/google-ads-fake-drama-sites-and-version-routed-ios-exploit-kits--fd1b4c.md)
 
 ## Medium
