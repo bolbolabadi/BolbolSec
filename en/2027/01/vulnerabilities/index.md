@@ -40,6 +40,7 @@ Vulnerabilities
 - [CVE-2026-87634: Chrome WebPackaging Use-After-Free Lands With a Critical/Low Severity Split](critical/cve-2026-87634-chrome-webpackaging-use-after-free-lands-with-a-c-94fb51.md)
 - [CVE-2026-87637: Use-After-Free in Chrome Extensions on macOS Opens a Sandbox-Escape Path](critical/cve-2026-87637-use-after-free-in-chrome-extensions-on-macos-open-e51224.md)
 - [CVE-2026-87638: An Out-of-Bounds Write in Chrome's Media Stack, and a Severity Score That Doesn't Add Up](critical/cve-2026-87638-an-out-of-bounds-write-in-chrome-s-media-stack-an-9b22aa.md)
+- [CVE-2026-87646: Chrome Web Authentication Use-After-Free Breaks the Sandbox for Remote Code Execution](critical/cve-2026-87646-chrome-web-authentication-use-after-free-breaks-t-b257e9.md)
 - [CVE-2026-87650: Out-of-Bounds Read in Chrome WebGL, Fixed in 153.0.8010.36](critical/cve-2026-87650-out-of-bounds-read-in-chrome-webgl-fixed-in-153-0-1f5642.md)
 - [CVE-2026-87654: ANGLE Buffer Overflow in Google Chrome on Windows Allows Code Execution Outside the Sandbox](critical/cve-2026-87654-angle-buffer-overflow-in-google-chrome-on-windows-a5f098.md)
 - [CVE-2026-95277: Use-After-Free in Chrome's Views Layer Opens a Route to Code Execution Outside the Sandbox](critical/cve-2026-95277-use-after-free-in-chrome-s-views-layer-opens-a-ro-b068b6.md)
