@@ -5,4 +5,5 @@
 ## اطلاع‌رسانی
 
 - [Loopayeh Host؛ راهنمای ابزار محلی اجرای زنجیره ElNino روی PS5](informational/loopayeh-host-elnino-ps5-635538.md)
+- [زنجیره‌ساخت ویندوز برای بوت macOS روی iPad: بررسی ابزار macOSOniPad Windows Toolchain](informational/macos-ipad-macosonipad-windows-toolchain-060ad2.md)
 - [PortALL؛ ویزارد وب محلی برای باز‌کردن قفل PlayStation Portal — معرفی، نصب و تحلیل فنی](informational/portall-playstation-portal-df8c8c.md)
