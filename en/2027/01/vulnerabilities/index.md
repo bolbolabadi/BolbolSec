@@ -30,6 +30,7 @@ Vulnerabilities
 - [CVE-2026-72979: Critical Use-After-Free in Windows DHCP Server Exposes Unauthenticated Remote Code Execution](critical/cve-2026-72979-critical-use-after-free-in-windows-dhcp-server-ex-942539.md)
 - [CVE-2026-72982: Windows Netlogon Stack Overflow Rated Critical at CVSS 9.8 for Unauthenticated RCE](critical/cve-2026-72982-windows-netlogon-stack-overflow-rated-critical-at-045c99.md)
 - [CVE-2026-72983: Critical-Rated Use-After-Free in Windows ICS Raises Remote Code Execution Concerns](critical/cve-2026-72983-critical-rated-use-after-free-in-windows-ics-rais-a3b1ad.md)
+- [CVE-2026-73009: Use-After-Free in Windows SSTP Enables Pre-Auth Remote Code Execution](critical/cve-2026-73009-use-after-free-in-windows-sstp-enables-pre-auth-r-ea00fd.md)
 - [CVE-2026-73010: Unauthenticated Code Execution in Windows Failover Cluster Rated 9.8 Critical](critical/cve-2026-73010-unauthenticated-code-execution-in-windows-failove-53b3a0.md)
 - [CVE-2026-73025: Critical Windows iSCSI Authentication Bypass Lands Without a Confirmed Patch](critical/cve-2026-73025-critical-windows-iscsi-authentication-bypass-land-82c07a.md)
 - [CVE-2026-76460: Unauthenticated Authentication Bypass in Cisco ISE's API Scores a Maximum CVSS 10](critical/cve-2026-76460-unauthenticated-authentication-bypass-in-cisco-is-59fc9a.md)
