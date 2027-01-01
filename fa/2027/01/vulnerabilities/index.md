@@ -31,6 +31,7 @@
 
 ## Critical
 
+- [CVE-2026-0300؛ اجرای کد root در فایروال‌های Palo Alto Networks PAN-OS](critical/cve-2026-0300-root-palo-alto-networks-pan-os-4f0c7c.md)
 - [CVE-2026-156503؛ افشای کلید بازنشانی رمز و تصاحب حساب در TranslatePress](critical/cve-2026-156503-translatepress-b37f15.md)
 - [CVE-2026-162950: سرریز بافر در روتر Tenda AC15 و اکسپلویت عمومی که منتشر شده](critical/cve-2026-162950-tenda-ac15-307116.md)
 - [CVE-2026-19175؛ آسیب‌پذیری use after free در Payments مرورگر Google Chrome](critical/cve-2026-19175-use-after-free-payments-google-chrome-f30c89.md)
