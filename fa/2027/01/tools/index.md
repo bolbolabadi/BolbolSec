@@ -4,6 +4,7 @@
 
 ## اطلاع‌رسانی
 
+- [docker_group_abuse.py؛ اسکریپت ارتقای امتیازات با سوءاستفاده از گروه Docker در لینوکس](informational/docker-group-abuse-py-docker-b84cd6.md)
 - [Loopayeh Host؛ راهنمای ابزار محلی اجرای زنجیره ElNino روی PS5](informational/loopayeh-host-elnino-ps5-635538.md)
 - [زنجیره‌ساخت ویندوز برای بوت macOS روی iPad: بررسی ابزار macOSOniPad Windows Toolchain](informational/macos-ipad-macosonipad-windows-toolchain-060ad2.md)
 - [nstat در لینوکس: راهنمای کامل خواندن شمارنده‌های شبکه و عیب‌یابی سریع](informational/nstat-d767f7.md)
