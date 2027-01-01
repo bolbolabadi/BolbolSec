@@ -36,6 +36,7 @@ Vulnerabilities
 - [CVE-2026-162950: Public Exploit Code Targets a Buffer Overflow in the Tenda AC15 Wireless-Repeater Handler](critical/cve-2026-162950-public-exploit-code-targets-a-buffer-overflow-in-d2fa56.md)
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
 - [CVE-2026-62916: Authentication Bypass in Microsoft Entra ID Enables Network-Based Privilege Elevation](critical/cve-2026-62916-authentication-bypass-in-microsoft-entra-id-enabl-a4f22b.md)
+- [CVE-2026-65669: Critical SQL Server Injection Enables Remote Privilege Escalation](critical/cve-2026-65669-critical-sql-server-injection-enables-remote-priv-aa3a77.md)
 - [CVE-2026-67378: Critical Remote Code Execution Vulnerability in Microsoft SQL Server 2019](critical/cve-2026-67378-critical-remote-code-execution-vulnerability-in-m-44729a.md)
 - [CVE-2026-67631: Critical Heap-Based Buffer Overflow in Microsoft SQL Server 2017](critical/cve-2026-67631-critical-heap-based-buffer-overflow-in-microsoft--c1b0c2.md)
 - [CVE-2026-67636: Critical Network-Exploitable Out-of-Bounds Read in Microsoft SQL Server 2019](critical/cve-2026-67636-critical-network-exploitable-out-of-bounds-read-i-7056d1.md)
