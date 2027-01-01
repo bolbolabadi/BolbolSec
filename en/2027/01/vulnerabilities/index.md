@@ -16,6 +16,7 @@ Vulnerabilities
 - [CVE-2026-162191: A Sparse Aggregator Alert Ties Angular2Guy's AngularAndSpring Project to an Unscored Flaw](informational/cve-2026-162191-a-sparse-aggregator-alert-ties-angular2guy-s-ang-ac40ef.md)
 - [CVE-2026-82030 in Invoice Ninja: An Identifier Without a Vulnerability Record](informational/cve-2026-82030-in-invoice-ninja-an-identifier-without-a-vulnerab-f1a519.md)
 - [GitHub Ships Urgent Fix for an Actions CI/CD Workflow Flaw — Public Technical Detail Still Missing](informational/github-ships-urgent-fix-for-an-actions-ci-cd-workflow-flaw-publi-fd9005.md)
+- [Google Sets January 2027 for Post-Quantum TLS on Android 12+: X25519MLKEM768 Becomes the Preferred Key Exchange](informational/google-sets-january-2027-for-post-quantum-tls-on-android-12-x255-13359d.md)
 - [PS5 WebKit Autoloader Ships a Browser Exploit Chain for Firmware 3.00–13.60 — With No CVE, No Advisory and No Score](informational/ps5-webkit-autoloader-ships-a-browser-exploit-chain-for-firmware-841522.md)
 - [qcom-unlock Toolkit Claims CVE-2026-24088 Fastboot Injection to Defeat Xiaomi Bootloader Locks](informational/qcom-unlock-toolkit-claims-cve-2026-24088-fastboot-injection-to--b780b4.md)
 
