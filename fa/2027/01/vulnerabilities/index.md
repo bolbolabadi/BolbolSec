@@ -36,6 +36,7 @@
 - [CVE-2026-162950: سرریز بافر در روتر Tenda AC15 و اکسپلویت عمومی که منتشر شده](critical/cve-2026-162950-tenda-ac15-307116.md)
 - [CVE-2026-19175؛ آسیب‌پذیری use after free در Payments مرورگر Google Chrome](critical/cve-2026-19175-use-after-free-payments-google-chrome-f30c89.md)
 - [CVE-2026-19490: آسیب‌پذیری بحرانی در Citrix NetScaler ADC و NetScaler Gateway](critical/cve-2026-19490-citrix-netscaler-adc-netscaler-gateway-1e9112.md)
+- [CVE-2026-20079؛ دسترسی root از راه دور در Cisco Secure Firewall Management Center](critical/cve-2026-20079-root-cisco-secure-firewall-management-center-71def9.md)
 - [CVE-2026-20131: اجرای کد دلخواه به‌عنوان root در رابط مدیریت Cisco Secure Firewall Management Center](critical/cve-2026-20131-root-cisco-secure-firewall-management-center-924d28.md)
 - [CVE-2026-24858: عبور از احراز هویت در محصولات فورتینت با سوءاستفاده از FortiCloud SSO](critical/cve-2026-24858-forticloud-sso-db6448.md)
 - [CVE-2026-34909؛ پیمایش مسیر در UniFi OS با امتیاز ۱۰ و امکان رسیدن به حساب زیرین](critical/cve-2026-34909-unifi-os-af54c1.md)
