@@ -44,6 +44,7 @@ Vulnerabilities
 - [CVE-2026-87500: Unchecked Array Index in Chrome's ANGLE Opens a Path Beyond the Sandbox](critical/cve-2026-87500-unchecked-array-index-in-chrome-s-angle-opens-a-p-0519ed.md)
 - [CVE-2026-87504: Use-After-Free in Google Chrome Core Enables Sandbox Escape via Crafted Extensions](critical/cve-2026-87504-use-after-free-in-google-chrome-core-enables-sand-a05909.md)
 - [CVE-2026-87512: Use-After-Free in Chrome's ANGLE Layer Enables Sandbox-Escaping Code Execution on Windows](critical/cve-2026-87512-use-after-free-in-chrome-s-angle-layer-enables-sa-b173b8.md)
+- [CVE-2026-87526: Use-After-Free in Chrome's Password Manager Component Opens a Path Beyond the Sandbox](critical/cve-2026-87526-use-after-free-in-chrome-s-password-manager-compo-7d700f.md)
 - [CVE-2026-87529: Google Chrome Media Flaw Raises Sandbox-Escape Questions Amid Split Severity Scores](critical/cve-2026-87529-google-chrome-media-flaw-raises-sandbox-escape-qu-a0eea2.md)
 - [CVE-2026-87544: Authorization Flaw in Chrome Extensions Lets Crafted Pages Reach Privileged Surfaces](critical/cve-2026-87544-authorization-flaw-in-chrome-extensions-lets-craf-d36511.md)
 - [CVE-2026-87547: Chrome FileSystem Flaw Carries a Sandbox-Escape Description and Two Conflicting Severity Scores](critical/cve-2026-87547-chrome-filesystem-flaw-carries-a-sandbox-escape-d-af651c.md)
