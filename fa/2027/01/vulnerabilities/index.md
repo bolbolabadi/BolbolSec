@@ -24,6 +24,7 @@
 - [CVE-2026-85706؛ خواندن فایل دلخواه روی سرور GitLab بدون احراز هویت](critical/cve-2026-85706-gitlab-c0cb33.md)
 - [CVE-2026-85878؛ خطای سطح‌بندی دسترسی در Azure Database for PostgreSQL راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85878-azure-database-for-postgresql-fe53a2.md)
 - [CVE-2026-85885: تزریق فرمان در Microsoft 365 Copilot راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85885-microsoft-365-copilot-d99d0b.md)
+- [CVE-2026-87448: حفره استفاده پس از آزادسازی در DevTools کروم راه اجرای کد بیرون از sandbox را باز می‌کند](critical/cve-2026-87448-devtools-sandbox-6db898.md)
 - [CVE-2026-87500: ضعف اعتبارسنجی اندیس آرایه در ANGLE کروم امکان اجرای کد خارج از سندباکس می‌دهد](critical/cve-2026-87500-angle-2465cb.md)
 - [CVE-2026-87504: نقص use after free در کروم، اجرای کد را بیرون از سندباکس ممکن می‌کند](critical/cve-2026-87504-use-after-free-746d15.md)
 - [CVE-2026-87512: گریز از سندباکس کروم با یک صفحه HTML دستکاری‌شده](critical/cve-2026-87512-html-cadf78.md)
