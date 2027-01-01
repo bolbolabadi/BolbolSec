@@ -7,6 +7,7 @@ Vulnerabilities
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
 - [CVE-2026-87650: Out-of-Bounds Read in Chrome WebGL, Fixed in 153.0.8010.36](critical/cve-2026-87650-out-of-bounds-read-in-chrome-webgl-fixed-in-153-0-1f5642.md)
+- [CVE-2026-87654: ANGLE Buffer Overflow in Google Chrome on Windows Allows Code Execution Outside the Sandbox](critical/cve-2026-87654-angle-buffer-overflow-in-google-chrome-on-windows-a5f098.md)
 - [CVE-2026-95284: Critical ANGLE Buffer Overflow in Chrome for Android Opens a Path Outside the Sandbox](critical/cve-2026-95284-critical-angle-buffer-overflow-in-chrome-for-andr-b95887.md)
 - [CVE-2026-95299: Use-After-Free in Chrome's GPU Stack Opens a Path Outside the Sandbox](critical/cve-2026-95299-use-after-free-in-chrome-s-gpu-stack-opens-a-path-6d1636.md)
 - [CVE-2026-95310: Critical Use-After-Free in Chrome's AdFilter Opens a Sandbox Escape](critical/cve-2026-95310-critical-use-after-free-in-chrome-s-adfilter-open-b92169.md)
