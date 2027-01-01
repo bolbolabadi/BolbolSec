@@ -84,6 +84,7 @@
 - [CVE-2026-83711؛ دور زدن سطح‌بندی دسترسی در Microsoft Azure Active Directory B2C](critical/cve-2026-83711-microsoft-azure-active-directory-b2c-a6fffb.md)
 - [CVE-2026-83941؛ خلأ سطح‌بندی دسترسی در Microsoft Entra ID راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-83941-microsoft-entra-id-a3d90a.md)
 - [CVE-2026-83944: نقص کنترل دسترسی در Azure Logic Apps با CVSS ۱۰](critical/cve-2026-83944-azure-logic-apps-cvss-862551.md)
+- [CVE-2026-84324؛ اجرای کد خارج از sandbox در Google Chrome](critical/cve-2026-84324-sandbox-google-chrome-7e7d28.md)
 - [CVE-2026-84325؛ دور زدن محدودیت دسترسی در Google Chrome از مسیر DataTransfer](critical/cve-2026-84325-google-chrome-datatransfer-6b750a.md)
 - [CVE-2026-84333؛ اجرای کد خارج از سندباکس Chrome در اندروید](critical/cve-2026-84333-chrome-dfc949.md)
 - [CVE-2026-84352: خطر اجرای کد خارج از sandbox در Google Chrome اندروید](critical/cve-2026-84352-sandbox-google-chrome-35609b.md)
