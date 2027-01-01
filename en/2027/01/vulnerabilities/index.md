@@ -26,6 +26,7 @@ Vulnerabilities
 - [CVE-2026-68791: A CVSS 10 Authorization Flaw in Azure Machine Learning Lets Unauthorized Users Pull Data Over the Network](critical/cve-2026-68791-a-cvss-10-authorization-flaw-in-azure-machine-lea-3ffd29.md)
 - [CVE-2026-69399: Critical Azure Arc Privilege Escalation via an Unintended Proxy (CVSS 9.9)](critical/cve-2026-69399-critical-azure-arc-privilege-escalation-via-an-un-f5e453.md)
 - [CVE-2026-69641: Missing Authorization in Microsoft Exchange Server Turns a Valid Mailbox Into a Path to Higher Privileges](critical/cve-2026-69641-missing-authorization-in-microsoft-exchange-serve-b1b35f.md)
+- [CVE-2026-69715: A 9.8-Rated Out-of-Bounds Read in Windows DirectShow, Scoped to Windows 10 1607](critical/cve-2026-69715-a-9-8-rated-out-of-bounds-read-in-windows-directs-8b15bf.md)
 - [CVE-2026-69819: Critical Out-of-Bounds Write in Windows RPC Runtime Exposes Network RCE Path](critical/cve-2026-69819-critical-out-of-bounds-write-in-windows-rpc-runti-34ca28.md)
 - [CVE-2026-69824: Integer Underflow in Microsoft Standard XPS Opens a Network Path to Code Execution on Windows 10 1607](critical/cve-2026-69824-integer-underflow-in-microsoft-standard-xps-opens-aaa334.md)
 - [CVE-2026-69829: Critical Windows Shell Heap Overflow Raises Remote Code-Execution Risk](critical/cve-2026-69829-critical-windows-shell-heap-overflow-raises-remot-bcf124.md)
