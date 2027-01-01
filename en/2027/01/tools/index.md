@@ -6,4 +6,5 @@ Tools
 
 - [nstat Command Guide: Reading Linux Kernel Network Counters Without Packet Capture](informational/nstat-command-guide-reading-linux-kernel-network-counters-withou-de933f.md)
 - [PortALL: The Guided Python Web Wizard Behind the PlayStation Portal Unlock Chain](informational/portall-the-guided-python-web-wizard-behind-the-playstation-port-516584.md)
+- [STProbe: Testing Path Traversal in Xiaomi’s SpecialTypesProvider](informational/stprobe-testing-path-traversal-in-xiaomi-s-specialtypesprovider-3381b3.md)
 - [Windows Toolchain for macOS on iPad: Inside the RP2350 Staging, Signing and Boot Workflow](informational/windows-toolchain-for-macos-on-ipad-inside-the-rp2350-staging-si-481f29.md)
