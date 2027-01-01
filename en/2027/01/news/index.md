@@ -16,6 +16,7 @@ News
 
 ## Low
 
+- [A Leak-Site Claim That Warns Against Itself: WASP 'Lists' API Healthcare (Symplr)](low/a-leak-site-claim-that-warns-against-itself-wasp-lists-api-healt-b5aa57.md)
 - [Claude Desktop macOS Privacy Report Raises Questions About Third-Party Telemetry](low/claude-desktop-macos-privacy-report-raises-questions-about-third-a410a4.md)
 
 ## Informational
