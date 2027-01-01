@@ -82,6 +82,7 @@
 - [CVE-2026-85706؛ خواندن فایل دلخواه روی سرور GitLab بدون احراز هویت](critical/cve-2026-85706-gitlab-c0cb33.md)
 - [CVE-2026-85878؛ خطای سطح‌بندی دسترسی در Azure Database for PostgreSQL راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85878-azure-database-for-postgresql-fe53a2.md)
 - [CVE-2026-85885: تزریق فرمان در Microsoft 365 Copilot راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85885-microsoft-365-copilot-d99d0b.md)
+- [CVE-2026-86060؛ ارتقای امتیازات بحرانی در MikroTik RouterOS از مسیر SSH](critical/cve-2026-86060-mikrotik-routeros-ssh-b44fd3.md)
 - [CVE-2026-87448: حفره استفاده پس از آزادسازی در DevTools کروم راه اجرای کد بیرون از sandbox را باز می‌کند](critical/cve-2026-87448-devtools-sandbox-6db898.md)
 - [CVE-2026-87455؛ نقص use after free در Aura کروم راه اجرای کد بیرون از سندباکس را باز می‌کند](critical/cve-2026-87455-use-after-free-aura-57ceeb.md)
 - [CVE-2026-87470: اجرای کد بیرون از سندباکس در گوگل کروم روی مک؛ سه برچسب شدت که با هم نمی‌خوانند](critical/cve-2026-87470-de2f0c.md)
