@@ -14,6 +14,7 @@
 ## اطلاع‌رسانی
 
 - [DarkSword و Coruna: وقتی سایت خبری معتبر، آیفون قدیمی شما را هدف می‌گیرد](informational/darksword-coruna-262461.md)
+- [ادعای تازه‌ی INCRANSOM درباره DFD Russell Medical؛ منبع خودش به صحت ماجرا شک دارد](informational/incransom-dfd-russell-medical-59ca7f.md)
 - [قفل سیم‌کارت رایگان شد؛ ولی خودت باید روشنش کنی](informational/item-03443f.md)
 - [دو میان‌بر ساده که کلیپ‌بورد شما را مستقیم به هوش مصنوعی می‌رسانند](informational/item-38c38f.md)
 - [حمله‌های مبتنی بر هوش مصنوعی به سامانه‌های بیمه بیکاری آمریکا؛ ۱۷ ایالت درگیر و ۷ ایالت آفلاین شدند](informational/item-f713fd.md)
