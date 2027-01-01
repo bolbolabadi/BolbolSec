@@ -15,6 +15,7 @@ Vulnerabilities
 - [CVE-2026-85878: Critical Improper Authorization in Azure Database for PostgreSQL Turns Any Valid Account Into an Escalation Path](critical/cve-2026-85878-critical-improper-authorization-in-azure-database-7eb797.md)
 - [CVE-2026-85885: Command Injection in Microsoft 365 Copilot Hands Authenticated Users a Privilege-Escalation Path](critical/cve-2026-85885-command-injection-in-microsoft-365-copilot-hands--415cd3.md)
 - [CVE-2026-87634: Chrome WebPackaging Use-After-Free Lands With a Critical/Low Severity Split](critical/cve-2026-87634-chrome-webpackaging-use-after-free-lands-with-a-c-94fb51.md)
+- [CVE-2026-87637: Use-After-Free in Chrome Extensions on macOS Opens a Sandbox-Escape Path](critical/cve-2026-87637-use-after-free-in-chrome-extensions-on-macos-open-e51224.md)
 - [CVE-2026-87650: Out-of-Bounds Read in Chrome WebGL, Fixed in 153.0.8010.36](critical/cve-2026-87650-out-of-bounds-read-in-chrome-webgl-fixed-in-153-0-1f5642.md)
 - [CVE-2026-87654: ANGLE Buffer Overflow in Google Chrome on Windows Allows Code Execution Outside the Sandbox](critical/cve-2026-87654-angle-buffer-overflow-in-google-chrome-on-windows-a5f098.md)
 - [CVE-2026-95277: Use-After-Free in Chrome's Views Layer Opens a Route to Code Execution Outside the Sandbox](critical/cve-2026-95277-use-after-free-in-chrome-s-views-layer-opens-a-ro-b068b6.md)
