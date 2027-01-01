@@ -21,6 +21,7 @@
 - [CVE-2026-85885: تزریق فرمان در Microsoft 365 Copilot راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85885-microsoft-365-copilot-d99d0b.md)
 - [CVE-2026-87547؛ گوگل کروم و خطر اجرای کد بیرون از سندباکس با یک صفحه HTML ساختگی](critical/cve-2026-87547-html-d370b1.md)
 - [CVE-2026-87558: نقص استفاده پس از آزادسازی در Chrome روی مک راه فرار از سندباکس باز می‌کند](critical/cve-2026-87558-chrome-be44b7.md)
+- [CVE-2026-87581؛ خطای حافظه در Payments مرورگر Google Chrome و سایه‌ی آن بر سندباکس](critical/cve-2026-87581-payments-google-chrome-0c3115.md)
 - [CVE-2026-87609: اجرای کد بیرون از سندباکس در Chrome روی iOS با یک باگ حافظه](critical/cve-2026-87609-chrome-ios-181284.md)
 - [CVE-2026-87613: نقص ارجاع‌دهی در افزونه‌های Chrome و امکان فرار از سندباکس](critical/cve-2026-87613-chrome-5e52d9.md)
 - [CVE-2026-87637: اجرای کد بیرون از محیط ایزوله در افزونه‌های Chrome روی Mac](critical/cve-2026-87637-chrome-mac-892db6.md)
