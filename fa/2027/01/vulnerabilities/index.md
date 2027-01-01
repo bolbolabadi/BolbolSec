@@ -22,6 +22,7 @@
 - [NSA و CISA: گذار به رمزنگاری پساکوانتومی دیگر نباید معطل بم‌اند](informational/nsa-cisa-71d2c6.md)
 - [PS5 WebKit Autoloader؛ ابزاری که زنجیره اکسپلویت WebKit روی کنسول پلی‌استیشن ۵ را خودکار می‌کند](informational/ps5-webkit-autoloader-webkit-fda1e0.md)
 - [qcom-unlock و CVE-2026-24088: ابزاری برای دور زدن قفل بوت‌لودر گوشی‌های شیائومی](informational/qcom-unlock-cve-2026-24088-0da6cc.md)
+- [ابزار اثبات مفهوم برای تحویل اکسپلویت هیپ V8 از مسیر Telegram sendWidget؛ رکوردی بدون CVE و بدون نام محصول](informational/v8-telegram-sendwidget-cve-716423.md)
 
 ## Critical
 
