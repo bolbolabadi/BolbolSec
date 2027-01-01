@@ -8,6 +8,7 @@
 - [CVE-2026-70009: پیمایش مسیر در Azure Arc راه ارتقای امتیازات را برای مهاجم بدون احراز هویت باز می‌کند](critical/cve-2026-70009-azure-arc-dcb089.md)
 - [CVE-2026-70200: پیمایش مسیر در Azure Logic Apps راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-70200-azure-logic-apps-4ec9ca.md)
 - [CVE-2026-83944: نقص کنترل دسترسی در Azure Logic Apps با CVSS ۱۰](critical/cve-2026-83944-azure-logic-apps-cvss-862551.md)
+- [CVE-2026-85102: نقص اعتبارسنجی گواهی در Check Point Quantum Security Gateway و راهی برای اجرای کد از راه دور](critical/cve-2026-85102-check-point-quantum-security-gateway-5653c9.md)
 - [CVE-2026-85878؛ خطای سطح‌بندی دسترسی در Azure Database for PostgreSQL راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85878-azure-database-for-postgresql-fe53a2.md)
 - [CVE-2026-85885: تزریق فرمان در Microsoft 365 Copilot راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-85885-microsoft-365-copilot-d99d0b.md)
 - [CVE-2026-87637: اجرای کد بیرون از محیط ایزوله در افزونه‌های Chrome روی Mac](critical/cve-2026-87637-chrome-mac-892db6.md)
