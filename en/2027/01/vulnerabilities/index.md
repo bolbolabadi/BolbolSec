@@ -35,7 +35,9 @@ Vulnerabilities
 
 - [CVE-2026-162950: Public Exploit Code Targets a Buffer Overflow in the Tenda AC15 Wireless-Repeater Handler](critical/cve-2026-162950-public-exploit-code-targets-a-buffer-overflow-in-d2fa56.md)
 - [CVE-2026-62874: A Maximum-Score Authenticity Flaw in Microsoft Azure Billing Opens a Network Privilege-Elevation Path](critical/cve-2026-62874-a-maximum-score-authenticity-flaw-in-microsoft-az-4ae160.md)
+- [CVE-2026-67378: Critical Remote Code Execution Vulnerability in Microsoft SQL Server 2019](critical/cve-2026-67378-critical-remote-code-execution-vulnerability-in-m-44729a.md)
 - [CVE-2026-67636: Critical Network-Exploitable Out-of-Bounds Read in Microsoft SQL Server 2019](critical/cve-2026-67636-critical-network-exploitable-out-of-bounds-read-i-7056d1.md)
+- [CVE-2026-67643: Critical Unauthenticated Heap Overflow Enables Remote Code Execution in Microsoft SQL Server 2022](critical/cve-2026-67643-critical-unauthenticated-heap-overflow-enables-re-2fc9f8.md)
 - [CVE-2026-68791: A CVSS 10 Authorization Flaw in Azure Machine Learning Lets Unauthorized Users Pull Data Over the Network](critical/cve-2026-68791-a-cvss-10-authorization-flaw-in-azure-machine-lea-3ffd29.md)
 - [CVE-2026-68839: Critical Heap Overflow Enables Remote Code Execution in Windows USB Mass Storage Class Driver](critical/cve-2026-68839-critical-heap-overflow-enables-remote-code-execut-816bd7.md)
 - [CVE-2026-69276: Integer Underflow in Microsoft UxTheme Library Rated 9.8 Critical](critical/cve-2026-69276-integer-underflow-in-microsoft-uxtheme-library-ra-e1390b.md)
