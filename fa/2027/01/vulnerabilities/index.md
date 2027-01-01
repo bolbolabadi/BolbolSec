@@ -30,6 +30,7 @@
 - [CVE-2026-162950: سرریز بافر در روتر Tenda AC15 و اکسپلویت عمومی که منتشر شده](critical/cve-2026-162950-tenda-ac15-307116.md)
 - [CVE-2026-62874: ضعف تأیید اصالت داده در Azure Billing راه ارتقای امتیازات را باز می‌کند](critical/cve-2026-62874-azure-billing-d3970b.md)
 - [CVE-2026-67378؛ اجرای کد از راه دور در Microsoft SQL Server 2019](critical/cve-2026-67378-microsoft-sql-server-2019-53eb2c.md)
+- [CVE-2026-67643؛ خطر اجرای کد از راه دور در Microsoft SQL Server 2022](critical/cve-2026-67643-microsoft-sql-server-2022-689d2e.md)
 - [CVE-2026-68791: افشای اطلاعات در microsoft azure_machine_learning با سطح‌بندی دسترسی نادرست](critical/cve-2026-68791-microsoft-azure-machine-learning-b6b05f.md)
 - [CVE-2026-68839؛ سرریز بافر در Windows USB Mass Storage Class Driver](critical/cve-2026-68839-windows-usb-mass-storage-class-driver-06d9c7.md)
 - [CVE-2026-69276؛ اجرای کد از راه دور در Microsoft UxTheme Library](critical/cve-2026-69276-microsoft-uxtheme-library-0b21b1.md)
