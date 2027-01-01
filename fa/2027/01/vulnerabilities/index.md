@@ -4,6 +4,7 @@
 
 ## متوسط
 
+- [CVE-2021-0920؛ کیت آزمایشی Kitsune مسیر ارتقای امتیازات هسته اندروید را دوباره بررسی می‌کند](medium/cve-2021-0920-kitsune-0fbc50.md)
 - [سرریز هیپ در Download Agent تراشه‌های MediaTek؛ از بازنویسی گره XML تا دور زدن SLA](medium/download-agent-mediatek-xml-sla-44dfa7.md)
 
 ## کم
