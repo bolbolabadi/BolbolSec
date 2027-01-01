@@ -26,6 +26,7 @@ Vulnerabilities
 - [PS5 WebKit Autoloader Ships a Browser Exploit Chain for Firmware 3.00–13.60 — With No CVE, No Advisory and No Score](informational/ps5-webkit-autoloader-ships-a-browser-exploit-chain-for-firmware-841522.md)
 - [qcom-unlock Toolkit Claims CVE-2026-24088 Fastboot Injection to Defeat Xiaomi Bootloader Locks](informational/qcom-unlock-toolkit-claims-cve-2026-24088-fastboot-injection-to--b780b4.md)
 - [Root’s clamav Update Marks 10 CVEs as Fixed on Root:Debian:11](informational/root-s-clamav-update-marks-10-cves-as-fixed-on-root-debian-11-923bdf.md)
+- [Sploitus Entry D70F2550 Bundles a Telegram Widget Delivery Tool With V8 Heap Exploit HTML — and Names No CVE](informational/sploitus-entry-d70f2550-bundles-a-telegram-widget-delivery-tool--01ac7e.md)
 
 ## Critical
 
