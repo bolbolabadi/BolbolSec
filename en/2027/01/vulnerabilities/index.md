@@ -37,6 +37,7 @@ Vulnerabilities
 ## Critical
 
 - [CVE-2025-10585: Google Chrome V8 Type Confusion Raises Web-Delivered Heap Corruption Risk](critical/cve-2025-10585-google-chrome-v8-type-confusion-raises-web-delive-308f8f.md)
+- [CVE-2025-20281: Unauthenticated Root Code Execution in Cisco ISE and ISE-PIC Hits CVSS 10.0](critical/cve-2025-20281-unauthenticated-root-code-execution-in-cisco-ise--b9f0b1.md)
 - [CVE-2025-20393: Critical Pre-Authentication Command Injection in Cisco AsyncOS Spam Quarantine](critical/cve-2025-20393-critical-pre-authentication-command-injection-in--114ea0.md)
 - [CVE-2025-22224: TOCTOU Race Condition Enables Guest-to-Host Code Execution in VMware ESXi and Workstation](critical/cve-2025-22224-toctou-race-condition-enables-guest-to-host-code--4c84d3.md)
 - [CVE-2025-24201: Critical Safari Out-of-Bounds Write Enables Web Content Sandbox Escape](critical/cve-2025-24201-critical-safari-out-of-bounds-write-enables-web-c-509e7f.md)
