@@ -34,6 +34,7 @@ Vulnerabilities
 - [qcom-unlock Toolkit Claims CVE-2026-24088 Fastboot Injection to Defeat Xiaomi Bootloader Locks](informational/qcom-unlock-toolkit-claims-cve-2026-24088-fastboot-injection-to--b780b4.md)
 - [Root’s clamav Update Marks 10 CVEs as Fixed on Root:Debian:11](informational/root-s-clamav-update-marks-10-cves-as-fixed-on-root-debian-11-923bdf.md)
 - [Sploitus Entry D70F2550 Bundles a Telegram Widget Delivery Tool With V8 Heap Exploit HTML — and Names No CVE](informational/sploitus-entry-d70f2550-bundles-a-telegram-widget-delivery-tool--01ac7e.md)
+- [TK工具 Classroom Bypass Toolkit Targets JiYu (Mythware) Electronic Classroom — No CVE, No Vendor Advisory](informational/tk-classroom-bypass-toolkit-targets-jiyu-mythware-electronic-cla-0e1e0c.md)
 - [Unverified Xoom XSS Claim Involving Salesforce Toast Injection Lands in Exploit Index Without a CVE](informational/unverified-xoom-xss-claim-involving-salesforce-toast-injection-l-eb06e0.md)
 
 ## Critical
