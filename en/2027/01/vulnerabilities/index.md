@@ -43,6 +43,7 @@ Vulnerabilities
 - [CVE-2025-24813: Critical Apache Tomcat Path-Equivalence Flaw Puts Writable Deployments at Risk](critical/cve-2025-24813-critical-apache-tomcat-path-equivalence-flaw-puts-673a38.md)
 - [CVE-2025-31200: Critical Apple Media-Processing Flaw Used in Targeted Attacks](critical/cve-2025-31200-critical-apple-media-processing-flaw-used-in-targ-c707c5.md)
 - [CVE-2025-31201: Apple Pointer Authentication Bypass Undermines a Core Memory-Safety Defense](critical/cve-2025-31201-apple-pointer-authentication-bypass-undermines-a--904444.md)
+- [CVE-2025-31324: Maximum-Severity Authorization Flaw in SAP NetWeaver Visual Composer Uploader](critical/cve-2025-31324-maximum-severity-authorization-flaw-in-sap-netwea-2ceded.md)
 - [CVE-2025-6543: Critical Memory Overflow in Citrix NetScaler ADC and NetScaler Gateway Gateway and AAA Deployments](critical/cve-2025-6543-critical-memory-overflow-in-citrix-netscaler-adc-a-a28780.md)
 - [CVE-2025-68613: Critical n8n Expression Sandbox Escape Enables Authenticated Remote Code Execution](critical/cve-2025-68613-critical-n8n-expression-sandbox-escape-enables-au-216924.md)
 - [CVE-2026-0300: Critical PAN-OS Captive Portal Buffer Overflow Enables Root-Level Code Execution](critical/cve-2026-0300-critical-pan-os-captive-portal-buffer-overflow-ena-8671a9.md)
