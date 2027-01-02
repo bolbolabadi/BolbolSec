@@ -43,6 +43,7 @@
 - [CVE-2024-38475: اجرای کد و افشای کد منبع در Apache HTTP Server از مسیر mod_rewrite](critical/cve-2024-38475-apache-http-server-mod-rewrite-94cde4.md)
 - [CVE-2024-40711؛ خطر بحرانی اجرای کد از راه دور در Veeam Backup & Replication](critical/cve-2024-40711-veeam-backup-replication-49ec99.md)
 - [CVE-2024-40766؛ کنترل دسترسی نامناسب در SonicWall SonicOS با شدت بحرانی و رد پای باج‌افزار](critical/cve-2024-40766-sonicwall-sonicos-54a62e.md)
+- [CVE-2024-42009: اسکریپت‌نویسی بین‌سایتی در Roundcube Webmail و خطر سرقت ایمیل قربانی](critical/cve-2024-42009-roundcube-webmail-923e30.md)
 - [CVE-2024-43468: اجرای کد از راه دور در Microsoft Configuration Manager با شدت بحرانی](critical/cve-2024-43468-microsoft-configuration-manager-0c3c8d.md)
 - [CVE-2024-47575: نبود احراز هویت در FortiManager راه اجرای کد از راه دور را باز می‌کند](critical/cve-2024-47575-fortimanager-8fb801.md)
 - [CVE-2024-4879؛ خطر اجرای کد از راه دور در ServiceNow](critical/cve-2024-4879-servicenow-18db5b.md)
