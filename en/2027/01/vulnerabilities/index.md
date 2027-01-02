@@ -42,6 +42,7 @@ Vulnerabilities
 ## Critical
 
 - [CVE-2024-47575: Unauthenticated RCE in Fortinet FortiManager Scored 9.8 Across Every Supported Branch](critical/cve-2024-47575-unauthenticated-rce-in-fortinet-fortimanager-scor-016deb.md)
+- [CVE-2024-5274: V8 Type Confusion in Chrome Opens an In-Sandbox Code Execution Path](critical/cve-2024-5274-v8-type-confusion-in-chrome-opens-an-in-sandbox-co-181a20.md)
 - [CVE-2024-9680: Mozilla Firefox and Thunderbird Use-After-Free in Animation Timelines Exploited in the Wild (CVSS 9.8)](critical/cve-2024-9680-mozilla-firefox-and-thunderbird-use-after-free-in--3c6302.md)
 - [CVE-2025-0282: Unauthenticated RCE via Stack Buffer Overflow in Ivanti Connect Secure, Policy Secure and Neurons for ZTA Gateways](critical/cve-2025-0282-unauthenticated-rce-via-stack-buffer-overflow-in-i-125b6f.md)
 - [CVE-2025-10035: Fortra GoAnywhere MFT License Servlet Deserialization Flaw Lands a Perfect CVSS 10.0](critical/cve-2025-10035-fortra-goanywhere-mft-license-servlet-deserializa-0d8347.md)
