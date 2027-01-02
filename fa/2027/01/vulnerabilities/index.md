@@ -39,6 +39,7 @@
 - [CVE-2025-24201؛ خطر بالقوه شدید در Safari و Apple با گزارش بهره‌برداری هدفمند](critical/cve-2025-24201-safari-apple-540d3c.md)
 - [CVE-2025-31200؛ اجرای کد از راه دور با پردازش فایل صوتی دستکاری‌شده در محصولات اپل](critical/cve-2025-31200-cb39b7.md)
 - [CVE-2025-31201؛ دور زدن Pointer Authentication در دستگاه‌های Apple](critical/cve-2025-31201-pointer-authentication-apple-6b87ab.md)
+- [CVE-2025-31324؛ بارگذاری فایل اجرایی بدون احراز هویت در SAP NetWeaver](critical/cve-2025-31324-sap-netweaver-324339.md)
 - [CVE-2025-39682؛ اشکال پردازش رکورد‌های صفر-length در TLS هسته لینوکس](critical/cve-2025-39682-length-tls-881c2b.md)
 - [CVE-2025-53521؛ اجرای کد از راه دور در f5 big-ip_access_policy_manager](critical/cve-2025-53521-f5-big-ip-access-policy-manager-b13a08.md)
 - [CVE-2025-6543 در Citrix NetScaler؛ سرریز حافظه با شدت بحرانی روی Gateway](critical/cve-2025-6543-citrix-netscaler-gateway-81647a.md)
