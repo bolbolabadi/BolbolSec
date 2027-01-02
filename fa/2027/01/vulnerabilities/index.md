@@ -60,6 +60,7 @@
 - [CVE-2025-53770: اجرای کد از راه دور در SharePoint Server 2016 و 2019 با یک درخواست بدون احراز هویت](critical/cve-2025-53770-sharepoint-server-2016-2019-9a4d10.md)
 - [CVE-2025-54068: اجرای کد از راه دور بدون احراز هویت در Livewire v3](critical/cve-2025-54068-livewire-v3-898373.md)
 - [CVE-2025-54236: حفره بحرانی در Adobe Commerce که نشست کاربر را می‌دزدد](critical/cve-2025-54236-adobe-commerce-60ed8f.md)
+- [CVE-2025-54948: اجرای کد از راه دور پیش از احراز هویت در کنسول مدیریت Trend Micro Apex One](critical/cve-2025-54948-trend-micro-apex-one-01a537.md)
 - [CVE-2025-57819 در FreePBX: اجرای کد از راه دور بدون احراز هویت، با نسخه‌های وصله‌شده مشخص](critical/cve-2025-57819-freepbx-a1a1f5.md)
 - [CVE-2025-59287: حفره بحرانی WSUS در Windows Server 2012 R2 راه اجرای کد از راه دور را باز می‌کند](critical/cve-2025-59287-wsus-windows-server-2012-r2-358e83.md)
 - [CVE-2025-6543 در Citrix NetScaler؛ سرریز حافظه با شدت بحرانی روی Gateway](critical/cve-2025-6543-citrix-netscaler-gateway-81647a.md)
