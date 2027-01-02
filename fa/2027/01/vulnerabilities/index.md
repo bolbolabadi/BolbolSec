@@ -37,6 +37,7 @@
 
 ## Critical
 
+- [CVE-2024-0012: دور زدن احراز هویت در PAN-OS و زنجیره‌ای که به دسترسی root می‌رسد](critical/cve-2024-0012-pan-os-root-97effb.md)
 - [CVE-2024-3157: ایراد حافظه در گوگل کروم که راه فرار از سندباکس را باز می‌کند](critical/cve-2024-3157-52fe5f.md)
 - [CVE-2024-3400؛ اجرای کد از راه دور با امتیاز root در فایروال‌های Palo Alto Networks PAN-OS](critical/cve-2024-3400-root-palo-alto-networks-pan-os-138856.md)
 - [CVE-2024-34102: آسیب‌پذیری XXE در Adobe Commerce و خطر اجرای کد از راه دور](critical/cve-2024-34102-xxe-adobe-commerce-75b723.md)
