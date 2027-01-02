@@ -39,6 +39,7 @@
 - [CVE-2024-38475: اجرای کد و افشای کد منبع در Apache HTTP Server از مسیر mod_rewrite](critical/cve-2024-38475-apache-http-server-mod-rewrite-94cde4.md)
 - [CVE-2024-43468: اجرای کد از راه دور در Microsoft Configuration Manager با شدت بحرانی](critical/cve-2024-43468-microsoft-configuration-manager-0c3c8d.md)
 - [CVE-2024-47575: نبود احراز هویت در FortiManager راه اجرای کد از راه دور را باز می‌کند](critical/cve-2024-47575-fortimanager-8fb801.md)
+- [CVE-2024-4879؛ خطر اجرای کد از راه دور در ServiceNow](critical/cve-2024-4879-servicenow-18db5b.md)
 - [CVE-2024-5274؛ Type Confusion در V8 مرورگر Google Chrome](critical/cve-2024-5274-type-confusion-v8-google-chrome-375e6e.md)
 - [CVE-2024-7971: سردرگمی نوع در V8 کروم و خطر خرابی حافظه](critical/cve-2024-7971-v8-c61c02.md)
 - [CVE-2024-9680: آسیب‌پذیری بحرانی فایرفاکس که مهاجم‌ها واقعاً از آن استفاده کرده‌اند](critical/cve-2024-9680-845ff5.md)
