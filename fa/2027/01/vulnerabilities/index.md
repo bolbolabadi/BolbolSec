@@ -16,6 +16,7 @@
 ## کم
 
 - [ابزار کنترل مخفیانه کلاس‌های 极域 با تزریق DLL منتشر شد؛ نه CVE دارد، نه وصله](low/dll-cve-fd7cce.md)
+- [بسته root برای Meta Quest 3 و Quest 3S منتشر شد؛ اکسپلویت هسته Eureka/Cranberry بدون CVE](low/root-meta-quest-3-quest-3s-eureka-cranberry-cve-29a9d3.md)
 - [TimerHijack؛ تزریق کد در ویندوز با ربودن تایمر thread pool (بدون شناسه CVE)](low/timerhijack-thread-pool-cve-0b1402.md)
 - [نقص use-after-free در AWE ویندوز؛ اثبات مفهومی برای رسیدن به SYSTEM (بدون شناسه CVE)](low/use-after-free-awe-system-cve-9b5405.md)
 
