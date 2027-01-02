@@ -12,6 +12,7 @@
 - [CVE-2021-0920؛ کیت آزمایشی Kitsune مسیر ارتقای امتیازات هسته اندروید را دوباره بررسی می‌کند](medium/cve-2021-0920-kitsune-0fbc50.md)
 - [CVE-2026-21155؛ نوشتن خارج از محدوده در بوت‌لودر Samsung و بارگذاری کرنل سفارشی](medium/cve-2026-21155-samsung-e00199.md)
 - [سرریز هیپ در Download Agent تراشه‌های MediaTek؛ از بازنویسی گره XML تا دور زدن SLA](medium/download-agent-mediatek-xml-sla-44dfa7.md)
+- [اکسپلویت io_uring روی Meta Quest 3؛ ریشه موقت بدون شناسه CVE و بدون اخطار سازنده](medium/io-uring-meta-quest-3-cve-31fe0f.md)
 
 ## کم
 
