@@ -46,6 +46,7 @@
 - [CVE-2025-32756: سرریز بافر در محصولات فورتینت راه اجرای کد از راه دور بدون احراز هویت را باز می‌کند](critical/cve-2025-32756-eddbb1.md)
 - [CVE-2025-39682؛ اشکال پردازش رکورد‌های صفر-length در TLS هسته لینوکس](critical/cve-2025-39682-length-tls-881c2b.md)
 - [CVE-2025-42999: واکاوی ناامن در SAP NetWeaver راه نفوذ به میزبان را باز می‌کند](critical/cve-2025-42999-sap-netweaver-410049.md)
+- [CVE-2025-49113: آسیب‌پذیری بحرانی Roundcube که با یک حساب کاربری به اجرای کد می‌رسد](critical/cve-2025-49113-roundcube-828c2f.md)
 - [CVE-2025-53521؛ اجرای کد از راه دور در f5 big-ip_access_policy_manager](critical/cve-2025-53521-f5-big-ip-access-policy-manager-b13a08.md)
 - [CVE-2025-54236: حفره بحرانی در Adobe Commerce که نشست کاربر را می‌دزدد](critical/cve-2025-54236-adobe-commerce-60ed8f.md)
 - [CVE-2025-6543 در Citrix NetScaler؛ سرریز حافظه با شدت بحرانی روی Gateway](critical/cve-2025-6543-citrix-netscaler-gateway-81647a.md)
