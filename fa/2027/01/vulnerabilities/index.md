@@ -25,6 +25,7 @@
 - [CVE-2026-162191؛ اخطار امنیتی AngularAndSpring که هنوز هیچ جزئیات فنی ندارد](informational/cve-2026-162191-angularandspring-d58ba5.md)
 - [CVE-2026-82030: اخطار امنیتی InvoiceNinja بدون شرح فنی — چه می‌دانیم و چه چیزی هنوز معلوم نیست](informational/cve-2026-82030-invoiceninja-e5a3c0.md)
 - [Endorphin؛ زنجیره‌ی هفت‌مرحله‌ای برای عبور از سندباکس iOS 27.0 تا 27.2.1 و رسیدن به Sileo](informational/endorphin-ios-27-0-27-2-1-sileo-707e5f.md)
+- [ابزار دورزدن کنترل «کلاس درس الکترونیکی JiYu» در Sploitus فهرست شد؛ نه CVE، نه اخطار امنیتی](informational/jiyu-sploitus-cve-3b0802.md)
 - [NSA و CISA: گذار به رمزنگاری پساکوانتومی دیگر نباید معطل بم‌اند](informational/nsa-cisa-71d2c6.md)
 - [PS5 WebKit Autoloader؛ ابزاری که زنجیره اکسپلویت WebKit روی کنسول پلی‌استیشن ۵ را خودکار می‌کند](informational/ps5-webkit-autoloader-webkit-fda1e0.md)
 - [qcom-unlock و CVE-2026-24088: ابزاری برای دور زدن قفل بوت‌لودر گوشی‌های شیائومی](informational/qcom-unlock-cve-2026-24088-0da6cc.md)
