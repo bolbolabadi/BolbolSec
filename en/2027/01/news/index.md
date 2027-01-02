@@ -32,6 +32,7 @@ News
 - [AI Risk Appetite: Turning Board Intent Into Repeatable Decisions](informational/ai-risk-appetite-turning-board-intent-into-repeatable-decisions-d6d0d2.md)
 - [Anthropic Hit With Class Action Over Alleged Hidden 'Umber Finch' Tool in Claude Desktop](informational/anthropic-hit-with-class-action-over-alleged-hidden-umber-finch--48feaf.md)
 - [Apple Wallet Digital ID Reaches California and Texas: A Privacy Feature, Not a Vulnerability Story](informational/apple-wallet-digital-id-reaches-california-and-texas-a-privacy-f-d4e2b1.md)
+- [ConnectWise's Australian Portal Went Offline Twice — the API Key Question Is Still Open](informational/connectwise-s-australian-portal-went-offline-twice-the-api-key-q-effd07.md)
 - [DarkSword and Coruna: iOS Exploit Kits Reportedly Ride Trusted News Sites to Older iPhones](informational/darksword-and-coruna-ios-exploit-kits-reportedly-ride-trusted-ne-c7366b.md)
 - [December 2026 AI-Assisted Attack Wave: Confirmed Intrusions, Uncertain Technical Scope](informational/december-2026-ai-assisted-attack-wave-confirmed-intrusions-uncer-5862c3.md)
 - [Fake IT Support Pretext Drives Reported 43.8 GB SynkLoader Data Theft](informational/fake-it-support-pretext-drives-reported-43-8-gb-synkloader-data--c3f6a1.md)
