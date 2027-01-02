@@ -48,6 +48,7 @@ Vulnerabilities
 - [CVE-2025-31200: Critical Apple Media-Processing Flaw Used in Targeted Attacks](critical/cve-2025-31200-critical-apple-media-processing-flaw-used-in-targ-c707c5.md)
 - [CVE-2025-31201: Apple Pointer Authentication Bypass Undermines a Core Memory-Safety Defense](critical/cve-2025-31201-apple-pointer-authentication-bypass-undermines-a--904444.md)
 - [CVE-2025-31324: Maximum-Severity Authorization Flaw in SAP NetWeaver Visual Composer Uploader](critical/cve-2025-31324-maximum-severity-authorization-flaw-in-sap-netwea-2ceded.md)
+- [CVE-2025-32756: Unauthenticated Stack Overflow in Five Fortinet Product Lines Scores 9.8 Critical](critical/cve-2025-32756-unauthenticated-stack-overflow-in-five-fortinet-p-8ae62a.md)
 - [CVE-2025-42999: Unsafe Deserialization in SAP NetWeaver Visual Composer Metadata Uploader (CVSS 9.1)](critical/cve-2025-42999-unsafe-deserialization-in-sap-netweaver-visual-co-bb193f.md)
 - [CVE-2025-59287: Critical Deserialization RCE in Windows Server Update Service (WSUS)](critical/cve-2025-59287-critical-deserialization-rce-in-windows-server-up-edf0ff.md)
 - [CVE-2025-6543: Critical Memory Overflow in Citrix NetScaler ADC and NetScaler Gateway Gateway and AAA Deployments](critical/cve-2025-6543-critical-memory-overflow-in-citrix-netscaler-adc-a-a28780.md)
