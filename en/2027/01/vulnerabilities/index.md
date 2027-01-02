@@ -46,6 +46,7 @@ Vulnerabilities
 - [CVE-2024-38475: Apache HTTP Server mod_rewrite Flaw Enables Code Execution and Source Disclosure](critical/cve-2024-38475-apache-http-server-mod-rewrite-flaw-enables-code--83b20d.md)
 - [CVE-2024-40711: Unauthenticated RCE in Veeam Backup & Replication Lands at 9.8](critical/cve-2024-40711-unauthenticated-rce-in-veeam-backup-replication-l-e7156d.md)
 - [CVE-2024-40766: SonicWall SonicOS Access Control Flaw Exposes the Firewall Management Plane](critical/cve-2024-40766-sonicwall-sonicos-access-control-flaw-exposes-the-dd6354.md)
+- [CVE-2024-42009: Critical XSS Flaw in Roundcube Webmail Enables Account Takeover](critical/cve-2024-42009-critical-xss-flaw-in-roundcube-webmail-enables-ac-590953.md)
 - [CVE-2024-43468: A 9.8-Rated RCE Lands in Microsoft Configuration Manager 2403](critical/cve-2024-43468-a-9-8-rated-rce-lands-in-microsoft-configuration--494df4.md)
 - [CVE-2024-47575: Unauthenticated RCE in Fortinet FortiManager Scored 9.8 Across Every Supported Branch](critical/cve-2024-47575-unauthenticated-rce-in-fortinet-fortimanager-scor-016deb.md)
 - [CVE-2024-4879: Critical Unauthenticated RCE Flaw in ServiceNow Now Platform](critical/cve-2024-4879-critical-unauthenticated-rce-flaw-in-servicenow-no-3b30ca.md)
