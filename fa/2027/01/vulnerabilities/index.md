@@ -34,6 +34,7 @@
 - [CVE-2025-10585: ابهام نوع در موتور V8 مرورگر Google Chrome](critical/cve-2025-10585-v8-google-chrome-03eee1.md)
 - [CVE-2025-20393؛ اجرای فرمان با دسترسی root از راه دور در Cisco AsyncOS](critical/cve-2025-20393-root-cisco-asyncos-08d58a.md)
 - [CVE-2025-22224؛ عبور از مرز ماشین مجازی در VMware ESXi و Workstation](critical/cve-2025-22224-vmware-esxi-workstation-0befb0.md)
+- [CVE-2025-24201؛ خطر بالقوه شدید در Safari و Apple با گزارش بهره‌برداری هدفمند](critical/cve-2025-24201-safari-apple-540d3c.md)
 - [CVE-2025-31200؛ اجرای کد از راه دور با پردازش فایل صوتی دستکاری‌شده در محصولات اپل](critical/cve-2025-31200-cb39b7.md)
 - [CVE-2025-31201؛ دور زدن Pointer Authentication در دستگاه‌های Apple](critical/cve-2025-31201-pointer-authentication-apple-6b87ab.md)
 - [CVE-2025-39682؛ اشکال پردازش رکورد‌های صفر-length در TLS هسته لینوکس](critical/cve-2025-39682-length-tls-881c2b.md)
