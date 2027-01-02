@@ -39,6 +39,7 @@ Vulnerabilities
 - [CVE-2025-10585: Google Chrome V8 Type Confusion Raises Web-Delivered Heap Corruption Risk](critical/cve-2025-10585-google-chrome-v8-type-confusion-raises-web-delive-308f8f.md)
 - [CVE-2025-20393: Critical Pre-Authentication Command Injection in Cisco AsyncOS Spam Quarantine](critical/cve-2025-20393-critical-pre-authentication-command-injection-in--114ea0.md)
 - [CVE-2025-22224: TOCTOU Race Condition Enables Guest-to-Host Code Execution in VMware ESXi and Workstation](critical/cve-2025-22224-toctou-race-condition-enables-guest-to-host-code--4c84d3.md)
+- [CVE-2025-24201: Critical Safari Out-of-Bounds Write Enables Web Content Sandbox Escape](critical/cve-2025-24201-critical-safari-out-of-bounds-write-enables-web-c-509e7f.md)
 - [CVE-2025-24813: Critical Apache Tomcat Path-Equivalence Flaw Puts Writable Deployments at Risk](critical/cve-2025-24813-critical-apache-tomcat-path-equivalence-flaw-puts-673a38.md)
 - [CVE-2025-31200: Critical Apple Media-Processing Flaw Used in Targeted Attacks](critical/cve-2025-31200-critical-apple-media-processing-flaw-used-in-targ-c707c5.md)
 - [CVE-2025-31201: Apple Pointer Authentication Bypass Undermines a Core Memory-Safety Defense](critical/cve-2025-31201-apple-pointer-authentication-bypass-undermines-a--904444.md)
