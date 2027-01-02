@@ -37,6 +37,7 @@
 
 - [CVE-2024-47575: نبود احراز هویت در FortiManager راه اجرای کد از راه دور را باز می‌کند](critical/cve-2024-47575-fortimanager-8fb801.md)
 - [CVE-2024-9680: آسیب‌پذیری بحرانی فایرفاکس که مهاجم‌ها واقعاً از آن استفاده کرده‌اند](critical/cve-2024-9680-845ff5.md)
+- [CVE-2025-0282: سرریز بافر در Ivanti Connect Secure راه اجرای کد از راه دور را باز می‌کند](critical/cve-2025-0282-ivanti-connect-secure-bbe3c5.md)
 - [CVE-2025-10035؛ عدم‌سریال‌سازی بحرانی در Fortra GoAnywhere MFT با امتیاز ۱۰ و ردپای باج‌افزار](critical/cve-2025-10035-fortra-goanywhere-mft-73d9c1.md)
 - [CVE-2025-10585: ابهام نوع در موتور V8 مرورگر Google Chrome](critical/cve-2025-10585-v8-google-chrome-03eee1.md)
 - [CVE-2025-20281: اجرای کد از راه دور با دسترسی root در Cisco ISE، بدون نیاز به ورود](critical/cve-2025-20281-root-cisco-ise-2d95be.md)
