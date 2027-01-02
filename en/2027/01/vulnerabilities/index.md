@@ -83,6 +83,7 @@ Vulnerabilities
 - [CVE-2025-32756: Unauthenticated Stack Overflow in Five Fortinet Product Lines Scores 9.8 Critical](critical/cve-2025-32756-unauthenticated-stack-overflow-in-five-fortinet-p-8ae62a.md)
 - [CVE-2025-42999: Unsafe Deserialization in SAP NetWeaver Visual Composer Metadata Uploader (CVSS 9.1)](critical/cve-2025-42999-unsafe-deserialization-in-sap-netweaver-visual-co-bb193f.md)
 - [CVE-2025-49113: Authenticated Deserialization Flaw in Roundcube Webmail Turns a Mailbox Into Server-Side Code Execution](critical/cve-2025-49113-authenticated-deserialization-flaw-in-roundcube-w-023a9e.md)
+- [CVE-2025-53521: Critical RCE Risk in F5 BIG-IP Access Policy Manager](critical/cve-2025-53521-critical-rce-risk-in-f5-big-ip-access-policy-mana-352918.md)
 - [CVE-2025-53770: Unauthenticated Deserialization Flaw in On-Premises SharePoint Server 2016 and 2019 Is Being Exploited in the Wild](critical/cve-2025-53770-unauthenticated-deserialization-flaw-in-on-premis-5db0eb.md)
 - [CVE-2025-54068: Unauthenticated RCE in Laravel Livewire v3 Puts Internet-Facing Apps on Emergency Footing](critical/cve-2025-54068-unauthenticated-rce-in-laravel-livewire-v3-puts-i-f1954a.md)
 - [CVE-2025-54236: Critical Adobe Commerce Input Validation Flaw Opens the Door to Session Takeover](critical/cve-2025-54236-critical-adobe-commerce-input-validation-flaw-ope-f0c3a5.md)
