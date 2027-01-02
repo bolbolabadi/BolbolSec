@@ -46,6 +46,7 @@ Vulnerabilities
 - [CVE-2024-43468: A 9.8-Rated RCE Lands in Microsoft Configuration Manager 2403](critical/cve-2024-43468-a-9-8-rated-rce-lands-in-microsoft-configuration--494df4.md)
 - [CVE-2024-47575: Unauthenticated RCE in Fortinet FortiManager Scored 9.8 Across Every Supported Branch](critical/cve-2024-47575-unauthenticated-rce-in-fortinet-fortimanager-scor-016deb.md)
 - [CVE-2024-4879: Critical Unauthenticated RCE Flaw in ServiceNow Now Platform](critical/cve-2024-4879-critical-unauthenticated-rce-flaw-in-servicenow-no-3b30ca.md)
+- [CVE-2024-5217: Unauthenticated Remote Code Execution in the ServiceNow Now Platform (CVSS 9.8)](critical/cve-2024-5217-unauthenticated-remote-code-execution-in-the-servi-54219b.md)
 - [CVE-2024-5274: V8 Type Confusion in Chrome Opens an In-Sandbox Code Execution Path](critical/cve-2024-5274-v8-type-confusion-in-chrome-opens-an-in-sandbox-co-181a20.md)
 - [CVE-2024-7971: Chrome V8 Type Confusion Turns Crafted Pages Into Heap Corruption Risk](critical/cve-2024-7971-chrome-v8-type-confusion-turns-crafted-pages-into--8e7139.md)
 - [CVE-2024-9680: Mozilla Firefox and Thunderbird Use-After-Free in Animation Timelines Exploited in the Wild (CVSS 9.8)](critical/cve-2024-9680-mozilla-firefox-and-thunderbird-use-after-free-in--3c6302.md)
