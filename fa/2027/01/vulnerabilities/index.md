@@ -31,6 +31,7 @@
 
 ## Critical
 
+- [CVE-2025-10585: ابهام نوع در موتور V8 مرورگر Google Chrome](critical/cve-2025-10585-v8-google-chrome-03eee1.md)
 - [CVE-2026-0257؛ دور زدن احراز هویت GlobalProtect در PAN-OS](critical/cve-2026-0257-globalprotect-pan-os-b12404.md)
 - [CVE-2026-0300؛ اجرای کد root در فایروال‌های Palo Alto Networks PAN-OS](critical/cve-2026-0300-root-palo-alto-networks-pan-os-4f0c7c.md)
 - [CVE-2026-15409: آسیب‌پذیری SSRF بحرانی در رابط Work Place دستگاه‌های SonicWall SMA1000](critical/cve-2026-15409-ssrf-work-place-sonicwall-sma1000-481658.md)
@@ -43,6 +44,7 @@
 - [CVE-2026-24858: عبور از احراز هویت در محصولات فورتینت با سوءاستفاده از FortiCloud SSO](critical/cve-2026-24858-forticloud-sso-db6448.md)
 - [CVE-2026-34909؛ پیمایش مسیر در UniFi OS با امتیاز ۱۰ و امکان رسیدن به حساب زیرین](critical/cve-2026-34909-unifi-os-af54c1.md)
 - [CVE-2026-34910: تزریق فرمان با امتیاز کامل ۱۰ در دستگاه‌های UniFi OS](critical/cve-2026-34910-unifi-os-b12dd3.md)
+- [بحرانی‌شدن CVE-2026-35273 در Oracle PeopleSoft PeopleTools؛ مسیر بهره‌برداری بدون احراز هویت](critical/cve-2026-35273-oracle-peoplesoft-peopletools-67ea17.md)
 - [CVE-2026-41225: اجرای دستور دلخواه در F5 BIG-IP APM از مسیر iControl REST](critical/cve-2026-41225-f5-big-ip-apm-icontrol-rest-444923.md)
 - [CVE-2026-41940: دور زدن احراز هویت در cPanel و WHM با شدت بحرانی](critical/cve-2026-41940-cpanel-whm-4be1bc.md)
 - [CVE-2026-42208: تزریق SQL بدون احراز هویت در دروازه هوش مصنوعی LiteLLM با شدت بحرانی](critical/cve-2026-42208-sql-litellm-f4a6a1.md)
