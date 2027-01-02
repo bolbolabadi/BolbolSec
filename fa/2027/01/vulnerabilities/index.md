@@ -35,6 +35,7 @@
 
 ## Critical
 
+- [CVE-2024-3157: ایراد حافظه در گوگل کروم که راه فرار از سندباکس را باز می‌کند](critical/cve-2024-3157-52fe5f.md)
 - [CVE-2024-38474: نقص کدگذاری جانشینی در mod_rewrite آپاچی، از اجرای اسکریپت پنهان تا افشای سورس](critical/cve-2024-38474-mod-rewrite-d9ba44.md)
 - [CVE-2024-38475: اجرای کد و افشای کد منبع در Apache HTTP Server از مسیر mod_rewrite](critical/cve-2024-38475-apache-http-server-mod-rewrite-94cde4.md)
 - [CVE-2024-40711؛ خطر بحرانی اجرای کد از راه دور در Veeam Backup & Replication](critical/cve-2024-40711-veeam-backup-replication-49ec99.md)
