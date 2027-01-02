@@ -48,6 +48,7 @@
 - [CVE-2026-41225: اجرای دستور دلخواه در F5 BIG-IP APM از مسیر iControl REST](critical/cve-2026-41225-f5-big-ip-apm-icontrol-rest-444923.md)
 - [CVE-2026-41940: دور زدن احراز هویت در cPanel و WHM با شدت بحرانی](critical/cve-2026-41940-cpanel-whm-4be1bc.md)
 - [CVE-2026-42208: تزریق SQL بدون احراز هویت در دروازه هوش مصنوعی LiteLLM با شدت بحرانی](critical/cve-2026-42208-sql-litellm-f4a6a1.md)
+- [CVE-2026-48282 در Adobe ColdFusion؛ خطر اجرای کد از راه دور](critical/cve-2026-48282-adobe-coldfusion-25eb48.md)
 - [CVE-2026-48356: بارگذاری فایل خطرناک در Adobe Commerce و خطر اجرای کد در بستر کاربر](critical/cve-2026-48356-adobe-commerce-830d8d.md)
 - [CVE-2026-50522: اجرای کد از راه دور در SharePoint با نمره ۹.۸ و بدون نیاز به ورود](critical/cve-2026-50522-sharepoint-f75a5f.md)
 - [CVE-2026-55040؛ ضعف احراز هویت در Microsoft Office SharePoint](critical/cve-2026-55040-microsoft-office-sharepoint-4e3b89.md)
