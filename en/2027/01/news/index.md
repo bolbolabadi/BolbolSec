@@ -44,5 +44,6 @@ News
 - [Silver Linings Without a CVE: What Dark Reading's 2026 Optimism Retrospective Actually Tells Defenders](informational/silver-linings-without-a-cve-what-dark-reading-s-2026-optimism-r-7359f3.md)
 - [Two Hotkeys, One Trust Boundary: What a Personal Clipboard-to-AI Launcher Reveals About Agent Input](informational/two-hotkeys-one-trust-boundary-what-a-personal-clipboard-to-ai-l-182920.md)
 - [Unverified INCRANSOM Listing Names DFD Russell Medical: A Ransomware Claim Treated as Intelligence, Not Confirmation](informational/unverified-incransom-listing-names-dfd-russell-medical-a-ransomw-90390b.md)
+- [US Pushes Faster Post-Quantum Migration and Steers Away From P-256 and Ed25519](informational/us-pushes-faster-post-quantum-migration-and-steers-away-from-p-2-67c1f1.md)
 - [Vendor Risk Programs Fail on Evidence, Not Intent](informational/vendor-risk-programs-fail-on-evidence-not-intent-a0d552.md)
 - [Zapier Discloses Unauthorized Looker Access to Customer Data and Configuration Records](informational/zapier-discloses-unauthorized-looker-access-to-customer-data-and-da8ca0.md)
