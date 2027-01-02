@@ -18,6 +18,7 @@ Vulnerabilities
 ## Low
 
 - [CIM2/IceFloe: a Classroom-Control Attack Kit Built on JiYu's Own Deployment Plane (No CVE, No Patch)](low/cim2-icefloe-a-classroom-control-attack-kit-built-on-jiyu-s-own--45799a.md)
+- [Public 'Eureka/Cranberry' Root Kit Chains Meta Quest 3 and 3S Kernel Exploit With Runtime Magisk — No CVE Assigned](low/public-eureka-cranberry-root-kit-chains-meta-quest-3-and-3s-kern-86075b.md)
 - [TimerHijack PoC Rewrites Windows Thread Pool Timer Callbacks to Run Payloads Without Creating Threads](low/timerhijack-poc-rewrites-windows-thread-pool-timer-callbacks-to--290bde.md)
 - [Windows AWE Physical-Memory Use-After-Free: A Public PoC Reaches SYSTEM With No CVE Attached](low/windows-awe-physical-memory-use-after-free-a-public-poc-reaches--2df44a.md)
 
