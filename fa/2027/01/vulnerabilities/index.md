@@ -37,6 +37,7 @@
 
 - [CVE-2024-47575: نبود احراز هویت در FortiManager راه اجرای کد از راه دور را باز می‌کند](critical/cve-2024-47575-fortimanager-8fb801.md)
 - [CVE-2024-5274؛ Type Confusion در V8 مرورگر Google Chrome](critical/cve-2024-5274-type-confusion-v8-google-chrome-375e6e.md)
+- [CVE-2024-7971: سردرگمی نوع در V8 کروم و خطر خرابی حافظه](critical/cve-2024-7971-v8-c61c02.md)
 - [CVE-2024-9680: آسیب‌پذیری بحرانی فایرفاکس که مهاجم‌ها واقعاً از آن استفاده کرده‌اند](critical/cve-2024-9680-845ff5.md)
 - [CVE-2025-0282: سرریز بافر در Ivanti Connect Secure راه اجرای کد از راه دور را باز می‌کند](critical/cve-2025-0282-ivanti-connect-secure-bbe3c5.md)
 - [CVE-2025-10035؛ عدم‌سریال‌سازی بحرانی در Fortra GoAnywhere MFT با امتیاز ۱۰ و ردپای باج‌افزار](critical/cve-2025-10035-fortra-goanywhere-mft-73d9c1.md)
