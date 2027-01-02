@@ -41,6 +41,7 @@ Vulnerabilities
 
 ## Critical
 
+- [CVE-2024-3400: Unauthenticated Root Code Execution in Palo Alto Networks PAN-OS GlobalProtect](critical/cve-2024-3400-unauthenticated-root-code-execution-in-palo-alto-n-5a342d.md)
 - [CVE-2024-38474: mod_rewrite Substitution Encoding Flaw Exposes Hidden Script Paths in Apache HTTP Server 2.4.59 and Earlier](critical/cve-2024-38474-mod-rewrite-substitution-encoding-flaw-exposes-hi-0001ef.md)
 - [CVE-2024-38475: Apache HTTP Server mod_rewrite Flaw Enables Code Execution and Source Disclosure](critical/cve-2024-38475-apache-http-server-mod-rewrite-flaw-enables-code--83b20d.md)
 - [CVE-2024-40711: Unauthenticated RCE in Veeam Backup & Replication Lands at 9.8](critical/cve-2024-40711-unauthenticated-rce-in-veeam-backup-replication-l-e7156d.md)
