@@ -51,6 +51,7 @@
 - [CVE-2025-49113: آسیب‌پذیری بحرانی Roundcube که با یک حساب کاربری به اجرای کد می‌رسد](critical/cve-2025-49113-roundcube-828c2f.md)
 - [CVE-2025-53521؛ اجرای کد از راه دور در f5 big-ip_access_policy_manager](critical/cve-2025-53521-f5-big-ip-access-policy-manager-b13a08.md)
 - [CVE-2025-54236: حفره بحرانی در Adobe Commerce که نشست کاربر را می‌دزدد](critical/cve-2025-54236-adobe-commerce-60ed8f.md)
+- [CVE-2025-59287: حفره بحرانی WSUS در Windows Server 2012 R2 راه اجرای کد از راه دور را باز می‌کند](critical/cve-2025-59287-wsus-windows-server-2012-r2-358e83.md)
 - [CVE-2025-6543 در Citrix NetScaler؛ سرریز حافظه با شدت بحرانی روی Gateway](critical/cve-2025-6543-citrix-netscaler-gateway-81647a.md)
 - [CVE-2025-68613: اجرای کد از راه دور در n8n و خطر compromise کامل نمونه](critical/cve-2025-68613-n8n-compromise-88609d.md)
 - [CVE-2025-7775: سرریز حافظه در Citrix NetScaler با شدت بحرانی و خطر اجرای کد از راه دور](critical/cve-2025-7775-citrix-netscaler-49c36c.md)
