@@ -32,10 +32,12 @@
 ## Critical
 
 - [CVE-2025-10585: ابهام نوع در موتور V8 مرورگر Google Chrome](critical/cve-2025-10585-v8-google-chrome-03eee1.md)
+- [CVE-2025-20393؛ اجرای فرمان با دسترسی root از راه دور در Cisco AsyncOS](critical/cve-2025-20393-root-cisco-asyncos-08d58a.md)
 - [CVE-2025-22224؛ عبور از مرز ماشین مجازی در VMware ESXi و Workstation](critical/cve-2025-22224-vmware-esxi-workstation-0befb0.md)
 - [CVE-2025-31200؛ اجرای کد از راه دور با پردازش فایل صوتی دستکاری‌شده در محصولات اپل](critical/cve-2025-31200-cb39b7.md)
 - [CVE-2025-31201؛ دور زدن Pointer Authentication در دستگاه‌های Apple](critical/cve-2025-31201-pointer-authentication-apple-6b87ab.md)
 - [CVE-2025-39682؛ اشکال پردازش رکورد‌های صفر-length در TLS هسته لینوکس](critical/cve-2025-39682-length-tls-881c2b.md)
+- [CVE-2025-53521؛ اجرای کد از راه دور در f5 big-ip_access_policy_manager](critical/cve-2025-53521-f5-big-ip-access-policy-manager-b13a08.md)
 - [CVE-2025-68613: اجرای کد از راه دور در n8n و خطر compromise کامل نمونه](critical/cve-2025-68613-n8n-compromise-88609d.md)
 - [CVE-2026-0257؛ دور زدن احراز هویت GlobalProtect در PAN-OS](critical/cve-2026-0257-globalprotect-pan-os-b12404.md)
 - [CVE-2026-0300؛ اجرای کد root در فایروال‌های Palo Alto Networks PAN-OS](critical/cve-2026-0300-root-palo-alto-networks-pan-os-4f0c7c.md)
