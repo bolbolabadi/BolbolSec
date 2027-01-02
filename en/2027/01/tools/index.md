@@ -8,6 +8,7 @@ Tools
 - [docker_group_abuse.py: Docker Group Privilege Escalation Automation Deep Dive](informational/docker-group-abuse-py-docker-group-privilege-escalation-automati-78a669.md)
 - [FilzaLCUnlock: Technical Analysis of Filza Activation Hooks in LiveContainer](informational/filzalcunlock-technical-analysis-of-filza-activation-hooks-in-li-af0575.md)
 - [Firmware OTA Server and Patched ADBd Image Builder: Inside a Toolkit for Auditing Embedded Update Chains](informational/firmware-ota-server-and-patched-adbd-image-builder-inside-a-tool-15dee5.md)
+- [MAI Cyber 2 Flash: Microsoft's Low-Cost Security Model for Agentic Code Scanning in MDASH](informational/mai-cyber-2-flash-microsoft-s-low-cost-security-model-for-agenti-548837.md)
 - [nstat Command Guide: Reading Linux Kernel Network Counters Without Packet Capture](informational/nstat-command-guide-reading-linux-kernel-network-counters-withou-de933f.md)
 - [PortALL: The Guided Python Web Wizard Behind the PlayStation Portal Unlock Chain](informational/portall-the-guided-python-web-wizard-behind-the-playstation-port-516584.md)
 - [PRS-T2 Root & APK Install Toolkit: USB Rooting and APK Installation on Sony's E-Reader](informational/prs-t2-root-apk-install-toolkit-usb-rooting-and-apk-installation-28739f.md)
