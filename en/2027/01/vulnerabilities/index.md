@@ -9,6 +9,7 @@ Vulnerabilities
 
 ## Medium
 
+- [BlockJumper: Public arm64 Linux Kernel Root Exploit Chains net/sched Type Confusion (fix commit 7ed7f79b82af)](medium/blockjumper-public-arm64-linux-kernel-root-exploit-chains-net-sc-3e13c4.md)
 - [CVE-2021-0920: The AF_UNIX SCM_RIGHTS Race and the Research Kit Testing It](medium/cve-2021-0920-the-af-unix-scm-rights-race-and-the-research-kit-t-009be5.md)
 - [CVE-2026-21155: Samsung Bootloader OOB Write Opens a Pre-OS Path on Exynos Devices](medium/cve-2026-21155-samsung-bootloader-oob-write-opens-a-pre-os-path--bf6b99.md)
 - [CVE-2026-75604: Reported Next.js Cache Path Traversal Creates Windows RCE Risk](medium/cve-2026-75604-reported-next-js-cache-path-traversal-creates-win-4c8837.md)
