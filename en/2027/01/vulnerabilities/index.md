@@ -45,6 +45,7 @@ Vulnerabilities
 - [CVE-2025-20337: Perfect-Score Cisco ISE Flaw Hands Unauthenticated Attackers Root on the Appliance](critical/cve-2025-20337-perfect-score-cisco-ise-flaw-hands-unauthenticate-f6f031.md)
 - [CVE-2025-20393: Critical Pre-Authentication Command Injection in Cisco AsyncOS Spam Quarantine](critical/cve-2025-20393-critical-pre-authentication-command-injection-in--114ea0.md)
 - [CVE-2025-22224: TOCTOU Race Condition Enables Guest-to-Host Code Execution in VMware ESXi and Workstation](critical/cve-2025-22224-toctou-race-condition-enables-guest-to-host-code--4c84d3.md)
+- [CVE-2025-22457: Pre-Authentication Stack Overflow in Ivanti Connect Secure, Policy Secure and ZTA Gateways Opens the Door to Remote Code Execution](critical/cve-2025-22457-pre-authentication-stack-overflow-in-ivanti-conne-412f84.md)
 - [CVE-2025-24201: Critical Safari Out-of-Bounds Write Enables Web Content Sandbox Escape](critical/cve-2025-24201-critical-safari-out-of-bounds-write-enables-web-c-509e7f.md)
 - [CVE-2025-24813: Critical Apache Tomcat Path-Equivalence Flaw Puts Writable Deployments at Risk](critical/cve-2025-24813-critical-apache-tomcat-path-equivalence-flaw-puts-673a38.md)
 - [CVE-2025-31200: Critical Apple Media-Processing Flaw Used in Targeted Attacks](critical/cve-2025-31200-critical-apple-media-processing-flaw-used-in-targ-c707c5.md)
