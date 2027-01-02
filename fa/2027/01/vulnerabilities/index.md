@@ -39,6 +39,7 @@
 - [CVE-2025-31201؛ دور زدن Pointer Authentication در دستگاه‌های Apple](critical/cve-2025-31201-pointer-authentication-apple-6b87ab.md)
 - [CVE-2025-39682؛ اشکال پردازش رکورد‌های صفر-length در TLS هسته لینوکس](critical/cve-2025-39682-length-tls-881c2b.md)
 - [CVE-2025-53521؛ اجرای کد از راه دور در f5 big-ip_access_policy_manager](critical/cve-2025-53521-f5-big-ip-access-policy-manager-b13a08.md)
+- [CVE-2025-6543 در Citrix NetScaler؛ سرریز حافظه با شدت بحرانی روی Gateway](critical/cve-2025-6543-citrix-netscaler-gateway-81647a.md)
 - [CVE-2025-68613: اجرای کد از راه دور در n8n و خطر compromise کامل نمونه](critical/cve-2025-68613-n8n-compromise-88609d.md)
 - [CVE-2026-0257؛ دور زدن احراز هویت GlobalProtect در PAN-OS](critical/cve-2026-0257-globalprotect-pan-os-b12404.md)
 - [CVE-2026-0300؛ اجرای کد root در فایروال‌های Palo Alto Networks PAN-OS](critical/cve-2026-0300-root-palo-alto-networks-pan-os-4f0c7c.md)
