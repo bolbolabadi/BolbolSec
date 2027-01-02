@@ -65,6 +65,7 @@
 - [CVE-2026-20079؛ دسترسی root از راه دور در Cisco Secure Firewall Management Center](critical/cve-2026-20079-root-cisco-secure-firewall-management-center-71def9.md)
 - [CVE-2026-20131: اجرای کد دلخواه به‌عنوان root در رابط مدیریت Cisco Secure Firewall Management Center](critical/cve-2026-20131-root-cisco-secure-firewall-management-center-924d28.md)
 - [CVE-2026-20963؛ خطر اجرای کد از راه دور در Microsoft SharePoint Server](critical/cve-2026-20963-microsoft-sharepoint-server-081aed.md)
+- [CVE-2026-21962؛ افشای داده و دست‌کاری غیرمجاز در Oracle HTTP Server](critical/cve-2026-21962-oracle-http-server-694d35.md)
 - [CVE-2026-24858: عبور از احراز هویت در محصولات فورتینت با سوءاستفاده از FortiCloud SSO](critical/cve-2026-24858-forticloud-sso-db6448.md)
 - [CVE-2026-34909؛ پیمایش مسیر در UniFi OS با امتیاز ۱۰ و امکان رسیدن به حساب زیرین](critical/cve-2026-34909-unifi-os-af54c1.md)
 - [CVE-2026-34910: تزریق فرمان با امتیاز کامل ۱۰ در دستگاه‌های UniFi OS](critical/cve-2026-34910-unifi-os-b12dd3.md)
