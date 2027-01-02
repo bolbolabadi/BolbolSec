@@ -43,6 +43,7 @@ Vulnerabilities
 
 ## Critical
 
+- [CVE-2024-0012: Critical PAN-OS Authentication Bypass Opens Firewall Management to Unauthenticated Admin Access](critical/cve-2024-0012-critical-pan-os-authentication-bypass-opens-firewa-e4b9e2.md)
 - [CVE-2024-3157: Out-of-Bounds Access in Chrome Compositing Turns a Compromised GPU Process into a Sandbox-Escape Opportunity](critical/cve-2024-3157-out-of-bounds-access-in-chrome-compositing-turns-a-3033ab.md)
 - [CVE-2024-3400: Unauthenticated Root Code Execution in Palo Alto Networks PAN-OS GlobalProtect](critical/cve-2024-3400-unauthenticated-root-code-execution-in-palo-alto-n-5a342d.md)
 - [CVE-2024-37079: Critical Heap Overflow Could Enable Remote Code Execution in VMware vCenter Server](critical/cve-2024-37079-critical-heap-overflow-could-enable-remote-code-e-a0af26.md)
