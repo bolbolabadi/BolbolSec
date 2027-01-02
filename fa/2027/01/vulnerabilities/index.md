@@ -33,6 +33,7 @@
 
 ## Critical
 
+- [CVE-2025-10035؛ عدم‌سریال‌سازی بحرانی در Fortra GoAnywhere MFT با امتیاز ۱۰ و ردپای باج‌افزار](critical/cve-2025-10035-fortra-goanywhere-mft-73d9c1.md)
 - [CVE-2025-10585: ابهام نوع در موتور V8 مرورگر Google Chrome](critical/cve-2025-10585-v8-google-chrome-03eee1.md)
 - [CVE-2025-20281: اجرای کد از راه دور با دسترسی root در Cisco ISE، بدون نیاز به ورود](critical/cve-2025-20281-root-cisco-ise-2d95be.md)
 - [CVE-2025-20337: اجرای کد از راه دور با دسترسی root در Cisco ISE، بدون نیاز به احراز هویت](critical/cve-2025-20337-root-cisco-ise-546936.md)
