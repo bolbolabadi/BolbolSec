@@ -39,6 +39,7 @@
 - [CVE-2025-20337: اجرای کد از راه دور با دسترسی root در Cisco ISE، بدون نیاز به احراز هویت](critical/cve-2025-20337-root-cisco-ise-546936.md)
 - [CVE-2025-20393؛ اجرای فرمان با دسترسی root از راه دور در Cisco AsyncOS](critical/cve-2025-20393-root-cisco-asyncos-08d58a.md)
 - [CVE-2025-22224؛ عبور از مرز ماشین مجازی در VMware ESXi و Workstation](critical/cve-2025-22224-vmware-esxi-workstation-0befb0.md)
+- [CVE-2025-22457: سرریز بافر در دروازه‌های Ivanti؛ اجرای کد از راه دور بدون احراز هویت](critical/cve-2025-22457-ivanti-10a2f7.md)
 - [CVE-2025-24201؛ خطر بالقوه شدید در Safari و Apple با گزارش بهره‌برداری هدفمند](critical/cve-2025-24201-safari-apple-540d3c.md)
 - [CVE-2025-31200؛ اجرای کد از راه دور با پردازش فایل صوتی دستکاری‌شده در محصولات اپل](critical/cve-2025-31200-cb39b7.md)
 - [CVE-2025-31201؛ دور زدن Pointer Authentication در دستگاه‌های Apple](critical/cve-2025-31201-pointer-authentication-apple-6b87ab.md)
