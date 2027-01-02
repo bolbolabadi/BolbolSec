@@ -5,6 +5,7 @@
 ## اطلاع‌رسانی
 
 - [docker_group_abuse.py؛ اسکریپت ارتقای امتیازات با سوءاستفاده از گروه Docker در لینوکس](informational/docker-group-abuse-py-docker-b84cd6.md)
+- [FilzaLCUnlock؛ دی‌لیب Objective-C برای دور زدن بررسی مجوز Filza در LiveContainer](informational/filzalcunlock-objective-c-filza-livecontainer-c6a59f.md)
 - [Firmware OTA Server و Patched ADBd Image Builder: جعبه‌ابزار بازسازی بسته OTA و روت پایدار ADB](informational/firmware-ota-server-patched-adbd-image-builder-ota-adb-812b3b.md)
 - [Loopayeh Host؛ راهنمای ابزار محلی اجرای زنجیره ElNino روی PS5](informational/loopayeh-host-elnino-ps5-635538.md)
 - [زنجیره‌ساخت ویندوز برای بوت macOS روی iPad: بررسی ابزار macOSOniPad Windows Toolchain](informational/macos-ipad-macosonipad-windows-toolchain-060ad2.md)
