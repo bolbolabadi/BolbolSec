@@ -32,6 +32,8 @@
 ## Critical
 
 - [CVE-2025-10585: ابهام نوع در موتور V8 مرورگر Google Chrome](critical/cve-2025-10585-v8-google-chrome-03eee1.md)
+- [CVE-2025-31200؛ اجرای کد از راه دور با پردازش فایل صوتی دستکاری‌شده در محصولات اپل](critical/cve-2025-31200-cb39b7.md)
+- [CVE-2025-39682؛ اشکال پردازش رکورد‌های صفر-length در TLS هسته لینوکس](critical/cve-2025-39682-length-tls-881c2b.md)
 - [CVE-2026-0257؛ دور زدن احراز هویت GlobalProtect در PAN-OS](critical/cve-2026-0257-globalprotect-pan-os-b12404.md)
 - [CVE-2026-0300؛ اجرای کد root در فایروال‌های Palo Alto Networks PAN-OS](critical/cve-2026-0300-root-palo-alto-networks-pan-os-4f0c7c.md)
 - [CVE-2026-15409: آسیب‌پذیری SSRF بحرانی در رابط Work Place دستگاه‌های SonicWall SMA1000](critical/cve-2026-15409-ssrf-work-place-sonicwall-sma1000-481658.md)
@@ -97,6 +99,7 @@
 - [CVE-2026-70296؛ خطر نوشتن خارج از محدوده در Windows Imaging Component](critical/cve-2026-70296-windows-imaging-component-c16b89.md)
 - [CVE-2026-70352: نبود احراز هویت در Microsoft Azure AI Language Authoring و مسیر‌های کاهش ریسک](critical/cve-2026-70352-microsoft-azure-ai-language-authoring-480df3.md)
 - [CVE-2026-71362 در Adobe Commerce؛ ارتقای امتیازات بدون تعامل کاربر](critical/cve-2026-71362-adobe-commerce-356a26.md)
+- [CVE-2026-72898: تزریق SQL بدون احراز هویت در Metabase، مهاجم را به دسترسی مدیر می‌رس‌اند](critical/cve-2026-72898-sql-metabase-5ec766.md)
 - [CVE-2026-72979؛ اجرای کد از راه دور بدون احراز هویت در سرویس DHCP ویندوز](critical/cve-2026-72979-dhcp-1e29bf.md)
 - [CVE-2026-72982؛ سرریز بافر در Netlogon ویندوز و امکان اجرای کد از راه دور](critical/cve-2026-72982-netlogon-ddd64a.md)
 - [CVE-2026-72983: اجرای کد از راه دور در سرویس اشتراک اتصال اینترنت ویندوز](critical/cve-2026-72983-efd724.md)
