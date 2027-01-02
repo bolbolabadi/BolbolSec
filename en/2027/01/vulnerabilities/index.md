@@ -53,6 +53,7 @@ Vulnerabilities
 - [CVE-2026-19490: CVSS 9.8 Critical Flaw in Citrix NetScaler ADC and Gateway Ships With Almost No Technical Detail](critical/cve-2026-19490-cvss-9-8-critical-flaw-in-citrix-netscaler-adc-an-cafe8c.md)
 - [CVE-2026-20079: Critical Pre-Authentication Root-Level RCE in Cisco Secure Firewall Management Center](critical/cve-2026-20079-critical-pre-authentication-root-level-rce-in-cis-621b29.md)
 - [CVE-2026-20131: Critical Pre-Authentication RCE in Cisco Secure Firewall Management Center](critical/cve-2026-20131-critical-pre-authentication-rce-in-cisco-secure-f-92e093.md)
+- [CVE-2026-21962: Critical Oracle HTTP Server Vulnerability Creates Cross-Scope Data Risk](critical/cve-2026-21962-critical-oracle-http-server-vulnerability-creates-5d48f0.md)
 - [CVE-2026-24858: Fortinet FortiCloud SSO Bypass Lets One Account Reach Another's Devices](critical/cve-2026-24858-fortinet-forticloud-sso-bypass-lets-one-account-r-a01481.md)
 - [CVE-2026-34908: UniFi OS Improper Access Control Lands a Maximum CVSS Score of 10](critical/cve-2026-34908-unifi-os-improper-access-control-lands-a-maximum--d4f26f.md)
 - [CVE-2026-34909: Maximum-Severity Path Traversal in UniFi OS Opens a Route to Account Compromise](critical/cve-2026-34909-maximum-severity-path-traversal-in-unifi-os-opens-85bd2e.md)
