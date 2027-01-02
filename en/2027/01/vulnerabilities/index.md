@@ -39,6 +39,7 @@ Vulnerabilities
 
 ## Critical
 
+- [CVE-2024-9680: Mozilla Firefox and Thunderbird Use-After-Free in Animation Timelines Exploited in the Wild (CVSS 9.8)](critical/cve-2024-9680-mozilla-firefox-and-thunderbird-use-after-free-in--3c6302.md)
 - [CVE-2025-10035: Fortra GoAnywhere MFT License Servlet Deserialization Flaw Lands a Perfect CVSS 10.0](critical/cve-2025-10035-fortra-goanywhere-mft-license-servlet-deserializa-0d8347.md)
 - [CVE-2025-10585: Google Chrome V8 Type Confusion Raises Web-Delivered Heap Corruption Risk](critical/cve-2025-10585-google-chrome-v8-type-confusion-raises-web-delive-308f8f.md)
 - [CVE-2025-20281: Unauthenticated Root Code Execution in Cisco ISE and ISE-PIC Hits CVSS 10.0](critical/cve-2025-20281-unauthenticated-root-code-execution-in-cisco-ise--b9f0b1.md)
