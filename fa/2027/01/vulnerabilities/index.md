@@ -42,6 +42,7 @@
 - [CVE-2024-37079؛ خطر اجرای کد از راه دور در vCenter Server](critical/cve-2024-37079-vcenter-server-68fc80.md)
 - [CVE-2024-38474: نقص کدگذاری جانشینی در mod_rewrite آپاچی، از اجرای اسکریپت پنهان تا افشای سورس](critical/cve-2024-38474-mod-rewrite-d9ba44.md)
 - [CVE-2024-38475: اجرای کد و افشای کد منبع در Apache HTTP Server از مسیر mod_rewrite](critical/cve-2024-38475-apache-http-server-mod-rewrite-94cde4.md)
+- [CVE-2024-38812؛ سرریز heap در DCERPC و خطر اجرای کد از راه دور در vCenter Server](critical/cve-2024-38812-heap-dcerpc-vcenter-server-1a1038.md)
 - [CVE-2024-40711؛ خطر بحرانی اجرای کد از راه دور در Veeam Backup & Replication](critical/cve-2024-40711-veeam-backup-replication-49ec99.md)
 - [CVE-2024-40766؛ کنترل دسترسی نامناسب در SonicWall SonicOS با شدت بحرانی و رد پای باج‌افزار](critical/cve-2024-40766-sonicwall-sonicos-54a62e.md)
 - [CVE-2024-42009: اسکریپت‌نویسی بین‌سایتی در Roundcube Webmail و خطر سرقت ایمیل قربانی](critical/cve-2024-42009-roundcube-webmail-923e30.md)
