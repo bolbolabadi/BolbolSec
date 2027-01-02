@@ -22,6 +22,7 @@ Vulnerabilities
 
 ## Informational
 
+- [ADB-Based Rooting Proof of Concept Targets Skyworth G7 Android TVs](informational/adb-based-rooting-proof-of-concept-targets-skyworth-g7-android-t-a3ca96.md)
 - [CVE-2026-162191: A Sparse Aggregator Alert Ties Angular2Guy's AngularAndSpring Project to an Unscored Flaw](informational/cve-2026-162191-a-sparse-aggregator-alert-ties-angular2guy-s-ang-ac40ef.md)
 - [CVE-2026-82030 in Invoice Ninja: An Identifier Without a Vulnerability Record](informational/cve-2026-82030-in-invoice-ninja-an-identifier-without-a-vulnerab-f1a519.md)
 - [Endorphin iOS 27 Jailbreak Chain: Research Tool, Not a New CVE](informational/endorphin-ios-27-jailbreak-chain-research-tool-not-a-new-cve-967f9f.md)
