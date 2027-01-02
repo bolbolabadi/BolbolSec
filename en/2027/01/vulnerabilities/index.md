@@ -51,6 +51,7 @@ Vulnerabilities
 - [CVE-2025-59287: Critical Deserialization RCE in Windows Server Update Service (WSUS)](critical/cve-2025-59287-critical-deserialization-rce-in-windows-server-up-edf0ff.md)
 - [CVE-2025-6543: Critical Memory Overflow in Citrix NetScaler ADC and NetScaler Gateway Gateway and AAA Deployments](critical/cve-2025-6543-critical-memory-overflow-in-citrix-netscaler-adc-a-a28780.md)
 - [CVE-2025-68613: Critical n8n Expression Sandbox Escape Enables Authenticated Remote Code Execution](critical/cve-2025-68613-critical-n8n-expression-sandbox-escape-enables-au-216924.md)
+- [CVE-2025-7775: Critical Memory Overflow in Citrix NetScaler ADC and Gateway Puts VPN, IPv6 Load-Balancing and HDX Paths at Risk](critical/cve-2025-7775-critical-memory-overflow-in-citrix-netscaler-adc-a-0a692f.md)
 - [CVE-2026-0300: Critical PAN-OS Captive Portal Buffer Overflow Enables Root-Level Code Execution](critical/cve-2026-0300-critical-pan-os-captive-portal-buffer-overflow-ena-8671a9.md)
 - [CVE-2026-15409: Critical Unauthenticated SSRF in SonicWall SMA1000 Appliance Work Place Interface](critical/cve-2026-15409-critical-unauthenticated-ssrf-in-sonicwall-sma100-7806b6.md)
 - [CVE-2026-156503: TranslatePress Chain Exposes WordPress Password Resets and Enables Admin Takeover](critical/cve-2026-156503-translatepress-chain-exposes-wordpress-password--4e6516.md)
