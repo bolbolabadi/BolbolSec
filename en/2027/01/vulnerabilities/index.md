@@ -50,6 +50,7 @@ Vulnerabilities
 - [CVE-2025-24085: Apple Fixes Actively Exploited Use-After-Free Across iOS, iPadOS and macOS](critical/cve-2025-24085-apple-fixes-actively-exploited-use-after-free-acr-375b1e.md)
 - [CVE-2025-24201: Critical Safari Out-of-Bounds Write Enables Web Content Sandbox Escape](critical/cve-2025-24201-critical-safari-out-of-bounds-write-enables-web-c-509e7f.md)
 - [CVE-2025-24813: Critical Apache Tomcat Path-Equivalence Flaw Puts Writable Deployments at Risk](critical/cve-2025-24813-critical-apache-tomcat-path-equivalence-flaw-puts-673a38.md)
+- [CVE-2025-29927: A Single Header Lets Attackers Walk Past Next.js Middleware Authorization](critical/cve-2025-29927-a-single-header-lets-attackers-walk-past-next-js--c435a3.md)
 - [CVE-2025-31200: Critical Apple Media-Processing Flaw Used in Targeted Attacks](critical/cve-2025-31200-critical-apple-media-processing-flaw-used-in-targ-c707c5.md)
 - [CVE-2025-31201: Apple Pointer Authentication Bypass Undermines a Core Memory-Safety Defense](critical/cve-2025-31201-apple-pointer-authentication-bypass-undermines-a--904444.md)
 - [CVE-2025-31324: Maximum-Severity Authorization Flaw in SAP NetWeaver Visual Composer Uploader](critical/cve-2025-31324-maximum-severity-authorization-flaw-in-sap-netwea-2ceded.md)
