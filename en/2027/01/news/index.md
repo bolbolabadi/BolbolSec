@@ -14,6 +14,7 @@ News
 - [Anthropic Says Claude Chat Titles and Other Metadata Were Shared with Sift for More Than Two Years](medium/anthropic-says-claude-chat-titles-and-other-metadata-were-shared-eeb18d.md)
 - [DisnyLoggerr: A Brand-New Broker Selling Domain Admin, 996 C2 Sessions and the Keys to Twenty Networks](medium/disnyloggerr-a-brand-new-broker-selling-domain-admin-996-c2-sess-948ae0.md)
 - [Flashpoint 2026 Review: State-Aligned Threats and Critical Infrastructure Risk in 2027](medium/flashpoint-2026-review-state-aligned-threats-and-critical-infras-3a0293.md)
+- [One Malformed Version String, 137GB Gone: Inside the AirPods Pro 3 Firmware Retry Loop](medium/one-malformed-version-string-137gb-gone-inside-the-airpods-pro-3-5f0968.md)
 - [RPG Stealer Wears a Chrome Costume: Signed macOS Infostealer Blends Into the Update Prompt](medium/rpg-stealer-wears-a-chrome-costume-signed-macos-infostealer-blen-f58286.md)
 - [State-Aligned Hacktivists Target Water and Power OT — but 2026 Claims Still Outrun Evidence](medium/state-aligned-hacktivists-target-water-and-power-ot-but-2026-cla-0ce3da.md)
 - [SynkLoader Campaign Reportedly Spread Through Fake IT Support Calls, With One Intrusion Costing 43.8 GB of Company Data](medium/synkloader-campaign-reportedly-spread-through-fake-it-support-ca-ac979e.md)
