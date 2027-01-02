@@ -32,6 +32,7 @@ Vulnerabilities
 - [GitHub Actions Security Flaw Patched After Temporary Service Disruption](informational/github-actions-security-flaw-patched-after-temporary-service-dis-1ca4d3.md)
 - [GitHub Ships Urgent Fix for an Actions CI/CD Workflow Flaw — Public Technical Detail Still Missing](informational/github-ships-urgent-fix-for-an-actions-ci-cd-workflow-flaw-publi-fd9005.md)
 - [Google Sets January 2027 for Post-Quantum TLS on Android 12+: X25519MLKEM768 Becomes the Preferred Key Exchange](informational/google-sets-january-2027-for-post-quantum-tls-on-android-12-x255-13359d.md)
+- [Jio STB Research Toolkit Highlights Persistent ADB and Management-Plane Risks](informational/jio-stb-research-toolkit-highlights-persistent-adb-and-managemen-4e1726.md)
 - [PS5 WebKit Autoloader Ships a Browser Exploit Chain for Firmware 3.00–13.60 — With No CVE, No Advisory and No Score](informational/ps5-webkit-autoloader-ships-a-browser-exploit-chain-for-firmware-841522.md)
 - [qcom-unlock Toolkit Claims CVE-2026-24088 Fastboot Injection to Defeat Xiaomi Bootloader Locks](informational/qcom-unlock-toolkit-claims-cve-2026-24088-fastboot-injection-to--b780b4.md)
 - [Root’s clamav Update Marks 10 CVEs as Fixed on Root:Debian:11](informational/root-s-clamav-update-marks-10-cves-as-fixed-on-root-debian-11-923bdf.md)
