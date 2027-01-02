@@ -13,6 +13,7 @@ News
 
 - [Anthropic Says Claude Chat Titles and Other Metadata Were Shared with Sift for More Than Two Years](medium/anthropic-says-claude-chat-titles-and-other-metadata-were-shared-eeb18d.md)
 - [DisnyLoggerr: A Brand-New Broker Selling Domain Admin, 996 C2 Sessions and the Keys to Twenty Networks](medium/disnyloggerr-a-brand-new-broker-selling-domain-admin-996-c2-sess-948ae0.md)
+- [EtherHiding: When Malware Reads Its Orders From a Smart Contract](medium/etherhiding-when-malware-reads-its-orders-from-a-smart-contract-0c072e.md)
 - [Flashpoint 2026 Review: State-Aligned Threats and Critical Infrastructure Risk in 2027](medium/flashpoint-2026-review-state-aligned-threats-and-critical-infras-3a0293.md)
 - [One Malformed Version String, 137GB Gone: Inside the AirPods Pro 3 Firmware Retry Loop](medium/one-malformed-version-string-137gb-gone-inside-the-airpods-pro-3-5f0968.md)
 - [RPG Stealer Wears a Chrome Costume: Signed macOS Infostealer Blends Into the Update Prompt](medium/rpg-stealer-wears-a-chrome-costume-signed-macos-infostealer-blen-f58286.md)
