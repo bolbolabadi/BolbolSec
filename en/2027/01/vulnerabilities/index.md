@@ -54,6 +54,7 @@ Vulnerabilities
 - [CVE-2025-32756: Unauthenticated Stack Overflow in Five Fortinet Product Lines Scores 9.8 Critical](critical/cve-2025-32756-unauthenticated-stack-overflow-in-five-fortinet-p-8ae62a.md)
 - [CVE-2025-42999: Unsafe Deserialization in SAP NetWeaver Visual Composer Metadata Uploader (CVSS 9.1)](critical/cve-2025-42999-unsafe-deserialization-in-sap-netweaver-visual-co-bb193f.md)
 - [CVE-2025-49113: Authenticated Deserialization Flaw in Roundcube Webmail Turns a Mailbox Into Server-Side Code Execution](critical/cve-2025-49113-authenticated-deserialization-flaw-in-roundcube-w-023a9e.md)
+- [CVE-2025-54236: Critical Adobe Commerce Input Validation Flaw Opens the Door to Session Takeover](critical/cve-2025-54236-critical-adobe-commerce-input-validation-flaw-ope-f0c3a5.md)
 - [CVE-2025-54948: Pre-Auth Code Execution in Trend Micro Apex One On-Premise Console Scored 9.4](critical/cve-2025-54948-pre-auth-code-execution-in-trend-micro-apex-one-o-14bd9e.md)
 - [CVE-2025-59287: Critical Deserialization RCE in Windows Server Update Service (WSUS)](critical/cve-2025-59287-critical-deserialization-rce-in-windows-server-up-edf0ff.md)
 - [CVE-2025-6543: Critical Memory Overflow in Citrix NetScaler ADC and NetScaler Gateway Gateway and AAA Deployments](critical/cve-2025-6543-critical-memory-overflow-in-citrix-netscaler-adc-a-a28780.md)
