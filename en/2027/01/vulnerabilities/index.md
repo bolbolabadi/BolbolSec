@@ -60,6 +60,7 @@ Vulnerabilities
 - [CVE-2024-4947: Type Confusion in Chrome's V8 Engine Opens a Renderer Code-Execution Path](critical/cve-2024-4947-type-confusion-in-chrome-s-v8-engine-opens-a-rende-48c9ab.md)
 - [CVE-2024-5217: Unauthenticated Remote Code Execution in the ServiceNow Now Platform (CVSS 9.8)](critical/cve-2024-5217-unauthenticated-remote-code-execution-in-the-servi-54219b.md)
 - [CVE-2024-5274: V8 Type Confusion in Chrome Opens an In-Sandbox Code Execution Path](critical/cve-2024-5274-v8-type-confusion-in-chrome-opens-an-in-sandbox-co-181a20.md)
+- [CVE-2024-53704: SonicWall SonicOS SSLVPN Authentication Bypass Scores 9.8 — What the Record Actually Tells Us](critical/cve-2024-53704-sonicwall-sonicos-sslvpn-authentication-bypass-sc-ec9df3.md)
 - [CVE-2024-7971: Chrome V8 Type Confusion Turns Crafted Pages Into Heap Corruption Risk](critical/cve-2024-7971-chrome-v8-type-confusion-turns-crafted-pages-into--8e7139.md)
 - [CVE-2024-9680: Mozilla Firefox and Thunderbird Use-After-Free in Animation Timelines Exploited in the Wild (CVSS 9.8)](critical/cve-2024-9680-mozilla-firefox-and-thunderbird-use-after-free-in--3c6302.md)
 - [CVE-2025-0282: Unauthenticated RCE via Stack Buffer Overflow in Ivanti Connect Secure, Policy Secure and Neurons for ZTA Gateways](critical/cve-2025-0282-unauthenticated-rce-via-stack-buffer-overflow-in-i-125b6f.md)
