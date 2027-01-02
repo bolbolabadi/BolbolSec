@@ -8,6 +8,7 @@
 
 ## متوسط
 
+- [BlockJumper؛ اکسپلویت عمومی ارتقای امتیازات در هسته لینوکس arm64 که هنوز شناسه CVE ندارد](medium/blockjumper-arm64-cve-52bdf1.md)
 - [CVE-2021-0920؛ کیت آزمایشی Kitsune مسیر ارتقای امتیازات هسته اندروید را دوباره بررسی می‌کند](medium/cve-2021-0920-kitsune-0fbc50.md)
 - [CVE-2026-21155؛ نوشتن خارج از محدوده در بوت‌لودر Samsung و بارگذاری کرنل سفارشی](medium/cve-2026-21155-samsung-e00199.md)
 - [سرریز هیپ در Download Agent تراشه‌های MediaTek؛ از بازنویسی گره XML تا دور زدن SLA](medium/download-agent-mediatek-xml-sla-44dfa7.md)
