@@ -38,6 +38,7 @@ Vulnerabilities
 - [CVE-2025-20393: Critical Pre-Authentication Command Injection in Cisco AsyncOS Spam Quarantine](critical/cve-2025-20393-critical-pre-authentication-command-injection-in--114ea0.md)
 - [CVE-2025-24813: Critical Apache Tomcat Path-Equivalence Flaw Puts Writable Deployments at Risk](critical/cve-2025-24813-critical-apache-tomcat-path-equivalence-flaw-puts-673a38.md)
 - [CVE-2025-31200: Critical Apple Media-Processing Flaw Used in Targeted Attacks](critical/cve-2025-31200-critical-apple-media-processing-flaw-used-in-targ-c707c5.md)
+- [CVE-2025-31201: Apple Pointer Authentication Bypass Undermines a Core Memory-Safety Defense](critical/cve-2025-31201-apple-pointer-authentication-bypass-undermines-a--904444.md)
 - [CVE-2026-0300: Critical PAN-OS Captive Portal Buffer Overflow Enables Root-Level Code Execution](critical/cve-2026-0300-critical-pan-os-captive-portal-buffer-overflow-ena-8671a9.md)
 - [CVE-2026-15409: Critical Unauthenticated SSRF in SonicWall SMA1000 Appliance Work Place Interface](critical/cve-2026-15409-critical-unauthenticated-ssrf-in-sonicwall-sma100-7806b6.md)
 - [CVE-2026-156503: TranslatePress Chain Exposes WordPress Password Resets and Enables Admin Takeover](critical/cve-2026-156503-translatepress-chain-exposes-wordpress-password--4e6516.md)
