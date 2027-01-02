@@ -38,6 +38,7 @@
 ## Critical
 
 - [CVE-2024-3157: ایراد حافظه در گوگل کروم که راه فرار از سندباکس را باز می‌کند](critical/cve-2024-3157-52fe5f.md)
+- [CVE-2024-3400؛ اجرای کد از راه دور با امتیاز root در فایروال‌های Palo Alto Networks PAN-OS](critical/cve-2024-3400-root-palo-alto-networks-pan-os-138856.md)
 - [CVE-2024-34102: آسیب‌پذیری XXE در Adobe Commerce و خطر اجرای کد از راه دور](critical/cve-2024-34102-xxe-adobe-commerce-75b723.md)
 - [CVE-2024-37079؛ خطر اجرای کد از راه دور در vCenter Server](critical/cve-2024-37079-vcenter-server-68fc80.md)
 - [CVE-2024-38474: نقص کدگذاری جانشینی در mod_rewrite آپاچی، از اجرای اسکریپت پنهان تا افشای سورس](critical/cve-2024-38474-mod-rewrite-d9ba44.md)
