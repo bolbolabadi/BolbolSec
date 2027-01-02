@@ -36,6 +36,7 @@
 ## Critical
 
 - [CVE-2024-38474: نقص کدگذاری جانشینی در mod_rewrite آپاچی، از اجرای اسکریپت پنهان تا افشای سورس](critical/cve-2024-38474-mod-rewrite-d9ba44.md)
+- [CVE-2024-38475: اجرای کد و افشای کد منبع در Apache HTTP Server از مسیر mod_rewrite](critical/cve-2024-38475-apache-http-server-mod-rewrite-94cde4.md)
 - [CVE-2024-43468: اجرای کد از راه دور در Microsoft Configuration Manager با شدت بحرانی](critical/cve-2024-43468-microsoft-configuration-manager-0c3c8d.md)
 - [CVE-2024-47575: نبود احراز هویت در FortiManager راه اجرای کد از راه دور را باز می‌کند](critical/cve-2024-47575-fortimanager-8fb801.md)
 - [CVE-2024-5274؛ Type Confusion در V8 مرورگر Google Chrome](critical/cve-2024-5274-type-confusion-v8-google-chrome-375e6e.md)
