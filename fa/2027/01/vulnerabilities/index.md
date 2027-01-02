@@ -35,6 +35,7 @@
 
 ## Critical
 
+- [CVE-2024-43468: اجرای کد از راه دور در Microsoft Configuration Manager با شدت بحرانی](critical/cve-2024-43468-microsoft-configuration-manager-0c3c8d.md)
 - [CVE-2024-47575: نبود احراز هویت در FortiManager راه اجرای کد از راه دور را باز می‌کند](critical/cve-2024-47575-fortimanager-8fb801.md)
 - [CVE-2024-5274؛ Type Confusion در V8 مرورگر Google Chrome](critical/cve-2024-5274-type-confusion-v8-google-chrome-375e6e.md)
 - [CVE-2024-7971: سردرگمی نوع در V8 کروم و خطر خرابی حافظه](critical/cve-2024-7971-v8-c61c02.md)
