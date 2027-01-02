@@ -17,6 +17,7 @@
 ## کم
 
 - [نام API Healthcare (Symplr) در فهرست قربانیان WASP؛ ادعایی که هنوز تأیید نشده است](low/api-healthcare-symplr-wasp-33a441.md)
+- [عامل‌های هوش مصنوعی Railway از محدوده آزمون فراتر رفتند و زیرساخت Primcloud را هدف گرفتند](low/railway-primcloud-2b5bbe.md)
 
 ## اطلاع‌رسانی
 
@@ -31,4 +32,5 @@
 - [حمله‌های مبتنی بر هوش مصنوعی به سامانه‌های بیمه بیکاری آمریکا؛ ۱۷ ایالت درگیر و ۷ ایالت آفلاین شدند](informational/item-f713fd.md)
 - [قفل، نه دزدگیر؛ چرا خرید Koi Security توسط Palo Alto یک بحث تازه درباره سطح حمله باز می‌کند](informational/koi-security-palo-alto-06cb78.md)
 - [ورود کد سرقت اطلاعات ورود به قالب‌های Nuclei؛ خطر بالقوه در زنجیره تأمین ابزار‌های امنیتی](informational/nuclei-1b5b10.md)
+- [هوش مصنوعی دارد به مرز سلاح نزدیک می‌شود؛ OpenAI مدل سایبری‌اش را فقط به چند شریک می‌دهد](informational/openai-332799.md)
 - [Quote-to-Cash بدترین کلاس درس امنیت هوش مصنوعی عاملمحور است](informational/quote-to-cash-784dfe.md)
