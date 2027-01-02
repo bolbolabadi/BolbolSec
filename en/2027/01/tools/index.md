@@ -4,7 +4,9 @@ Tools
 
 ## Informational
 
+- [BlackRose: Session-Only Root Toolkit for Meta Quest 2 and Quest 3](informational/blackrose-session-only-root-toolkit-for-meta-quest-2-and-quest-3-1f1a59.md)
 - [docker_group_abuse.py: Docker Group Privilege Escalation Automation Deep Dive](informational/docker-group-abuse-py-docker-group-privilege-escalation-automati-78a669.md)
+- [FilzaLCUnlock: Technical Analysis of Filza Activation Hooks in LiveContainer](informational/filzalcunlock-technical-analysis-of-filza-activation-hooks-in-li-af0575.md)
 - [Firmware OTA Server and Patched ADBd Image Builder: Inside a Toolkit for Auditing Embedded Update Chains](informational/firmware-ota-server-and-patched-adbd-image-builder-inside-a-tool-15dee5.md)
 - [nstat Command Guide: Reading Linux Kernel Network Counters Without Packet Capture](informational/nstat-command-guide-reading-linux-kernel-network-counters-withou-de933f.md)
 - [PortALL: The Guided Python Web Wizard Behind the PlayStation Portal Unlock Chain](informational/portall-the-guided-python-web-wizard-behind-the-playstation-port-516584.md)
