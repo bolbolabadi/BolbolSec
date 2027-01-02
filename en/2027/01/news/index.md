@@ -30,6 +30,7 @@ News
 - [DarkSword and Coruna: iOS Exploit Kits Reportedly Ride Trusted News Sites to Older iPhones](informational/darksword-and-coruna-ios-exploit-kits-reportedly-ride-trusted-ne-c7366b.md)
 - [December 2026 AI-Assisted Attack Wave: Confirmed Intrusions, Uncertain Technical Scope](informational/december-2026-ai-assisted-attack-wave-confirmed-intrusions-uncer-5862c3.md)
 - [Fake IT Support Pretext Drives Reported 43.8 GB SynkLoader Data Theft](informational/fake-it-support-pretext-drives-reported-43-8-gb-synkloader-data--c3f6a1.md)
+- [Firefox's 8 Million-User DMA Boost: A Market Story, Not a Security One](informational/firefox-s-8-million-user-dma-boost-a-market-story-not-a-security-64d5ca.md)
 - [OpenAI’s Restricted Cyber Model Strategy Signals a New AI Capability Governance Era](informational/openai-s-restricted-cyber-model-strategy-signals-a-new-ai-capabi-686261.md)
 - [OSIRIS Ransomware Listing Names Carrington Colleges Group — With a Verification Warning Attached](informational/osiris-ransomware-listing-names-carrington-colleges-group-with-a-adac99.md)
 - [Quote-to-Cash Is a Stress Test, Not a Sandbox: Why Agentic AI Security Needs a Safer First Classroom](informational/quote-to-cash-is-a-stress-test-not-a-sandbox-why-agentic-ai-secu-a4af13.md)
