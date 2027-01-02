@@ -47,6 +47,7 @@ Vulnerabilities
 - [CVE-2024-37079: Critical Heap Overflow Could Enable Remote Code Execution in VMware vCenter Server](critical/cve-2024-37079-critical-heap-overflow-could-enable-remote-code-e-a0af26.md)
 - [CVE-2024-38474: mod_rewrite Substitution Encoding Flaw Exposes Hidden Script Paths in Apache HTTP Server 2.4.59 and Earlier](critical/cve-2024-38474-mod-rewrite-substitution-encoding-flaw-exposes-hi-0001ef.md)
 - [CVE-2024-38475: Apache HTTP Server mod_rewrite Flaw Enables Code Execution and Source Disclosure](critical/cve-2024-38475-apache-http-server-mod-rewrite-flaw-enables-code--83b20d.md)
+- [CVE-2024-38812: Critical DCERPC Heap Overflow in VMware vCenter Server Carries Remote Code Execution Risk](critical/cve-2024-38812-critical-dcerpc-heap-overflow-in-vmware-vcenter-s-73aaaa.md)
 - [CVE-2024-40711: Unauthenticated RCE in Veeam Backup & Replication Lands at 9.8](critical/cve-2024-40711-unauthenticated-rce-in-veeam-backup-replication-l-e7156d.md)
 - [CVE-2024-40766: SonicWall SonicOS Access Control Flaw Exposes the Firewall Management Plane](critical/cve-2024-40766-sonicwall-sonicos-access-control-flaw-exposes-the-dd6354.md)
 - [CVE-2024-42009: Critical XSS Flaw in Roundcube Webmail Enables Account Takeover](critical/cve-2024-42009-critical-xss-flaw-in-roundcube-webmail-enables-ac-590953.md)
